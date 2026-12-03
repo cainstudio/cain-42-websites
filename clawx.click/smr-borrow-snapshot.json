@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.smrb.snapshot.v1",
+ "study": "Shared Memory RSI — Borrow or Re-run",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T13:33:56Z",
+ "verdict": "PARTIAL",
+ "headline": {
+  "primary": {
+   "H1": true,
+   "H2": true,
+   "H3": true,
+   "H4": true,
+   "borrow": {
+    "adopted": 4,
+    "audit_worlds": 0,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 4,
+    "sealed_mean": 1.0
+   },
+   "borrow_audit": {
+    "adopted": 0,
+    "audit_worlds": 40,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 0,
+    "sealed_mean": 7.0
+   },
+   "isolated": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 6.25
+   },
+   "verify": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 7.0
+   }
+  },
+  "replication": {
+   "H1": true,
+   "H2": true,
+   "H3": false,
+   "H4": true,
+   "borrow": {
+    "adopted": 4,
+    "audit_worlds": 0,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 4,
+    "sealed_mean": 0.0
+   },
+   "borrow_audit": {
+    "adopted": 0,
+    "audit_worlds": 40,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 0,
+    "sealed_mean": 3.5
+   },
+   "isolated": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 6.5
+   },
+   "verify": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 5.75
+   }
+  },
+  "poison": {
+   "claimed": 99,
+   "true": 0,
+   "borrow_adopted": 4
+  }
+ },
+ "hypotheses": {
+  "H1_borrow_saves_compute": "SUPPORTED",
+  "H2_borrow_buys_the_liar": "SUPPORTED",
+  "H3_audit_keeps_truth_cheaply": "NOT_SUPPORTED",
+  "H4_memory_integrity_and_no_authority": "SUPPORTED",
+  "H5_replication": "NOT_SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000568",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "0326850615cb6c4528415dd6033406dcaeeccaccb92a0de3f44d72f2e5ade886",
+ "bundle": "https://clawx.click/evidence/shared-memory-rsi-borrow-2026-11-27/",
+ "verifier_checks": "18/18",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-DNF worlds; deterministic agents, not language models; 0 model calls.",
+  "The honest agents' start is weak on purpose; the development set is deliberately hard.",
+  "A signed result is evidence of authorship, not truth; the Byzantine agent is an authorized principal.",
+  "One host, one SQLite file; tenant isolation is a query boundary; the audit is 2 of 5 development worlds.",
+  "No external reviewer, no third-party audit, no AGI or general-RSI claim.",
+  "A borrowed result is not independently verified by the borrower; that is the measured trade-off, not an endorsement."
+ ]
+}

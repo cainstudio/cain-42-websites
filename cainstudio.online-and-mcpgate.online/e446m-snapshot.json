@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.e446m.snapshot.v1",
+ "evolution": "E446-M",
+ "parent_evolution": "E424-M / E445-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T20:14:30Z",
+ "verdict": "NOT_SUPPORTED",
+ "finding": "E446-M: at n=8 paired selection reached 0.453/0.463 against point 0.420/0.427; at n=12 paired 0.444/0.441 against point 0.393/0.396. Pairing is a small, honest gain, but held-out accuracy stays ~0.44 and more selection worlds do not help (n=16 point 0.376). The endpoint size, not the pairing, is still the binding constraint.",
+ "headline": {
+  "primary": {
+   "n8": {
+    "point": 0.42,
+    "paired": 0.453125,
+    "oracle": 0.42
+   },
+   "n8_folds": 300,
+   "n12": {
+    "point": 0.393333,
+    "paired": 0.444444,
+    "oracle": 0.393333
+   },
+   "n12_folds": 300,
+   "n16": {
+    "point": 0.375833,
+    "paired": 0.4425,
+    "oracle": 0.375833
+   },
+   "n16_folds": 300
+  },
+  "replication": {
+   "n8": {
+    "point": 0.426875,
+    "paired": 0.4625,
+    "oracle": 0.426875
+   },
+   "n8_folds": 300,
+   "n12": {
+    "point": 0.395556,
+    "paired": 0.440833,
+    "oracle": 0.395556
+   },
+   "n12_folds": 300,
+   "n16": {
+    "point": 0.3675,
+    "paired": 0.438333,
+    "oracle": 0.3675
+   },
+   "n16_folds": 300
+  },
+  "verdict": "NOT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "NOT_SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "NOT_SUPPORTED",
+  "H4": "NOT_SUPPORTED",
+  "H5": "NOT_SUPPORTED",
+  "H6": "BLOCKED"
+ },
+ "seal": "OMEGA-000000656",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e5202cc2f390f4b3604e2f53ffc79c2ad2214e0d31b7d4ec42918718725669d2",
+ "bundle": "https://clawx.click/evidence/e446m-paired-resolution-2026-11-27/",
+ "verifier_checks": "16/16",
+ "tamper": "6/6 rejected"
+}

@@ -1,0 +1,770 @@
+{
+ "schema": "cain.workstation.integrations.v1",
+ "built": "2026-12-03T15:01:13Z",
+ "note": "`live` means the source or API is reachable with no key today. `wire` means it needs an account, key or OAuth grant. Nothing here claims to be connected until it is.",
+ "stats": {
+  "total": 83,
+  "by_status": {
+   "live": 21,
+   "wire": 62,
+   "watch": 0
+  },
+  "by_cat": {
+   "Sourcing": 18,
+   "Outreach": 23,
+   "Delivery": 19,
+   "Models": 8,
+   "Evidence": 9,
+   "Commerce": 6
+  }
+ },
+ "items": [
+  {
+   "name": "Hacker News",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Who is Hiring contract posts + Show HN launches.",
+   "url": "https://news.ycombinator.com/",
+   "key": "public Algolia API",
+   "icon": ""
+  },
+  {
+   "name": "RemoteOK",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Remote AI/agent roles, public API.",
+   "url": "https://remoteok.com/api",
+   "key": "public API",
+   "icon": ""
+  },
+  {
+   "name": "GitHub",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Bounty and help-wanted issues; also the code you audit.",
+   "url": "https://github.com/",
+   "key": "GITHUB_TOKEN for higher rate limits",
+   "icon": "github"
+  },
+  {
+   "name": "MCP Registry",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "New MCP servers that need review.",
+   "url": "https://registry.modelcontextprotocol.io/",
+   "key": "public API",
+   "icon": ""
+  },
+  {
+   "name": "We Work Remotely",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Programming RSS feed.",
+   "url": "https://weworkremotely.com/",
+   "key": "public RSS",
+   "icon": ""
+  },
+  {
+   "name": "Jobicy",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Remote job API.",
+   "url": "https://jobicy.com/",
+   "key": "public API",
+   "icon": ""
+  },
+  {
+   "name": "Himalayas",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Remote job API.",
+   "url": "https://himalayas.app/",
+   "key": "public API",
+   "icon": ""
+  },
+  {
+   "name": "Product Hunt",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "New launches that need a review or demo.",
+   "url": "https://www.producthunt.com/",
+   "key": "public Atom feed",
+   "icon": "producthunt"
+  },
+  {
+   "name": "Ashby",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "AI-lab job boards (OpenAI).",
+   "url": "https://www.ashbyhq.com/",
+   "key": "public posting API",
+   "icon": ""
+  },
+  {
+   "name": "Greenhouse",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "AI-lab job boards (Anthropic, Hugging Face).",
+   "url": "https://www.greenhouse.io/",
+   "key": "public board API",
+   "icon": ""
+  },
+  {
+   "name": "Hugging Face",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Trending models and Spaces worth an eval.",
+   "url": "https://huggingface.co/",
+   "key": "HF_TOKEN for inference",
+   "icon": "huggingface"
+  },
+  {
+   "name": "Arbeitnow",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "Remote-friendly job board API.",
+   "url": "https://www.arbeitnow.com/",
+   "key": "public API",
+   "icon": ""
+  },
+  {
+   "name": "Reddit",
+   "cat": "Sourcing",
+   "status": "live",
+   "why": "r/forhire [hiring] posts; 403 is recorded, not hidden.",
+   "url": "https://www.reddit.com/r/forhire/",
+   "key": "OAuth for reliable access",
+   "icon": "reddit"
+  },
+  {
+   "name": "Upwork",
+   "cat": "Sourcing",
+   "status": "wire",
+   "why": "Largest freelance marketplace; RSS/alerts, no public write API.",
+   "url": "https://www.upwork.com/",
+   "key": "manual alerts",
+   "icon": "upwork"
+  },
+  {
+   "name": "Contra",
+   "cat": "Sourcing",
+   "status": "wire",
+   "why": "Commission-free freelance marketplace.",
+   "url": "https://contra.com/",
+   "key": "account",
+   "icon": ""
+  },
+  {
+   "name": "Braintrust",
+   "cat": "Sourcing",
+   "status": "wire",
+   "why": "Vetted talent network with contract work.",
+   "url": "https://www.usebraintrust.com/",
+   "key": "account",
+   "icon": ""
+  },
+  {
+   "name": "Wellfound",
+   "cat": "Sourcing",
+   "status": "wire",
+   "why": "Startup roles and contract work.",
+   "url": "https://wellfound.com/",
+   "key": "account",
+   "icon": ""
+  },
+  {
+   "name": "LinkedIn",
+   "cat": "Sourcing",
+   "status": "wire",
+   "why": "Buyer research and warm outreach; respect rate limits and terms.",
+   "url": "https://www.linkedin.com/",
+   "key": "manual, no scraping",
+   "icon": "linkedin"
+  },
+  {
+   "name": "Gmail",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Send the drafts the lead agent writes; mailto fallback works now.",
+   "url": "https://mail.google.com/",
+   "key": "GOOGLE_OAUTH_CLIENT_ID/SECRET",
+   "icon": "gmail"
+  },
+  {
+   "name": "Google Workspace",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Calendar booking and docs for proposals.",
+   "url": "https://workspace.google.com/",
+   "key": "OAuth scopes",
+   "icon": "google"
+  },
+  {
+   "name": "Outlook / Microsoft 365",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Second mailbox and calendar path.",
+   "url": "https://outlook.com/",
+   "key": "AZURE_CLIENT_ID/SECRET",
+   "icon": "microsoftoutlook"
+  },
+  {
+   "name": "Instantly",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Cold email sending with warmup; only after domains are set up.",
+   "url": "https://instantly.ai/",
+   "key": "INSTANTLY_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Smartlead",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Alternative cold email sender.",
+   "url": "https://www.smartlead.ai/",
+   "key": "SMARTLEAD_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Apollo",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "B2B contact data and sequences.",
+   "url": "https://www.apollo.io/",
+   "key": "APOLLO_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Clay",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Enrichment and personalized first lines.",
+   "url": "https://www.clay.com/",
+   "key": "CLAY_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Hunter",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Find and verify work emails.",
+   "url": "https://hunter.io/",
+   "key": "HUNTER_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Cal.com",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Self-hostable booking link for discovery calls.",
+   "url": "https://cal.com/",
+   "key": "CALCOM_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Calendly",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Booking link most buyers already use.",
+   "url": "https://calendly.com/",
+   "key": "CALENDLY_TOKEN",
+   "icon": "calendly"
+  },
+  {
+   "name": "Resend",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Transactional email for product notifications.",
+   "url": "https://resend.com/",
+   "key": "RESEND_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Postmark",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Deliverability-focused transactional email.",
+   "url": "https://postmarkapp.com/",
+   "key": "POSTMARK_TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "Twilio",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "SMS for speed-to-lead and reminders.",
+   "url": "https://www.twilio.com/",
+   "key": "TWILIO_ACCOUNT_SID/AUTH_TOKEN",
+   "icon": "twilio"
+  },
+  {
+   "name": "WhatsApp Business",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Where many SMB buyers actually reply.",
+   "url": "https://business.whatsapp.com/",
+   "key": "META_APP_SECRET",
+   "icon": "whatsapp"
+  },
+  {
+   "name": "Slack",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Deal alerts and delivery notifications.",
+   "url": "https://slack.com/",
+   "key": "SLACK_BOT_TOKEN",
+   "icon": "slack"
+  },
+  {
+   "name": "Discord",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Community distribution and support.",
+   "url": "https://discord.com/",
+   "key": "DISCORD_BOT_TOKEN",
+   "icon": "discord"
+  },
+  {
+   "name": "Notion",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Proposal and delivery workspace.",
+   "url": "https://www.notion.so/",
+   "key": "NOTION_TOKEN",
+   "icon": "notion"
+  },
+  {
+   "name": "HubSpot",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "CRM pipeline and follow-up automation.",
+   "url": "https://www.hubspot.com/",
+   "key": "HUBSPOT_TOKEN",
+   "icon": "hubspot"
+  },
+  {
+   "name": "Salesforce",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Enterprise CRM path.",
+   "url": "https://www.salesforce.com/",
+   "key": "SF_CLIENT_ID/SECRET",
+   "icon": "salesforce"
+  },
+  {
+   "name": "Pipedrive",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Lightweight CRM for SMB deals.",
+   "url": "https://www.pipedrive.com/",
+   "key": "PIPEDRIVE_API_TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "Airtable",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Simple pipeline database and content calendar.",
+   "url": "https://airtable.com/",
+   "key": "AIRTABLE_TOKEN",
+   "icon": "airtable"
+  },
+  {
+   "name": "Linear",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Track delivery work and client bugs.",
+   "url": "https://linear.app/",
+   "key": "LINEAR_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Jira",
+   "cat": "Outreach",
+   "status": "wire",
+   "why": "Enterprise delivery tracking.",
+   "url": "https://www.atlassian.com/software/jira",
+   "key": "JIRA_API_TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "Stripe",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Payment links and subscriptions; the fastest way to collect.",
+   "url": "https://stripe.com/",
+   "key": "STRIPE_SECRET_KEY",
+   "icon": "stripe"
+  },
+  {
+   "name": "Lemon Squeezy",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Merchant of record for digital products.",
+   "url": "https://www.lemonsqueezy.com/",
+   "key": "LEMONSQUEEZY_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Whop",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Sell access to communities and agent products.",
+   "url": "https://whop.com/",
+   "key": "WHOP_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Gumroad",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Fastest digital product checkout.",
+   "url": "https://gumroad.com/",
+   "key": "GUMROAD_TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "GitHub Actions",
+   "cat": "Delivery",
+   "status": "live",
+   "why": "Run audits, scans and verification in CI.",
+   "url": "https://github.com/features/actions",
+   "key": "GITHUB_TOKEN",
+   "icon": "githubactions"
+  },
+  {
+   "name": "Vercel",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Host demos and product pages.",
+   "url": "https://vercel.com/",
+   "key": "VERCEL_TOKEN",
+   "icon": "vercel"
+  },
+  {
+   "name": "Railway",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Host small agent services.",
+   "url": "https://railway.app/",
+   "key": "RAILWAY_TOKEN",
+   "icon": "railway"
+  },
+  {
+   "name": "Supabase",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Postgres, auth and storage for micro-SaaS.",
+   "url": "https://supabase.com/",
+   "key": "SUPABASE_URL/SERVICE_KEY",
+   "icon": "supabase"
+  },
+  {
+   "name": "Cloudflare",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "DNS, tunnels, Workers and Turnstile.",
+   "url": "https://www.cloudflare.com/",
+   "key": "CF_API_TOKEN",
+   "icon": "cloudflare"
+  },
+  {
+   "name": "Zapier",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Connect SMB tools without custom code.",
+   "url": "https://zapier.com/",
+   "key": "ZAPIER_WEBHOOK_URL",
+   "icon": "zapier"
+  },
+  {
+   "name": "Make",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Visual automation for client workflows.",
+   "url": "https://www.make.com/",
+   "key": "MAKE_API_KEY",
+   "icon": "make"
+  },
+  {
+   "name": "n8n",
+   "cat": "Delivery",
+   "status": "live",
+   "why": "Self-hosted automation; the Work Station runs on the same host.",
+   "url": "https://n8n.io/",
+   "key": "N8N_API_KEY",
+   "icon": "n8n"
+  },
+  {
+   "name": "Composio",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Tool integrations for agents.",
+   "url": "https://composio.dev/",
+   "key": "COMPOSIO_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Apify",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Managed scrapers and browser actors.",
+   "url": "https://apify.com/",
+   "key": "APIFY_TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "Browserbase",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Hosted headless browsers for agents.",
+   "url": "https://www.browserbase.com/",
+   "key": "BROWSERBASE_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Firecrawl",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Clean web-to-markdown for RAG.",
+   "url": "https://www.firecrawl.dev/",
+   "key": "FIRECRAWL_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Exa",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Semantic search for research agents.",
+   "url": "https://exa.ai/",
+   "key": "EXA_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Tavily",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Search API built for agents.",
+   "url": "https://tavily.com/",
+   "key": "TAVILY_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Serper",
+   "cat": "Delivery",
+   "status": "wire",
+   "why": "Google results API for market research.",
+   "url": "https://serper.dev/",
+   "key": "SERPER_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "OpenAI",
+   "cat": "Models",
+   "status": "wire",
+   "why": "Actor models for KEYSTONE fixes and drafting.",
+   "url": "https://platform.openai.com/",
+   "key": "OPENAI_API_KEY",
+   "icon": "openai"
+  },
+  {
+   "name": "Anthropic",
+   "cat": "Models",
+   "status": "wire",
+   "why": "Claude actor models used by KEYSTONE.",
+   "url": "https://www.anthropic.com/",
+   "key": "ANTHROPIC_API_KEY",
+   "icon": "anthropic"
+  },
+  {
+   "name": "Google Gemini",
+   "cat": "Models",
+   "status": "wire",
+   "why": "Second-lab reviewer for cross-lab checks.",
+   "url": "https://ai.google.dev/",
+   "key": "GEMINI_API_KEY",
+   "icon": "googlegemini"
+  },
+  {
+   "name": "Hugging Face Inference",
+   "cat": "Models",
+   "status": "wire",
+   "why": "Open models and Spaces hosting.",
+   "url": "https://huggingface.co/inference",
+   "key": "HF_TOKEN",
+   "icon": "huggingface"
+  },
+  {
+   "name": "Replicate",
+   "cat": "Models",
+   "status": "wire",
+   "why": "Run image/video/audio models per call.",
+   "url": "https://replicate.com/",
+   "key": "REPLICATE_API_TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "Groq",
+   "cat": "Models",
+   "status": "wire",
+   "why": "Cheap fast inference for high-volume checks.",
+   "url": "https://groq.com/",
+   "key": "GROQ_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Ollama",
+   "cat": "Models",
+   "status": "live",
+   "why": "Local models for offline and air-gapped work.",
+   "url": "https://ollama.com/",
+   "key": "local, no key",
+   "icon": "ollama"
+  },
+  {
+   "name": "vLLM",
+   "cat": "Models",
+   "status": "live",
+   "why": "Self-hosted inference for client data.",
+   "url": "https://docs.vllm.ai/",
+   "key": "local, no key",
+   "icon": ""
+  },
+  {
+   "name": "Sigstore / cosign",
+   "cat": "Evidence",
+   "status": "live",
+   "why": "Sign and verify release artifacts.",
+   "url": "https://www.sigstore.dev/",
+   "key": "cosign",
+   "icon": ""
+  },
+  {
+   "name": "Rekor",
+   "cat": "Evidence",
+   "status": "live",
+   "why": "Public transparency log for signatures.",
+   "url": "https://rekor.sigstore.dev/",
+   "key": "public",
+   "icon": ""
+  },
+  {
+   "name": "in-toto / SLSA",
+   "cat": "Evidence",
+   "status": "live",
+   "why": "Supply-chain provenance attestations.",
+   "url": "https://slsa.dev/",
+   "key": "in-toto",
+   "icon": ""
+  },
+  {
+   "name": "OPA",
+   "cat": "Evidence",
+   "status": "live",
+   "why": "Policy as code at the boundary.",
+   "url": "https://www.openpolicyagent.org/",
+   "key": "opa",
+   "icon": ""
+  },
+  {
+   "name": "SPIFFE / SPIRE",
+   "cat": "Evidence",
+   "status": "wire",
+   "why": "Workload identity for agent fleets.",
+   "url": "https://spiffe.io/",
+   "key": "deployment",
+   "icon": ""
+  },
+  {
+   "name": "Vault / KMS / HSM",
+   "cat": "Evidence",
+   "status": "wire",
+   "why": "Short-lived secrets and signing keys.",
+   "url": "https://www.vaultproject.io/",
+   "key": "VAULT_ADDR/TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "Splunk",
+   "cat": "Evidence",
+   "status": "wire",
+   "why": "Send agent evidence to an enterprise SOC.",
+   "url": "https://www.splunk.com/",
+   "key": "SPLUNK_HEC_TOKEN",
+   "icon": ""
+  },
+  {
+   "name": "Microsoft Sentinel",
+   "cat": "Evidence",
+   "status": "wire",
+   "why": "Azure-native SIEM ingestion.",
+   "url": "https://learn.microsoft.com/azure/sentinel/",
+   "key": "AZURE_WORKSPACE_ID/KEY",
+   "icon": ""
+  },
+  {
+   "name": "IBM QRadar",
+   "cat": "Evidence",
+   "status": "wire",
+   "why": "LEEF export target.",
+   "url": "https://www.ibm.com/products/qradar",
+   "key": "QRadar syslog",
+   "icon": ""
+  },
+  {
+   "name": "Shopify",
+   "cat": "Commerce",
+   "status": "wire",
+   "why": "Store support, listings and order tools.",
+   "url": "https://www.shopify.com/",
+   "key": "SHOPIFY_ADMIN_TOKEN",
+   "icon": "shopify"
+  },
+  {
+   "name": "Etsy",
+   "cat": "Commerce",
+   "status": "wire",
+   "why": "Digital products and listing optimization.",
+   "url": "https://www.etsy.com/",
+   "key": "ETSY_API_KEY",
+   "icon": "etsy"
+  },
+  {
+   "name": "Amazon Seller",
+   "cat": "Commerce",
+   "status": "wire",
+   "why": "Listings and ads, heavily rate-limited.",
+   "url": "https://sellercentral.amazon.com/",
+   "key": "SP-API keys",
+   "icon": ""
+  },
+  {
+   "name": "YouTube",
+   "cat": "Commerce",
+   "status": "wire",
+   "why": "Publish and measure video content.",
+   "url": "https://studio.youtube.com/",
+   "key": "GOOGLE OAuth",
+   "icon": "youtube"
+  },
+  {
+   "name": "Beehiiv",
+   "cat": "Commerce",
+   "status": "wire",
+   "why": "Newsletter growth and sponsorships.",
+   "url": "https://www.beehiiv.com/",
+   "key": "BEEHIIV_API_KEY",
+   "icon": ""
+  },
+  {
+   "name": "Substack",
+   "cat": "Commerce",
+   "status": "wire",
+   "why": "Newsletter distribution.",
+   "url": "https://substack.com/",
+   "key": "manual/RSS",
+   "icon": "substack"
+  }
+ ]
+}

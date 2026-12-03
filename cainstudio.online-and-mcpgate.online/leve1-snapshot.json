@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.leve1.snapshot.v1",
+ "study": "LEVEL-E-1",
+ "title": "Does an improved improver produce better future improvers?",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "LEVEL_E_NOT_PROVEN",
+ "sealed": true,
+ "seal": "OMEGA-000001444",
+ "seal_number": 1444,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "131c097af87e9e322eebfc0f62bd2af4b86085cf40794f45c653c6c17441913e",
+ "bundle": "https://clawx.click/evidence/level-e1-improver-fixed-point-2026-12-01/",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:54:45Z",
+ "gates": {
+  "primary": {
+   "P0": 0.0234375,
+   "P1": 0.0234375,
+   "P2": 0.0546875,
+   "C2": 0.0546875,
+   "P1_cfg": [
+    128,
+    0.8
+   ],
+   "P2_cfg": [
+    128,
+    0.75
+   ],
+   "C2_cfg": [
+    128,
+    0.75
+   ],
+   "gate1": false,
+   "gate2": false,
+   "diff_P2_C2": 0.0,
+   "mde80": 0.0,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "replication": {
+   "P0": 0.0234375,
+   "P1": 0.046875,
+   "P2": 0.0625,
+   "C2": 0.0625,
+   "P1_cfg": [
+    128,
+    0.75
+   ],
+   "P2_cfg": [
+    128,
+    0.8
+   ],
+   "C2_cfg": [
+    128,
+    0.8
+   ],
+   "gate1": true,
+   "gate2": false,
+   "diff_P2_C2": 0.0,
+   "mde80": 0.0,
+   "outcome": "INFORMATIVE_NULL"
+  }
+ },
+ "limits": [
+  "constructed selection task",
+  "the improvement operator is a fixed 20-point grid search: a null may reflect the operator, not recursion itself",
+  "holdout success is low (hard families), so the null is structural rather than precise",
+  "two salts, one host, no external reviewer, 0 model calls"
+ ],
+ "finding": "P2 == C2 exactly on both salts: a fixed improvement operator applied to its own evidence is a fixed point. P0 0.0234/0.0234, P1 0.0234/0.0469, P2 0.0547/0.0625, C2 0.0547/0.0625. Level E NOT PROVEN; the null is structural (gain 0.000, MDE 0.000)."
+}

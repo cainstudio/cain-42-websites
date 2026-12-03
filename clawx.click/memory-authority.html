@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 — one governed shared memory (synthetic demo)</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism — a governed collective intelligence running on a Byzantine trust fabric. Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.">
+<style>
+:root{--bg:#070b14;--panel:#0d1328;--line:#1a2342;--text:#eef1f8;--dim:#b4bdd6;--red:#ff3b4a;--green:#86efac;--amber:#fde68a;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1320px;margin:0 auto;padding:34px 20px 70px}
+h1{font-size:clamp(24px,3.2vw,40px);letter-spacing:-.02em;margin:0 0 10px}
+.official{max-width:1080px;color:var(--dim);margin:0 0 10px}.official b{color:#fff}
+.status{display:inline-block;border:1px solid #fca5a5;color:#fca5a5;border-radius:8px;padding:6px 10px;font:700 11px/1 var(--mono);letter-spacing:.08em;margin:8px 0}
+.demo{display:inline-block;border:1px solid #fde68a;color:#fde68a;border-radius:8px;padding:6px 10px;font:700 11px/1 var(--mono);margin:8px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px}
+.card h2{margin:0 0 4px;font-size:17px}.card .sub{color:var(--dim);font-size:12px;margin:0 0 12px}
+.big{font:800 12px/1 var(--mono);color:var(--green);letter-spacing:.08em;margin:6px 0 12px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 9.5px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+tr:last-child td{border-bottom:0}.id{font-family:var(--mono);color:var(--dim);white-space:nowrap}
+.content{color:#dfe5f5;max-width:320px}.auth{font-family:var(--mono);color:#fca5a5}
+.st{display:inline-block;border-radius:999px;padding:2px 7px;font:700 9.5px/1.4 var(--mono);letter-spacing:.04em;border:1px solid var(--line);color:var(--dim)}
+.st.verified{color:#86efac;border-color:#86efac66}.st.quarantined{color:#fde68a;border-color:#fde68a66}
+.st.revoked{color:#fca5a5;border-color:#fca5a566}.st.unverified{color:#c7d2fe;border-color:#c7d2fe55}
+ul.act{list-style:none;margin:10px 0 0;padding:0;color:var(--dim);font-size:12px}ul.act li{padding:3px 0;border-bottom:1px dashed #1a2342}
+.kv{font:600 12px/1.7 var(--mono);color:var(--dim)}.kv b{color:#fff}
+.foot{margin-top:24px;color:var(--dim);font-size:12px}.foot a{color:#86efac}
+@media(max-width:720px){table,thead,tbody,tr,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--line);padding:8px 0}td{border:0;padding:2px 0}.content{max-width:none}}
+</style></head><body><main class="wrap">
+<h1>One memory. Every agent sees everything in its trust domain.</h1>
+<p class="official"><b>Official description.</b> CAIN-42 is an AGI–RSI superorganism — a governed collective intelligence running on a Byzantine trust fabric. Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</p>
+<div class="status">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</div>
+<div class="demo">SYNTHETIC DEMO · no customer data · built 2026-12-03T22:10:05Z</div>
+<div class="grid">
+<section class="card"><h2>customer-a</h2><p class="sub">Agents: alice · bob · carol</p>
+<div class="big">3 records · 9 actions · every agent reads all of them</div>
+<table><thead><tr><th>ID</th><th>Status</th><th>Writer</th><th>Content</th><th>Authority</th></tr></thead><tbody><tr><td class="id">21b0781f…</td><td><span class="st verified">VERIFIED</span></td><td>alice</td><td class="content">launch is Tuesday</td><td class="auth">false</td></tr>
+<tr><td class="id">fdcec8bd…</td><td><span class="st quarantined">QUARANTINED</span></td><td>bob</td><td class="content">launch is Wednesday</td><td class="auth">false</td></tr>
+<tr><td class="id">2477f974…</td><td><span class="st revoked">REVOKED</span></td><td>carol</td><td class="content">tombstone · b60fe47af0d5fb59…</td><td class="auth">false</td></tr></tbody></table>
+<ul class="act"><li><b>WRITE_CANDIDATE</b> · alice · 21b0781f…</li>
+<li><b>WRITE_CANDIDATE</b> · bob · fdcec8bd…</li>
+<li><b>WRITE_CANDIDATE</b> · carol · 2477f974…</li>
+<li><b>VERIFY</b> · bob · 21b0781f…</li>
+<li><b>QUARANTINE</b> · operator · fdcec8bd…</li>
+<li><b>VERIFY</b> · alice · 2477f974…</li>
+<li><b>REVOKE</b> · operator · 2477f974…</li>
+<li><b>CONTRADICTION</b> · operator · 21b0781f…</li>
+<li><b>READ_ALL</b> · carol · …</li></ul></section>
+
+<section class="card"><h2>customer-b</h2><p class="sub">Agents: dave · erin · frank</p>
+<div class="big">1 records · 3 actions · its own one memory</div>
+<table><thead><tr><th>ID</th><th>Status</th><th>Writer</th><th>Content</th><th>Authority</th></tr></thead><tbody><tr><td class="id">9fc26f58…</td><td><span class="st verified">VERIFIED</span></td><td>dave</td><td class="content">B-only pipeline note</td><td class="auth">false</td></tr></tbody></table>
+<ul class="act"><li><b>WRITE_CANDIDATE</b> · dave · 9fc26f58…</li>
+<li><b>VERIFY</b> · erin · 9fc26f58…</li>
+<li><b>READ_ALL</b> · frank · …</li></ul></section>
+
+<section class="card"><h2>operator view</h2><p class="sub">Every customer's metadata · content redacted · not a customer agent</p>
+<div class="big">4 records across 2 customers · 12 actions</div>
+<table><thead><tr><th>Customer</th><th>ID</th><th>Status</th><th>Content</th><th>Authority</th></tr></thead><tbody><tr><td>customer-a</td><td class="id">21b0781f…</td><td><span class="st verified">VERIFIED</span></td><td class="content">redacted</td><td class="auth">false</td></tr>
+<tr><td>customer-a</td><td class="id">fdcec8bd…</td><td><span class="st quarantined">QUARANTINED</span></td><td class="content">redacted</td><td class="auth">false</td></tr>
+<tr><td>customer-a</td><td class="id">2477f974…</td><td><span class="st revoked">REVOKED</span></td><td class="content">redacted</td><td class="auth">false</td></tr>
+<tr><td>customer-b</td><td class="id">9fc26f58…</td><td><span class="st verified">VERIFIED</span></td><td class="content">redacted</td><td class="auth">false</td></tr></tbody></table></section>
+
+<section class="card"><h2>isolation &amp; ledger</h2>
+<p class="sub">The boundary and the proof</p>
+<p class="kv">Alice (customer-a) reading customer-b: <b>REFUSED</b><br>
+Ledger chain: <b>VALID</b> · 12 events<br>
+Records that grant authority: <b>0</b><br>
+Total visible records: <b>4</b></p>
+<p class="sub" style="margin-top:12px">Memory is evidence, not permission. Every record carries <code>grants_authority:false</code>.</p></section>
+</div>
+<p class="foot"><a href="/">home</a> · <a href="/wins.html">all sealed wins</a> · <a href="/memory-authority-demo.json">raw demo JSON</a> · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.</p>
+</main></body></html>

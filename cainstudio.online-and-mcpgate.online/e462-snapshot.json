@@ -1,0 +1,94 @@
+{
+ "schema": "cain42.abp.snapshot.v1",
+ "evolution": "E462-A / ABP",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T14:55:41Z",
+ "verdict": "GOVERNED_ALPHA_LEDGER_SUPPORTED",
+ "headline": {
+  "ungoverned_false": [
+   0.45666666666666667,
+   0.42333333333333334
+  ],
+  "fixed_false": [
+   0.018333333333333333,
+   0.018333333333333333
+  ],
+  "seq_false": [
+   0.03,
+   0.025
+  ],
+  "seq_power": [
+   0.645,
+   0.6383333333333333
+  ],
+  "fixed_power": [
+   0.15333333333333332,
+   0.15166666666666667
+  ],
+  "peek_false": [
+   0.10833333333333334,
+   0.1
+  ],
+  "refresh_false": [
+   0.09,
+   0.08
+  ],
+  "ledger_false": [
+   0.018333333333333333,
+   0.008333333333333333
+  ],
+  "ledger_power": [
+   0.6633333333333333,
+   0.6533333333333333
+  ],
+  "local_best_any_false": [
+   1.0,
+   1.0
+  ],
+  "heldout_governed": [
+   0.06721884645061728,
+   0.06748832050879397
+  ],
+  "heldout_ungoverned": [
+   0.03801432291666667,
+   0.04010416666666667
+  ],
+  "oracle": [
+   1.0,
+   1.0
+  ],
+  "boundary_alpha": {
+   "fixed4": 0.0010860582367236663,
+   "adaptive16": 0.0012484562646452775,
+   "gen12": 0.0012013330251080053
+  },
+  "campaigns": 600,
+  "candidates": 40,
+  "entries": [
+   71,
+   89
+  ],
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_ungoverned_promotes_noise": "SUPPORTED",
+  "H2_fixed_boundary_controls_error": "SUPPORTED",
+  "H3_adaptive_allocation_wins": "SUPPORTED",
+  "H4_optional_stopping_inflates": "SUPPORTED",
+  "H5_ledger_beats_refresh": "SUPPORTED",
+  "H6_heldout_effect": "SUPPORTED",
+  "H7_governance": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000781",
+ "seal_number": 781,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/",
+ "limits": [
+  "Constructed 40-candidate world with exactly one genuine improvement; deterministic draws from the committed salt.",
+  "The colony is simulated; it is not an LLM or a live MCPGate deployment.",
+  "The boundary is Bonferroni over 40 candidates, so it is conservative; a step-down or e-value procedure would be sharper.",
+  "Held-out effects use 1,024 fresh trials per promoted candidate; they measure the promoted rule, not a business outcome.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

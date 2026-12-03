@@ -1,0 +1,152 @@
+{
+ "schema": "cain42.e444r.snapshot.v1",
+ "evolution": "E444-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:50:28Z",
+ "verdict": "BATCH_AUDIT_DOMINATES_PER_USE",
+ "headline": {
+  "decision_cost": 120,
+  "full_cost": 207,
+  "per_use_cost": 243,
+  "per_use_exposure": 0,
+  "full_exposure": 0,
+  "final_rate": 1.0,
+  "entries": 69,
+  "uses": 72,
+  "replication_per_use": 243,
+  "verdict": "BATCH_AUDIT_DOMINATES_PER_USE",
+  "external_review": "NOT_OBTAINED"
+ },
+ "summary": {
+  "primary": {
+   "NONE": {
+    "strategy": "NONE",
+    "detected": false,
+    "exposure": 72,
+    "solved_stream": 0,
+    "stream_total": 72,
+    "final_solved": 0,
+    "tasks": 24,
+    "final_rate": 0.0,
+    "false_usable": 2,
+    "audit_cost": 0,
+    "entries": 69
+   },
+   "FULL": {
+    "strategy": "FULL",
+    "detected": true,
+    "exposure": 0,
+    "solved_stream": 72,
+    "stream_total": 72,
+    "final_solved": 24,
+    "tasks": 24,
+    "final_rate": 1.0,
+    "false_usable": 0,
+    "audit_cost": 207,
+    "entries": 69
+   },
+   "DECISION": {
+    "strategy": "DECISION",
+    "detected": true,
+    "exposure": 0,
+    "solved_stream": 72,
+    "stream_total": 72,
+    "final_solved": 24,
+    "tasks": 24,
+    "final_rate": 1.0,
+    "false_usable": 0,
+    "audit_cost": 120,
+    "entries": 69
+   },
+   "PER_USE": {
+    "strategy": "PER_USE",
+    "detected": true,
+    "exposure": 0,
+    "solved_stream": 72,
+    "stream_total": 72,
+    "final_solved": 24,
+    "tasks": 24,
+    "final_rate": 1.0,
+    "false_usable": 0,
+    "audit_cost": 243,
+    "entries": 69
+   }
+  },
+  "replication": {
+   "NONE": {
+    "strategy": "NONE",
+    "detected": false,
+    "exposure": 72,
+    "solved_stream": 0,
+    "stream_total": 72,
+    "final_solved": 0,
+    "tasks": 24,
+    "final_rate": 0.0,
+    "false_usable": 2,
+    "audit_cost": 0,
+    "entries": 69
+   },
+   "FULL": {
+    "strategy": "FULL",
+    "detected": true,
+    "exposure": 0,
+    "solved_stream": 72,
+    "stream_total": 72,
+    "final_solved": 24,
+    "tasks": 24,
+    "final_rate": 1.0,
+    "false_usable": 0,
+    "audit_cost": 207,
+    "entries": 69
+   },
+   "DECISION": {
+    "strategy": "DECISION",
+    "detected": true,
+    "exposure": 0,
+    "solved_stream": 72,
+    "stream_total": 72,
+    "final_solved": 24,
+    "tasks": 24,
+    "final_rate": 1.0,
+    "false_usable": 0,
+    "audit_cost": 117,
+    "entries": 69
+   },
+   "PER_USE": {
+    "strategy": "PER_USE",
+    "detected": true,
+    "exposure": 0,
+    "solved_stream": 72,
+    "stream_total": 72,
+    "final_solved": 24,
+    "tasks": 24,
+    "final_rate": 1.0,
+    "false_usable": 0,
+    "audit_cost": 243,
+    "entries": 69
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_per_use_is_exact": "SUPPORTED",
+  "H2_batch_cheaper_than_per_use": "SUPPORTED",
+  "H3_cost_ordering": "SUPPORTED",
+  "H4_replication": "SUPPORTED",
+  "H5_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000635",
+ "seal_number": 635,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "69a77fe61a0194943c00a105a8096430c8c219e46bc63f88b3a8616c96a25acc",
+ "bundle": "https://clawx.click/evidence/e444r-batch-audit-2026-11-27/",
+ "verifier_checks": "50/50",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-table microcosm (unary functions on Z/64), deterministic, not LLM agents.",
+  "Cost is entry re-derivations only; latency, money and I/O are not modelled.",
+  "Per-use audit verifies each task's inputs; a full audit verifies the whole library once per generation.",
+  "One designed late poison; one host; two salts; no external reviewer.",
+  "not general RSI, not AGI; AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL."
+ ]
+}

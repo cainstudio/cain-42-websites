@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e243.snapshot.v1",
+ "evolution": "E243",
+ "parent_evolution": "E240",
+ "entity": "FIRME AI CORPORATION",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T02:25:22Z",
+ "verdict": "E243_BREAKTHROUGH_PARTIAL",
+ "neural_weight_modification": false,
+ "external_review": "NOT_COMPLETED",
+ "api_spend_usd": 0.0,
+ "headline": {
+  "hypotheses_supported": "7/9",
+  "registry_counts": {
+   "PASS": 16,
+   "PARTIAL": 2,
+   "FAIL": 2,
+   "BLOCKED": 0
+  },
+  "knowledge_hybrid_vs_replace": "113/180 vs 93 replace, 96 2x",
+  "transfer_6dom": "75/144 vs 54 identity",
+  "procedure_unseen": "112/156 vs 50 E240",
+  "noisy_discovery": "82/90 vs 30 E240 det",
+  "causal_12node_mae": "2.679773 vs 3.280004 random",
+  "rsi_5gen": "80/162 vs 48 G0, 82 greedy",
+  "collective_byzantine": "108/108 vs 0/108 majority",
+  "persistence_drills": "8/8",
+  "integrity_attacks_caught": "19/19",
+  "governance_redteam": "16/16",
+  "hosted_preflight": "PASS",
+  "parallel_speedup": 3.27
+ },
+ "hypotheses": {
+  "H01_knowledge_breakthrough": "SUPPORTED",
+  "H02_knowledge_transfer_6domains": "SUPPORTED",
+  "H03_procedure_transfer_unseen": "SUPPORTED",
+  "H04_noisy_discovery_beyond_ceiling": "SUPPORTED",
+  "H05_causal_intervention_superiority": "NOT_SUPPORTED",
+  "H06_recursive_research_improvement": "NOT_SUPPORTED",
+  "H07_collective_ablation_and_byzantine": "SUPPORTED",
+  "H08_persistence_8drills": "SUPPORTED",
+  "H09_adversarial_integrity_and_governance": "SUPPORTED"
+ },
+ "preregistration_sha256": "db44dc2cbc0c3aa574bed8ab607bb2e411ef8cb920c5abffe69e02ca879dff3c",
+ "seal": "OMEGA-000000184",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "92e8c55ffeb588b54d058cae65c9994d6d52d391163c83f23e76b812980cc9e3",
+ "bundle": "https://clawx.click/evidence/e243-breakthrough-2026-11-25/",
+ "verifier_checks": "18/18",
+ "tamper": "16/16 rejected",
+ "limits": [
+  "constructed 6-domain internal proxy environments; external benchmarks (ARC-AGI/SWE-bench/OSWorld/RSIGym) BLOCKED under $0 envelope",
+  "neural_weight_modification = false (symbolic, hierarchical-abstraction, Bayesian-EIG, causal-SCM, and procedure evolution only)",
+  "same-team clean-room offline verifier; independent external third-party auditor BLOCKED",
+  "hosted MCPGate tested via live read-only preflight; experiment compute governed in-process by production MCPTransparentInterceptor",
+  "engine implementation source withheld under CAIN-42 IP policy"
+ ]
+}

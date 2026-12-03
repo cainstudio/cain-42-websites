@@ -1,0 +1,118 @@
+{
+ "schema": "cain.investor.agi_dossier.v1",
+ "generated_at": "2026-11-26T20:00:11.932837+00:00",
+ "statement": "CAIN-42 is an AGI\u2013RSI superorganism and an AGI research lab. It is not yet AGI; its intelligence results are early and bounded.",
+ "infrastructure": [
+  {
+   "control": "Agent identity and scoped authority",
+   "status": "IMPLEMENTED",
+   "evidence": "Ed25519 grants, capability attenuation, revocation; E96 governance suite 11/11.",
+   "link": "https://cainstudio.online/proof/bundle/e100-integrated-organism-2026-11-19/"
+  },
+  {
+   "control": "Default-deny enforcement",
+   "status": "IMPLEMENTED",
+   "evidence": "In-process CAIN/MCPGate bridge; every real E98/E99/E100 action authorized; 0 unauthorized effects.",
+   "link": "https://clawx.click/evidence/e100-integrated-organism-2026-11-19/"
+  },
+  {
+   "control": "Byzantine quorum",
+   "status": "IMPLEMENTED",
+   "evidence": "N=4, f=1, Q=3; 3-of-4 BFT receipt on every governed action.",
+   "link": "https://clawx.click/evidence/e100-integrated-organism-2026-11-19/"
+  },
+  {
+   "control": "Kill switch",
+   "status": "TESTED",
+   "evidence": "Monotonic fence; 0 effects after the fence; post-fence attempt recorded.",
+   "link": "https://clawx.click/evidence/e100-integrated-organism-2026-11-19/"
+  },
+  {
+   "control": "Persistent mission and resume",
+   "status": "TESTED",
+   "evidence": "E100 3/3 organism missions; resume 2/2; hash-chained memory.",
+   "link": "https://clawx.click/evidence/e100-integrated-organism-2026-11-19/"
+  },
+  {
+   "control": "Real OS workers",
+   "status": "TESTED",
+   "evidence": "10 processes; 0 duplicate seeds; 28/40 success.",
+   "link": "https://clawx.click/evidence/e100-integrated-organism-2026-11-19/"
+  },
+  {
+   "control": "48h multi-region soak",
+   "status": "RUNNING \u2014 NOT PASSED",
+   "evidence": "22.9/48h at last heartbeat; 0 divergences, 0 anomalies; not complete.",
+   "link": "https://clawx.click/evidence/soak-multiregion-48h-2026-11-18/"
+  }
+ ],
+ "research": [
+  {
+   "run": "E95 \u2014 recursive harness improvement",
+   "result": "0/90 \u2192 79/90 held-out composition",
+   "status": "TEST",
+   "verifier": "56/56",
+   "limit": "Constructed numeric substrate; no external reviewer.",
+   "link": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/"
+  },
+  {
+   "run": "E98 \u2014 learned-control pulse",
+   "result": "35/50 model-based vs 4/50 random",
+   "status": "TEST",
+   "verifier": "38/38",
+   "limit": "3 gain families; skill weak; failure F1 0.",
+   "link": "https://clawx.click/evidence/e98-intelligence-2026-11-18/"
+  },
+  {
+   "run": "E99 \u2014 latent recurrent generalist",
+   "result": "93/84/88 vs MLP 68/63/70 vs random 20/24/23",
+   "status": "TEST",
+   "verifier": "40/40",
+   "limit": "6 constructed families; no external reviewer.",
+   "link": "https://clawx.click/evidence/e99-latent-generalist-2026-11-19/"
+  },
+  {
+   "run": "E100 \u2014 integrated cognitive organism",
+   "result": "delayed 52/60 vs MLP 43/60; hysteresis 58/60 vs 56/60",
+   "status": "TEST",
+   "verifier": "32/32",
+   "limit": "zero-shot 53/60; few-shot 19/60 rejected; skill 45/50; failure F1 0.6667.",
+   "link": "https://clawx.click/evidence/e100-integrated-organism-2026-11-19/"
+  },
+  {
+   "run": "VAGI Behavior Suite v1",
+   "result": "library 500/500 in-distribution; shift 5/100",
+   "status": "TEST",
+   "verifier": "49/49 + 12/12",
+   "limit": "Hand-written procedure library; constructed tasks; shift gap is the finding.",
+   "link": "https://clawx.click/evidence/vagi-suite-2026-11-18/"
+  },
+  {
+   "run": "Paid model baselines",
+   "result": "Haiku 481/500 in-distribution; shift Haiku 74/100, Sonnet 81/100",
+   "status": "TEST",
+   "verifier": "49/49 + 87/87",
+   "limit": "Constructed suite; policy card supplied; no external reviewer.",
+   "link": "https://clawx.click/evidence/vagi-model-arm-2026-11-18/"
+  }
+ ],
+ "not_proven": [
+  "AGI achieved or AGI capability.",
+  "Broad professional-domain competence.",
+  "Verified cross-domain transfer.",
+  "Positive few-shot adaptation at E100/E101.",
+  "Natural-failure F1 \u22650.80 on a broad benchmark.",
+  "Six-hour endurance.",
+  "Independent external verification or AGI certification."
+ ],
+ "verifiers": [
+  "python3 -I verify_offline.py .  (VAGI suite 49/49)",
+  "python3 -I verify_shift.py .  (VAGI shift 12/12)",
+  "python3 -I verify_offline.py .  (VAGI model arm 49/49)",
+  "python3 -I verify_offline.py .  (VAGI shift model 87/87)",
+  "python3 -I verify_e95_offline.py .  (56/56)",
+  "python3 -I verify_e98_offline.py .  (38/38)",
+  "python3 -I verify_e99_offline.py .  (40/40)",
+  "python3 -I verify_e100_offline.py .  (32/32)"
+ ]
+}

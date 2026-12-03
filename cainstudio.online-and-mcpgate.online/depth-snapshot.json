@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.depth.snapshot.v1",
+ "study": "DEPTH-1",
+ "title": "Marginal value of an extra level in a nested evaluation hierarchy",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "DEPTH_CURVE_PARTIAL",
+ "sealed": true,
+ "seal": "OMEGA-000001351",
+ "seal_number": 1351,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2caa820ea2c3792adc93fe169daf47ab413a28629daf6e49316bf6e9ec76d3ac",
+ "bundle": "https://clawx.click/evidence/depth-evaluation-hierarchy-2026-11-30/",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:40:45Z",
+ "hypotheses": {
+  "H1_a_deeper_level_helps": false,
+  "H2_interior_optimum": true,
+  "H3_next_level_lower": true,
+  "H4_depth_transfers": false,
+  "H5_budget_respected": true,
+  "H6_collapse_at_depth": false
+ },
+ "supported": 3,
+ "total": 6,
+ "curve": {
+  "primary": {
+   "1": 0.990112,
+   "2": 0.99115,
+   "3": 0.993042,
+   "4": 0.995728,
+   "5": 0.996643,
+   "6": 0.996704,
+   "8": 0.994263,
+   "10": 0.993408,
+   "12": 0.992676,
+   "16": 0.990784,
+   "20": 0.991943,
+   "24": 0.991089,
+   "32": 0.990784
+  },
+  "replication": {
+   "1": 0.990356,
+   "2": 0.990417,
+   "3": 0.992981,
+   "4": 0.996887,
+   "5": 0.997314,
+   "6": 0.996704,
+   "8": 0.995605,
+   "10": 0.993225,
+   "12": 0.99231,
+   "16": 0.991882,
+   "20": 0.991028,
+   "24": 0.98999,
+   "32": 0.991089
+  }
+ },
+ "best_depth": {
+  "primary": 6,
+  "replication": 5
+ },
+ "paired": {
+  "primary": {
+   "best_depth": 6,
+   "mean_gain": 0.006592,
+   "sd": 0.007229,
+   "mde80": 0.002532,
+   "ci95": [
+    0.004821,
+    0.008363
+   ],
+   "outcome": "CONFIRMED"
+  },
+  "replication": {
+   "best_depth": 5,
+   "mean_gain": 0.006958,
+   "sd": 0.008481,
+   "mde80": 0.00297,
+   "ci95": [
+    0.00488,
+    0.009036
+   ],
+   "outcome": "CONFIRMED"
+  }
+ },
+ "limits": [
+  "one constructed selection task (40 near-miss 3-literal DNF rules, one truth); depth is a screening-stage count",
+  "the ladder is a nested evaluation hierarchy, not a stack of self-modifying improvers: a stage decides which candidates the next stage may score, and no stage rewrites another's code",
+  "the budget split is uniform across stages (T/d); other schedules are not tested",
+  "64 worlds per salt; two salts on one host; deterministic rows per (salt, world, depth)",
+  "no external reviewer; 0 model calls"
+ ],
+ "finding": "Depth curve under a fixed 4000-row budget: depth 1 0.9901/0.9904, peak at depth 6/5 0.9967/0.9973 (+0.0066/+0.0070, CONFIRMED, MDE 0.0025), depth 32 back to 0.9908/0.9911. The gain is real but below the 0.02 SESOI; depth stops paying around 5-6."
+}

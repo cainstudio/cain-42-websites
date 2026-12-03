@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.ksr13.snapshot.v1",
+ "study": "KSR-13",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "sealed": false,
+ "class": "UNSEALED_EVIDENCE",
+ "verdict": "NOT_SUPPORTED",
+ "powered": true,
+ "generated_at": "2026-12-02T00:06:43Z",
+ "transfer": {
+  "BASE_mean": 0.37625,
+  "TRANSFER_SHAPE_mean": 0.54125,
+  "BOOL_MINED_mean": 0.52375,
+  "RANDOM_DEEP_mean": 0.48875,
+  "RANDOM_SHALLOW_mean": 0.585
+ },
+ "transfer_contrasts": {
+  "TRANSFER_vs_BOOL_MINED": 0.0175,
+  "TRANSFER_vs_RANDOM_DEEP": 0.0525,
+  "TRANSFER_vs_RANDOM_SHALLOW": -0.04375,
+  "TRANSFER_vs_BASE": 0.165,
+  "RANDOM_DEEP_vs_SHALLOW": -0.09625
+ },
+ "recursion": {
+  "INT": {
+   "G1_vs_BASE": 0.1475,
+   "G2_vs_BASE": 0.0225,
+   "G2_vs_G1": -0.125
+  },
+  "BOOL": {
+   "G1_vs_BASE": 0.2,
+   "G2_vs_BASE": 0.1175,
+   "G2_vs_G1": -0.0825
+  }
+ },
+ "mde": {
+  "INT": 0.044586,
+  "BOOL": 0.046353
+ },
+ "headline": "KSR-13 (unsealed, powered): INT-mined structural shapes transfer to BOOL without BOOL mining (0.541 vs 0.524 mined, +0.165 vs base) and beat random-deep (+0.0525) \u2014 but a shallow-random operator library reaches 0.585 and beats every mined arm. Second-generation mining hurts: -0.125 INT / -0.0825 BOOL. Depth, not content, explained the earlier BOOL random control (deep - shallow = -0.096).",
+ "external_reproduction": 0,
+ "limits": [
+  "constructed DSL",
+  "INT shapes instantiated on BOOL via a fixed mapping",
+  "4 salts",
+  "no external reviewer"
+ ]
+}

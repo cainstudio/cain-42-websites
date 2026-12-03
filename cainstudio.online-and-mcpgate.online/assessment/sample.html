@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample MCP security assessment — CAIN-42</title>
+<meta name="description" content="A real, reproducibly generated sample of the $500 MCP security assessment. Synthetic input, signed evidence bundle, offline verifier.">
+<link rel="stylesheet" href="assets/site.css">
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="index.html"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></a>
+ <nav class="top"><a href="index.html#offers">Offers</a><a href="trust.html">Verify</a><a href="intake.html">Start</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<section style="padding-top:48px">
+ <p class="eyebrow">Sample · synthetic input · not a customer</p>
+ <h1 style="max-width:26ch">See the artifact before you buy it.</h1>
+ <p class="lede">This is the exact output of the $500 assessment on a deliberately insecure, invented MCP tool surface. You can reproduce it with one command and verify the bundle yourself.</p>
+ <div class="callout warn" style="margin-top:18px">
+  <p class="small" style="margin:0"><strong>No customer is represented here.</strong> The client field says "SYNTHETIC DEMO — NOT A CUSTOMER"; every tool is invented. Findings are real engine output on that synthetic input.</p>
+ </div>
+</section>
+
+<section>
+ <h2>What the sample found</h2>
+ <div class="grid g3">
+  <div class="card"><h3>8 tools reviewed</h3><p>Read file, run shell, raw SQL, delete database, fetch URL, send email, search docs, weather.</p></div>
+  <div class="card"><h3>8 findings</h3><p>3 high, 5 medium, 0 low. Highest risk: prompt injection in a tool description, a destructive action with no confirmation, and an SSRF surface.</p></div>
+  <div class="card"><h3>2 clean tools</h3><p>The scanner does not flag everything: the weather and documentation tools produced no findings.</p></div>
+ </div>
+ <p class="small" style="margin-top:14px">Severity is per finding and per tool. A clean tool is not proof of safety; the report says so.</p>
+</section>
+
+<section>
+ <h2>The files</h2>
+ <table>
+  <tr><th>File</th><th>What it is</th></tr>
+  <tr><td><a href="sample/assessment-v46/report.md">report.md</a></td><td>Executive summary, scope, method, findings with reproduction and remediation, limitations, retest statement, default-deny policy, evidence instructions.</td></tr>
+  <tr><td><a href="sample/assessment-v46/findings.json">findings.json</a></td><td>Machine-readable results with stable locations and severity.</td></tr>
+  <tr><td><a href="sample/assessment-v46/policy.json">policy.json</a></td><td>A default-deny MCPGate policy generated from the findings (a recommendation, not a certification).</td></tr>
+  <tr><td><a href="sample/assessment-v46/evidence.zip">evidence.zip</a></td><td>Signed record, report, findings, policy, public key, standalone verifier, SHA-256 manifest.</td></tr>
+  <tr><td><a href="sample/synthetic-mcp-tools.json">synthetic-mcp-tools.json</a></td><td>The invented input, so you can reproduce every byte.</td></tr>
+ </table>
+</section>
+
+<section>
+ <h2>Verify it in one command</h2>
+ <pre>unzip sample/assessment-v46/evidence.zip -d /tmp/sample
+cd /tmp/sample
+python3 verify_keystone.py --pinned-pub b6hfA2rpAdV29FOdhNXGkk4t91mCV0AnfFYwq0HO0R8=</pre>
+ <p class="small" style="margin-top:10px">Pinned fingerprint: <code>SHA256:2232b4add9b35d4016e5be270df4ed56e0dc9b39a0530ac69891073253aae90d</code></p>
+ <p class="small">Exit 0 = INTACT. Then edit one byte of <code>report.md</code> and run it again: it must fail. A verifier that accepts a tampered report is not a verifier.</p>
+</section>
+
+<section>
+ <h2>What a real engagement adds</h2>
+ <ul class="clean">
+  <li>Your actual tool definitions, not a synthetic set.</li>
+  <li>A conversation about which tools are reachable by which agent, and what credentials they hold.</li>
+  <li>A default-deny policy you can load, and a prioritized remediation plan.</li>
+  <li>A 30-minute walkthrough and one revision.</li>
+ </ul>
+ <p class="small">The sample is generated by the same command; the difference is the input and the human review.</p>
+</section>
+
+<section style="border-bottom:0">
+ <h2>Buy the real one</h2>
+ <div class="cta-row">
+  <a class="btn primary" href="https://buy.stripe.com/28E4gAcfBcWTbwYe0p9AB0d" rel="noopener">Pay $500 securely</a>
+  <a class="btn ghost" href="intake.html?offer=agent-mcp-security-assessment">Send intake first</a>
+  <a class="btn ghost" href="offers/agent-mcp-security-assessment.html">Read the scope</a>
+ </div>
+</section>
+
+</div></main>
+<footer class="site"><div class="wrap"><p>FIRME AI CORPORATION · <a href="index.html">CAIN-42</a> · <a href="trust.html">Verification &amp; limitations</a></p></div></footer>
+</body>
+</html>

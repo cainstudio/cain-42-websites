@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e422m.snapshot.v1",
+ "evolution": "E422-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T15:23:09Z",
+ "verdict": "GOVERNED_MEMORY_EXPERIMENT_COORDINATION_SUPPORTED",
+ "headline": {
+  "shared_correct": [
+   8,
+   8
+  ],
+  "isolated_correct": [
+   4,
+   5
+  ],
+  "shared_sealed": [
+   0.9111,
+   0.9185
+  ],
+  "isolated_sealed": [
+   0.7392,
+   0.7986
+  ],
+  "isolated_coverage": [
+   202.0,
+   201.62
+  ],
+  "single_correct": 8,
+  "single_sealed": 0.9111,
+  "memory_entries": 393,
+  "probes": "7/7",
+  "poison_rejected": true,
+  "poison_mean": 0.380859375,
+  "model_calls": 0,
+  "oracle": 0.9111328125
+ },
+ "hypotheses": {
+  "H1_coverage": "SUPPORTED",
+  "H2_needle_primary": "SUPPORTED",
+  "H3_quality_primary": "SUPPORTED",
+  "H4_replication": "SUPPORTED",
+  "H5_coordination_equivalence": "SUPPORTED",
+  "H6_poison": "SUPPORTED",
+  "H7_governance": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000583",
+ "seal_number": 583,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "688a63910b203efeba82da142130e35e446eb4434ecbbeadf647a9dee4f626b2",
+ "bundle": "https://clawx.click/evidence/e422m-experiment-coordination-2026-11-27/",
+ "verifier_checks": "18134/18134",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 240-candidate microcosm with exactly one correct procedure; the needle is designed, not discovered in the world.",
+  "Deterministic in-process agents, not LLM agents; 0 model calls.",
+  "One host; SQLite WAL; tenant isolation is a query boundary, not a separate deployment.",
+  "The shared advantage measured here is coordination (no duplicated trials) at equal budget, not intelligence.",
+  "Study keys are derived from a public seed and establish authorship, not identity.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

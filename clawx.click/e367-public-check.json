@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.e367.public_check.v1",
+ "evolution": "E367",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "checked_at": "2026-11-26T14:30:53Z",
+ "seal": "OMEGA-000000392",
+ "verdict": "FALLIBLE_ANCHOR_QUORUM_SUPPORTED",
+ "surfaces": {
+  "cainstudio": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "FALLIBLE ANCHOR QUORUM": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "\"a31_p3m2\": 23": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "mcpgate": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "FALLIBLE ANCHOR QUORUM": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "\"a31_p3m2\": 23": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "clawx": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "FALLIBLE ANCHOR QUORUM": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "\"a31_p3m2\": 23": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "huggingface": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "FALLIBLE ANCHOR QUORUM": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FALLIBLE_ANCHOR_QUORUM_SUPPORTED": true,
+     "OMEGA-000000392": true,
+     "\"a31_p3m2\": 23": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  }
+ },
+ "all_pass": true
+}

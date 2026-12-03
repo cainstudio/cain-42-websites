@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.e321.snapshot.v1",
+ "evolution": "E321",
+ "parent_evolution": "E320",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:43:40Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "selected": "D08",
+  "selected_primary": 26,
+  "pool05_primary": 24,
+  "selected_replication": 30,
+  "pool05_replication": 31,
+  "always_replication": 32,
+  "budget_false": 0,
+  "anchor_rate": {
+   "ALWAYS": 0.0638,
+   "POOL05": 0.0465,
+   "D04": 0.0328,
+   "D08": 0.0391,
+   "D16": 0.0418,
+   "D32": 0.0432,
+   "NONE": 0.0
+  },
+  "claims": 896,
+  "decisions": 896,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_selection_gain_primary": "SUPPORTED",
+  "H2_selection_confirms_replication": "NOT_SUPPORTED",
+  "H3_selected_near_full": "SUPPORTED",
+  "H4_no_false": "SUPPORTED",
+  "H5_anchor_cost": "SUPPORTED",
+  "H6_none_safe_not_live": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000282",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6017c35941c4de1a5904a7d6e44ac44559ec2c96d7e247d92745035cb956a861",
+ "bundle": "https://clawx.click/evidence/e321-threshold-selection-2026-11-25/",
+ "verifier_checks": "160/160",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; one decoy mutation per world",
+  "the decoy-preserving liar is a designed adversary, not an optimal one",
+  "the anchor is truthful by construction; its cost is modelled as a query rate, not money",
+  "the warm start is a bounded minimal-cover heuristic (cap 800), not a proof",
+  "8 worlds per grammar per panel per salt; 128 world-panel units; 896 claims",
+  "a skipped tie is never a guessed label; cap or budget stops fail closed",
+  "truth is used only for scoring and the reported truth-in-surviving-set check",
+  "external reviewer NOT OBTAINED; same team wrote worlds, adversary, learner and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

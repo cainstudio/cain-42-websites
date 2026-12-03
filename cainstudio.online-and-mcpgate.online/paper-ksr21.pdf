@@ -1,0 +1,366 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] /Count 6 >>
+endobj
+5 0 obj
+<< /Length 5013 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-21 Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.05 g BT /F2 16.0 Tf 1 0 0 1 54.0 730.0 Tm (CAIN-42 KSR-21: A CAUSAL, BUDGET-MATCHED META-IMPROVER) Tj ET
+0.30 G 1.0 w 54 713.0 m 558 713.0 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 692.0 Tm (Improving the improvement procedure under protected, equal-budget) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 676.0 Tm (controls) Tj ET
+0.80 G 0.5 w 54 663.0 m 558 663.0 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 644.0 Tm (FIRME AI CORPORATION  |  Technical Paper  |  2026-12-02  |  OMEGA-000001639 ALLOWED) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 625.2 Tm (> AGI: NOT ESTABLISHED  |  RSI: EXPERIMENTAL  |  LEVEL E: NOT ESTABLISHED) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 612.4 Tm (>) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 599.6 Tm (> External reproductions: 0. No third-party audit. The team is Vincent Noriega \(founder\)) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 586.8 Tm (and his two co-founders.) Tj ET
+0.70 G 0.7 w 54 571.0 m 558 571.0 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 544.0 Tm (Abstract) Tj ET
+0.80 G 0.5 w 54 531.0 m 558 531.0 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 512.0 Tm (KSR-21 asks whether CAIN-42 can improve the procedure that produces its improvements,) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 499.2 Tm (rather than its score on a benchmark. We replace the KSR-20 genome selector with a) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 486.4 Tm (causal meta-improver that \(i\) diagnoses why the current library fails by exact closure) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 473.6 Tm (analysis, \(ii\) invents depth-2 composite mechanisms from a cross-generation failure) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 460.8 Tm (bank, \(iii\) carries support memory, and \(iv\) selects an operator family with a charged,) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 448.0 Tm (held-out probe. Every arm starts from the same frozen library and receives the same 180) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 435.2 Tm (candidate evaluations per generation for three generations. Two confirmatory salts were) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 422.4 Tm (committed by SHA-256 before the run and revealed after it; 48 paired worlds were) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 409.6 Tm (evaluated on sealed tasks disjoint from every development batch.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 390.8 Tm (The full system reaches 0.6393 / 0.3880 \(train / transfer\) against 0.5360 / 0.3333 for) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 378.0 Tm (the frozen improver, a confirmed +0.1033 \(Holm p < 10-?\), and beats the KSR-20 meta-step) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 365.2 Tm (by +0.1471 and a random operator by +0.1172. The gain is carried by mechanism: removing) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 352.4 Tm (memory or invention costs 0.0512 each and removing causal diagnosis costs 0.0408. The) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 339.6 Tm (charged selector is harmful \(-0.0113\) and is rejected.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 320.8 Tm (The result is deliberately narrower than "recursive self-improvement". The system does) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 308.0 Tm (not certify a 5-point gain over the strongest hand-designed operator \(+0.0417, below the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 295.2 Tm (0.05 SESOI\) or over a 2x-compute control \(+0.0326\), the held-out-family transfer) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 282.4 Tm (contrast is underpowered \(CI includes 0\), and only within-run compounding is measured.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 269.6 Tm (9/16 preregistered hypotheses are supported, 6 strictly; 7 negative or underpowered) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 256.8 Tm (results are preserved. AGI and Level E are not established.) Tj ET
+0.70 G 0.7 w 54 241.0 m 558 241.0 l S 0 G
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 214.0 Tm (1. CAIN-42 architecture) Tj ET
+0.80 G 0.5 w 54 201.0 m 558 201.0 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 182.0 Tm (CAIN-42 is a governed execution and evidence fabric. Its canonical loop is:) Tj ET
+0.15 g BT /F3 8.2 Tf 1 0 0 1 64.0 159.2 Tm (AGENT PROPOSES -> CAIN DECIDES -> MCPGATE ENFORCES -> SYSTEM EXECUTES) Tj ET
+0.15 g BT /F3 8.2 Tf 1 0 0 1 64.0 148.7 Tm (-> INDEPENDENT AGENT VERIFIES -> CLAWX PRESERVES) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 128.2 Tm (The seven canonical moats -- trust state, security-context continuity, trust graph,) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 115.4 Tm (execution provenance, predictive trust, adversarial trust, and the autonomous trust) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 102.6 Tm (control loop -- are the substrate. This paper studies the research programme that runs on) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 89.8 Tm (that substrate. It is not a new moat and it does not add an authority path. No) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 1 of 6) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4766 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-21 Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 734.0 Tm (authorization is granted by any result in this paper.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 707.2 Tm (2. Prior KSR findings and the forensic baseline) Tj ET
+0.80 G 0.5 w 54 694.2 m 558 694.2 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 675.2 Tm (KSR-20 is sealed \(96 worlds, 0 confirmatory model calls, $0, verdict) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 662.4 Tm (DIAGNOSIS_IMPROVER_SUPPORTED_META_SELECTION_NOT\). Its sealed contrasts are the starting) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 649.6 Tm (point:) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 630.8 Tm (KSR-20 contrast | Delta capability) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 620.8 Tm (diagnosis improver ? froze | +0.1992) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 610.8 Tm (diagnosis improver ? froze | +0.1181) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 600.8 Tm (diagnosis improver ? compu | +0.1165) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 590.8 Tm (diagnosis improver ? 2x co | +0.0191) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 580.8 Tm (genome meta-step ? diagnos | -0.0870) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 570.8 Tm (recursive \(every generatio | -0.0076) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 560.8 Tm (causal ? shuffled memory | +0.0002) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 544.8 Tm (KSR-20 therefore establishes a bounded diagnosis-improver gain and a negative meta-) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 532.0 Tm (selection result; it does not establish recursive improvement. KSR-21 inherits the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 519.2 Tm (negative and changes the improvement procedure itself. KSR-18 \(OMEGA-000001628\) remains) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 506.4 Tm (the external-task-bank anchor, and KSR-19 narrows its mechanism claim without rewriting) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 493.6 Tm (its sealed record.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 466.8 Tm (3. The KSR-21 research question) Tj ET
+0.80 G 0.5 w 54 453.8 m 558 453.8 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 434.8 Tm (Can the improvement procedure itself be improved -- by causal diagnosis, mechanism) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 422.0 Tm (invention, failure-conditioned memory and charged research selection -- and does that) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 409.2 Tm (beat strong equal-budget non-recursive controls on fresh protected tasks?) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 382.4 Tm (4. Bottlenecks investigated) Tj ET
+0.80 G 0.5 w 54 369.4 m 558 369.4 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 350.4 Tm (Three bottlenecks were selected from measured evidence, not from a wish list.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 331.6 Tm (B1 -- selection-signal validity. KSR-20's meta-step loses -0.0870 to the diagnosis) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 318.8 Tm (improver. In KSR-21, the charged selector loses -0.0113. The evidence used to choose) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 306.0 Tm (among operators is too noisy at this budget, and its cost is real.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 287.2 Tm (B2 -- mechanism supply, not compute. In KSR-21, removing memory costs 0.0512 and removing) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 274.4 Tm (invention costs 0.0512, while doubling the frozen improver's compute buys only +0.0707.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 261.6 Tm (The binding constraint is the mechanism, not the budget.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 242.8 Tm (B3 -- transfer evidence. The held-out-family contrast is +0.0295 with a 95% CI that) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 230.0 Tm (includes zero. The programme cannot yet claim transfer, only a positive direction on two) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 217.2 Tm (salts.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 198.4 Tm (Each bottleneck has an operational definition, a measured effect, a causal account, and) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 185.6 Tm (a falsifier; see KSR21_NEXT_BOTTLENECK.md.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 158.8 Tm (5. The KSR-21 meta-improver) Tj ET
+0.80 G 0.5 w 54 145.8 m 558 145.8 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 126.8 Tm (Causal diagnosis. For every unsolved development target we compute the residual c such) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 114.0 Tm (that c o x = t \(and the symmetric form\) over all library items. A target whose best) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 101.2 Tm (residual is shared by >=2 distinct unsolved targets is classed shared; otherwise) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 2 of 6) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5250 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-21 Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 734.0 Tm (singleton. We also compute two intervention estimates: the best residual mined from the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 721.2 Tm (failure bank \(bank_gain\) and the best depth-2 composite of a bank residual and an item) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 708.4 Tm (\(compose_gain\). These are exact closure computations, not stories.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 689.6 Tm (Mechanism invention. The failure bank accumulates unsolved targets across generations) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 676.8 Tm (\(capped at 40\). The bank operator mines residuals of the union; the compose operator) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 664.0 Tm (forms depth-2 composites of the top bank residuals with library items. Both are) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 651.2 Tm (executable and have a predicted effect: unlock targets that the current library cannot) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 638.4 Tm (reach at depth 2.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 619.6 Tm (Research selection. The selector ranks operator families by their top-8 structural) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 606.8 Tm (support, probes the top two on a held-out half with 12 evaluations each, and charges) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 594.0 Tm (every probe to the arm. This is the mechanism the study rejects.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 575.2 Tm (Failure-conditioned memory. Admitted mechanisms update a support map; the failure bank) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 562.4 Tm (persists unsolved targets; the raw residuals are never stored as answers. Memory is) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 549.6 Tm (tested on generations 2-3, which the generator draws after generation 1.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 530.8 Tm (Multi-lineage. Two lineages see disjoint families \(0,1\) and \(2,3\), each with half the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 518.0 Tm (budget; the collaborative arm re-verifies a sender's mechanism on the receiver's) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 505.2 Tm (development split before admitting it.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 478.4 Tm (6. Experimental design) Tj ET
+0.80 G 0.5 w 54 465.4 m 558 465.4 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 446.4 Tm (* Object level: the KSR-20 substrate -- 8 primitive permutations of Z/64, 14 motifs, 6) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 433.9 Tm (  families, depth-2 closure, library cap 24.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 421.4 Tm (* Starting library: one warm-up generation of \(pair,4,1\), identical for every arm and) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 408.9 Tm (  world.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 396.4 Tm (* 3 generations, 180 candidate evaluations per generation, selection cost charged.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 383.9 Tm (* 2 confirmatory salts x 24 worlds = 48 paired worlds.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 371.4 Tm (* Sealed tasks are disjoint from every development batch; the salts were committed by) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 358.9 Tm (  SHA-256 before the run.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 346.4 Tm (* Arms: frozen, strongest fixed operator, random operator, 2x compute, KSR-20 meta-) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 333.9 Tm (  step, KSR-21 full, four ablations, isolated and collaborative lineages.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 307.4 Tm (7. Protected baselines) Tj ET
+0.80 G 0.5 w 54 294.4 m 558 294.4 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 275.4 Tm (Every arm shares the same starting library, the same development schedule, and the same) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 262.6 Tm (evaluator. The evaluator is a separate process that recomputes every capability from the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 249.8 Tm (exported library tables. It found 480 arm-world recomputations, 0 mismatches, 0) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 237.0 Tm (sealed/dev overlaps, 0 duplicate libraries, and a label-shuffle null of 0.0.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 210.2 Tm (8. Recursive versus non-recursive comparisons) Tj ET
+0.80 G 0.5 w 54 197.2 m 558 197.2 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 178.2 Tm (Table 1 reports the 48-world means. Table 2 reports the paired contrasts with Holm) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 165.4 Tm (correction.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 146.6 Tm (Table 1 -- arms \(48 paired worlds\).) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 127.8 Tm (arm | train | transfer | evals | admitted | useful rate) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 117.8 Tm (A_frozen | 0.5360 | 0.3333 | 540 | 10.4 | 0.732) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 107.8 Tm (B_ksr20_meta | 0.4922 | 0.2752 | 540 | 6.9 | 0.830) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 97.8 Tm (C_random | 0.5221 | 0.2856 | 538 | 8.6 | 0.737) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 87.8 Tm (D_double_compute | 0.6068 | 0.3524 | 1080 | 9.9 | 0.831) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 3 of 6) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 5848 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-21 Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 734.0 Tm (F_strong | 0.5977 | 0.3585 | 537 | 8.7 | 0.844) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 724.0 Tm (G_full | 0.6393 | 0.3880 | 567 | 17.4 | 0.617) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 714.0 Tm (G_no_diagnosis | 0.5985 | 0.3481 | 493 | 15.6 | 0.595) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 704.0 Tm (G_no_invention | 0.5881 | 0.3663 | 626 | 19.8 | 0.471) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 694.0 Tm (G_no_memory | 0.5881 | 0.3663 | 626 | 19.8 | 0.471) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 684.0 Tm (G_no_selection | 0.6506 | 0.4019 | 575 | 17.6 | 0.617) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 668.0 Tm (Table 2 -- preregistered hypotheses.) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 649.2 Tm (ID | hypothesis | mean Delta | 95% CI | one-sided p | Holm | class | supported) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 639.2 Tm (H01 | full > frozen \(train\) | +0.1033 | [+0.0699, +0.1367] | 6.36e-08 | 7.63e-07 | CONFIRMED |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 629.2 Tm (yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 619.2 Tm (H02 | full > strongest fixed ope | +0.0417 | [+0.0172, +0.0661] | 0.000637 | 0.00382 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 609.2 Tm (SIGNIFICANT_BELOW_SESOI | no) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 599.2 Tm (H03 | full > 2x-compute control  | +0.0326 | [+0.0017, +0.0634] | 0.0196 | 0.098 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 589.2 Tm (SIGNIFICANT_BELOW_SESOI | no) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 579.2 Tm (H04 | full > KSR-20 meta at equa | +0.1471 | [+0.1175, +0.1767] | 1.59e-13 | 2.07e-12 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 569.2 Tm (CONFIRMED | yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 559.2 Tm (H05 | full > random operator \(tr | +0.1172 | [+0.0760, +0.1584] | 3.55e-07 | 3.91e-06 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 549.2 Tm (CONFIRMED | yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 539.2 Tm (H06 | full > strongest fixed ope | +0.0295 | [-0.0065, +0.0655] | 0.0528 | 0.211 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 529.2 Tm (UNDERPOWERED | no) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 519.2 Tm (H07 | full > 2x-compute control  | +0.0356 | [-0.0120, +0.0831] | 0.0694 | 0.211 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 509.2 Tm (UNDERPOWERED | no) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 499.2 Tm (H08 | memory contributes \(train\) | +0.0512 | [+0.0233, +0.0792] | 0.000295 | 0.00236 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 489.2 Tm (CONFIRMED | yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 479.2 Tm (H09 | invention contributes \(tra | +0.0512 | [+0.0233, +0.0792] | 0.000295 | 0.00236 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 469.2 Tm (CONFIRMED | yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 459.2 Tm (H10 | charged selection contribu | -0.0113 | [-0.0216, -0.0010] | 0.984 | 1 | NEGATIVE | no) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 449.2 Tm (H11 | causal diagnosis contribut | +0.0408 | [+0.0214, +0.0602] | 5.24e-05 | 0.000524 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 439.2 Tm (CONFIRMED | yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 429.2 Tm (H12 | within-run compounding \(ge | +0.4171 | [+0.3852, +0.4490] | 0 | 0 | CONFIRMED | yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 419.2 Tm (H13 | collaboration > isolated \( | +0.0200 | [+0.0096, +0.0303] | 0.000164 | 0.00148 |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 409.2 Tm (SIGNIFICANT_BELOW_SESOI | no) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 399.2 Tm (H14 | collaboration non-inferior | +0.0017 | [-0.0047, +0.0082] | 0.296 | n/a | NONINFERIOR |) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 389.2 Tm (yes) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 379.2 Tm (H15 | full's mechanisms more use | -0.2276 | [-0.2693, -0.1859] | 1 | 1 | NEGATIVE | no) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 369.2 Tm (H16 | no regression on developme | +0.1033 | [+0.0699, +0.1367] | 6.36e-08 | n/a | NONINFERIOR) Tj ET
+0.12 g BT /F3 7.6 Tf 1 0 0 1 56.0 359.2 Tm (| yes) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 335.2 Tm (9. Compounding) Tj ET
+0.80 G 0.5 w 54 322.2 m 558 322.2 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 303.2 Tm (Within the run, generation 3 beats generation 1 by 0.4171 \(confirmed\). That is) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 290.4 Tm (compounding of the *library*, not of the *improver*. No meta-generation loop was run,) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 277.6 Tm (and no cross-run compounding is claimed. The KSR-20 sealed record already showed that) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 264.8 Tm (applying its meta-step every generation is not better than applying it once \(-0.0076\);) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 252.0 Tm (KSR-21 does not overturn that.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 225.2 Tm (10. Cross-domain transfer) Tj ET
+0.80 G 0.5 w 54 212.2 m 558 212.2 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 193.2 Tm (The transfer endpoint is the two held-out families \(sealed[48:]\), never used by any) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 180.4 Tm (development batch. KSR-21 reaches 0.3880 against 0.3585 for the strongest fixed operator) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 167.6 Tm (\(+0.0295\) and 0.3524 for the 2x control \(+0.0356\). Both CIs include zero. This is) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 154.8 Tm (within-substrate transfer, not cross-domain transfer, and it is not established.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 128.0 Tm (11. Statistical methodology) Tj ET
+0.80 G 0.5 w 54 115.0 m 558 115.0 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 96.0 Tm (Paired per-world differences; one-sided paired t; exact sign test as a secondary check;) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 4 of 6) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4761 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-21 Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 734.0 Tm (Holm correction across the confirmatory family; 95% CIs; MDE at 80% power; SESOI 0.05) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 721.2 Tm (\(0.03 for ablations, 0.02 for non-inferiority\). A contrast is UNDERPOWERED when its CI) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 708.4 Tm (includes the SESOI. No contrast is relabelled after the run.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 681.6 Tm (12. Failed hypotheses and negative results) Tj ET
+0.80 G 0.5 w 54 668.6 m 558 668.6 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 649.6 Tm (7 results did not clear their gates:) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 630.8 Tm (* H10 -- charged selection is harmful \(-0.0113, Holm 1.0\). The best arm is KSR-21) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 618.3 Tm (  without selection \(0.6506\). The selector is rejected, not excused.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 605.8 Tm (* H02/H03 -- below the SESOI. KSR-21 beats the strongest fixed operator by +0.0417 and) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 593.3 Tm (  the 2x control by +0.0326. Both are significant and both are smaller than the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 580.8 Tm (  5-point practical margin.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 568.3 Tm (* H06/H07 -- transfer underpowered.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 555.8 Tm (* H15 -- mechanisms less individually useful \(-0.2276\). The system admits about twice) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 543.3 Tm (  as many mechanisms and a smaller fraction of them participates in a sealed solution.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 530.8 Tm (* H13 -- collaboration below its gate \(+0.0200; union non-inferior, H14\).) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 504.3 Tm (13. Resource consumption) Tj ET
+0.80 G 0.5 w 54 491.3 m 558 491.3 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 472.3 Tm (0 model calls, $0.00 API spend, 0 weights trained, 293,826 candidate evaluations over 48) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 459.5 Tm (paired worlds. No provider balance was checked because no provider was contacted. Hard) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 446.7 Tm (ceiling: $0.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 419.9 Tm (14. Governance and security) Tj ET
+0.80 G 0.5 w 54 406.9 m 558 406.9 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 387.9 Tm (The study uses no authority path. It adds no permission and no grant surface. The) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 375.1 Tm (adversarial gate blocked 8/9 attacks: budget overrun, salt substitution, sealed/dev) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 362.3 Tm (overlap, label-shuffle, evaluator recomputation, duplicate library entries, forged arm) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 349.5 Tm (rows, an authority claim, and a provider import. The signed bundle rejected 10/10 raw) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 336.7 Tm (and re-signed semantic tampering mutations. An OMEGA seal certifies integrity and the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 323.9 Tm (checks it actually performs; it is not scientific validity and not a third-party) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 311.1 Tm (attestation.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 284.3 Tm (15. Limitations) Tj ET
+0.80 G 0.5 w 54 271.3 m 558 271.3 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 252.3 Tm (1. The substrate is a constructed permutation algebra, not field data and not a customer) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 239.5 Tm (workload.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 226.7 Tm (2. The meta-improver operates over a declared operator grammar; it does not invent) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 213.9 Tm (arbitrary code.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 201.1 Tm (3. Two salts on one host; no external reviewer; external reproductions 0.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 188.3 Tm (4. Transfer is within-substrate and underpowered.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 175.5 Tm (5. The evaluator is independent as a process but written by the same team.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 162.7 Tm (6. The per-mechanism usefulness rate is lower than the strongest baseline.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 149.9 Tm (7. Only three generations and one within-run compounding measurement.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 123.1 Tm (16. Reproduction) Tj ET
+0.80 G 0.5 w 54 110.1 m 558 110.1 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 91.1 Tm (papers/CAIN42_KSR21_REPRODUCTION_GUIDE.md. The bundle ships the rows, the evaluator) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 5 of 6) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 4038 >>
+stream
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 762 Tm (CAIN-42 KSR-21 Technical Paper  |  FIRME AI CORPORATION) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 734.0 Tm (outputs, the preregistration, the freeze, the revealed salts and a standalone verifier) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 721.2 Tm (that imports no CAIN code. A clean-copy rerun by the same team is not an independent) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 708.4 Tm (reproduction.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 681.6 Tm (17. Independent validation requirements) Tj ET
+0.80 G 0.5 w 54 668.6 m 558 668.6 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 649.6 Tm (An outside reviewer must \(a\) verify the signed bundle, \(b\) re-run the two salts from the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 636.8 Tm (revealed salts, \(c\) recompute the 16 contrasts, and \(d\) sign an attestation. Until then) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 624.0 Tm (the external counter is 0.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 597.2 Tm (18. What the evidence establishes) Tj ET
+0.80 G 0.5 w 54 584.2 m 558 584.2 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 565.2 Tm (* The improvement procedure can be improved over a frozen predecessor: +0.1033,) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 552.7 Tm (  confirmed, replicated on both salts.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 540.2 Tm (* The gain is carried by memory, invention and causal diagnosis, each confirmed, not) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 527.7 Tm (  by a selector.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 515.2 Tm (* It beats the KSR-20 meta-step \(+0.1471\) and a random operator \(+0.1172\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 502.7 Tm (* Within-run compounding is real \(+0.4171\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 490.2 Tm (* No regression on the development families \(H16 non-inferior; actually positive\).) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 463.7 Tm (19. What the evidence does not establish) Tj ET
+0.80 G 0.5 w 54 450.7 m 558 450.7 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 431.7 Tm (* A 5-point advantage over the strongest equal-budget human-designed operator.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 419.2 Tm (* A 5-point advantage over a 2x-compute control.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 406.7 Tm (* Transfer to held-out families \(underpowered\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 394.2 Tm (* A benefit from adaptive research selection \(it is harmful\).) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 62.0 381.7 Tm (* Recursive compounding across runs, Level E, AGI, or independent reproduction.) Tj ET
+0.06 g BT /F2 12.5 Tf 1 0 0 1 54.0 355.2 Tm (20. Conclusion) Tj ET
+0.80 G 0.5 w 54 342.2 m 558 342.2 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 323.2 Tm (KSR-21 produces the strongest *reproducible* improvement in this line that is also) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 310.4 Tm (narrow enough to be true: a confirmed ten-point gain over the frozen improver, carried) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 297.6 Tm (by mechanism, with the selector rejected and transfer honestly underpowered. It does not) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 284.8 Tm (manufacture an intelligence explosion. The next bottleneck is the validity of the) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 272.0 Tm (selection signal, and the next experiment must be powered for transfer before any) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 259.2 Tm (selector is rebuilt.) Tj ET
+0.70 G 0.7 w 54 243.4 m 558 243.4 l S 0 G
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 224.4 Tm (Evidence bundle: ksr21-supreme-meta-improver-2026-12-02  |  OMEGA-000001639 ALLOWED  | ) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 211.6 Tm (Merkle root in MERKLE_ROOT.txt.) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 192.8 Tm (Status: AGI: NOT ESTABLISHED  |  RSI: EXPERIMENTAL  |  LEVEL E: NOT ESTABLISHED  |  External) Tj ET
+0.10 g BT /F1 9.5 Tf 1 0 0 1 54.0 180.0 Tm (reproductions: 0.) Tj ET
+0.45 g BT /F1 7.5 Tf 1 0 0 1 54 28 Tm (AGI: NOT ESTABLISHED | RSI: EXPERIMENTAL | LEVEL E: NOT ESTABLISHED   --   Page 6 of 6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000228 00000 n 
+0000000319 00000 n 
+0000005383 00000 n 
+0000005529 00000 n 
+0000010346 00000 n 
+0000010492 00000 n 
+0000015793 00000 n 
+0000015940 00000 n 
+0000021840 00000 n 
+0000021988 00000 n 
+0000026801 00000 n 
+0000026949 00000 n 
+0000031039 00000 n 
+0000031187 00000 n 
+trailer
+<< /Size 18 /Root 17 0 R >>
+startxref
+31237
+%%EOF

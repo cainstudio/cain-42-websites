@@ -1,0 +1,115 @@
+{
+ "schema": "cain42.rsi.audit_snapshot.v1",
+ "study": "RSI-AUDIT-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "AUDIT_COMPLETE",
+ "seal": "OMEGA-000001495",
+ "seal_number": 1495,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e51f9784332f60860ef77f4523fae8c6cda76d337c12562a3b45f2d5ea41b35d",
+ "bundle": "https://clawx.click/evidence/rsi-evidence-audit-2026-12-01/",
+ "counts": {
+  "bundles_found_in_seal_index": 101,
+  "bundles_missing_from_seal_index": 0,
+  "distinct_evidence_urls": 102,
+  "distinct_experiments": 73,
+  "distinct_families": 11,
+  "distinct_square_bundles": 14,
+  "negative_or_partial": 15,
+  "records": 102,
+  "records_with_seal_field": 6,
+  "replications": 24,
+  "sealed_records": 6,
+  "shared_evidence_urls": 0,
+  "square_root_mismatch": 0,
+  "square_root_not_recorded": 3,
+  "squares": 15,
+  "squares_reconciled": 14,
+  "supported_or_confirmed": 43,
+  "unsealed_records": 96,
+  "verdict_unstated": 2,
+  "verification_records": 5
+ },
+ "reconciliation": {
+  "record_surfaces_identical": true,
+  "served_squares_identical": true,
+  "squares_reconciled": 14,
+  "unreconciled": [
+   "SQ08"
+  ],
+  "record_summary_consistent": true
+ },
+ "negatives": [
+  {
+   "id": "E145",
+   "verdict": "NEGATIVE"
+  },
+  {
+   "id": "E146",
+   "verdict": "INCONCLUSIVE"
+  },
+  {
+   "id": "E147",
+   "verdict": "INCONCLUSIVE"
+  },
+  {
+   "id": "E148",
+   "verdict": "INCONCLUSIVE"
+  },
+  {
+   "id": "SIA-11R",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "SIA-9C",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "PPS-1",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "CSP-3",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "XLT-1",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "E203",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "E205",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "B1-R",
+   "verdict": "INFORMATIVE_NULL"
+  },
+  {
+   "id": "B1-R2",
+   "verdict": "INFORMATIVE_NULL"
+  },
+  {
+   "id": "LEVEL-E3",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "LEV-3",
+   "verdict": "NOT_SUPPORTED"
+  }
+ ],
+ "limitations": [
+  "classification is derived from each record's own label and verdict; it does not re-execute any study",
+  "family edges are naming-based; they show ordering, not proof of dependence",
+  "the three served surfaces are compared by file hash at this moment; a concurrent publisher can diverge them afterwards",
+  "no external reproduction is claimed: 0 external attestations",
+  "AGI is not established; the record is bounded and experimental"
+ ],
+ "generated_at": "2026-12-01T02:21:56Z",
+ "verifier": "https://clawx.click/evidence/rsi-evidence-audit-2026-12-01/verify_rsi_audit.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0
+}

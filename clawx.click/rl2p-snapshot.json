@@ -1,0 +1,153 @@
+{
+ "schema": "cain42.rl2p.snapshot.v1",
+ "study": "RL2D-P",
+ "title": "RL-2D powered replication: the joint primitive-scoring advantage is now decision-grade",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "seal": "OMEGA-000001377",
+ "seal_number": 1377,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "01a6025f4c4bc6db83ba97d499f3088132816b54fea11653f51543eb29340be4",
+ "bundle": "rl2d-powered-replication-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/rl2d-powered-replication-2026-12-01/",
+ "verifier": "verify_rl2p_offline.py",
+ "verifier_checks": "10/10",
+ "salts": [
+  "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+  "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+ ],
+ "families": [
+  "F1",
+  "F2",
+  "F3"
+ ],
+ "n": 192,
+ "sesoi": 0.15,
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_original_confirmed": {
+   "supported": true,
+   "claim": "F1 joint-vs-none is CONFIRMED at n>=174 on fresh salts",
+   "value": {
+    "mde": 0.036553,
+    "mean": 0.732639,
+    "n": 1152
+   }
+  },
+  "H2_joint_beats_score_one": {
+   "supported": true,
+   "claim": "joint scoring solves more than the score-one baseline",
+   "value": 0.40191
+  },
+  "H3_joint_matches_oracle": {
+   "supported": false,
+   "claim": "joint matches the oracle within 0.05 on F1",
+   "value": {
+    "joint": 0.809896,
+    "none": 0.0,
+    "old": 0.106771
+   }
+  },
+  "H4_held_out_families": {
+   "supported": true,
+   "claim": "the joint advantage holds on held-out F2 and F3",
+   "value": {
+    "F2": {
+     "mde": 0.012606,
+     "mean": 0.992188,
+     "n": 384,
+     "required_n": 3
+    },
+    "F3": {
+     "mde": 0.070017,
+     "mean": 0.395833,
+     "n": 384,
+     "required_n": 84
+    }
+   }
+  },
+  "H5_power": {
+   "supported": true,
+   "claim": "every family is decision-grade at n=192 (MDE < SESOI)",
+   "value": {
+    "F1": 0.05618,
+    "F2": 0.012606,
+    "F3": 0.070017
+   }
+  },
+  "H6_matched_budget": {
+   "supported": true,
+   "claim": "all arms use the same 32 sampled rows; joint prunes candidates, adds no samples",
+   "value": {
+    "arms_share_rows": true,
+    "sample_rows": 32
+   }
+  }
+ },
+ "overall": {
+  "mde": 0.036553,
+  "mean_joint_minus_none": 0.732639,
+  "mean_joint_minus_old": 0.40191,
+  "n": 1152,
+  "required_n": 69,
+  "solved": {
+   "joint": 844,
+   "none": 0,
+   "old": 381,
+   "oracle": 1152
+  }
+ },
+ "family_solved": {
+  "F1": {
+   "joint": 0.809896,
+   "none": 0.0,
+   "old": 0.106771
+  },
+  "F2": {
+   "joint": 0.992188,
+   "none": 0.0,
+   "old": 0.809896
+  },
+  "F3": {
+   "joint": 0.395833,
+   "none": 0.0,
+   "old": 0.075521
+  }
+ },
+ "family_power": {
+  "F1": {
+   "mde": 0.05618,
+   "mean": 0.809896,
+   "n": 384,
+   "required_n": 54
+  },
+  "F2": {
+   "mde": 0.012606,
+   "mean": 0.992188,
+   "n": 384,
+   "required_n": 3
+  },
+  "F3": {
+   "mde": 0.070017,
+   "mean": 0.395833,
+   "n": 384,
+   "required_n": 84
+  }
+ },
+ "decisions": {
+  "F1": "CONFIRMED",
+  "F2": "CONFIRMED",
+  "F3": "CONFIRMED"
+ },
+ "finding": "At n=192 per family per salt on fresh committed salts the joint primitive-scoring advantage is decision-grade: F1 joint\u2212none +0.8099 (MDE 0.0562), F2 +0.9922, F3 +0.3958, all CONFIRMED. The original pilot was UNDERPOWERED at n=96 (MDE 0.2019 > SESOI 0.15). It does not match the oracle on F1 (0.810 vs 1.000), so it is a real improvement over score-one, not a complete primitive-identification method (H3 NOT SUPPORTED).",
+ "limits": [
+  "Constructed boolean microcosm (8 bits, 32 sampled rows).",
+  "F2/F3 are held out from tuning but are the same generator class (near transfer).",
+  "The joint scoring picks one XOR atom; the extra literals are supplied, not searched.",
+  "It does not match the oracle on F1 (H3 published NOT SUPPORTED).",
+  "0 model calls; no external reviewer; no third-party audit."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T01:49:49Z"
+}

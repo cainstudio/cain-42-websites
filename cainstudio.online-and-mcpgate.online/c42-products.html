@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN-42 is an AGI–RSI superorganism · Advanced Product Comparison</title>
+<style>
+:root {
+ --bg: #0b0d12;
+ --panel: #111520;
+ --panel-2: #151a27;
+ --line: #232a3a;
+ --text: #e6e9ef;
+ --muted: #98a2b3;
+ --red: #ff4757;
+ --green: #2ecc71;
+ --amber: #f1c40f;
+ --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+ font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+.top { border-bottom: 1px solid var(--line); background: linear-gradient(180deg,#0d1017,#0b0d12); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 20px; }
+.brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.mark { font-size: 22px; font-weight: 800; letter-spacing: .5px; }
+.sub { font: 11px/1 var(--mono); letter-spacing: .18em; color: var(--red); }
+.meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.muted { color: var(--muted); font: 12px/1 var(--mono); }
+.pill { font: 11px/1 var(--mono); padding: 6px 9px; border-radius: 999px; border: 1px solid var(--line); }
+.pill-ok { color: var(--green); border-color: rgba(46,204,113,.4); background: rgba(46,204,113,.08); }
+.pill-bad { color: var(--red); border-color: rgba(255,71,87,.4); background: rgba(255,71,87,.08); }
+.pill-wait { color: var(--amber); border-color: rgba(241,196,15,.35); background: rgba(241,196,15,.07); }
+.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+ padding: 7px 11px; font: 12px var(--mono); cursor: pointer; }
+.ghost:hover { border-color: var(--red); color: #fff; }
+
+.controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 18px 20px; }
+.controls input[type=search], .controls select {
+ background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px;
+ padding: 9px 11px; font: 13px var(--mono); min-width: 0; }
+.controls input[type=search] { flex: 1 1 280px; }
+.controls input[type=search]:focus, .controls select:focus { outline: none; border-color: var(--red); }
+.check { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); font: 12px var(--mono);
+ border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; background: var(--panel); cursor: pointer; }
+.check input { accent-color: var(--red); }
+
+.legend { display: flex; gap: 18px; flex-wrap: wrap; color: var(--muted); font: 12px var(--mono);
+ padding: 6px 0 14px; border-bottom: 1px solid var(--line); }
+.legend b { color: var(--text); }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+thead th { position: sticky; top: 0; z-index: 2; background: var(--bg); text-align: left;
+ font: 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted);
+ padding: 12px 10px; border-bottom: 1px solid var(--line); cursor: pointer; user-select: none; white-space: nowrap; }
+thead th:hover { color: var(--text); }
+thead th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+th.exp, td.exp { width: 28px; }
+tbody tr.main:hover { background: var(--panel); }
+tbody td { padding: 13px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.pname { font-weight: 700; }
+.pid { color: var(--muted); font: 11px var(--mono); }
+.short { color: var(--muted); font-size: 12px; margin-top: 3px; max-width: 340px; }
+.price { font-weight: 700; }
+.tiers { color: var(--muted); font: 11px var(--mono); }
+.badge { display: inline-flex; align-items: center; gap: 6px; font: 11px var(--mono); padding: 5px 8px;
+ border-radius: 999px; border: 1px solid var(--line); white-space: nowrap; }
+.badge-ok { color: var(--green); border-color: rgba(46,204,113,.4); background: rgba(46,204,113,.07); }
+.badge-bad { color: var(--red); border-color: rgba(255,71,87,.4); background: rgba(255,71,87,.07); }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; display: inline-block; }
+.chev { background: none; border: 0; color: var(--muted); cursor: pointer; font-size: 13px; padding: 2px 4px; }
+.chev:hover { color: var(--text); }
+
+tr.detail > td { background: var(--panel-2); padding: 0; border-bottom: 1px solid var(--line); }
+.detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; padding: 18px; }
+.detail-grid h4 { margin: 0 0 8px; font: 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
+.detail-grid ul { margin: 0; padding-left: 18px; }
+.detail-grid li { margin: 4px 0; color: #cfd6e4; font-size: 12.5px; }
+.tag { display: inline-block; font: 11px var(--mono); color: #cfd6e4; background: #0e1220;
+ border: 1px solid var(--line); border-radius: 6px; padding: 3px 7px; margin: 0 5px 5px 0; }
+
+.rankings { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; padding: 22px 0; }
+.rank { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.rank h5 { margin: 0 0 8px; font: 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.rank ol { margin: 0; padding-left: 18px; }
+.rank li { font-size: 12.5px; margin: 3px 0; }
+.note { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); padding: 18px 0 40px; }
+.empty { padding: 40px; text-align: center; color: var(--muted); font: 13px var(--mono); }
+@media (max-width: 900px) {
+ table { display: block; overflow-x: auto; white-space: nowrap; }
+ .short { white-space: normal; }
+}
+
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN-42 is an AGI–RSI superorganism · Advanced Product Comparison">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN-42 is an AGI–RSI superorganism · Advanced Product Comparison">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<header class="top">
+ <div class="wrap">
+  <div class="brand">
+   <span class="mark"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></span>
+   <span class="sub">ADVANCED PRODUCT COMPARISON</span>
+  </div>
+  <div class="meta">
+   <span id="status" class="pill pill-wait">loading…</span>
+   <span id="updated" class="muted"></span>
+   <button id="export" class="ghost" type="button">Export CSV</button>
+  </div>
+ </div>
+</header>
+
+<section class="wrap controls" aria-label="Filters">
+ <input id="q" type="search" placeholder="Search product, buyer, trigger, engine…" autocomplete="off">
+ <select aria-label="Select an option" id="tat">
+  <option value="">Any turnaround</option>
+  <option value="48">48 h or faster</option>
+  <option value="72">72 h or faster</option>
+  <option value="120">5 days or faster</option>
+ </select>
+ <label class="check"><input id="verifiedOnly" type="checkbox"> Verified only</label>
+ <label class="check"><input id="recurringOnly" type="checkbox"> Recurring only</label>
+ <select aria-label="Select an option" id="sort">
+  <option value="name">Sort: name</option>
+  <option value="entry_price">Sort: entry price ↑</option>
+  <option value="entry_price-d">Sort: entry price ↓</option>
+  <option value="tat_hours">Sort: turnaround ↑</option>
+  <option value="verified">Sort: verified first</option>
+ </select>
+ <span id="count" class="muted"></span>
+</section>
+
+<main class="wrap">
+ <div class="legend">
+  <span><b>Comparison</b> — price, turnaround, cash at order, recurring.</span>
+  <span><b>Evidence</b> — each product's own verifier result for today's self-test.</span>
+  <span><b>Limits</b> — what the product must never claim.</span>
+ </div>
+
+ <table id="table">
+  <thead>
+   <tr>
+    <th class="exp"></th>
+    <th data-k="name">Product</th>
+    <th data-k="entry_price" class="num">Entry</th>
+    <th data-k="top_price" class="num">Top tier</th>
+    <th data-k="tat_hours" class="num">Turnaround</th>
+    <th data-k="cash_at_order" class="num">Cash at order</th>
+    <th data-k="recurring_monthly" class="num">Recurring</th>
+    <th data-k="verified">Evidence</th>
+   </tr>
+  </thead>
+  <tbody id="rows"></tbody>
+ </table>
+
+ <div class="rankings" id="rankings"></div>
+ <footer class="note">
+  Prices are proposals, not validated rates. “Verified” means the product’s own self-test
+  bundle verified on the date shown — it is not customer proof. Updated by two agents
+  (Scout + Verifier) once a day.
+ </footer>
+</main>
+
+<script>
+/* CAIN-42 advanced product comparison — reads data/comparison.json (rebuilt daily). */
+(() => {
+ const $ = (id) => document.getElementById(id);
+ let DATA = null;
+ let SORT = { key: "name", dir: 1 };
+ const EXPANDED = new Set();
+
+ const money = (n) => (n == null ? "—" : "$" + Number(n).toLocaleString("en-US"));
+ const tat = (h) => (h == null ? "—" : h >= 96 ? `${Math.round(h / 24)} days` : `${h} h`);
+ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+ function tierLabel(p) {
+  return Object.entries(p.prices)
+   .map(([k, v]) => `${k} ${money(v)}`)
+   .join(" · ");
+ }
+
+ function matches(p) {
+  const q = $("q").value.trim().toLowerCase();
+  if (q) {
+   const hay = [p.name, p.id, p.short, p.buyer, p.trigger, ...(p.engines || []), ...(p.deliverable || [])]
+    .join(" ").toLowerCase();
+   if (!hay.includes(q)) return false;
+  }
+  const maxTat = $("tat").value;
+  if (maxTat && (p.tat_hours == null || p.tat_hours > Number(maxTat))) return false;
+  if ($("verifiedOnly").checked && !p.verified) return false;
+  if ($("recurringOnly").checked && !p.recurring_monthly) return false;
+  return true;
+ }
+
+ function sorted(rows) {
+  const k = SORT.key, d = SORT.dir;
+  return rows.slice().sort((a, b) => {
+   let x = a[k], y = b[k];
+   if (k === "verified") { x = a.verified ? 1 : 0; y = b.verified ? 1 : 0; }
+   if (typeof x === "string" || typeof y === "string") return String(x ?? "").localeCompare(String(y ?? "")) * d;
+   return ((x ?? -1) - (y ?? -1)) * d;
+  });
+ }
+
+ function detail(p) {
+  const list = (items) => (items || []).map((x) => `<li>${esc(x)}</li>`).join("");
+  const tags = (items) => (items || []).map((x) => `<span class="tag">${esc(x)}</span>`).join("");
+  const inputs = Object.entries(p.inputs || {}).map(([k, v]) => `<li><b>${esc(k)}</b> — ${esc(v)}</li>`).join("");
+  return `<tr class="detail"><td colspan="8"><div class="detail-grid">
+   <div><h4>Deliverable</h4><ul>${list(p.deliverable)}</ul></div>
+   <div><h4>Input required</h4><ul>${inputs}</ul></div>
+   <div><h4>Engines</h4>${tags(p.engines)}</div>
+   <div><h4>Must never claim</h4><ul>${list(p.honesty)}</ul></div>
+   <div><h4>Buyer</h4><p class="short">${esc(p.buyer)}</p><h4>Trigger</h4><p class="short">${esc(p.trigger)}</p></div>
+   <div><h4>Playbook</h4><ul>${list(p.playbook)}</ul></div>
+  </div></td></tr>`;
+ }
+
+ function render() {
+  const rows = sorted((DATA.products || []).filter(matches));
+  $("count").textContent = `${rows.length} of ${DATA.products.length} products`;
+  $("rows").innerHTML = rows.length ? rows.map((p) => {
+   const open = EXPANDED.has(p.id);
+   return `<tr class="main" data-id="${esc(p.id)}">
+    <td class="exp"><button class="chev" data-toggle="${esc(p.id)}" aria-expanded="${open}"
+     aria-label="Toggle ${esc(p.name)}">${open ? "▾" : "▸"}</button></td>
+    <td><div class="pname">${esc(p.name)}</div><div class="pid">${esc(p.id)}</div>
+      <div class="short">${esc(p.short)}</div></td>
+    <td class="num"><span class="price">${money(p.entry_price)}</span></td>
+    <td class="num">${money(p.top_price)}</td>
+    <td class="num">${tat(p.tat_hours)}</td>
+    <td class="num">${money(p.cash_at_order)}</td>
+    <td class="num">${p.recurring_monthly ? money(p.recurring_monthly) + "/mo" : "—"}</td>
+    <td><span class="badge ${p.verified ? "badge-ok" : "badge-bad"}">
+      <span class="dot"></span>${p.verified ? "VERIFIED" : "FAILED"} · ${esc(p.verdict || "—")}</span></td>
+   </tr>${open ? detail(p) : ""}`;
+  }).join("") : `<tr><td colspan="8" class="empty">No products match these filters.</td></tr>`;
+ }
+
+ function renderRankings() {
+  const r = DATA.rankings || {};
+  const names = Object.fromEntries((DATA.products || []).map((p) => [p.id, p.name]));
+  const block = (title, ids) => {
+   if (!ids || !ids.length) return "";
+   return `<div class="rank"><h5>${esc(title)}</h5><ol>${ids.map((id) => `<li>${esc(names[id] || id)}</li>`).join("")}</ol></div>`;
+  };
+  $("rankings").innerHTML = [
+   block("Lowest entry price", r.cheapest_entry),
+   block("Fastest turnaround", r.fastest),
+   block("Lowest cash at order", r.lowest_cash_at_order),
+   block("Highest top tier", r.highest_top_price),
+   block("Recurring revenue", r.recurring),
+  ].join("");
+ }
+
+ function setStatus() {
+  const ok = DATA.status === "OK";
+  const el = $("status");
+  el.textContent = `${DATA.status} · ${DATA.summary.verified}/${DATA.summary.products} verified`;
+  el.className = "pill " + (ok ? "pill-ok" : "pill-bad");
+  $("updated").textContent = "updated " + (DATA.generated_at || "").replace("T", " ").replace("Z", " UTC");
+ }
+
+ function exportCsv() {
+  const cols = ["id", "name", "entry_price", "top_price", "tat_hours", "cash_at_order",
+   "recurring_monthly", "verified", "verdict"];
+  const rows = sorted((DATA.products || []).filter(matches));
+  const csv = [cols.join(",")].concat(rows.map((p) =>
+   cols.map((c) => `"${String(p[c] ?? "").replace(/"/g, '""')}"`).join(","))).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+  a.download = "cain42-product-comparison.csv";
+  a.click();
+  URL.revokeObjectURL(a.href);
+ }
+
+ function bind() {
+  $("q").addEventListener("input", render);
+  $("tat").addEventListener("change", render);
+  $("verifiedOnly").addEventListener("change", render);
+  $("recurringOnly").addEventListener("change", render);
+  $("sort").addEventListener("change", (e) => {
+   const [k, dir] = e.target.value.split("-");
+   SORT = { key: k, dir: dir ? -1 : 1 };
+   render();
+  });
+  document.querySelectorAll("thead th[data-k]").forEach((th) => {
+   th.addEventListener("click", () => {
+    const k = th.dataset.k;
+    SORT = { key: k, dir: SORT.key === k ? -SORT.dir : 1 };
+    render();
+   });
+  });
+  $("rows").addEventListener("click", (e) => {
+   const b = e.target.closest("[data-toggle]");
+   if (!b) return;
+   const id = b.dataset.toggle;
+   EXPANDED.has(id) ? EXPANDED.delete(id) : EXPANDED.add(id);
+   render();
+  });
+  $("export").addEventListener("click", exportCsv);
+ }
+
+ async function load() {
+  try {
+   const res = await fetch("/c42-products.json", { cache: "no-store" });
+   if (!res.ok) throw new Error("HTTP " + res.status);
+   DATA = await res.json();
+   setStatus();
+   render();
+   renderRankings();
+  } catch (e) {
+   $("status").textContent = "data unavailable";
+   $("status").className = "pill pill-bad";
+   $("rows").innerHTML = `<tr><td colspan="8" class="empty">Could not load data/comparison.json (${esc(e.message)}).<br>
+    Serve this folder over HTTP, or run: python3 agents/update_daily.py</td></tr>`;
+  }
+ }
+
+ bind();
+ load();
+})();
+
+</script>
+
+<script>
+(function(){
+ if (new URLSearchParams(location.search).get('embed') !== '1') return;
+ var top = document.querySelector('.top'); if (top) top.remove();
+ var body = document.querySelector('main'); if (body) body.style.paddingTop = '6px';
+ function send(){ parent.postMessage({type:'c42-products-height', height: document.documentElement.scrollHeight}, '*'); }
+ try { new ResizeObserver(send).observe(document.body); } catch(e) {}
+ setTimeout(send, 400); setTimeout(send, 1200);
+})();
+</script>
+</body>
+</html>

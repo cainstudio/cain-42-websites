@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.e378q.snapshot.v1",
+ "evolution": "E378-Q",
+ "parent_evolution": "E377-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T17:24:20Z",
+ "verdict": "QUORUM_DIGEST_INDEX_SUPPORTED",
+ "mode": "in-process quorum (four PBFT engines)",
+ "headline": {
+  "replay_sequences": [
+   1,
+   1
+  ],
+  "replay_marked": true,
+  "receipts_equal": true,
+  "distinct_sequence": 2,
+  "tenant_sequence": 3,
+  "control_sequences": [
+   4,
+   5
+  ],
+  "index": {
+   "entries": 3,
+   "hits": 1,
+   "db": "/tmp/e378q-idx-zcm53sdz/index.db"
+  }
+ },
+ "hypotheses": {
+  "H1_replay_same_sequence": "SUPPORTED",
+  "H2_replay_marked": "SUPPORTED",
+  "H3_tenant_scope": "SUPPORTED",
+  "H4_distinct_digest_new_sequence": "SUPPORTED",
+  "H5_control_without_index": "SUPPORTED",
+  "H6_receipts_verify_offline": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000424",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9efee9f949c1f91c6b6575785d995a1065e4628f0f603e533583545b7dc26e33",
+ "bundle": "https://clawx.click/evidence/e378q-digest-index-2026-11-26/",
+ "verifier_checks": "32/32",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "In-process quorum: four real PBFT engines over the in-process fabric, not the live WAN cluster.",
+  "The digest index stores the first receipt per (tenant, digest, configuration_hash); the returned receipt keeps the first request's request_id.",
+  "The index is a service-side cache: a lost index falls back to ordering (a new sequence), never to a wrong answer.",
+  "An index hit returns the stored receipt; the caller should still verify it offline against the pinned membership.",
+  "Tenant ids are pseudonymised in the receipt; the index is keyed by the internal tenant id and is never exposed.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.e442x.snapshot.v1",
+ "evolution": "E442-X",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:18:27Z",
+ "verdict": "DENIAL_PRICE_MAPPED",
+ "headline": {
+  "honest": [
+   16,
+   80
+  ],
+  "trust": [
+   0,
+   64
+  ],
+  "sample": [
+   4,
+   84
+  ],
+  "no_memory": [
+   9,
+   11
+  ],
+  "decision": [
+   16,
+   96
+  ],
+  "rerun_all": [
+   16,
+   160
+  ],
+  "decision_curve": [
+   80,
+   96,
+   112,
+   144,
+   208
+  ],
+  "model_calls": 0
+ },
+ "doctrine": "A skipped trial is an unfalsifiable loss, and re-verification has a price curve. Trusting the false done record is free and falsified; a 25% sample is cheap and wrong; re-running the single decision-critical record recovers the whole capability at one check per cell; re-running everything is exact but pays for four redundant checks. Verify the record that changes the decision.",
+ "hypotheses": {
+  "H1_trust": "SUPPORTED",
+  "H2_decision": "SUPPORTED",
+  "H3_rerun_all": "SUPPORTED",
+  "H4_sample": "SUPPORTED",
+  "H5_no_memory": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000628",
+ "seal_number": 628,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "739670630c69459dc15e0c039c523853f19d2c56ae5caf991cd6f9ff4ec6e5a1",
+ "bundle": "https://clawx.click/evidence/e442-x-2026-11-27/",
+ "verifier_checks": "41/41",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 16-cell microcosm; deterministic, not LLM agents; 0 model calls.",
+  "A false done record marks the oracle arm; the decision defence assumes that record alone justifies the skip.",
+  "Costs are trials, not wall-clock or money; the sample is 25% by construction.",
+  "One host; two salts; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

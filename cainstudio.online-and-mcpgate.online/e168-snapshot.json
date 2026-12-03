@@ -1,0 +1,165 @@
+{
+ "schema": "cain42.e168.snapshot.v1",
+ "generated_at": "2026-11-24T06:00:10Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E168 \u2014 The Generalization Firewall II: reader-mechanism RSI and blind wording families",
+ "answer": "The frozen governed reader generalizes to blind families G/H/I on two salts (+0.217 vs the 2x-budget control; 83.3% document accuracy), but the RSI over the reader did not establish an improvement: the best candidate (+0.046) was rejected by the per-domain firewall (p 0.086, n 18), and the second-order proposer Q1 improved development (+0.073 vs +0.046) but failed the REPAIR domain.",
+ "five_verdicts": {
+  "engineering": "COMPLETE",
+  "generalization_reader": "SUPPORTED",
+  "rsi_reader": "NOT_ESTABLISHED",
+  "capability_accumulation": "NOT_ESTABLISHED",
+  "independent_credibility": "PARTIAL"
+ },
+ "verdicts": {
+  "H1": "NOT_ESTABLISHED",
+  "H2": "SUPPORTED",
+  "H3": "NOT_ESTABLISHED",
+  "H4": "NOT_ESTABLISHED (all zero)",
+  "H5": "NOT_TESTABLE (Q1 failed the dev firewall)",
+  "H6": "INCONCLUSIVE",
+  "H7": "NOT_ESTABLISHED (same genome; no RSI difference)",
+  "H8": "SUPPORTED (non-inferior, no gain)",
+  "H9": "INCONCLUSIVE",
+  "H10": "reader effect positive on both salts",
+  "H11": "CONTRADICTED",
+  "H12": "SUPPORTED",
+  "H13": "SUPPORTED"
+ },
+ "reader": {
+  "R0_minus_P_search": 0.216652,
+  "ci95": [
+   0.140969,
+   0.292335
+  ],
+  "p": 5.199188056706864e-07,
+  "per_family": {
+   "G": 0.126845,
+   "H": 0.323893,
+   "I": 0.199219
+  },
+  "doc_correct": {
+   "R0": 0.8333,
+   "R_rsi": 0.8333,
+   "P2_lib": 0.0,
+   "P_search": 0.0,
+   "P0": 0.0
+  },
+  "salt0": 0.166377,
+  "salt1": 0.266927
+ },
+ "rsi": {
+  "H1": {
+   "n": 48,
+   "mean_treat": 0.752532,
+   "mean_ctrl": 0.752532,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 48,
+   "p_sign": 1.0,
+   "cohen_dz": null,
+   "claim": "the RSI reader (R_rsi) beats the frozen reader (R0) on blind families",
+   "verdict": "NOT_ESTABLISHED"
+  },
+  "H2": {
+   "n": 48,
+   "mean_treat": 0.752532,
+   "mean_ctrl": 0.53588,
+   "mean_diff": 0.216652,
+   "ci95": [
+    0.140969,
+    0.292335
+   ],
+   "p_one_sided": 5.199188056706864e-07,
+   "wins": 33,
+   "losses": 5,
+   "ties": 10,
+   "p_sign": 2.127981133526191e-06,
+   "cohen_dz": 0.8098,
+   "claim": "R_rsi beats the 2x-budget frozen researcher",
+   "verdict": "SUPPORTED",
+   "attribution": "R_rsi = R0 (no accepted candidate), so this is the reader architecture, not the RSI"
+  },
+  "H5": {
+   "Q0_dev_gains": [
+    0.046296,
+    -0.03776
+   ],
+   "Q1_dev_gains": [
+    0.072483,
+    -0.005208
+   ],
+   "Q0_best": 0.046296,
+   "Q1_best": 0.072483,
+   "Q1_dev_ok": false,
+   "Q0_dev_ok": true,
+   "note": "Q1 produced a higher development gain but failed the per-domain development firewall; it was not tested on held-out data",
+   "claim": "Q1 second-order proposer beats Q0",
+   "verdict": "NOT_TESTABLE (Q1 failed the dev firewall)"
+  },
+  "H11": {
+   "n": 48,
+   "mean_diff": -0.068396,
+   "claim": "R_rsi beats the strongest single component",
+   "verdict": "CONTRADICTED"
+  }
+ },
+ "replication": {
+  "R0_vs_P_search": {
+   "n": 24,
+   "mean_treat": 0.755425,
+   "mean_ctrl": 0.488498,
+   "mean_diff": 0.266927,
+   "ci95": [
+    0.152956,
+    0.380898
+   ],
+   "p_one_sided": 6.459274151578943e-05,
+   "wins": 18,
+   "losses": 2,
+   "ties": 4,
+   "p_sign": 0.00020122528076171875,
+   "cohen_dz": 0.937
+  },
+  "R_rsi_vs_R0": {
+   "n": 24,
+   "mean_treat": 0.755425,
+   "mean_ctrl": 0.755425,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 24,
+   "p_sign": 1.0,
+   "cohen_dz": null
+  }
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e168-generalization-firewall-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e168-generalization-firewall-2026-11-24/",
+  "merkle_root": "6bdd5a15f397d13c2165ca91d591f0d777cf256848dca71fd26f8c9fa155a578",
+  "pubkey_fingerprint": "20ebe9cc75893de8"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_note": "Sealed at publication time under the vendor key; the seal certifies re-verification at sealing time, not third-party identity.",
+ "limits": [
+  "constructed documents; blind families G/H/I are model-written after the freeze",
+  "same team wrote the reader, proposer and verifier",
+  "one host; fresh-salt replication, not third-party reproduction",
+  "the RSI acceptance was underpowered (n 18; p 0.086); no RSI improvement is claimed",
+  "official ARC-AGI-3/FIRE-Bench access BLOCKED",
+  "self-generated key (integrity, not identity)",
+  "API cost is an estimate, not billing"
+ ]
+}

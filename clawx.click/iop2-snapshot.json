@@ -1,0 +1,165 @@
+{
+ "schema": "cain42.iop2.snapshot.v1",
+ "study": "IOP-2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T14:23:31Z",
+ "verdict": "RSI1_RSI2_CUMULATIVE_META_SUPPORTED_RSI3_PLATEAU",
+ "seal": "OMEGA-000000931",
+ "seal_number": 931,
+ "merkle_root": "d58080e678da227800f3118c3a4608f513f6f27c780e9c6c711d1280c031a2e8",
+ "bundle": "iop2-meta-research-2026-11-29",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "finding": "One policy covered 1 of 3 sealed families; a meta-operator that reads only development failures added a two-term cover (2 of 3) and then a composition of the two earlier mechanisms (3 of 3), on both salts, at 4 evaluations per task. Adding the cover also cut mean evaluations 2.22\u21921.75 and 2.00\u21921.50. Two competing meta-operators produced identical policies and a third meta-generation changed nothing: the improvement process itself did not improve (RSI-3 NOT SUPPORTED, a plateau). Four specialists routed over one shared registry covered 3 of 3 against 1 of 3 for the best fixed single specialist; a single all-content agent tied exactly.",
+ "headline": {
+  "base": [
+   0.361111,
+   0.333333
+  ],
+  "meta1": [
+   0.666667,
+   0.666667
+  ],
+  "meta2": [
+   1.0,
+   1.0
+  ],
+  "by_family": {
+   "PAR4": {
+    "BASE": 1.0,
+    "GEN0": 1.0,
+    "GEN1": 1.0
+   },
+   "DNF2": {
+    "BASE": 0.083333,
+    "GEN0": 1.0,
+    "GEN1": 1.0
+   },
+   "XORPARAND": {
+    "BASE": 0.0,
+    "GEN0": 0.0,
+    "GEN1": 1.0
+   }
+  },
+  "evals": {
+   "BASE": [
+    2.2222,
+    2.0
+   ],
+   "GEN0": [
+    1.75,
+    1.5
+   ],
+   "GEN1": [
+    2.0,
+    2.0
+   ]
+  },
+  "policies": {
+   "salt1": {
+    "GEN0": [
+     "WALSH",
+     "TERM2",
+     "TREE2",
+     "PARITY3",
+     "LINEAR"
+    ],
+    "GEN1": [
+     "WALSH",
+     "COMPOSE",
+     "TERM2",
+     "TREE2",
+     "PARITY3",
+     "LINEAR"
+    ]
+   }
+  },
+  "rsi3": {
+   "verdict": "NOT_SUPPORTED",
+   "greedy_final": [
+    1.0,
+    1.0
+   ],
+   "cost_final": [
+    1.0,
+    1.0
+   ],
+   "third_generation_changed": [
+    false,
+    false
+   ]
+  },
+  "collective": {
+   "salt1": {
+    "single_linear": 0.027778,
+    "single_walsh": 0.333333,
+    "independent": 0.333333,
+    "shared_route": 1.0,
+    "all_content": 1.0,
+    "oracle": 1.0
+   },
+   "salt2": {
+    "single_linear": 0.0,
+    "single_walsh": 0.333333,
+    "independent": 0.333333,
+    "shared_route": 1.0,
+    "all_content": 1.0,
+    "oracle": 1.0
+   }
+  },
+  "processes": 18
+ },
+ "hypotheses": {
+  "H1_rsi1_capability": {
+   "verdict": "SUPPORTED",
+   "by_salt": {
+    "salt1": "SUPPORTED",
+    "salt2": "SUPPORTED"
+   }
+  },
+  "H2_rsi2_research_process": {
+   "verdict": "SUPPORTED",
+   "by_salt": {
+    "salt1": "SUPPORTED",
+    "salt2": "SUPPORTED"
+   }
+  },
+  "H3_cumulative_meta_step": {
+   "verdict": "SUPPORTED",
+   "by_salt": {
+    "salt1": "SUPPORTED",
+    "salt2": "SUPPORTED"
+   }
+  },
+  "H5_collective_content_boundary": {
+   "verdict": "SUPPORTED",
+   "by_salt": {
+    "salt1": "SUPPORTED",
+    "salt2": "SUPPORTED"
+   }
+  },
+  "H4_competing_lineages": {
+   "verdict": "SUPPORTED",
+   "by_salt": null
+  },
+  "H7_rsi3_meta_operator_improvement": {
+   "verdict": "NOT_SUPPORTED",
+   "by_salt": null
+  },
+  "H6_governance": {
+   "verdict": "SUPPORTED",
+   "by_salt": null
+  },
+  "H8_external_review": {
+   "verdict": "BLOCKED",
+   "by_salt": null
+  }
+ },
+ "links": {
+  "evidence": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+  "page": "/iop2.html",
+  "verifier": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/verify_iop2_offline.py",
+  "preregistration": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/IOP2_PREREGISTRATION.json",
+  "amendment": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/IOP2_PREREGISTRATION_AMENDMENT_A1.json"
+ }
+}

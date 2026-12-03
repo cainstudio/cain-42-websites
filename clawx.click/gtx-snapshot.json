@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.gtx.snapshot.v1",
+ "study": "GTX",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T01:09:41Z",
+ "verdict": "GOVERNED_TRANSFER_SUPPORTED",
+ "seal": "OMEGA-000000872",
+ "seal_number": 872,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "14c55f139b23d146ac2a433f20e837b40261598e17fcc1a8309563bf96987d7f",
+ "bundle": "gtx-governed-transfer-2026-11-29",
+ "verifier_checks": "37/37 + engine spot-check reproduced",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "finding": "Governed weight transfer across real hosts: SHARED beats SCRATCH on 8/8 targets at n=64 (CI lower 0.0851), beats the single best source, is hurt by a wrong prior, and refuses the poison.",
+ "headline": {
+  "shared_logloss_64": 0.13583,
+  "scratch_logloss_64": 0.22176,
+  "single_logloss_64": 0.18753,
+  "shared_auc_64": 0.8736,
+  "scratch_auc_64": 0.8168,
+  "transfer_ci_lower": 0.08507385182291667,
+  "wins_n64": 8,
+  "replication_ci_lower": 0.13238108333333332,
+  "adverse_harm_n16_ci_lower": 0.22736273229166667,
+  "trust_harm_n16_ci_lower": 0.3126585401041667,
+  "poison_admitted": 0,
+  "engine_spotcheck_match": true,
+  "model_calls": 0
+ },
+ "source": "this host's own Traefik log (not customer data)",
+ "limits": "Real traffic, not customer data; eight virtual hosts on one Traefik instance; prior transfer not zero-shot; fixed logistic learner; declared weak poison; external reviewer NOT OBTAINED."
+}

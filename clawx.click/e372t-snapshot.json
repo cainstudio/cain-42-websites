@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e372t.snapshot.v1",
+ "evolution": "E372-T",
+ "parent_evolution": "E369",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T16:17:06Z",
+ "verdict": "BOUNDARY_CHECK_DOMINATES",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "mean_certificate_rows": 6.125,
+  "mean_K": 8.0,
+  "timed_w1_caught": 0.0,
+  "timed_w1_wrong": 1.0,
+  "timed_w5_caught": 0.0,
+  "timed_w5_wrong": 5.0,
+  "secret_w1": 0.11624999999999998,
+  "secret_w5": 0.6033333333333336,
+  "lease_w1": 0.12374999999999999,
+  "lease_w5": 0.48875000000000024,
+  "targeted_caught": 1.0,
+  "targeted_wrong": 0.0,
+  "targeted_cost": 1.0,
+  "full_cost": 256.0,
+  "selected": "TARGETED",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "timed_w1": 0.0,
+  "secret_w1": 0.10666666666666667,
+  "targeted_w1": 1.0
+ },
+ "hypotheses": {
+  "H1_timed_sweep_is_blind": "SUPPORTED",
+  "H2_persistent_is_the_control": "SUPPORTED",
+  "H3_secret_sweep_without_replacement": "SUPPORTED",
+  "H4_lease_matches_sampling": "SUPPORTED",
+  "H5_boundary_check_is_exact": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "A sampling schedule has a per-step detection probability S/R, so a w-use transient is caught with probability at most min(1, wS/R); a per-cycle permutation samples without replacement within a cycle (bracket [1-(1-S/R)^w, min(1,wS/R)]), a per-use i.i.d. lease samples with replacement (exact 1-(1-S/R)^w). An observable schedule is strictly worse: the adversary times the window between reads and the transient is never seen. Only a check that reads the dependency the action actually uses (1 row) catches every transient, because a change can only affect an action whose input it changes.",
+ "near_miss": {
+  "v1_verdict": "NOT_SUPPORTED",
+  "detail": "v1's H3 used the with-replacement formula 1-(1-1/K)^w for a per-cycle permutation that samples without replacement within a cycle; W5 measured 0.608 vs 0.487 predicted. v2 was frozen before its run with fresh salts and tests the exact bracket."
+ },
+ "seal": "OMEGA-000000409",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4e8086fcc8c3af66ae90970f4b51d36ae4de99ad22bd8a745737d4e35a446097",
+ "bundle": "https://clawx.click/evidence/e372t-transient-drift-2026-11-26/",
+ "verifier_checks": "2142/2142",
+ "tamper": "26/26 rejected",
+ "external_review": "NOT_OBTAINED"
+}

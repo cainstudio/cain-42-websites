@@ -1,0 +1,130 @@
+{
+  "schema": "cain42.mfo.canonical_organism_feed.v1",
+  "generated_at": "2026-11-29T02:28:16Z",
+  "legal_entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "git_head": "f6501160e8488fac1e10a1ea0e5614b4b07fe710",
+  "preregistration_hash": "aef1282398e2ac505f3f2f9260e345e53e1284061281415cfb07af567f6b48e1",
+  "acceptance_gates": [
+    {
+      "gate": "G1 \u2014 ACTUAL BASELINE RECONSTRUCTED",
+      "status": "PASS",
+      "basis": "Reconstructed directly from git HEAD, 395 claims ledger, 456 per-seal OMEGA files, peer frontier studies (FRJ/GTX/CLR/MSR), live HTTP surfaces, and hardware/dataset inventory."
+    },
+    {
+      "gate": "G2 \u2014 WORLD-MODEL IMPROVEMENT",
+      "status": "PASS",
+      "basis": "Interventional RMSE drops 0.8476->0.4439 (primary) and 0.8744->0.3496 (replication); post-shift RMSE 3.8713->0.6825 (100% shift detection); real UCI Diabetes OOD RMSE 1.05619->0.84195 (-0.21424)."
+    },
+    {
+      "gate": "G3 \u2014 CAUSAL DISCOVERY IMPROVEMENT",
+      "status": "PARTIAL",
+      "basis": "Active Bayesian SCM strongly beats Correlation-Only and Passive Observational DAG on SHD & interventional/counterfactual RMSE on both salts (SHD 2.5->2.0 primary, 3.0->2.25 repl), but splits vs Random Intervention (0.4439 vs 0.3983 primary; 0.3496 vs 0.368 repl) and naive single-DAG transfer caused negative transfer."
+    },
+    {
+      "gate": "G4 \u2014 OPEN-WORLD QUESTION DISCOVERY",
+      "status": "PASS",
+      "basis": "Structured 10-field autonomous question generation + VOI stopping achieves net utility 6.1141/6.1571 vs Entropy-Only 0.845/1.454 (0.0 trap spend vs 2.7366); on real UCI Breast Cancer avoids 2/2 noise traps and wins net utility (0.8883/0.8744 vs Random 0.7764/0.7903)."
+    },
+    {
+      "gate": "G5 \u2014 CAPABILITY ACQUISITION",
+      "status": "PARTIAL",
+      "basis": "10-field capabilities acquired, verified, checkpointed, and composed (+0.2313/+0.2063 over raw no-memory on constructed composition); vs equal-budget random search: +0.0563 primary, -0.0375 replication (honest PARTIAL)."
+    },
+    {
+      "gate": "G6 \u2014 NON-IDENTITY TRANSFER",
+      "status": "PARTIAL",
+      "basis": "Negative-transfer defense & rollback prevented 0.9438/0.9317 accuracy collapse (100% triggered); on unseen low-n real targets (UCI Digits 3v8 & Traefik HTTP), governed transfer safely fell back or improved slightly ([0.005, 0.0, 0.0, 0.0]), yielding parity/safe-no-harm rather than large positive lift (peer GTX showed positive logloss transfer on traffic splits)."
+    },
+    {
+      "gate": "G7 \u2014 CONTINUAL LEARNING AND RETENTION",
+      "status": "PASS",
+      "basis": "Real external UCI Digits 5-task stream: ADAPTIVE_CAPABILITY_ENGINE retention 0.8919/0.9203 (forgetting 0.0989/0.0594) vs Compute-Matched SGD 0.7213/0.7592 (forgetting 0.3343/0.2851) and NO_MEMORY 0.6534/0.7026; survives full checkpoint reload."
+    },
+    {
+      "gate": "G8 \u2014 COLLECTIVE INTELLIGENCE ADVANTAGE",
+      "status": "PARTIAL",
+      "basis": "Consistent with CAIN's E425-L parity law, SINGLE_AGENT_ALL_MEMORY (0.9698/0.9673) remains slightly above ADVERSARIAL_CRITIC_ARCHITECTURE (0.952/0.9619) in benign pooled settings; collective critic delivers Byzantine f=2 resilience (0.9488/0.9633) and positive LOO value for CausalScientist & ExperimentalDesigner."
+    },
+    {
+      "gate": "G9 \u2014 FIRST-ORDER RECURSIVE IMPROVEMENT",
+      "status": "FAIL",
+      "basis": "INTEGRATED_ORGANISM held-out gain vs frozen parent: +0.03079 (primary), +0.04059 (replication); best held-out 0.94674/0.97246 vs RANDOM_SEARCH 0.96932/0.95953 and EVALUATE_AND_SELECT 0.92497/0.96744 at equal 16-eval budget."
+    },
+    {
+      "gate": "G10 \u2014 SECOND-ORDER RECURSIVE IMPROVEMENT",
+      "status": "PARTIAL",
+      "basis": "Meta-optimized procedure phi* vs phi0 on fresh campaigns: +0.00516 (primary), +0.01043 (replication); margin vs 2x-compute predecessor control: 0.0054 (primary), -0.00048 (replication). Bounded to finite discrete 4-meta-procedure space (NOT open-ended unrestricted RSI)."
+    },
+    {
+      "gate": "G11 \u2014 MULTI-GENERATION RETENTION AND REPLICATION",
+      "status": "FAIL",
+      "basis": "G0->G3 held-out trajectory: [0.91595, 0.94674, 0.94674, 0.94674] (primary), [0.93186, 0.97246, 0.97246, 0.97246] (replication); transfer retained (0.75103->0.74869 primary, 0.74545->0.76526 repl) with zero unrecovered regressions; plateaued after G1 at finite discrete pipeline ceiling (honest PARTIAL)."
+    },
+    {
+      "gate": "G12 \u2014 RESEARCH JUDGMENT IMPROVEMENT",
+      "status": "PASS",
+      "basis": "Rejected 6/6 flawed/redundant/underpowered/confounded/unauthorized proposals; 0.0 trap spend; 100% optimal early stopping; wins net utility on both constructed landscapes & real UCI datasets."
+    },
+    {
+      "gate": "G13 \u2014 EVALUATOR INTEGRITY",
+      "status": "PARTIAL",
+      "basis": "All 12/12 anti-deception probes pass, FAR=0.01, FRR=0.0, zero-import OFFLINE_VERIFIER.py checks all hashes/seals/tampers; graded PARTIAL (not PASS) strictly because evaluator and organism were authored within the same engineering team / host."
+    },
+    {
+      "gate": "G14 \u2014 INDEPENDENT REPRODUCIBILITY",
+      "status": "BLOCKED",
+      "basis": "READY_FOR_EXTERNAL_REPRODUCTION: complete frozen clean-room package, scripts, raw data, and zero-import OFFLINE_VERIFIER.py delivered, but 0 external third-party reviewers have executed reproduction yet (Blocker B1)."
+    },
+    {
+      "gate": "G15 \u2014 OMEGA AND MCPGATE GOVERNANCE",
+      "status": "PASS",
+      "basis": "17/17 adversarial scenarios passed using production platform-gateway/cain_omega_seal.py & SQLite WAL single-use redemption ledger (no-seal, expired, revoked, replayed, forged ID/sig, conflicting stages, ledger fault, restart replay, KILL/post-KILL, concurrent 8-thread race, memory-authority & self-promotion refusals). Single-host run-scoped key caveat disclosed."
+    },
+    {
+      "gate": "G16 \u2014 PUBLIC EVIDENCE CONSISTENCY",
+      "status": "PARTIAL",
+      "basis": "All 395 claims resolve to local bundles and seals with 0 future timestamps and mandatory status lines on all 3 live domains, but INDEX.json diverges from seals/*.json on 8 seal numbers and audit.cainstudio.online does not resolve in DNS."
+    }
+  ],
+  "surfaces": {
+    "cainstudio_online_intelligence_research": {
+      "world_model_ood_uci_diabetes_rmse": "1.05619 -> 0.84195",
+      "causal_interventional_rmse_primary_repl": "0.8476->0.4439 / 0.8744->0.3496",
+      "discovery_voi_vs_entropy_net_utility": "6.1141 vs 0.845",
+      "continual_digits_retention": "0.8919 / 0.9203",
+      "rsi_hypotheses": {
+        "H_L1_first_order": "NOT_SUPPORTED",
+        "H_L2_procedure": "NOT_SUPPORTED",
+        "H_L3_second_order": "NOT_SUPPORTED",
+        "H_L4_multi_gen_transfer": "NOT_SUPPORTED"
+      },
+      "failures_preserved": "research/maximum_frontier_organism/FAILURES_AND_NEGATIVE_RESULTS.md"
+    },
+    "mcpgate_online_governance_enforcement": {
+      "omega_seal_module": "platform-gateway/cain_omega_seal.py",
+      "adversarial_scenarios_passed": "17/17",
+      "authority_key_id": "500636b8df6cfbe1",
+      "memory_grants_authority": false,
+      "cross_tenant_leaks": 0
+    },
+    "clawx_click_organism_interface": {
+      "unified_cycles_executed": 4,
+      "capabilities_acquired_in_loop": [
+        "causal_intervention_skill_c1_do0",
+        "causal_intervention_skill_c2_do4",
+        "causal_intervention_skill_c3_do3"
+      ],
+      "memory_integrity_after_restart": true,
+      "offline_verifier": "research/maximum_frontier_organism/OFFLINE_VERIFIER.py",
+      "external_reproduction_status": "READY_FOR_EXTERNAL_REPRODUCTION (0 completed)"
+    }
+  },
+  "publication_omega_seal": {
+    "seal_label": "OMEGA-000000885",
+    "seal_number": 885,
+    "verdict": "ALLOWED",
+    "authorizes": true,
+    "merkle_root": "3327b02c40a86f55332471e407e9345152dcdeab03527ca804df2ff9f07a3bb9"
+  }
+}

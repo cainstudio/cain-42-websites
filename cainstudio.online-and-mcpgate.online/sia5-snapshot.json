@@ -1,0 +1,129 @@
+{
+ "schema": "cain42.sia5.snapshot.v1",
+ "study": "SIA-5",
+ "title": "A regime-diagnosing discovery method (paired certification on common random numbers)",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED",
+ "seal": "OMEGA-000001025",
+ "seal_number": 1025,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "6336b51e4d42fdc3ef5b63e2a9bf86b3d5eb0eb0acfefdcef237e9af55e80ed2",
+ "bundle": "https://clawx.click/evidence/sia5-adaptive-discovery-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia5-adaptive-discovery-2026-11-30/verify_sia5_offline.py",
+ "verifier_checks": "31/31",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T14:53:48Z",
+ "headline": {
+  "adapt_015": {
+   "1200": 0.5,
+   "2400": 0.8875,
+   "4800": 1.3125,
+   "9600": 2.0625
+  },
+  "adapt_020": {
+   "1200": 1.3,
+   "2400": 2.0375,
+   "4800": 2.7625,
+   "9600": 3.0
+  },
+  "block_raw_020": {
+   "1200": 1.05,
+   "2400": 1.6625,
+   "4800": 2.2125,
+   "9600": 2.9125
+  },
+  "dense": [
+   6.2,
+   5.575
+  ],
+  "halving_015": {
+   "1200": 0.4375,
+   "2400": 0.7125,
+   "4800": 1.0625,
+   "9600": 1.6875
+  },
+  "halving_020": {
+   "1200": 0.9875,
+   "2400": 1.6375,
+   "4800": 2.35,
+   "9600": 2.95
+  },
+  "noshock": {
+   "noshock|0.15|4800": [
+    1.775,
+    1.9125
+   ],
+   "noshock|0.20|2400": [
+    2.725,
+    2.6875
+   ]
+  },
+  "null_false_adapt": {
+   "null|0.00|1200": 0.025,
+   "null|0.00|2400": 0.0,
+   "null|0.00|4800": 0.0,
+   "null|0.00|9600": 0.0
+  },
+  "pair_always_noshock": {
+   "noshock|0.15|4800": 1.375,
+   "noshock|0.20|2400": 2.075
+  },
+  "pair_rate": {
+   "noshock": 0.0,
+   "shock": 0.9990384615384615
+  },
+  "sparse_avg": {
+   "adapt": 1.7328125,
+   "block_raw": 1.4078125,
+   "halving": 1.4781250000000001,
+   "pair_always": 1.7328125
+  },
+  "sparse_avg_salt2": {
+   "adapt": 1.8203125,
+   "halving": 1.471875
+  }
+ },
+ "hypotheses": {
+  "H10_replication": true,
+  "H1_dominates_halving_in_sparse_cells": true,
+  "H2_mean_gain_over_halving": true,
+  "H3_false_discoveries_bounded_on_null_worlds": true,
+  "H4_precision": true,
+  "H5_attribution_pairing_not_scheduling": true,
+  "H6_dense_regime_holds": true,
+  "H7_no_harm_without_shared_shock": true,
+  "H8_regime_diagnosis": true,
+  "H9_budget_respected": true
+ },
+ "decidability": {
+  "salt1": {
+   "adapt_vs_block_raw_sparse": "CONFIRMED",
+   "adapt_vs_halving_noshock": "INFORMATIVE_NULL",
+   "adapt_vs_halving_sparse": "CONFIRMED"
+  },
+  "salt2": {
+   "adapt_vs_block_raw_sparse": "CONFIRMED",
+   "adapt_vs_halving_noshock": "NEGATIVE",
+   "adapt_vs_halving_sparse": "CONFIRMED"
+  },
+  "adapt_vs_halving_sparse_mean": [
+   0.2546875,
+   0.3484375
+  ],
+  "noshock_mean": [
+   -0.05,
+   -0.18125
+  ]
+ },
+ "finding": "A method change, not a budget change: synchronized evaluation blocks with paired certification against a reference panel, used only when round-1 data shows a shared shock. At delta 0.20 two of three real improvements are found at 2,400 evaluations instead of 4,800; at delta 0.15 2/3 is reached at 9,600 where halving (SIA-3) never reaches it. 0 false discoveries above 0.025/world on all-null worlds; the diagnosis paired in 99.9% of shock worlds and 0% of no-shock worlds. Cost: in no-shock worlds salt 1 shows a small measured loss (-0.18, NEGATIVE paired outcome), within the preregistered 0.30 no-harm bound.",
+ "lineage": "RSD-1 -> SIA-1 -> SIA-2 -> SIA-3 (cost measured) -> SIA-4 (transfer PARTIAL) -> SIA-5 (method lowers the cost)",
+ "limits": [
+  "simulated effects with a declared additive shared-shock model; the method exploits a real structure (common random numbers) only when such a shared shock exists",
+  "the reference-panel median assumes a null majority; dense (12/40) and no-shock controls are measured, not a proof for every sparsity",
+  "empirical-SD gate uses a normal quantile, not a t quantile",
+  "SESOI=0.10; one host; no external reviewer; no independent reproduction"
+ ]
+}

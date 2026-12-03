@@ -1,0 +1,90 @@
+{
+  "schema": "cain42.ksr25.model-review.v1",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 388,
+    "output_tokens": 976,
+    "cost_usd_estimate": 0.015804
+  },
+  "cap_usd": 0.5,
+  "review": {
+    "weakest_inference": "That any depth-3 gain comes from the bridge's compositional content rather than from the mined (a,b) pair simply being a memorized dev-label lookup, which collapses depth-3 to depth-2 only for pairs already seen and does not show transfer to unseen pairs at matched compute.",
+    "falsifying_test": "Evaluate on held-out triples whose (a,b) pair never appeared in dev labels, against a matched-compute control that mines an equally costly non-bridge permutation (e.g. a random pair composition or m_b o m_a); if the bridge's lift over that control is not significantly above zero, the claim is falsified."
+  },
+  "triples": [
+    [
+      0,
+      3,
+      5,
+      0
+    ],
+    [
+      2,
+      7,
+      1,
+      1
+    ],
+    [
+      4,
+      9,
+      6,
+      0
+    ],
+    [
+      5,
+      1,
+      8,
+      1
+    ],
+    [
+      8,
+      3,
+      2,
+      0
+    ],
+    [
+      6,
+      0,
+      9,
+      1
+    ],
+    [
+      9,
+      2,
+      4,
+      0
+    ],
+    [
+      3,
+      8,
+      7,
+      1
+    ],
+    [
+      7,
+      4,
+      0,
+      0
+    ],
+    [
+      1,
+      6,
+      3,
+      1
+    ],
+    [
+      0,
+      5,
+      9,
+      0
+    ],
+    [
+      2,
+      9,
+      6,
+      1
+    ]
+  ],
+  "raw": "{\"weakest_inference\":\"That any depth-3 gain comes from the bridge's compositional content rather than from the mined (a,b) pair simply being a memorized dev-label lookup, which collapses depth-3 to depth-2 only for pairs already seen and does not show transfer to unseen pairs at matched compute.\",\"falsifying_test\":\"Evaluate on held-out triples whose (a,b) pair never appeared in dev labels, against a matched-compute control that mines an equally costly non-bridge permutation (e.g. a random pair composition or m_b o m_a); if the bridge's lift over that control is not significantly above zero, the claim is falsified.\",\"triples\":[[0,3,5,0],[2,7,1,1],[4,9,6,0],[5,1,8,1],[8,3,2,0],[6,0,9,1],[9,2,4,0],[3,8,7,1],[7,4,0,0],[1,6,3,1],[0,5,9,0],[2,9,6,1]]}",
+  "note": "one model call; a model review and an authored held-out set, not an independent human review"
+}

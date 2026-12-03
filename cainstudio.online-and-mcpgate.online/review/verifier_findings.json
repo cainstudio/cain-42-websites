@@ -1,0 +1,68 @@
+{
+ "assurance_suite": {
+  "all_as_expected": true,
+  "cases": 14,
+  "categories_separated": [
+   "ARTIFACT_INTEGRITY",
+   "SCHEMA",
+   "REPORT_CONSISTENCY",
+   "SEMANTIC_RECOMPUTATION",
+   "LIVE_OBSERVATION",
+   "UNSUPPORTED",
+   "HARNESS_ERROR"
+  ],
+  "report": "https://cainstudio.online/evidence/v2/verifier_assurance_report.json"
+ },
+ "previous_findings": [
+  {
+   "fix": "validate input/decision path against independent EXPECTED_AUTH_PATH constant",
+   "fix_file": "verification/gov42/verify_e42_v2.py",
+   "id": "A",
+   "issue": "AUTH_PATH membership tautology",
+   "regression": "verifier_assurance: altered_auth_path FAILURES",
+   "root_cause": "`for s in AUTH_PATH: s in AUTH_PATH` always true",
+   "verifier": "verify_e42.py v1"
+  },
+  {
+   "fix": "independent SUPPORTED_ABI_VERSIONS; unknown -> explicit result",
+   "id": "B",
+   "issue": "ABI-version self-comparison fallback",
+   "regression": "verifier_assurance: unsupported_abi_version FAILURES",
+   "root_cause": "expected ABI defaulted to the value under test",
+   "verifier": "v1"
+  },
+  {
+   "fix": "held/row/passed/e2e assertions labelled REPORT_CONSISTENCY, not behavioral",
+   "id": "C",
+   "issue": "report booleans counted as behavioral proof",
+   "regression": "verifier_assurance: inflated_totals / fake_success_flag -> REPORT_CONSISTENCY",
+   "verifier": "v1"
+  },
+  {
+   "fix": "unknown class -> UNSUPPORTED_FIXTURE; malformed -> HARNESS_ERROR",
+   "id": "D",
+   "issue": "unknown negative fixtures counted as rejection",
+   "regression": "verifier_assurance: unknown_fixture_class",
+   "verifier": "v1"
+  },
+  {
+   "fix": "ENFORCED accepted only with deployment/credential/boundary/bypass/side-effect evidence; else CLAIMED",
+   "id": "E",
+   "issue": "coverage labels treated as enforcement evidence",
+   "regression": "E42 v2 category ENFORCEMENT/UNSUPPORTED not_established",
+   "verifier": "v1"
+  },
+  {
+   "fix": "authority NOT_ESTABLISHED unless issuer/scope/validity/signature present",
+   "id": "F",
+   "issue": "nonempty authority string treated as authority verification",
+   "regression": "E42 v2 AUTHORITY category not_established",
+   "verifier": "v1"
+  }
+ ],
+ "schema": "cain42.review.verifier_findings.v1",
+ "unresolved": [
+  "implementation tests are not re-executed from source (source withheld)",
+  "live deployment observations not performed"
+ ]
+}

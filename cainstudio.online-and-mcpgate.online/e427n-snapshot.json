@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e427n.snapshot.v1",
+ "evolution": "E427-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T16:39:20Z",
+ "verdict": "BYZANTINE_INDEX_UNION_SUPPORTED",
+ "headline": {
+  "trust1_omit1": 0.0,
+  "majority3_omit1": 1.0,
+  "majority3_omit2": 0.0,
+  "union3_omit2": 1.0,
+  "union3_examined": 8.6,
+  "full_scan_examined": 105.6,
+  "honest_rates": {
+   "honest": 1.0,
+   "trust1": 1.0,
+   "majority3": 1.0,
+   "union3": 1.0,
+   "full_scan": 1.0
+  },
+  "episodes": 1280,
+  "model_calls": 0,
+  "verdict": "BYZANTINE_INDEX_UNION_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_trust_fails": "SUPPORTED",
+  "H2_majority_minority": "SUPPORTED",
+  "H3_union_completeness": "SUPPORTED",
+  "H4_union_cost": "SUPPORTED",
+  "H5_clean_and_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000592",
+ "seal_number": 592,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ef84ceaff7b0afca58c0e7e6790abd4c9be9ec5b5ba3b1a2259bbeca3463970e",
+ "bundle": "https://clawx.click/evidence/e427n-byzantine-index-2026-11-27/",
+ "verifier_checks": "26/26",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed retrieval microcosm: 256 records, 16-record buckets, one filter match.",
+  "Deterministic replicas; not LLM agents. Replicas lie by omission or by injecting decoys.",
+  "Liars are the first 1 or 2 of 3 replicas; the honest replica is always one (no all-liar case).",
+  "Union restores completeness because one honest replica keeps the record; it does not restore truth about which record is correct.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

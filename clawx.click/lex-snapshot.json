@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.lex.snapshot.v1",
+ "study": "LEX-1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000952",
+ "seal_number": 952,
+ "merkle_root": "10f4241fe4ee7e3258cdc335446cc6c83d914020059af3cfc4e27646343d0a7a",
+ "evidence": "https://clawx.click/evidence/lex-lineage-exchange-2026-11-29/",
+ "salts": [
+  "233843c106fc63ff9d2af067e927d67f",
+  "53ec474486e369cf57794ed237d0bbc7"
+ ],
+ "totals": {
+  "233843c106fc63ff9d2af067e927d67f": {
+   "EXCHANGE": 44,
+   "ISOLATED": 46,
+   "RETRIEVED": 46
+  },
+  "53ec474486e369cf57794ed237d0bbc7": {
+   "EXCHANGE": 52,
+   "ISOLATED": 52,
+   "RETRIEVED": 52
+  }
+ },
+ "hypotheses": {
+  "H1_exchange_raises_production": false,
+  "H2_retrieved_exchange_raises_production": false,
+  "H3_foreign_capabilities_are_used": false,
+  "H4_lineages_diverge": false,
+  "H5_cheap_import_beats_full_import": false,
+  "H6_no_retention_regression": true,
+  "H7_governance": true
+ },
+ "jaccard": [
+  1.0,
+  0.8,
+  0.5714,
+  1.0,
+  0.7778,
+  0.8571
+ ],
+ "foreign": [
+  10,
+  4,
+  0,
+  2,
+  4,
+  0
+ ],
+ "external_review": "NOT_OBTAINED",
+ "independent_reproductions": 0,
+ "model_calls": 0,
+ "generated_at": "2026-11-29T17:44:27Z"
+}

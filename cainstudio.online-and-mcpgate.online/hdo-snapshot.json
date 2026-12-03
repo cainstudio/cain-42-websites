@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.hdo.snapshot.v1",
+ "evolution": "HDO",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T16:30:57Z",
+ "verdict": "HANDOFF_DIVIDEND_SUPPORTED",
+ "headline": {
+  "exact": [
+   21.375,
+   21.604166666666668
+  ],
+  "no_handoff": [
+   12.875,
+   12.354166666666666
+  ],
+  "hash": [
+   12.875,
+   12.354166666666666
+  ],
+  "summary8": [
+   0,
+   0
+  ],
+  "churn_exact": [
+   21.375,
+   21.604166666666668
+  ],
+  "churn_no_handoff": [
+   12.875,
+   12.354166666666666
+  ],
+  "poison_trust": [
+   0,
+   0
+  ],
+  "poison_verified": [
+   12.875,
+   12.354166666666666
+  ],
+  "exact_cost": 48,
+  "no_handoff_cost": 72,
+  "entries": [
+   48,
+   48
+  ],
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_handoff_dividend": "SUPPORTED",
+  "H2_exact_state_required": "SUPPORTED",
+  "H3_churn": "SUPPORTED",
+  "H4_verify_the_handoff": "SUPPORTED",
+  "H5_budget_and_both_stages": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000792",
+ "seal_number": 792,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/",
+ "limits": [
+  "Constructed two-stage permutation microcosm; experiments are exact compositions, not LLM agents.",
+  "Stage success is a Bernoulli draw from the committed salt; the specialist competences are declared.",
+  "The exact handoff is a full 64-value state; the hash/summary arms are designed to be lossy.",
+  "The forged handoff is a declared weak adversary; the verified arm re-runs stage 1 at the receiver's lower competence.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

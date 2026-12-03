@@ -1,0 +1,91 @@
+{
+  "schema": "cain42.ksr25.two-level.v1",
+  "question": "is the information for the model targets present in a two-level closure over primitives?",
+  "worlds": [
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 0,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 1,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 2,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 3,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 4,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 5,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 6,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 7,
+      "motifs": 64,
+      "bridges": 4096,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    }
+  ],
+  "mean_solved_rate": 1.0,
+  "candidates_per_world": {
+    "motifs": 64,
+    "bridges_max": 4096
+  },
+  "search": "for each target, derive bridge = t o m^-1 or m^-1 o t for 64 motifs; one set lookup each",
+  "note": "information bound, not a learned policy; ignores storage and search cost",
+  "limits": [
+    "8 sealed SG worlds",
+    "12 model targets",
+    "no new API calls",
+    "upper bound"
+  ]
+}

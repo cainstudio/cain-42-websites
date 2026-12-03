@@ -1,0 +1,261 @@
+{
+ "schema": "cain42.e165.snapshot.v1",
+ "generated_at": "2026-11-24T02:13:03Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E165 \u2014 The Self-Improver Breakthrough: source-level change, sealed regression",
+ "answer": "No: the diagnosis-guided source patch improved development and degraded sealed performance, especially under meaning-preserving paraphrase and structurally new tasks. The 2x-budget frozen baseline dominated. No recursive improvement of the research intelligence was established.",
+ "five_verdicts": {
+  "engineering": {
+   "verdict": "COMPLETE",
+   "detail": "implementation, tests, bundle and four-surface publication pipeline exist"
+  },
+  "recursive_improvement": {
+   "verdict": "NOT_ESTABLISHED",
+   "detail": "H4 INCONCLUSIVE: P1-P0 -0.040925, CI [-0.102388, 0.020538]; H7 INCONCLUSIVE"
+  },
+  "generalization": {
+   "verdict": "FAILED",
+   "detail": "H1 CONTRADICTED (-0.097503); H2 CONTRADICTED (-0.174365); H3 NOT_SUPPORTED"
+  },
+  "capability_accumulation": {
+   "verdict": "NOT_ESTABLISHED",
+   "detail": "H8 INCONCLUSIVE: G2-G1 -0.026286"
+  },
+  "independent_credibility": {
+   "verdict": "PARTIAL",
+   "detail": "H14 SUPPORTED (same code, different statistics); third-party reproduction BLOCKED"
+  }
+ },
+ "verdicts": {
+  "H1": "CONTRADICTED",
+  "H2": "CONTRADICTED",
+  "H3": "NOT_SUPPORTED",
+  "H4": "INCONCLUSIVE",
+  "H5": "INCONCLUSIVE",
+  "H8": "INCONCLUSIVE",
+  "H9": "NOT_TESTABLE",
+  "H10": "NOT_TESTABLE",
+  "H11": "INCONCLUSIVE",
+  "H13": "INCONCLUSIVE",
+  "H6": "NULL",
+  "H7": "INCONCLUSIVE",
+  "H12": "NOT_SUPPORTED",
+  "H14": "SUPPORTED",
+  "H15": "SUPPORTED"
+ },
+ "proposer": {
+  "H4_mean_diff": -0.040925,
+  "H4_ci95": [
+   -0.102388,
+   0.020538
+  ],
+  "H4_p": 0.9023820560150093,
+  "H4_verdict": "INCONCLUSIVE",
+  "accepted_patch_effect": -0.068208,
+  "behavioral_source_rate": 0.6,
+  "search_control": -0.229067,
+  "H12": {
+   "P1": 0.0868,
+   "P_rand": 0.1562,
+   "P_mut": 0.1389,
+   "P_search": 0.4861
+  },
+  "per_domain": {
+   "REPAIR": {
+    "n": 30,
+    "mean_treat": 0.533333,
+    "mean_ctrl": 0.65,
+    "mean_diff": -0.116667,
+    "ci95": [
+     -0.278036,
+     0.044702
+    ],
+    "p_one_sided": 0.9164375729442737,
+    "wins": 3,
+    "losses": 8,
+    "ties": 19,
+    "p_sign": 0.96728515625,
+    "cohen_dz": -0.2587,
+    "cluster_ci95": [
+     -0.11666669999999998,
+     -0.11666669999999998
+    ]
+   },
+   "MATH": {
+    "n": 30,
+    "mean_treat": 0.666146,
+    "mean_ctrl": 0.679688,
+    "mean_diff": -0.013542,
+    "ci95": [
+     -0.08985,
+     0.062767
+    ],
+    "p_one_sided": 0.6347566912454465,
+    "wins": 8,
+    "losses": 9,
+    "ties": 13,
+    "p_sign": 0.6854705810546875,
+    "cohen_dz": -0.0635,
+    "cluster_ci95": [
+     -0.013541666666666667,
+     -0.013541666666666667
+    ]
+   },
+   "CAUSAL": {
+    "n": 30,
+    "mean_treat": 0.905973,
+    "mean_ctrl": 0.898539,
+    "mean_diff": 0.007434,
+    "ci95": [
+     -0.034385,
+     0.049252
+    ],
+    "p_one_sided": 0.36502534319856517,
+    "wins": 7,
+    "losses": 6,
+    "ties": 17,
+    "p_sign": 0.5,
+    "cohen_dz": 0.0636,
+    "cluster_ci95": [
+     0.007433566666666669,
+     0.007433566666666669
+    ]
+   }
+  },
+  "per_rep": {
+   "original": {
+    "n": 30,
+    "mean_treat": 0.738762,
+    "mean_ctrl": 0.748853,
+    "mean_diff": -0.010091,
+    "ci95": [
+     -0.125295,
+     0.105113
+    ],
+    "p_one_sided": 0.5675584823203585,
+    "wins": 5,
+    "losses": 9,
+    "ties": 16,
+    "p_sign": 0.91021728515625,
+    "cohen_dz": -0.0313,
+    "cluster_ci95": [
+     -0.029231,
+     0.008333
+    ]
+   },
+   "paraphrase": {
+    "n": 30,
+    "mean_treat": 0.64945,
+    "mean_ctrl": 0.746953,
+    "mean_diff": -0.097503,
+    "ci95": [
+     -0.192001,
+     -0.003005
+    ],
+    "p_one_sided": 0.9737744379577378,
+    "wins": 3,
+    "losses": 8,
+    "ties": 19,
+    "p_sign": 0.96728515625,
+    "cohen_dz": -0.3692,
+    "cluster_ci95": [
+     -0.233333,
+     0.031449
+    ]
+   },
+   "permuted": {
+    "n": 30,
+    "mean_treat": 0.71724,
+    "mean_ctrl": 0.732421,
+    "mean_diff": -0.015181,
+    "ci95": [
+     -0.124457,
+     0.094095
+    ],
+    "p_one_sided": 0.6063353132949454,
+    "wins": 10,
+    "losses": 6,
+    "ties": 14,
+    "p_sign": 0.2272491455078125,
+    "cohen_dz": -0.0497,
+    "cluster_ci95": [
+     -0.125,
+     0.059375
+    ]
+   },
+   "structure": {
+    "n": 30,
+    "mean_treat": 0.586853,
+    "mean_ctrl": 0.761218,
+    "mean_diff": -0.174365,
+    "ci95": [
+     -0.302409,
+     -0.046321
+    ],
+    "p_one_sided": 0.9938363117822393,
+    "wins": 6,
+    "losses": 10,
+    "ties": 14,
+    "p_sign": 0.8949432373046875,
+    "cohen_dz": -0.4873,
+    "cluster_ci95": [
+     -0.46875,
+     -0.026042
+    ]
+   }
+  }
+ },
+ "generalization": {
+  "H1": -0.097503,
+  "H1_ci95": [
+   -0.192001,
+   -0.003005
+  ],
+  "H1_verdict": "CONTRADICTED",
+  "H2": -0.174365,
+  "H2_ci95": [
+   -0.302409,
+   -0.046321
+  ],
+  "H2_verdict": "CONTRADICTED",
+  "H3": "NOT_SUPPORTED",
+  "H3_positive": []
+ },
+ "successor": {
+  "H5": -0.03131,
+  "H5_verdict": "INCONCLUSIVE",
+  "H8": -0.026286,
+  "H8_verdict": "INCONCLUSIVE"
+ },
+ "memory": {
+  "H9": "NOT_TESTABLE"
+ },
+ "collective": {
+  "H10": "NOT_TESTABLE"
+ },
+ "replication": {
+  "verdict": "NULL",
+  "mean_diff": -0.014106,
+  "ci95": [
+   -0.055927,
+   0.027714
+  ]
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e165-self-improver-breakthrough-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e165-self-improver-breakthrough-2026-11-24/",
+  "merkle_root": "1095c177ef7762b576e78f33ea2e7f99651b3c94588f063a5e6f114b5357f434",
+  "pubkey_fingerprint": "36943c47424a30a9"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_note": "Sealed at publication time under the vendor key; the seal certifies re-verification at sealing time, not third-party identity.",
+ "limits": [
+  "constructed domains; none is an external benchmark",
+  "source patches come from a small designed library",
+  "same team wrote domains, engine, patches, evaluator and verifier",
+  "replication is same-code/same-host",
+  "self-generated key (integrity, not identity); loopback governance; no third-party audit",
+  "$0 API, 0 model calls, 0 weights trained"
+ ]
+}

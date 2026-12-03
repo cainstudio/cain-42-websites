@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.mth.snapshot.v1",
+ "study": "MTH-2",
+ "generated_at": "2026-11-29T18:21:03Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "seal": "OMEGA-000000963",
+ "merkle_root": "cb98c77d07917718e99878a97821768bac36cb6413251e648ad1d9d57107c122",
+ "bundle": "https://clawx.click/evidence/mth2-corrected-equal-budget-2026-11-29/",
+ "page": "/mth2.html",
+ "errata": {
+  "about": "MTH-1 (OMEGA-000000959)",
+  "finding": "MTH-1's close-field comparison was NOT at equal budget: the uniform arm spent 4x100 = 400 evaluations and the halving arm 4x20+2x80+2x160 = 700. The dominant-field comparison was equal (700/700). MTH-1's close-field result is therefore CONFOUNDED by 75% more budget and must not be cited as a methodology effect.",
+  "action": "This study re-runs the comparison at 700/700 for both arms and reports whatever it finds.",
+  "mth1_bundle_preserved": true
+ },
+ "order": {
+  "mth2-alpha": {
+   "mean_delta": 0.0,
+   "wins": 1,
+   "losses": 1
+  },
+  "mth2-beta": {
+   "mean_delta": -0.043452,
+   "wins": 1,
+   "losses": 3
+  }
+ },
+ "unseen_b": {
+  "mth2-alpha": {
+   "mean_delta": 0.0
+  },
+  "mth2-beta": {
+   "mean_delta": 0.012798
+  }
+ },
+ "inheritance": {
+  "method": "HALVING",
+  "sha256": "2b49219dee93e95ded2c27cc7853b526ea5162bb1443551f7bfb555741eb6c41",
+  "winner": "SYNONYM",
+  "evaluations": 700,
+  "estimate": 0.714286,
+  "pid": 3202128,
+  "local_winner": "SYNONYM",
+  "match": true
+ },
+ "hypotheses": {
+  "R1_transfer_to_order": false,
+  "R1b_unseen_b_replication": false,
+  "R2_inheritance": true,
+  "R3_governance_parity": true
+ },
+ "kpis": {
+  "KPI1": 0.23055555,
+  "KPI2": 0.33333333,
+  "KPI3": 1.0,
+  "KPI4": 0.5125,
+  "KPI5": 1
+ },
+ "limits": [
+  "the held-out families are paraphrases of the same benchmark (CLADDER), not independent domains",
+  "close field of four near-tied operator sets; the dominant-field null from MTH-1 is not re-run",
+  "the method definition is data (a plan), not learned code; inheritance is reproduction of a plan",
+  "single host; no external reviewer"
+ ],
+ "model_calls": 0,
+ "external_review": "NOT_OBTAINED"
+}

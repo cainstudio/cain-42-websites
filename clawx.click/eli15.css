@@ -1,0 +1,63 @@
+/* CAIN-42 explained like you're 15. */
+.eli { background: #0b1220; color: #eef3ff; }
+.eli-wrap { max-width: 900px; margin: 0 auto; padding: 40px 18px 70px; }
+.eli-kicker { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #a9b6d3; margin: 0 0 10px; }
+.eli h1 { font-size: clamp(30px, 5.4vw, 52px); line-height: 1.06; margin: 0 0 14px; letter-spacing: -.02em; }
+.eli h1 em { font-style: normal; color: #ffd166; }
+.eli .lead { font-size: clamp(17px, 2.2vw, 21px); line-height: 1.6; color: #c3cde6; margin: 0 0 26px; }
+.eli h2 { font-size: clamp(22px, 3vw, 30px); margin: 38px 0 12px; }
+.eli p { font-size: 17px; line-height: 1.7; color: #d7dfef; }
+.eli .big { background: #111a2e; border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 20px; margin: 18px 0; }
+.eli .steps { display: grid; gap: 12px; margin: 18px 0; }
+.eli .step { display: grid; grid-template-columns: 52px 1fr; gap: 14px; background: #111a2e; border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 16px; }
+.eli .step .n { font-size: 26px; font-weight: 800; color: #ffd166; line-height: 1; }
+.eli .step h3 { margin: 0 0 6px; font-size: 19px; }
+.eli .step p { margin: 0; font-size: 16px; color: #b9c5dd; }
+.eli .receipt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: #0e1730; border: 1px dashed rgba(255,255,255,.2); border-radius: 10px; padding: 14px; color: #b9c5dd; overflow-wrap: anywhere; }
+.eli .no { border-left: 4px solid #e5484d; padding-left: 14px; }
+.eli .yes { border-left: 4px solid #2fbf71; padding-left: 14px; }
+.eli dl { display: grid; gap: 10px; margin: 16px 0; }
+.eli dt { font-weight: 700; }
+.eli dd { margin: 0 0 4px; color: #b9c5dd; line-height: 1.6; }
+.eli a { color: #ffd166; }
+.eli .nav { display: flex; flex-wrap: wrap; gap: 14px; margin: 26px 0 0; font-size: 15px; }
+.eli .foot { margin-top: 40px; color: #a9b6d3; font-size: 14px; line-height: 1.6; }
+/* Shareable 15-year-old page additions (2026-11-26) */
+.eli-time{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:18px 0 10px;font-size:.9rem}
+.eli-time span{color:#a8b3ce;font-weight:800}
+.eli-time a{padding:7px 12px;border-radius:999px;border:1px solid #2a3a5e;background:#0e1730;color:#eef2ff;font-weight:800;text-decoration:none}
+.eli-time a:hover{border-color:#fb7185;text-decoration:none}
+.eli-share-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:14px 0 24px}
+.eli-share{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #fb7185;background:#e11d48;color:#fff;font-weight:900;cursor:pointer}
+.eli-share:hover{filter:brightness(1.08)}
+.eli-share-hint{color:#a8b3ce;font-size:.86rem}
+.eli-teacher{margin:22px 0;padding:16px 18px;border:1px solid #2a3a5e;border-left:4px solid #a78bfa;border-radius:12px;background:#0e1730;color:#c8d2e8;line-height:1.6}
+.eli-teacher b{color:#fff}
+.eli-not{color:#2fbf71}
+.eli [id]{scroll-margin-top:84px}
+
+a.eli-share-social{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 12px;border-radius:999px;border:1px solid #334155;background:#0f172a;color:#e2e8f0;font-weight:800;text-decoration:none;font-size:.85rem}
+a.eli-share-social:hover{border-color:#fb7185;color:#fff}
+
+.share-targets { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.share-target { display: inline-block; padding: 8px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2); color: #eef3ff; font-size: 13.5px; text-decoration: none; background: #0e1730; }
+.share-target:hover { border-color: #ffd166; color: #ffd166; }
+
+.break-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin: 22px 0; }
+.break-card { background: #111a2e; border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 16px; }
+.break-card h3 { margin: 6px 0 8px; font-size: 19px; }
+.break-card p { font-size: 15px; color: #b9c5dd; line-height: 1.5; }
+.break-k { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #a9b6d3; margin: 0; }
+.break-out { margin-top: 10px; min-height: 24px; }
+.break-wait { color: #a9b6d3; font-size: 14px; }
+.chip-sm { font-size: 12px; }
+
+@media (max-width: 720px) {
+  .eli .nav a, .eli .nav { display: inline-block; padding: 8px 0; }
+  .share-target { padding: 11px 14px; }
+  .eli-share { padding: 12px 16px; }
+}
+
+@media (max-width: 720px) {
+  .eli .eli-wrap .nav a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0; margin-right: 10px; }
+}

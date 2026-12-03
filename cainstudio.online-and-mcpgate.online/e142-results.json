@@ -1,0 +1,175 @@
+{
+ "bundle": "https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/",
+ "confirmatory": {
+  "H2": {
+   "ci95": [
+    -0.00732,
+    -0.004254
+   ],
+   "control": "temperature",
+   "mean_diff": -0.005756,
+   "n": 44,
+   "p": "1",
+   "treatment": "iw_temperature",
+   "verdict": "NOT SUPPORTED (treatment worse)"
+  },
+  "H3": {
+   "ci95": [
+    0.063799,
+    0.083194
+   ],
+   "control": "random_walk",
+   "mean_diff": 0.073451,
+   "n": 43,
+   "p": "1.14e-13",
+   "treatment": "frontier",
+   "verdict": "SUPPORTED"
+  },
+  "H4": {
+   "ci95": [
+    -0.013158,
+    0.017836
+   ],
+   "control": "reset",
+   "mean_diff": 0.002632,
+   "n": 114,
+   "p": "0.375",
+   "treatment": "inherit",
+   "verdict": "NOT SUPPORTED"
+  },
+  "OW1": {
+   "ci95": [
+    0.027053,
+    0.046728
+   ],
+   "control": "random",
+   "mean_diff": 0.036673,
+   "n": 257,
+   "p": "1.37e-09",
+   "treatment": "frontier",
+   "verdict": "SUPPORTED"
+  },
+  "OW2": {
+   "ci95": [
+    0.050662,
+    0.066808
+   ],
+   "control": "facts",
+   "mean_diff": 0.058786,
+   "n": 316,
+   "p": "5.38e-36",
+   "treatment": "full",
+   "verdict": "SUPPORTED"
+  },
+  "OW3": {
+   "ci95": [
+    0.001472,
+    0.013291
+   ],
+   "control": "scratch",
+   "mean_diff": 0.007236,
+   "n": 77,
+   "p": "0.186",
+   "treatment": "gated",
+   "verdict": "NOT SUPPORTED"
+  },
+  "OW3b": {
+   "ci95": [
+    0.027183,
+    0.062004
+   ],
+   "control": "ungated",
+   "mean_diff": 0.044248,
+   "n": 185,
+   "p": "0.000167",
+   "treatment": "gated",
+   "verdict": "SUPPORTED"
+  },
+  "OW4": {
+   "ci95": [
+    0.050904,
+    0.098074
+   ],
+   "control": "e141_best",
+   "mean_diff": 0.073899,
+   "n": 318,
+   "p": "6.91e-05",
+   "treatment": "full",
+   "verdict": "SUPPORTED"
+  },
+  "OW5": {
+   "ci95": [
+    0.00763,
+    0.055997
+   ],
+   "control": "G0",
+   "mean_diff": 0.031554,
+   "n": 20,
+   "p": "0.0112",
+   "treatment": "inherit_mem",
+   "verdict": "NOT SUPPORTED"
+  },
+  "OW5b": {
+   "ci95": [
+    -0.021395,
+    0.015767
+   ],
+   "control": "random_search",
+   "mean_diff": -0.002287,
+   "n": 20,
+   "p": "0.402",
+   "treatment": "inherit_mem",
+   "verdict": "NOT SUPPORTED"
+  },
+  "OW6": {
+   "ci95": [
+    -0.013262,
+    0.020256
+   ],
+   "control": "inherit_nomem",
+   "mean_diff": 0.003559,
+   "n": 20,
+   "p": "0.402",
+   "treatment": "inherit_mem",
+   "verdict": "NOT SUPPORTED"
+  },
+  "OW7": {
+   "ci95": [
+    -0.023037,
+    0.003397
+   ],
+   "control": "reset_mem",
+   "mean_diff": -0.008012,
+   "n": 20,
+   "p": "0.813",
+   "treatment": "inherit_mem",
+   "verdict": "NOT SUPPORTED (treatment worse)"
+  }
+ },
+ "evolution": "E142",
+ "experiments": {
+  "FAILED": 9,
+  "PARTIAL": 324,
+  "PREREGISTERED": 22,
+  "REJECTED": 46,
+  "RUNNING": 1,
+  "VERIFICATION_PENDING": 201,
+  "VERIFIED": 1317
+ },
+ "gates": {
+  "BLOCKED": 3,
+  "FAIL": 5,
+  "PARTIAL": 12,
+  "PASS": 19
+ },
+ "generated_at": "2026-11-22T04:41:06Z",
+ "schema": "cain42.e142.public.v1",
+ "status": {
+  "agi": "NOT ESTABLISHED",
+  "independent_reproductions": 0,
+  "neural_weights_modified": false,
+  "official_benchmarks_run_in_e142": 0,
+  "paid_api_usd": 0.0,
+  "rsi": "EXPERIMENTAL"
+ }
+}

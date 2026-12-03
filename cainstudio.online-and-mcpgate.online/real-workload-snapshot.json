@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.real_workload.snapshot.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "REAL_WORKLOAD_ISSUED",
+ "generated_at": "2026-11-28T22:58:10Z",
+ "finding": "A real workload on real third-party source: 240 scikit-learn Python files (4,971,689 bytes), every read through the production MCPGate interceptor with a single-use JIT capability. The naive sk- rule produced 9 hits; a person read all 9 and all are scikit-learn CSS class names (sk-toggleable__label-arrow, sk-text-repr-fallback, sk-estimator-doc-link). A structural rule produced 0. The boundary refused a path escape, an unlisted tool and a replay. This is real code, not customer data; recall is unknown.",
+ "headline": {
+  "files": 240,
+  "bytes": 4971689,
+  "v1_hits": 9,
+  "v2_hits": 0,
+  "false_positives": 9,
+  "precision_v1": 0.0,
+  "recall": "unknown",
+  "p50_us": 11880.417820066214,
+  "p95_us": 28888.525906950235,
+  "boundary_refused": 3,
+  "corpus": "real third-party source (scikit-learn installed package)"
+ },
+ "seal": "OMEGA-000000854",
+ "seal_number": 854,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d192a380b19cc97ee8591cc9af8b60aed69f54cde899961a484d756f5fbef23c",
+ "verifier": "verify_real_offline.py",
+ "verifier_checks": "22/22",
+ "tamper": "4/4 rejected",
+ "external_review": "NOT_OBTAINED",
+ "evidence": "https://clawx.click/evidence/real-workload-sklearn-secret-scan-2026-11-29/",
+ "model_calls": 0,
+ "api_cost_usd": 0.0
+}

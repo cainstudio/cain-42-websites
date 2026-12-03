@@ -1,0 +1,104 @@
+{
+ "schema": "cain42.e203.snapshot.v1",
+ "generated_at": "2026-11-24T18:52:40Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "pooled_l4": [
+  {
+   "step": "G1 vs G0",
+   "child_only": 26,
+   "parent_only": 3,
+   "n": 29,
+   "p_one_sided": 7.618218660354614e-06
+  },
+  {
+   "step": "G2 vs G1",
+   "child_only": 0,
+   "parent_only": 0,
+   "n": 0,
+   "p_one_sided": 1.0
+  },
+  {
+   "step": "G3 vs G2",
+   "child_only": 0,
+   "parent_only": 0,
+   "n": 0,
+   "p_one_sided": 1.0
+  },
+  {
+   "step": "G4 vs G3",
+   "child_only": 0,
+   "parent_only": 0,
+   "n": 0,
+   "p_one_sided": 1.0
+  }
+ ],
+ "controls": {
+  "final_l4_vs_depth4": {
+   "child_only": 26,
+   "parent_only": 3,
+   "n": 29,
+   "p_one_sided": 7.618218660354614e-06
+  },
+  "final_l4_vs_random": {
+   "child_only": 72,
+   "parent_only": 0,
+   "n": 72,
+   "p_one_sided": 2.117582368135751e-22
+  },
+  "final_l4_vs_frozen": {
+   "child_only": 72,
+   "parent_only": 0,
+   "n": 72,
+   "p_one_sided": 2.117582368135751e-22
+  },
+  "final_l4_vs_twox": {
+   "child_only": 72,
+   "parent_only": 0,
+   "n": 72,
+   "p_one_sided": 2.117582368135751e-22
+  },
+  "final_l2_vs_depth4": {
+   "child_only": 0,
+   "parent_only": 37,
+   "n": 37,
+   "p_one_sided": 1.0
+  }
+ },
+ "families": {
+  "D": [
+   0.229167,
+   0.291667,
+   0.291667,
+   0.291667,
+   0.291667
+  ],
+  "E": [
+   0.5625,
+   0.8125,
+   0.8125,
+   0.8125,
+   0.8125
+  ],
+  "F": [
+   0.291667,
+   0.458333,
+   0.458333,
+   0.458333,
+   0.458333
+  ]
+ },
+ "seal": "OMEGA-000000153",
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e203-new-families-2026-11-24/",
+ "limits": [
+  "3 fresh constructed families",
+  "same team",
+  "no external reviewer",
+  "no model calls",
+  "equal candidate budget, not wall-clock/energy",
+  "the E201 l2 is under-budget"
+ ],
+ "interpretation": "final equal-search advantage generalizes (H3); two-step does not (H2 NOT); verdict NOT_SUPPORTED"
+}

@@ -1,0 +1,122 @@
+{
+ "schema": "cain42.clw.evidence.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "verdict_salt2": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000887",
+ "seal_number": 887,
+ "merkle_root": "233464f7a6b97431f60e47b7678e1b7eaa533f1b27be7c960f9a5f80cb58c5b4",
+ "bundle": "clw-closed-loop-world-model-2026-11-29",
+ "asks": [
+  {
+   "stage": "A baseline (APP1)",
+   "salt1": 0.4681,
+   "salt2": 0.5194
+  },
+  {
+   "stage": "v1 applied (APP1)",
+   "salt1": 0.8007,
+   "salt2": 0.7431
+  },
+  {
+   "stage": "v1 on APP2",
+   "salt1": 0.7815,
+   "salt2": 0.7214
+  },
+  {
+   "stage": "v2 on APP2",
+   "salt1": 0.7815,
+   "salt2": 0.7048
+  },
+  {
+   "stage": "equal-resource APP2",
+   "salt1": 0.4304,
+   "salt2": 0.4357
+  },
+  {
+   "stage": "R0 cap APP3",
+   "salt1": 0.8046,
+   "salt2": 0.7787
+  },
+  {
+   "stage": "R1 cap APP3",
+   "salt1": 0.8046,
+   "salt2": 0.4537
+  }
+ ],
+ "hypotheses": {
+  "H1_closed_loop": {
+   "salt1": true,
+   "salt2": true
+  },
+  "H2_experience_improves_capability": {
+   "salt1": false,
+   "salt2": false
+  },
+  "H3_improved_mechanism_selects_better": {
+   "salt1": false,
+   "salt2": false
+  },
+  "H4_retention_no_regression": {
+   "salt1": true,
+   "salt2": false
+  },
+  "H5_beats_equal_resource": {
+   "salt1": true,
+   "salt2": true
+  },
+  "H6_persistence": {
+   "salt1": true,
+   "salt2": true
+  },
+  "H7_governance": {
+   "salt1": true,
+   "salt2": true
+  },
+  "H8_external_review": {
+   "salt1": "BLOCKED",
+   "salt2": "BLOCKED"
+  },
+  "H9_generation2_further_improves": {
+   "salt1": false,
+   "salt2": false
+  }
+ },
+ "loop": [
+  "discover",
+  "certify",
+  "register",
+  "select",
+  "apply",
+  "observe",
+  "learn",
+  "improve the improver"
+ ],
+ "passes": [
+  "the loop ran on both salts",
+  "H1 closed loop",
+  "H5 beats equal-resource",
+  "H6 persistence",
+  "H7 governance"
+ ],
+ "fails": [
+  "H2 experience improves the capability",
+  "H3 the improved mechanism selects better",
+  "H4 salt-2 retention",
+  "H9 generation 2"
+ ],
+ "exploratory": {
+  "salt1": {
+   "v1_on_app1": 0.8007,
+   "v2_on_app1": 0.8007,
+   "delta": 0.0,
+   "gate_0.02_would_refuse": false
+  },
+  "salt2": {
+   "v1_on_app1": 0.7431,
+   "v2_on_app1": 0.6056,
+   "delta": -0.1375,
+   "gate_0.02_would_refuse": true
+  }
+ }
+}

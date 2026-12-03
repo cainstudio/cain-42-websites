@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e355a.snapshot.v1",
+ "evolution": "E355-A",
+ "parent_evolution": "E354-P",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T12:44:32Z",
+ "verdict": "LIVE_LEDGER_ANCHORED",
+ "headline": {
+  "cluster": "cain-mr-03",
+  "heads": {
+   "A": "82fa2192d22765e2a6a600770536d4c28cbc2085a8f7ca9857f004f2a4de2d71",
+   "B": "f2a35593a74b5baf12f2877aabb62fc9505ef0ddb0e4d6d2bd0893b57906fa76"
+  },
+  "A": {
+   "sequence": 803646,
+   "verdict": "NOTARIZED"
+  },
+  "B": {
+   "sequence": 803652,
+   "verdict": "NOTARIZED"
+  },
+  "tampered": "NOT_VERIFIED",
+  "replay": "NOTARIZED"
+ },
+ "hypotheses": {
+  "H1_live_anchor_accepted": "SUPPORTED",
+  "H2_quorum_receipt": "SUPPORTED",
+  "H3_offline_verification": "SUPPORTED",
+  "H4_tampered_head_rejected": "SUPPORTED",
+  "H5_distinct_heads": "SUPPORTED",
+  "H6_replay_binds_a": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000369",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f713b58688e406eed68ec897445af134e516e47ac6506529eecad5cc370510bb",
+ "bundle": "https://clawx.click/evidence/e355a-pbft-anchored-ledger-2026-11-26/",
+ "verifier_checks": "35/35",
+ "tamper": "17/17 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live operational anchor: the cluster was reachable at run time; the study is not reproducible offline (the receipts are).",
+  "The cluster is cain-mr-03, operational but quarantined for customer anchoring; this is a study anchor, not a safety claim or a customer anchor.",
+  "The receipts prove a 4-replica quorum ordered and committed the digest; they do not prove what the digest is a hash of, nor the wall-clock time.",
+  "The API key is read from .env and never written to the report or bundle; request ids are random.",
+  "One host for the ledger; the cluster is vendor-operated in one administrative domain.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

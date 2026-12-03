@@ -1,0 +1,225 @@
+/* CAIN-42 homepage evidence theme — NAVY + GOLD (owner directive 2026-11-27).
+
+   Scope: ONLY the evidence blocks (`.om`) on the cainstudio.online homepage — the area that
+   starts directly under the AGI–RSI evidence portal (`#cain-portal`) and the five-arm mark.
+   Every published AGI-RSI evidence block (`.om`, `#eNNN-front`, `#eNNNm-front`, `#smr-front`, ...)
+   lives on that page, so future evidence publishes inherit this theme automatically.
+
+   Theme: deep navy surfaces, gold accent text. The prominent gold text carries a slight neon
+   glow pulse. Semantic state colours stay real (green pass / amber warn / red fail) — gold is the
+   accent, never a status.
+
+   Scoped with :has() + higher specificity, so it wins over omega-seal.css (which the blocks
+   re-include inside the body later) without !important and without disturbing any block's inline
+   font-size hints. Fallback colours are inlined so the theme also renders on a page that does
+   not define the cain42.css custom properties. */
+
+:root {
+  --hev-navy: #060a17;
+  --hev-navy-raised: #0c1730;
+  --hev-navy-sunken: #040814;
+  --hev-gold: #f7c948;
+  --hev-gold-soft: #ffe08a;
+  --hev-line: rgba(247, 201, 72, .28);
+}
+
+/* Layout: fill the screen exactly like the rest of the homepage. omega-seal.css caps
+   `.om-wrap` at 1080px, which left the evidence blocks bunched in a narrow centre column on
+   laptops. home-fullwidth.css makes the page full-bleed with --home-gutter
+   (clamp(16px, 3vw, 56px)); mirror that here so the evidence edges line up with every other
+   section. */
+body#cain-home .om {
+  padding-left: var(--home-gutter, 16px);
+  padding-right: var(--home-gutter, 16px);
+}
+body#cain-home .om-wrap { max-width: none; }
+
+body#cain-home .om {
+  --om-bg: var(--hev-navy);
+  --om-card: var(--hev-navy-raised);
+  --om-line: var(--hev-line);
+  --om-gold: var(--hev-gold);
+  --om-ok: var(--st-live, #22c55e);
+  --om-no: var(--st-fail, #f87171);
+  --om-ink: var(--text, #eef1f8);
+  --om-dim: var(--text-dim, #a3adc8);
+  background:
+    radial-gradient(1200px 420px at 50% -120px, rgba(247, 201, 72, .07), transparent 65%),
+    linear-gradient(180deg, #081027 0%, #060a17 58%, #05091a 100%);
+  border-bottom: 1px solid var(--hev-line);
+  color: var(--om-ink);
+}
+
+/* Gold text: kicker, headings, big numbers, portal-style labels and inline links. */
+body#cain-home .om :is(.om-kicker, .om-t, h2, h3, .om-ph) {
+  color: var(--hev-gold);
+}
+body#cain-home .om p.om-kicker { color: var(--hev-gold); }
+body#cain-home .om .om-big:not(.ok):not(.no):not(.info) { color: var(--hev-gold); }
+body#cain-home .om a { color: var(--hev-gold); }
+body#cain-home .om a:hover { color: var(--hev-gold-soft); }
+body#cain-home .om p,
+body#cain-home .om li { color: var(--text-dim, #a3adc8); }
+/* Keep the label lines distinct from body copy (they are <p> too). */
+body#cain-home .om p.om-foot { color: var(--text-faint, #7d88a6); }
+body#cain-home .om p.om-ph { color: var(--hev-gold); }
+body#cain-home .om .dim { color: var(--text-faint, #7d88a6); }
+
+/* Slight neon glow pulse on the prominent gold text (owner directive 2026-11-27).
+   Static glow is the fallback; reduced-motion visitors keep the glow and lose only the pulse. */
+body#cain-home .om :is(.om-kicker, .om-t, h2, h3, .om-ph) {
+  text-shadow: 0 0 6px rgba(247, 201, 72, .22);
+}
+body#cain-home .om .om-big:not(.ok):not(.no):not(.info) {
+  text-shadow: 0 0 8px rgba(247, 201, 72, .26);
+}
+@media (prefers-reduced-motion: no-preference) {
+  body#cain-home .om :is(.om-kicker, .om-t, h2, h3, .om-ph),
+  body#cain-home .om .om-big:not(.ok):not(.no):not(.info) {
+    animation: hev-gold-pulse 4.6s ease-in-out infinite;
+  }
+}
+@keyframes hev-gold-pulse {
+  0%, 100% { text-shadow: 0 0 5px rgba(247, 201, 72, .20); }
+  50% {
+    text-shadow:
+      0 0 3px rgba(255, 236, 170, .55),
+      0 0 12px rgba(247, 201, 72, .42),
+      0 0 24px rgba(247, 201, 72, .16);
+  }
+}
+
+/* Cards: raised navy panels with a gold hairline on the left, like site cards. */
+body#cain-home .om-card {
+  background: linear-gradient(160deg, #0d1730 0%, #0a1226 100%);
+  border: 1px solid rgba(247, 201, 72, .20);
+  border-left: 3px solid rgba(247, 201, 72, .85);
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, .35), 0 0 18px rgba(247, 201, 72, .05);
+}
+body#cain-home .om-big.ok { color: var(--st-live, #22c55e); }
+body#cain-home .om-big.no { color: var(--st-fail, #f87171); }
+body#cain-home .om-big.info { color: var(--accent-2, #ff8a80); }
+
+/* Code, preformatted blocks, sealed payloads. */
+body#cain-home .om code,
+body#cain-home .om-pre,
+body#cain-home .om-seal {
+  background: var(--hev-navy-sunken);
+  border: 1px solid rgba(247, 201, 72, .18);
+  color: var(--text, #eef1f8);
+}
+body#cain-home .om-foot { color: var(--text-faint, #7d88a6); }
+body#cain-home .om-scope { color: var(--text-dim, #a3adc8); }
+
+/* State panels keep their structure and their real green/amber semantics. */
+body#cain-home .om-proof {
+  border: 2px solid var(--line-strong, #2a3866);
+  background: var(--hev-navy-sunken);
+}
+body#cain-home .om-proof h3,
+body#cain-home .om-proof a { color: var(--hev-gold); }
+body#cain-home .om-arg { border-color: rgba(247, 201, 72, .55); }
+body#cain-home .om-lim { border-color: rgba(247, 201, 72, .18); }
+
+/* Badges: keep the semantic colours (green pass / red fail / grey unknown). */
+body#cain-home .om-badge.y { background: var(--st-live-bg, #0f2a20); color: var(--st-live, #22c55e); }
+body#cain-home .om-badge.n { background: var(--st-fail-bg, #3a0f18); color: var(--st-fail, #f87171); }
+body#cain-home .om-badge.w { background: var(--st-none-bg, #1e2b4d); color: var(--st-none, #93a7d8); }
+
+/* Seal icons: gold, with the same subtle glow pulse as the gold text. */
+body#cain-home .om-sealicon {
+  filter: drop-shadow(0 0 4px rgba(247, 201, 72, .45));
+}
+body#cain-home .om-head svg,
+body#cain-home .om-pi {
+  filter: drop-shadow(0 0 14px rgba(247, 201, 72, .45));
+}
+body#cain-home .om-pbig .om-pi { animation: hev-gold-icon-glow 3.2s ease-in-out infinite; }
+@keyframes hev-gold-icon-glow {
+  50% { filter: drop-shadow(0 0 26px rgba(247, 201, 72, .75)); }
+}
+
+/* Rotating-portal / table fragments that hardcode amber, green or blue. */
+body#cain-home .om-bt { background: #101c3a; }
+body#cain-home .om-bf { background: linear-gradient(90deg, #b8860b, #f7c948, #ffe08a); }
+body#cain-home .om-t th,
+body#cain-home .om-t td { border-bottom-color: rgba(247, 201, 72, .18); }
+body#cain-home .om-t th { color: var(--hev-gold); }
+
+/* Live lab: navy surfaces, gold steps, green/red outcomes. */
+body#cain-home .om-lab {
+  border: 2px solid rgba(247, 201, 72, .55);
+  background: var(--hev-navy-sunken);
+}
+body#cain-home .om-lab h3 { color: var(--hev-gold); }
+body#cain-home .om-step {
+  background: #0b1630;
+  border: 1px solid rgba(247, 201, 72, .20);
+  color: var(--text-dim, #a3adc8);
+}
+body#cain-home .om-step.on {
+  color: var(--hev-gold);
+  border-color: var(--hev-gold);
+  background: rgba(247, 201, 72, .10);
+  box-shadow: 0 0 0 2px rgba(247, 201, 72, .25);
+}
+body#cain-home .om-step.yes { color: var(--st-live, #22c55e); background: var(--st-live-bg, #0f2a20); border-color: var(--st-live, #22c55e); }
+body#cain-home .om-step.no { color: var(--st-fail, #f87171); background: var(--st-fail-bg, #3a0f18); border-color: var(--st-fail, #f87171); }
+body#cain-home .om-ctrl select,
+body#cain-home .om-ctrl button {
+  border: 1px solid rgba(247, 201, 72, .22);
+  background: #0b1630;
+  color: var(--text, #eef1f8);
+}
+body#cain-home .om-ctrl button.primary { background: var(--hev-gold); color: #1b1405; border-color: var(--hev-gold); }
+body#cain-home .om-ctrl button.go { background: var(--st-live-bg, #0f2a20); color: var(--st-live, #22c55e); border-color: var(--st-live, #22c55e); }
+body#cain-home .om-ctrl button.bad { background: var(--st-fail-bg, #3a0f18); color: var(--st-fail, #f87171); border-color: var(--st-fail, #f87171); }
+body#cain-home .om-log {
+  background: var(--hev-navy-sunken);
+  border: 1px solid rgba(247, 201, 72, .18);
+  color: var(--text-dim, #a3adc8);
+}
+body#cain-home .om-log div { border-bottom: 1px dashed rgba(247, 201, 72, .14); }
+body#cain-home .om-log .y { color: var(--st-live, #22c55e); }
+body#cain-home .om-log .n { color: var(--st-fail, #f87171); }
+body#cain-home .om-log .i { color: var(--accent-2, #ff8a80); }
+body#cain-home .om-timer { color: var(--hev-gold-soft); }
+
+/* Remaining homepage sections that still hard-code a 1040-1320px cap (inline styles or their own
+   CSS): the E111-E124 evidence sections, the long-horizon/A75/trustbar/open/whatsnew bands, the
+   E157-E176 blocks, the story panels and the footer. home-fullwidth.css only widens `.c42-wrap`
+   and a few named wrappers, so these were left as narrow centred boxes on laptops. Parent elements
+   have no horizontal padding, so use the same --home-gutter as the rest of the page. */
+body#cain-home :is(
+  #cain-longhorizon,
+  #agi-benchmarks, #e115-interim, #e114-lab, #e113-collective, #agi-lab-2,
+  #e111, #e116-lab, #e117, #e118, #e119, #e121, #e123, #e124,
+  #cain-leaderboard, #e124-rank, #e124-live,
+  #cain-compounding-core, #cain-rsi-engineer-lab,
+  #cain-e176, #cain-e171, #cain-e161, #cain-e160, #cain-e159, #cain-e158, #cain-e157,
+  .a75l, .vg-wrap, #pl-evidence, .gvc-wrap, .e239-story,
+  .cf-wrap, .tb-wrap, .c42-whatsnew,
+  #cain-e142 .w, #cain-e143 .w, #cain-restore .w
+) {
+  max-width: none !important;
+  width: 100%;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: var(--home-gutter, 16px) !important;
+  padding-right: var(--home-gutter, 16px) !important;
+  box-sizing: border-box;
+}
+
+/* These wrappers sit inside a section that already adds 16px; add only the difference so the
+   total gutter still equals --home-gutter. */
+body#cain-home :is(.op-wrap, .fop-in, .otl-wrap, .e75p-wrap,
+  .cp-w, .rsi-w, .e150-w, .e150v-h, .e150v-g, .e151-w, .e149-w, .e149v-h, .e149v-grid,
+  #cain-e148 .w) {
+  max-width: none !important;
+  width: 100%;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: max(0px, calc(var(--home-gutter, 16px) - 16px)) !important;
+  padding-right: max(0px, calc(var(--home-gutter, 16px) - 16px)) !important;
+  box-sizing: border-box;
+}

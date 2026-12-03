@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Planner - Governed Planning Layer · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+ :root {
+  --bg: #090c12; --panel: #11151f; --panel-2: #151a26; --border: #1f2531;
+  --text: #eef1f6; --text-dim: #c7cdd9; --muted: #7c8598; --muted-dim: #5b6479;
+  --accent: #5b8cff; --accent-soft: #5b8cff26; --accent2: #ef0a22; --accent2-soft: #ef0a2222;
+  --price: #ffd166; --danger: #ff6b6b; --success: #22c55e; --warning: #f59e0b;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, Inter, system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+ .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+ header { border-bottom: 1px solid var(--border); padding: 14px 0; position: sticky; top: 0; background: rgba(9,12,18,0.95); backdrop-filter: blur(10px); z-index: 50; }
+ header .wrap { display: flex; align-items: center; justify-content: space-between; }
+ .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.95rem; }
+ .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 6px var(--success); }
+ .nav-links { display: flex; gap: 20px; font-size: 0.85rem; color: var(--text-dim); }
+ .nav-links a:hover { color: var(--text); }
+
+ .hero { padding: 50px 0 30px; text-align: center; }
+ .hero .badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; }
+ .hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 14px; letter-spacing: -0.02em; }
+ .hero h1 span { background: linear-gradient(90deg, var(--accent), #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+ .hero p { color: var(--muted); font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+
+ .demo-section { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin: 24px 0; }
+ .demo-section h2 { font-size: 1.05rem; margin: 0 0 6px; }
+ .demo-section > p { color: var(--muted); font-size: 0.88rem; margin: 0 0 18px; }
+
+ .tabs { display: flex; gap: 4px; margin-bottom: 20px; background: var(--panel-2); padding: 4px; border-radius: 8px; }
+ .tab { padding: 10px 16px; border-radius: 6px; border: none; background: transparent; color: var(--text-dim); font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
+ .tab.active { background: var(--panel); color: var(--text); }
+ .tab:hover:not(.active) { color: var(--text); }
+
+ .form-grid { display: grid; gap: 12px; }
+ .form-row { display: flex; gap: 12px; flex-wrap: wrap; }
+ .form-row > * { flex: 1; min-width: 200px; }
+ input, select, textarea { padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; width: 100%; }
+ textarea { min-height: 90px; font-family: var(--mono); resize: vertical; }
+ button { padding: 11px 18px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 0.88rem; transition: all 0.15s; }
+ .btn-primary { background: var(--accent); color: white; }
+ .btn-primary:hover { filter: brightness(1.1); }
+ .btn-secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+ .btn-danger { background: var(--accent2); color: white; }
+
+ .demo-result { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 18px; font-family: var(--mono); font-size: 0.82rem; max-height: 450px; overflow-y: auto; margin-top: 16px; }
+ .demo-result pre { margin: 0; white-space: pre-wrap; word-break: break-all; }
+
+ .verdict { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 20px; font-weight: 700; font-size: 0.82rem; }
+ .verdict.approved { background: rgba(34,197,94,0.15); color: var(--success); border: 1px solid rgba(34,197,94,0.3); }
+ .verdict.pending { background: rgba(245,158,11,0.15); color: var(--warning); border: 1px solid rgba(245,158,11,0.3); }
+ .verdict.rejected { background: rgba(239,10,34,0.15); color: var(--accent2); border: 1px solid rgba(239,10,34,0.3); }
+ .verdict.generated { background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); }
+ .verdict.executing { background: rgba(167,139,250,0.15); color: #a78bfa; border: 1px solid rgba(167,139,250,0.3); }
+
+ .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin: 20px 0; }
+ .stat-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px; text-align: center; }
+ .stat-value { font-size: 1.5rem; font-weight: 700; font-family: var(--mono); color: var(--accent); }
+ .stat-value.success { color: var(--success); }
+ .stat-value.warning { color: var(--warning); }
+ .stat-value.danger { color: var(--danger); }
+ .stat-label { font-size: 0.72rem; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+ .plan-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin: 10px 0; }
+ .plan-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+ .plan-id { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+ .plan-goal { font-weight: 600; margin: 6px 0; }
+ .plan-meta { display: flex; gap: 14px; font-size: 0.78rem; color: var(--muted); flex-wrap: wrap; }
+ .plan-meta span { display: flex; align-items: center; gap: 4px; }
+
+ .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+ .feature-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+ .feature-card h3 { font-size: 0.95rem; margin: 0 0 8px; color: var(--accent); }
+ .feature-card p { font-size: 0.83rem; color: var(--muted); margin: 0; }
+
+ .lifecycle { display: flex; gap: 0; margin: 16px 0; overflow-x: auto; padding-bottom: 8px; }
+ .lifecycle-step { display: flex; flex-direction: column; align-items: center; min-width: 90px; position: relative; }
+ .lifecycle-step::before { content: ''; position: absolute; top: 14px; left: -50%; width: 100%; height: 2px; background: var(--border); z-index: 0; }
+ .lifecycle-step:first-child::before { display: none; }
+ .lifecycle-dot { width: 28px; height: 28px; border-radius: 50%; background: var(--panel-2); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 700; z-index: 1; }
+ .lifecycle-dot.active { background: var(--accent); border-color: var(--accent); color: white; }
+ .lifecycle-dot.complete { background: var(--success); border-color: var(--success); color: white; }
+ .lifecycle-label { font-size: 0.65rem; color: var(--muted); margin-top: 6px; text-align: center; max-width: 80px; }
+
+ .detail-section { margin: 20px 0; }
+ .detail-section h4 { font-size: 0.9rem; margin: 0 0 10px; color: var(--text-dim); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+ .detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+ .detail-item { background: var(--panel-2); border-radius: 8px; padding: 10px 12px; }
+ .detail-item .label { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+ .detail-item .value { font-size: 0.88rem; margin-top: 2px; font-family: var(--mono); }
+
+ .steps-list { display: flex; flex-direction: column; gap: 8px; }
+ .step-item { background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 12px; display: flex; gap: 12px; align-items: flex-start; }
+ .step-num { width: 24px; height: 24px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; flex-shrink: 0; }
+ .step-content { flex: 1; min-width: 0; }
+ .step-action { font-weight: 600; font-size: 0.88rem; }
+ .step-meta { font-size: 0.75rem; color: var(--muted); margin-top: 3px; }
+ .step-deps { font-size: 0.72rem; color: var(--muted-dim); margin-top: 3px; font-family: var(--mono); }
+
+ .error { color: var(--danger); font-size: 0.85rem; margin-top: 8px; }
+ .notice { background: rgba(245,158,11,0.1); border: 1px solid rgba(245,158,11,0.3); border-radius: 8px; padding: 12px; font-size: 0.85rem; color: var(--warning); margin: 12px 0; }
+
+ footer { border-top: 1px solid var(--border); padding: 20px 0; margin-top: 40px; }
+ footer p { color: var(--muted); font-size: 0.83rem; margin: 0; }
+
+ .hidden { display: none; }
+ .empty-state { text-align: center; padding: 40px; color: var(--muted); }
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Planner - Governed Planning Layer · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Planner - Governed Planning Layer · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+
+<main class="wrap">
+ <section class="hero">
+  <div class="badge">Product #15 — Now Available</div>
+  <h1>CAIN <span>Planner</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Turn agent goals into explicit, verifiable, governed execution plans. Memory tells what you know. Skills tell what you can do. Planner determines how.</p>
+ </section>
+
+ <section class="demo-section">
+  <h2>Planner Statistics</h2>
+  <div class="stats-grid" id="statsGrid">
+   <div class="stat-card">
+    <div class="stat-value" id="stat-total">-</div>
+    <div class="stat-label">Total Plans</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value success" id="stat-active">-</div>
+    <div class="stat-label">Active</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value warning" id="stat-pending">-</div>
+    <div class="stat-label">Pending</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-completed">-</div>
+    <div class="stat-label">Completed</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="demo-section">
+  <h2>Plan Lifecycle</h2>
+  <div class="lifecycle" id="lifecycle">
+   <div class="lifecycle-step">
+    <div class="lifecycle-dot" id="dot-DRAFT">1</div>
+    <div class="lifecycle-label">DRAFT</div>
+   </div>
+   <div class="lifecycle-step">
+    <div class="lifecycle-dot" id="dot-GENERATED">2</div>
+    <div class="lifecycle-label">GENERATED</div>
+   </div>
+   <div class="lifecycle-step">
+    <div class="lifecycle-dot" id="dot-VERIFIED">3</div>
+    <div class="lifecycle-label">VERIFIED</div>
+   </div>
+   <div class="lifecycle-step">
+    <div class="lifecycle-dot" id="dot-PENDING_APPROVAL">4</div>
+    <div class="lifecycle-label">PENDING</div>
+   </div>
+   <div class="lifecycle-step">
+    <div class="lifecycle-dot" id="dot-APPROVED">5</div>
+    <div class="lifecycle-label">APPROVED</div>
+   </div>
+   <div class="lifecycle-step">
+    <div class="lifecycle-dot" id="dot-EXECUTING">6</div>
+    <div class="lifecycle-label">EXECUTING</div>
+   </div>
+   <div class="lifecycle-step">
+    <div class="lifecycle-dot" id="dot-COMPLETED">7</div>
+    <div class="lifecycle-label">COMPLETED</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="demo-section">
+  <h2>Plan Operations</h2>
+  <div class="tabs">
+   <button class="tab active" data-cain-h="h1">Create Plan</button>
+   <button class="tab" data-cain-h="h2">List Plans</button>
+   <button class="tab" data-cain-h="h3">Plan Detail</button>
+   <button class="tab" data-cain-h="h4">Candidates</button>
+  </div>
+
+  <div id="tab-create">
+   <p>Generate an execution plan from a goal. Planner integrates with Memory, Skills, ActionProof, and Governance.</p>
+   <div class="form-grid">
+    <div class="form-row">
+     <input type="text" id="goal" placeholder="Goal (e.g., resolve customer refund)" value="resolve customer refund">
+     <select aria-label="Planning mode" id="mode">
+      <option value="BALANCED">BALANCED</option>
+      <option value="SAFE">SAFE (lowest risk)</option>
+      <option value="COST">COST (optimize budget)</option>
+      <option value="LATENCY">LATENCY (fastest)</option>
+      <option value="DIRECT">DIRECT (shortest path)</option>
+      <option value="EXPLORATORY">EXPLORATORY (multiple candidates)</option>
+     </select>
+    </div>
+    <input type="text" id="intent" placeholder="Intent (e.g., process_customer_request)" value="process_customer_request">
+    <textarea id="constraints" aria-label="Constraints (JSON)" placeholder='Constraints JSON&#10;[{"type": "NEVER", "action": "shell"}, {"type": "NEVER", "action": "external_email"}, {"type": "MUST", "action": "obtain_human_approval"}]'>[{"type": "NEVER", "action": "shell"}, {"type": "NEVER", "action": "external_email"}, {"type": "MUST", "action": "obtain_human_approval"}]</textarea>
+    <textarea id="skills" aria-label="Available Skills (JSON)" placeholder='Available Skills JSON&#10;[{"skill_urn": "urn:cain:skill:crm.lookup:v1", "version": "v1", "status": "ACTIVE"}]'>[{"skill_urn": "urn:cain:skill:crm.lookup:v1", "version": "v1", "status": "ACTIVE"}]</textarea>
+    <textarea id="memories" aria-label="Relevant Memories (JSON)" placeholder='Relevant Memories JSON&#10;[{"item_id": "mem1", "text": "Customer prefers email contact"}]'>[{"item_id": "mem1", "text": "Customer prefers email contact"}]</textarea>
+    <button class="btn-primary" data-cain-h="h5">Generate Plan</button>
+   </div>
+   <div id="create-result"></div>
+  </div>
+
+  <div id="tab-list" class="hidden">
+   <div class="form-row">
+    <input type="text" id="filter-agent" placeholder="Filter by agent ID (optional)">
+    <select aria-label="Filter by plan state" id="filter-state">
+     <option value="">All states</option>
+     <option value="DRAFT">DRAFT</option>
+     <option value="GENERATED">GENERATED</option>
+     <option value="VERIFIED">VERIFIED</option>
+     <option value="PENDING_APPROVAL">PENDING_APPROVAL</option>
+     <option value="APPROVED">APPROVED</option>
+     <option value="EXECUTING">EXECUTING</option>
+     <option value="COMPLETED">COMPLETED</option>
+     <option value="REJECTED">REJECTED</option>
+    </select>
+    <button class="btn-primary" data-cain-h="h6">List Plans</button>
+   </div>
+   <div id="plans-list"></div>
+  </div>
+
+  <div id="tab-detail" class="hidden">
+   <div class="form-row">
+    <input type="text" id="detail-plan-id" placeholder="Plan ID">
+    <button class="btn-primary" data-cain-h="h7">Load Plan</button>
+   </div>
+   <div id="plan-detail"></div>
+  </div>
+
+  <div id="tab-candidates" class="hidden">
+   <p>Generate multiple candidate plans and compare them. Exploratory mode produces 3 candidates.</p>
+   <div class="form-grid">
+    <input type="text" id="cand-goal" placeholder="Goal" value="resolve customer refund">
+    <input type="text" id="cand-intent" placeholder="Intent" value="process_customer_request">
+    <textarea id="cand-skills" aria-label="Available skills (JSON)" placeholder='Available Skills JSON&#10;[{"skill_urn": "urn:cain:skill:crm.lookup:v1", "version": "v1", "status": "ACTIVE"}]'>[{"skill_urn": "urn:cain:skill:crm.lookup:v1", "version": "v1", "status": "ACTIVE"}]</textarea>
+    <button class="btn-primary" data-cain-h="h8">Generate Candidates</button>
+   </div>
+   <div id="candidates-result"></div>
+  </div>
+ </section>
+
+ <section class="feature-grid">
+  <div class="feature-card">
+   <h3>Governed Planning</h3>
+   <p>Every plan is explicit, versioned, and inspectable. Planning is NOT authorization - CAIN decides whether to execute.</p>
+  </div>
+  <div class="feature-card">
+   <h3>Memory Integration</h3>
+   <p>Relevant memories influence planning. Planner tracks which memories were used, rejected, or found contradictory.</p>
+  </div>
+  <div class="feature-card">
+   <h3>Skills Integration</h3>
+   <p>Only ACTIVE skills with valid versions are used. Skill version pinning - no floating "latest" references.</p>
+  </div>
+  <div class="feature-card">
+   <h3>ActionProof Verification</h3>
+   <p>Every plan is verified against formal constraints. UNKNOWN is never treated as ALLOW.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>CAIN Planner — Governed Planning Layer for Autonomous Agents</p>
+ </div>
+</footer>
+
+<script>
+const API = '/fabric/plans';
+const TENANT = 'demo-tenant';
+
+// Reading works in the shared demo tenant without a key. Creating or changing plans needs the signed-in user's API key
+// (the gateway refuses anonymous writes); with a key the gateway takes the tenant from it, so none is declared here.
+let CAIN_KEY = '';
+try { CAIN_KEY = localStorage.getItem('cainstudio_api_key') || localStorage.getItem('cain_api_key') || ''; } catch (e) {}
+
+function getHeaders() {
+ const h = { 'Content-Type': 'application/json', 'X-Agent-ID': 'planner-dashboard' };
+ if (CAIN_KEY) h['X-API-Key'] = CAIN_KEY; else h['X-Tenant-ID'] = TENANT;
+ return h;
+}
+
+function showTab(name) {
+ document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+ document.querySelectorAll('[id^="tab-"]').forEach(t => t.classList.add('hidden'));
+ document.getElementById('tab-' + name).classList.remove('hidden');
+ event.target.classList.add('active');
+}
+
+function getStateClass(state) {
+ const map = {
+  'DRAFT': '', 'GENERATED': 'generated', 'VALIDATING': '',
+  'SECURITY_REVIEW': 'pending', 'VERIFIED': 'approved',
+  'PENDING_APPROVAL': 'pending', 'APPROVED': 'approved',
+  'EXECUTING': 'executing', 'COMPLETED': 'complete',
+  'REJECTED': 'rejected', 'SUSPENDED': 'rejected',
+  'CANCELLED': 'rejected', 'SUPERSEDED': 'rejected',
+  'INVALIDATED': 'rejected'
+ };
+ return map[state] || '';
+}
+
+function renderPlanCard(plan) {
+ const stateClass = getStateClass(plan.state);
+ const steps = Array.isArray(plan.steps) ? plan.steps.length : 0;
+ const skills = Array.isArray(plan.skill_dependencies) ? plan.skill_dependencies.length : 0;
+
+ return `
+  <div class="plan-card">
+   <div class="plan-card-header">
+    <div>
+     <div class="plan-id">${plan.plan_id} (${plan.version})</div>
+     <div class="plan-goal">${escapeHtml(plan.goal)}</div>
+    </div>
+    <span class="verdict ${stateClass}">${plan.state}</span>
+   </div>
+   <div class="plan-meta">
+    <span>Mode: ${plan.mode}</span>
+    <span>Steps: ${steps}</span>
+    <span>Skills: ${skills}</span>
+    <span>Verdict: ${plan.verdict}</span>
+   </div>
+  </div>`;
+}
+
+function escapeHtml(text) {
+ if (!text) return '';
+ const div = document.createElement('div');
+ div.textContent = text;
+ return div.innerHTML;
+}
+
+function renderPlanDetail(plan) {
+ if (!plan || !plan.plan_id) {
+  return '<div class="empty-state">No plan loaded</div>';
+ }
+
+ const stateClass = getStateClass(plan.state);
+ const steps = Array.isArray(plan.steps) ? plan.steps : [];
+
+ let stepsHtml = steps.map((s, i) => {
+  const stepId = s.step_id || `step_${i}`;
+  const action = s.action || 'unknown';
+  const skill = s.skill ? ` (${s.skill}${s.skill_version ? ':' + s.skill_version : ''})` : '';
+  const deps = s.dependencies && s.dependencies.length ? `Depends: ${s.dependencies.join(', ')}` : '';
+  const risk = s.risk_classification || 'low';
+
+  return `
+   <div class="step-item">
+    <div class="step-num">${i + 1}</div>
+    <div class="step-content">
+     <div class="step-action">${escapeHtml(action)}${escapeHtml(skill)}</div>
+     <div class="step-meta">Risk: ${risk} | Budget: $${(s.budget_estimate || 0).toFixed(4)}</div>
+     ${deps ? `<div class="step-deps">${escapeHtml(deps)}</div>` : ''}
+    </div>
+   </div>`;
+ }).join('');
+
+ const memLineage = Array.isArray(plan.memory_lineage) ? plan.memory_lineage : [];
+ const memHtml = memLineage.length ? memLineage.map(m =>
+  `<div class="detail-item"><div class="label">${escapeHtml(m.item_id || 'unknown')}</div><div class="value">${escapeHtml((m.text || '').substring(0, 50))}... <span style="color:${m.verdict === 'HEALTHY' ? 'var(--success)' : 'var(--warning)'}">${m.verdict}</span></div></div>`
+ ).join('') : '<div class="detail-item"><div class="value">No memories used</div></div>';
+
+ const skillDeps = Array.isArray(plan.skill_dependencies) ? plan.skill_dependencies : [];
+ const skillHtml = skillDeps.length ? skillDeps.map(s =>
+  `<div class="detail-item"><div class="label">Skill</div><div class="value" style="font-size:0.78rem">${escapeHtml(s)}</div></div>`
+ ).join('') : '<div class="detail-item"><div class="value">No skills used</div></div>';
+
+ const security = Array.isArray(plan.security_findings) ? plan.security_findings : [];
+ const secHtml = security.length ? security.map(f =>
+  `<div class="detail-item"><div class="label">${escapeHtml(f.type || 'UNKNOWN')}</div><div class="value" style="color:${f.severity === 'critical' ? 'var(--danger)' : 'var(--warning)'}">${escapeHtml(f.detail || '')}</div></div>`
+ ).join('') : '<div class="detail-item"><div class="value" style="color:var(--success)">No security findings</div></div>';
+
+ const apResult = plan.actionproof_result || {};
+ const apHtml = Object.keys(apResult).length ?
+  `<div class="detail-item"><div class="label">ActionProof Verdict</div><div class="value" style="color:${apResult.verdict === 'ALLOW' || apResult.verdict === 'PROCEED' ? 'var(--success)' : apResult.verdict === 'DENY' ? 'var(--danger)' : 'var(--warning)'}">${apResult.verdict || 'NONE'}</div></div>` :
+  '<div class="detail-item"><div class="value">Not verified yet</div></div>';
+
+ return `
+  <div class="detail-section">
+   <h4>Plan Overview</h4>
+   <div class="detail-grid">
+    <div class="detail-item"><div class="label">Plan ID</div><div class="value" style="font-size:0.78rem">${plan.plan_id}</div></div>
+    <div class="detail-item"><div class="label">Version</div><div class="value">${plan.version}</div></div>
+    <div class="detail-item"><div class="label">State</div><div class="value"><span class="verdict ${stateClass}">${plan.state}</span></div></div>
+    <div class="detail-item"><div class="label">Verdict</div><div class="value">${plan.verdict}</div></div>
+    <div class="detail-item"><div class="label">Mode</div><div class="value">${plan.mode}</div></div>
+    <div class="detail-item"><div class="label">Agent</div><div class="value">${escapeHtml(plan.agent_id || 'unknown')}</div></div>
+   </div>
+  </div>
+
+  <div class="detail-section">
+   <h4>Goal & Intent</h4>
+   <div style="background:var(--panel-2);border-radius:8px;padding:12px;">
+    <div style="font-weight:600;margin-bottom:4px;">${escapeHtml(plan.goal)}</div>
+    <div style="font-size:0.83rem;color:var(--muted);">Intent: ${escapeHtml(plan.intent)}</div>
+   </div>
+  </div>
+
+  <div class="detail-section">
+   <h4>Memory Lineage (${memLineage.length})</h4>
+   <div class="detail-grid">${memHtml}</div>
+  </div>
+
+  <div class="detail-section">
+   <h4>Skill Dependencies (${skillDeps.length})</h4>
+   <div class="detail-grid">${skillHtml}</div>
+  </div>
+
+  <div class="detail-section">
+   <h4>Plan Steps (${steps.length})</h4>
+   <div class="steps-list">${stepsHtml}</div>
+  </div>
+
+  <div class="detail-section">
+   <h4>Security Findings (${security.length})</h4>
+   <div class="detail-grid">${secHtml}</div>
+  </div>
+
+  <div class="detail-section">
+   <h4>ActionProof Verification</h4>
+   <div class="detail-grid">${apHtml}</div>
+  </div>
+
+  ${plan.expires_at ? `<div class="notice">Plan expires at: ${plan.expires_at}</div>` : ''}
+
+  <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;">
+   <button data-cain-click="validatePlan" data-cain-arg="${plan.plan_id}" class="btn-secondary">Validate</button>
+   <button data-cain-click="verifyPlan" data-cain-arg="${plan.plan_id}" class="btn-secondary">Verify</button>
+   <button data-cain-click="approvePlan" data-cain-arg="${plan.plan_id}" class="btn-primary">Approve</button>
+   <button data-cain-click="rejectPlan" data-cain-arg="${plan.plan_id}" class="btn-danger">Reject</button>
+   <button data-cain-click="executePlan" data-cain-arg="${plan.plan_id}" class="btn-primary">Execute</button>
+   <button data-cain-click="replanPlan" data-cain-arg="${plan.plan_id}" class="btn-secondary">Replan</button>
+  </div>`;
+}
+
+async function apiCall(method, path, body = null) {
+ const opts = { method, headers: getHeaders() };
+ if (body) opts.body = JSON.stringify(body);
+ const r = await fetch(API + path, opts);
+ if (!r.ok) {
+  if (r.status === 401 && !CAIN_KEY) {
+   throw new Error('Creating or changing plans needs your own workspace. Sign in at /login (or create a free account at /signup), then reload this page.');
+  }
+  const err = await r.json().catch(() => ({ detail: r.statusText }));
+  throw new Error(err.detail || `HTTP ${r.status}`);
+ }
+ return r.json();
+}
+
+async function loadStats() {
+ try {
+  const stats = await apiCall('GET', '/stats');
+  document.getElementById('stat-total').textContent = stats.total_plans || 0;
+  document.getElementById('stat-active').textContent = stats.active_plans || 0;
+  document.getElementById('stat-pending').textContent = stats.pending_approvals || 0;
+
+  const byState = stats.by_state || {};
+  document.getElementById('stat-completed').textContent = byState.COMPLETED || 0;
+
+  ['DRAFT','GENERATED','VERIFIED','PENDING_APPROVAL','APPROVED','EXECUTING','COMPLETED'].forEach(s => {
+   const dot = document.getElementById('dot-' + s);
+   if (dot) {
+    dot.classList.remove('active', 'complete');
+    if (byState[s]) {
+     dot.classList.add(byState[s] > 0 ? 'active' : 'complete');
+    }
+   }
+  });
+ } catch (e) {
+  console.error('Stats error:', e);
+ }
+}
+
+async function createPlan() {
+ const goal = document.getElementById('goal').value;
+ const intent = document.getElementById('intent').value;
+ const mode = document.getElementById('mode').value;
+ let constraints = [];
+ let skills = [];
+ let memories = [];
+
+ try {
+  const cText = document.getElementById('constraints').value.trim();
+  if (cText) constraints = JSON.parse(cText);
+ } catch (e) { alert('Invalid constraints JSON'); return; }
+
+ try {
+  const sText = document.getElementById('skills').value.trim();
+  if (sText) skills = JSON.parse(sText);
+ } catch (e) { alert('Invalid skills JSON'); return; }
+
+ try {
+  const mText = document.getElementById('memories').value.trim();
+  if (mText) memories = JSON.parse(mText);
+ } catch (e) { alert('Invalid memories JSON'); return; }
+
+ try {
+  const plan = await apiCall('POST', '', {
+   goal, intent, mode,
+   constraints,
+   available_skills: skills,
+   relevant_memories: memories,
+   budget: { limit: 10.0 },
+   risk_context: { level: 'medium' }
+  });
+
+  document.getElementById('create-result').innerHTML = `
+   <div class="notice">Plan created: ${plan.plan_id}</div>
+   ${renderPlanDetail(plan)}`;
+  loadStats();
+ } catch (e) {
+  document.getElementById('create-result').innerHTML = `<p class="error">Error: ${escapeHtml(e.message)}</p>`;
+ }
+}
+
+async function listPlans() {
+ const agentId = document.getElementById('filter-agent').value || undefined;
+ const state = document.getElementById('filter-state').value || undefined;
+
+ let url = '?limit=20';
+ if (agentId) url += '&agent_id=' + encodeURIComponent(agentId);
+ if (state) url += '&state=' + encodeURIComponent(state);
+
+ try {
+  const data = await apiCall('GET', url);
+  const plans = data.plans || [];
+
+  if (plans.length === 0) {
+   document.getElementById('plans-list').innerHTML = '<div class="empty-state">No plans found</div>';
+   return;
+  }
+
+  document.getElementById('plans-list').innerHTML = plans.map(renderPlanCard).join('');
+ } catch (e) {
+  document.getElementById('plans-list').innerHTML = `<p class="error">Error: ${escapeHtml(e.message)}</p>`;
+ }
+}
+
+async function getPlan() {
+ const planId = document.getElementById('detail-plan-id').value.trim();
+ if (!planId) { alert('Enter a plan ID'); return; }
+
+ try {
+  const plan = await apiCall('GET', '/' + encodeURIComponent(planId));
+  document.getElementById('plan-detail').innerHTML = renderPlanDetail(plan);
+ } catch (e) {
+  document.getElementById('plan-detail').innerHTML = `<p class="error">Error: ${escapeHtml(e.message)}</p>`;
+ }
+}
+
+async function generateCandidates() {
+ const goal = document.getElementById('cand-goal').value;
+ const intent = document.getElementById('cand-intent').value;
+ let skills = [];
+
+ try {
+  const sText = document.getElementById('cand-skills').value.trim();
+  if (sText) skills = JSON.parse(sText);
+ } catch (e) { alert('Invalid skills JSON'); return; }
+
+ try {
+  const data = await apiCall('POST', '/candidates', {
+   goal, intent, mode: 'EXPLORATORY',
+   available_skills: skills
+  });
+
+  const candidates = data.candidates || [];
+  let html = `<p>Generated ${candidates.length} candidates:</p>`;
+  html += candidates.map((c, i) => `
+   <div class="plan-card">
+    <div class="plan-card-header">
+     <div class="plan-id">Candidate ${i + 1}: ${c.candidate_id}</div>
+    </div>
+    <div class="plan-meta">
+     <span>Steps: ${c.comparison.step_count}</span>
+     <span>Cost: $${c.comparison.cost_estimate.toFixed(4)}</span>
+     <span>Risk: ${c.comparison.risk_level}</span>
+     <span>Success: ${(c.comparison.success_probability * 100).toFixed(0)}%</span>
+    </div>
+   </div>`).join('');
+
+  document.getElementById('candidates-result').innerHTML = html;
+ } catch (e) {
+  document.getElementById('candidates-result').innerHTML = `<p class="error">Error: ${escapeHtml(e.message)}</p>`;
+ }
+}
+
+async function validatePlan(planId) {
+ try {
+  const plan = await apiCall('POST', `/${encodeURIComponent(planId)}/validate`);
+  document.getElementById('plan-detail').innerHTML = renderPlanDetail(plan);
+ } catch (e) { alert('Error: ' + e.message); }
+}
+
+async function verifyPlan(planId) {
+ try {
+  const plan = await apiCall('POST', `/${encodeURIComponent(planId)}/verify`);
+  document.getElementById('plan-detail').innerHTML = renderPlanDetail(plan);
+ } catch (e) { alert('Error: ' + e.message); }
+}
+
+async function approvePlan(planId) {
+ try {
+  const plan = await apiCall('POST', `/${encodeURIComponent(planId)}/approve`, { approver: 'human-reviewer' });
+  document.getElementById('plan-detail').innerHTML = renderPlanDetail(plan);
+  loadStats();
+ } catch (e) { alert('Error: ' + e.message); }
+}
+
+async function rejectPlan(planId) {
+ try {
+  const plan = await apiCall('POST', `/${encodeURIComponent(planId)}/reject`, { rejector: 'human-reviewer', reason: 'Manual review' });
+  document.getElementById('plan-detail').innerHTML = renderPlanDetail(plan);
+  loadStats();
+ } catch (e) { alert('Error: ' + e.message); }
+}
+
+async function executePlan(planId) {
+ try {
+  const plan = await apiCall('POST', `/${encodeURIComponent(planId)}/execute`);
+  document.getElementById('plan-detail').innerHTML = renderPlanDetail(plan);
+  loadStats();
+ } catch (e) { alert('Error: ' + e.message); }
+}
+
+async function replanPlan(planId) {
+ try {
+  const plan = await apiCall('POST', `/${encodeURIComponent(planId)}/replan`, {
+   trigger: 'user_request',
+   reason: 'User requested new version'
+  });
+  document.getElementById('plan-detail').innerHTML = renderPlanDetail(plan);
+  loadStats();
+ } catch (e) { alert('Error: ' + e.message); }
+}
+
+loadStats();
+setInterval(loadStats, 15000);
+</script>
+
+<script>
+/* cain: delegated clicks for markup built at runtime (inline handlers do not run under the CSP) */
+document.addEventListener('click', function (e) {
+ var t = e.target.closest('[data-cain-click],[data-cain-remove-parent]');
+ if (!t) return;
+ if (t.hasAttribute('data-cain-remove-parent')) { t.parentElement.remove(); return; }
+ var fn = window[t.getAttribute('data-cain-click')];
+ if (typeof fn !== 'function') return;
+ var args = [t.getAttribute('data-cain-arg')];
+ if (t.hasAttribute('data-cain-arg2')) args.push(t.getAttribute('data-cain-arg2'));
+ fn.apply(t, args);
+});
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { showTab('create'); });
+ on('h2', 'click', function (event) { showTab('list'); });
+ on('h3', 'click', function (event) { showTab('detail'); });
+ on('h4', 'click', function (event) { showTab('candidates'); });
+ on('h5', 'click', function (event) { createPlan(); });
+ on('h6', 'click', function (event) { listPlans(); });
+ on('h7', 'click', function (event) { getPlan(); });
+ on('h8', 'click', function (event) { generateCandidates(); });
+})();
+</script>
+</body>
+</html>

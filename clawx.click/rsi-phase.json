@@ -1,0 +1,63 @@
+{
+ "chain": [
+  {
+   "one_line": "growth +0.129 vs frozen, -0.067 vs equal-compute fixed, -0.019 vs random, 0.000 compounding",
+   "page": "/grow.html",
+   "study": "GROW-1",
+   "verdict": "PARTIAL"
+  },
+  {
+   "one_line": "best allocation +0.010 (p 0.23); 8.3x compute +0.046/+0.027",
+   "page": "/eval1.html",
+   "study": "EVAL-1",
+   "verdict": "INFORMATIVE_NULL"
+  },
+  {
+   "one_line": "conditional ceiling +0.032 < SESOI 0.10",
+   "page": "/cond0.html",
+   "study": "COND-0",
+   "verdict": "BELOW_SESOI"
+  },
+  {
+   "one_line": "perfect-detector ceiling +0.061; one policy dominates",
+   "page": "/rca1.html",
+   "study": "RCA-1",
+   "verdict": "SUBSTRATE_LIMITED"
+  }
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T16:07:13Z",
+ "headline": {
+  "01_meta_research_improvement": {
+   "status": "NOT DEMONSTRATED",
+   "value": 0.128858,
+   "vs_equal_compute": -0.066872,
+   "why": "growth beats the frozen default but loses to spending the same budget on the existing library"
+  },
+  "02_successor_improvement": {
+   "p": 0.22864662403706545,
+   "status": "NOT DEMONSTRATED",
+   "value": 0.010184,
+   "why": "no allocation beats uniform at equal budget; 8.3x compute buys ~3 points"
+  },
+  "03_generalization": {
+   "status": "NOT DEMONSTRATED",
+   "value": 0.032492,
+   "why": "the perfect-detector ceiling is below the SESOI, so the substrate cannot support a decision-grade gain"
+  }
+ },
+ "level_e": "NOT_ESTABLISHED",
+ "limits": [
+  "constructed microcosms throughout",
+  "deterministic agents, 0 model calls",
+  "two salts on one host",
+  "no external reviewer",
+  "no OMEGA seal on these records"
+ ],
+ "model_calls": 0,
+ "next_gate": "The next experiment must first measure the perfect-detector ceiling on a non-degenerate substrate (or use a real surface) and refuse to run if it is below the declared SESOI.",
+ "phase": "RSI-PHASE-1",
+ "root_cause": "even a perfect regime detector cannot reach the declared SESOI on this substrate, so no improvement mechanism over this policy set can be decision-grade; the ceiling is the task, not the improver",
+ "schema": "cain42.rsi_phase.snapshot.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED"
+}

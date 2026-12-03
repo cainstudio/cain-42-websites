@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$2,500 MCPGate Assessment &amp; Remediation — CAIN-42</title>
+<meta name="description" content="Deploy a customer-controlled default-deny enforcement boundary, run a 19-case adversarial harness, and hand over signed evidence and an operational runbook.">
+<link rel="stylesheet" href="../assets/site.css">
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="../index.html"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></a>
+ <nav class="top"><a href="../index.html#offers">All offers</a><a href="../trust.html">Verify</a><a href="../intake.html">Start</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<section style="padding-top:48px">
+ <p class="eyebrow">Deployment + adversarial verification · 10 business days</p>
+ <h1 style="max-width:26ch">MCPGate Assessment &amp; Remediation</h1>
+ <p class="lede">We deploy the enforcement boundary in a staging environment you control, build a default-deny policy from your real tool surface, and prove with a 19-case harness that denied calls never reach the tool.</p>
+ <div class="cta-row">
+  <a class="btn primary" href="../intake.html?offer=mcpgate-assessment-remediation">Request this engagement — $2,500</a>
+  <span class="small">50% deposit. Scope confirmed after a 30-minute technical call.</span>
+ </div>
+</section>
+
+<section>
+ <h2>Who this is for</h2>
+ <p>A team that wants the gate in its own environment — not a hosted demo — or already runs a proxy it cannot prove stops anything. You have a staging cluster, Docker host, or a namespace you can deploy into.</p>
+</section>
+
+<section>
+ <h2>What we do</h2>
+ <table>
+  <tr><th>Step</th><th>Output</th></tr>
+  <tr><td>Baseline the current path</td><td>What reaches the tool today, what is logged, what is only assumed.</td></tr>
+  <tr><td>Deploy <code>deploy/mcpgate-standalone</code></td><td>Unprivileged container, read-only root, default-deny config, persistent nonce store, tool pinning.</td></tr>
+  <tr><td>Build the policy</td><td>Per-tool allow / approval / deny, derived from your tool surface, reviewed with you.</td></tr>
+  <tr><td>Run the harness</td><td>Allowed, denied, unmapped, approval, malformed, replay, expiry, wrong-tool, wrong-arguments, direct bypass, downstream failure, evidence tamper.</td></tr>
+  <tr><td>Hand over</td><td>Signed bundle, verification report, runbook, backup/restore, upgrade/rollback, uninstall, acceptance checklist.</td></tr>
+ </table>
+</section>
+
+<section>
+ <h2>What you get</h2>
+ <div class="grid g2">
+  <div class="card"><h3>Deployed gate + config</h3><p>A running boundary in your staging environment, with the policy report and the exact image digest.</p></div>
+  <div class="card"><h3>Verification report</h3><p><code>verification-report.json</code>: every case, expected vs observed, and the downstream call log proving denied tools were not reached.</p></div>
+  <div class="card"><h3>Evidence bundle</h3><p>Signed, chained, offline-verifiable. Includes the tamper case: a modified bundle must be rejected.</p></div>
+  <div class="card"><h3>Operations pack</h3><p>Runbook, backup/restore, upgrade with rollback, uninstall, handoff with limitations and sign-off.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2>Disclosed limitations</h2>
+ <div class="callout warn">
+  <ul class="clean" style="margin:0">
+   <li><strong>Network bypass is real.</strong> The gate governs only traffic routed through it. If the agent can reach the tool server directly, it is outside the boundary. Closing that route is part of the engagement, and it is your network policy that enforces it.</li>
+   <li><strong>One gate, one downstream, one host</strong> in the standard package. Multi-replica single use requires a shared nonce database; scaling out is a separate scope.</li>
+   <li><strong>No third-party audit.</strong> The 19-case harness is reproducible evidence, not an independent assessment.</li>
+   <li><strong>Not production operations.</strong> We hand over a staging deployment and the procedures. Running it 24/7 is yours or a separate retainer.</li>
+  </ul>
+ </div>
+</section>
+
+<section>
+ <h2>What we need from you</h2>
+ <ul class="clean">
+  <li>A staging environment and permission to deploy a container.</li>
+  <li>The real tool definitions and a test agent that can call them.</li>
+  <li>A named owner for the network boundary and the tool server.</li>
+  <li>Written authorization for the work.</li>
+ </ul>
+</section>
+
+<section style="border-bottom:0">
+ <h2>Request it</h2>
+ <p class="lede" style="font-size:16px">We confirm the environment and the tool surface before quoting. If the scope does not fit this fixed price, we will say so rather than deliver something smaller and call it complete.</p>
+ <a class="btn primary" href="../intake.html?offer=mcpgate-assessment-remediation">Request the $2,500 engagement</a>
+ <p class="small" style="margin-top:12px">Prefer email? <a href="mailto:firmeai2026@gmail.com?subject=MCPGate%20assessment">firmeai2026@gmail.com</a></p>
+</section>
+
+</div></main>
+<footer class="site"><div class="wrap"><p>FIRME AI CORPORATION · <a href="../index.html">CAIN-42</a> · <a href="../trust.html">Verification &amp; limitations</a></p></div></footer>
+</body>
+</html>

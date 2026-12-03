@@ -1,0 +1,107 @@
+{
+ "schema": "cain42.iocp.snapshot.v1",
+ "study": "IOCP-1",
+ "generated_at": "2026-11-29T16:24:40Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "OPERATIONAL_CONTROL_PLANE_VERIFIED",
+ "seal": "OMEGA-000000944",
+ "merkle_root": "b00751d75711cc7d3c7f60ba64b60fd7c6384813868143ef1b41555d01ad18ca",
+ "bundle": "https://clawx.click/evidence/iocp-intelligence-operations-2026-11-29/",
+ "page": "/iocp.html",
+ "commit": "2b8e458c0e43e50645d69ecc05ab1ffc9f3de7bd",
+ "capabilities": [
+  "acx.surface_invariant",
+  "org2.unit_conversion",
+  "capa.dpll_rule"
+ ],
+ "tasks": 36,
+ "correct": {
+  "total": 36,
+  "correct": 35,
+  "unscoreable_timeouts": 0
+ },
+ "parity": {
+  "in_process": 36,
+  "second_process": 6
+ },
+ "refusals": {
+  "ARG_MISMATCH": 2,
+  "CAPABILITY_NOT_OPERATIONAL": 2,
+  "CAPABILITY_UNKNOWN": 2,
+  "EXPIRED": 2,
+  "NO_PERMIT": 2,
+  "PERMIT_PRINCIPAL_REVOKED": 2,
+  "REPLAY": 2
+ },
+ "refusal_effects": 0,
+ "journal_entries": 60,
+ "restart": {
+  "entries_after_kill": 12,
+  "chain_ok": true,
+  "replay_refused": true
+ },
+ "kpis": {
+  "KPI1": 0.23055555,
+  "KPI2": 0.33333333,
+  "KPI3": 1.0,
+  "KPI4": 0.5125,
+  "KPI5": 1
+ },
+ "kpi_names": {
+  "KPI1": "Improver effectiveness",
+  "KPI2": "Recursive research productivity",
+  "KPI3": "Inheritance and reproduction",
+  "KPI4": "Generalization",
+  "KPI5": "Recursive compounding"
+ },
+ "objectives": [
+  {
+   "id": "O1",
+   "title": "Break the one-step meta plateau without hand-written ladders",
+   "score": 0.7425
+  },
+  {
+   "id": "O2",
+   "title": "Replace constructed worlds with real, labelled work on two domains",
+   "score": 0.74
+  },
+  {
+   "id": "O3",
+   "title": "Raise operational activation coverage of verified capabilities",
+   "score": 0.7275
+  },
+  {
+   "id": "O4",
+   "title": "Evaluator independence when the audit panel itself colludes",
+   "score": 0.7
+  },
+  {
+   "id": "O5",
+   "title": "Reduce the resource cost of one verified improvement",
+   "score": 0.685
+  },
+  {
+   "id": "O6",
+   "title": "Obtain an external reviewer for one sealed record",
+   "score": 0.54
+  }
+ ],
+ "hypotheses": {
+  "H1_activation_parity": true,
+  "H2_zero_effect_refusals": true,
+  "H3_restart_continuity": true,
+  "H4_kpi_provenance": true,
+  "H5_no_authority_from_memory": true,
+  "H6_gate_refuses_unadmitted": true
+ },
+ "limits": [
+  "three capabilities from constructed or benchmark microcosms; not customer workloads",
+  "single host; the service is loopback-only and not mounted on any public host",
+  "the offline reference and the governed path share the same in-process code; parity tests the wrapper, not the algorithm",
+  "the second process is on the same host and the same administrator",
+  "KPI1-KPI5 are read from sealed records written by the same team; no external reviewer",
+  "one run; no repeated-run variance is claimed"
+ ],
+ "model_calls": 0,
+ "external_review": "NOT_OBTAINED"
+}

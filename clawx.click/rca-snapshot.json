@@ -1,0 +1,325 @@
+{
+ "schema": "cain42.rca.snapshot.v1",
+ "study": "RCA-1",
+ "title": "The RSI bottleneck is structural: a fixed improver on fixed evidence is a fixed point",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "ROOT_CAUSE_IDENTIFIED",
+ "seal": "OMEGA-000001560",
+ "seal_number": 1560,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e777036987c2f1c9ccde615765febe0350904ec038590614863adb5686d51629",
+ "bundle": "https://clawx.click/evidence/rca-rsi-failure-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rca-rsi-failure-2026-12-01/verify_rca_offline.py",
+ "verifier_checks": "22/22",
+ "generated_at": "2026-12-01T16:02:20Z",
+ "sealed_at": "2026-12-01T16:01:04Z",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "studies": 18,
+ "causes": 8,
+ "repairs": 5,
+ "top_cause": "C1",
+ "next_experiment": "MECH-1: mechanism construction with a successor holdout (R1+R2), 6 generations x 12 lineages, sealed; blocked only on the construction grammar being declared and frozen.",
+ "ranked_causes": [
+  {
+   "rank": 1,
+   "id": "C1",
+   "cause": "The improver is a fixed operator on fixed evidence, so the 'next generation' is the same configuration.",
+   "class": "ARCHITECTURAL",
+   "evidence": [
+    "LEV-E-1",
+    "LEV-E-2",
+    "META-1"
+   ],
+   "strongest_alternative": "The hypothesis is right but the budget is too small.",
+   "repair": "R1",
+   "falsifier": "A random-construction arm with the same budget and evidence matches the constructed improver."
+  },
+  {
+   "rank": 2,
+   "id": "C2",
+   "cause": "Every gain is selection inside an operator-declared space; no mechanism is constructed outside the declared library.",
+   "class": "ARCHITECTURAL",
+   "evidence": [
+    "RDE-1",
+    "E246-Y",
+    "LEVX-1"
+   ],
+   "strongest_alternative": "The declared spaces are adequate; the selector is the bottleneck.",
+   "repair": "R1",
+   "falsifier": "Selection with an oracle over the same space matches construction on unseen families."
+  },
+  {
+   "rank": 3,
+   "id": "C3",
+   "cause": "Rising curves are matched by random or compute-matched controls; the gain is the space or the instrument, not the process.",
+   "class": "EVALUATION",
+   "evidence": [
+    "LEV-E-2",
+    "RDE-1",
+    "E246-Y"
+   ],
+   "strongest_alternative": "The controls are too strong and hide a real but small process gain.",
+   "repair": "R2",
+   "falsifier": "The process arm beats the control on a family disjoint from selection."
+  },
+  {
+   "rank": 4,
+   "id": "C4",
+   "cause": "The measured effects are real but below materiality: 0.058 vs 0.10; 0.011 vs 0.03.",
+   "class": "STATISTICAL",
+   "evidence": [
+    "LEVX-1",
+    "ARCX-1"
+   ],
+   "strongest_alternative": "The SESOI is too strict for the domain.",
+   "repair": "R3",
+   "falsifier": "A pre-registered effect at or above the declared SESOI with MDE below it."
+  },
+  {
+   "rank": 5,
+   "id": "C5",
+   "cause": "No retention or compounding: generation 6 is worse than generation 2 in the largest six-generation run.",
+   "class": "ALGORITHMIC",
+   "evidence": [
+    "LEV-E-9",
+    "LEV-E-2",
+    "ORG-1",
+    "META-1"
+   ],
+   "strongest_alternative": "Compounding exists but needs more generations than six.",
+   "repair": "R2",
+   "falsifier": "A monotone generation trajectory on sealed tasks with no control match."
+  },
+  {
+   "rank": 6,
+   "id": "C6",
+   "cause": "Negative transfer: the improved process loses on the shifted or unfamiliar family.",
+   "class": "GENERALIZATION",
+   "evidence": [
+    "LEVX-1",
+    "VISTA-1",
+    "ORG-2"
+   ],
+   "strongest_alternative": "The shifted family is a different task, not a test of the same process.",
+   "repair": "R2",
+   "falsifier": "The process arm is non-inferior on a held-out family and superior on the target family."
+  },
+  {
+   "rank": 7,
+   "id": "C7",
+   "cause": "The evaluator has been under-tested; mutants changed published classifications.",
+   "class": "VERIFICATION",
+   "evidence": [
+    "SIA-19V",
+    "SIA-20M"
+   ],
+   "strongest_alternative": "The repaired suites are now adequate.",
+   "repair": "R4",
+   "falsifier": "An independent evaluator implementation agrees on the decisive contrast."
+  },
+  {
+   "rank": 8,
+   "id": "C8",
+   "cause": "Resource and independence limits: 0 model calls, 0 external attestations, mostly constructed substrates.",
+   "class": "RESOURCE",
+   "evidence": [
+    "LEVX-1",
+    "ARCX-1",
+    "LEV-E-9"
+   ],
+   "strongest_alternative": "Deterministic research is sufficient for Level E.",
+   "repair": "R5",
+   "falsifier": "No external reviewer can reproduce; a real-surface run shows a material gain."
+  }
+ ],
+ "rows": [
+  {
+   "id": "LEV-1",
+   "seal": null,
+   "bundle": "lev1-level-e-2026-11-29",
+   "verdict": "NOT_SUPPORTED",
+   "metric": "Level-E gate",
+   "value": "not met",
+   "class": "POWER_OR_DESIGN",
+   "source": "LEV1_RESULT.json"
+  },
+  {
+   "id": "LEV-E-1",
+   "seal": "OMEGA-000001487",
+   "bundle": "level-e1-improver-fixed-point-2026-12-01",
+   "verdict": "LEVEL_E_NOT_PROVEN",
+   "metric": "P2 vs C2",
+   "value": "0.0625 = 0.0625; gain 0.000, MDE 0.000",
+   "class": "STRUCTURAL_FIXED_POINT",
+   "source": "REPORT.md"
+  },
+  {
+   "id": "LEV-E-2",
+   "seal": "OMEGA-000001508",
+   "bundle": "leve2-six-generations-2026-12-01",
+   "verdict": "NOT_SUPPORTED",
+   "metric": "gen-6 guided vs random",
+   "value": "2.6806 vs 2.6111 (oracle 2.6944)",
+   "class": "CONTROL_MATCH",
+   "source": "REPORT.md"
+  },
+  {
+   "id": "LEV-E-9",
+   "seal": "OMEGA-000001525",
+   "bundle": "leve9-research-system-2026-12-01",
+   "verdict": "PARTIAL",
+   "metric": "E-C / gen6-gen2",
+   "value": "+0.0417 (MDE 0.0854) / -0.1514",
+   "class": "UNDERPOWERED_AND_REGRESSION",
+   "source": "LEVEL_E9_FINAL_REPORT.json"
+  },
+  {
+   "id": "RDE-1",
+   "seal": "OMEGA-000001529",
+   "bundle": "rde-1-recursive-discovery-2026-12-01",
+   "verdict": "PARTIAL",
+   "metric": "G2-G1 / random",
+   "value": "+0.0099 (MDE 0.0695) / random 1.0167 vs G1 0.9677",
+   "class": "SPACE_ARTIFACT",
+   "source": "RDE_SEALED_RUN_REPORT.json"
+  },
+  {
+   "id": "ASCENT-1",
+   "seal": "OMEGA-000001524",
+   "bundle": "ascent-1-discovery-process-2026-12-01",
+   "verdict": "LEVEL_E_NOT_SUPPORTED",
+   "metric": "carried - compute-matched",
+   "value": "-0.021 / -0.009",
+   "class": "NO_PROCESS_GAIN",
+   "source": "ASCENT_RUN_REPORT.json"
+  },
+  {
+   "id": "E246-Y",
+   "seal": "OMEGA-000001523",
+   "bundle": "e246y-level-e-selector-2026-12-01",
+   "verdict": "LEVEL_E_PARTIAL",
+   "metric": "recursive - guided",
+   "value": "+0.028 / -0.102; gain survives feature permutation",
+   "class": "INSTRUMENT_ARTIFACT",
+   "source": "E246Y_RUN_REPORT.json"
+  },
+  {
+   "id": "VISTA-1",
+   "seal": "OMEGA-000001526",
+   "bundle": "vista-1-search-prior-2026-12-01",
+   "verdict": "SEARCH_PRIOR_TRANSFER_NOT_SUPPORTED",
+   "metric": "prior - cold",
+   "value": "-0.033 / -0.026",
+   "class": "NEGATIVE_TRANSFER",
+   "source": "VISTA_RUN_REPORT.json"
+  },
+  {
+   "id": "ORG-1",
+   "seal": "OMEGA-000000930",
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "verdict": "ORGANISM_CYCLE_VERIFIED",
+   "metric": "RSI-3",
+   "value": "plateau; RSI-2 positive, RSI-3 not",
+   "class": "PLATEAU",
+   "source": "REPORT.md"
+  },
+  {
+   "id": "ORG-2",
+   "seal": "OMEGA-000000936",
+   "bundle": "org2-quantitative-organism-2026-11-29",
+   "verdict": "CROSS_DOMAIN_CYCLE_VERIFIED",
+   "metric": "RSI-2",
+   "value": "NOT_SUPPORTED (2 vs 1 measurement)",
+   "class": "PARTIAL_TRANSFER",
+   "source": "REPORT.md"
+  },
+  {
+   "id": "E129",
+   "seal": null,
+   "bundle": "e129-rsi-2026-11-21",
+   "verdict": "POSITIVE_BOUNDED",
+   "metric": "sealed solves by generation",
+   "value": "8 -> 28 -> 35 -> 35; saturates at gen 2",
+   "class": "SATURATION",
+   "source": "evidence.json"
+  },
+  {
+   "id": "E135",
+   "seal": null,
+   "bundle": "e135-rsi-2026-11-21",
+   "verdict": "POSITIVE_BOUNDED_RSI",
+   "metric": "tier-8 / tier-12 / tier-16",
+   "value": "5/6 / 0/6 / 0/6",
+   "class": "CEILING",
+   "source": "evidence.json"
+  },
+  {
+   "id": "META-1",
+   "seal": "OMEGA-000000937",
+   "bundle": "meta-meta-recursive-improvement-2026-11-29",
+   "verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL",
+   "metric": "collective vs single / compounding",
+   "value": "0.96694 vs 0.96694; compounding not supported",
+   "class": "NO_COMPOUNDING",
+   "source": "MANIFEST.json"
+  },
+  {
+   "id": "FDY",
+   "seal": null,
+   "bundle": "fdy-open-world-foundry-2026-11-29",
+   "verdict": "NOT_SUPPORTED",
+   "metric": "open-world foundry",
+   "value": "not supported",
+   "class": "NO_OPEN_WORLD_GAIN",
+   "source": "FDY_RUN_REPORT.json"
+  },
+  {
+   "id": "LEVX-1",
+   "seal": "OMEGA-000001538",
+   "bundle": "levx-powered-level-e-2026-12-01",
+   "verdict": "LEVEL_E_NOT_SUPPORTED_AT_MATERIALITY",
+   "metric": "E - compute-matched (cell)",
+   "value": "+0.0581 [0.0300,0.0862], MDE 0.0401, SESOI 0.10; gen5-gen2 -0.0152",
+   "class": "SUB_MATERIAL",
+   "source": "LEVX_SEALED_RUN_REPORT.json"
+  },
+  {
+   "id": "ARCX-1",
+   "seal": "OMEGA-000001546",
+   "bundle": "arcx-color-role-2026-12-01",
+   "verdict": "COLOR_ROLE_NOT_SUPPORTED",
+   "metric": "COLOR - RAW (cell), 400 real eval tasks",
+   "value": "+0.0109 [-0.0001,0.0219], MDE 0.0157, SESOI 0.03; exact 9 = 9",
+   "class": "REAL_SURFACE_CEILING",
+   "source": "ARCX_SEALED_RUN_REPORT.json"
+  },
+  {
+   "id": "SIA-19V",
+   "seal": "OMEGA-000001255",
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "verdict": "STATISTICAL_CORE_UNDER_TESTED_REPAIR_PROVEN",
+   "metric": "statistical core mutants killed",
+   "value": "30/137 baseline; 72 survivors changed a published classification; repair 111/137 and 99/99 harmful",
+   "class": "VERIFICATION",
+   "source": "SIA19V_RUN_REPORT.json"
+  },
+  {
+   "id": "SIA-20M",
+   "seal": "OMEGA-000001261",
+   "bundle": "sia20m-guard-audit-2026-11-30",
+   "verdict": "GUARD_MUTATION_AUDITED_GAP_FIXED",
+   "metric": "KEYSTONE fix-safety gate",
+   "value": "4 pathlib write operations certified as safe; repair kills 67/67 mutants",
+   "class": "VERIFICATION",
+   "source": "SIA20M_RUN_REPORT.json"
+  }
+ ],
+ "finding": "LEV-E-1 measured P2 = C2 = 0.0625 on both salts: a fixed improvement operator on the same evidence is a structural fixed point. The later record repeats it: every gain is selection inside a declared space, matched by random/compute controls, sub-material (0.058 vs 0.10; 0.011 vs 0.03), without retention or transfer. The repair queue is construct-don't-reweight, successor holdout, materiality+power, independent evaluator, real surface.",
+ "limits": [
+  "descriptive: the cited studies are not re-executed",
+  "the ranks are an evidence-weighted judgement, not a statistical estimate",
+  "some cited bundles are pre-OMEGA or use their own seal scheme",
+  "no external reviewer; same team; no third-party audit"
+ ]
+}

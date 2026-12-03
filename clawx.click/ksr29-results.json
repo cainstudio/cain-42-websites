@@ -1,0 +1,33 @@
+{
+  "schema": "cain42.ksr29.universal-basis.v1",
+  "arms": {
+    "SG": {
+      "entries": 32,
+      "native_d3": 0.3164
+    },
+    "KSR28_dev_fitted_26": {
+      "entries": 26,
+      "native_d3": 0.970703
+    },
+    "KSR29_universal_64motifs_8bridges": {
+      "entries": 80,
+      "native_d3": 0.970703
+    },
+    "KSR29_universal_64motifs_16bridges": {
+      "entries": 88,
+      "native_d3": 0.982422
+    },
+    "ORACLE_true_motifs_bridges": {
+      "entries": 26,
+      "native_d3": 1.0
+    }
+  },
+  "charged_compositions": 88,
+  "note": "64 primitive-pair motifs + 16 dev-mined bridges + 8 primitives; 88 compositions, under the 1,120 budget. The remaining 0.0176 is a bridge never sampled in dev; oracle 1.0.",
+  "limits": [
+    "16 native sealed worlds",
+    "native generator only",
+    "no API calls",
+    "unsealed measurement"
+  ]
+}

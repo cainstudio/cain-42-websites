@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.e404m.snapshot.v1",
+ "evolution": "E404-M",
+ "parent_evolution": "E403-M (concurrent)",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T12:47:11Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "labels": 59450,
+  "false_accepts": 4,
+  "checks": 337,
+  "memory_rows": 389,
+  "rows": 200,
+  "permanent": {
+   "pre": 1.875,
+   "post": 1.6667,
+   "gap": 2.375
+  },
+  "lease": {
+   "pre": 1.9375,
+   "post": 1.5833,
+   "gap": 2.0
+  },
+  "isolated": {
+   "pre": 1.9375,
+   "post": 1.2083,
+   "gap": 1.875
+  }
+ },
+ "hypotheses": {
+  "H1_remembered_champion_stales_under_drift": "NOT_SUPPORTED",
+  "H2_lease_recovers_after_drift": "NOT_SUPPORTED",
+  "H3_stale_score_is_the_mechanism": "SUPPORTED",
+  "H4_no_false_accepts_in_any_arm": "NOT_SUPPORTED",
+  "H5_lease_cost_is_bounded_and_pays_nothing_when_stable": "SUPPORTED",
+  "H6_memory_integrity_isolation_and_no_authority": "SUPPORTED",
+  "H7_replication_both_salts": "NOT_SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000555",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ca9297476318656b0c04afa3a68de1c12626a24ab4385bfc6ec67bbc27620a37",
+ "bundle": "https://clawx.click/evidence/e404m-shared-memory-rsi-drift-2026-11-26/",
+ "verifier_checks": "24/24",
+ "tamper": "21/21 rejected",
+ "external_review": "NOT_OBTAINED"
+}

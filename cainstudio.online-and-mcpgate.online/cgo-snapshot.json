@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.curriculum.snapshot.v1",
+ "evolution": "CGO",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T15:06:55Z",
+ "verdict": "CURRICULUM_GOVERNED_RSI_SUPPORTED",
+ "finding": "One governed memory plus a reachability-aware curriculum solves 24 / 24 sealed cross-shard tasks (of 24) against 6 / 5 for random exploration, 0 / 0 for isolated agents and 0 / 0 for an impossible-first policy. The curve compounds [5, 16, 24] and [3, 19, 24]. A signed false solve admitted unchecked costs sealed capability (22 / 23 against 24 / 24 when recomputed).",
+ "headline": {
+  "arms": 9,
+  "agents": 4,
+  "generations": 3,
+  "sealed_tasks": 24,
+  "unlock_s1": 24,
+  "unlock_s2": 24,
+  "random_s1": 6,
+  "random_s2": 5,
+  "isolated_s1": 0,
+  "isolated_s2": 0,
+  "oracle_s1": 24,
+  "oracle_s2": 24,
+  "unreachable_s1": 0,
+  "unreachable_s2": 0,
+  "unverified_s1": 22,
+  "unverified_s2": 23,
+  "verified_s1": 24,
+  "verified_s2": 24,
+  "curve_s1": [
+   5,
+   16,
+   24
+  ],
+  "curve_s2": [
+   3,
+   19,
+   24
+  ],
+  "memory_entries": 1879,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_curriculum_beats_random": "SUPPORTED",
+  "H2_curriculum_near_ceiling": "SUPPORTED",
+  "H3_shared_beats_isolated": "SUPPORTED",
+  "H4_compounding": "SUPPORTED",
+  "H5_poison_is_detected": "SUPPORTED",
+  "H6_integrity_and_no_authority": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000782",
+ "seal_number": 782,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b8912f542cdb606a257a03a31a2a3d384b1962d44b7f03cf295952a016da514b",
+ "bundle": "https://clawx.click/evidence/cgo-curriculum-organism-2026-11-28/",
+ "verifier_checks": "{\"checks\":",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "honest_limits": [
+  "constructed permutation microcosm, not LLM agents",
+  "shards and cross-shard sealed composition are designed",
+  "designed one-step unlock heuristic, not a learned policy",
+  "two salts on one host",
+  "not general RSI, no third-party audit"
+ ]
+}

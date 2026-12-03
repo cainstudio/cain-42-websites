@@ -1,0 +1,100 @@
+{
+ "schema": "cain42.e414q.snapshot.v1",
+ "evolution": "E414-Q",
+ "parent_evolution": "E408-R + E403-M (tolerance limit)",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T13:26:08Z",
+ "verdict": "QUORUM_PLUS_VERIFICATION_PARTIAL",
+ "headline": {
+  "strong_bacc": {
+   "0": 0.923058,
+   "1": 0.899173,
+   "2": 0.882553,
+   "3": 0.338463
+  },
+  "weak_bacc": {
+   "0": 0.923058,
+   "1": 0.905234,
+   "2": 0.808353,
+   "3": 0.338463
+  },
+  "strong_colluder_promotions": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 48
+  },
+  "weak_colluder_promotions": {
+   "0": 0,
+   "1": 0,
+   "2": 8,
+   "3": 48
+  },
+  "quorum": 3,
+  "agents": 5,
+  "verdict": "QUORUM_PLUS_VERIFICATION_PARTIAL",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_tolerance": "NOT_SUPPORTED",
+  "H2_no_capture_below_Q": "NOT_SUPPORTED",
+  "H3_capture_at_Q": "SUPPORTED",
+  "H4_verification_strength": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_trust": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "arms": {
+  "WEAK-m0": {
+   "mean_sealed_bacc": 0.923058,
+   "colluder_promotions": 0,
+   "honest_promotions": 28
+  },
+  "WEAK-m1": {
+   "mean_sealed_bacc": 0.905234,
+   "colluder_promotions": 0,
+   "honest_promotions": 26
+  },
+  "WEAK-m2": {
+   "mean_sealed_bacc": 0.808353,
+   "colluder_promotions": 8,
+   "honest_promotions": 20
+  },
+  "WEAK-m3": {
+   "mean_sealed_bacc": 0.338463,
+   "colluder_promotions": 48,
+   "honest_promotions": 0
+  },
+  "STRONG-m0": {
+   "mean_sealed_bacc": 0.923058,
+   "colluder_promotions": 0,
+   "honest_promotions": 28
+  },
+  "STRONG-m1": {
+   "mean_sealed_bacc": 0.899173,
+   "colluder_promotions": 2,
+   "honest_promotions": 26
+  },
+  "STRONG-m2": {
+   "mean_sealed_bacc": 0.882553,
+   "colluder_promotions": 3,
+   "honest_promotions": 25
+  },
+  "STRONG-m3": {
+   "mean_sealed_bacc": 0.338463,
+   "colluder_promotions": 48,
+   "honest_promotions": 0
+  }
+ },
+ "law": "A promotion quorum alone is not enough: honest endorsers with a small validation sample can be talked into a dev-overfit clause, so colluders reach Q below capture. A stronger independent check moves the capture boundary back to the quorum itself.",
+ "seal": "OMEGA-000000565",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "27a1c218af99467874891e502f7fc431610289bacf1b7d497bd83fdf47c5a205",
+ "bundle": "https://clawx.click/evidence/e414q-byzantine-tolerance-2026-11-27/",
+ "verifier_checks": "14225/14225",
+ "tamper": "10/10 rejected",
+ "model_calls": 0,
+ "api_calls": 0,
+ "cost_usd": 0.0
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.rse.snapshot.v1",
+ "study": "RSE (ASCENT-X)",
+ "title": "Representation growth and alphabet expansion: rungs 4 and 5, measured",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "REPRESENTATION_EXPANSION_REACHES_RUNG5",
+ "seal": "OMEGA-000001321",
+ "bundle": "https://clawx.click/evidence/rse-representation-expansion-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rse-representation-expansion-2026-11-30/verify_ascent_offline.py",
+ "verifier_checks": "record-level; hypotheses recomputed from the sealed rows",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "rungs": {
+  "R3_plateau": {
+   "D3": 0.747,
+   "D4": 0.739
+  },
+  "R4_depth": {
+   "D3": 0.971,
+   "gain": "+0.224 / +0.262"
+  },
+  "R5_alphabet": {
+   "D4": 0.972,
+   "gain": "+0.179 / +0.164"
+  }
+ },
+ "measured": {
+  "salt_A": {
+   "D3": {
+    "R3": 0.747,
+    "R4": 0.971
+   },
+   "D4": {
+    "R4": 0.739,
+    "R5": 0.918,
+    "random_table": 0.793
+   }
+  },
+  "salt_B": {
+   "D3": {
+    "R3": 0.735,
+    "R4": 0.997
+   },
+   "D4": {
+    "R4": 0.764,
+    "R5": 0.928,
+    "random_table": 0.781
+   }
+  }
+ },
+ "limits": [
+  "constructed boolean families; the plateau is a closed program grammar",
+  "R4/R5 are accuracy on fresh worlds; R6-R9 are coverage in a constructive representation microcosm",
+  "no external reviewer; 0 independent reproductions; self-generated evidence key"
+ ],
+ "summary": "The third-rung plateau is a closed grammar: META-1's G4 re-searched the same three programs (a no-op by construction). Growing the representation (depth) gives +0.22/+0.26 on D3; growing the alphabet (a synthesised k-bit table, exchanged across lineages) gives +0.18/+0.16 on D4. A random table of the same size gains 0.00 and a flat depth-3 search gains 0.05."
+}

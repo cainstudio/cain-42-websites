@@ -1,0 +1,167 @@
+{
+ "cases": 23,
+ "passed": 16,
+ "rows": [
+  {
+   "name": "edit_attribute_detected",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "valid=False",
+   "pass": true
+  },
+  {
+   "name": "delete_middle_event_detected",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "valid=False",
+   "pass": true
+  },
+  {
+   "name": "reorder_events_detected",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "valid=False",
+   "pass": true
+  },
+  {
+   "name": "truncate_tail_keep_seal_detected",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "valid=False",
+   "pass": true
+  },
+  {
+   "name": "edit_payload_with_salt_detected",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "valid=False",
+   "pass": true
+  },
+  {
+   "name": "edit_payload_and_drop_salt_detected",
+   "want": "refused",
+   "outcome": "accepted",
+   "detail": "valid=True (a payload shown with no way to check it)",
+   "pass": false
+  },
+  {
+   "name": "unsealed_copy_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "valid=False",
+   "pass": true
+  },
+  {
+   "name": "seal_from_other_recording_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "valid=False",
+   "pass": true
+  },
+  {
+   "name": "append_after_seal_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "RecorderError: sealed",
+   "pass": true
+  },
+  {
+   "name": "redaction_keeps_verification",
+   "want": "ok",
+   "outcome": "ok",
+   "detail": "valid=True",
+   "pass": true
+  },
+  {
+   "name": "redacted_payload_gone_from_disk",
+   "want": "refused",
+   "outcome": "accepted",
+   "detail": "marker still in db/wal bytes",
+   "pass": false
+  },
+  {
+   "name": "redacted_payload_not_in_ledger_or_otlp",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "absent",
+   "pass": true
+  },
+  {
+   "name": "end_before_start_refused",
+   "want": "refused",
+   "outcome": "accepted",
+   "detail": "accepted: {'seq': 0, 'trace_id': 'ef942296496d83e3baa663926aaecb25', 'span_id': '15b4a34f5",
+   "pass": false
+  },
+  {
+   "name": "nan_attribute_refused",
+   "want": "refused",
+   "outcome": "accepted",
+   "detail": "accepted: {'seq': 0, 'trace_id': '73ff6904ac5907cd10ae9d68934642db', 'span_id': 'c18418bec",
+   "pass": false
+  },
+  {
+   "name": "int_beyond_2_53_refused",
+   "want": "refused",
+   "outcome": "accepted",
+   "detail": "accepted: {'seq': 0, 'trace_id': 'f75049b2cc1f7059446230a210fd892e', 'span_id': '356dc8d44",
+   "pass": false
+  },
+  {
+   "name": "seal_empty_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "RecorderError: empty",
+   "pass": true
+  },
+  {
+   "name": "inclusion_proof_genuine_ok",
+   "want": "ok",
+   "outcome": "ok",
+   "detail": "included=True",
+   "pass": true
+  },
+  {
+   "name": "inclusion_proof_wrong_index_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "included=False",
+   "pass": true
+  },
+  {
+   "name": "inclusion_proof_foreign_leaf_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "included=False",
+   "pass": true
+  },
+  {
+   "name": "standalone_accepts_genuine",
+   "want": "ok",
+   "outcome": "ok",
+   "detail": "RESULT: the recording is exactly what was sealed",
+   "pass": true
+  },
+  {
+   "name": "standalone_rejects_payload_edit_salt_dropped",
+   "want": "refused",
+   "outcome": "accepted",
+   "detail": "RESULT: the recording is exactly what was sealed",
+   "pass": false
+  },
+  {
+   "name": "standalone_rejects_negative_index_proof",
+   "want": "refused",
+   "outcome": "accepted",
+   "detail": "RESULT: the recording is exactly what was sealed",
+   "pass": false
+  },
+  {
+   "name": "standalone_rejects_unpinned_key_reseal",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "RESULT: NOT VALID",
+   "pass": true
+  }
+ ]
+}

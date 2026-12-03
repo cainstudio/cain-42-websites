@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.rsp.snapshot.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PRECISION_REPAIR_VERIFIED",
+ "generated_at": "2026-11-28T23:15:24Z",
+ "finding": "A precision repair measured on real material: 40 real signing keys (a frozen private copy) and 240 real scikit-learn source files. The naive sk- rule had precision 0.0 and recall 0.0 \u2014 it flagged a CSS class and missed every real key. The repaired rule (PEM header, AWS key id, or a keyword assignment with Shannon entropy >= 3.5) had precision 1.0 and recall 1.0: 40/40 keys, 0/240 source files. The boundary refused /etc/shadow, a real SSH private key, an unlisted tool and a replay.",
+ "headline": {
+  "positives": 40,
+  "negatives": 240,
+  "v1_precision": 0.0,
+  "v1_recall": 0.0,
+  "v3_precision": 1.0,
+  "v3_recall": 1.0,
+  "v1_tp": 0,
+  "v1_fp": 1,
+  "v3_tp": 40,
+  "v3_fp": 0,
+  "boundary_refused": 4
+ },
+ "seal": "OMEGA-000000863",
+ "seal_number": 863,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "118723394534bf08e6fb8d9e2d219a20663d076855cf5b536fecb3c3b2c69ce7",
+ "verifier": "verify_rsp_offline.py",
+ "verifier_checks": "20/20",
+ "tamper": "4/4 rejected",
+ "external_review": "NOT_OBTAINED",
+ "evidence": "https://clawx.click/evidence/real-precision-repair-2026-11-29/",
+ "model_calls": 0,
+ "api_cost_usd": 0.0
+}

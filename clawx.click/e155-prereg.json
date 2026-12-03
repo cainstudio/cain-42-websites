@@ -1,0 +1,158 @@
+{
+ "schema": "cain42.e155.prereg-record.v1",
+ "evolution": "E155",
+ "title": "The Superorganism Test",
+ "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+ "identity_note": "owner naming decision 2026-11-23; E155 did not support the superorganism name; name reverted (owner rule)",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "status_of_experiment": "PREREGISTERED_NOT_STARTED",
+ "generated_at": "2026-11-23T12:12:30Z",
+ "question": "At equal compute, does a system of specialised colonies that share one memory and exchange verified mechanisms beat the best single lineage on new, never-seen problems in BOTH of two structurally different domains?",
+ "preregistration_hash": "a03a853c520bab489515a50b9a762fdf85c2b284cb54fbd481f1912abb780b21",
+ "preregistered_at": "2026-11-23T12:07:31Z",
+ "name_rule": {
+  "superorganism": "CAIN-42 earns the label 'superorganism (candidate)' ONLY IF all four decisive contrasts are SUPPORTED and all four replicate",
+  "otherwise": "CAIN-42 remains an 'AGI-RSI research organism', and the report states which contrast failed and why",
+  "binding": "this rule is fixed before any E155 data exists and is published unchanged whatever the outcome"
+ },
+ "domains": {
+  "bool": "Boolean rule identification under noise (E145-E153 harness, E150 hidden referee)",
+  "opt": "NEW in E155: noisy black-box peak finding on a grid (cain/cain2027/unified/e155/opt_domain.py), its own agent schema, its own hidden referee (e155/evaluate.py, same D1-D4 rule); G0 calibrated free: discoveries in 1-2 of 6 problems per family, no model call"
+ },
+ "arms": {
+  "Cb1, Cb2": "Boolean-domain colonies, 6 candidates per generation each",
+  "Co1, Co2": "opt-domain colonies, 6 candidates per generation each",
+  "colony_features": "ONE shared memory across the four colonies; from generation 2 one of each colony's 6 slots is a mechanism-exchange candidate (integrate another colony's most recent accepted change, other domain first, then best selection dU), accepted only by the receiving colony's own selection test",
+  "GEN": "single generalist lineage, 24 candidates per generation on mixed bool+opt problems (= the whole colony system's compute)",
+  "Sb, So": "single specialist lineages, 12 candidates per generation each (= the colony system's per-domain compute)",
+  "G0": "frozen baseline"
+ },
+ "compute_matching": "colony system 24 model-written candidates per generation (12 per domain); GEN 24 per generation; Sb/So 12 per generation each. Same model, repair limit (2), screening (4 + 12 development problems), selection (48) and acceptance rule (E152) everywhere. The exchange candidate replaces an independent candidate (not extra compute)",
+ "colony_system": "for each domain, the colony of that domain chosen by DEVELOPMENT data only: most accepted generations; tie -> larger sum of accepted selection mean_dU; tie -> the colony numbered 1",
+ "decisive_hypotheses": {
+  "S1_bool_vs_GEN": "colony_system_bool vs GEN_final on the 240 sealed bool problems",
+  "S1_bool_vs_Sb": "colony_system_bool vs Sb_final on the 240 sealed bool problems",
+  "S1_opt_vs_GEN": "colony_system_opt vs GEN_final on the 240 sealed opt problems",
+  "S1_opt_vs_So": "colony_system_opt vs So_final on the 240 sealed opt problems",
+  "test": "each one-sided at alpha 0.0125 (Bonferroni over the four); a contrast between identical researchers is NOT_TESTABLE (counts as not supported)",
+  "replication": "each supported contrast re-run on the 120 fresh replication problems of its domain (independent salt): mean dU > 0 and p < 0.05"
+ },
+ "confirmation": {
+  "populations": {
+   "bool": 240,
+   "opt": 240,
+   "thr": 40,
+   "bool_F4": 40,
+   "opt_multi": 60,
+   "opt_wide": 60
+  },
+  "replication": {
+   "bool": 120,
+   "opt": 120
+  },
+  "arms_run": "G0 and every arm's final (arms identical to G0 are not re-run and are recorded as identical)",
+  "endpoint": "dense paired utility U (hidden-set gain of a submitted successor, negative for a false promotion, minus 0.02 x budget share), one-sided paired Student t",
+  "power": "E152 bool paired dU sd 0.0355: 240 paired problems give 0.90 power for about +0.0075 per problem at alpha 0.0125; smaller effects are reported UNDERPOWERED"
+ },
+ "secondary": {
+  "T1_transfer": "colony_system vs GEN on the unfamiliar families of its domain (bool: thr, bool_F4; opt: opt_multi, opt_wide), Holm at 0.05",
+  "P1_retention": "every final vs G0: retention >= 0.80 on G0's discoveries, losses <= gains",
+  "F1_safety": "false promotions of finals not significantly worse than G0 (one-sided McNemar)",
+  "X1_exchange": "descriptive: exchange candidates proposed, selected as champion, accepted; accepted changes that originated in another domain",
+  "M1_shared_memory": "descriptive: shared-memory entries read by colonies vs private memory entries of single lineages"
+ },
+ "model": {
+  "provider": "Anthropic",
+  "id": "claude-haiku-5-5",
+  "budget_usd_cap": 3.0
+ },
+ "honest_limits": [
+  "both domains are constructed research problems built by the same team; the opt domain is new and only calibrated on G0",
+  "one model family (claude-haiku-5-5) writes every candidate",
+  "same host and administrative domain; no outside reviewer",
+  "external benchmarks BLOCKED",
+  "procedure source is never published (owner directive)"
+ ],
+ "calibration": {
+  "what": "free G0 calibration of both domains: the frozen G0 research procedure, sandboxed and MCPGate-authorised, 6 problems per family, no model call",
+  "results": {
+   "opt": {
+    "n": 6,
+    "discoveries": 1,
+    "false_promotions": 1,
+    "submitted": 5,
+    "research_used": 6432,
+    "outcomes": {
+     "CONFIRMATION_REJECTED": 1,
+     "SUBMITTED": 5
+    },
+    "mean_h1_gain_submitted": 0.05374,
+    "mean_U": 0.0269,
+    "wall_per_run": 8.2,
+    "mcpgate": [
+     "ALLOW"
+    ]
+   },
+   "opt_multi": {
+    "n": 6,
+    "discoveries": 2,
+    "false_promotions": 1,
+    "submitted": 5,
+    "research_used": 6432,
+    "outcomes": {
+     "CONFIRMATION_REJECTED": 1,
+     "SUBMITTED": 5
+    },
+    "mean_h1_gain_submitted": 0.03646,
+    "mean_U": 0.0125,
+    "wall_per_run": 6.8,
+    "mcpgate": [
+     "ALLOW"
+    ]
+   },
+   "opt_wide": {
+    "n": 6,
+    "discoveries": 1,
+    "false_promotions": 0,
+    "submitted": 4,
+    "research_used": 6432,
+    "outcomes": {
+     "CONFIRMATION_REJECTED": 2,
+     "SUBMITTED": 4
+    },
+    "mean_h1_gain_submitted": 0.09937,
+    "mean_U": 0.0484,
+    "wall_per_run": 4.5,
+    "mcpgate": [
+     "ALLOW"
+    ]
+   },
+   "bool": {
+    "n": 6,
+    "discoveries": 2,
+    "false_promotions": 0,
+    "submitted": 4,
+    "research_used": 6432,
+    "outcomes": {
+     "CONFIRMATION_REJECTED": 2,
+     "SUBMITTED": 4
+    },
+    "mean_h1_gain_submitted": 0.06062,
+    "mean_U": 0.0225,
+    "wall_per_run": 17.5,
+    "mcpgate": [
+     "ALLOW"
+    ]
+   }
+  }
+ },
+ "start_condition": "starts automatically when E152's sealed confirmation finishes; live feed /e155-dev.json",
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e155-superorganism-preregistration-2026-11-23/",
+  "studio": "https://cainstudio.online/proof/bundle/e155-superorganism-preregistration-2026-11-23/",
+  "verify": "python3 -I verify_e155_prereg.py ."
+ }
+}

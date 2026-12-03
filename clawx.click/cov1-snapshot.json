@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.cov1.snapshot.v1",
+ "study": "COV-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:20:26Z",
+ "verdict": "GRAMMAR_COVERAGE_SUPPORTED",
+ "seal": "OMEGA-000000911",
+ "seal_number": 911,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4eaf5a9992973c931b90bea168450ac7ee6602f4f94c765ae0dc4989612ee30e",
+ "bundle": "cov1-grammar-coverage-2026-11-29",
+ "verifier": "verify_cov1_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "C1_matched_removes_ceiling": true,
+  "C2_matched_beats_mismatch": true,
+  "C3_mismatch_stays_bounded": true,
+  "C4_matched_beats_flat": true,
+  "C5_matched_beats_root_fixed": true,
+  "C6_oracle_headroom_small": true,
+  "C7_deterministic": true,
+  "C8_external_review": "BLOCKED"
+ },
+ "means": {
+  "997ca2d66d7f7e5821cc3b702156fb6d": {
+   "MATCHED": 1.0,
+   "MISMATCH": 0.5738,
+   "MISMATCH_ROOT": 0.7944,
+   "FLAT": 0.761,
+   "ORACLE_COVERAGE": 1.0,
+   "BLOAT": 0.509
+  },
+  "4a22d266a9bce95247b135827fe4d856": {
+   "MATCHED": 1.0,
+   "MISMATCH": 0.5648,
+   "MISMATCH_ROOT": 0.8125,
+   "FLAT": 0.7258,
+   "ORACLE_COVERAGE": 1.0,
+   "BLOAT": 0.5029
+  }
+ },
+ "deterministic": {
+  "997ca2d66d7f7e5821cc3b702156fb6d": true,
+  "4a22d266a9bce95247b135827fe4d856": true
+ },
+ "evidence_url": "https://clawx.click/evidence/cov1-grammar-coverage-2026-11-29/",
+ "finding": "When the learner family provably contains the generator, accuracy reaches 1.0000/1.0000 and the ceiling disappears; mismatched families stay at 0.56-0.81."
+}

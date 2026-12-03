@@ -1,0 +1,23 @@
+{
+ "schema": "cain42.cfs.publication.v1",
+ "evolution": "CFS",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-28T19:29:06Z",
+ "verdict": "CALIBRATED_FORECAST_SUPPORTED",
+ "merkle_root": "94de42eea2ac3a9e56373d5b7650d15b9315a7424a1a8ff08c80daf2d25fb768",
+ "seal": "OMEGA-000000803",
+ "seal_number": 803,
+ "seal_verdict": "ALLOWED",
+ "verifier": "verify_cfs_offline.py",
+ "verifier_checks": "1024 rows",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 60-candidate experiment microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "Cell effects are designed to be learnable; the held-out candidate of each cell is never run.",
+  "The forecast is a signed claim about an experiment, never an authorization.",
+  "The insider is a declared weak adversary: 12 forged successes each on the eight weakest candidates.",
+  "At this budget the forecast does NOT beat a careful empirical screen (regret within 0.02, not lower); its value is held-out calibration, the refusal bound and the poison boundary.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

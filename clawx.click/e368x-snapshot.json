@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.e368x.snapshot.v1",
+ "evolution": "E368-X",
+ "parent_evolution": "E361-R",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T14:59:10Z",
+ "verdict": "NOT_SUPPORTED_EXCEPTION_RECOVERY",
+ "headline": {
+  "instances": 24,
+  "wrong_uses_mean": {
+   "PERMANENT": 50.0,
+   "LEASE_CERT": 50.0,
+   "LEASE_32": 3.0833333333333335,
+   "LEASE_COMPLEMENT": 3.1666666666666665,
+   "FULL_EACH": 0.0
+  },
+  "wrong_uses_max": {
+   "PERMANENT": 50,
+   "LEASE_CERT": 50,
+   "LEASE_32": 7,
+   "LEASE_COMPLEMENT": 7,
+   "FULL_EACH": 0
+  },
+  "final_correct": {
+   "PERMANENT": 0,
+   "LEASE_CERT": 0,
+   "LEASE_32": 24,
+   "LEASE_COMPLEMENT": 24,
+   "FULL_EACH": 24
+  },
+  "cert_cost_mean": {
+   "FULL_COMPLEMENT": 255.0,
+   "BASE_CERT": 6.541666666666667,
+   "SAMPLE_64": 64.0
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "cert_cost_mean": {
+   "FULL_COMPLEMENT": 255.0,
+   "BASE_CERT": 6.0,
+   "SAMPLE_64": 64.0
+  }
+ },
+ "hypotheses": {
+  "H1_full_complement_sound": "SUPPORTED",
+  "H2_base_certificate_blind": "SUPPORTED",
+  "H3_rotating_lease_bound": "SUPPORTED",
+  "H4_complement_lease": "SUPPORTED",
+  "H5_price_of_cheap_audit": "NOT_SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "theorem": "An exception model (R0, E) is certified by reading every row outside E: if it matches there, and the exceptions are the rows where the observed function differs, the model is exact. A base-rule certificate only separates base rules; it does not certify the exception layer.",
+ "seal": "OMEGA-000000395",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7a401753e0975f39df5c80bf1c94093daca27f25a4916ef0164bdbd4e7336edd",
+ "bundle": "https://clawx.click/evidence/e368x-exception-recovery-2026-11-26/",
+ "verifier_checks": "E368-X",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED"
+}

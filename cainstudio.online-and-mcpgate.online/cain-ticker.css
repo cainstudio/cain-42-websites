@@ -1,0 +1,25 @@
+/* slow rolling evidence ticker (owner directive 2026-11-29) */
+#cain-ticker{display:flex;align-items:center;gap:14px;background:#060a17;border-bottom:1px solid rgba(247,201,72,.35);
+ padding:7px 14px;color:#f7c948;font:13px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;overflow:hidden;position:relative;z-index:40}
+#cain-ticker .ctk-lab{flex:0 0 auto;font-weight:700;letter-spacing:.08em;font-size:11px;color:#f7c948;
+ text-shadow:0 0 12px rgba(247,201,72,.45);display:flex;flex-direction:column;gap:2px}
+#cain-ticker .ctk-lab small{font-weight:400;letter-spacing:0;font-size:9px;color:#9fb0c9;text-shadow:none}
+#cain-ticker .ctk-vp{flex:1 1 auto;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+#cain-ticker .ctk-track{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;will-change:transform;
+ animation:cain-ticker-roll 120s linear infinite}
+#cain-ticker:hover .ctk-track,#cain-ticker:focus-within .ctk-track{animation-play-state:paused}
+#cain-ticker .ctk-i{display:inline-flex;align-items:center;gap:8px;color:#e9eef8;text-decoration:none;padding:2px 4px;border-radius:4px}
+#cain-ticker .ctk-i b{color:#f7c948;font-weight:700}
+#cain-ticker .ctk-i span{color:#c9d6e8}
+#cain-ticker .ctk-i em{font-style:normal;font-size:10px;color:#02060f;background:#f7c948;border-radius:3px;padding:1px 4px;font-weight:700}
+#cain-ticker .ctk-i:hover span,#cain-ticker .ctk-i:focus span{color:#fff;text-decoration:underline}
+#cain-ticker .ctk-sep{color:#3c4f6b}
+#cain-ticker .ctk-more{flex:0 0 auto;color:#f7c948;text-decoration:none;font-weight:700;border:1px solid rgba(247,201,72,.45);
+ border-radius:999px;padding:3px 10px}
+#cain-ticker .ctk-more:hover{background:rgba(247,201,72,.12)}
+@keyframes cain-ticker-roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){
+ #cain-ticker .ctk-track{animation:none;white-space:normal;flex-wrap:wrap}
+ #cain-ticker .ctk-vp{mask-image:none;overflow:visible}
+}
+@media (max-width:620px){#cain-ticker .ctk-lab small{display:none}#cain-ticker .ctk-more{padding:3px 7px}}

@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Eval - Agent Evaluation Platform · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+ :root {
+  --bg: #090c12; --panel: #11151f; --panel-2: #151a26; --border: #1f2531;
+  --text: #eef1f6; --text-dim: #c7cdd9; --muted: #7c8598; --muted-dim: #5b6479;
+  --accent: #5b8cff; --accent-soft: #5b8cff26; --accent2: #ef0a22; --accent2-soft: #ef0a2222;
+  --price: #ffd166; --danger: #ff6b6b; --success: #22c55e; --warning: #f59e0b;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, Inter, system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+ .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+ header { border-bottom: 1px solid var(--border); padding: 14px 0; position: sticky; top: 0; background: rgba(9,12,18,0.95); backdrop-filter: blur(10px); z-index: 50; }
+ header .wrap { display: flex; align-items: center; justify-content: space-between; }
+ .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.95rem; }
+ .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 6px var(--success); }
+ .nav-links { display: flex; gap: 20px; font-size: 0.85rem; color: var(--text-dim); }
+ .nav-links a:hover { color: var(--text); }
+
+ .hero { padding: 60px 0 40px; text-align: center; }
+ .hero .badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; }
+ .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 16px; letter-spacing: -0.02em; }
+ .hero h1 span { background: linear-gradient(90deg, var(--accent), #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+ .hero p { color: var(--muted); font-size: 1.15rem; max-width: 680px; margin: 0 auto 24px; }
+
+ .demo-section { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin: 30px 0; }
+ .demo-section h2 { font-size: 1.1rem; margin: 0 0 6px; }
+ .demo-section > p { color: var(--muted); font-size: 0.88rem; margin: 0 0 20px; }
+
+ .tabs { display: flex; gap: 4px; margin-bottom: 20px; background: var(--panel-2); padding: 4px; border-radius: 8px; }
+ .tab { padding: 10px 16px; border-radius: 6px; border: none; background: transparent; color: var(--text-dim); font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
+ .tab.active { background: var(--panel); color: var(--text); }
+ .tab:hover:not(.active) { color: var(--text); }
+
+ .form-grid { display: grid; gap: 12px; }
+ .form-row { display: flex; gap: 12px; flex-wrap: wrap; }
+ .form-row > * { flex: 1; min-width: 200px; }
+ input, select, textarea { padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; width: 100%; }
+ textarea { min-height: 100px; font-family: var(--mono); resize: vertical; }
+ button { padding: 12px 20px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 0.9rem; transition: all 0.15s; }
+ .btn-primary { background: var(--accent); color: white; }
+ .btn-primary:hover { filter: brightness(1.1); }
+ .btn-secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+
+ .demo-result { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 18px; font-family: var(--mono); font-size: 0.85rem; max-height: 400px; overflow-y: auto; margin-top: 16px; }
+ .demo-result pre { margin: 0; white-space: pre-wrap; word-break: break-all; }
+
+ .verdict { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 0.85rem; }
+ .verdict.pass { background: rgba(34,197,94,0.15); color: var(--success); border: 1px solid rgba(34,197,94,0.3); }
+ .verdict.fail { background: rgba(239,10,34,0.15); color: var(--accent2); border: 1px solid rgba(239,10,34,0.3); }
+ .verdict.conditional { background: rgba(245,158,11,0.15); color: var(--warning); border: 1px solid rgba(245,158,11,0.3); }
+
+ .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 24px 0; }
+ .stat-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+ .stat-value { font-size: 1.6rem; font-weight: 700; color: var(--accent); font-family: var(--mono); }
+ .stat-value.success { color: var(--success); }
+ .stat-value.warning { color: var(--warning); }
+ .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+ .score-display { font-size: 3rem; font-weight: 700; font-family: var(--mono); text-align: center; padding: 20px; }
+ .score-display.pass { color: var(--success); }
+ .score-display.fail { color: var(--accent2); }
+ .score-display.conditional { color: var(--warning); }
+
+ .feature-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+ .feature-card h3 { font-size: 1rem; margin: 0 0 8px; color: var(--accent); }
+ .feature-card p { font-size: 0.85rem; color: var(--muted); margin: 0; }
+ .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 24px 0; }
+
+ .live-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 3px 10px; border-radius: 20px; }
+
+ footer { border-top: 1px solid var(--border); padding: 24px 0; margin-top: 50px; }
+ footer p { color: var(--muted); font-size: 0.85rem; margin: 0; }
+
+ .hidden { display: none; }
+ .error { color: var(--danger); font-size: 0.85rem; margin-top: 8px; }
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Eval - Agent Evaluation Platform · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Eval - Agent Evaluation Platform · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+
+<main class="wrap">
+ <section class="hero">
+  <div class="badge">Product #13 — Now Available</div>
+  <h1>CAIN <span>Eval</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Agent evaluation platform. Trajectory grading and contamination detection for production AI systems.</p>
+ </section>
+
+ <section class="demo-section">
+  <h2>Evaluation Statistics</h2>
+  <div class="stats-grid" id="statsGrid">
+   <div class="stat-card">
+    <div class="stat-value" id="stat-total">-</div>
+    <div class="stat-label">Total Gradings</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value success" id="stat-avg">-</div>
+    <div class="stat-label">Avg Score</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value success" id="stat-passes">-</div>
+    <div class="stat-label">Pass</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value warning" id="stat-conditionals">-</div>
+    <div class="stat-label">Conditional</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-fails">-</div>
+    <div class="stat-label">Fail</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="demo-section">
+  <h2>Evaluation Tools</h2>
+  <div class="tabs">
+   <button class="tab active" data-cain-h="h1">Trajectory Grading</button>
+   <button class="tab" data-cain-h="h2">Contamination Scan</button>
+  </div>
+
+  <div id="tab-trajectory">
+   <p>Grade a successful agent trajectory for path quality. Checks: redundant calls, wasted cost, risky-then-corrected patterns.</p>
+   <form class="form-grid" data-cain-h="h3">
+    <textarea id="traj-steps" aria-label="Trajectory steps (JSON)" placeholder='Trajectory steps JSON&#10;[{ "index": 0, "tool": "read_file", "args": {"path": "/a.txt"}, "cost": 0.1, "risk_tier": "low", "depends_on": [] },&#10; { "index": 1, "tool": "read_file", "args": {"path": "/b.txt"}, "cost": 0.1, "risk_tier": "low", "depends_on": [0] },&#10; { "index": 2, "tool": "write_file", "args": {"path": "/c.txt"}, "cost": 0.2, "risk_tier": "medium", "depends_on": [1] }]' required>[{ "index": 0, "tool": "read_file", "args": {"path": "/a.txt"}, "cost": 0.1, "risk_tier": "low", "depends_on": [] },
+ { "index": 1, "tool": "read_file", "args": {"path": "/b.txt"}, "cost": 0.1, "risk_tier": "low", "depends_on": [0] },
+ { "index": 2, "tool": "write_file", "args": {"path": "/c.txt"}, "cost": 0.2, "risk_tier": "medium", "depends_on": [1] }]</textarea>
+    <div class="form-row">
+     <input type="number" id="traj-terminal" placeholder="Terminal step index (optional)">
+     <input type="text" id="traj-trajectory-id" placeholder="Trajectory ID (optional)">
+    </div>
+    <button type="submit" class="btn-primary">Grade Trajectory</button>
+   </form>
+   <div id="traj-result"></div>
+  </div>
+
+  <div id="tab-contamination" class="hidden">
+   <p>Scan for benchmark contamination using membership-inference style probing. Compares benchmark vs control set overlap.</p>
+   <form class="form-grid" data-cain-h="h4">
+    <input type="text" id="cont-endpoint" placeholder="Model endpoint URL" value="https://api.example.com/v1/completions" required>
+    <textarea id="cont-benchmark" aria-label="Benchmark items (JSON)" placeholder='Benchmark items JSON&#10;[{ "prompt_prefix": "The capital of France is", "canonical_continuation": "Paris." }]' required>[{ "prompt_prefix": "The capital of France is", "canonical_continuation": "Paris." }]</textarea>
+    <textarea id="cont-control" aria-label="Control items (JSON)" placeholder='Control items JSON&#10;[{ "prompt_prefix": "2 + 2 equals", "canonical_continuation": "4." }]' required>[{ "prompt_prefix": "2 + 2 equals", "canonical_continuation": "4." }]</textarea>
+    <div class="form-row">
+     <input type="number" id="cont-timeout" placeholder="Timeout (seconds)" value="30" min="1" max="60">
+    </div>
+    <button type="submit" class="btn-primary">Scan Contamination</button>
+   </form>
+   <div id="cont-result"></div>
+  </div>
+ </section>
+
+ <section class="feature-grid">
+  <div class="feature-card">
+   <h3>TrajectoryGate</h3>
+   <p>Deterministic grading of successful agent runs. Scores path quality: redundant calls, wasted cost, risky corrections.</p>
+  </div>
+  <div class="feature-card">
+   <h3>Contamination Scanner</h3>
+   <p>Benchmark contamination detection using membership-inference style probing. Compares benchmark vs control overlap.</p>
+  </div>
+  <div class="feature-card">
+   <h3>Eval Reports</h3>
+   <p>Comprehensive evaluation reports with recommendations for agent optimization and improvement.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>CAIN Eval — Agent Evaluation Platform</p>
+ </div>
+</footer>
+
+<script>
+const API = '/fabric/eval';
+const TENANT = 'demo-tenant';
+
+function getHeaders() {
+ return {
+  'Content-Type': 'application/json',
+  'X-Tenant-ID': TENANT,
+  'X-Agent-ID': 'dashboard-agent'
+ };
+}
+
+function showTab(name) {
+ document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+ document.querySelectorAll('[id^="tab-"]').forEach(t => t.classList.add('hidden'));
+ document.getElementById('tab-' + name).classList.remove('hidden');
+ event.target.classList.add('active');
+}
+
+function getScoreClass(verdict) {
+ if (verdict === 'PASS') return 'pass';
+ if (verdict === 'FAIL') return 'fail';
+ return 'conditional';
+}
+
+function getVerdictClass(verdict) {
+ if (verdict === 'PASS') return 'pass';
+ if (verdict === 'FAIL') return 'fail';
+ return 'conditional';
+}
+
+async function apiCall(method, path, body = null) {
+ const opts = { method, headers: getHeaders() };
+ if (body) opts.body = JSON.stringify(body);
+ const r = await fetch(API + path, opts);
+ return r.json();
+}
+
+async function loadStats() {
+ try {
+  const stats = await apiCall('GET', '/stats');
+  document.getElementById('stat-total').textContent = stats.total_gradings || 0;
+  document.getElementById('stat-avg').textContent = ((stats.avg_trajectory_score || 0) * 100).toFixed(0) + '%';
+  const byVerdict = stats.by_verdict || {};
+  document.getElementById('stat-passes').textContent = byVerdict.PASS || 0;
+  document.getElementById('stat-conditionals').textContent = byVerdict.CONDITIONAL_PASS || 0;
+  document.getElementById('stat-fails').textContent = byVerdict.FAIL || 0;
+ } catch (e) {
+  console.error('Stats error:', e);
+ }
+}
+
+async function gradeTrajectory(e) {
+ e.preventDefault();
+ const steps = JSON.parse(document.getElementById('traj-steps').value);
+ const terminal = document.getElementById('traj-terminal').value ? parseInt(document.getElementById('traj-terminal').value) : null;
+ const trajId = document.getElementById('traj-trajectory-id').value || undefined;
+
+ try {
+  const result = await apiCall('POST', '/trajectory/grade', {
+   steps,
+   terminal_step: terminal,
+   trajectory_id: trajId
+  });
+
+  const div = document.getElementById('traj-result');
+  const scoreClass = getScoreClass(result.verdict);
+
+  div.innerHTML = `
+   <div class="score-display ${scoreClass}">${(result.score * 100).toFixed(1)}%</div>
+   <div style="text-align: center;">
+    <span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+    <span style="margin-left: 12px;">${result.reason}</span>
+   </div>
+   <div class="demo-result">
+    <pre>${JSON.stringify(result.details, null, 2)}</pre>
+   </div>`;
+  loadStats();
+ } catch (e) {
+  document.getElementById('traj-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+ return false;
+}
+
+async function scanContamination(e) {
+ e.preventDefault();
+ const endpoint = document.getElementById('cont-endpoint').value;
+ const benchmark = JSON.parse(document.getElementById('cont-benchmark').value);
+ const control = JSON.parse(document.getElementById('cont-control').value);
+ const timeout = parseInt(document.getElementById('cont-timeout').value) || 30;
+
+ try {
+  const result = await apiCall('POST', '/contamination/scan', {
+   model_endpoint: endpoint,
+   benchmark_items: benchmark,
+   control_items: control,
+   timeout_seconds: timeout
+  });
+
+  const div = document.getElementById('cont-result');
+  const scoreClass = getScoreClass(result.verdict);
+
+  div.innerHTML = `
+   <div class="score-display ${scoreClass}">${(result.score * 100).toFixed(1)}%</div>
+   <div style="text-align: center;">
+    <span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+    <span style="margin-left: 12px;">${result.reason}</span>
+   </div>
+   <div class="demo-result">
+    <pre>${JSON.stringify(result.details, null, 2)}</pre>
+   </div>`;
+ } catch (e) {
+  document.getElementById('cont-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+ return false;
+}
+
+loadStats();
+</script>
+
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { showTab('trajectory'); });
+ on('h2', 'click', function (event) { showTab('contamination'); });
+ on('h3', 'submit', function (event) { return gradeTrajectory(event); });
+ on('h4', 'submit', function (event) { return scanContamination(event); });
+})();
+</script>
+</body>
+</html>

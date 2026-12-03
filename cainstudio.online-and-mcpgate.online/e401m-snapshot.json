@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.e401m.snapshot.v1",
+ "evolution": "E401-M",
+ "parent_evolution": "E397-M/E398-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T20:24:27Z",
+ "verdict": "GRANT_ATTENUATION_SUPPORTED",
+ "headline": {
+  "chains": 360,
+  "valid_1hop_accepted": 60,
+  "valid_2hops_accepted": 60,
+  "field_amp_refused": 60,
+  "expiry_amp_refused": 60,
+  "revoked_root_refused": 60,
+  "forged_parent_refused": 60,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "verdict": "GRANT_ATTENUATION_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_valid_delegation_accepted": "SUPPORTED",
+  "H2_field_amplification_refused": "SUPPORTED",
+  "H3_expiry_amplification_refused": "SUPPORTED",
+  "H4_chain_attenuates": "SUPPORTED",
+  "H5_revocation_cascades": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "law": "a delegate cannot hold more than its parent: fields must narrow, expiry must not grow, the parent link must bind, and revoking the root invalidates every descendant",
+ "seal": "OMEGA-000000473",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "598d02f67cde0c362ae3f0623a4b58de9350e3ad8d606990dffd419cc3b3c21c",
+ "bundle": "https://clawx.click/evidence/e401m-grant-attenuation-2026-11-26/",
+ "verifier_checks": "21/21",
+ "tamper": "14/14 rejected"
+}

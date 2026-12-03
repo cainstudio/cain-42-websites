@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.e154.forecast-scores.v1",
+ "generated_at": "2026-12-03T21:23:01Z",
+ "forecasts_sha256": "c9a7dc6a38d6d62b354ecd84ea0212e4fc753acb7eb7369a24df72c26dd45cb8",
+ "check": true,
+ "outcomes": {
+  "F1": false,
+  "F2": false,
+  "F3": false,
+  "F4": true
+ },
+ "outcome_sources": {
+  "F1": "artifacts/e152/development/state.json",
+  "F2": "e152-snapshot.json",
+  "F3": "e152-snapshot.json",
+  "F4": "artifacts/e153/development/state.json"
+ },
+ "resolved": 4,
+ "brier": 0.1931,
+ "baseline_brier_p05": 0.25
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e337.snapshot.v1",
+ "evolution": "E337",
+ "parent_evolution": "E333",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T01:44:44Z",
+ "verdict": "WHOLE_CLASS_CERTIFICATE_SUPPORTED",
+ "headline": {
+  "class_languages": 57068,
+  "class_wrong": 57067,
+  "greedy_rows": 8.0,
+  "closed_rows": 17.333,
+  "state_only_rows": 8.167,
+  "table_rows": 22.5,
+  "greedy_uncovered_worlds": 0,
+  "sample_one_missed_total": 55972,
+  "sample_one_uncovered_worlds": 6,
+  "state_only_uncovered_worlds": 6,
+  "greedy_rejects_both": 6,
+  "worlds": 6,
+  "replication_greedy_rows": 7.833,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_class_certificate_sound": "SUPPORTED",
+  "H2_class_certificate_compact": "SUPPORTED",
+  "H3_sample_fitted_unsound": "SUPPORTED",
+  "H4_tractable": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED",
+  "EXPLORATORY_exact_attempt": "DESCRIPTIVE"
+ },
+ "finding": {
+  "class_certificate": "mean GREEDY 8.0 rows vs CLOSED 17.333 vs STATE_ONLY 8.167 vs TABLE 22.5",
+  "soundness": "GREEDY missed 0 worlds; CLOSED 0; STATE_ONLY 6",
+  "sample": "sample-fitted one-edit missed languages in 6/6 worlds (55972 languages total); random sample 6 worlds",
+  "exact": "exact ILP closed in 0/6 worlds; all closed runs matched or beat greedy: 0",
+  "decoys": "GREEDY rejected both coherent decoys in 6/6 worlds",
+  "interpretation": "A certificate does not have to distinguish states; it has to rule out every wrong language in the declared class. Covering the whole class gives a much smaller certificate than the canonical closure. Fitting the certificate to the adversary sample a learner happened to see leaves thousands of wrong languages that agree on every row."
+ },
+ "seal": "OMEGA-000000323",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c38d744a2dbbed715470eeed562efe2a42093f3b485de851655a0f94e3711b2f",
+ "bundle": "https://clawx.click/evidence/e337-whole-class-certificate-2026-11-26/",
+ "verifier_checks": "450/450",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed minimal 4-state DFAs over {0,1}; horizon 8; two salts; one host",
+  "class certificates are sound only relative to DFAs with at most 4 states; a 5-state machine can agree on every certificate row (descriptive scope)",
+  "the class certificate is the greedy hitting set, verified sound; the exact attempt is reported separately and may fall back to greedy",
+  "certificates are built from the accepted rule, never from the truth; the truthful anchor is honest by construction",
+  "string length and query difficulty are unpriced; one row is one label",
+  "external reviewer NOT OBTAINED; same team wrote worlds, class enumeration, solver and verifier; 0 model calls; no third-party audit; not general intelligence"
+ ]
+}

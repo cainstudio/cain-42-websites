@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.e363l.snapshot.v1",
+ "evolution": "E363-L",
+ "parent_evolution": "E361-R",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T14:00:23Z",
+ "verdict": "RECOVERY_LEASE_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "uses": 60,
+  "second_drift_at": 10,
+  "wrong_uses_mean": {
+   "PERMANENT": 50.0,
+   "SAMPLE_32": 7.791666666666667,
+   "ROTATE_32": 3.0,
+   "LEASE_8": 13.0,
+   "FULL": 0.0
+  },
+  "wrong_uses_max": {
+   "PERMANENT": 50,
+   "SAMPLE_32": 29,
+   "ROTATE_32": 7,
+   "LEASE_8": 31,
+   "FULL": 0
+  },
+  "detection_use_mean": {
+   "PERMANENT": 60.0,
+   "SAMPLE_32": 17.791666666666668,
+   "ROTATE_32": 13.0,
+   "LEASE_8": 23.0,
+   "FULL": 10.0
+  },
+  "labels_per_use_mean": {
+   "PERMANENT": 0.0,
+   "SAMPLE_32": 32.0,
+   "ROTATE_32": 32.0,
+   "LEASE_8": 8.0,
+   "FULL": 256.0
+  },
+  "final_correct": {
+   "PERMANENT": 0,
+   "SAMPLE_32": 24,
+   "ROTATE_32": 24,
+   "LEASE_8": 24,
+   "FULL": 24
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "wrong_uses_mean": {
+   "PERMANENT": 50.0,
+   "SAMPLE_32": 9.833333333333334,
+   "ROTATE_32": 2.6666666666666665,
+   "LEASE_8": 13.25,
+   "FULL": 0.0
+  },
+  "final_correct": {
+   "PERMANENT": 0,
+   "SAMPLE_32": 12,
+   "ROTATE_32": 12,
+   "LEASE_8": 12,
+   "FULL": 12
+  }
+ },
+ "hypotheses": {
+  "H1_permanent_always_wrong": "SUPPORTED",
+  "H2_sample_lease_wrong": "SUPPORTED",
+  "H3_rotating_lease_bound": "SUPPORTED",
+  "H4_rotating_lease_cost": "SUPPORTED",
+  "H5_rerecovery_exact": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "theorem": "A recovered rule is a lease. A rotating check of S rows per use reads every row within ceil(256/S) uses, so a later one-row drift is detected within that bound; a permanent rule has no such bound and a random lease has no deterministic one.",
+ "seal": "OMEGA-000000386",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4017619572ea32ebfc906b661c945fdf7fb2fddb5bcd74cc56093f7d2053cd54",
+ "bundle": "https://clawx.click/evidence/e363l-recovery-lease-2026-11-26/",
+ "verifier_checks": "E363-L",
+ "tamper": "17/17 rejected",
+ "external_review": "NOT_OBTAINED"
+}

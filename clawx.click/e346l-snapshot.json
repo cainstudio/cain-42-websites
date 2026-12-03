@@ -1,0 +1,104 @@
+{
+ "schema": "cain42.e346l.snapshot.v1",
+ "evolution": "E346-L",
+ "parent_evolution": "E345-R",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T04:42:43Z",
+ "verdict": "SIGNED_TIMEBOXED_LIFT",
+ "headline": {
+  "resume": {
+   "cells": 8,
+   "lifted": 8,
+   "accepted": 8,
+   "parity": 8,
+   "denied": 0,
+   "executed_total": 944
+  },
+  "parity": {
+   "matched": 8,
+   "cells": 8,
+   "executed_total": 944
+  },
+  "one": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "wrong": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "self": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "over": {
+   "cells": 8,
+   "refused": 8,
+   "probe_denied": 8
+  },
+  "expiry": {
+   "cells": 8,
+   "lifted": 8,
+   "valid_before": 8,
+   "relapsed_after": 8
+  },
+  "new_epoch": {
+   "cells": 8,
+   "lifted": 8,
+   "replay_refused": 8,
+   "probe_denied": 8
+  }
+ },
+ "replication": {
+  "resume": {
+   "cells": 4,
+   "lifted": 4,
+   "accepted": 4,
+   "parity": 4,
+   "denied": 0,
+   "executed_total": 469
+  },
+  "expiry": {
+   "cells": 4,
+   "lifted": 4,
+   "valid_before": 4,
+   "relapsed_after": 4
+  },
+  "new_epoch": {
+   "cells": 4,
+   "lifted": 4,
+   "replay_refused": 4,
+   "probe_denied": 4
+  }
+ },
+ "hypotheses": {
+  "H1_signed_lift_resumes": "SUPPORTED",
+  "H2_parity": "SUPPORTED",
+  "H3_one_approval_refused": "SUPPORTED",
+  "H4_wrong_signer_refused": "SUPPORTED",
+  "H5_expiry_relapses": "SUPPORTED",
+  "H6_new_epoch_invalidates": "SUPPORTED",
+  "H7_self_and_over_window_refused": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "production_change": "opt-in signed lift verification; default unchanged",
+ "seal": "OMEGA-000000342",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3b0beee928cf130b939969e95120bdc03cee9cc8678a80340d19d79900bb0a32",
+ "bundle": "https://clawx.click/evidence/e346l-signed-lift-2026-11-26/",
+ "verifier_checks": "39/39",
+ "tamper": "19/19 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "Approver keys are study-generated Ed25519 keys; the private keys stay private, the public keys and signatures are published for verification. Real identity/KMS is not solved.",
+  "The lift window is capped at 300 s; a lift is bound to the exact revocation epoch and expires automatically.",
+  "The lift does not erase the revocation record; it is a time-boxed exception and the principal is revoked again afterwards.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

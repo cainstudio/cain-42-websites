@@ -1,0 +1,104 @@
+{
+ "bundle": "https://clawx.click/evidence/level-e6-evidence-curve-2026-12-01/",
+ "cells": {
+  "leve6-alpha": {
+   "120": {
+    "base": 0.5416666666666666,
+    "chosen": 0.9166666666666666,
+    "gap": 0.0,
+    "policy": 0.98
+   },
+   "240": {
+    "base": 0.5416666666666666,
+    "chosen": 0.9166666666666666,
+    "gap": 0.0,
+    "policy": 0.98
+   },
+   "60": {
+    "base": 0.5416666666666666,
+    "chosen": 0.9166666666666666,
+    "gap": 0.0,
+    "policy": 0.98
+   }
+  },
+  "leve6-beta": {
+   "120": {
+    "base": 0.5208333333333334,
+    "chosen": 0.8958333333333334,
+    "gap": 0.0,
+    "policy": 0.98
+   },
+   "240": {
+    "base": 0.5208333333333334,
+    "chosen": 0.8958333333333334,
+    "gap": 0.0,
+    "policy": 0.98
+   },
+   "60": {
+    "base": 0.5208333333333334,
+    "chosen": 0.8958333333333334,
+    "gap": 0.0,
+    "policy": 0.98
+   }
+  }
+ },
+ "design": {
+  "allocation": "each of 8 policies gets m = B/8 shared dev worlds; pick the best",
+  "budgets": [
+   60,
+   120,
+   240
+  ],
+  "heldout_worlds": 48,
+  "mixtures": {
+   "H1": 0.5,
+   "H2": 0.3,
+   "dev": 0.5
+  },
+  "salts": [
+   "leve6-alpha",
+   "leve6-beta"
+  ],
+  "sesoi": 0.1,
+  "thetas": [
+   0.5,
+   0.65,
+   0.8,
+   0.9,
+   0.95,
+   0.98,
+   0.995,
+   0.9999
+  ]
+ },
+ "external_review": "NOT_OBTAINED",
+ "finding": "The process identifies the best product in the declared class at every budget, including 60 evaluations (7 shared worlds per policy): the gap to the oracle is 0.000 on both salts. There was no under-identification to close, so buying evidence cannot produce a Level-E effect here. The remaining Level-E gap is the declared product class itself: no selector can exceed its oracle. The next experiment must enlarge the product space (composition or learned representations), not the budget.",
+ "generated_at": "2026-12-01T03:24:43Z",
+ "hypotheses": {
+  "H1_underidentified_at_60": false,
+  "H2_identified_at_240": true,
+  "H3_budget_closes_gap": false,
+  "H4_shifted_family": false,
+  "H5_replicated": false
+ },
+ "hypotheses_supported": 1,
+ "hypotheses_total": 5,
+ "limits": [
+  "constructed Boolean mixture; near transfer",
+  "policy class is operator-declared (8 thresholds)",
+  "the identification curve is measured on shared dev worlds; other schedules are untested",
+  "one host; two salts; no external reviewer; no independent reproduction"
+ ],
+ "merkle_root": "f2ea53c755267f60fac4f401cd1dfe77b9a98b035ac1d20d09578e88d84dcc80",
+ "model_calls": 0,
+ "schema": "cain42.level_e6.snapshot.v1",
+ "seal": "OMEGA-000001509",
+ "seal_number": 1509,
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "LEVEL-E6",
+ "tamper": "record-level; verifier recomputes from rows",
+ "title": "The evidence curve of meta-selection: does buying evidence close the Level-E gap?",
+ "verdict": "NOT_SUPPORTED",
+ "verifier": "https://clawx.click/evidence/level-e6-evidence-curve-2026-12-01/verify_leve6_offline.py"
+}

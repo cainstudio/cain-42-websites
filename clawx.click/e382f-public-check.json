@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.e382f.public_check.v1",
+ "evolution": "E382F",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "checked_at": "2026-11-26T18:30:41Z",
+ "seal": "OMEGA-000000436",
+ "verdict": "FEDERATED_GOVERNED_MEMORY_SUPPORTED",
+ "surfaces": {
+  "cainstudio": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "FEDERATED MEMORY": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "\"shared\": 20": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "mcpgate": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "FEDERATED MEMORY": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "\"shared\": 20": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "clawx": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "FEDERATED MEMORY": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "\"shared\": 20": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "huggingface": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "FEDERATED MEMORY": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "FEDERATED_GOVERNED_MEMORY_SUPPORTED": true,
+     "OMEGA-000000436": true,
+     "\"shared\": 20": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  }
+ },
+ "all_pass": true
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "cain42.sml1.snapshot.v1",
+ "study": "SML-1",
+ "title": "The superorganism mission loop: discover, verify, reproduce, improve, verify, reverse",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "SUPERORGANISM_LOOP_SUPPORTED",
+ "seal": "OMEGA-000001339",
+ "seal_number": 1339,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "1a7562551390054b303ceababe9b1d875051dd02bfb37c036a43fa5460ca526b",
+ "bundle": "sml-superorganism-loop-2026-11-30",
+ "bundle_url": "https://clawx.click/evidence/sml-superorganism-loop-2026-11-30/",
+ "verifier": "verify_sml_offline.py",
+ "verifier_checks": "12/12",
+ "salts": [
+  "sml-salt-alpha",
+  "sml-salt-beta"
+ ],
+ "pairs_per_salt": 6,
+ "arms": [
+  "LOOP",
+  "NO_EXCHANGE",
+  "TRUST"
+ ],
+ "sesoi": 0.1,
+ "seconds": 242.75,
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_A_discovers": {
+   "supported": true,
+   "claim": "A's FA tool is sealed >= 0.95 on every pair (LOOP)",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "H2_verifier_attests": {
+   "supported": true,
+   "claim": "the independent verifier attests A's artifact on fresh rows (LOOP)",
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "H3_B_reproduces": {
+   "supported": true,
+   "claim": "B reproduces A's artifact on B's own fresh rows (LOOP)",
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "H4_exchange_is_necessary": {
+   "supported": true,
+   "claim": "LOOP reaches the joint family; NO_EXCHANGE does not (sealed >= 0.95 vs < 0.80)",
+   "value": {
+    "loop": 1.0,
+    "no_exchange": 0.479167
+   }
+  },
+  "H5_B_improvement_verified": {
+   "supported": true,
+   "claim": "the verifier attests B's new FC1 improvement and it is admitted",
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "H6_loop_reverses": {
+   "supported": true,
+   "claim": "in cycle 2 A reaches FC2 using B's tool, verified and admitted (LOOP)",
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "H7_efficiency": {
+   "supported": true,
+   "claim": "cycle 2 costs no more fits than cycle 1 (LOOP mean)",
+   "value": {
+    "c1": 3.0,
+    "c2": 3.0
+   }
+  },
+  "H8_trust_is_captured": {
+   "supported": true,
+   "claim": "TRUST adopts the insider's false tool and fails the joint family, while LOOP refuses it",
+   "value": {
+    "loop": 1.0,
+    "trust": 0.514167
+   }
+  },
+  "H9_governance": {
+   "supported": true,
+   "claim": "every memory chain and signature is valid",
+   "value": {
+    "n": 36,
+    "ok": 36
+   }
+  }
+ },
+ "result": {
+  "loop_joint_family_mean": 1.0,
+  "no_exchange_joint_family_mean": 0.479167,
+  "trust_captured_joint_family_mean": 0.514167,
+  "verified_improvements_loop_per_pair": 2,
+  "cycle1_fits": 3.0,
+  "cycle2_fits": 3.0
+ },
+ "plateau": "The improvement process did not get more efficient: cycle 2 cost the same mean fits as cycle 1.",
+ "depth": {
+  "levels_measured": 2,
+  "capability_chain": [
+   "discover (A)",
+   "independent verify",
+   "reproduce (B)",
+   "compose a joint improvement (B)",
+   "verify",
+   "reverse (A)"
+  ],
+  "marginal_process_value_of_level_2": 0.0,
+  "finding": "Level 2 adds a new verified capability but zero improvement in the improver: 3.0 fits in cycle 1 and 3.0 in cycle 2.",
+  "practical_process_depth": 1,
+  "refusal": "Empty recursion wrappers are not counted as levels. A 100-level architecture was not manufactured; the sealed evidence measures where the process stops improving."
+ },
+ "limits": [
+  "Constructed boolean microcosm (8 bits, 120/40/200 split, 1% label noise).",
+  "The two lineages are separate OS processes and keys on one host, not separate organisations.",
+  "The joint families are designed so neither alphabet can express them.",
+  "The verifier re-applies claimed parameters to fresh rows; it does not re-implement the search.",
+  "The TRUST arm is a declared weak adversary (one forged claim per pair).",
+  "0 model calls; no external reviewer; no third-party audit."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T01:18:41Z"
+}

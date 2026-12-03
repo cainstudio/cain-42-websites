@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.mal1.snapshot.v1",
+ "study": "MAL-1",
+ "title": "Mechanism acquisition: the functional depth moves when the library grows",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "MECHANISM_LIBRARY_RAISES_FUNCTIONAL_DEPTH",
+ "hypotheses": {
+  "supported": 11,
+  "total": 11
+ },
+ "seal": "OMEGA-000001345",
+ "seal_number": 1345,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "d265026b2252b11a1e7c6e24e01de5efde8bfc60c13393920e5701ea93622e0e",
+ "bundle": "https://clawx.click/evidence/mal-mechanism-library-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/mal-mechanism-library-2026-12-01/verify_mal_offline.py",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:28:13Z",
+ "depth_curve": {
+  "ac34c6aa3d0bb79134f86725328fcf8b": {
+   "d0": 0.8056,
+   "d1": 1.125,
+   "d2": 2.1944,
+   "d3": 2.1944,
+   "d4": 2.1944,
+   "d5": 2.1944,
+   "d6": 2.5278
+  },
+  "b35f48ecb4f2f7d178d56b3308c50e3f": {
+   "d0": 1.0278,
+   "d1": 1.0833,
+   "d2": 2.2222,
+   "d3": 2.2222,
+   "d4": 2.2222,
+   "d5": 2.2222,
+   "d6": 2.4583
+  }
+ },
+ "selected_state": {
+  "b35f48ecb4f2f7d178d56b3308c50e3f": [
+   "abandon",
+   "cv",
+   "material"
+  ],
+  "ac34c6aa3d0bb79134f86725328fcf8b": [
+   "abandon",
+   "cv",
+   "material"
+  ]
+ },
+ "library": [
+  "cv",
+  "material",
+  "guard",
+  "tq",
+  "shrink",
+  "abandon"
+ ],
+ "functional_depth": 4,
+ "finding": "Growing the declared library from three to six mechanisms raises the measured functional depth: held-out 0.81 -> 2.53 on salt 1 and 1.03 -> 2.46 on salt 2 (of 3), with the improver ending at ['abandon', 'cv', 'material']. At least one mechanism admitted on dev is redundant on held-out data, so depth must be counted in verified distinct mechanisms. Depths 7..100 are identity wrappers.",
+ "limits": [
+  "the six mechanisms are declared by the operator; the improver selects and verifies, it does not invent a mechanism",
+  "a mechanism's value is measured on held-out worlds of the same regime family (near transfer)",
+  "depths 7..100 are identity wrappers by construction and are reported as such",
+  "the redundancy threshold (0.02) is pre-specified; a smaller threshold would count fewer functional levels",
+  "constructed world; one host; no external reviewer; no third-party audit"
+ ]
+}

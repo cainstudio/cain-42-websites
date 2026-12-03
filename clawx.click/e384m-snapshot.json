@@ -1,0 +1,54 @@
+{
+ "schema": "cain42.e384m.snapshot.v1",
+ "evolution": "E384-M",
+ "parent_evolution": "E380-M/E383-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T18:44:36Z",
+ "verdict": "EFFECT_INTENT_RECONCILIATION_SUPPORTED",
+ "headline": {
+  "trajectories": 192,
+  "faults_detected": {
+   "unauthorized_effect": 24,
+   "silent_failure": 24,
+   "orphan_effect": 24,
+   "orphan_decision": 24,
+   "substitution": 24,
+   "double_effect": 24
+  },
+  "false_positives": 0,
+  "signatures_ok": 192,
+  "tamper_detected": true,
+  "memory_resolutions_refused": 24,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "verdict": "EFFECT_INTENT_RECONCILIATION_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_benign_no_findings": "SUPPORTED",
+  "H2_every_fault_detected": "SUPPORTED",
+  "H3_signed_records_only": "SUPPORTED",
+  "H4_memory_cannot_resolve": "SUPPORTED",
+  "H5_no_false_positives": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "law": "a governed shared memory can reconcile what was intended, decided and done from signed records alone; it detects every effect-intent fault, never repairs, and never grants authority",
+ "scenarios": [
+  "benign_allow",
+  "benign_deny",
+  "unauthorized_effect",
+  "silent_failure",
+  "orphan_effect",
+  "orphan_decision",
+  "substitution",
+  "double_effect"
+ ],
+ "seal": "OMEGA-000000439",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "936dab02626f54d45a1966b8e751d6c619a70fce391db82e27c2c6e58b1c714f",
+ "bundle": "https://clawx.click/evidence/e384m-effect-intent-2026-11-26/",
+ "verifier_checks": "19/19",
+ "tamper": "15/15 rejected"
+}

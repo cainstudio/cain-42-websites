@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e249.snapshot.v1",
+ "evolution": "E249",
+ "parent_evolution": "E246",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T04:50:40Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "G0": 0.6619791666666667,
+   "final": 0.65703125,
+   "compute": 0.65703125,
+   "random": 0.6434895833333334
+  },
+  "generations": [
+   true,
+   false,
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "external_review": "NOT_OBTAINED",
+  "model_calls": 292,
+  "api_spend_usd": 2.538736
+ },
+ "hypotheses": {
+  "H1_gt_best_prior": "NOT_SUPPORTED",
+  "H2_gt_compute_matched": "NOT_SUPPORTED",
+  "H3_gt_random": "NOT_SUPPORTED",
+  "H4_code_validity": "SUPPORTED",
+  "H5_promotion_rule": "SUPPORTED"
+ },
+ "seal": "OMEGA-000000192",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f0ab701418331871c9a079e4216f190f54d7303c6208af4f87754fde855f5268",
+ "bundle": "https://clawx.click/evidence/e249-graph-policies-2026-11-25/",
+ "verifier_checks": "26/26",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed graph property task; 9 dev + 16 sealed worlds per lineage",
+  "one model, six lineages, 240 model calls if completed",
+  "code withheld; SHA-256 and per-world results published",
+  "external reviewer NOT OBTAINED",
+  "same team; no third-party audit",
+  "external reviewer NOT OBTAINED; gate BLOCKED",
+  "292 settled calls, $2.538736 of a $5.79 cap; D1 199-call attempt lost to a 1-hour wall clock, disclosed"
+ ]
+}

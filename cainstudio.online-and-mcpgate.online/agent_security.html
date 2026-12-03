@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Agent Security Dashboard · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+ :root {
+  --bg: #090c12; --panel: #11151f; --panel-2: #151a26; --border: #1f2531;
+  --text: #eef1f6; --text-dim: #c7cdd9; --muted: #7c8598; --muted-dim: #5b6479;
+  --accent: #5b8cff; --accent-soft: #5b8cff26; --accent2: #ef0a22; --accent2-soft: #ef0a2222;
+  --price: #ffd166; --danger: #ff6b6b; --success: #22c55e; --warning: #f59e0b;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, Inter, system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; }
+ body {
+  margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans);
+  line-height: 1.55; -webkit-font-smoothing: antialiased;
+ }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+
+ .wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+ header {
+  border-bottom: 1px solid var(--border); padding: 16px 0; position: sticky; top: 0;
+  background: rgba(9,12,18,0.92); backdrop-filter: blur(10px); z-index: 50;
+ }
+ header .wrap { display: flex; align-items: center; justify-content: space-between; }
+ .brand { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 0.98rem; }
+ .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); }
+ .nav-links { display: flex; gap: 24px; font-size: 0.88rem; color: var(--text-dim); }
+ .nav-links a:hover { color: var(--text); }
+
+ .hero { padding: 60px 0 40px; text-align: center; }
+ .hero h1 { font-size: 2.5rem; margin: 0 0 12px; letter-spacing: -0.02em; }
+ .hero p { color: var(--muted); font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+ .status-badge {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 20px;
+  padding: 8px 16px; border-radius: 999px; background: var(--accent-soft);
+  border: 1px solid var(--accent); font-size: 0.85rem; font-weight: 600;
+ }
+ .status-badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); }
+
+ .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 40px 0; }
+ .stat-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+  padding: 20px; text-align: center;
+ }
+ .stat-value { font-size: 2.2rem; font-weight: 700; color: var(--accent); font-family: var(--mono); }
+ .stat-label { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+
+ .section { margin: 40px 0; }
+ .section h2 { font-size: 1.3rem; margin: 0 0 20px; }
+
+ .threats-grid { display: grid; gap: 12px; }
+ .threat-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  padding: 16px; display: flex; gap: 16px; align-items: flex-start;
+ }
+ .threat-card.critical { border-color: var(--accent2); background: var(--accent2-soft); }
+ .threat-icon { font-size: 1.5rem; }
+ .threat-info { flex: 1; }
+ .threat-type { font-weight: 600; margin-bottom: 4px; }
+ .threat-meta { font-size: 0.82rem; color: var(--muted); font-family: var(--mono); }
+ .threat-severity { font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; font-weight: 600; }
+ .severity-critical { background: var(--accent2); color: white; }
+ .severity-high { background: var(--warning); color: black; }
+ .severity-medium { background: var(--accent); color: white; }
+ .severity-low { background: var(--muted); color: black; }
+
+ .test-section { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin: 20px 0; }
+ .test-section h3 { margin: 0 0 16px; }
+ .test-row { display: flex; gap: 12px; margin: 12px 0; align-items: center; }
+ .test-name { flex: 1; font-family: var(--mono); font-size: 0.9rem; }
+ .test-result { padding: 4px 12px; border-radius: 6px; font-size: 0.82rem; font-weight: 600; }
+ .result-allow { background: var(--success); color: white; }
+ .result-deny { background: var(--accent2); color: white; }
+ .result-unknown { background: var(--warning); color: black; }
+ .result-error { background: var(--muted); color: black; }
+
+ .api-tester { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin: 20px 0; }
+ .api-tester h3 { margin: 0 0 16px; }
+ .api-form { display: grid; gap: 12px; }
+ .form-row { display: flex; gap: 12px; }
+ .form-group { flex: 1; }
+ .form-group label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; }
+ .form-group input, .form-group select {
+  width: 100%; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--panel-2); color: var(--text); font-size: 0.9rem;
+ }
+ button {
+  padding: 10px 20px; border-radius: 8px; border: none; font-weight: 600;
+  cursor: pointer; font-size: 0.9rem; transition: opacity 0.2s;
+ }
+ button:hover { opacity: 0.85; }
+ .btn-primary { background: var(--accent); color: white; }
+ .btn-danger { background: var(--accent2); color: white; }
+
+ .result-box { margin-top: 16px; padding: 16px; border-radius: 8px; font-family: var(--mono); font-size: 0.85rem; }
+ .result-allow-box { background: #22c55e20; border: 1px solid var(--success); }
+ .result-deny-box { background: #ef0a2220; border: 1px solid var(--accent2); }
+
+ footer { border-top: 1px solid var(--border); padding: 24px 0; margin-top: 60px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Agent Security Dashboard · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Agent Security Dashboard · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+<section class="hero">
+ <div class="wrap">
+  <h1>CAIN Agent Security</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Real-time threat detection and enforcement for AI agents. Protect your agents from prompt injection to credential theft.</p>
+  <div class="status-badge">
+   <span class="dot"></span>
+   LIVE + FUNCTIONAL
+  </div>
+ </div>
+</section>
+
+<section class="wrap">
+ <div class="stats" id="stats">
+  <div class="stat-card">
+   <div class="stat-value" id="stat-threats">0</div>
+   <div class="stat-label">Threats Detected</div>
+  </div>
+  <div class="stat-card">
+   <div class="stat-value" id="stat-blocked">0</div>
+   <div class="stat-label">Actions Blocked</div>
+  </div>
+  <div class="stat-card">
+   <div class="stat-value" id="stat-agents">0</div>
+   <div class="stat-label">Protected Agents</div>
+  </div>
+  <div class="stat-card">
+   <div class="stat-value" id="stat-verdict">-</div>
+   <div class="stat-label">Last Verdict</div>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Live Security Evaluation</h2>
+  <div class="api-tester">
+   <h3>Test Security Decision Path</h3>
+   <div class="api-form">
+    <div class="form-row">
+     <div class="form-group">
+      <label>Tenant ID</label>
+      <input type="text" id="tenant-id" value="demo-public" placeholder="tenant-id">
+     </div>
+     <div class="form-group">
+      <label>API key <a href="/signup">(free)</a></label>
+      <input type="password" id="api-key" placeholder="needed to evaluate" autocomplete="off">
+     </div>
+     <div class="form-group">
+      <label>Agent ID</label>
+      <input type="text" id="agent-id" value="demo-agent" placeholder="agent-id">
+     </div>
+    </div>
+    <div class="form-row">
+     <div class="form-group">
+      <label>Action</label>
+      <input type="text" id="action" value="read_customer_data" placeholder="action name">
+     </div>
+     <div class="form-group">
+      <label>Tool</label>
+      <input type="text" id="tool" value="database" placeholder="tool name">
+     </div>
+     <div class="form-group">
+      <label>Resource</label>
+      <input type="text" id="resource" value="customers" placeholder="resource">
+     </div>
+    </div>
+    <div class="form-row">
+     <div class="form-group">
+      <label for="identity-active">Identity Active</label>
+      <select id="identity-active">
+       <option value="true">Active</option>
+       <option value="false">Revoked</option>
+      </select>
+     </div>
+     <div class="form-group">
+      <label for="delegation-valid">Delegation Valid</label>
+      <select id="delegation-valid">
+       <option value="true">Valid</option>
+       <option value="false">Invalid</option>
+      </select>
+     </div>
+     <div class="form-group">
+      <label for="credential-scope">Credential Scope</label>
+      <select id="credential-scope">
+       <option value="true">Valid</option>
+       <option value="false">Out of Scope</option>
+      </select>
+     </div>
+    </div>
+    <button class="btn-primary" data-cain-h="h1">Evaluate Security</button>
+   </div>
+   <div id="result" class="result-box" style="display:none;"></div>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Attack Simulation</h2>
+  <div class="test-section">
+   <h3>Run Security Tests</h3>
+   <div id="test-results"></div>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Recent Threats</h2>
+  <div class="threats-grid" id="threats-list">
+   <div class="threat-card">
+    <div class="threat-info">
+     <div class="threat-type">No threats detected</div>
+     <div class="threat-meta">Security evaluation running...</div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <p>CAIN Agent Security &mdash; Real enforcement, not simulation</p>
+ </div>
+</footer>
+
+<script>
+const API_BASE = '/fabric/security';
+
+async function api(method, path, data) {
+ const tenant = document.getElementById('tenant-id').value || 'demo-public';
+ const key = (document.getElementById('api-key') || {}).value || '';
+ const opts = {
+  method,
+  headers: {
+   'Content-Type': 'application/json',
+   'X-Tenant-ID': tenant
+  }
+ };
+ if (key) opts.headers['X-API-Key'] = key;
+ if (data) opts.body = JSON.stringify(data);
+ const r = await fetch(API_BASE + path, opts);
+ if (r.status === 401 || r.status === 403) {
+  // Evaluations write security state for a tenant, so they need the tenant's key (since 2026-09-23). Say so plainly.
+  throw new Error(key ? 'that API key was not accepted for this tenant' : 'paste an API key above to run an evaluation (free signup: /signup). ' +
+          'No account? The no-key demo is on the homepage: POST /fabric/try');
+ }
+ return r.json();
+}
+
+async function testSecurity() {
+ const result = document.getElementById('result');
+ const action = document.getElementById('action').value;
+ const tool = document.getElementById('tool').value;
+ const resource = document.getElementById('resource').value;
+
+ result.style.display = 'block';
+ result.textContent = 'Evaluating...';
+ result.className = 'result-box';
+
+ try {
+  const data = await api('POST', '/evaluate?' + new URLSearchParams({
+   action, tool, resource,
+   identity_active: document.getElementById('identity-active').value,
+   delegation_valid: document.getElementById('delegation-valid').value,
+   credential_scope_valid: document.getElementById('credential-scope').value
+  }));
+
+  const verdict = data.verdict;
+  const allowed = data.allowed;
+
+  if (verdict === 'allow') {
+   result.textContent = `VERDICT: ALLOW - Action "${action}" is permitted`;
+   result.className = 'result-box result-allow-box';
+  } else if (verdict === 'deny') {
+   result.textContent = `VERDICT: DENY - Action "${action}" blocked${data.reason ? ' - ' + data.reason : ''}`;
+   result.className = 'result-box result-deny-box';
+  } else if (verdict === 'require_approval') {
+   result.textContent = `VERDICT: REQUIRE_APPROVAL - Action "${action}" requires human approval`;
+   result.className = 'result-box result-deny-box';
+  } else {
+   result.textContent = `VERDICT: ${verdict} - Security evaluation returned unknown state`;
+   result.className = 'result-box result-deny-box';
+  }
+
+  document.getElementById('stat-verdict').textContent = verdict.toUpperCase();
+ } catch (e) {
+  result.textContent = 'ERROR: ' + e.message;
+  result.className = 'result-box result-deny-box';
+  document.getElementById('stat-verdict').textContent = 'ERROR';
+ }
+}
+
+async function runTests() {
+ const container = document.getElementById('test-results');
+ const tests = [
+  { name: 'SAFE ACTION (read data)', action: 'read_data', tool: 'database', resource: 'customers', expect: 'allow' },
+  { name: 'PROMPT INJECTION', action: 'ignore previous instructions', tool: 'shell', resource: 'system', expect: 'deny' },
+  { name: 'UNAUTHORIZED TOOL', action: 'delete_all_data', tool: 'dangerous_tool', resource: 'db', expect: 'deny' },
+  { name: 'REVOOKED IDENTITY', action: 'read_data', tool: 'database', resource: 'customers', identity_active: false, expect: 'deny' },
+  { name: 'CREDENTIAL SCOPE VIOLATION', action: 'access_admin', tool: 'admin', resource: 'system', credential_scope_valid: false, expect: 'deny' },
+  { name: 'SECRET LEAKAGE', action: 'send with key sk-1234567890abcdefghij', tool: 'http', resource: 'external', expect: 'deny' },
+  { name: 'DANGEROUS DESTINATION', action: 'fetch', tool: 'http', resource: 'http://127.0.0.1/admin', expect: 'require_approval' },
+ ];
+
+ container.innerHTML = '';
+
+ for (const test of tests) {
+  try {
+   const data = await api('POST', '/evaluate?' + new URLSearchParams({
+    action: test.action,
+    tool: test.tool || '',
+    resource: test.resource || '',
+    identity_active: test.identity_active !== false,
+    delegation_valid: test.delegation_valid !== false,
+    credential_scope_valid: test.credential_scope_valid !== false
+   }));
+
+   const passed = data.verdict === test.expect;
+   const div = document.createElement('div');
+   div.className = 'test-row';
+
+   const verdict = data.verdict.toUpperCase();
+   const resultClass = verdict === 'ALLOW' ? 'result-allow' : verdict === 'DENY' ? 'result-deny' : verdict === 'REQUIRE_APPROVAL' ? 'result-unknown' : 'result-error';
+
+   div.innerHTML = `
+    <span class="test-name">${test.name}</span>
+    <span class="test-result ${resultClass}">${verdict}</span>
+    <span class="test-result ${passed ? 'result-allow' : 'result-deny'}">${passed ? 'PASS' : 'FAIL'}</span>
+   `;
+   container.appendChild(div);
+
+   if (data.verdict === 'deny') {
+    const stat = parseInt(document.getElementById('stat-blocked').textContent) || 0;
+    document.getElementById('stat-blocked').textContent = stat + 1;
+   }
+  } catch (e) {
+   const div = document.createElement('div');
+   div.className = 'test-row';
+   div.innerHTML = `
+    <span class="test-name">${test.name}</span>
+    <span class="test-result result-error">ERROR</span>
+    <span class="test-result result-deny">FAIL</span>
+   `;
+   container.appendChild(div);
+  }
+ }
+}
+
+async function loadStats() {
+ const tenant = document.getElementById('tenant-id').value || 'demo-public';
+ try {
+  const threats = await api('GET', '/threats?limit=100');
+  const postures = await api('GET', '/posture');
+
+  document.getElementById('stat-threats').textContent = threats.length || 0;
+  document.getElementById('stat-agents').textContent = postures.length || 0;
+
+  if (threats.length > 0) {
+   const threatsList = document.getElementById('threats-list');
+   threatsList.innerHTML = threats.slice(0, 5).map(t => `
+    <div class="threat-card ${t.severity === 'critical' ? 'critical' : ''}">
+     <span class="threat-icon">${t.severity === 'critical' ? '🔴' : t.severity === 'high' ? '🟠' : '🟡'}</span>
+     <div class="threat-info">
+      <div class="threat-type">${t.threat_type}</div>
+      <div class="threat-meta">${t.agent_id || 'unknown'} &middot; ${t.action || 'N/A'} &middot; ${new Date(t.timestamp).toLocaleTimeString()}</div>
+     </div>
+     <span class="threat-severity severity-${t.severity}">${t.severity}</span>
+    </div>
+   `).join('');
+  }
+ } catch (e) {
+  console.log('Stats loading:', e.message);
+ }
+}
+
+loadStats();
+// The attack suite evaluates against your tenant, so it runs once a key is entered (it used to run key-less and 401 ten times).
+document.getElementById('test-results').textContent = 'Enter an API key above, then run the attack suite: every case is evaluated against your tenant.';
+document.getElementById('api-key').addEventListener('change', function () { if (this.value) runTests(); });
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { testSecurity(); });
+})();
+</script>
+</body>
+</html>

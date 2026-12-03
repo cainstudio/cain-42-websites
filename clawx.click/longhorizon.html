@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long-horizon run &mdash; results &middot; CAIN-42</title>
+<meta name="description" content="A governed CAIN-42 process ran 24.01 hours, wrote 1440 signed checkpoints and the record verifies offline.">
+<link rel="stylesheet" href="/longhorizon.css?v=1"></head><body><main class="lh-page">
+<p class="lh-kick">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<h1>24.01 hours, sealed and replayable</h1>
+<p class="lh-lead">A governed CAIN-42 process ran 24.01 hours, wrote 1440 signed checkpoints and the record verifies offline.</p>
+<table class="lh-table">
+<tr><th>window</th><td>2026-12-01T23:38:47Z &rarr; 2026-12-02T23:39:10Z (24.01 h)</td></tr>
+<tr><th>checkpoints</th><td>1440 of 1440 target</td></tr>
+<tr><th>worker processes</th><td>2 (resumed, not restarted)</td></tr>
+<tr><th>mean best-rule accuracy</th><td>0.845 (max 0.905)</td></tr>
+<tr><th>standalone verification</th><td><b class="lh-ok">PASS</b> &mdash; 1440 entries · chain OK · problems 0</td></tr>
+<tr><th>merkle root</th><td><code>15adfd083c48580a9faec82d9067ef01e69f7365ca5691b34f334eea092398da</code></td></tr>
+<tr><th>head</th><td><code>3b05f023bafb1964dc003b5c08e15952b7a691b6b9e5977c0530425a5c1784fa</code></td></tr>
+<tr><th>bundle</th><td><a href="https://clawx.click/evidence/longhorizon-LH-24H-2026-12-01/">clawx.click/evidence/longhorizon-LH-24H-2026-12-01/</a></td></tr>
+</table>
+<h2>Checkpoints</h2>
+<table class="lh-table"><tr><th>minute</th><th>experiments</th><th>workers seen</th><th>mean best-rule accuracy</th></tr><tr><td>0m</td><td>1</td><td>1</td><td>0.845</td></tr><tr><td>15m</td><td>16</td><td>2</td><td>0.849</td></tr><tr><td>30m</td><td>31</td><td>2</td><td>0.845</td></tr><tr><td>60m</td><td>61</td><td>2</td><td>0.845</td></tr><tr><td>120m</td><td>121</td><td>2</td><td>0.845</td></tr><tr><td>240m</td><td>241</td><td>2</td><td>0.845</td></tr><tr><td>360m</td><td>361</td><td>2</td><td>0.844</td></tr><tr><td>480m</td><td>481</td><td>2</td><td>0.844</td></tr><tr><td>600m</td><td>601</td><td>2</td><td>0.844</td></tr><tr><td>720m</td><td>721</td><td>2</td><td>0.844</td></tr><tr><td>960m</td><td>961</td><td>2</td><td>0.844</td></tr><tr><td>1200m</td><td>1201</td><td>2</td><td>0.844</td></tr></table>
+<h2>What this does and does not show</h2>
+<p class="lh-lead">It shows that a governed process ran for the recorded window, wrote a signed chain every sixty seconds without
+gaps, survived interruption without losing its history, and that the whole record can be replayed by a verifier that
+imports none of our code.</p>
+<p class="lh-lead">It does not show that capability improved during the window. The workload is a seeded rule-selection
+task repeated with fresh seeds; it is a durability and evidence test, not a learning curve. One host. No external reviewer.</p>
+<p class="lh-foot"><b>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</b></p>
+</main></body></html>

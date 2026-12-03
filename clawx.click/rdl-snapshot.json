@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.rdl1.snapshot.v1",
+ "study": "RDL-1",
+ "title": "Does deeper recursion buy anything? The depth ladder",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "DEPTH_SATURATES_AT_LADDER_SIZE",
+ "hypotheses": {
+  "supported": 9,
+  "total": 9
+ },
+ "seal": "OMEGA-000001338",
+ "seal_number": 1338,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "522fc857174db516aab6ce8fe8df380b340e34de4b6f107a184f57ee15c12f04",
+ "bundle": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/verify_rdl_offline.py",
+ "verifier_checks": "recomputed",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:06:55Z",
+ "depth_curve": {
+  "3c836075ffec43623e72fee576e11004": {
+   "d0": 1.6667,
+   "d1": 1.6667,
+   "d2": 2.2361,
+   "d3": 2.2361
+  },
+  "8297c3df5cf32c77792bc308ae12fb92": {
+   "d0": 1.8194,
+   "d1": 1.8194,
+   "d2": 2.2778,
+   "d3": 2.2778
+  }
+ },
+ "selected_state": {
+  "8297c3df5cf32c77792bc308ae12fb92": [
+   "material"
+  ],
+  "3c836075ffec43623e72fee576e11004": [
+   "material"
+  ]
+ },
+ "ladder": [
+  "cv",
+  "material",
+  "guard"
+ ],
+ "finding": "Functional depth buys capability up to the second mechanism and then stops: 1.67 -> 2.24 (of 3) on salt 1 and 1.82 -> 2.28 on salt 2. Depths 4..100 are identical to depth 3 because the ladder has three mechanisms. 100 nested levels over this ladder are 3 functional levels and 97 identity wrappers; this is a measured identity, not a claim of superiority.",
+ "limits": [
+  "the ladder is the three mechanisms this line actually discovered; it is not a universal basis",
+  "depth is measured as greedy forward selection on a dev split of the same regime family, so this is near transfer",
+  "depths 4..100 are identity wrappers by construction; the study reports that identity rather than calling it a gain",
+  "constructing 100 functionally distinct levels would require 100 distinct mechanisms, which is not demonstrated",
+  "constructed world; one host; no external reviewer; no third-party audit"
+ ]
+}

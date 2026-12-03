@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.e386f.public_check.v1",
+ "evolution": "E386F",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "checked_at": "2026-11-26T19:02:16Z",
+ "seal": "OMEGA-000000448",
+ "verdict": "CROSS_DOMAIN_CONFLICT_AUDITED",
+ "surfaces": {
+  "cainstudio": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "CROSS-DOMAIN CONFLICT": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "\"budget\": 3": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "mcpgate": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "CROSS-DOMAIN CONFLICT": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "\"budget\": 3": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "clawx": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "CROSS-DOMAIN CONFLICT": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "\"budget\": 3": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  },
+  "huggingface": {
+   "page": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "CROSS-DOMAIN CONFLICT": true
+    },
+    "pass": true
+   },
+   "snapshot": {
+    "http": 200,
+    "checks": {
+     "CROSS_DOMAIN_CONFLICT_AUDITED": true,
+     "OMEGA-000000448": true,
+     "\"budget\": 3": true
+    },
+    "pass": true
+   },
+   "home": {
+    "http": 200,
+    "block": true,
+    "pass": true
+   }
+  }
+ },
+ "all_pass": true
+}

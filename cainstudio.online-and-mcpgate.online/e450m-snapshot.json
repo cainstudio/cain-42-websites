@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.sel1.snapshot.v1",
+ "label": "SEL-1",
+ "evolution": "SEL-1",
+ "parent_evolution": "E422-X / E436-D / E443-M / E445-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T21:49:06Z",
+ "verdict": "SEL1_LAW_RECORDED",
+ "finding": "Four sealed selection studies re-verified from clean copies (4/4) and synthesized: no change to the promotion rule improved on the best arm by >= +0.10 on both salts (max +0.000 primary, +0.000 replication; 0 violations). The binding constraint is the evidence endpoint, not the rule.",
+ "law": {
+  "statement": "Across four sealed selection studies, no change to the promotion rule — allocation, ranking, margin, precision, observable definition or paired resolution — improved on the best arm by >= +0.10 on both committed salts. The binding constraint is the resolution of the evidence endpoint, not the shape of the rule.",
+  "falsifier": "Any tested rule change that beats the best arm by >= +0.10 on the primary salt AND >= +0.10 on the replication salt, verified from its sealed bundle.",
+  "tested_changes": 8,
+  "violations": 0,
+  "max_improvement_primary": 0.0,
+  "max_improvement_replication": 0.0
+ },
+ "studies": [
+  "E422-X",
+  "E436-D",
+  "E443-M",
+  "E445-M"
+ ],
+ "replication": {
+  "bundles": 4,
+  "verifiers_passed": 4,
+  "note": "each bundle was copied to a fresh temporary directory and its own verifier ran under python -I"
+ },
+ "rows": 8,
+ "seal": "OMEGA-000000682",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "13d63e9dfc7991f67e7e2d4a779960a43a46bba577025e8b88033c960605d51e",
+ "bundle": "https://clawx.click/evidence/e450m-selection-ledger-2026-11-27/",
+ "verifier_checks": "13/13",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED"
+}

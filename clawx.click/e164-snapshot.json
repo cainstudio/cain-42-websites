@@ -1,0 +1,96 @@
+{
+ "schema": "cain42.e164.snapshot.v1",
+ "generated_at": "2026-11-24T02:12:49Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E164 \u2014 Preregistered integration replication and genuinely different interfaces",
+ "answer": "The E163 exploratory integration gain did not replicate under a frozen preregistered rule and a fresh salt. The compute-matched control gives no gain; cross-family validation is a much weaker predictor than within-family validation and is not adopted; cross-interface transfer is contradicted; strategy rankings are interface-specific.",
+ "verdicts": {
+  "H1": "INCONCLUSIVE",
+  "H2": "INCONCLUSIVE",
+  "H4": "CONTRADICTED",
+  "H5": "CONTRADICTED",
+  "H6": "CONTRADICTED",
+  "H7": "SUPPORTED",
+  "H8": "INCONCLUSIVE",
+  "H10": "SUPPORTED",
+  "H11": "SUPPORTED",
+  "H12": "SUPPORTED",
+  "H9": "NOT_SUPPORTED",
+  "H3": "NULL"
+ },
+ "integration": {
+  "H1_mean_diff": 0.027541,
+  "H1_ci95": [
+   -0.007516,
+   0.062598
+  ],
+  "H1_p": 0.06584080955367586,
+  "H1_verdict": "INCONCLUSIVE",
+  "per_interface": {
+   "SCALAR": 0.007232,
+   "REPAIR": 0.122933,
+   "CAUSAL": -0.02,
+   "HYPOTHESIS": 0.0
+  },
+  "H2_mean_diff": -0.050574,
+  "H2_ci95": [
+   -0.102066,
+   0.000918
+  ],
+  "H2_verdict": "INCONCLUSIVE"
+ },
+ "validation": {
+  "rho_cross": 0.2239,
+  "rho_within": 0.669,
+  "difference_ci95": [
+   -0.6817,
+   -0.1979
+  ],
+  "H4": "CONTRADICTED",
+  "H5_mean_diff": -0.139537,
+  "H5": "CONTRADICTED"
+ },
+ "transfer": {
+  "H6_mean_diff": -0.119631,
+  "H6_ci95": [
+   -0.193532,
+   -0.045731
+  ],
+  "H6": "CONTRADICTED",
+  "H7_mean_rank_corr": 0.2611,
+  "H7": "SUPPORTED"
+ },
+ "economics": {
+  "break_even_campaigns": 27.2,
+  "horizon": 50,
+  "wins": 29,
+  "losses": 17,
+  "H9": "NOT_SUPPORTED"
+ },
+ "replication": {
+  "verdict": "NULL",
+  "mean_diff": 0.002969,
+  "ci95": [
+   -0.008481,
+   0.014419
+  ]
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e164-preregistered-integration-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e164-preregistered-integration-2026-11-24/",
+  "merkle_root": "19e5304c9e4caea7d8cb9c881c9b8c7fb009be00900f0c795c8ec2811fb47236",
+  "pubkey_fingerprint": "b9c481f4a4784306"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_note": "Sealed at publication time under the vendor key; the seal certifies re-verification at sealing time, not third-party identity.",
+ "limits": [
+  "four constructed interfaces; none is an external benchmark",
+  "one shared strategy genome; the transfer test measures that genome",
+  "no LLM; the hypothesis interface is a knowledge-graph simulator",
+  "second salt ran on the same host with the same code",
+  "same team wrote interfaces, strategies, evaluator and verifier",
+  "self-generated key (integrity, not identity); loopback governance; no third-party audit",
+  "$0 API, 0 model calls, 0 weights trained"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.tcl.snapshot.v1",
+ "evolution": "TCL",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T16:34:55Z",
+ "verdict": "TEAM_LEASE_SUPPORTED",
+ "finding": "Authority is a lease. A compatible pair admitted once decays silently at mission 2; re-verifying the incumbent against its two strongest challengers, with a confirmation stage, recovers the oracle at a fraction of re-admission cost. LEASE 149 / 143 of 200 composite tasks vs PERMANENT 103 / 118, READMIT 149 / 143, COLD 94 / 77, oracle 149 / 143; probes 696 / 696 vs 2520 / 2520; renewed to ['A9', 'A7'] / ['A9', 'A7'].",
+ "headline": {
+  "arms": 5,
+  "agents": 12,
+  "composite_family": "F4",
+  "lease_s1": 149,
+  "lease_s2": 143,
+  "permanent_s1": 103,
+  "permanent_s2": 118,
+  "readmit_s1": 149,
+  "readmit_s2": 143,
+  "oracle_s1": 149,
+  "oracle_s2": 143,
+  "cold_s1": 94,
+  "cold_s2": 77,
+  "lease_probes_s1": 696,
+  "lease_probes_s2": 696,
+  "readmit_probes_s1": 2520,
+  "readmit_probes_s2": 2520,
+  "contract_s1": [
+   "A9",
+   "A7"
+  ],
+  "contract_s2": [
+   "A9",
+   "A7"
+  ],
+  "renewals_s1": 1,
+  "renewals_s2": 1,
+  "memory_entries": 8935,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_lease_beats_permanent": "SUPPORTED",
+  "H2_near_oracle": "SUPPORTED",
+  "H3_lease_is_cheap": "SUPPORTED",
+  "H4_contract_renewed": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000795",
+ "seal_number": 795,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "a3fe72fa551749682f56c5ecc1084e35d6ae07d17a9bc55622c7ee8e59b789d8",
+ "bundle": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/",
+ "verifier_checks": "172/172",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED"
+}

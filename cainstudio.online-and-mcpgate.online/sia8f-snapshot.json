@@ -1,0 +1,145 @@
+{
+ "schema": "cain42.sia8f.snapshot.v1",
+ "study": "SIA-8F",
+ "title": "Precision-targeted stopping with a rank-adaptive factor control variate",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "STOPPED_MULTIFACTOR_EFFICIENCY_SUPPORTED",
+ "seal": "OMEGA-000001038",
+ "seal_number": 1038,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "7866b9b7d09636c6079301042798738dd3726a25feeb15494ad7fa1202cdae79",
+ "bundle": "sia8f-stopped-multifactor-2026-11-30",
+ "verifier": "https://clawx.click/evidence/sia8f-stopped-multifactor-2026-11-30/verify_sia8f_offline.py",
+ "verifier_checks": "31/31",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T17:12:58Z",
+ "headline": {
+  "avg": {
+   "F0": {
+    "cv9600": 3.0,
+    "decide": 2.8833333333333333,
+    "decide_mv": 2.8833333333333333,
+    "decide_raw": 2.9166666666666665,
+    "halving4800": 3.0,
+    "oracle": 3.0
+   },
+   "F1": {
+    "cv9600": 2.95,
+    "decide": 2.816666666666667,
+    "decide_mv": 2.816666666666667,
+    "decide_raw": 2.783333333333333,
+    "halving4800": 1.6,
+    "oracle": 3.0
+   },
+   "F2": {
+    "cv9600": 2.55,
+    "decide": 2.45,
+    "decide_mv": 2.45,
+    "decide_raw": 2.7,
+    "halving4800": 0.8166666666666667,
+    "oracle": 3.0
+   },
+   "F3": {
+    "cv9600": 2.1666666666666665,
+    "decide": 1.9666666666666666,
+    "decide_mv": 2.2666666666666666,
+    "decide_raw": 2.933333333333333,
+    "halving4800": 0.7833333333333333,
+    "oracle": 3.0
+   }
+  },
+  "avg_salt2": {
+   "F0": {
+    "cv9600": 3.0,
+    "decide": 2.8333333333333335,
+    "decide_mv": 2.8333333333333335,
+    "decide_raw": 2.9,
+    "halving4800": 2.966666666666667,
+    "oracle": 3.0
+   },
+   "F1": {
+    "cv9600": 2.966666666666667,
+    "decide": 2.9166666666666665,
+    "decide_mv": 2.9166666666666665,
+    "decide_raw": 2.6333333333333333,
+    "halving4800": 1.4,
+    "oracle": 3.0
+   },
+   "F2": {
+    "cv9600": 2.6,
+    "decide": 2.3333333333333335,
+    "decide_mv": 2.3833333333333333,
+    "decide_raw": 2.683333333333333,
+    "halving4800": 0.9333333333333333,
+    "oracle": 3.0
+   },
+   "F3": {
+    "cv9600": 2.183333333333333,
+    "decide": 1.9166666666666667,
+    "decide_mv": 2.05,
+    "decide_raw": 2.7333333333333334,
+    "halving4800": 0.65,
+    "oracle": 3.0
+   }
+  },
+  "budget": {
+   "F0": {
+    "decide": 2804.4,
+    "decide_mv": 2548.9333333333334
+   },
+   "F1": {
+    "decide": 3150.8,
+    "decide_mv": 4508.4
+   },
+   "F2": {
+    "decide": 7227.6,
+    "decide_mv": 5335.033333333334
+   },
+   "F3": {
+    "decide": 8947.833333333334,
+    "decide_mv": 5707.833333333333
+   }
+  },
+  "null_count": {
+   "null|F0|0.00|9600": 60,
+   "null|F1|0.00|9600": 60,
+   "null|F2|0.00|9600": 60,
+   "null|F3|0.00|9600": 60
+  },
+  "null_false": {
+   "F0": 0.0,
+   "F1": 0.0,
+   "F2": 0.0,
+   "F3": 0.016666666666666666
+  },
+  "rank": {
+   "F0": 0.0,
+   "F1": 1.0,
+   "F2": 2.0,
+   "F3": 2.966666666666667
+  }
+ },
+ "hypotheses": {
+  "H1_retain_F1": true,
+  "H2_F2_non_inferior": true,
+  "H3_F3_non_inferior": true,
+  "H4_no_false": true,
+  "H5_no_shock": true,
+  "H6_replication": true,
+  "H7_F2_budget_saving": true,
+  "H8_budget": true,
+  "H9_cost_per_true": true
+ },
+ "finding": "DG7's precision-targeted stopping, with only the estimator replaced by SIA-7F's rank-adaptive factor model, preserves DG7's decisions (F=2 2.45 vs 2.45; F=3 2.27 vs 1.97) and costs 5335 vs 7228 evaluations at F=2. DG7's raw-mean stopping still finds more true promotions (2.70); the factor model is an EFFICIENCY instrument, not a capability lift. 0 false promotions on every null cell, rank 3/3.",
+ "lineage": "DG7 (precision-targeted stopping) + SIA-7F (rank-adaptive factor control variate) -> SIA-8F (same decisions at lower evaluation cost under multi-factor nuisance)",
+ "limits": [
+  "simulated additive factor model; F declared per regime; delta 0.20 only",
+  "DG7 stopping schedule imported unchanged; only the estimator differs in decide_mv",
+  "rank fixed after 80 panel-only calibration blocks (640 evaluations, reported in the budget)",
+  "panel is 8 disjoint null candidates, charged per block while rank > 0",
+  "one host; no external reviewer; not general RSI, not AGI"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.e438n.snapshot.v1",
+ "evolution": "E438-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:01:39Z",
+ "verdict": "POLICY_LEARNING_PARITY_WITH_POISON_BOUNDARY_SUPPORTED",
+ "headline": {
+  "solo_regret": 31448.0,
+  "shared_regret": 33932.0,
+  "verified_regret": 33932.0,
+  "poisoned_regret": 706440.0,
+  "solo_accuracy": 1.0,
+  "verified_accuracy": 1.0,
+  "poison_per_block": 320,
+  "model_calls": 0,
+  "verdict": "POLICY_LEARNING_PARITY_WITH_POISON_BOUNDARY_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_parity": "SUPPORTED",
+  "H2_poison": "SUPPORTED",
+  "H3_accuracy": "SUPPORTED",
+  "H4_verification_neutral": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000620",
+ "seal_number": 620,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c821d2fa87c046c8f182154858f2f3ef24af0e5d5e48907305dad36175f008c9",
+ "bundle": "https://clawx.click/evidence/e438n-policy-learning-2026-11-27/",
+ "verifier_checks": "35/35",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed bandit microcosm: 5 policies, 16 fault cells, 8 blocks of 60 trials.",
+  "Deterministic agents; not LLM agents. Utilities are the E433-N frontier values, not measured latency.",
+  "At equal total trials, sharing is not a speed win: parallel exploration costs duplicate pulls.",
+  "The poison is a declared insider claiming utility 5000 for trust1; not an optimal adversary.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

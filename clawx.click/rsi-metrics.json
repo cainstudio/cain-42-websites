@@ -1,0 +1,109 @@
+{
+ "schema": "cain42.rsi.metrics.v1",
+ "generated_at": "2026-12-01",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "source": "artifacts/rsi_reconcile/RSI_RECONCILIATION.json",
+ "counts": {
+  "requested": 56,
+  "resolved": 56,
+  "unresolved": 0,
+  "sealed": 56,
+  "unsealed": 0,
+  "positive": 24,
+  "negative": 13,
+  "partial": 7,
+  "informative_null": 2,
+  "measurement_only": 1,
+  "replications": 5,
+  "transfer_tested": 3
+ },
+ "metrics": [
+  {
+   "metric": "Discovery yield",
+   "value": "42.9%",
+   "basis": "24 positive of 56 sealed records",
+   "source": "computed"
+  },
+  {
+   "metric": "Negative / bounded results",
+   "value": "39.3%",
+   "basis": "13 negative, 7 partial, 2 informative null",
+   "source": "computed"
+  },
+  {
+   "metric": "Explicit replications",
+   "value": "8.9%",
+   "basis": "5 records whose own name marks a replication",
+   "source": "computed"
+  },
+  {
+   "metric": "Transfer explicitly tested",
+   "value": "5.4%",
+   "basis": "3 records test transfer; XLT-1 is a sealed negative, OEL-3 and CLT-1 are PARTIAL",
+   "source": "computed"
+  },
+  {
+   "metric": "Level-E support rate",
+   "value": "0.0%",
+   "basis": "0 of 9 Level-E records support compounding",
+   "source": "computed"
+  },
+  {
+   "metric": "Compounding gain (sealed)",
+   "value": "+1.68 / +1.51",
+   "basis": "LEV-E2 (seal 1508): six generations vs generation 0, human-designed mechanism order, two salts",
+   "source": "sealed"
+  },
+  {
+   "metric": "Meta-improvement established",
+   "value": "NO",
+   "basis": "LVE-7 (1507, PARTIAL): a rewritten acceptance rule did not beat the frozen rule (-0.104 at MDE 0.125)",
+   "source": "sealed"
+  },
+  {
+   "metric": "False-discovery rate",
+   "value": "N/A",
+   "basis": "not comparable across studies: each declares its own SESOI and FP budget; see RSD-1 for power",
+   "source": "not computable"
+  },
+  {
+   "metric": "Regression rate",
+   "value": "N/A",
+   "basis": "only per-study regression counts exist; no shared definition in the ledger",
+   "source": "not computable"
+  },
+  {
+   "metric": "Model cost",
+   "value": "0 model calls / $0",
+   "basis": "every reconciled record reports 0 model calls; these are deterministic simulations",
+   "source": "computed"
+  },
+  {
+   "metric": "External reproduction",
+   "value": "0",
+   "basis": "0 signed external attestations; clean-copy re-verification by the same team is not external",
+   "source": "audited"
+  }
+ ],
+ "established": [
+  "One-step compounding from repairing the evaluation/promotion rule (LEV-E1, 1484: 0.025/0.050 -> 0.500/0.425 held-out).",
+  "Six generations compounding when the mechanism order is human-designed (LEV-E2, 1508: +1.68/+1.51).",
+  "Joint identification over marginal scoring on declared families (OEL-1/1R/3).",
+  "Decision-grade stopping and allocation effects at fixed budget (DG7, CTD, SIA-1..6, CSP-1/2).",
+  "Streaming precision: a cheap arrival pilot cuts false discoveries ~63x at ~0.96 recall (SIA-17S/18C)."
+ ],
+ "unproven": [
+  "A self-rewriting acceptance rule beating a frozen one (LVE-7: -0.104 at MDE 0.125).",
+  "Discovering the mechanism order from experience rather than being given it (LEV-E2 H3 ties random on salt 2).",
+  "Transfer of the OEL joint search into the SIA configuration space (XLT-1, sealed negative).",
+  "A declared grammar being discovered rather than supplied (OEL-2 invented-macro NOT_SUPPORTED; OEL-3 PARTIAL).",
+  "Any external reproduction (0 attestations).",
+  "Real-workload validation of the RSI methods (all families are constructed)."
+ ],
+ "limits": [
+  "Reconciliation, not re-execution: a bundle's report is read, not re-run.",
+  "A study verdict can be design-dependent (see LEV-E1 vs LEVEL-E1).",
+  "0 external reproductions: every positive is same-team.",
+  "Several families share a committed-salt token, so counts overstate independence."
+ ]
+}

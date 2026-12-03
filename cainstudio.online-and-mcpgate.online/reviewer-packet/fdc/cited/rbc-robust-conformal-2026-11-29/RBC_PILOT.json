@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.rbc.pilot.v1",
+ "note": "Pilot on two non-sealed salts.",
+ "salt_commitment": {
+  "salt1": "81beeed0092c36aa45de8308319d63e9b1b4becfab3eae0b66006424083febfa",
+  "salt2": "a4d6d39037174e0dc49a147ff920b984fd003454189fd977ac53286e97358c9e"
+ },
+ "arms": {
+  "salt1": {
+   "standard": {
+    "coverage": 0.9652777777777778,
+    "width_mean": 0.36539362196733666
+   },
+   "inflated": {
+    "coverage": 1.0,
+    "width_mean": 1.8
+   },
+   "trimmed": {
+    "coverage": 0.9652777777777778,
+    "width_mean": 0.36539362196733666
+   },
+   "oracle": {
+    "coverage": 1.0,
+    "width_mean": 0.3579235954120264
+   }
+  },
+  "salt2": {
+   "standard": {
+    "coverage": 0.9479166666666666,
+    "width_mean": 0.35959915859694663
+   },
+   "inflated": {
+    "coverage": 1.0,
+    "width_mean": 1.8
+   },
+   "trimmed": {
+    "coverage": 0.9479166666666666,
+    "width_mean": 0.35959915859694663
+   },
+   "oracle": {
+    "coverage": 1.0,
+    "width_mean": 0.3558126049662973
+   }
+  }
+ }
+}

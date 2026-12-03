@@ -1,0 +1,562 @@
+{
+ "schema": "cain42.e269.portal.v1",
+ "evolution": "E269",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000228",
+ "summary": {
+  "primary_primary": {
+   "complete_active": {
+    "exact": 48,
+    "total": 48,
+    "mean_accuracy": 1.0
+   },
+   "complete_passive": {
+    "exact": 47,
+    "total": 48,
+    "mean_accuracy": 0.9994791666666667
+   },
+   "z3_20": {
+    "exact": 47,
+    "total": 48,
+    "mean_accuracy": 0.9994791666666667
+   },
+   "z3_300": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.623125
+   },
+   "exact_cover": {
+    "exact": 45,
+    "total": 48,
+    "mean_accuracy": 0.9981249999999999
+   },
+   "accuracy_greedy": {
+    "exact": 40,
+    "total": 48,
+    "mean_accuracy": 0.9904166666666666
+   },
+   "table": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.7869791666666667
+   },
+   "random": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.5048958333333333
+   }
+  },
+  "primary_secondary": {
+   "complete_active": {
+    "exact": 48,
+    "total": 48,
+    "mean_accuracy": 1.0
+   },
+   "complete_passive": {
+    "exact": 39,
+    "total": 48,
+    "mean_accuracy": 0.9932291666666666
+   },
+   "z3_20": {
+    "exact": 44,
+    "total": 48,
+    "mean_accuracy": 0.9961458333333333
+   },
+   "z3_300": {
+    "exact": 42,
+    "total": 48,
+    "mean_accuracy": 0.99375
+   },
+   "exact_cover": {
+    "exact": 42,
+    "total": 48,
+    "mean_accuracy": 0.99375
+   },
+   "accuracy_greedy": {
+    "exact": 34,
+    "total": 48,
+    "mean_accuracy": 0.9871875
+   },
+   "table": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.8219791666666666
+   },
+   "random": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.6628125
+   }
+  },
+  "replication_primary": {
+   "complete_active": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "complete_passive": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "z3_20": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "z3_300": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.6279166666666667
+   },
+   "exact_cover": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "accuracy_greedy": {
+    "exact": 21,
+    "total": 24,
+    "mean_accuracy": 0.9935416666666667
+   },
+   "table": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.773125
+   },
+   "random": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.5285416666666667
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_active_secondary": {
+   "verdict": "SUPPORTED",
+   "exact": 48,
+   "total": 48,
+   "threshold": 46
+  },
+  "H2_beats_capped_z3": {
+   "verdict": "NOT_SUPPORTED",
+   "mcnemar_active_vs_z3_20": {
+    "a_only": 4,
+    "b_only": 0,
+    "n_discordant": 4,
+    "p_one_sided": 0.0625
+   },
+   "accuracy_diff": {
+    "mean": 0.0038541666666666676,
+    "ci95": [
+     0.0006250000000000006,
+     0.008020833333333338
+    ]
+   },
+   "active_exact": 48,
+   "z3_20_exact": 44
+  },
+  "H3_passive_secondary": {
+   "verdict": "NOT_SUPPORTED",
+   "exact": 39,
+   "total": 48,
+   "threshold": 40
+  },
+  "H4_active_resolves_passive": {
+   "verdict": "SUPPORTED",
+   "passive_failures": 9,
+   "active_recovered": 9,
+   "mcnemar_active_vs_passive": {
+    "a_only": 9,
+    "b_only": 0,
+    "n_discordant": 9,
+    "p_one_sided": 0.001953125
+   }
+  },
+  "H5_primary_replication": {
+   "verdict": "SUPPORTED",
+   "primary_exact": 48,
+   "replication_exact": 24,
+   "thresholds": {
+    "primary": 46,
+    "replication": 22
+   }
+  },
+  "H6_query_efficiency": {
+   "verdict": "SUPPORTED",
+   "median": 0.0,
+   "max": 2,
+   "mean": 0.4583333333333333,
+   "zero_query_worlds": 35
+  },
+  "H7_checkpoint_resume": {
+   "verdict": "SUPPORTED",
+   "checkpoint_sha256": "0199d9749eb3d92dd44a477de1aa26733149cbec6c2a7fb665cd9fdffba42783",
+   "rows": 120,
+   "sets": [
+    "primary_primary",
+    "primary_secondary",
+    "replication_primary"
+   ]
+  },
+  "H8_external_review": {
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "reconciliation": {
+  "label": "POST-HOC reconciliation on E268's 48 secondary worlds; not confirmatory",
+  "exact": 48,
+  "total": 48,
+  "mean_queries": 0.6666666666666666,
+  "rows": [
+   {
+    "seed": 17726702475466130630,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 8123957008238523070,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 7459761668817012180,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 4149097748728446686,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 13136323611403062248,
+    "exact": 1,
+    "queries": 1,
+    "masks_initial": 2,
+    "masks_final": 1
+   },
+   {
+    "seed": 8278608121094396149,
+    "exact": 1,
+    "queries": 2,
+    "masks_initial": 2,
+    "masks_final": 1
+   },
+   {
+    "seed": 7985740704285807198,
+    "exact": 1,
+    "queries": 1,
+    "masks_initial": 2,
+    "masks_final": 1
+   },
+   {
+    "seed": 3563582392562742403,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 1594820160315021395,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 9614946851158301922,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 9481892939418102706,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 15107534980367686739,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 13551272693413514841,
+    "exact": 1,
+    "queries": 2,
+    "masks_initial": 2,
+    "masks_final": 1
+   },
+   {
+    "seed": 628280981509043324,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 4740412200387537438,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 9275512254677688181,
+    "exact": 1,
+    "queries": 1,
+    "masks_initial": 2,
+    "masks_final": 1
+   },
+   {
+    "seed": 11918419852502419156,
+    "exact": 1,
+    "queries": 3,
+    "masks_initial": 8,
+    "masks_final": 1
+   },
+   {
+    "seed": 4161053298533764115,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 13792833707532812347,
+    "exact": 1,
+    "queries": 3,
+    "masks_initial": 6,
+    "masks_final": 1
+   },
+   {
+    "seed": 18029420510221054740,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 15814520368730156739,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 2174516963299688537,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 12134935189919197146,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 4663754895384057900,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 16666821027687751084,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 15108001900611763742,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 17642685808974641972,
+    "exact": 1,
+    "queries": 3,
+    "masks_initial": 3,
+    "masks_final": 1
+   },
+   {
+    "seed": 10673854422543411438,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 7349782243766835548,
+    "exact": 1,
+    "queries": 3,
+    "masks_initial": 3,
+    "masks_final": 1
+   },
+   {
+    "seed": 6995471985702969758,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 7985595615403304275,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 8166074788990683279,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 12179239297937162440,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 17923287989949818351,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 18187205593594981939,
+    "exact": 1,
+    "queries": 3,
+    "masks_initial": 6,
+    "masks_final": 1
+   },
+   {
+    "seed": 503531661945719905,
+    "exact": 1,
+    "queries": 2,
+    "masks_initial": 2,
+    "masks_final": 1
+   },
+   {
+    "seed": 2417557703842801326,
+    "exact": 1,
+    "queries": 3,
+    "masks_initial": 8,
+    "masks_final": 1
+   },
+   {
+    "seed": 7607706024824930240,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 9679954416422134747,
+    "exact": 1,
+    "queries": 2,
+    "masks_initial": 3,
+    "masks_final": 1
+   },
+   {
+    "seed": 6158730876488130501,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 14159244875849734751,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 960770196475092149,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 8536156669772044918,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 6182545413623079106,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 13326181872028585731,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 7200679798041443285,
+    "exact": 1,
+    "queries": 3,
+    "masks_initial": 4,
+    "masks_final": 1
+   },
+   {
+    "seed": 17863369585850017445,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   },
+   {
+    "seed": 14048683083362302333,
+    "exact": 1,
+    "queries": 0,
+    "masks_initial": 1,
+    "masks_final": 1
+   }
+  ]
+ },
+ "headline": {
+  "active_primary": "48/48",
+  "active_secondary": "48/48",
+  "active_replication": "24/24",
+  "passive_secondary": "39/48",
+  "z3_20_secondary": "44/48",
+  "max_queries": 2,
+  "verdict": "NOT_SUPPORTED (H2 p 0.0625; H3 39/48)"
+ },
+ "external_review": "NOT_OBTAINED"
+}

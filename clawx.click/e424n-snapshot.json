@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.e424n.snapshot.v1",
+ "evolution": "E424-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T16:24:56Z",
+ "verdict": "PARTIAL",
+ "headline": {
+  "solo_bounded8": 0.0,
+  "solo_indexed16": 1.0,
+  "colony_indexed16": 1.0,
+  "colony_noindex8": 0.0,
+  "colony_indexW2": 0.2188,
+  "colony_negW2": 1.0,
+  "neg_examined": 1.0,
+  "memory_entries": 256,
+  "chains_ok": 384,
+  "episodes": 384,
+  "model_calls": 0,
+  "verdict": "PARTIAL",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_index_is_the_mechanism": "SUPPORTED",
+  "H2_headcount_alone_is_not": "SUPPORTED",
+  "H3_negatives_shrink_the_working_set": "NOT_SUPPORTED",
+  "H4_no_colony_uplift": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000590",
+ "seal_number": 590,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1ad14bc7a0756cfbb464dc4b7bf0ff6fec8d857730862a8ded15362047d9e85d",
+ "bundle": "https://clawx.click/evidence/e424n-working-set-2026-11-27/",
+ "verifier_checks": "26/26",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed retrieval microcosm: 256 integer records, 16-record buckets, a filter that selects one record.",
+  "Deterministic agents; NOT LLM agents.",
+  "All arms have the same total content (256 records); the solo agent holds all of them.",
+  "The index is a key->bucket map, not learned reasoning; the study isolates retrieval under a working-set bound.",
+  "The negative knowledge is the set of bucket candidates that fail the filter, verified before use.",
+  "One host, one SQLite file per salt; tenant isolation is a query boundary.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

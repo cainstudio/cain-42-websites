@@ -1,0 +1,81 @@
+{
+ "schema": "cain42.e361r.snapshot.v1",
+ "evolution": "E361-R",
+ "frozen_label": "E361",
+ "parent_evolution": "E358",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T13:40:28Z",
+ "verdict": "CERTIFICATE_GATED_RECOVERY_SUPPORTED",
+ "headline": {
+  "episodes": 72,
+  "false_accept_out_of_48": {
+   "KEEP_OLD": 48,
+   "FORCE": 28,
+   "FAIL_CLOSED": 27,
+   "QUARANTINE": 0,
+   "TARGETED_CERT": 0
+  },
+  "in_class_correct_out_of_24": {
+   "KEEP_OLD": 0,
+   "FORCE": 24,
+   "FAIL_CLOSED": 24,
+   "QUARANTINE": 0,
+   "TARGETED_CERT": 24
+  },
+  "quarantine_out_of_72": {
+   "KEEP_OLD": 0,
+   "FORCE": 20,
+   "FAIL_CLOSED": 21,
+   "QUARANTINE": 72,
+   "TARGETED_CERT": 48
+  },
+  "labels_mean": {
+   "KEEP_OLD": 0.0,
+   "FORCE": 64.0,
+   "FAIL_CLOSED": 75.33333333333333,
+   "QUARANTINE": 0.0,
+   "TARGETED_CERT": 66.80555555555556
+  },
+  "certificate_audit_max": 10,
+  "detected": 72,
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "false_accept_out_of_24": {
+   "KEEP_OLD": 24,
+   "FORCE": 16,
+   "FAIL_CLOSED": 16,
+   "QUARANTINE": 0,
+   "TARGETED_CERT": 0
+  },
+  "in_class_correct_out_of_12": {
+   "KEEP_OLD": 0,
+   "FORCE": 12,
+   "FAIL_CLOSED": 12,
+   "QUARANTINE": 0,
+   "TARGETED_CERT": 12
+  }
+ },
+ "hypotheses": {
+  "H1_keep_old_never_correct": "SUPPORTED",
+  "H2_force_false_accepts": "SUPPORTED",
+  "H3_random_audit_false_accepts": "SUPPORTED",
+  "H4_certificate_gated_recovery": "SUPPORTED",
+  "H5_quarantine_safe_not_live": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "theorem": "If every changed row is in the detected set, and a candidate h is accepted only when the observed function F agrees with h on h's class certificate, then h = F: for F in the class, the certificate separates h from F; for one/two-row out-of-class F, every changed row is detected, so any h != F differs at a detected row.",
+ "designation": "E361-R (frozen label E361; a concurrent session's E361 is a different study)",
+ "seal": "OMEGA-000000382",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1f78629eddc97939140385c289eaf76360f7ae5f86c0fd1465fbca4e379a5664",
+ "bundle": "https://clawx.click/evidence/e361r-detection-recovery-2026-11-26/",
+ "verifier_checks": "E361",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED"
+}

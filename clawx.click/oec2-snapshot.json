@@ -1,0 +1,118 @@
+{
+ "schema": "cain42.oec2.snapshot.v1",
+ "study": "OEC-2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T11:16:52Z",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000899",
+ "seal_number": 899,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2bbb393491b983808f568c9bd8006c3775f16af9a8d1e67dfd8b459d0e1c407d",
+ "bundle": "oec2-top-k-composition-2026-11-29",
+ "verifier": "verify_oec2_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_topk_reaches_depth": false,
+  "H2_gating_was_the_bottleneck": false,
+  "H3_verification_still_necessary": false,
+  "H4_two_step_chain": false,
+  "H5_size_is_not_mechanism": false,
+  "H6_restart_reproduces": true,
+  "H7_negative_transfer_refused": true,
+  "H8_external_review": "BLOCKED"
+ },
+ "depth3": {
+  "f97eecedfbc0798cf4997c1eac4220cc": {
+   "FLAT": 0.7712,
+   "TOP1": 0.73,
+   "TOPK": 0.7463,
+   "UNVERIFIED": 0.7638,
+   "BLOAT": 0.7625,
+   "NEG_CTRL": 0.7312,
+   "ORACLE": 0.6763
+  },
+  "f15c1264494c931fbf60d1a458ad6f6d": {
+   "FLAT": 0.6987,
+   "TOP1": 0.7063,
+   "TOPK": 0.8762,
+   "UNVERIFIED": 0.8612,
+   "BLOAT": 0.725,
+   "NEG_CTRL": 0.685,
+   "ORACLE": 0.8
+  }
+ },
+ "libraries": {
+  "f97eecedfbc0798cf4997c1eac4220cc": {
+   "FLAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "TOP1": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "TOPK": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "UNVERIFIED": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "BLOAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "NEG_CTRL": [
+    "STUMP",
+    "TREE2"
+   ]
+  },
+  "f15c1264494c931fbf60d1a458ad6f6d": {
+   "FLAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "TOP1": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "TOPK": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "UNVERIFIED": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "BLOAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "NEG_CTRL": [
+    "STUMP",
+    "TREE2"
+   ]
+  }
+ },
+ "progression_depth3": {
+  "f97eecedfbc0798cf4997c1eac4220cc": {
+   "after_cycle1": 0.77,
+   "final": 0.7463
+  },
+  "f15c1264494c931fbf60d1a458ad6f6d": {
+   "after_cycle1": 0.86,
+   "final": 0.8762
+  }
+ },
+ "relates_to": "OEC-1 OMEGA-000000897 (NOT_SUPPORTED), not relabelled",
+ "evidence_url": "https://clawx.click/evidence/oec2-top-k-composition-2026-11-29/",
+ "finding": "Top-k proposal beat the incumbent-only trigger by 0.170 on one salt, but library growth hurt on the other: the 40-sample validation selector chose a worse member. The binding constraint moved from proposal to selection resolution."
+}

@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.cfi.publication.v1",
+ "evolution": "CFI",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-28T20:58:06Z",
+ "verdict": "CONFORMAL_FORECAST_SUPPORTED",
+ "merkle_root": "145c4a86a78300266c8c406ec639d1a4d79181be2567a5f6b6200d8f05bc8c5a",
+ "seal": "OMEGA-000000818",
+ "seal_number": 818,
+ "seal_verdict": "ALLOWED",
+ "verifier": "verify_cfi_offline.py",
+ "verifier_checks": "320 rows",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "Split conformal on 12 calibration candidates; coverage is marginal over exchangeable test candidates, not per-candidate.",
+  "The fixed-width normal interval is a designed overconfident baseline, not a fitted predictive interval.",
+  "Two salts on one host; 0 model calls; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

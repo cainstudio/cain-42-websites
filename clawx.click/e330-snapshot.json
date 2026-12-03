@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e330.snapshot.v1",
+ "evolution": "E330",
+ "parent_evolution": "E324",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T21:25:34Z",
+ "verdict": "LIVE_STATE_ATTESTATION_SUPPORTED",
+ "headline": {
+  "rows": 192,
+  "benign_accept": 32,
+  "benign": 32,
+  "false_alarms": 0,
+  "attacks_rejected": 160,
+  "attacks": 160,
+  "reason_match": 160,
+  "chain_detected": 64,
+  "chain_classes": 64,
+  "cross_detected": 40,
+  "cross_classes": 40,
+  "null_schema_detected": 16,
+  "null_schema_classes": 16,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_benign_accepted": "SUPPORTED",
+  "H2_attacks_rejected": "SUPPORTED",
+  "H3_typed_reason": "SUPPORTED",
+  "H4_chain_classes": "SUPPORTED",
+  "H5_cross_source_classes": "SUPPORTED",
+  "H6_null_and_schema": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "finding": {
+  "benign_accept": "32/32",
+  "attacks_rejected": "160/160",
+  "reason_match": "160/160",
+  "false_alarms": 0,
+  "chain_detected": "64/64",
+  "cross_detected": "40/40",
+  "null_schema_detected": "16/16",
+  "interpretation": "A live-state feed is accepted only when it is fresh, monotonic, chain-intact, internally consistent and equal to every independent source; every constructed fault is rejected with a typed reason and no benign feed is rejected."
+ },
+ "seal": "OMEGA-000000294",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2cf6ca302a9db32cedb8e33301548a9499790b6779475325b1d937759c0b2346",
+ "bundle": "https://clawx.click/evidence/e330-live-state-attestation-2026-11-25/",
+ "verifier_checks": "48/48",
+ "tamper": "20/20 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed feeds and constructed faults; the attacker is designed, not an optimal adversary",
+  "each scenario is generated across 4 worlds and 2 salts; 192 rows total; one host; 0 model calls",
+  "the verifier in the bundle checks the recorded attestation certificates and the decision rule; the engine source is withheld (IP rule), so it does not re-run the verifier",
+  "the independent sources are modelled from one host in this experiment; a real deployment must obtain them from separate systems",
+  "the contract covers freshness, monotonicity, chain integrity, internal consistency and cross-source equality; it does not prove the sources themselves are honest",
+  "external reviewer NOT OBTAINED; same team wrote worlds, faults, contract and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence"
+ ]
+}

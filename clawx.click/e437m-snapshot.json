@@ -1,0 +1,45 @@
+{
+ "schema": "cain42.e437m.snapshot.v1",
+ "evolution": "E437-M",
+ "parent_evolution": "E434-M / E436-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:58:31Z",
+ "verdict": "SIGNED_QUESTION_BINDING_SUPPORTED",
+ "finding": "E437-M: a signed (qid,row,label) binding detects question substitution without truth — unsigned substitution 0.250/0.208; signed binding fails closed with zero false accepts (0.000/0.000); binding + independent retry restores 0.833/1.000; label lies are outvoted (0.875/0.958); forged signatures are rejected (0.792/0.917). The binding is necessary; the independent source is only for liveness.",
+ "headline": {
+  "primary": {
+   "honest": 0.791667,
+   "unsigned_sub": 0.25,
+   "signed_sub": 0.0,
+   "signed_sub_retry": 0.833333,
+   "signed_label_lie": 0.875,
+   "signed_forge": 0.791667
+  },
+  "replication": {
+   "honest": 0.916667,
+   "unsigned_sub": 0.208333,
+   "signed_sub": 0.0,
+   "signed_sub_retry": 1.0,
+   "signed_label_lie": 0.958333,
+   "signed_forge": 0.916667
+  },
+  "verdict": "SIGNED_QUESTION_BINDING_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "BLOCKED"
+ },
+ "seal": "OMEGA-000000618",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ee05e922534f061d88886a7d9a77941d3ed6f126d4fe9cfa6b4483453a40b822",
+ "bundle": "https://clawx.click/evidence/e437m-signed-binding-2026-11-27/",
+ "verifier_checks": "16/16",
+ "tamper": "6/6 rejected"
+}

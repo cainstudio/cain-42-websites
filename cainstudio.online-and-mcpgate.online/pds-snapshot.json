@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.pds.snapshot.v1",
+ "study": "PDS",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:49:32Z",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000918",
+ "seal_verdict": "ALLOWED",
+ "seal_number": 918,
+ "merkle_root": "4aeb06ed5d90e76fe672b85b331df6cda8df08b1b3afc2f5a12072c7e5c3cf94",
+ "bundle": "pds-portfolio-ceiling-2026-11-29",
+ "verifier": "verify_pds_offline.py",
+ "selection": "ORACLE per-world (upper bound)",
+ "hypotheses": {
+  "H1_ceiling": false,
+  "H2_transfer_ceiling": true,
+  "H3_complementarity": true,
+  "H4_retention": true,
+  "H5_integrity_governance": false,
+  "H6_external_review": "BLOCKED"
+ },
+ "per_salt": {
+  "s1": {
+   "H1_ceiling": true,
+   "H2_transfer_ceiling": true,
+   "H3_complementarity": true,
+   "H4_retention": true,
+   "H5_integrity_governance": true,
+   "roster_size": 3,
+   "distinct_winners": 3,
+   "final_mean": {
+    "FROZEN": 0.7445,
+    "GLOBAL": 0.7445,
+    "PORTFOLIO": 0.778
+   },
+   "final_test": {
+    "FROZEN": 0.5927,
+    "GLOBAL": 0.5927,
+    "PORTFOLIO": 0.7823
+   }
+  },
+  "s2": {
+   "H1_ceiling": false,
+   "H2_transfer_ceiling": true,
+   "H3_complementarity": true,
+   "H4_retention": true,
+   "H5_integrity_governance": false,
+   "roster_size": 3,
+   "distinct_winners": 3,
+   "final_mean": {
+    "FROZEN": 0.7439,
+    "GLOBAL": 0.7439,
+    "PORTFOLIO": 0.7553
+   },
+   "final_test": {
+    "FROZEN": 0.363,
+    "GLOBAL": 0.363,
+    "PORTFOLIO": 0.3907
+   }
+  }
+ },
+ "external_review": "NOT_OBTAINED",
+ "evidence_url": "https://clawx.click/evidence/pds-portfolio-ceiling-2026-11-29/"
+}

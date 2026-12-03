@@ -1,0 +1,34 @@
+{
+ "schema": "cain42.frj.snapshot.v1",
+ "study": "FRJ",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T01:18:20Z",
+ "verdict": "RESEARCH_JUDGMENT_SUPPORTED",
+ "seal": "OMEGA-000000873",
+ "seal_number": 873,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6d689a79efc5019ab250c6db6e3c5bd5e3d86f82634c88f5eaf01483a9957f6b",
+ "bundle": "frj-research-judgment-2026-11-29",
+ "verifier_checks": "32/32",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED",
+ "finding": "Value-of-information with a stopping rule beats never experimenting, random, cheapest, entropy and magnitude selection on both salts (paired CIs exclude 0), at ~1 experiment per world.",
+ "headline": {
+  "voi_stop_regret_s1": 2.346565,
+  "voi_stop_regret_s2": 2.675587,
+  "never_regret_s1": 3.51624,
+  "never_regret_s2": 4.468037,
+  "random_regret_s1": 8.967742,
+  "random_regret_s2": 9.309902,
+  "experiments_s1": 0.93,
+  "experiments_s2": 1.0425,
+  "correct_s1": 0.775,
+  "correct_s2": 0.77,
+  "gates": {
+   "G12_research_judgment": "PASS",
+   "G4_open_world_question_discovery": "NOT_TESTABLE"
+  },
+  "model_calls": 0
+ },
+ "limits": "Constructed decision microcosm; questions fixed by the experimenter; decision quality only; G4 NOT_TESTABLE; external reviewer NOT OBTAINED."
+}

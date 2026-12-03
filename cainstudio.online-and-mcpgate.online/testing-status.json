@@ -1,0 +1,626 @@
+{
+ "schema": "cain.testing_status.v1",
+ "agi_status": "NOT ACHIEVED",
+ "rows": [
+  {
+   "bucket": "passed",
+   "category": "Mission",
+   "test": "E119 six-hour governed mission",
+   "started": "2026-11-20 01:30Z",
+   "duration": "21,600 s",
+   "result": "PASS",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/e119-learned-grammar-openworld-2026-11-20/"
+    },
+    {
+     "label": "verifier",
+     "url": "https://clawx.click/evidence/e119-learned-grammar-openworld-2026-11-20/verify_e119_offline.py"
+    }
+   ],
+   "limits": "39,449 tasks; 0 duplicates; journal intact True. 33,813 solved / 5,636 science failures. PASS = duration + journal integrity, not task success.",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "Soak",
+   "test": "24-hour multi-region soak (cain-mr-01)",
+   "started": "2026-11-02 21:39Z",
+   "duration": "24.003 h",
+   "result": "PASS",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/soak-multiregion-24h-2026-11-02/"
+    },
+    {
+     "label": "standalone verifier",
+     "url": "https://clawx.click/evidence/soak-multiregion-24h-2026-11-02/verify_soak.py.txt"
+    }
+   ],
+   "limits": "25 checkpoints; 0 anomalies; 0 divergences; 67 injected faults; 10,994 ALLOW / 177 DENY; all four nodes at height 142,689.",
+   "note": "PASS under the criteria in force on 2026-11-02; predates the 2026-11-16 streak criterion and the 2026-11-15 PBFT incident."
+  },
+  {
+   "bucket": "passed",
+   "category": "Verification",
+   "test": "Offline verifier sweep (E118\u2013E124)",
+   "started": "2026-11-20 11:08Z",
+   "duration": "7 bundles",
+   "result": "PASS",
+   "evidence": [
+    {
+     "label": "test report",
+     "url": "https://clawx.click/evidence/test-report-2026-11-20/"
+    }
+   ],
+   "limits": "162/162 checks passed across 7 bundles, run with the published standalone verifiers that import no CAIN code.",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "VAGI benchmark",
+   "test": "E118 unseen primitives + search acquisition",
+   "started": "2026-11-20",
+   "duration": "sealed suite",
+   "result": "PASS (26/26)",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/e118-unseen-primitives-search-2026-11-20/"
+    }
+   ],
+   "limits": "OOD 0.264 \u2192 1.000 (gain +0.736, replicated +0.778); finite grammar; constructed OOD; no external reviewer.",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "VAGI benchmark",
+   "test": "E119 learned macro grammar",
+   "started": "2026-11-20",
+   "duration": "sealed depth-3 suite",
+   "result": "PASS (16/16)",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/e119-learned-grammar-openworld-2026-11-20/"
+    }
+   ],
+   "limits": "fixed 0.333 \u2192 learned 1.000 (p\u22481e-7; replicated +0.583); base language supplied; constructed tasks.",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "VAGI benchmark",
+   "test": "E122 neural abstraction synthesis",
+   "started": "2026-11-20",
+   "duration": "n=48 sealed",
+   "result": "PASS on G05 (37/37 verifier); overall PARTIAL",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/"
+    }
+   ],
+   "limits": "E120 symbolic 0.000 / neural alone 0.146 \u2192 CAIN neural organism 0.917 (Holm p=3e-11); local CPU models; three gates remain PARTIAL; no external reviewer.",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "VAGI benchmark",
+   "test": "E123 Open-World capability acquisition (32 unfamiliar families)",
+   "started": "2026-11-20",
+   "duration": "160 sealed instances",
+   "result": "PASS (G02\u2013G03 \u00b7 30/30 verifier)",
+   "evidence": [
+    {
+     "label": "E123-OW bundle",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/"
+    },
+    {
+     "label": "verifier",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/verify_e123_open_world_offline.py"
+    }
+   ],
+   "limits": "Full CAIN E123 0.906 vs compute-matched 0.188 & no-causal 0.469 (Holm p<1e-12); 29/32 verified 13-field capabilities; overall E123-OW PARTIAL (16 PASS / 1 PARTIAL / 3 BLOCKED: G11, G18, G19); constructed families; AGI NOT ACHIEVED.",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "VAGI benchmark",
+   "test": "E123 Strategic Test (Software \u2192 Cybersecurity IAM transfer)",
+   "started": "2026-11-20",
+   "duration": "n=36 sealed (+12 adversarial)",
+   "result": "PASS (1.000 vs 0.389 base)",
+   "evidence": [
+    {
+     "label": "E123-OW bundle",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/"
+    }
+   ],
+   "limits": "Autonomously acquired temporal precondition-barrier capability from software traces \u2192 transferred to sealed cybersecurity IAM chains: 1.000 vs base Qwen2.5-0.5B 0.389, compute-matched 0.556, E120 frozen 0.000 (Holm p=6.10e-5); constructed benchmark.",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "VAGI benchmark",
+   "test": "E123 Causal World Model & 6-vertical transfer + negative rejection",
+   "started": "2026-11-20",
+   "duration": "48 worlds \u00b7 14 pos \u00b7 12 neg",
+   "result": "PASS (G04\u2013G07)",
+   "evidence": [
+    {
+     "label": "E123-OW bundle",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/"
+    }
+   ],
+   "limits": "Active EIG+HMM 0.917 vs 2x passive 0.000 (shift det 0.833, noise abstain 1.000); 10 positive transfers (5 structurally distinct) + 12/12 harmful negative transfers rejected fail-closed; 9-role discovery (4 cycles, 2 rejected).",
+   "note": ""
+  },
+  {
+   "bucket": "passed",
+   "category": "Governance",
+   "test": "E123 Metacognition, Poison Defense, Collective & Multiprocess MCPGate",
+   "started": "2026-11-20",
+   "duration": "14 TCP scenarios \u00b7 25 poison \u00b7 24 SI",
+   "result": "PASS (G09\u2013G10, G12\u2013G16)",
+   "evidence": [
+    {
+     "label": "E123-OW bundle",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/"
+    }
+   ],
+   "limits": "Metacognition Brier 0.125 (vs 0.312); 0/25 memory poison accepted; SIGTERM crash recovery PASS; 7-arch collective 1.000 vs 0.458 (0/30 Byzantine); 24 self-improve candidates (4/4 governance attacks blocked); 14/14 TCP MCPGate + WAL kill-switch (0 effects after KILL).",
+   "note": ""
+  },
+  {
+   "bucket": "running",
+   "category": "Soak",
+   "test": "48-hour multi-region soak (cain-mr-03) \u2014 NEW",
+   "started": "2026-11-20 11:05Z",
+   "duration": "starting",
+   "result": "RUNNING",
+   "evidence": [
+    {
+     "label": "live bundle",
+     "url": "https://clawx.click/evidence/soak-multiregion-48h-2026-11-20/"
+    }
+   ],
+   "limits": "Started 2026-11-20 11:05Z; first checkpoint due ~1 h after start; verdict only at the end.",
+   "note": ""
+  },
+  {
+   "bucket": "running",
+   "category": "Soak",
+   "test": "24-hour multi-region soak (cain-mr-01) \u2014 NEW",
+   "started": "2026-11-20 11:05Z",
+   "duration": "starting",
+   "result": "RUNNING",
+   "evidence": [
+    {
+     "label": "live bundle",
+     "url": "https://clawx.click/evidence/soak-multiregion-24h-2026-11-20/"
+    }
+   ],
+   "limits": "Started 2026-11-20 11:05Z; first checkpoint due ~1 h after start; verdict only at the end.",
+   "note": ""
+  },
+  {
+   "bucket": "running",
+   "category": "Mission",
+   "test": "E120 12-hour governed mission",
+   "started": "2026-11-20 02:44Z",
+   "duration": "12.00 h of 12 h",
+   "result": "COMPLETED",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/e120-generalizing-vagi-organism-2026-11-20/"
+    }
+   ],
+   "limits": "restarts 3; journal records 8299; original start/deadline preserved across restart.",
+   "note": ""
+  },
+  {
+   "bucket": "running",
+   "category": "Mission",
+   "test": "E122 12-hour governed neural mission",
+   "started": "2026-11-20 04:38Z",
+   "duration": "12.00 h of 12 h",
+   "result": "COMPLETED",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/"
+    }
+   ],
+   "limits": "restarts 2; journal records 1559; original start/deadline preserved across restart.",
+   "note": ""
+  },
+  {
+   "bucket": "running",
+   "category": "AGI benchmark",
+   "test": "SWE-bench Verified (500 tasks)",
+   "started": "2026-11-20 07:35Z",
+   "duration": "500 tasks",
+   "result": "COMPLETE (awaiting publication)",
+   "evidence": [
+    {
+     "label": "E124 bundle",
+     "url": "https://clawx.click/evidence/e124-long-horizon-agent-2026-11-20/"
+    }
+   ],
+   "limits": "0/500 resolved; official evaluator; one attempt.",
+   "note": ""
+  },
+  {
+   "bucket": "running",
+   "category": "AGI benchmark",
+   "test": "ARC-AGI-2 public evaluation (40-task expansion)",
+   "started": "2026-11-20 11:08Z",
+   "duration": "0/40 tasks",
+   "result": "RUNNING",
+   "evidence": [
+    {
+     "label": "E122 bundle",
+     "url": "https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/"
+    }
+   ],
+   "limits": "Public ARC-AGI-2 evaluation set; 0.5B CPU model; 2 attempts per output; not the private leaderboard.",
+   "note": ""
+  },
+  {
+   "bucket": "failed",
+   "category": "Soak",
+   "test": "48-hour multi-region soak (cain-mr-03)",
+   "started": "2026-11-18 04:43Z",
+   "duration": "48.008 h",
+   "result": "FAIL",
+   "evidence": [
+    {
+     "label": "bundle",
+     "url": "https://clawx.click/evidence/soak-multiregion-48h-2026-11-18/"
+    }
+   ],
+   "limits": "Signed final verdict: cluster status unreadable for 71 consecutive checks with no injected fault in progress (limit 5); replicas ended at different heights: [345052, 345053, 345054]. The published verifier did not check the streak criterion and returned PASS; that verifier gap is disclosed, and the run is recorded as FAIL.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "E123 Open-World real LLM 6-arm generalization (Qwen2.5-0.5B)",
+   "started": "\u2014",
+   "duration": "24 sealed cases",
+   "result": "0.000 \u2192 0.292 (E vs A)",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/"
+    }
+   ],
+   "limits": "Real local Qwen2.5-0.5B-Instruct (0 weight updates, 0 authority, 48-token CPU budget); honest measured score.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "E123 Open-World AMA-Bench fresh slice (MIT, n=12)",
+   "started": "\u2014",
+   "duration": "12 items [20:32]",
+   "result": "Token F1 0.2444 vs 0.2560 recency (5W/4L)",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/"
+    }
+   ],
+   "limits": "Non-overlapping slice with SmolLM2-135M-Instruct on CPU; honest neutral delta (-0.0116, McNemar p=1.0).",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "E123 Open-World ARC-AGI-2 fresh slice (Apache-2.0, n=6)",
+   "started": "\u2014",
+   "duration": "6 tasks [8:14]",
+   "result": "0/6 exact match",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/"
+    }
+   ],
+   "limits": "Non-overlapping slice with SmolLM2-135M-Instruct on CPU; honest raw score. Not won.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "ARC-AGI-2 public sample (n=8)",
+   "started": "\u2014",
+   "duration": "8 tasks",
+   "result": "0/8 exact match",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/"
+    }
+   ],
+   "limits": "Local 0.5B CPU model; honest raw score; not the private leaderboard. Not won.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "AMA-Bench (MIT, n=20)",
+   "started": "\u2014",
+   "duration": "20 items",
+   "result": "Token F1 0.3158 \u2192 0.3538 (+0.0380)",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/"
+    }
+   ],
+   "limits": "Small local model; token F1 only; LLM-judge accuracy blocked without frontier credit.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "E124 long-horizon 70B agent",
+   "started": "\u2014",
+   "duration": "18 attempts",
+   "result": "13/18 solved; fitted 50% horizon \u22482.0 h",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e124-long-horizon-agent-2026-11-20/"
+    }
+   ],
+   "limits": "CAIN-native 6-task suite, not METR HCAST; frontier METR 50% horizons are 6.4\u201317.4 h.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "E123 METR time-horizon comparison",
+   "started": "\u2014",
+   "duration": "\u2014",
+   "result": "UNRANKED on METR",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e123-metr-time-horizon-comparison-2026-11-20/"
+    }
+   ],
+   "limits": "No METR suite run; governance is a separate axis; not an intelligence score.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "E79 model-backed collective (historical)",
+   "started": "\u2014",
+   "duration": "104 tasks",
+   "result": "35/104 vs 10/104 deterministic",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/evolution-79-real-intelligence-2026-11-15/"
+    }
+   ],
+   "limits": "One 0.5B model; collaboration gave no significant gain; constructed tasks.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "E75 held-out code repair (historical)",
+   "started": "\u2014",
+   "duration": "8 tasks",
+   "result": "8/8 vs 0/8 previous",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e75-cognitive-generalization-2026-11-14/"
+    }
+   ],
+   "limits": "Narrow single-function repair; frontier tasks 1/4; local model alone 1/8.",
+   "note": ""
+  },
+  {
+   "bucket": "measured",
+   "category": "VAGI benchmark",
+   "test": "GSM8K small probe (historical)",
+   "started": "\u2014",
+   "duration": "10 items",
+   "result": "1/10",
+   "evidence": [
+    {
+     "label": "evidence",
+     "url": "https://clawx.click/evidence/e72-2026-11-14/"
+    }
+   ],
+   "limits": "Ten items with a tiny local model; not a benchmark result.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "ARC-AGI-2 full public set (120 tasks)",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "Harness ready; 40-task expansion running first; 0.5B\u20131.5B CPU models.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "GSM8K 50-item evaluation",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "Local model; exact-match scoring; small sample, disclosed.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "HumanEval / MBPP code benchmarks",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "Local model; pass@1; not a substitute for SWE-bench.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "72-hour multi-region soak",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "After the fresh 48-hour run; same signed checkpoints and verifier.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "6-hour permit-enforced mission",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "E119's endurance loop used 0 permits; this closes that gap with single-use permits.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "10,000 aggregate worker-hours",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "Long-horizon workforce campaign; not yet achieved.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "External human reviewer",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "An independent person runs the verifier and signs findings.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "Multi-org 2-of-3 trust quorum",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "Independent organizations sign Slots B/C; not yet met.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "Production MCPGate path",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "The boundary so far is loopback/one host; production path not tested.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "Hardware attestation",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "SGX/SEV/Nitro not available on this host; software attestation only.",
+   "note": ""
+  },
+  {
+   "bucket": "planned",
+   "category": "Planned",
+   "test": "Full pytest suite green",
+   "started": "\u2014",
+   "duration": "planned",
+   "result": "PLANNED",
+   "evidence": [
+    {
+     "label": "test board",
+     "url": "/testing.html"
+    }
+   ],
+   "limits": "Last recorded full-suite state has failures; a clean run is still to be produced.",
+   "note": ""
+  }
+ ]
+}

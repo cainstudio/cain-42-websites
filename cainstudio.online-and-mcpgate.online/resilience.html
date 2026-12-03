@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Resilience - Verified Recovery · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+:root{--bg:#090c12;--bg2:#11151f;--border:#1f2531;--text:#eef1f6;--muted:#7c8598;--accent:#5b8cff;--success:#38d39f;--warning:#f59e0b;--danger:#ef4444}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,system-ui,sans-serif;line-height:1.6;padding:0 24px 24px}
+.cs-top{margin-bottom:24px!important}
+h1{font-size:1.8rem;letter-spacing:-0.02em;margin-bottom:8px}
+h2{font-size:1.2rem;color:var(--muted);margin:24px 0 12px;text-transform:uppercase;letter-spacing:0.05em}
+.badge{display:inline-block;font-size:0.7rem;padding:4px 12px;border-radius:20px;font-weight:600}
+.badge-quarantined{background:#ef444440;color:var(--danger);border:1px solid var(--danger)}
+.badge-canary{background:#f59e0b40;color:var(--warning);border:1px solid var(--warning)}
+.badge-limited{background:#5b8cff40;color:var(--accent);border:1px solid var(--accent)}
+.badge-normal{background:#38d39f40;color:var(--success);border:1px solid var(--success)}
+.badge-full{background:#38d39f60;color:#6ff0c0;border:1px solid var(--success)}
+.badge-pending{background:#f59e0b20;color:var(--warning);border:1px solid var(--warning)}
+.badge-authorized{background:#38d39f20;color:var(--success);border:1px solid var(--success)}
+.badge-executing{background:#5b8cff20;color:var(--accent);border:1px solid var(--accent)}
+.badge-completed{background:#38d39f40;color:var(--success);border:1px solid var(--success)}
+.badge-failed{background:#ef444420;color:var(--danger);border:1px solid var(--danger)}
+.badge-blocked{background:#ef444430;color:var(--danger);border:1px solid var(--danger)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{font-size:0.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:12px}
+.metric{font-size:2.5rem;font-weight:700}
+.metric-label{font-size:0.8rem;color:var(--muted);margin-top:4px}
+.lifecycle{display:flex;flex-wrap:wrap;gap:8px;padding:16px;background:var(--bg);border-radius:8px}
+.lifecycle-step{flex:1;min-width:120px;text-align:center;padding:8px;border-radius:6px;font-size:0.8rem}
+.lifecycle-step.active{background:var(--accent);color:var(--bg);font-weight:600}
+.lifecycle-step.complete{background:var(--success);color:var(--bg)}
+.lifecycle-step.pending{background:var(--border);color:var(--muted)}
+.plan-item{background:var(--bg);padding:12px;border-radius:8px;margin-bottom:8px;border-left:3px solid var(--accent)}
+.plan-item.pending{border-left-color:var(--warning)}
+.plan-item.authorized{border-left-color:var(--success)}
+.plan-item.executing{border-left-color:var(--accent)}
+.plan-item.completed{border-left-color:var(--success)}
+.plan-item.failed{border-left-color:var(--danger)}
+.plan-item.blocked{border-left-color:var(--danger)}
+.step{margin-left:16px;padding:4px 0;font-size:0.85rem}
+.step-num{color:var(--accent);margin-right:8px}
+.step.completed{color:var(--success)}
+.step.failed{color:var(--danger)}
+.step.current{color:var(--accent);font-weight:600}
+.criteria{list-style:none;padding:0}
+.criteria li{padding:4px 0}
+.criteria .pass{color:var(--success)}
+.criteria .fail{color:var(--danger)}
+.criteria .unknown{color:var(--warning)}
+.criteria .pending{color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:10px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:none;cursor:pointer;font-size:0.85rem}
+.btn:disabled{opacity:0.5;cursor:not-allowed}
+.btn:hover:not(:disabled){opacity:0.9}
+.btn-authorize{background:var(--success)}
+.btn-execute{background:var(--warning);color:var(--bg)}
+.warning-box{background:#f59e0b10;border:1px solid var(--warning);padding:16px;border-radius:8px;margin-top:16px}
+.warning-box h4{color:var(--warning);margin-bottom:8px}
+.error-box{background:#ef444410;border:1px solid var(--danger);padding:16px;border-radius:8px;margin-top:16px}
+.error-box h4{color:var(--danger);margin-bottom:8px}
+.success-box{background:#38d39f10;border:1px solid var(--success);padding:16px;border-radius:8px;margin-top:16px}
+.success-box h4{color:var(--success);margin-bottom:8px}
+.section{margin-top:32px}
+.evidence-item{background:var(--bg);padding:8px;border-radius:6px;margin:4px 0;font-size:0.85rem}
+.authority-bar{display:flex;gap:4px;margin-top:8px}
+.authority-segment{flex:1;height:8px;border-radius:4px}
+.authority-segment.active{background:var(--success)}
+.authority-segment.inactive{background:var(--border)}
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Resilience - Verified Recovery · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Resilience - Verified Recovery · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+<h1>CAIN Resilience</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p style="color:var(--muted);margin-bottom:24px">Verified Recovery, Rollback, Reconstruction & Trust Restoration</p>
+
+<div class="warning-box">
+ <h4>IMPORTANT</h4>
+ <p>CAIN Resilience does NOT restore trust merely because a service restarted.</p>
+ <p>A restarted compromised system is still compromised.</p>
+ <p>Trust restoration requires ALL verification criteria to pass.</p>
+</div>
+
+<div class="grid">
+ <div class="card">
+  <h3>Active Recoveries</h3>
+  <div class="metric" id="active-count">--</div>
+  <div class="metric-label">Plans in progress</div>
+ </div>
+ <div class="card">
+  <h3>Trust Restored</h3>
+  <div class="metric" id="completed-count">--</div>
+  <div class="metric-label">All criteria passed</div>
+ </div>
+ <div class="card">
+  <h3>Trust Denied</h3>
+  <div class="metric" id="not-restored-count">--</div>
+  <div class="metric-label">Criteria not met</div>
+ </div>
+ <div class="card">
+  <h3>Current Authority</h3>
+  <div id="current-authority">
+   <span class="badge badge-full">FULL</span>
+  </div>
+  <div class="metric-label">System trust level</div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Recovery Lifecycle</h2>
+ <div class="card">
+  <div class="lifecycle" id="lifecycle">
+   <div class="lifecycle-step pending" data-step="detect">DETECT</div>
+   <div class="lifecycle-step pending" data-step="assess">ASSESS</div>
+   <div class="lifecycle-step pending" data-step="contain">CONTAIN</div>
+   <div class="lifecycle-step pending" data-step="identify">IDENTIFY<br>TARGET</div>
+   <div class="lifecycle-step pending" data-step="plan">PLAN<br>RECOVERY</div>
+   <div class="lifecycle-step pending" data-step="authorize">AUTHORIZE</div>
+   <div class="lifecycle-step pending" data-step="execute">EXECUTE</div>
+   <div class="lifecycle-step pending" data-step="verify">VERIFY</div>
+   <div class="lifecycle-step pending" data-step="canary">CANARY</div>
+   <div class="lifecycle-step pending" data-step="restore">RESTORED</div>
+  </div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Trust Restoration Criteria</h2>
+ <div class="card">
+  <p style="margin-bottom:12px">ALL must pass. If ANY fail or return UNKNOWN: DO NOT RESTORE.</p>
+  <ul class="criteria" id="criteria">
+   <li class="pending"><span class="pending">○</span> Identity valid</li>
+   <li class="pending"><span class="pending">○</span> Delegation valid</li>
+   <li class="pending"><span class="pending">○</span> Policy compliant</li>
+   <li class="pending"><span class="pending">○</span> Trajectories valid</li>
+   <li class="pending"><span class="pending">○</span> Dependencies healthy</li>
+   <li class="pending"><span class="pending">○</span> Evidence complete</li>
+   <li class="pending"><span class="pending">○</span> Root cause addressed</li>
+   <li class="pending"><span class="pending">○</span> Baseline valid</li>
+  </ul>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Active Recovery Plan</h2>
+ <div id="active-plan">
+  <div class="card">
+   <p style="color:var(--muted)">No active recovery plan. Create one via API or CLI.</p>
+  </div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Recent Recovery Plans</h2>
+ <div id="plans-list">
+  <p style="color:var(--muted)">Loading...</p>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Recovery Evidence</h2>
+ <div id="evidence-list">
+  <p style="color:var(--muted)">Select a plan to view evidence</p>
+ </div>
+</div>
+
+<script>
+const API = '/fabric/resilience';
+// Each visitor gets a private sandbox in the shared demo namespace (demo-*), which needs no key and never holds customer data.
+let tenant = 'demo-resilience_' + Date.now();
+let activePlanId = null;
+
+async function api(method, path, data) {
+ const url = path + (path.includes('?') ? '&' : '?') + 'tenant=' + tenant;
+ const opts = { method, headers: {'Content-Type': 'application/json'} };
+ if (data) opts.body = JSON.stringify(data);
+ try {
+  const r = await fetch(url, opts);
+  return await r.json();
+ } catch(e) { return {error: e.message}; }
+}
+
+function updateLifecycle(status) {
+ const steps = ['detect', 'assess', 'contain', 'identify', 'plan', 'authorize', 'execute', 'verify', 'canary', 'restore'];
+ const statusOrder = {
+  'planning': 4,
+  'pending': 4,
+  'authorization': 5,
+  'approved': 6,
+  'executing': 6,
+  'reverifying': 7,
+  'completed': 9,
+  'failed': -1,
+  'blocked': -1,
+  'denied': -1
+ };
+ const currentStep = statusOrder[status] ?? 0;
+
+ document.querySelectorAll('.lifecycle-step').forEach((el, i) => {
+  el.classList.remove('active', 'complete', 'pending');
+  if (i < currentStep) el.classList.add('complete');
+  else if (i === currentStep) el.classList.add('active');
+  else el.classList.add('pending');
+ });
+}
+
+function updateCriteria(criteria) {
+ if (!criteria) return;
+ const map = {
+  'identity_valid': 'Identity valid',
+  'delegation_valid': 'Delegation valid',
+  'policy_compliant': 'Policy compliant',
+  'trajectories_valid': 'Trajectories valid',
+  'dependencies_healthy': 'Dependencies healthy',
+  'evidence_complete': 'Evidence complete',
+  'root_cause_addressed': 'Root cause addressed',
+  'baseline_valid': 'Baseline valid'
+ };
+
+ const ul = document.getElementById('criteria');
+ ul.innerHTML = Object.entries(criteria).map(([key, val]) => {
+  if (key === 'all_passed' || key === 'any_unknown' || key === 'verification_times') return '';
+  const label = map[key] || key;
+  const cls = val === true ? 'pass' : val === false ? 'fail' : 'unknown';
+  const icon = val === true ? '✓' : val === false ? '✗' : '?';
+  return `<li class="${cls}"><span class="${cls}">${icon}</span> ${label}</li>`;
+ }).join('');
+}
+
+function getAuthorityBadge(level) {
+ const badges = {
+  'quarantined': 'badge-quarantined',
+  'read_only': 'badge-limited',
+  'limited': 'badge-limited',
+  'canary': 'badge-canary',
+  'normal': 'badge-normal',
+  'full': 'badge-full'
+ };
+ return `<span class="badge ${badges[level] || 'badge-pending'}">${level.toUpperCase()}</span>`;
+}
+
+function renderPlan(plan) {
+ if (!plan) {
+  document.getElementById('active-plan').innerHTML = '<div class="card"><p style="color:var(--muted)">No active recovery plan</p></div>';
+  return;
+ }
+
+ const trustBadge = plan.trust_restored
+  ? '<span class="badge badge-full">TRUST RESTORED</span>'
+  : '<span class="badge badge-failed">TRUST NOT RESTORED</span>';
+
+ const canaryInfo = plan.canary_recovery && plan.canary_status
+  ? `<br>Canary: ${getAuthorityBadge(plan.canary_status)} Level ${plan.canary_level}/3`
+  : '';
+
+ let actions = '';
+ if (plan.status === 'planning' || plan.status === 'pending') {
+  actions = `<button class="btn btn-authorize" data-cain-click="authorizePlan" data-cain-arg="${plan.plan_id}">Authorize</button>`;
+ } else if (plan.status === 'approved') {
+  actions = `<button class="btn btn-execute" data-cain-click="executePlan" data-cain-arg="${plan.plan_id}">Execute Recovery</button>`;
+ }
+
+ document.getElementById('active-plan').innerHTML = `
+  <div class="card">
+   <div style="display:flex;justify-content:space-between;align-items:start">
+    <div>
+     <h3>Plan: ${plan.plan_id}</h3>
+     <p style="color:var(--muted)">Incident: ${plan.incident_id}</p>
+    </div>
+    <div>
+     <span class="badge badge-${plan.status}">${plan.status.toUpperCase()}</span>
+     ${trustBadge}
+    </div>
+   </div>
+   <div style="margin-top:16px">
+    <p><strong>Root Cause:</strong> ${plan.root_cause} (${(plan.root_cause_confidence * 100).toFixed(0)}% confidence)</p>
+    <p><strong>Scope:</strong> ${plan.scope}</p>
+    <p><strong>Affected Entities:</strong> ${plan.affected_entities?.join(', ') || 'None'}</p>
+    ${canaryInfo}
+   </div>
+   <div style="margin-top:16px">
+    <h4>Recovery Steps</h4>
+    ${plan.steps?.map(step => `
+     <div class="step ${step.status === 'completed' ? 'completed' : step.status === 'failed' ? 'failed' : ''}">
+      <span class="step-num">${step.step_number}.</span>
+      ${step.action}
+      ${step.verified_at ? `<span style="color:var(--success)">✓</span>` : ''}
+     </div>
+    `).join('') || 'No steps defined'}
+   </div>
+   ${actions}
+   ${plan.final_verification ? `<div style="margin-top:16px"><h4>Final Verification</h4>${plan.final_verification.all_passed ? '<span class="badge badge-full">ALL PASSED</span>' : '<span class="badge badge-failed">FAILED</span>'}</div>` : ''}
+  </div>
+ `;
+
+ updateLifecycle(plan.status);
+ updateCriteria(plan.trust_restoration_criteria);
+}
+
+async function loadDashboard() {
+ const [status, plansData] = await Promise.all([
+  api('GET', API + '/status'),
+  api('GET', API + '/plans')
+ ]);
+
+ if (status.error) {
+  document.getElementById('active-count').textContent = 'ERR';
+  return;
+ }
+
+ document.getElementById('active-count').textContent = status.active_plans || 0;
+ document.getElementById('completed-count').textContent = status.completed_plans || 0;
+ document.getElementById('not-restored-count').textContent = status.failed_plans || 0;
+
+ const plans = plansData.plans || [];
+ if (plans.length === 0) {
+  document.getElementById('plans-list').innerHTML = '<p style="color:var(--muted)">No recovery plans</p>';
+ } else {
+  document.getElementById('plans-list').innerHTML = plans.slice(0, 10).map(plan => {
+   const statusClass = plan.status.toLowerCase();
+   const trustBadge = plan.trust_restored
+    ? '<span class="badge badge-full">RESTORED</span>'
+    : '<span class="badge badge-failed">DENIED</span>';
+   return `
+    <div class="plan-item ${statusClass}" data-cain-click="selectPlan" data-cain-arg="${plan.plan_id}" style="cursor:pointer">
+     <strong>${plan.plan_id}</strong> ${trustBadge}
+     <br><span style="color:var(--muted)">${plan.root_cause} | ${plan.scope}</span>
+     ${plan.canary_recovery ? `<br><span style="color:var(--warning)">Canary: ${plan.canary_status} (level ${plan.canary_level})</span>` : ''}
+    </div>
+   `;
+  }).join('');
+ }
+
+ const activePlans = plans.filter(p => !['completed', 'failed', 'cancelled'].includes(p.status));
+ if (activePlans.length > 0) {
+  renderPlan(activePlans[0]);
+  activePlanId = activePlans[0].plan_id;
+ } else {
+  renderPlan(null);
+  activePlanId = null;
+ }
+}
+
+async function selectPlan(planId) {
+ const plan = await api('GET', API + '/plans/' + planId);
+ if (!plan.error && plan.plan) {
+  renderPlan(plan.plan);
+  loadEvidence(planId);
+ }
+}
+
+async function loadEvidence(planId) {
+ const evidence = await api('GET', API + '/evidence/' + planId);
+ if (!evidence.error) {
+  document.getElementById('evidence-list').innerHTML = `
+   <div class="card">
+    <h4>Evidence for ${planId}</h4>
+    <p><strong>Root Cause:</strong> ${evidence.root_cause}</p>
+    <p><strong>Affected Entities:</strong> ${evidence.affected_entities?.join(', ') || 'None'}</p>
+    <p><strong>Timeline:</strong> ${evidence.timeline?.length || 0} events</p>
+    ${evidence.trust_restoration ? `<p><strong>Trust Restored:</strong> ${evidence.trust_restoration.restored}</p>` : ''}
+   </div>
+  `;
+ }
+}
+
+async function authorizePlan(planId) {
+ const result = await api('POST', API + '/plans/' + planId + '/authorize', { authorized_by: 'ui_user' });
+ if (!result.error) loadDashboard();
+}
+
+async function executePlan(planId) {
+ const result = await api('POST', API + '/plans/' + planId + '/execute', {});
+ if (!result.error) loadDashboard();
+}
+
+loadDashboard();
+setInterval(loadDashboard, 15000);
+</script>
+<script>
+/* cain: delegated clicks for markup built at runtime (inline handlers do not run under the CSP) */
+document.addEventListener('click', function (e) {
+ var t = e.target.closest('[data-cain-click],[data-cain-remove-parent]');
+ if (!t) return;
+ if (t.hasAttribute('data-cain-remove-parent')) { t.parentElement.remove(); return; }
+ var fn = window[t.getAttribute('data-cain-click')];
+ if (typeof fn !== 'function') return;
+ var args = [t.getAttribute('data-cain-arg')];
+ if (t.hasAttribute('data-cain-arg2')) args.push(t.getAttribute('data-cain-arg2'));
+ fn.apply(t, args);
+});
+</script>
+</body>
+</html>

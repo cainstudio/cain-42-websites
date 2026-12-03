@@ -1,0 +1,224 @@
+{
+  "schema": "cain42.ksr25m.snapshot.v1",
+  "study": "KSR-25M-MEMORY-RETENTION-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "omega_seal": "OMEGA-000001658",
+  "omega_verdict": "ALLOWED",
+  "bundle": "https://clawx.click/evidence/ksr25m-memory-retention-rsi-2026-12-02/",
+  "page": "/ksr25m.html",
+  "verdict": "UTILITY_RETENTION_PARTIAL",
+  "headline": "Retention policy matters, but not as much as we hoped: utility-aware eviction beats evicting the oldest (+0.0977) and random eviction (+0.1162) at the same capacity and budget, and restores primary capability (+0.1085). It does NOT beat simply stopping when the memory is full (+0.0452, below the 0.05 SESOI). Eviction can avoid damage; it does not create capability. Stopping remains the strongest policy; if you must evict, evict what the current tasks cannot use.",
+  "planned_mde80": 0.0318,
+  "worlds": 128,
+  "generations": 6,
+  "arms": {
+    "FROZEN6": {
+      "n": 128,
+      "primary": 0.201538,
+      "depth2": 0.304688,
+      "depth3": 0.098389,
+      "transfer": 0.19043,
+      "charged_evals": 960,
+      "lib_size": 31.477,
+      "bridges": 0.0,
+      "evicted": 0.0,
+      "curve": [
+        0.01123,
+        0.019043,
+        0.037598,
+        0.058838,
+        0.077637,
+        0.098389
+      ]
+    },
+    "FROZEN6_2X": {
+      "n": 128,
+      "primary": 0.27002,
+      "depth2": 0.365479,
+      "depth3": 0.174561,
+      "transfer": 0.250244,
+      "charged_evals": 1920,
+      "lib_size": 31.422,
+      "bridges": 0.0,
+      "evicted": 0.0,
+      "curve": [
+        0.010254,
+        0.027344,
+        0.055908,
+        0.093018,
+        0.142334,
+        0.174561
+      ]
+    },
+    "SG6": {
+      "n": 128,
+      "primary": 0.397339,
+      "depth2": 0.433594,
+      "depth3": 0.361084,
+      "transfer": 0.32251,
+      "charged_evals": 960,
+      "lib_size": 32.0,
+      "bridges": 21.742,
+      "evicted": 0.0,
+      "curve": [
+        0.091553,
+        0.237061,
+        0.361084,
+        0.361084,
+        0.361084,
+        0.361084
+      ]
+    },
+    "EVICT_OLDEST": {
+      "n": 128,
+      "primary": 0.349121,
+      "depth2": 0.389648,
+      "depth3": 0.308594,
+      "transfer": 0.302734,
+      "charged_evals": 960,
+      "lib_size": 32.0,
+      "bridges": 48.0,
+      "evicted": 26.195,
+      "curve": [
+        0.091797,
+        0.239502,
+        0.332031,
+        0.29541,
+        0.289062,
+        0.308594
+      ]
+    },
+    "EVICT_RANDOM": {
+      "n": 128,
+      "primary": 0.328491,
+      "depth2": 0.366943,
+      "depth3": 0.290039,
+      "transfer": 0.291016,
+      "charged_evals": 960,
+      "lib_size": 32.0,
+      "bridges": 48.0,
+      "evicted": 26.195,
+      "curve": [
+        0.088135,
+        0.235596,
+        0.331787,
+        0.293213,
+        0.293457,
+        0.290039
+      ]
+    },
+    "EVICT_UTILITY": {
+      "n": 128,
+      "primary": 0.457642,
+      "depth2": 0.509033,
+      "depth3": 0.40625,
+      "transfer": 0.401367,
+      "charged_evals": 960,
+      "lib_size": 32.0,
+      "bridges": 48.0,
+      "evicted": 26.195,
+      "curve": [
+        0.090576,
+        0.231445,
+        0.366943,
+        0.380615,
+        0.37915,
+        0.40625
+      ]
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H01",
+      "name": "UTILITY_RETENTION_BEATS_OLDEST",
+      "status": "CONFIRMED_DECISION_GRADE",
+      "mean": 0.097656,
+      "mde80": 0.040659,
+      "ci95": [
+        0.068938,
+        0.126374
+      ]
+    },
+    {
+      "id": "H02",
+      "name": "UTILITY_RETENTION_BEATS_RANDOM",
+      "status": "CONFIRMED_DECISION_GRADE",
+      "mean": 0.116211,
+      "mde80": 0.043134,
+      "ci95": [
+        0.085745,
+        0.146677
+      ]
+    },
+    {
+      "id": "H03",
+      "name": "UTILITY_RETENTION_BEATS_STOPPING",
+      "status": "SIGNIFICANT_BELOW_SESOI",
+      "mean": 0.045166,
+      "mde80": 0.048679,
+      "ci95": [
+        0.010783,
+        0.079549
+      ]
+    },
+    {
+      "id": "H04",
+      "name": "UTILITY_RETENTION_BEATS_FROZEN",
+      "status": "CONFIRMED_DECISION_GRADE",
+      "mean": 0.307861,
+      "mde80": 0.041961,
+      "ci95": [
+        0.278223,
+        0.337499
+      ]
+    },
+    {
+      "id": "H05",
+      "name": "UTILITY_RETENTION_BEATS_2X_COMPUTE",
+      "status": "CONFIRMED_DECISION_GRADE",
+      "mean": 0.231689,
+      "mde80": 0.049206,
+      "ci95": [
+        0.196934,
+        0.266445
+      ]
+    },
+    {
+      "id": "H06",
+      "name": "UTILITY_RESTORES_PRIMARY_VERSUS_OLDEST",
+      "status": "CONFIRMED_UNDERPOWERED",
+      "mean": 0.108521,
+      "mde80": 0.023739,
+      "ci95": [
+        0.091753,
+        0.125288
+      ]
+    },
+    {
+      "id": "H07",
+      "name": "UTILITY_CURVE_GROWS_GEN3_TO_GEN6",
+      "status": "CONFIRMED_UNDERPOWERED",
+      "mean": 0.039307,
+      "mde80": 0.049719,
+      "ci95": [
+        0.00419,
+        0.074424
+      ]
+    }
+  ],
+  "gates": {
+    "exact_charge_1x": true,
+    "exact_charge_2x": true,
+    "library_cap_ok": true,
+    "leakage_guard": true
+  },
+  "limits": [
+    "constructed permutation substrate; deterministic agents, not LLM agents",
+    "the cap (32), reserve (8), eviction rule (oldest admitted bridge) and world are operator-declared",
+    "two salts x 64 worlds on one host; no external reviewer; no third-party audit",
+    "consolidation is one eviction policy; smarter retention (credit, recomputation) is not tested",
+    "the depth-3 endpoint saturates at 0.3447 for SG6 by generation 3; more generations cannot exceed the library"
+  ],
+  "external_reproductions_completed": 0
+}

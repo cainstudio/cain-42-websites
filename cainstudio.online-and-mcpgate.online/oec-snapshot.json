@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.oec.snapshot.v1",
+ "study": "OEC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T11:07:41Z",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000897",
+ "seal_number": 897,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2b978a323d5409f1fa3d3d4625a461ef9018ee0914bffb17b7731bbb19cd5d63",
+ "bundle": "oec-open-ended-composition-2026-11-29",
+ "verifier": "verify_oec_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_composition_reaches_depth": false,
+  "H2_verification_necessary": true,
+  "H3_ancestor_necessary": false,
+  "H4_open_ended_growth": false,
+  "H5_size_is_not_mechanism": false,
+  "H6_restart_reproduces": true,
+  "H7_negative_transfer_refused": true,
+  "H8_external_review": "BLOCKED"
+ },
+ "depth3": {
+  "8f2bfb6e8e2f196a95fc974a3edcaf63": {
+   "FLAT": 0.7275,
+   "UNVERIFIED": 0.715,
+   "COMPOSE": 0.6937,
+   "DEEP": 0.7525,
+   "BLOAT": 0.6763,
+   "NEG_CTRL": 0.6925,
+   "ORACLE": 0.7688
+  },
+  "cfa9a294ae0bab4180021e72970e1c6b": {
+   "FLAT": 0.6887,
+   "UNVERIFIED": 0.6675,
+   "COMPOSE": 0.6863,
+   "DEEP": 0.9425,
+   "BLOAT": 0.6787,
+   "NEG_CTRL": 0.6412,
+   "ORACLE": 0.6813
+  }
+ },
+ "libraries": {
+  "8f2bfb6e8e2f196a95fc974a3edcaf63": {
+   "FLAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "UNVERIFIED": [
+    "STUMP",
+    "TREE2"
+   ],
+   "COMPOSE": [
+    "STUMP",
+    "TREE2"
+   ],
+   "DEEP": [
+    "STUMP",
+    "TREE2"
+   ],
+   "BLOAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "NEG_CTRL": [
+    "STUMP",
+    "TREE2"
+   ]
+  },
+  "cfa9a294ae0bab4180021e72970e1c6b": {
+   "FLAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "UNVERIFIED": [
+    "STUMP",
+    "TREE2"
+   ],
+   "COMPOSE": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "DEEP": [
+    "STUMP",
+    "TREE2",
+    "X2"
+   ],
+   "BLOAT": [
+    "STUMP",
+    "TREE2"
+   ],
+   "NEG_CTRL": [
+    "STUMP",
+    "TREE2"
+   ]
+  }
+ },
+ "progression_depth3": {
+  "8f2bfb6e8e2f196a95fc974a3edcaf63": {
+   "after_cycle1": 0.6687,
+   "final": 0.7525
+  },
+  "cfa9a294ae0bab4180021e72970e1c6b": {
+   "after_cycle1": 0.7512,
+   "final": 0.9425
+  }
+ },
+ "evidence_url": "https://clawx.click/evidence/oec-open-ended-composition-2026-11-29/",
+ "finding": "On one salt verified cross-group composition reached +0.254 over a single tree; on the other the composition was never proposed because a stump won the development holdout. Opportunity gating, not composition, was the binding constraint."
+}

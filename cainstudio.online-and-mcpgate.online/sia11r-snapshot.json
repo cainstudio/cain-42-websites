@@ -1,0 +1,131 @@
+{
+ "schema": "cain42.sia11r.snapshot.v1",
+ "study": "SIA-11R",
+ "title": "The contrast factor control variate on real CLADDER outcomes",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001077",
+ "seal_number": 1077,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "aa7b28db988fb6a34aaefe035ecb62bcd30c09323abc8176f31fc275ed167b52",
+ "bundle": "https://clawx.click/evidence/sia11r-real-cladder-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia11r-real-cladder-2026-11-30/verify_sia11r_offline.py",
+ "verifier_checks": "24/24",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T18:29:27Z",
+ "hypotheses": {
+  "H1_real_outcome_matrix_has_a_common_factor": true,
+  "H2_factor_reduces_the_se_of_the_estimate": true,
+  "H3_factor_selects_the_best_configuration_more_often": false,
+  "H4_held_out_accuracy_is_not_worse": true,
+  "H5_replication": false,
+  "H6_draws_are_valid": true
+ },
+ "summary": {
+  "primary": {
+   "se_plain": 0.06181,
+   "se_factor": 0.035883,
+   "se_ratio": 0.5805,
+   "sel_plain_full": 0.954,
+   "sel_factor_full": 0.924,
+   "ho_plain": 0.8785,
+   "ho_factor": 0.8769,
+   "mean_factor_count": 1.0
+  },
+  "replication": {
+   "se_plain": 0.057745,
+   "se_factor": 2.8e-05,
+   "se_ratio": 0.0005,
+   "sel_plain_full": 0.938,
+   "sel_factor_full": 0.506,
+   "ho_plain": 0.8675,
+   "ho_factor": 0.8558,
+   "mean_factor_count": 4.0
+  }
+ },
+ "full_data": {
+  "primary": {
+   "plain": [
+    0.0034,
+    0.0029,
+    0.0686,
+    0.0034,
+    0.2858,
+    0.2858,
+    0.2412
+   ],
+   "factor": [
+    0.0034,
+    0.0029,
+    0.0686,
+    0.0034,
+    0.2858,
+    0.2858,
+    0.2412
+   ],
+   "factor_count": 1,
+   "best_plain": "FULL",
+   "best_factor": "FULL",
+   "best_heldout": "FULL"
+  },
+  "replication": {
+   "plain": [
+    0.0028,
+    0.0025,
+    0.0748,
+    0.0028,
+    0.2897,
+    0.2897,
+    0.2479
+   ],
+   "factor": [
+    0.0028,
+    0.0025,
+    0.0748,
+    0.0028,
+    0.2897,
+    0.2897,
+    0.2479
+   ],
+   "factor_count": 4,
+   "best_plain": "FULL",
+   "best_factor": "FULL",
+   "best_heldout": "FULL"
+  }
+ },
+ "pick_distribution": {
+  "primary": {
+   "BASE": 0,
+   "PERCENT": 0,
+   "REORDER": 0,
+   "SYNONYM": 0,
+   "PCT+REORDER": 0,
+   "FULL": 462,
+   "LEARNED": 0,
+   "META": 38
+  },
+  "replication": {
+   "BASE": 0,
+   "PERCENT": 0,
+   "REORDER": 0,
+   "SYNONYM": 0,
+   "PCT+REORDER": 0,
+   "FULL": 253,
+   "LEARNED": 99,
+   "META": 148
+  }
+ },
+ "finding": "REAL-DATA TRANSFER, published negative. On the official CLADDER release (8 real configurations x 2,040 questions), the factor control variate reduces the SE of the estimated improvement by 42% on the primary salt (ratio 0.58) but does NOT improve the decision: it selects FULL in 92.4% of 100-question draws vs 95.4% for the plain mean. On the replication salt the factor count is 4, the adjustment over-corrects (SE ratio 0.0005) and selection collapses to 50.6%. Held-out accuracy is unchanged within 0.01. Precision is not decision quality, and an uncapped factor count is unstable on real data.",
+ "lineage": "SIA-7C constructed contrast -> SIA-8C sparsity -> SIA-9C decorrelation (negative) -> SIA-10C shared-time change -> SIA-11R real CLADDER transfer (negative on the decision claim).",
+ "namespace_note": "SIA-11R. The ACX per-question rows are read-only; this study claims nothing about ACX.",
+ "limits": [
+  "one real benchmark (official CLADDER v1) and eight real configurations",
+  "the held-out family unseen_b is a constructed surface change of the same questions",
+  "the estimator is the SIA-7C one, applied to a binary outcome matrix (no cross-fitting)",
+  "subsample n=100 and 500 draws; other sizes are not swept",
+  "no external reviewer; one host; 0 model calls"
+ ]
+}

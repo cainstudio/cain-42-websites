@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.ada.publication.v1",
+ "evolution": "ADA",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-28T21:20:02Z",
+ "verdict": "ADAPTIVE_CONFORMAL_SUPPORTED",
+ "merkle_root": "43c28d36eeb024fd43ddacb5b8d5f2813c1923be70e55944b80dcae472406009",
+ "seal": "OMEGA-000000820",
+ "seal_number": 820,
+ "seal_verdict": "ALLOWED",
+ "verifier": "verify_ada_offline.py",
+ "verifier_checks": "256 rows",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The regime change is a family rotation at evaluation; the test set is 12 candidates, not a long stream.",
+  "The adaptive scale is one fixed update rule (eta 0.5); other rules and rates are not tested.",
+  "Coverage is scored against the known truth for the 12 test candidates; a deployment would need delayed labels.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

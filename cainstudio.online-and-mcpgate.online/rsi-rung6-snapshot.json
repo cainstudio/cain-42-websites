@@ -1,0 +1,34 @@
+{
+ "schema": "cain42.rung6.snapshot.v1",
+ "study": "RUNG6-MECH",
+ "title": "Rung 6, mechanistic: a composition algebra adds +0.184 (exploratory)",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "RUNG6_COMPOSITION_PARTIAL",
+ "seal": "OMEGA-000001324",
+ "seal_number": 1324,
+ "sealed": true,
+ "merkle_root": "0809422975fcff757a44ebf600194882475de01ec4c97f6ce27ec67d7ad6beff",
+ "bundle": "https://clawx.click/evidence/rsi-rung6-mechanistic-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rsi-rung6-mechanistic-2026-12-01/verify_rung6_offline.py",
+ "verifier_checks": "record-level; H1-H5 recomputed from rows",
+ "tamper": "4/4 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "baseline": 0.7384375,
+ "composition": 0.9228125,
+ "gain": 0.18437500000000007,
+ "exact_worlds": "21/32",
+ "dev_sealed_gap": -0.0009375000000000355,
+ "hypotheses": {
+  "H1": false,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "limits": [
+  "EXPLORATORY: the deterministic run preceded the written preregistration",
+  "constructed boolean families (10 bits); no fresh-salt confirmation yet",
+  "no external reviewer; 0 model calls"
+ ]
+}

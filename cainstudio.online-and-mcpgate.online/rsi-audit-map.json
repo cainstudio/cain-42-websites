@@ -1,0 +1,499 @@
+{
+ "schema": "cain42.ascendant.research-map.v1",
+ "generated_at": "2026-11-29T22:25:08.322840Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "ladder_definition": {
+  "A": "task performance vs matched baseline",
+  "B": "learns from own experience",
+  "C": "improves learning mechanism",
+  "D": "improves research process",
+  "E": "improved research process produces better improvements",
+  "F": "retained gains across generations",
+  "G": "independent external reproduction"
+ },
+ "featured_items": [
+  {
+   "n": 1,
+   "card": "0.665→0.826 compounding, replicated",
+   "study": "ORG-1",
+   "seal": 930,
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "verifier": "19/19",
+   "levels": {
+    "A": "Y",
+    "B": "Y",
+    "C": "P",
+    "D": "Y",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "RSI-1 0.665→0.706→0.826→0.826: two gains then plateau; RSI-3 NOT_SUPPORTED.",
+   "caption_issue": "'compounding' overstates: two steps, then a published plateau.",
+   "suggested": "0.665→0.826, then a plateau"
+  },
+  {
+   "n": 2,
+   "card": "0.36→1.00 sealed coverage",
+   "study": "IOP-2",
+   "seal": 931,
+   "bundle": "iop2-meta-research-2026-11-29",
+   "verifier": "0 failures (432 predictions recomputed)",
+   "levels": {
+    "A": "Y",
+    "B": "Y",
+    "C": "Y",
+    "D": "Y",
+    "E": "N",
+    "F": "P",
+    "G": "N"
+   },
+   "finding": "Two meta-generations from an operator-declared ladder, then plateau; greedy = cost-aware (RSI-3 NOT_SUPPORTED); task suite saturates at 1.000.",
+   "caption_issue": "Accurate number; ceiling hit at 1.000 means no further effect is measurable.",
+   "suggested": null
+  },
+  {
+   "n": 3,
+   "card": "+0.037–0.046 the process improved",
+   "study": "META-1",
+   "seal": 937,
+   "bundle": "meta-meta-recursive-improvement-2026-11-29",
+   "verifier": "0 failures",
+   "levels": {
+    "A": "Y",
+    "B": "Y",
+    "C": "Y",
+    "D": "Y",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "Process-selected policy beats hand-written constant by 4.4–5.3 pts on 3 lineages; re-applying the generator did NOT compound; collective FAIL.",
+   "caption_issue": "Strongest Level-D result in the corpus; not Level E.",
+   "suggested": null
+  },
+  {
+   "n": 4,
+   "card": "1 vs 6 one measurement, not six",
+   "study": "ORG-1 (same experiment as #1)",
+   "seal": 930,
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "verifier": "19/19",
+   "levels": {
+    "A": "N",
+    "B": "N",
+    "C": "N",
+    "D": "Y",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "RSI-2: VOI policy found the same capability in 1 measurement vs 6 (efficiency, Level D). ORG-2 failed to replicate RSI-2 (2 vs 1).",
+   "caption_issue": "Second card for one experiment; and the effect did not replicate in ORG-2.",
+   "suggested": "merge with #1 or add 'not replicated in ORG-2'"
+  },
+  {
+   "n": 5,
+   "card": "+0.103 warm start pays",
+   "study": "SYNTH-2",
+   "seal": 968,
+   "bundle": "synth2-inheritance-budget-2026-11-29",
+   "verifier": "0 failures, gates 4/5",
+   "levels": {
+    "A": "N",
+    "B": "P",
+    "C": "N",
+    "D": "N",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "+0.103 only at B=2; −0.027 at B=4 and B=8; 0 at B=16/32. H2 failed. Verdict PARTIAL.",
+   "caption_issue": "Cherry-picked budget point; the curve is a window, and at larger budgets inheritance loses or ties.",
+   "suggested": "worth 2 evaluations, then parity"
+  },
+  {
+   "n": 6,
+   "card": "0.960 vs 0.730 synthesised operator",
+   "study": "SYNTH-1",
+   "seal": 949,
+   "bundle": "synth-synthesized-operator-2026-11-29",
+   "verifier": "0 failures, gates 7/8",
+   "levels": {
+    "A": "Y",
+    "B": "N",
+    "C": "P",
+    "D": "N",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "Equal-budget untargeted search reaches 0.860; the table's own contribution is +0.099. L3 compounding missed by 0.0005; DNF2 regression −0.098.",
+   "caption_issue": "Most of the +0.230 is depth and held-out selection, not synthesis.",
+   "suggested": "+0.099 over equal-budget search"
+  },
+  {
+   "n": 7,
+   "card": "369/510 open procedure synthesis",
+   "study": "E93",
+   "seal": null,
+   "bundle": "e93-vagi-evidence-2026-11-18",
+   "verifier": "104/104 (path e93/); 0/0 when run on bundle root",
+   "levels": {
+    "A": "Y",
+    "B": "N",
+    "C": "N",
+    "D": "N",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "369 vs 200 for library selection; at equal compute 208 vs 200 (≈tie).",
+   "caption_issue": "Without the equal-compute qualifier the card overstates; verifier exits 0 with 0/0 checks when given the wrong path (should fail closed).",
+   "suggested": "369/510 (208 vs 200 at equal compute)"
+  },
+  {
+   "n": 8,
+   "card": "0→79/90 composition, unseen",
+   "study": "E95",
+   "seal": null,
+   "bundle": "e95-recursive-intelligence-2026-11-18",
+   "verifier": "56/56 (recomputed from rows, search not re-run)",
+   "levels": {
+    "A": "Y",
+    "B": "N",
+    "C": "P",
+    "D": "N",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "One harness configuration change; two candidates rejected; constructed tasks.",
+   "caption_issue": null,
+   "suggested": null
+  },
+  {
+   "n": 9,
+   "card": "35/48 tier-8 RSI",
+   "study": "E135",
+   "seal": null,
+   "bundle": "e135-rsi-2026-11-21",
+   "verifier": "PASS",
+   "levels": {
+    "A": "Y",
+    "B": "Y",
+    "C": "Y",
+    "D": "N",
+    "E": "N",
+    "F": "P",
+    "G": "N"
+   },
+   "finding": "RSI POSITIVE_BOUNDED, replicated on seed 131 (35/48); meta claim negative (main = plan).",
+   "caption_issue": null,
+   "suggested": null
+  },
+  {
+   "n": 10,
+   "card": "8→35 four generations",
+   "study": "E129",
+   "seal": null,
+   "bundle": "e129-rsi-2026-11-21",
+   "verifier": "PASS",
+   "levels": {
+    "A": "Y",
+    "B": "Y",
+    "C": "Y",
+    "D": "N",
+    "E": "N",
+    "F": "P",
+    "G": "N"
+   },
+   "finding": "Sealed 8→28→35→35: growth in two generations, then flat (library cap).",
+   "caption_issue": "'four generations' implies four gains; there were two.",
+   "suggested": "8→35 in two generations, then a cap"
+  },
+  {
+   "n": 11,
+   "card": "5→24 the curriculum",
+   "study": "CGO",
+   "seal": 782,
+   "bundle": "cgo-curriculum-organism-2026-11-28",
+   "verifier": "PASS",
+   "levels": {
+    "A": "Y",
+    "B": "Y",
+    "C": "N",
+    "D": "P",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "Reachability-aware curriculum reaches the oracle ceiling; shard partition designed, so shared/isolated contrast is structural.",
+   "caption_issue": null,
+   "suggested": null
+  },
+  {
+   "n": 12,
+   "card": "0.588→0.874 surface robustness",
+   "study": "ACX",
+   "seal": 880,
+   "bundle": "acx-surface-invariant-2026-11-29",
+   "verifier": "0 failures",
+   "levels": {
+    "A": "Y",
+    "B": "Y",
+    "C": "N",
+    "D": "N",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "Public CLADDER; hand-specified synonym map; gen-2 meta-policy (H8) overfit, −5.2 pts.",
+   "caption_issue": null,
+   "suggested": null
+  },
+  {
+   "n": 13,
+   "card": "24/24 vs 11/24 capability acquisition",
+   "study": "CAPA",
+   "seal": 877,
+   "bundle": "capa-capability-acquisition-2026-11-29",
+   "verifier": "204/204",
+   "levels": {
+    "A": "Y",
+    "B": "N",
+    "C": "Y",
+    "D": "N",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "Branching rule selected from a human-designed grammar; probing offer correctly refused; composition safe, not additive.",
+   "caption_issue": null,
+   "suggested": null
+  },
+  {
+   "n": 14,
+   "card": "24→49 / 28→52 level 1, with control",
+   "study": "PRS-1",
+   "seal": 947,
+   "bundle": "prs-pure-rsi-genesis-2026-11-29",
+   "verifier": "0 failures, verdict NOT_SUPPORTED",
+   "levels": {
+    "A": "N",
+    "B": "Y",
+    "C": "N",
+    "D": "N",
+    "E": "N",
+    "F": "N",
+    "G": "N"
+   },
+   "finding": "Level 1 real; abstraction/ordering/meta add nothing; random-generalisation control (54/51) ≥ structured arms. Study verdict NOT_SUPPORTED.",
+   "caption_issue": "A win card for a NOT_SUPPORTED study; the control shows the gain is extra candidates.",
+   "suggested": "level 1 real; level 2 not; control wins"
+  },
+  {
+   "n": 15,
+   "card": "40 sealed experiments, negatives included",
+   "study": "aggregate",
+   "seal": null,
+   "bundle": null,
+   "verifier": "n/a",
+   "levels": {
+    "A": "n/a",
+    "B": "n/a",
+    "C": "n/a",
+    "D": "n/a",
+    "E": "n/a",
+    "F": "n/a",
+    "G": "n/a"
+   },
+   "finding": "An aggregate link, not a discovery. Canonical state index lists 482 studies: 249 VERIFIED_BOUNDED, 102 NEGATIVE, 37 PARTIAL, 43 REPORTED, 11 MEASURED, 40 UNCLASSIFIED.",
+   "caption_issue": "'40' does not match the canonical count.",
+   "suggested": "reconcile against artifacts/state/CAIN42_INTELLIGENCE_STATE.json"
+  }
+ ],
+ "distinct_experiments": 13,
+ "duplicate_cards": [
+  "#4 duplicates #1 (ORG-1)"
+ ],
+ "aggregate_cards": [
+  "#15"
+ ],
+ "ladder_summary": {
+  "A": {
+   "Y": [
+    "ORG-1",
+    "IOP-2",
+    "META-1",
+    "SYNTH-1",
+    "E93",
+    "E95",
+    "E135",
+    "E129",
+    "CGO",
+    "ACX",
+    "CAPA"
+   ],
+   "P": []
+  },
+  "B": {
+   "Y": [
+    "ORG-1",
+    "IOP-2",
+    "META-1",
+    "E135",
+    "E129",
+    "CGO",
+    "ACX",
+    "PRS-1"
+   ],
+   "P": [
+    "SYNTH-2"
+   ]
+  },
+  "C": {
+   "Y": [
+    "IOP-2",
+    "META-1",
+    "E135",
+    "E129",
+    "CAPA"
+   ],
+   "P": [
+    "ORG-1",
+    "SYNTH-1",
+    "E95"
+   ]
+  },
+  "D": {
+   "Y": [
+    "ORG-1",
+    "IOP-2",
+    "META-1",
+    "ORG-1 (same experiment as #1)"
+   ],
+   "P": [
+    "CGO"
+   ]
+  },
+  "E": {
+   "Y": [],
+   "P": []
+  },
+  "F": {
+   "Y": [],
+   "P": [
+    "IOP-2",
+    "E135",
+    "E129"
+   ]
+  },
+  "G": {
+   "Y": [],
+   "P": []
+  }
+ },
+ "verdict_on_ladder": {
+  "A": "demonstrated",
+  "B": "demonstrated",
+  "C": "demonstrated in operator-declared spaces",
+  "D": "demonstrated (META-1 strongest; IOP-2; ORG-1 RSI-2 not replicated in ORG-2)",
+  "E": "NOT demonstrated; directly tested by LEV-1 (OMEGA-973, preregistered, 12 lineages): NOT_SUPPORTED",
+  "F": "bounded only: two-step gains then plateau (E129, E135, IOP-2)",
+  "G": "0 external reproductions"
+ },
+ "second_order_attempts": [
+  {
+   "test": "ORG-1 RSI-3",
+   "result": "NOT_SUPPORTED",
+   "cause": "plateau"
+  },
+  {
+   "test": "ORG-2 RSI-2",
+   "result": "NOT_SUPPORTED",
+   "cause": "heuristic picks narrower lexicon"
+  },
+  {
+   "test": "ORG-2 RSI-3",
+   "result": "NOT_TESTABLE",
+   "cause": "nothing left unsolved"
+  },
+  {
+   "test": "IOP-2 RSI-3",
+   "result": "NOT_SUPPORTED",
+   "cause": "greedy = cost-aware, ceiling 1.000"
+  },
+  {
+   "test": "META-1 compounding",
+   "result": "NOT_SUPPORTED",
+   "cause": "re-application cost more"
+  },
+  {
+   "test": "SYNTH-1 L3",
+   "result": "MISSED by 0.0005",
+   "cause": "window"
+  },
+  {
+   "test": "SYNTH-2 H2",
+   "result": "FAILED",
+   "cause": "advantage only at B=2"
+  },
+  {
+   "test": "PRS-1 I2-I4",
+   "result": "NOT_SUPPORTED",
+   "cause": "random control matches"
+  },
+  {
+   "test": "E129 gen3",
+   "result": "flat",
+   "cause": "library cap 96"
+  },
+  {
+   "test": "E135 meta",
+   "result": "negative",
+   "cause": "main = plan"
+  },
+  {
+   "test": "E146 H1",
+   "result": "INCONCLUSIVE",
+   "cause": "1/96 promotion, false positive"
+  },
+  {
+   "test": "E147 H1",
+   "result": "INCONCLUSIVE",
+   "cause": "+0.0035 n.s."
+  },
+  {
+   "test": "E145 RSI",
+   "result": "negative",
+   "cause": "harmful promotion rule"
+  },
+  {
+   "test": "CLW H2/H3",
+   "result": "FAIL",
+   "cause": "salt-2 ungated promotion regressed"
+  },
+  {
+   "test": "ACX H8",
+   "result": "NEGATIVE",
+   "cause": "meta-policy overfit dev"
+  },
+  {
+   "test": "E423-R",
+   "result": "PARTIAL",
+   "cause": "ranking reliable, winner not"
+  },
+  {
+   "test": "E443-M/E445-M",
+   "result": "NOT_SUPPORTED/PARTIAL",
+   "cause": "endpoint resolution, not rule"
+  },
+  {
+   "test": "LEV-1 H1-H5 (OMEGA-973)",
+   "result": "NOT_SUPPORTED",
+   "cause": "+0.013 at 1 step n.s.; 2nd step −0.003; exhaustive search best"
+  }
+ ],
+ "verifier_reruns": "13/13 bundles exit 0 from clean copies on 2026-11-29; E93 requires the e93/ path (0/0 checks on bundle root — verifier should fail closed)."
+}

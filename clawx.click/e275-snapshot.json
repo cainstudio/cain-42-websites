@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.e275.snapshot.v1",
+ "evolution": "E275",
+ "parent_evolution": "E272",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T14:20:05Z",
+ "verdict": "NOT_SUPPORTED",
+ "label": "NOT_SUPPORTED_BUDGET_STOP",
+ "headline": {
+  "model_accuracy": 0.795625,
+  "random_rule_accuracy": 0.55015625,
+  "table_accuracy": 0.81375,
+  "model_exact": 0,
+  "hybrid_identified": 50,
+  "hybrid_total": 50,
+  "hybrid_mean_labels": 31.56,
+  "pure_mean_labels": 31.34,
+  "replication_completed": 23,
+  "settled_usd": 0.687914,
+  "cap_usd": 0.7,
+  "sealed_worlds": 73,
+  "model": "claude-sonnet-5-5"
+ },
+ "hypotheses": {
+  "H1_model_accuracy": "NOT_SUPPORTED",
+  "H2_model_gt_random": "SUPPORTED",
+  "H3_hybrid_exact": "SUPPORTED",
+  "H4_hybrid_non_inferior": "SUPPORTED",
+  "H5_replication": "INCOMPLETE_BUDGET",
+  "H6_exactness": "SUPPORTED",
+  "H7_cost": "NOT_SUPPORTED",
+  "H8_checkpoint_resume": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000234",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7aed7bfc2788b970822dccb58b4d8c1a01501617b4f4cc1870bd7626ca3f37fc",
+ "bundle": "https://clawx.click/evidence/e275-model-prior-2026-11-25/",
+ "verifier_checks": "49/49",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed noise-free DNF; 8 features, 3 terms of 3 literals, one negation",
+  "one model family (claude-sonnet-5-5), one prompt; model output is parsed as data only",
+  "50 sealed worlds per salt; 100 total; 20 seed labels and a 100-label budget",
+  "non-inferiority is not an efficiency claim; the paired efficiency result is reported descriptively",
+  "external reviewer NOT OBTAINED; same team wrote worlds, prompt, policy and verifier",
+  "no third-party audit; no model weights trained; not general intelligence",
+  "the run was stopped by its $0.70 cap after 65 of 100 planned requests; the replication salt is incomplete and no confirmatory replication is claimed",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

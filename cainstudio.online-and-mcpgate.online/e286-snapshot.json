@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.e286.snapshot.v1",
+ "evolution": "E286",
+ "parent_evolution": "E283",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T14:59:44Z",
+ "verdict": "AUDIT_STRENGTH_SUPPORTED",
+ "headline": {
+  "r20_false": 12,
+  "r40_false": 3,
+  "r80_false": 3,
+  "r120_false": 0,
+  "r160_false": 0,
+  "b40_false": 0,
+  "full_false": 0,
+  "b40_audit_labels": 40.0,
+  "r120_audit_labels": 120.0,
+  "r160_keeps_correct": 42,
+  "replication_r160": 42,
+  "decisions": 2016,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "analysis_correction": "McNemar direction corrected; no raw row changed",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_r160_no_false": "SUPPORTED",
+  "H2_r120_beats_r20": "SUPPORTED",
+  "H3_full_protocol": "SUPPORTED",
+  "H4_r160_keeps_true": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_checkpoint_resume": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000241",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9135a07774742a99063637cdfd115991901a900cd707fe7b032f093a7725bfe3",
+ "bundle": "https://clawx.click/evidence/e286-audit-strength-2026-11-25/",
+ "verifier_checks": "83/83",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed worlds; one random liar and one boundary-targeted liar; not an optimal adversary",
+  "48 sealed worlds per salt; 288 learner runs; 2,016 audit decisions",
+  "audit rows are drawn from rows not used for learning; the full audit covers every remaining row",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

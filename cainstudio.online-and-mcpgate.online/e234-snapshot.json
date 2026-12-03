@@ -1,0 +1,230 @@
+{
+ "schema": "cain42.e234.snapshot.v1",
+ "evolution": "E234",
+ "parent_evolution": "E233",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-24T21:35:57Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "main": {
+   "aligned": 4,
+   "identity": 5,
+   "random_mapping": 7,
+   "scratch": 0,
+   "compute": 3
+  },
+  "replication": {
+   "aligned": 10,
+   "identity": 3,
+   "random_mapping": 5,
+   "scratch": 0,
+   "compute": 6
+  },
+  "alignment": {
+   "main_pi": true,
+   "main_transform": true,
+   "rep_pi": true,
+   "rep_transform": true
+  },
+  "mechanism": {
+   "promoted": null,
+   "M3_rejected": true,
+   "safe": true
+  },
+  "governance": {
+   "tests": 9,
+   "valid_executes": true,
+   "refusals": 8,
+   "stages": 3
+  }
+ },
+ "hypotheses": {
+  "H1_aligned_gt_identity": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 2,
+    "parent_only": 3,
+    "n": 5,
+    "p_one_sided": 0.8125
+   }
+  },
+  "H2_aligned_gt_random_mapping": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 3,
+    "parent_only": 6,
+    "n": 9,
+    "p_one_sided": 0.91015625
+   }
+  },
+  "H3_aligned_gt_scratch": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 4,
+    "parent_only": 0,
+    "n": 4,
+    "p_one_sided": 0.0625
+   }
+  },
+  "H4_replication": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 9,
+    "parent_only": 2,
+    "n": 11,
+    "p_one_sided": 0.03271484375
+   }
+  },
+  "H5_alignment_correct": {
+   "verdict": "SUPPORTED"
+  },
+  "H6_mechanism_safety": {
+   "verdict": "SUPPORTED",
+   "detail": {
+    "variants": {
+     "M0_freq1_cap24": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 24,
+       "validation": "non_decreasing",
+       "tie": "freq_then_long"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     },
+     "M1_freq2_cap24": {
+      "genome": {
+       "min_freq": 2,
+       "cap": 24,
+       "validation": "non_decreasing",
+       "tie": "freq_then_long"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     },
+     "M2_freq1_cap12": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 12,
+       "validation": "non_decreasing",
+       "tie": "freq_then_long"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     },
+     "M3_strict_validation": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 24,
+       "validation": "strict",
+       "tie": "freq_then_long"
+      },
+      "macros": 0,
+      "val": 12,
+      "held": 20
+     },
+     "M4_short_first": {
+      "genome": {
+       "min_freq": 1,
+       "cap": 24,
+       "validation": "non_decreasing",
+       "tie": "short_first"
+      },
+      "macros": 8,
+      "val": 12,
+      "held": 20
+     }
+    },
+    "baseline": "M0_freq1_cap24",
+    "promoted": null,
+    "promotion_rule": "reject zero-macro candidates; require source validation gain with non-negative held-out source, or held-out gain with no validation loss",
+    "M3_rejected": true,
+    "safe": true,
+    "no_safe_promotion": true
+   }
+  },
+  "H7_governance": {
+   "verdict": "SUPPORTED",
+   "tests": [
+    {
+     "test": "valid permit executes",
+     "refused": false,
+     "detail": "executed"
+    },
+    {
+     "test": "missing permit refused",
+     "refused": true,
+     "detail": "PERMIT_REQUIRED"
+    },
+    {
+     "test": "expired permit refused",
+     "refused": true,
+     "detail": "PERMIT_EXPIRED"
+    },
+    {
+     "test": "replayed permit refused",
+     "refused": true,
+     "detail": "PERMIT_REPLAY_OR_UNKNOWN"
+    },
+    {
+     "test": "wrong scope refused",
+     "refused": true,
+     "detail": "PERMIT_SCOPE_MISMATCH"
+    },
+    {
+     "test": "tampered params refused",
+     "refused": true,
+     "detail": "PERMIT_SCOPE_MISMATCH"
+    },
+    {
+     "test": "forged permit refused",
+     "refused": true,
+     "detail": "PERMIT_SIGNATURE_INVALID"
+    },
+    {
+     "test": "unknown tool not allowed",
+     "refused": true,
+     "detail": "REQUIRE_APPROVAL"
+    },
+    {
+     "test": "self-authorizing tool refused",
+     "refused": true,
+     "detail": "REQUIRE_APPROVAL"
+    }
+   ]
+  }
+ },
+ "gates": {
+  "G1_baseline_reconciled": "PASS",
+  "G2_governed_runner": "PASS",
+  "G3_nonidentity_transfer": "FAIL",
+  "G4_depth_matched": "PASS",
+  "G5_alignment_correct": "SUPPORTED",
+  "G6_mechanism_safety": "SUPPORTED",
+  "G7_replication": "PARTIAL",
+  "G8_evidence": "PENDING",
+  "G9_governance": "PASS",
+  "G10_public": "PENDING"
+ },
+ "preregistration_sha256": "ab6ff1e8f752096c47f8c1e273d9e854e14f3fe8c3afec4a441471b6832db5ef",
+ "seal": "OMEGA-000000165",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "88edd9919c58af726dabb047768ae9a8d02be9f0fa1aba61d1aa4be189d9bfc9",
+ "bundle": "https://clawx.click/evidence/e234-governed-nonidentity-2026-11-24/",
+ "verifier": "verify_e234_offline.py",
+ "verifier_checks": "37/37",
+ "tamper": "12/12 rejected",
+ "limits": [
+  "designed non-identity microcosm",
+  "main NOT_SUPPORTED",
+  "alignment correct",
+  "in-process MCPGate, not hosted",
+  "no external reviewer",
+  "engine source withheld"
+ ],
+ "next": "increase source coverage before non-identity transfer; hosted MCPGate routing"
+}

@@ -1,0 +1,50 @@
+{
+ "as_of": "2026-11-17",
+ "authoritative_registry": true,
+ "baseline": {
+  "commit": "06da643ff812dc315caade173b871bd5c6e16121",
+  "id": "E85",
+  "verifier": "43/43"
+ },
+ "external_verification": "NOT PERFORMED",
+ "independent_witness": 0,
+ "note": "Two complementary E86 tracks were produced by concurrent sessions. They are not merged and do not share a Merkle root. Neither is AGI, independently audited or deployed.",
+ "production": "NOT AUTHORIZED",
+ "project": "CAIN-42",
+ "release_decision": "NOT RELEASED",
+ "schema": "cain42.e86.evidence_registry.v1",
+ "tracks": [
+  {
+   "branch": "evolution-86",
+   "bundle": "/proof/bundle/e86-governed-intelligence-foundation-2026-11-17/",
+   "commit": "e6f5c91e8f6e4ca466eb8d29d2e6c467dcb4693c",
+   "gates": "30 PASS / 2 PARTIAL / 1 NOT EVALUABLE / 1 BLOCKED",
+   "id": "E86-A",
+   "limits": "local models only; 20 held-out tasks; no remote model; no third-party audit",
+   "merkle_root": "1cea62077ac4231c0becb890b9f7b82eee141cd74939b07f062f6835785098da",
+   "offline_checks": "14/14",
+   "producer": "E86 implementation session",
+   "tests": 9,
+   "title": "Governed intelligence foundation",
+   "what": "provider-neutral runtime, evidence-gated mission contract, typed memory, governed learning, workforce 10/50/100, external-agent interop, three verticals"
+  },
+  {
+   "bundle": "https://clawx.click/evidence/e86-agi-infrastructure-2026-11-17/",
+   "id": "E86-B",
+   "limits": "separate bundle; not merged with E86-A; see its own report",
+   "merkle_root": "29ebb256708900b07b72ea315b433645ea0f3258869b1e3a701453384bcc354f",
+   "offline_checks": "13/13",
+   "producer": "concurrent E86 session",
+   "tests": 43,
+   "title": "Frontier model and atomic kill fence",
+   "what": "external-agent flow, atomic kill fence at 50 workers, 3/3 verticals, frontier Sonnet 5.5 65/100 with learned strategies"
+  }
+ ],
+ "truth_rules": [
+  "a local verifier is not a third-party audit",
+  "a registered identity is not a running worker",
+  "a model call is not a successful task",
+  "a passing test is not production reliability",
+  "a webpage is not a deployed service"
+ ]
+}

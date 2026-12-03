@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e333.snapshot.v1",
+ "evolution": "E333",
+ "parent_evolution": "E332",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T23:57:01Z",
+ "verdict": "TRANSITION_CLOSURE_CERTIFICATE_SUPPORTED",
+ "headline": {
+  "runs": 72,
+  "state_only_rows": 9.875,
+  "closed_rows": 21.708,
+  "table_rows": 28.833,
+  "trace_rows": 307.278,
+  "state_only_false_accepts": 42,
+  "closed_false_accepts": 0,
+  "table_false_accepts": 0,
+  "onerow_held_out_rejected": "5/24",
+  "closed_coverage_one_edit": {
+   "total": 544,
+   "rejected": 544
+  },
+  "closed_coverage_le_n": {
+   "total": 2400,
+   "rejected": 2400
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_table_sound": "SUPPORTED",
+  "H2_closed_sound": "SUPPORTED",
+  "H3_closed_smaller": "SUPPORTED",
+  "H4_state_only_unsound": "SUPPORTED",
+  "H5_onerow_overfits": "SUPPORTED",
+  "H6_cost_order": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "finding": {
+  "table": "sound: 24/24 decoys rejected, 0 false accepts",
+  "closed": "sound and smaller: 24/24 rejected, 0 false accepts, 22.167 rows vs 31.5 table rows vs 308.389 trace rows",
+  "state_only": "unsound: 21/24 wrong rules accepted (3/24 rejected) with 9.917 rows",
+  "onerow": "fitted to A: 12/12 in-sample rejected; held out to B: 2/12 rejected (1.0 rows)",
+  "coverage": "one-edit 260/260, <=n states 1200/1200, >n states 720/720 (descriptive)",
+  "interpretation": "Separating the states is not enough: a state-only characterizing set is small and unsound. Adding every access.a.w row pins the transition structure and restores soundness at a fraction of the table size. A one-row certificate fitted to the adversary it was tested on does not transfer to a fresh decoy."
+ },
+ "seal": "OMEGA-000000309",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "16730de9db75c2afda46bffb4b49a80df39071bd0f91ecbd6c5413ba9ca76c6c",
+ "bundle": "https://clawx.click/evidence/e333-transition-closure-2026-11-25/",
+ "verifier_checks": "40/40",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed minimal DFAs over {0,1} with 4-5 states; horizon 12; two salts; one host",
+  "coverage is measured over all one-edit decoys and seeded random minimal DFAs of 3..6 states, not over every DFA",
+  "the closed-certificate soundness argument holds for DFAs with at most n states; >n behaviour is descriptive",
+  "the one-row certificate is fitted to a designed one-edit decoy, not an optimal adversary",
+  "the truthful anchor is honest by construction; not a deployment claim",
+  "external reviewer NOT OBTAINED; same team wrote worlds, learner, certificates and verifier",
+  "0 model calls; no third-party audit; not general intelligence"
+ ]
+}

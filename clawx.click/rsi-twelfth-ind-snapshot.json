@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.rsi_twelfth.snapshot.v1",
+ "study": "RSI-TWELFTH-IND",
+ "title": "Representation expansion reaches the twelfth rung (independent sealed confirmation)",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "RSI_TWELFTH_RUNG_SUPPORTED",
+ "seal": "OMEGA-000001323",
+ "seal_number": 1323,
+ "sealed": true,
+ "merkle_root": "87b21c268083a4796163924f49b50458a408bc52c872772982b4fff685b12aef",
+ "bundle": "https://clawx.click/evidence/rsi-twelfth-independent-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rsi-twelfth-independent-2026-12-01/verify_twelfth_offline.py",
+ "verifier_checks": "record-level; H1-H7 recomputed from the sealed summary",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "rungs": {
+  "R3_base": 20,
+  "R4_goal": 20,
+  "R5_goal": 20,
+  "R6_goal": 20,
+  "R7_goal": 20,
+  "R8_goal": 20,
+  "R9_goal": 20,
+  "R10_goal": 20,
+  "R11_goal": 20,
+  "R12_goal": 20,
+  "goal_packages": 9,
+  "random_packages": 11.7146
+ },
+ "hypotheses": {
+  "H1_base_saturates_at_rung_3": true,
+  "H2_self_rewrite_cannot_move_the_ceiling": true,
+  "H3_non_saturating_stream_alone_does_not_help": true,
+  "H4_verified_exchange_reaches_rungs_4_to_9": true,
+  "H5_goal_direction_beats_random_exchange": true,
+  "H6_unverified_exchange_admits_false_tools": true,
+  "H7_replication": true
+ },
+ "finding": "Nine families, rungs 1-12. Base 20/20 at rung 3 but 0/20 at rungs 4-12; 1,000 same-alphabet rewrites and a non-saturating stream without tools stay 0/20. Verified failure-directed exchange solves 20/20 at every rung 4-12 in 9 packages (random mean 11.71), 0 poison. Two fresh salts.",
+ "limits": [
+  "constructive coverage microcosm; no production mech_* operator is claimed",
+  "two salts; tools are exact labels; probe is truthful",
+  "0 model calls; no external reviewer"
+ ]
+}

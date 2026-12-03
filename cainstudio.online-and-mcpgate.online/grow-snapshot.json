@@ -1,0 +1,120 @@
+{
+ "design": {
+  "base_library": 12,
+  "n_sealed": 972,
+  "pilot_sd": 0.889686,
+  "planned_mde80": 0.07996,
+  "regimes": [
+   "plain",
+   "shock",
+   "hetero"
+  ],
+  "repairs": 6,
+  "salts": 2,
+  "sesoi": 0.1
+ },
+ "external_review": "NOT_OBTAINED",
+ "finding": "Constructive growth beat the frozen default (+0.129, 95% CI 0.088..0.170) but was significantly WORSE than spending the same campaign budget on the fixed library (-0.067, CI -0.110..-0.023) and worse than random construction (-0.019, CI -0.034..-0.004). It did not compound (G2-G1 = 0.000). Level E is NOT established; the binding constraint is selection evidence, not mechanism diversity.",
+ "generated_at": "2026-12-01T14:47:31Z",
+ "hypotheses": {
+  "H1_E_gt_frozen": {
+   "ci95": [
+    0.087881,
+    0.169835
+   ],
+   "mde80": 0.058581,
+   "mean": 0.128858,
+   "p_holm": 1.4232319026321932e-09,
+   "p_one_sided": 3.558079756580483e-10,
+   "supported": true
+  },
+  "H2_E_gt_matched": {
+   "ci95": [
+    -0.110346,
+    -0.023398
+   ],
+   "mde80": 0.06215,
+   "mean": -0.066872,
+   "p_holm": 1.0,
+   "p_one_sided": 0.998714680836336,
+   "supported": false
+  },
+  "H3_E_gt_random_growth": {
+   "ci95": [
+    -0.033779,
+    -0.004287
+   ],
+   "mde80": 0.021081,
+   "mean": -0.019033,
+   "p_holm": 1.0,
+   "p_one_sided": 0.9942940235654594,
+   "supported": false
+  },
+  "H4_compounding": {
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0,
+   "mean": 0.0,
+   "p_holm": 1.0,
+   "p_one_sided": 1.0,
+   "supported": false
+  }
+ },
+ "level_e": "NOT ESTABLISHED",
+ "limits": [
+  "constructed sparse-discovery microcosm; not real-world transfer",
+  "the twelve base policies and six repairs are operator-declared",
+  "deterministic agents, not LLM agents; 0 model calls",
+  "two salts on one host; no external reviewer",
+  "the record is NOT OMEGA-sealed; verification is the shipped offline verifier",
+  "v1 was underpowered for the decisive contrast and is preserved unsealed under artifacts/grow/v1"
+ ],
+ "model_calls": 0,
+ "per_salt": {
+  "022891ea6f5e09f7ba35150713e88a3b": {
+   "E_minus_A": 0.0941,
+   "E_minus_B": -0.0381,
+   "E_minus_C": -0.0689,
+   "F_minus_E": 0.0
+  },
+  "9c3afc84e323c82f85cfb4e23937c99c": {
+   "E_minus_A": 0.1636,
+   "E_minus_B": 0.0,
+   "E_minus_C": -0.0648,
+   "F_minus_E": 0.0
+  }
+ },
+ "schema": "cain42.grow1.snapshot.v1",
+ "seal": "NOT_SEALED",
+ "sealed": false,
+ "sealed_means": {
+  "022891ea6f5e09f7ba35150713e88a3b": {
+   "A_FROZEN": 1.0828,
+   "B_RANDOM_GROWTH": 1.215,
+   "C_FIXED_MATCHED": 1.2459,
+   "D_G0": 1.177,
+   "E_G1": 1.177,
+   "F_G2": 1.177,
+   "ORACLE": 2.0715
+  },
+  "9c3afc84e323c82f85cfb4e23937c99c": {
+   "A_FROZEN": 1.0201,
+   "B_RANDOM_GROWTH": 1.1836,
+   "C_FIXED_MATCHED": 1.2485,
+   "D_G0": 1.1836,
+   "E_G1": 1.1836,
+   "F_G2": 1.1836,
+   "ORACLE": 2.0628
+  }
+ },
+ "squares_integrity": "Audited on publication: SQ02's sealed bundle is IOP-2 but its displayed content describes OEL-1R; SQ03's bundle is META-1 but its content describes SIA-7; SQ04's bundle is ORG-1 but its content describes DG7. The displayed content of those squares does not match the sealed bundle they cite. This record does not rewrite them; it reports the mismatch and sets the Level-E square to its actual status.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "GROW-1",
+ "tamper": "8/8 rejected",
+ "title": "Constructive growth of the research process: does the process that grows its own mechanism library compound?",
+ "verdict": "PARTIAL",
+ "verifier": "https://clawx.click/evidence/grow-1-constructive-growth-2026-12-01/GROW_VERIFY.py",
+ "verifier_checks": "34/34"
+}

@@ -1,0 +1,34 @@
+{
+ "schema": "cain42.ice3.snapshot.v1",
+ "study": "ICE-3",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": {
+  "H1_router_beats_dpll": "SUPPORTED",
+  "H2_router_beats_walksat": "SUPPORTED",
+  "H3_router_beats_gauss": "SUPPORTED",
+  "H4_router_near_oracle": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000913",
+ "seal_number": 913,
+ "merkle_root": "f404a697bb15b6ea3efd87d5dae165aca94b48bee2cf66b99f7b98375e4da9d7",
+ "bundle": "ice3-three-paradigm-2026-11-29",
+ "page": "/ice3.html",
+ "model_calls": 0,
+ "external_review": "NOT_OBTAINED",
+ "totals": {
+  "salt1": {
+   "FIXED_DPLL": 21,
+   "FIXED_WALKSAT": 18,
+   "FIXED_GAUSS": 20,
+   "LEARNED": 35,
+   "ORACLE": 35
+  },
+  "salt2": {
+   "FIXED_DPLL": 18,
+   "FIXED_WALKSAT": 15,
+   "FIXED_GAUSS": 20,
+   "LEARNED": 28,
+   "ORACLE": 32
+  }
+ }
+}

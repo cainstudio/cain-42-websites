@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.nfc.publication.v1",
+ "evolution": "NFC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-28T20:23:03Z",
+ "verdict": "NOT_SUPPORTED",
+ "merkle_root": "57bb4a084da09cf86da6a6d8fc1a9bbd3ff4be788bd0533597070de5602be20d",
+ "seal": "OMEGA-000000811",
+ "seal_number": 811,
+ "seal_verdict": "ALLOWED",
+ "verifier": "verify_nfc_offline.py",
+ "verifier_checks": "640 rows + 64 controls",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 60-candidate experiment microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The change is one designed family rotation at experiment 168; other change shapes are not tested.",
+  "A detected change is a change in the colony's own outcomes, not proof of an external cause.",
+  "The forecast is a signed claim, never an authorization.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

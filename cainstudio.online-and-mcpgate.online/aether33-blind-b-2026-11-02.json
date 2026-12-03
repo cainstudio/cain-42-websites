@@ -1,0 +1,104 @@
+{
+ "cases": 14,
+ "passed": 14,
+ "rows": [
+  {
+   "name": "genuine_export_verifies",
+   "want": "ok",
+   "outcome": "ok",
+   "detail": "VALID",
+   "pass": true
+  },
+  {
+   "name": "edited_memory_text_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "signature does not verify against the key you pinned",
+   "pass": true
+  },
+  {
+   "name": "removed_last_chain_entry_refused_against_head",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "signature does not verify against the key you pinned; chain head differs from the head you",
+   "pass": true
+  },
+  {
+   "name": "injected_memory_not_in_chain_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "signature does not verify against the key you pinned; memory mem_ffffffffffffffff is not w",
+   "pass": true
+  },
+  {
+   "name": "forgotten_memory_with_text_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "signature does not verify against the key you pinned; forgotten memory mem_29bdb0662af34f2",
+   "pass": true
+  },
+  {
+   "name": "resigned_with_other_key_refused",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "signature does not verify against the key you pinned",
+   "pass": true
+  },
+  {
+   "name": "other_cain_object_not_an_export",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "not an AETHER-33 export (schema 'cain42.keystone.recorder-seal.v1')",
+   "pass": true
+  },
+  {
+   "name": "export_has_no_quarantined_text",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "quarantined text in export: 0",
+   "pass": true
+  },
+  {
+   "name": "export_has_no_other_tenant",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "isolated",
+   "pass": true
+  },
+  {
+   "name": "export_claims_no_authority",
+   "want": "ok",
+   "outcome": "ok",
+   "detail": "ok",
+   "pass": true
+  },
+  {
+   "name": "mcp_offers_no_release_tool",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "['aether33_remember', 'aether33_recall', 'aether33_get', 'aether33_forget']",
+   "pass": true
+  },
+  {
+   "name": "mcp_recall_never_asks_for_quarantined",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "sent keys ['query']",
+   "pass": true
+  },
+  {
+   "name": "mcp_rejects_path_tricks_in_ids",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "error: memory_id must look like mem_ followed by 16 hex characters",
+   "pass": true
+  },
+  {
+   "name": "mcp_unknown_tool_is_an_error",
+   "want": "refused",
+   "outcome": "refused",
+   "detail": "error: unknown tool 'aether33_release'",
+   "pass": true
+  }
+ ]
+}

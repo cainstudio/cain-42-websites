@@ -1,0 +1,96 @@
+{
+ "schema": "cain42.sia.snapshot.v1",
+ "study": "SIA-1",
+ "title": "Sequential Information Allocation for RSI decisions",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER",
+ "seal": "OMEGA-000001001",
+ "seal_number": 1001,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "4d12205f4177eba19ac9b7d9828ed97dc812f5076db88c24c3298e5964155eba",
+ "bundle": "https://clawx.click/evidence/sia-1-adaptive-allocation-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia-1-adaptive-allocation-2026-11-30/verify_sia_offline.py",
+ "verifier_checks": "25/25",
+ "tamper": "9/9 rejected including re-signed semantic mutations",
+ "external_review": "NOT_OBTAINED",
+ "independent_reproductions": 0,
+ "model_calls": 0,
+ "generated_at": "2026-11-30T09:05:24Z",
+ "headline": {
+  "false_promotion_all_null": {
+   "fixed": 0.0375,
+   "sia": 0.0
+  },
+  "frontier_80": {
+   "fixed": 0.1936,
+   "halving": 0.1567,
+   "sia": 0.1593
+  },
+  "heldout_sia_010": 0.9795918367346939,
+  "power_at_0.10": {
+   "fixed": 0.24166666666666667,
+   "halving": 0.3625,
+   "sia": 0.4083333333333333
+  },
+  "power_at_0.20": {
+   "fixed": 0.8416666666666667,
+   "halving": 0.9875,
+   "sia": 0.8916666666666667
+  },
+  "precision_at_0.10": {
+   "fixed": 0.8405797101449275,
+   "halving": 1.0,
+   "sia": 1.0
+  },
+  "undecided_at_0.10": {
+   "fixed": 0.7125,
+   "halving": 0.6375,
+   "sia": 0.5916666666666667
+  }
+ },
+ "frontiers": {
+  "fixed": 0.1936,
+  "halving": 0.1567,
+  "sia": 0.1593
+ },
+ "hypotheses": {
+  "H1_sia_beats_fixed_at_010": true,
+  "H2_calibrated_false_promotion": true,
+  "H3_frontier_shift": true,
+  "H4_no_single_dominator": true,
+  "H5_replication": true,
+  "H6_heldout_confirms": true
+ },
+ "design": {
+  "B": 960,
+  "K": 8,
+  "alpha": 0.05,
+  "common_random_numbers": true,
+  "deltas": [
+   0.0,
+   0.05,
+   0.1,
+   0.15,
+   0.2
+  ],
+  "heldout": 200,
+  "noise_sd": 0.4,
+  "power_target": 0.8,
+  "salts": [
+   "sia-salt-a",
+   "sia-salt-b"
+  ],
+  "sesoi": 0.05,
+  "shared_sd": 0.5,
+  "worlds_per_salt": 240
+ },
+ "finding": "Adaptive allocation shifts the 80% decision frontier from 0.194 to ~0.157 at equal budget. It is a two-regime instrument: SIA is high-precision at small effects (0.408 power at delta=0.10, precision 1.000, 0 false promotions); halving is high-recall at large effects (0.988 at 0.20). No policy dominates.",
+ "limits": [
+  "simulated candidate effects; not a model or a customer workload",
+  "one true candidate among eight; a sparse many-candidate regime is the next experiment",
+  "common random numbers are modelled as a shared world shock plus candidate noise",
+  "the materiality floor is SESOI=0.05; a study with a smaller gate would need more budget",
+  "two salts on one host; no external reviewer; no independent reproduction"
+ ]
+}

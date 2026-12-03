@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.e301.snapshot.v1",
+ "evolution": "E301",
+ "parent_evolution": "E296",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T18:04:13Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "pin4a_accepted_correct": 196,
+  "pin4a_claims": 288,
+  "pin4a_false": 0,
+  "pin3_decoy_false": 53,
+  "anchor_fraction": 0.0715,
+  "truth_in": 232,
+  "soundness_claims": 288,
+  "pin4a_two_decoy_correct": 50,
+  "pin4_two_decoy_correct": 0,
+  "pin4a_decoy_claims": 72,
+  "claims": 864,
+  "decisions": 864,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_decoy_no_false": "SUPPORTED",
+  "H2_pin4a_liveness": "NOT_SUPPORTED",
+  "H3_pin3_captured": "SUPPORTED",
+  "H4_minimal_anchor": "SUPPORTED",
+  "H5_scale_c": "SUPPORTED",
+  "H6_replication": "NOT_SUPPORTED",
+  "H7_soundness": "NOT_SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000264",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d09ef2de24c90bf95942c57cb714a21e3ba05465bce6764d3ee7368ac5ce65f5",
+ "bundle": "https://clawx.click/evidence/e301-adaptive-decoy-pinning-2026-11-25/",
+ "verifier_checks": "116/116",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; three grammar classes; one decoy mutation per world",
+  "the decoy-preserving liar is a designed adversary, not an optimal one",
+  "24 worlds per grammar per salt; 288 world-panel units; 864 claims",
+  "sound enumeration can cap; every cap or budget stop fails closed (no accepted rule)",
+  "truth is used only for scoring and for the reported truth-in-surviving-set check",
+  "external reviewer NOT OBTAINED; same team wrote worlds, adversary, learner and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

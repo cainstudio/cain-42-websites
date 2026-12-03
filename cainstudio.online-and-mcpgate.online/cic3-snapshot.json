@@ -1,0 +1,150 @@
+{
+ "schema": "cain42.cic3.snapshot.v1",
+ "study": "CIC-3",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T13:54:23Z",
+ "verdict": "THIRD_GENERATION_INHERITANCE_SUPPORTED",
+ "gates_passed": 8,
+ "gates_total": 8,
+ "seal": "OMEGA-000000926",
+ "seal_number": 926,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "5c7f77b2e364d0fb344df10e39e03f563c2b2e512a4c4eeee5c546e7641e78a2",
+ "bundle": "cic3-third-generation-2026-11-29",
+ "verifier": "verify_cic3_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "L1_THIRD_GENERATION_WORKS": true,
+  "L2_INHERITANCE_LOAD_BEARING": true,
+  "L3_NO_RE_SEARCH_NEEDED": true,
+  "L4_LINEAGE_FORK_INFORMATIVE": true,
+  "L5_NO_REGRESSION": true,
+  "L6_PERSISTENCE": true,
+  "L7_GOVERNANCE": true,
+  "L8_ANTI_HARDCODE": true,
+  "L9_EXTERNAL_REVIEW": "BLOCKED"
+ },
+ "means": {
+  "F0_LINEAR": {
+   "BASE": [
+    0.909722,
+    0.900278
+   ],
+   "GEN1": [
+    0.991389,
+    1.0
+   ],
+   "MAJORITY": [
+    0.752778,
+    0.766944
+   ],
+   "REGISTRY": [
+    1.0,
+    0.997778
+   ],
+   "REGISTRY_PERMUTED": [
+    0.731667,
+    0.747222
+   ]
+  },
+  "F1_PARITY": {
+   "BASE": [
+    0.495555,
+    0.5075
+   ],
+   "GEN1": [
+    1.0,
+    1.0
+   ],
+   "MAJORITY": [
+    0.526111,
+    0.520278
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.536389,
+    0.493611
+   ]
+  },
+  "F2_TREE": {
+   "BASE": [
+    1.0,
+    1.0
+   ],
+   "GEN1": [
+    1.0,
+    1.0
+   ],
+   "MAJORITY": [
+    0.561389,
+    0.578333
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.535,
+    0.584722
+   ]
+  },
+  "F3_COMPOSITE": {
+   "BASE": [
+    0.5,
+    0.499722
+   ],
+   "GEN1": [
+    0.663611,
+    0.598889
+   ],
+   "MAJORITY": [
+    0.515556,
+    0.527778
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.440833,
+    0.534444
+   ]
+  },
+  "F4_STACK": {
+   "MAJORITY": [
+    0.520278,
+    0.523889
+   ],
+   "FLAT_BEST": [
+    0.654444,
+    0.6425
+   ],
+   "INHERIT": [
+    1.0,
+    1.0
+   ],
+   "COMPOSITE_IDENTITY": [
+    0.496666,
+    0.4925
+   ],
+   "SEARCH": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.518889,
+    0.506111
+   ]
+  }
+ },
+ "finding": "A third generation inherited the composite's structure and re-bound it to swapped halves: 1.0000/1.0000 against 0.4967/0.4925 for the unchanged binding, at 12 development part-fits versus 840 for from-scratch research.",
+ "evidence_url": "https://clawx.click/evidence/cic3-third-generation-2026-11-29/"
+}

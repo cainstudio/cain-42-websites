@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.e388.snapshot.v1",
+ "evolution": "E388",
+ "parent_evolution": "E387",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:35:19Z",
+ "verdict": "QUORUM_SAFETY_LIVENESS_FRONTIER_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "records": 32,
+  "safety": {
+   "SINGLE": 0,
+   "MAJ4": 2,
+   "ALL4": 3,
+   "MAJ7": 3,
+   "BFT7": 4,
+   "ALL7": 6,
+   "MAJ10": 5,
+   "BFT10": 6,
+   "ALL10": 9
+  },
+  "margin0": {
+   "SINGLE": 0,
+   "MAJ4": 1,
+   "ALL4": 0,
+   "MAJ7": 3,
+   "BFT7": 2,
+   "ALL7": 0,
+   "MAJ10": 4,
+   "BFT10": 3,
+   "ALL10": 0
+  },
+  "margin_f2": {
+   "SINGLE": null,
+   "MAJ4": -1,
+   "ALL4": -2,
+   "MAJ7": 1,
+   "BFT7": 0,
+   "ALL7": -2,
+   "MAJ10": 2,
+   "BFT10": 1,
+   "ALL10": -2
+  },
+  "availability_f2_p05": {
+   "SINGLE": null,
+   "MAJ4": 0.0,
+   "ALL4": 0.0,
+   "MAJ7": 0.9774074999999997,
+   "BFT7": 0.7737809374999998,
+   "ALL7": 0.0,
+   "MAJ10": 0.9942117820703121,
+   "BFT10": 0.942755349726562,
+   "ALL10": 0.0
+  },
+  "selected": "MAJ7",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "maj7_f2_avail": 0.9774074999999997
+ },
+ "hypotheses": {
+  "H1_safety_is_q_minus_one": "SUPPORTED",
+  "H2_liveness_margin": "SUPPORTED",
+  "H3_conservation_law": "SUPPORTED",
+  "H4_bft_has_no_liveness_margin": "SUPPORTED",
+  "H5_majority_is_more_available": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "The same quorum Q sets both sides of a witness read. Safety is Q-1 colluders tolerated; the zero-colluder liveness margin is n-Q honest failures. They sum to n-1. The 2f+1 quorum of n=3f+1 has zero liveness margin at f, while a majority leaves floor((n-1)/2) at f=0 and still one at f=2 for n=7/10. Raising Q buys one colluder and costs one honest failure.",
+ "seal": "OMEGA-000000456",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e0337740883a9b2fe7e4ee125a24bbe2a6383d4ecb1b4ad4b29b0d7e1a486501",
+ "bundle": "https://clawx.click/evidence/e388-quorum-frontier-2026-11-26/",
+ "verifier_checks": "5643/5643",
+ "tamper": "21/21 rejected",
+ "external_review": "NOT_OBTAINED"
+}

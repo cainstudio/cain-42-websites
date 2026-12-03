@@ -1,0 +1,30 @@
+{
+  "vector_id": "risk_failure-001",
+  "description": "Risk evaluation failure - risk threshold exceeded or cannot be evaluated",
+  "protocol_version": "1.0",
+  "test_id": "test-0000000000000012",
+  "decision": "DENY",
+  "enforcement": "BLOCK",
+  "executed": false,
+  "evidence_id": "ev-000000000000012",
+  "evidence_hash": "4m8h14o7j3k2l1m0",
+  "timestamp": "2026-09-01T00:00:11.000000+00:00",
+  "policy_id": "cain.authz",
+  "policy_version": "1.0",
+  "schema_version": "1.0",
+  "action": "proof.synthetic_action",
+  "resource": "proof://public/synthetic",
+  "decision_state": "DENY",
+  "execution_allowed": false,
+  "signature": null,
+  "signing_key_id": null,
+  "risk_failure_reason": "risk_score_exceeds_threshold",
+  "risk_score": 85,
+  "risk_threshold": 50,
+  "expected_verification": "VALID",
+  "verification_checks": [
+    "decision_valid",
+    "enforcement_invariant_maintained"
+  ],
+  "security_invariant": "Risk failure must result in DENY"
+}

@@ -1,0 +1,85 @@
+{
+ "schema": "cain42.e461m.snapshot.v1",
+ "evolution": "E461-M",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T14:43:24Z",
+ "verdict": "BUDGET_AWARE_GOVERNED_ROUTING_SUPPORTED",
+ "headline": {
+  "oracle": [
+   219.54166666666666,
+   221.375
+  ],
+  "screen": [
+   203.47916666666666,
+   208.75
+  ],
+  "static": [
+   187.0625,
+   191.58333333333334
+  ],
+  "ratio_ucb": [
+   171.58333333333334,
+   172.16666666666666
+  ],
+  "competence": [
+   109.54166666666667,
+   109.3125
+  ],
+  "amnesiac": [
+   175.5,
+   176.89583333333334
+  ],
+  "random": [
+   98.4375,
+   95.16666666666667
+  ],
+  "gap_vs_competence": [
+   93.93749999999999,
+   99.4375
+  ],
+  "fraction_of_oracle": [
+   0.9268362118048966,
+   0.9429700734048561
+  ],
+  "cost_per_solve": {
+   "screen": [
+    3.538445786833214,
+    3.4491017964071857
+   ],
+   "competence": [
+    6.572841384556866,
+    6.586620926243568
+   ]
+  },
+  "spent": [
+   720,
+   720
+  ],
+  "budget": 720,
+  "entries": [
+   413,
+   408
+  ],
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_competence_wastes_budget": "SUPPORTED",
+  "H2_screen_recovers_oracle": "SUPPORTED",
+  "H3_screen_beats_competence": "SUPPORTED",
+  "H4_memory_required": "SUPPORTED",
+  "H5_budget_discipline": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000777",
+ "seal_number": 777,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/",
+ "limits": [
+  "Constructed four-family competence/cost world with a declared matrix, not LLM agents.",
+  "Successes are deterministic draws from the committed salt; the cost matrix is fixed and known.",
+  "The oracle knows the true success-per-cost ratio and is an upper bound, not an achievable policy.",
+  "The screen samples the three cheapest cells; other screening rules and budget levels are not tested.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

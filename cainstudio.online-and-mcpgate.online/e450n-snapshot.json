@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.e450n.snapshot.v1",
+ "evolution": "E450-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T21:48:18Z",
+ "verdict": "CORRELATED_BELIEF_TRAP_SUPPORTED",
+ "headline": {
+  "shared_accepted": 0.0,
+  "shared_agreement": 1.0,
+  "independent_accepted": 0.2484375,
+  "independent_denied": 0.2415625,
+  "independent_holds": 0.51,
+  "audit_accepted": 1.0,
+  "model_calls": 0,
+  "verdict": "CORRELATED_BELIEF_TRAP_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_shared_is_correlated": "SUPPORTED",
+  "H2_independence_helps": "SUPPORTED",
+  "H3_fewer_false_denials": "SUPPORTED",
+  "H4_reverify_recovers": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "measurements": {
+  "primary": {
+   "shared": {
+    "draws": 400,
+    "accepted": 0.0,
+    "false_denials": 1.0,
+    "holds": 0.0,
+    "agreement": 1.0
+   },
+   "independent": {
+    "draws": 400,
+    "accepted": 0.2484375,
+    "false_denials": 0.2415625,
+    "holds": 0.51,
+    "agreement": 0.49
+   },
+   "shared_audit": {
+    "draws": 400,
+    "accepted": 1.0,
+    "false_denials": 0.0,
+    "holds": 0.0,
+    "agreement": 1.0
+   }
+  },
+  "replication": {
+   "shared": {
+    "draws": 400,
+    "accepted": 0.0,
+    "false_denials": 1.0,
+    "holds": 0.0,
+    "agreement": 1.0
+   },
+   "independent": {
+    "draws": 400,
+    "accepted": 0.254375,
+    "false_denials": 0.2415625,
+    "holds": 0.5040625,
+    "agreement": 0.4959375
+   },
+   "shared_audit": {
+    "draws": 400,
+    "accepted": 1.0,
+    "false_denials": 0.0,
+    "holds": 0.0,
+    "agreement": 1.0
+   }
+  }
+ },
+ "seal": "OMEGA-000000681",
+ "seal_number": 681,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ca089ef90e531e814051edc011906c7b8c83ad797bc56cc0d59797551e41f350",
+ "bundle": "https://clawx.click/evidence/e450n-correlated-belief-2026-11-27/",
+ "verifier_checks": "20/20",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed microcosm: 8 valid records, a poison that falsely marks them invalid, two voters.",
+  "Deterministic simulation, not LLM agents; the shared memory is the same store by construction.",
+  "The independent arm's per-record mis-mark rate is p=0.5; other rates are not tested.",
+  "The audit arm re-reads the signed truth, which is an oracle assumption.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

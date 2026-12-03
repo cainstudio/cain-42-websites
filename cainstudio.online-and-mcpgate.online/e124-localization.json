@@ -1,0 +1,54 @@
+{
+ "schema": "cain.e124.localization_fleet.v2",
+ "at": "2026-11-20T17:18:56Z",
+ "entity": "FIRME AI CORPORATION",
+ "agi_status": "NOT ACHIEVED",
+ "instances": 500,
+ "agent_runs": 1500,
+ "strategies": {
+  "naive": {
+   "hits1": 31,
+   "hits5": 134,
+   "hits10": 207,
+   "mrr": 0.1579,
+   "n": 500,
+   "recall@1": 0.062,
+   "recall@5": 0.268,
+   "recall@10": 0.414
+  },
+  "identifiers": {
+   "hits1": 66,
+   "hits5": 192,
+   "hits10": 256,
+   "mrr": 0.2512,
+   "n": 500,
+   "recall@1": 0.132,
+   "recall@5": 0.384,
+   "recall@10": 0.512
+  },
+  "basenames": {
+   "hits1": 1,
+   "hits5": 2,
+   "hits10": 2,
+   "mrr": 0.0027,
+   "n": 500,
+   "recall@1": 0.002,
+   "recall@5": 0.004,
+   "recall@10": 0.004
+  }
+ },
+ "receipts": {
+  "ledger": "localization_ledger.jsonl",
+  "head": "6c93ba9ec7c38eacb9f1541d427800bbbf121376c3fd7e8899e18a6e13100887",
+  "pubkey": "220627eba824fc7f6969609d359a6af1ac0c49527be06a7f8216d3ae453d00cd",
+  "runs": 1500
+ },
+ "method": "git grep over the base commit in a bare clone; gold files from the patch field used only for scoring",
+ "limits": [
+  "file-level, not line-level",
+  "Python files only",
+  "no model calls",
+  "constructed retrieval baseline, not a benchmark submission"
+ ],
+ "elapsed_s": 775.9
+}

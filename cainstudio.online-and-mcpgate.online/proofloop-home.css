@@ -1,0 +1,103 @@
+/* PROOFLOOP homepage sell block (:is(#pl-sell,#pl-compete,#pl-space)): LinkedIn 60-second evidence strip, break-the-proof lab, steps, FAQ.
+   Add-only: lives inside #proof-loop and styles nothing outside :is(#pl-sell,#pl-compete,#pl-space). No inline styles (clawx CSP). */
+:is(#pl-sell,#pl-compete,#pl-space){margin:6px 0 34px;color:#e7ecf6}
+:is(#pl-sell,#pl-compete,#pl-space) *{box-sizing:border-box}
+:is(#pl-sell,#pl-compete,#pl-space) h2{font-size:clamp(1.35rem,3vw,1.9rem);line-height:1.15;margin:0 0 8px;color:#fff;letter-spacing:-.01em}
+:is(#pl-sell,#pl-compete,#pl-space) p{margin:0 0 10px;line-height:1.5;color:#c6cfe2}
+:is(#pl-sell,#pl-compete,#pl-space) a{color:#7fd8a8}
+:is(#pl-sell,#pl-compete,#pl-space) code,:is(#pl-sell,#pl-compete,#pl-space) pre{font:500 .82rem/1.45 ui-monospace,Menlo,Consolas,monospace}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-kick{font:700 .78rem/1.3 ui-monospace,Menlo,monospace;letter-spacing:.09em;color:#7fd8a8;margin:0 0 12px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-box{border:1px solid #1f2b4d;background:#0b1020;border-radius:14px;padding:18px;margin:0 0 18px}
+:is(#pl-sell,#pl-compete,#pl-space) #pls-strip{scroll-margin-top:84px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-box.pls-hi{border-color:#1e8f5c;box-shadow:0 0 0 3px rgba(30,143,92,.25)}
+
+/* strip */
+:is(#pl-sell,#pl-compete,#pl-space) .pls-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-card{border:1px solid #1f2b4d;background:#0f1526;border-radius:12px;padding:14px;min-width:0;display:flex;flex-direction:column}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-card h3{font-weight:700;font-size:.8rem;line-height:1.3;margin:0 0 8px;color:#9fb0d4;text-transform:uppercase;letter-spacing:.05em}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-big{font-weight:800;font-size:1.45rem;line-height:1.15;color:#fff;margin:0 0 6px;overflow-wrap:anywhere}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-big.pls-ok{color:#5fe0a0}:is(#pl-sell,#pl-compete,#pl-space) .pls-big.pls-bad{color:#ff7a8a}:is(#pl-sell,#pl-compete,#pl-space) .pls-big.pls-wait{color:#9fb0d4}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-small{font-size:.84rem;color:#aab6d3;margin:0 0 8px;overflow-wrap:anywhere}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-card .pls-links{margin-top:auto;font-size:.84rem}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-cmd{display:block;background:#05070d;border:1px solid #1f2b4d;border-radius:8px;padding:8px;color:#d7e2ff;white-space:pre-wrap;word-break:break-all;margin:0 0 8px;font-size:.74rem}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-mini{display:inline-block;padding:6px 10px;border-radius:7px;border:1px solid #2c3a63;background:#0f1526;color:#fff;font-weight:600;font-size:.8rem;line-height:1.2;cursor:pointer;text-decoration:none}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-mini:hover,:is(#pl-sell,#pl-compete,#pl-space) .pls-btn:hover{border-color:#7fd8a8}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-btn{display:inline-block;padding:10px 14px;border-radius:9px;border:1px solid #2c3a63;background:#0f1526;color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;line-height:1.2;cursor:pointer}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-btn.pls-main{background:#1e8f5c;border-color:#1e8f5c}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-btn.pls-red{border-color:#7a2a38}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-btn:disabled{opacity:.5;cursor:default}
+
+/* lab */
+:is(#pl-sell,#pl-compete,#pl-space) .pls-lab-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-checks{list-style:none;margin:0 0 12px;padding:0}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-checks li{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border:1px solid #1f2b4d;border-radius:9px;margin:0 0 8px;background:#0f1526}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-checks li b{flex:0 0 auto;width:1.6em;text-align:center}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-checks li span{min-width:0;overflow-wrap:anywhere;font-size:.9rem}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-checks li.pls-pass{border-color:#1e6b48}:is(#pl-sell,#pl-compete,#pl-space) .pls-checks li.pls-fail{border-color:#8a2c3c;background:#1a0d14}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-verdict{font-weight:800;font-size:1.25rem;line-height:1.2;padding:12px 14px;border-radius:10px;margin:0 0 12px;border:1px solid #1f2b4d}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-verdict.pls-ok{background:#0d2a1d;border-color:#1e8f5c;color:#7ff0b5}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-verdict.pls-bad{background:#2a0d15;border-color:#b23a4f;color:#ffb3bf}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-attacks{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-explain{min-height:3em;border-left:3px solid #7fd8a8;padding:4px 0 4px 10px;font-size:.92rem}
+:is(#pl-sell,#pl-compete,#pl-space) label.pls-field{display:block;font-weight:600;font-size:.82rem;line-height:1.3;color:#9fb0d4;margin:0 0 10px}
+:is(#pl-sell,#pl-compete,#pl-space) label.pls-field select,:is(#pl-sell,#pl-compete,#pl-space) label.pls-field textarea{display:block;width:100%;margin-top:5px;background:#05070d;color:#e7ecf6;border:1px solid #2c3a63;border-radius:8px;padding:8px;font:500 .8rem/1.45 ui-monospace,Menlo,monospace}
+:is(#pl-sell,#pl-compete,#pl-space) label.pls-field textarea{min-height:190px;resize:vertical}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-meta{font-size:.8rem;color:#8d9abb;overflow-wrap:anywhere}
+:is(#pl-sell,#pl-compete,#pl-space) details{border:1px solid #1f2b4d;border-radius:10px;padding:10px 12px;margin:0 0 8px;background:#0f1526}
+:is(#pl-sell,#pl-compete,#pl-space) summary{cursor:pointer;font-weight:700;color:#fff}
+:is(#pl-sell,#pl-compete,#pl-space) details p{margin:8px 0 0}
+
+/* flow */
+:is(#pl-sell,#pl-compete,#pl-space) .pls-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:pls}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-flow li{border:1px solid #1f2b4d;background:#0f1526;border-radius:12px;padding:14px;counter-increment:pls}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-flow li::before{content:counter(pls);display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#1e8f5c;color:#fff;font-weight:800;margin:0 0 8px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-flow b{display:block;color:#fff;margin:0 0 4px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-flow span{font-size:.88rem;color:#aab6d3}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 0}
+
+/* scan box add-ons (next to the existing #pl-scan button) */
+#proof-loop .pls-scan-extra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+#proof-loop .pls-scan-extra input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+#proof-loop .pls-scan-extra .pls-file{display:inline-block;padding:9px 13px;border-radius:9px;border:1px solid #2c3a63;background:#0f1526;color:#fff;font-weight:600;font-size:.88rem;line-height:1.2;cursor:pointer}
+#proof-loop .pls-scan-extra .pls-file:focus-within{outline:2px solid #7fd8a8}
+#proof-loop .pls-scan-extra small{color:#9fb0d4}
+#proof-loop .pls-scan-cta{margin:12px 0 0;padding:12px;border:1px solid #1e8f5c;border-radius:10px;background:#0d2a1d}
+#proof-loop .pls-scan-cta p{margin:0 0 8px;color:#d9f7e8}
+#proof-loop .pls-scan-cta a{display:inline-block;padding:9px 13px;border-radius:9px;background:#1e8f5c;color:#fff;text-decoration:none;font-weight:700}
+
+@media (max-width:900px){
+  :is(#pl-sell,#pl-compete,#pl-space) .pls-cards,:is(#pl-sell,#pl-compete,#pl-space) .pls-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  :is(#pl-sell,#pl-compete,#pl-space) .pls-lab-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  :is(#pl-sell,#pl-compete,#pl-space) .pls-cards,:is(#pl-sell,#pl-compete,#pl-space) .pls-flow{grid-template-columns:minmax(0,1fr)}
+  :is(#pl-sell,#pl-compete,#pl-space) .pls-box{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){:is(#pl-sell,#pl-compete,#pl-space) *{transition:none!important;animation:none!important}}
+
+/* standalone pages that reuse :is(#pl-sell,#pl-compete,#pl-space) styles (proofloop-bounty.html) */
+body.pls-page{margin:0;background:#070a12;color:#e7ecf6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body.pls-page main{max-width:880px;margin:0 auto;padding:40px 16px 60px}
+body.pls-page :is(#pl-sell,#pl-compete,#pl-space) h1{font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.08;margin:0 0 14px;color:#fff;letter-spacing:-.02em}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-rules{margin:0 0 10px 1.2em;padding:0;color:#c6cfe2;line-height:1.55}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-rules li{margin:0 0 6px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-top{display:inline-block;margin:0 0 18px;color:#7fd8a8;text-decoration:none;font-weight:600}
+
+/* compete block: $149 offer, comparison, bounty banner */
+:is(#pl-sell,#pl-compete,#pl-space) .pls-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-price{font-weight:800;font-size:2rem;line-height:1;color:#5fe0a0;margin:0 0 8px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-ticks{list-style:none;margin:0 0 12px;padding:0}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-ticks li{padding:3px 0 3px 1.5em;position:relative;color:#c6cfe2;font-size:.92rem}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-ticks li::before{content:"✓";position:absolute;left:0;color:#5fe0a0;font-weight:800}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-table{overflow-x:auto;margin:0 0 8px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-table table{border-collapse:collapse;width:100%;min-width:640px;font-size:.88rem}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-table th,:is(#pl-sell,#pl-compete,#pl-space) .pls-table td{border:1px solid #1f2b4d;padding:8px 10px;text-align:left;vertical-align:top}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-table thead th{background:#0f1526;color:#9fb0d4;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-table tbody th{color:#fff;white-space:nowrap}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-table tr.pls-us{background:#0d2a1d}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-yes{color:#5fe0a0;font-weight:700}:is(#pl-sell,#pl-compete,#pl-space) .pls-nf{color:#aab6d3}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-bounty{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;border:1px solid #b8892a;background:#1d1608;border-radius:14px;padding:18px;margin:0 0 18px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-bounty h2{margin:0 0 4px}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-bounty p{margin:0;color:#e9dcc0}
+:is(#pl-sell,#pl-compete,#pl-space) .pls-gold{color:#ffd27a}
+@media (max-width:900px){:is(#pl-sell,#pl-compete,#pl-space) .pls-two{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,48 @@
+/* codeguard-keystone-demo.js (self-hosted for clawx.click's CSP) */
+#codeguard-keystone .cgk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:18px}
+@media (max-width:860px){#codeguard-keystone .cgk{grid-template-columns:minmax(0,1fr)}}
+#codeguard-keystone .cgk-pane{min-width:0;padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(8,12,24,.55)}
+#codeguard-keystone .cgk-term{font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+#codeguard-keystone .cgk-row{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+#codeguard-keystone .cgk-row label{font-size:12px;opacity:.75}
+#codeguard-keystone select,#codeguard-keystone input,#codeguard-keystone textarea{width:100%;box-sizing:border-box;padding:9px 10px;border-radius:9px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.35);color:#eef1f8;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+#codeguard-keystone .cgk-tool{width:auto}
+#codeguard-keystone .cgk-prompt{display:flex;gap:8px;align-items:flex-start}
+#codeguard-keystone .cgk-prompt>span{color:#39ff14;padding-top:9px;font-weight:800}
+#codeguard-keystone textarea{min-height:76px;resize:vertical}
+#codeguard-keystone .cgk-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+#codeguard-keystone .cgk-chip{padding:5px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#cfd6ea;font-size:12px;cursor:pointer}
+#codeguard-keystone .cgk-chip:hover{border-color:#22d3ee;color:#fff}
+#codeguard-keystone .cgk-btn{padding:7px 12px;border-radius:8px;border:0;font-weight:800;font-size:12.5px;cursor:pointer;color:#03140a;background:linear-gradient(90deg,#39ff14,#22d3ee)}
+#codeguard-keystone .cgk-ghost{background:transparent;color:#cfd6ea;border:1px solid rgba(255,255,255,.2)}
+#codeguard-keystone .cgk-verdict{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 14px;border-radius:12px}
+#codeguard-keystone .cgk-verdict b{font:900 22px/1.1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em}
+#codeguard-keystone .cgk-verdict small{flex-basis:100%;opacity:.7;font-size:11.5px}
+#codeguard-keystone .cgk-ok{background:rgba(57,255,20,.08);border:1px solid rgba(57,255,20,.45);color:#b6ff9e}
+#codeguard-keystone .cgk-hold{background:rgba(255,179,0,.08);border:1px solid rgba(255,179,0,.5);color:#ffd98a}
+#codeguard-keystone .cgk-stop{background:rgba(255,92,108,.1);border:1px solid rgba(255,92,108,.55);color:#ffb3bb}
+#codeguard-keystone .cgk-findings{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+#codeguard-keystone .cgk-findings li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 8px;font-size:12.5px;line-height:1.45;padding:7px 9px;border-radius:8px;background:rgba(255,255,255,.03);overflow-wrap:anywhere}
+#codeguard-keystone .cgk-findings li b{font-size:10.5px;letter-spacing:.06em;padding:1px 6px;border-radius:5px;align-self:start}
+#codeguard-keystone .cgk-findings li span{grid-column:2;opacity:.85}
+#codeguard-keystone .cgk-sev-critical b{background:rgba(255,92,108,.25);color:#ffc2c8}
+#codeguard-keystone .cgk-sev-high b{background:rgba(255,179,0,.22);color:#ffe0a3}
+#codeguard-keystone .cgk-sev-medium b,#codeguard-keystone .cgk-sev-low b{background:rgba(34,211,238,.18);color:#b5f3ff}
+#codeguard-keystone .cgk-sev-none{display:block!important;opacity:.8}
+#codeguard-keystone .cgk-detail{margin-top:10px;font-size:12.5px}
+#codeguard-keystone .cgk-detail summary{cursor:pointer;opacity:.85}
+#codeguard-keystone pre{margin:8px 0 0;padding:10px;border-radius:9px;background:rgba(0,0,0,.4);font-size:12px;line-height:1.45;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+#codeguard-keystone .cgk-receipt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:10px;border-top:1px dashed rgba(255,255,255,.14);font:11.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+#codeguard-keystone .cgk-receipt>span:first-child{flex-basis:100%;opacity:.75;overflow-wrap:anywhere}
+#codeguard-keystone .cgk-vr-ok{color:#b6ff9e}#codeguard-keystone .cgk-vr-bad{color:#ffb3bb}
+#codeguard-keystone .cgk-err{color:#ffb3bb;font-size:12.5px}
+#codeguard-keystone .cgk-livebadge{display:inline-block;margin-left:10px;font:900 .55em/1 system-ui,sans-serif;letter-spacing:.08em;vertical-align:middle;padding:5px 8px;border-radius:999px}
+#codeguard-keystone .cgk-live{color:#b6ff9e;background:rgba(57,255,20,.1);border:1px solid rgba(57,255,20,.45)}
+#codeguard-keystone .cgk-caution{color:#ffd98a;background:rgba(255,179,0,.1);border:1px solid rgba(255,179,0,.45)}
+#codeguard-keystone .cgk-install{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+@media (max-width:860px){#codeguard-keystone .cgk-install{grid-template-columns:minmax(0,1fr)}}
+#codeguard-keystone .cgk-install h3{margin:0 0 6px;font-size:14px}
+#codeguard-keystone .cgk-copy{float:right;margin-top:-2px}
+#codeguard-keystone .cgk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+#codeguard-keystone .cgk-stats div{padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);font-size:12.5px;line-height:1.4}
+#codeguard-keystone .cgk-stats b{display:block;font-size:13.5px;color:#eef1f8}

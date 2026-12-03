@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.srs.snapshot.v1",
+ "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "question": "Which promotion rule converts protected paired evidence into the fewest wrong promotions? Compare mean threshold, per-family strict, decile-robust and a one-sided 90% paired lower bound.",
+ "verifier": "verify_srs_offline.py: exit 0, 0 failures (record level)",
+ "by_rule": {
+  "salt1": {
+   "MEAN": {
+    "regret": 0.004924,
+    "false": 0.0,
+    "promote": 0.9583
+   },
+   "WORST": {
+    "regret": 0.011088,
+    "false": 0.0,
+    "promote": 0.75
+   },
+   "DECILE": {
+    "regret": 0.026764,
+    "false": 0.0,
+    "promote": 0.3333
+   },
+   "LCB": {
+    "regret": 0.004924,
+    "false": 0.0,
+    "promote": 0.9583
+   },
+   "ORACLE": {
+    "regret": 0.0,
+    "false": 0.0,
+    "promote": 1.0
+   }
+  },
+  "salt2": {
+   "MEAN": {
+    "regret": 0.005783,
+    "false": 0.0,
+    "promote": 0.9583
+   },
+   "WORST": {
+    "regret": 0.01152,
+    "false": 0.0,
+    "promote": 0.7917
+   },
+   "DECILE": {
+    "regret": 0.02858,
+    "false": 0.0,
+    "promote": 0.375
+   },
+   "LCB": {
+    "regret": 0.005783,
+    "false": 0.0,
+    "promote": 0.9583
+   },
+   "ORACLE": {
+    "regret": 0.0,
+    "false": 0.0,
+    "promote": 1.0
+   }
+  }
+ },
+ "checks": {
+  "H1_LCB_beats_MEAN": false,
+  "H2_LCB_false_le_MEAN": true,
+  "H3_LCB_promotes": true,
+  "H4_WORST_beats_MEAN": false,
+  "H5_no_zero_regret": true,
+  "H6_sign_agrees": false
+ },
+ "best_rule": "MEAN",
+ "limits": [
+  "Constructed boolean-rule microcosm; two families; protected and final share generators.",
+  "Two candidates per replicate; ten operator-authored policies (E476).",
+  "One generation; 0 model calls; one host; same team wrote engine, tasks, verifier.",
+  "Record-level verifier; no external reviewer."
+ ],
+ "model_calls": 0,
+ "evidence": "/evidence/e478-srs-shift-robust-selection-2026-11-29/",
+ "omega_seal": "OMEGA-000000912",
+ "seal_verdict": "ALLOWED"
+}

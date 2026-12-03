@@ -1,0 +1,280 @@
+{
+ "schema": "cain42.ror2.snapshot.v1",
+ "study": "LEVEL-E-10B",
+ "codename": "ROR-2",
+ "title": "Does the revisit gain compound on a third visit, or plateau?",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001543",
+ "seal_number": 1543,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "f2b2cb44e3dec7b12486d6b16538bc4e6c74485ddc0ca8a0b6374b219743b6f9",
+ "bundle": "https://clawx.click/evidence/ror2-third-visit-2026-12-01/",
+ "page": "/ror2.html",
+ "verifier": "https://clawx.click/evidence/ror2-third-visit-2026-12-01/verify_leve10b_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T15:24:59Z",
+ "headline": "third visit (gen 8 vs gen 5) -0.0033; second visit (gen 5 vs gen 2) +0.0162; gen 8 vs compute-matched +0.0167; unseen regime D -0.0619.",
+ "three_headline_numbers": {
+  "01_third_visit_gain": {
+   "value": -0.003348,
+   "ci95": [
+    -0.023287,
+    0.01659
+   ],
+   "mde80": 0.028504,
+   "p": 0.6289735194860483,
+   "supported": false
+  },
+  "02_second_visit_gain": {
+   "value": 0.016183,
+   "ci95": [
+    -0.003288,
+    0.035654
+   ],
+   "mde80": 0.027835,
+   "p": 0.05165169982360778,
+   "supported": false
+  },
+  "03_generalization": {
+   "value": -0.061942,
+   "ci95": [
+    -0.091216,
+    -0.032668
+   ],
+   "mde80": 0.041849,
+   "p": 0.9999831781637287,
+   "supported": false
+  }
+ },
+ "hypotheses": {
+  "H1_gen8_gt_gen5_third_visit": {
+   "mean": -0.003348,
+   "ci95": [
+    -0.023287,
+    0.01659
+   ],
+   "mde80": 0.028504,
+   "p": 0.6289735194860483,
+   "wins": 15,
+   "losses": 17,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H2_gen5_gt_gen2_second_visit": {
+   "mean": 0.016183,
+   "ci95": [
+    -0.003288,
+    0.035654
+   ],
+   "mde80": 0.027835,
+   "p": 0.05165169982360778,
+   "wins": 19,
+   "losses": 8,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H3_gen8_gt_MATCHED": {
+   "mean": 0.016741,
+   "ci95": [
+    -0.018138,
+    0.05162
+   ],
+   "mde80": 0.049862,
+   "p": 0.1734134439073995,
+   "wins": 40,
+   "losses": 34,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H4_gen8_gt_FROZEN": {
+   "mean": 0.047433,
+   "ci95": [
+    0.014118,
+    0.080748
+   ],
+   "mde80": 0.047627,
+   "p": 0.0026308600426596888,
+   "wins": 52,
+   "losses": 25,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H5_gen8_gt_ABLATION": {
+   "mean": 0.003348,
+   "ci95": [
+    -0.022019,
+    0.028716
+   ],
+   "mde80": 0.036265,
+   "p": 0.3979344041225999,
+   "wins": 21,
+   "losses": 19,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H6_gen8_gt_RANDOM": {
+   "mean": 0.065848,
+   "ci95": [
+    0.031699,
+    0.099998
+   ],
+   "mde80": 0.04882,
+   "p": 7.86201938056604e-05,
+   "wins": 60,
+   "losses": 24,
+   "n": 128,
+   "supported": true,
+   "supported_holm": false
+  },
+  "H7_gen8_gt_ADVERSARIAL": {
+   "mean": 0.015625,
+   "ci95": [
+    -0.008328,
+    0.039578
+   ],
+   "mde80": 0.034244,
+   "p": 0.10053258990657173,
+   "wins": 28,
+   "losses": 15,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H8_heldout_regime_D": {
+   "mean": -0.061942,
+   "ci95": [
+    -0.091216,
+    -0.032668
+   ],
+   "mde80": 0.041849,
+   "p": 0.9999831781637287,
+   "wins": 20,
+   "losses": 62,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  }
+ },
+ "generation_table": {
+  "FROZEN": [
+   0.5988,
+   0.7506,
+   0.6323,
+   0.606,
+   0.7171,
+   0.668,
+   0.5904,
+   0.7472,
+   0.6696
+  ],
+  "RANDOM": [
+   0.5831,
+   0.7734,
+   0.6278,
+   0.63,
+   0.7383,
+   0.6825,
+   0.591,
+   0.76,
+   0.6512
+  ],
+  "MATCHED": [
+   0.6161,
+   0.7372,
+   0.6256,
+   0.6177,
+   0.7567,
+   0.6574,
+   0.577,
+   0.726,
+   0.7003
+  ],
+  "LEARNED": [
+   0.745,
+   0.6719,
+   0.7433,
+   0.6914,
+   0.6496,
+   0.7266,
+   0.678,
+   0.6423,
+   0.7584
+  ],
+  "RECURSIVE": [
+   0.7282,
+   0.6886,
+   0.755,
+   0.7249,
+   0.7065,
+   0.7573,
+   0.7249,
+   0.7249,
+   0.7171
+  ],
+  "ABLATION": [
+   0.7282,
+   0.6886,
+   0.7427,
+   0.7249,
+   0.716,
+   0.716,
+   0.7355,
+   0.7282,
+   0.7137
+  ],
+  "ADVERSARIAL": [
+   0.7249,
+   0.6747,
+   0.7344,
+   0.716,
+   0.6992,
+   0.716,
+   0.7377,
+   0.7355,
+   0.7015
+  ]
+ },
+ "regime_cycle": [
+  "A",
+  "B",
+  "C",
+  "A",
+  "B",
+  "C",
+  "A",
+  "B",
+  "C"
+ ],
+ "sesoi": 0.05,
+ "sealed_n_per_salt": 64,
+ "generations": 9,
+ "arms": [
+  "FROZEN",
+  "RANDOM",
+  "MATCHED",
+  "LEARNED",
+  "RECURSIVE",
+  "ABLATION",
+  "ADVERSARIAL"
+ ],
+ "seconds": 358.19,
+ "level_e": "NOT ESTABLISHED by this experiment",
+ "limits": [
+  "constructed conjunction-learning world; not a real research field or a language model",
+  "the meta-level is restricted to prior-conditioned procedures (the learned prior is the organism's research knowledge)",
+  "dev uses common random numbers: every procedure is judged on the same 3 families",
+  "two salts on one host; no third-party audit; no external attestation",
+  "the verifier is record-level: it re-checks statistics and balanced accuracy from the exported rows, not the secret-salt campaigns",
+  "the regime cycle and relevance sets are operator-designed"
+ ],
+ "next_hypothesis": "If this is a plateau, test whether the plateau is a prior-saturation effect (more C data stops helping) or a selector effect (the meta-record cannot rank procedures at this dev budget)."
+}

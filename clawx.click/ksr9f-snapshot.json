@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.ksr9f.snapshot.v1",
+ "study": "KSR-9F",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "SHIFT_BOUNDARY_CONFIRMED",
+ "seal": "OMEGA-000001609",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "5f4943e0a83d3b18b82f6d07d673459ccd928b6f6c31fbce93264bfc7599633d",
+ "bundle": "https://clawx.click/evidence/ksr9f-shift-boundary-2026-12-01/",
+ "pooled": {
+  "in_dist": {
+   "G0": 0.0,
+   "RESTART": 0.0,
+   "REUSE_A": 1.0,
+   "FLAT": 0.604167
+  },
+  "shift": {
+   "G0": 0.0,
+   "RESTART": 0.0,
+   "REUSE_A": 0.020833,
+   "TARGET_B": 1.0,
+   "FULL": 1.0,
+   "FLAT": 0.5625,
+   "ORACLE": 1.0
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H1_IN_DIST_REPLICATES",
+   "statement": "On in-distribution four-step targets, verified reuse reproduces the KSR-9E advantage.",
+   "test": "REUSE_A >=0.80 and REUSE_A-RESTART >=0.20",
+   "result": "REUSE_A 1.000, RESTART 0.000",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H2_SHIFT_COLLAPSE",
+   "statement": "On held-out-macro targets, the learned library does not transfer: the reuse advantage collapses.",
+   "test": "REUSE_A-RESTART <0.10",
+   "result": "+0.0208",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H3_CONTENT_POSITIVE_CONTROL",
+   "statement": "A library containing the held-out macros restores the advantage (content-specific, not generic).",
+   "test": "TARGET_B-RESTART >=0.20",
+   "result": "+1.0000",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H4_FULL_NO_HARM",
+   "statement": "A full library (learned + held-out) is no worse than the targeted library.",
+   "test": "FULL >= TARGET_B",
+   "result": "FULL 1.000 vs TARGET_B 1.000",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H5_NO_GENERIC_ADVANTAGE",
+   "statement": "Under shift, the learned library does not beat flat random search by a material margin.",
+   "test": "REUSE_A-FLAT <0.20",
+   "result": "-0.5417",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H6_REPLICATION",
+   "statement": "Both directions repeat on the second committed salt.",
+   "test": "both salts in-dist gain and shift collapse",
+   "result": "[('ksr9f-alpha-2026-12-01', 1.0, 0.0), ('ksr9f-beta-2026-12-01', 1.0, 0.042)]",
+   "verdict": "SUPPORTED"
+  }
+ ],
+ "class": "CONSTRUCTED_MICROCOSM_DISTRIBUTION_SHIFT_BOUNDARY_NOT_GENERAL_RSI",
+ "deviations": {
+  "schema": "cain42.ksr9f.deviation.v1",
+  "when": "2026-12-01",
+  "kind": "PRE_SEAL_DESIGN_CORRECTION",
+  "from": "shift targets = primitive -> held-out macro -> primitive (three compositions)",
+  "to": "shift targets = pair of held-out macros (same depth as in-distribution)",
+  "reason": "The 200-program library search composes at most two library items, so a three-composition shift target tested depth mismatch, not library content. Corrected before sealing; no seal exists for the superseded design.",
+  "effect": "The corrected design isolates content specificity at matched depth. Reported on the page and in the bundle.",
+  "second_correction": {
+   "kind": "PRE_SEAL_BUDGET_FAIRNESS",
+   "from": "all arms 200 programs",
+   "to": "all arms 600 programs",
+   "reason": "The FULL library was truncated by the fixed candidate ordering at 200 items while the targeted library fit; this measured ordering, not content. Equal budget for every arm before sealing.",
+   "seal_exists": false
+  }
+ },
+ "external_reproductions": 0,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T21:49:44Z"
+}

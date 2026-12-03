@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.e405x.snapshot.v1",
+ "evolution": "E405-X",
+ "parent_evolution": "E404-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T13:27:17Z",
+ "verdict": "PRECONDITION_NOT_MET",
+ "headline": {
+  "labels": 64652,
+  "false_accepts": 0,
+  "memory_rows": 304,
+  "rows": 144,
+  "permanent": {
+   "pre": 1.875,
+   "post": 0.5833,
+   "gap": 4.25
+  },
+  "lease": {
+   "pre": 1.7917,
+   "post": 0.5417,
+   "gap": 3.625
+  },
+  "isolated": {
+   "pre": 1.8333,
+   "post": 0.3333,
+   "gap": 3.5
+  }
+ },
+ "precondition_champions": {
+  "primary": "majority",
+  "replication": "single"
+ },
+ "hypotheses": {
+  "H0_precondition_champion_is_the_fragile_single_procedure": "NOT_MET",
+  "H1_remembered_champion_stales_under_drift": "SUPPORTED",
+  "H2_lease_recovers_after_drift": "NOT_SUPPORTED",
+  "H3_stale_score_is_the_mechanism": "SUPPORTED",
+  "H4_no_false_accepts_in_any_arm": "SUPPORTED",
+  "H5_lease_cost_is_bounded": "SUPPORTED",
+  "H6_memory_integrity_isolation_and_no_authority": "SUPPORTED",
+  "H7_replication_both_salts": "NOT_SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000566",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4bce92c5bbef71e263fbe6e7835e71f13969574705c5691d627c69201209133d",
+ "bundle": "https://clawx.click/evidence/e405x-controlled-drift-2026-11-27/",
+ "verifier_checks": "25/25",
+ "tamper": "21/21 rejected",
+ "external_review": "NOT_OBTAINED"
+}

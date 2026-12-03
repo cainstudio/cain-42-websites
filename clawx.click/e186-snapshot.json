@@ -1,0 +1,221 @@
+{
+ "schema": "cain42.e186.snapshot.v1",
+ "generated_at": "2026-11-24T18:17:53Z",
+ "evolution": "E186",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E186 \u2014 When does self-improvement compound?",
+ "answer": "Verdict: CONDITIONAL_COMPOUNDING_SUPPORTED. Library-learning was tested on 2 x 64 random domains with promotion on development tasks only. Sealed solve rate by generation, main salt: 21.1% \u2192 40.5% \u2192 60.2% \u2192 80.2% \u2192 100.0% \u2192 100.0%; fresh salt: 22.1% \u2192 41.3% \u2192 60.7% \u2192 80.5% \u2192 100.0% \u2192 100.0%. Consecutive supported steps 4 and 4. Final vs a random-macro library +0.785 / +0.778; vs search given the same total compute +0.732 / +0.739. Gain when 0, 1, 3, 6 of 6 concepts are replaced: +0.789, +0.343, +0.079, +0.001 (main) and +0.779, +0.336, +0.074, +0.001 (fresh). The compounding was expected by construction; the measured condition is how much it depends on future tasks sharing structure with past ones.",
+ "verdict": "CONDITIONAL_COMPOUNDING_SUPPORTED",
+ "results": {
+  "main": {
+   "curve": [
+    0.21145833333333333,
+    0.4046875,
+    0.6015625,
+    0.8020833333333333,
+    1.0,
+    1.0
+   ],
+   "steps": [
+    {
+     "mean": 0.19322916666666665,
+     "lo": 0.1864016502222509,
+     "hi": 0.2000566831110824,
+     "p": 5.126418865211725e-56,
+     "holm": 1.025283773042345e-55,
+     "supported": true
+    },
+    {
+     "mean": 0.19687499999999997,
+     "lo": 0.19275329914504596,
+     "hi": 0.20099670085495397,
+     "p": 3.6270833154337254e-70,
+     "holm": 1.0881249946301176e-69,
+     "supported": true
+    },
+    {
+     "mean": 0.20052083333333345,
+     "lo": 0.19870859764100177,
+     "hi": 0.20233306902566514,
+     "p": 4.473998158144133e-93,
+     "holm": 2.2369990790720662e-92,
+     "supported": true
+    },
+    {
+     "mean": 0.19791666666666663,
+     "lo": 0.19464107097754907,
+     "hi": 0.2011922623557842,
+     "p": 1.4567409141606566e-76,
+     "holm": 5.826963656642627e-76,
+     "supported": true
+    },
+    {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p": 1.0,
+     "holm": 1.0,
+     "supported": false
+    }
+   ],
+   "consecutive": 4,
+   "vs_random": {
+    "mean": 0.7854166666666667,
+    "lo": 0.7789713173297846,
+    "hi": 0.7918620160035487,
+    "p": 1.0315310663650381e-95
+   },
+   "vs_compute": {
+    "mean": 0.7317708333333333,
+    "lo": 0.718383491127315,
+    "hi": 0.7451581755393515,
+    "p": 7.793718146192957e-74
+   },
+   "drift": {
+    "0": {
+     "mean": 0.7885416666666666,
+     "lo": 0.782754147099916,
+     "hi": 0.7943291862334172,
+     "p": 9.166341157375587e-99
+    },
+    "1": {
+     "mean": 0.34270833333333334,
+     "lo": 0.29911437616762154,
+     "hi": 0.38630229049904513,
+     "p": 9.069739594124954e-24
+    },
+    "3": {
+     "mean": 0.07916666666666665,
+     "lo": 0.06466878112801316,
+     "hi": 0.09366455220532013,
+     "p": 1.8609484803822673e-16
+    },
+    "6": {
+     "mean": 0.0010416666666666664,
+     "lo": -0.00041852154713144935,
+     "hi": 0.002501854880464782,
+     "p": 0.07946386705860611
+    }
+   },
+   "H": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true
+   }
+  },
+  "rep": {
+   "curve": [
+    0.22083333333333333,
+    0.4130208333333333,
+    0.6072916666666667,
+    0.8052083333333332,
+    1.0,
+    1.0
+   ],
+   "steps": [
+    {
+     "mean": 0.1921875,
+     "lo": 0.1833181142199991,
+     "hi": 0.20105688578000092,
+     "p": 6.823766935496949e-49,
+     "holm": 1.3647533870993898e-48,
+     "supported": true
+    },
+    {
+     "mean": 0.1942708333333333,
+     "lo": 0.1875448092180813,
+     "hi": 0.2009968574485853,
+     "p": 1.4565428092738779e-56,
+     "holm": 4.369628427821634e-56,
+     "supported": true
+    },
+    {
+     "mean": 0.19791666666666677,
+     "lo": 0.19432077237480122,
+     "hi": 0.20151256095853232,
+     "p": 5.058786089155126e-74,
+     "holm": 2.529393044577563e-73,
+     "supported": true
+    },
+    {
+     "mean": 0.19479166666666664,
+     "lo": 0.18900414709991598,
+     "hi": 0.2005791862334173,
+     "p": 1.1075471967785209e-60,
+     "holm": 4.4301887871140835e-60,
+     "supported": true
+    },
+    {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "p": 1.0,
+     "holm": 1.0,
+     "supported": false
+    }
+   ],
+   "consecutive": 4,
+   "vs_random": {
+    "mean": 0.7776041666666667,
+    "lo": 0.7685734013085093,
+    "hi": 0.786634932024824,
+    "p": 3.168044017678049e-86
+   },
+   "vs_compute": {
+    "mean": 0.7385416666666667,
+    "lo": 0.7264692707420577,
+    "hi": 0.7506140625912756,
+    "p": 6.687556742637106e-77
+   },
+   "drift": {
+    "0": {
+     "mean": 0.7791666666666666,
+     "lo": 0.770203748874493,
+     "hi": 0.7881295844588401,
+     "p": 1.7381032400067355e-86
+    },
+    "1": {
+     "mean": 0.3359375,
+     "lo": 0.2933953569265366,
+     "hi": 0.3784796430734634,
+     "p": 7.239776357951102e-24
+    },
+    "3": {
+     "mean": 0.07395833333333332,
+     "lo": 0.06311025040572504,
+     "hi": 0.0848064162609416,
+     "p": 9.57167763271107e-21
+    },
+    "6": {
+     "mean": 0.0010416666666666664,
+     "lo": -0.00041852154713144935,
+     "hi": 0.002501854880464782,
+     "p": 0.07946386705860611
+    }
+   },
+   "H": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": true
+   }
+  }
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e186-compounding-conditions-2026-11-24/",
+  "merkle_root": "6885040ab717c5d6f0002df9ccea5268b9d19ab38a1b67b2f668747b3a4dc723",
+  "verifier": "12/12 checks passed"
+ },
+ "omega_seal": "ALLOWED",
+ "omega_seal_label": "OMEGA-000000138",
+ "limits": [
+  "each generation unlocks one planted level, so the very small p-values measure the determinism of the planted hierarchy, not effect strength; the concept-drift result is the informative part (observation by a second session that recomputed 42/42 values)",
+  "constructed integer-tuple domain; the concept hierarchy is shared by development and sealed tasks by design",
+  "designed learner; no model; $0; one host",
+  "same team; external review NOT COMPLETED"
+ ]
+}

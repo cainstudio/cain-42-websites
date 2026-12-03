@@ -1,0 +1,40 @@
+:root {
+      --bg: #070a13; --card: #0d1222; --border: #1d2640; --text: #e2e8f0;
+      --dim: #8892b0; --accent: #ff3b4a; --green: #10b981; --blue: #3b82f6; --mono: ui-monospace, Menlo, Consolas, monospace;
+    }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 0; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px 80px; }
+    .hero { margin-bottom: 32px; border-bottom: 1px solid var(--border); padding-bottom: 24px; }
+    .kicker { font-family: var(--mono); color: var(--accent); font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+    h1 { font-size: 32px; margin: 0 0 12px; font-weight: 700; color: #fff; }
+    .lead { font-size: 16px; color: var(--dim); max-width: 860px; line-height: 1.6; margin: 0; }
+    .trio-strip { display: flex; gap: 12px; margin: 20px 0; flex-wrap: wrap; }
+    .badge { font-family: var(--mono); font-size: 12px; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--border); background: var(--card); color: var(--dim); }
+    .badge.pass { border-color: #059669; color: var(--green); background: rgba(16,185,129,0.1); }
+    .badge.danger { border-color: var(--accent); color: var(--accent); background: rgba(255,59,74,0.1); }
+    .badge.tier-MINIMAL { border-color: #10b981; color: #10b981; }
+    .badge.tier-SCOPED { border-color: #3b82f6; color: #3b82f6; }
+    .badge.tier-SENSITIVE { border-color: #f59e0b; color: #f59e0b; }
+    .badge.tier-CRITICAL { border-color: #ef4444; color: #ef4444; }
+
+    .test-bench { background: #0c1120; border: 1px solid #233054; border-radius: 8px; padding: 24px; margin: 30px 0; }
+    .test-bench h2 { margin: 0 0 12px; font-size: 20px; color: #fff; }
+    .bench-form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 16px; align-items: flex-end; margin-bottom: 20px; }
+    @media (max-width: 768px) { .bench-form { grid-template-columns: 1fr; } }
+    .form-group label { display: block; font-family: var(--mono); font-size: 12px; color: var(--dim); margin-bottom: 6px; }
+    .form-control { width: 100%; box-sizing: border-box; background: #060913; border: 1px solid var(--border); border-radius: 4px; padding: 10px; color: #fff; font-family: var(--mono); font-size: 13px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: var(--mono); font-size: 13px; padding: 10px 18px; border-radius: 4px; border: 1px solid var(--border); background: #131b31; color: #fff; cursor: pointer; height: 38px; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); }
+    .btn.primary:hover { background: #e02837; }
+    pre { background: #050811; border: 1px solid var(--border); border-radius: 6px; padding: 16px; overflow-x: auto; font-family: var(--mono); font-size: 12px; color: #cbd5e1; line-height: 1.5; margin: 0; }
+
+    .skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px; margin: 30px 0; }
+    .skill-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 20px; }
+    .skill-card h3 { margin: 0 0 8px; font-size: 17px; color: #fff; display: flex; justify-content: space-between; align-items: center; }
+    .skill-card p { font-size: 13px; color: var(--dim); line-height: 1.5; margin: 0 0 14px; }
+    .skill-card .meta { font-family: var(--mono); font-size: 11px; color: #94a3b8; display: flex; flex-direction: column; gap: 4px; background: #060913; padding: 10px; border-radius: 6px; }
+.cxi-00896ef1a1{display:none !important}
+.cxi-2103bca7ee{font-size:22px !important;margin:40px 0 8px !important;color:#fff !important}
+.cxi-22eac63bd1{font-size:14px !important;color:var(--dim) !important;margin:0 0 16px !important}
+.cxi-72bffd53a0{font-size:14px !important;color:var(--dim) !important;margin:0 0 20px !important}
+.cxi-e2f29a4b64{margin:16px 0 8px !important;font-size:14px !important;color:#fff !important}

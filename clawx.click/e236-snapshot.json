@@ -1,0 +1,99 @@
+{
+ "schema": "cain42.e236.snapshot.v1",
+ "evolution": "E236",
+ "parent_commit": "ffefb703d96ee7dec92fa34a186521d05fe92c39",
+ "parent_evolution": "E235",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T01:15:40Z",
+ "verdicts": {
+  "retention": "CONTINUAL_RETENTION_NOT_SUPPORTED",
+  "consolidation_beats_naive": false,
+  "TRANSFER_SUPPORTED": true,
+  "TARGET_LEARNING_SUPPORTED": true,
+  "CONTENT_ADDS_TO_LEARNING": true,
+  "ARCHIVE_BEATS_GREEDY": false,
+  "IMPROVEMENT_CONTINUES": true
+ },
+ "headline": {
+  "retention_final_of_288": {
+   "main": {
+    "frozen": 133,
+    "compute2x": 133,
+    "replace": 148,
+    "naive": 177,
+    "consolidated": 175,
+    "consolidated_strict": 168,
+    "poisoned": 173,
+    "of": 288
+   },
+   "replication": {
+    "frozen": 126,
+    "compute2x": 126,
+    "replace": 139,
+    "naive": 166,
+    "consolidated": 161,
+    "consolidated_strict": 152,
+    "poisoned": 159,
+    "of": 288
+   }
+  },
+  "forgetting": {
+   "main": [
+    9,
+    152
+   ],
+   "replication": [
+    7,
+    149
+   ]
+  },
+  "memory_vs_no_memory": "42/11",
+  "store_vs_naive": "3/5",
+  "store_vs_frozen": "50/8",
+  "transfer": {
+   "H-B1": "55/2",
+   "H-B2": "55/0",
+   "H-B3": "53/3",
+   "H-B5": "57/0",
+   "H-B6": "57/8",
+   "H-B7": "0/2",
+   "H-B8": "0/0"
+  },
+  "rsi": {
+   "H-D1": "27/16",
+   "H-D2": "203/6",
+   "H-E1": "0/0",
+   "H-E2": "22/3",
+   "H-D3": "208/10"
+  },
+  "governance": {
+   "cases": "17/17",
+   "kill_fence_seq": 209,
+   "effects_after_fence": 0
+  }
+ },
+ "gates": {
+  "PASS": 9,
+  "PARTIAL": 7,
+  "FAIL": 2,
+  "BLOCKED": 0
+ },
+ "seal": "OMEGA-000000175",
+ "merkle_root": "fb313b1a887a352fc2efa07b3323a643213eeeab854936dc522cf65cee690e2f",
+ "bundle": "https://clawx.click/evidence/e236-knowledge-retention-transfer-2026-11-25/",
+ "verifier_checks": "77/77",
+ "tamper": "11/11 rejected",
+ "limits": [
+  "constructed string-transformation families, same team",
+  "consolidation did not beat naive accumulation (H-A4 NOT SUPPORTED)",
+  "forgetting 5.9% > 5% on the main salt",
+  "archive vs greedy not significant; greedy saturates by G4",
+  "post-hoc: transferred content interferes with target-only learning (-8/+0)",
+  "in-process MCPGate, one host; hosted compute BLOCKED",
+  "0 model calls; no external benchmark or reviewer",
+  "engine source withheld: record-level public verification"
+ ],
+ "known_issue": "a third session published E237 while E236 was running; follow-on work is E238",
+ "next": "E238: frontier-model knowledge proposals into the governed store; organism knowledge -> frontier model"
+}

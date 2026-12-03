@@ -1,0 +1,164 @@
+{
+ "schema": "cain42.sia7c.snapshot.v1",
+ "study": "SIA-7C",
+ "title": "The shared shock is not always common-mode: a multi-factor control variate",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+ "seal": "OMEGA-000001032",
+ "seal_number": 1032,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "79e61c89ca56d1d7ba1c9cc3dfef1c8f181b76232463b09cedfe4ff7c56a179e",
+ "bundle": "https://clawx.click/evidence/sia7c-contrast-shock-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia7c-contrast-shock-2026-11-30/verify_sia7c_offline.py",
+ "verifier_checks": "30/30",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T16:15:03Z",
+ "hypotheses": {
+  "H1_contrast_shock_beats_block_mean": true,
+  "H2_no_harm_common_mode": true,
+  "H3_beats_halving_every_sparse_regime": true,
+  "H4_false_discoveries_bounded": true,
+  "H5_precision": true,
+  "H6_no_harm_without_shock": true,
+  "H7_budget_respected": true,
+  "H8_replication": true,
+  "H9_factor_count_recovered": true
+ },
+ "headline": {
+  "contrast_f1": {
+   "fixed_pair": 0.3942,
+   "fixed_cv": 0.8377,
+   "fixed_mf": 1.0358,
+   "halving": 0.8088
+  },
+  "clean_f1": {
+   "fixed_pair": 0.7625,
+   "fixed_cv": 0.876,
+   "fixed_mf": 0.75,
+   "halving": 0.5544
+  },
+  "null_false_mf": {
+   "null_f2|0.00|4800": 0.0,
+   "null_f3|0.00|4800": 0.0
+  },
+  "factor_counts": {
+   "noshock|0.20|4800": 2.216666666666667
+  }
+ },
+ "descriptive": {
+  "D1_mf_vs_sia6_panel_estimator": {
+   "note": "not gated: SIA-6's 4-candidate panel captures part of the contrast direction by chance",
+   "salt1": [
+    0.6905555555555556,
+    0.5584794166666667
+   ],
+   "salt2": [
+    0.6427777777777778,
+    0.4847378666666667
+   ]
+  },
+  "D2_block_mean_false_discoveries_under_contrast": {
+   "note": "the block-mean estimator does not only lose power; it selects null candidates",
+   "salt1": {
+    "f2_contrast|0.20|4800": [
+     0.7166666666666667,
+     0.0,
+     1.0
+    ],
+    "f2_contrast|0.15|4800": [
+     0.4666666666666667,
+     0.11666666666666667,
+     0.8
+    ],
+    "f3_contrast|0.20|4800": [
+     0.6333333333333333,
+     0.03333333333333333,
+     0.95
+    ]
+   },
+   "salt2": {
+    "f2_contrast|0.20|4800": [
+     0.7333333333333333,
+     0.0,
+     1.0
+    ],
+    "f2_contrast|0.15|4800": [
+     0.3333333333333333,
+     0.03333333333333333,
+     0.9090909090909091
+    ],
+    "f3_contrast|0.20|4800": [
+     0.4166666666666667,
+     0.08333333333333333,
+     0.8333333333333334
+    ]
+   }
+  },
+  "D3_hard_effect_015": {
+   "note": "the 0.15 contrast effect, reported but not gated",
+   "salt1": [
+    0.425,
+    0.19222223333333333
+   ],
+   "salt2": [
+    0.35833333333333334,
+    0.13761905
+   ]
+  }
+ },
+ "decidability": {
+  "mf_vs_fixed_pair_contrast (salt 1)": [
+   "CONFIRMED",
+   0.428,
+   0.078
+  ],
+  "mf_vs_fixed_cv_contrast (salt 1)": [
+   "SIGNIFICANT_BELOW_SESOI",
+   0.132,
+   0.078
+  ],
+  "mf_vs_halving_contrast (salt 1)": [
+   "CONFIRMED",
+   0.151,
+   0.074
+  ],
+  "mf_vs_pair_clean1 (salt 1)": [
+   "NEGATIVE",
+   -0.013,
+   0.014
+  ],
+  "mf_vs_fixed_pair_contrast (salt 2)": [
+   "CONFIRMED",
+   0.425,
+   0.082
+  ],
+  "mf_vs_fixed_cv_contrast (salt 2)": [
+   "CONFIRMED",
+   0.158,
+   0.083
+  ],
+  "mf_vs_halving_contrast (salt 2)": [
+   "SIGNIFICANT_BELOW_SESOI",
+   0.14,
+   0.077
+  ],
+  "mf_vs_pair_clean1 (salt 2)": [
+   "INFORMATIVE_NULL",
+   -0.01,
+   0.016
+  ]
+ },
+ "finding": "A shared shock need not be common-mode. When it is a CONTRAST (helps half the candidates, hurts the other half) its mean is zero and every mean-based control is blind to it. In the sealed run the block-mean control (SIA-5) reaches F1 0.394 on the contrast cells while a factor model on the differenced series reaches 1.036 (salt 2: 0.485 vs 0.643). With a common-mode-only shock the factor count is 0 and the method falls back to SIA-5 exactly (0.750 vs 0.763). 0 false discoveries on null worlds; the block mean's failure is not only lost power.",
+ "lineage": "SIA-3 (cost) -> SIA-5 (paired method) -> SIA-6 (single regression control under unequal loadings) -> SIA-7C (differencing + multi-factor control for a mean-zero contrast shock). Concurrent: SIA-7F builds a rank-adaptive factor control; SIA-7C claims no priority for the factor control variate and cites it.",
+ "namespace_note": "SIA-7C. A concurrent session owns cain/sia7 (ANCOVA/meta) and another owns cain/sia7f (rank-adaptive factor); this study has its own package, bundle, page and claim.",
+ "limits": [
+  "simulated factor model with independent latent shocks; contrast loadings are +-1 (and +-0.7)",
+  "allocation held fixed so the comparison is an estimator ablation, not an allocation change",
+  "two-fold cross-fitting: the factor model never certifies the rows that estimated it",
+  "leave-one-out factor scores make the regressor independent of the certified candidate's noise",
+  "SIA-5's halving rule and SIA-6's OLS estimator are carried unchanged; one host; no external reviewer"
+ ]
+}

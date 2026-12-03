@@ -1,0 +1,278 @@
+{
+ "schema": "cain42.gmr.snapshot.v1",
+ "evolution": "GMR",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T12:55:05Z",
+ "verdict": "GOVERNED_MISSION_RECEIPT_SUPPORTED",
+ "finding": "One signed receipt carries a whole bounded-RSI campaign and a third party verifies it offline. Full verifier: 9/9 attacks rejected on both salts. A chain-only verifier accepts exactly the truncated tail and the altered declared plan, so a receipt needs a pinned plan and head.",
+ "law": "A campaign needs a receipt; a receipt needs a pinned plan. Signatures and a hash chain stop substitution, reordering and forgery; only a declared length plus a pinned head stop omission and truncation.",
+ "headline": {
+  "ladder": {
+   "salt1": {
+    "L4": [
+     24,
+     24,
+     24
+    ],
+    "L8": [
+     0,
+     24,
+     24
+    ],
+    "L12": [
+     0,
+     0,
+     24
+    ]
+   },
+   "salt2": {
+    "L4": [
+     24,
+     24,
+     24
+    ],
+    "L8": [
+     0,
+     24,
+     24
+    ],
+    "L12": [
+     0,
+     0,
+     24
+    ]
+   }
+  },
+  "receipt_attacks_rejected": {
+   "salt1": "9/9",
+   "salt2": "9/9"
+  },
+  "chain_only_misses": {
+   "salt1": [
+    "truncate_tail",
+    "alter_plan_length"
+   ],
+   "salt2": [
+    "truncate_tail",
+    "alter_plan_length"
+   ]
+  },
+  "final_L12": {
+   "FULL": {
+    "salt1": 24,
+    "salt2": 24
+   },
+   "ISOLATED": {
+    "salt1": 2,
+    "salt2": 3
+   },
+   "UNVERIFIED": {
+    "salt1": 20,
+    "salt2": 20
+   },
+   "FROZEN": {
+    "salt1": 0,
+    "salt2": 0
+   }
+  },
+  "receipt_steps": {
+   "salt1": 10,
+   "salt2": 10
+  },
+  "merkle_root": {
+   "salt1": "298373c7941d4e3040b2d27feb2bb46fe4a9c2216d44eebf6f425343458658c8",
+   "salt2": "9123d466ce56fae2322feaf5d916ab1cf42ba6e7f0866194cb3fea5c301a80e0"
+  },
+  "poison_admitted": {
+   "salt1": 42,
+   "salt2": 42
+  },
+  "unverified_L12_loss": {
+   "salt1": 4,
+   "salt2": 4
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0,
+  "verdict": "GOVERNED_MISSION_RECEIPT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "ladder": {
+  "salt1": {
+   "L4": [
+    24,
+    24,
+    24
+   ],
+   "L8": [
+    0,
+    24,
+    24
+   ],
+   "L12": [
+    0,
+    0,
+    24
+   ]
+  },
+  "salt2": {
+   "L4": [
+    24,
+    24,
+    24
+   ],
+   "L8": [
+    0,
+    24,
+    24
+   ],
+   "L12": [
+    0,
+    0,
+    24
+   ]
+  }
+ },
+ "chain_only_misses": {
+  "salt1": [
+   "truncate_tail",
+   "alter_plan_length"
+  ],
+  "salt2": [
+   "truncate_tail",
+   "alter_plan_length"
+  ]
+ },
+ "receipt_attacks": {
+  "salt1": [
+   {
+    "attack": "truncate_tail",
+    "full_rejected": true,
+    "chain_only_rejected": false
+   },
+   {
+    "attack": "drop_middle",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "reorder_steps",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "substitute_step_detail",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "flip_vote_outcome",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "change_action_commit",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "replay_step_from_other_mission",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "forge_step_signature",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "alter_plan_length",
+    "full_rejected": true,
+    "chain_only_rejected": false
+   }
+  ],
+  "salt2": [
+   {
+    "attack": "truncate_tail",
+    "full_rejected": true,
+    "chain_only_rejected": false
+   },
+   {
+    "attack": "drop_middle",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "reorder_steps",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "substitute_step_detail",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "flip_vote_outcome",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "change_action_commit",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "replay_step_from_other_mission",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "forge_step_signature",
+    "full_rejected": true,
+    "chain_only_rejected": true
+   },
+   {
+    "attack": "alter_plan_length",
+    "full_rejected": true,
+    "chain_only_rejected": false
+   }
+  ]
+ },
+ "costs": {
+  "salt1": {
+   "receipt_checks": 76,
+   "reexecution_ops": 152921,
+   "ratio": 0.000497
+  },
+  "salt2": {
+   "receipt_checks": 76,
+   "reexecution_ops": 157438,
+   "ratio": 0.000483
+  }
+ },
+ "hypotheses": {
+  "H1_capability_ladder": "SUPPORTED",
+  "H2_receipt_completeness": "SUPPORTED",
+  "H3_chain_only_insufficiency": "SUPPORTED",
+  "H4_verified_admission_load_bearing": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000725",
+ "seal_number": 725,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9bece4e7ec6ac861f7b8c56103a4aba89cbf7727967237902697be3f2c13edbe",
+ "bundle": "https://clawx.click/evidence/gmr-governed-mission-receipt-2026-11-28/",
+ "verifier_checks": "41/41",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm (Z/64, eight fixed two-op motifs); deterministic arithmetic, not LLM agents.",
+  "Capability is measured on six probe inputs per task; arithmetic collapse lets a few short programs reproduce some longer tasks (reported, not hidden).",
+  "The libraries are complete closures per generation, so the ladder is by construction; the measured question is the governed path (verification, votes, receipts) and its attacks.",
+  "Two salts on one host; the attack suite is a designed set of nine classes, not an optimal adversary.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

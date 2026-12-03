@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e421d.snapshot.v1",
+ "evolution": "E421-D",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T14:34:52Z",
+ "verdict": "THREE_HOST_DISTRIBUTED_VERIFIED_RSI_SUPPORTED",
+ "headline": {
+  "shared_salt1": 24,
+  "shared_salt2": 24,
+  "best_host_salt1": 5,
+  "best_host_salt2": 5,
+  "baseline_salt1": 5,
+  "baseline_salt2": 3,
+  "library_growth": [
+   36,
+   52,
+   64,
+   72
+  ],
+  "dev_curve": [
+   0,
+   9,
+   11,
+   12
+  ],
+  "entries": 79,
+  "remote_verifications": 51,
+  "hosts": 3,
+  "machines": [
+   "3709fe90a7fd4d838fb8b3722f936e1f",
+   "build-host",
+   "dc1d323a8bd14fd0bdbe3aeb992df5fa"
+  ],
+  "quorum_fault_detected": true,
+  "logs_identical": true,
+  "poison_admitted": 0,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_distributed_parity": "SUPPORTED",
+  "H2_quorum_rejects_fault": "SUPPORTED",
+  "H3_shared_cross_host_coverage": "SUPPORTED",
+  "H4_verified_admission": "SUPPORTED",
+  "H5_compounding": "SUPPORTED",
+  "H6_fail_closed": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000573",
+ "seal_number": 573,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "bbe9316380604e49ce69563747dd66d0d29ae4e1d28cc325d2f4c392d8faf55a",
+ "bundle": "https://clawx.click/evidence/e421d-three-host-distributed-2026-11-27/",
+ "verifier_checks": "36/36",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Three hosts in one administrative domain (the same operator's VPSs); not an independent party.",
+  "Remote compute is a real separate OS process (different machine-id) but the operator controls all three hosts.",
+  "The memory is a local SQLite chain replicated to two remote JSONL logs; no distributed transaction, no consensus on the log.",
+  "The 2-of-3 agreement protects against one faulty reporter, not against two colluding hosts.",
+  "Constructed microcosm (1009 values, six unary primitives, six examples per task); deterministic agents, not LLM agents.",
+  "0 model calls; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

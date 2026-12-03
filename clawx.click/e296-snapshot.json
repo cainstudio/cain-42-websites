@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.e296.snapshot.v1",
+ "evolution": "E296",
+ "parent_evolution": "E288",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T16:31:05Z",
+ "verdict": "HYPOTHESIS_SPACE_PINNING_SUPPORTED",
+ "headline": {
+  "pin_accepted_correct": 144,
+  "full_accepted_correct": 138,
+  "pin_false": 0,
+  "pin_labels": 34.104166666666664,
+  "full_labels": 384.0,
+  "truth_in": 288,
+  "claims": 288,
+  "decisions": 1152,
+  "replication_pin": 144,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_pin_no_false": "SUPPORTED",
+  "H2_pin_ge_full": "SUPPORTED",
+  "H3_pin_cheaper": "SUPPORTED",
+  "H4_replication": "SUPPORTED",
+  "H5_checkpoint_resume": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000255",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b1e2e063c938ea35d32a0c39f0f22b6f40d2b78b16ae1591f34b9344a0636ebd",
+ "bundle": "https://clawx.click/evidence/e296-hypothesis-pinning-2026-11-25/",
+ "verifier_checks": "40/40",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed worlds; two grammar classes; one random liar and one boundary-targeted liar",
+  "24 worlds per grammar per salt; 288 claims; 1,152 arm decisions",
+  "sound enumeration can cap; every cap or budget stop fails closed (no accepted rule)",
+  "truth is used only for scoring and for the reported truth-in-surviving-set check",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, enumerator and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

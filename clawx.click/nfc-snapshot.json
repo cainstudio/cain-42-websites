@@ -1,0 +1,99 @@
+{
+ "schema": "cain42.nfc.snapshot.v1",
+ "evolution": "NFC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T20:23:03Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "regret": {
+   "static": [
+    0.4168324551688688,
+    0.41791727050069494
+   ],
+   "window": [
+    0.3952694839387676,
+    0.3748443860593768
+   ],
+   "detector": [
+    0.11831693854731347,
+    0.10936184815648019
+   ],
+   "screen": [
+    0.42716402223754846,
+    0.4075610393989311
+   ],
+   "oracle": [
+    0.0,
+    0.0
+   ]
+  },
+  "brier": {
+   "static": [
+    0.06671229941120743,
+    0.06800684338996253
+   ],
+   "window": [
+    0.04705788757365554,
+    0.04693899550960991
+   ],
+   "detector": [
+    0.030354454071412868,
+    0.028518218808814146
+   ],
+   "screen": [
+    0.07239415010455474,
+    0.06901715975166187
+   ],
+   "oracle": [
+    0.05080855165875433,
+    0.051149522595055785
+   ]
+  },
+  "detected": [
+   0.984375,
+   1.0
+  ],
+  "latency": [
+   20,
+   17.0
+  ],
+  "false_alarms": [
+   0.3125,
+   0.1875
+  ],
+  "static_prechange": [
+   0.953125,
+   0.984375
+  ],
+  "cut_pct": [
+   71.61522883351768,
+   73.83169926778646
+  ],
+  "entries": [
+   242,
+   242
+  ],
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_detection": "NOT_SUPPORTED",
+  "H2_recovery": "NOT_SUPPORTED",
+  "H3_recalibration": "SUPPORTED",
+  "H4_the_trap": "SUPPORTED",
+  "H5_budget": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000811",
+ "seal_number": 811,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/",
+ "limits": [
+  "Constructed 60-candidate experiment microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The change is one designed family rotation at experiment 168; other change shapes are not tested.",
+  "A detected change is a change in the colony's own outcomes, not proof of an external cause.",
+  "The forecast is a signed claim, never an authorization.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

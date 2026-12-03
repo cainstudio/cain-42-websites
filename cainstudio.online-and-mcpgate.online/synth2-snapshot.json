@@ -1,0 +1,91 @@
+{
+ "budgets": [
+  2,
+  4,
+  8,
+  16,
+  32
+ ],
+ "diff": {
+  "16": 0.0,
+  "2": 0.10286458333333326,
+  "32": 0.0,
+  "4": -0.02734375,
+  "8": -0.02734375
+ },
+ "evidence": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+ "external_review": "NOT_OBTAINED",
+ "finding": "A declared neighbourhood around the generation-1 operator solved sealed D5 at 0.905 against 0.802 for a cold search at two evaluations (+0.103); the advantage was gone by four evaluations (-0.027) and the arms tied at 16/32 (+0.000/+0.000). The warm start buys the first two evaluations, nothing after. A dev-guarded operator removed the SYNTH-1 DNF2 regression (0.9983 vs 0.9983) while keeping the D3 gain (0.9666). Verdict PARTIAL, 4/5 gates (H2 failed).",
+ "guard": {
+  "D3": {
+   "declared": 0.7405,
+   "guarded": 0.9666,
+   "synth": 0.9661
+  },
+  "D5": {
+   "declared": 0.7179,
+   "guarded": 0.9084,
+   "synth": 0.8967
+  },
+  "DNF2": {
+   "declared": 0.9983,
+   "guarded": 0.9983,
+   "synth": 0.9032
+  },
+  "XFER": {
+   "declared": 0.7014,
+   "guarded": 0.895,
+   "synth": 0.8898
+  }
+ },
+ "hypotheses": {
+  "H1_warm_start_pays_at_B2": true,
+  "H2_advantage_shrinks_with_budget": false,
+  "H3_parity_at_B16": true,
+  "H4_guard_removes_dnf2_regression": true,
+  "H4b_guard_keeps_d3_gain": true,
+  "H5_budget_monotone_for_both": true,
+  "H6_governance": true
+ },
+ "limits": [
+  "constructed boolean families",
+  "operator-declared neighbourhood and global space",
+  "the warm-start advantage is a window at B=2, not a monotone curve (H2 failed)",
+  "the guarded operator is an engineering fix, not a capability claim",
+  "one host, 0 model calls, no external reviewer"
+ ],
+ "merkle_root": "1ae7844c47bdccfd360493800659f7477f7f0796a5e6f03f432c7239caf17f33",
+ "model_calls": 0,
+ "published_at": "2026-11-29T19:37:41Z",
+ "schema": "cain42.synth2.publication.v1",
+ "seal": "OMEGA-000000968",
+ "seal_number": 968,
+ "seal_verdict": "ALLOWED",
+ "sealed_by_budget": {
+  "16": {
+   "FRESH": 0.904513888888889,
+   "INHERIT": 0.904513888888889
+  },
+  "2": {
+   "FRESH": 0.8016493055555557,
+   "INHERIT": 0.904513888888889
+  },
+  "32": {
+   "FRESH": 0.904513888888889,
+   "INHERIT": 0.904513888888889
+  },
+  "4": {
+   "FRESH": 0.931857638888889,
+   "INHERIT": 0.904513888888889
+  },
+  "8": {
+   "FRESH": 0.931857638888889,
+   "INHERIT": 0.904513888888889
+  }
+ },
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SYNTH-2",
+ "verdict": "PARTIAL",
+ "verifier": "verify_synth2_offline.py",
+ "verifier_failures": 0
+}

@@ -1,0 +1,35 @@
+{
+ "bundle": "https://clawx.click/evidence/review-packet-cladder-lev2-2026-11-30/",
+ "claim": "C-REVIEW-PACKET",
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-11-30T10:14:18Z",
+ "instructions": [
+  "run python3 -I verify_packet_offline.py <packet>",
+  "try the listed falsification attacks",
+  "sign attestation.json with an Ed25519 key; send it out of band"
+ ],
+ "merkle_root": "ad878478076388ca65e6ac7e49f3e3c4a700a7a1dd09613e2e8d3d4e004bbd3c",
+ "note": "The packet is a procedure, not a review. No external signature has been received.",
+ "packet": "review-packet-cladder-lev2-2026-11-30",
+ "records": [
+  {
+   "bundle": "cladder-full-1-2026-11-30",
+   "headline": "+0.2893 / +0.2986 at MDE 0.031; replicated +0.2699 / +0.2693; story-clustered 8/9, 9/9, 12/12, 12/12",
+   "seal": "OMEGA-000001000",
+   "study": "CLADDER-FULL-1",
+   "verdict": "SURFACE_INVARIANCE_CONFIRMED_FULL_RELEASE"
+  },
+  {
+   "bundle": "lev2-improver-improvement-2026-11-30",
+   "headline": "first order +0.0363 (H5); self-rewrite \u22120.0161 vs parent and \u22120.0203 vs random",
+   "seal": "OMEGA-000000993",
+   "study": "LEV-2",
+   "verdict": "IMPROVER_NOT_IMPROVED"
+  }
+ ],
+ "schema": "cain42.review_packet.snapshot.v1",
+ "seal": "OMEGA-000001005",
+ "seal_verdict": "ALLOWED",
+ "status": "AWAITING_EXTERNAL_REVIEWER",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

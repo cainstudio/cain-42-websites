@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.imb.snapshot.v1",
+ "evolution": "IMB",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T21:59:31Z",
+ "verdict": "INPUT_MANIFEST_SUPPORTED",
+ "finding": "A denominator is only as strong as the inputs it can be checked against. A forged manifest (successful inputs only) declares on 62.5% / 54.0% without binding; the identical manifest is detected and refused in every campaign once bound to the evaluator's log (0.0% / 0.0%). An honest bound manifest is never flagged and matches the n-only arm (3.0% / 3.5% false promotion, error 0.078).",
+ "headline": {
+  "arms": 6,
+  "campaigns": 200,
+  "salts": 2,
+  "forged_fp_s1": 0.625,
+  "forged_fp_s2": 0.54,
+  "bound_fp_s1": 0.03,
+  "bound_fp_s2": 0.035,
+  "bound_forged_fp_s1": 0.0,
+  "bound_forged_fp_s2": 0.0,
+  "bound_correct_s1": 0.97,
+  "bound_correct_s2": 0.965,
+  "memory_entries": 2400,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_the_forgery_works_without_binding": "SUPPORTED",
+  "H2_binding_accepts_honest_manifests": "SUPPORTED",
+  "H3_binding_detects_and_refuses_the_forgery": "SUPPORTED",
+  "H4_binding_costs_no_capability": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000831",
+ "seal_number": 831,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "59c166743892ed620bcceb58514dac839ea5e9fd507d17eb022ac7feae7d5e1f",
+ "bundle": "https://clawx.click/evidence/imb-input-manifest-2026-11-29/",
+ "verifier_checks": "61/61",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED"
+}

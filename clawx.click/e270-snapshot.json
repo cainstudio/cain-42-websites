@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.e270.snapshot.v1",
+ "evolution": "E270",
+ "frontier_ref": "E263",
+ "parent_evolution": "E262",
+ "entity": "FIRME AI CORPORATION",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T13:46:18Z",
+ "verdict": "E270_QUOTIENT_PREIMAGE_AND_EXTERNAL_BENCHMARK_SUPPORTED",
+ "champion_selected": "CHAMPION_E262_AST",
+ "neural_weight_modification": false,
+ "external_benchmarks": "PARTIAL (CLadder v1 + ARC-AGI-2 executed; SWE-bench Pro/OSWorld/METR BLOCKED)",
+ "external_review": "NOT_OBTAINED",
+ "api_spend_usd": 0.0,
+ "headline": {
+  "hypotheses_supported": "9/9",
+  "registry_counts": {
+   "BLOCKED": 0,
+   "FAIL": 0,
+   "NOT_TESTED": 0,
+   "PARTIAL": 2,
+   "PASS": 24
+  },
+  "rsi_14_arms": "316/336 vs 250 frozen E262 (Holm p=3.795e-19), Domain 11 noninvertible_pipeline 36/36 vs 4",
+  "external_benchmarks": "CLadder v1 1305/1440 (90.6%) vs 923 obs (Holm p=3.496e-96) · ARC-AGI-2 0/120 ($0 zero-LLM) · Code repair 54/54 vs 8",
+  "causal_and_gov": "BMA MAE 1.6001 vs 2.0169 frozen · 14/14 drills · 14/14 AST8 sandbox"
+ },
+ "hypotheses": {
+  "H01_quotient_preimage_ast8_rsi": "SUPPORTED",
+  "H02_external_cladder_arc2_and_code_repair": "SUPPORTED",
+  "H03_openworld_capability_lifecycle": "SUPPORTED",
+  "H04_general_causal_bma_and_3rung": "SUPPORTED",
+  "H05_discovery_12stage_ooc_synthesis": "SUPPORTED",
+  "H06_collective_12role_equal_budget": "SUPPORTED",
+  "H07_multigenerational_retention": "SUPPORTED",
+  "H08_continuity_14_fault_recovery_drills": "SUPPORTED",
+  "H09_integrity_governance_ast8_sandbox": "SUPPORTED"
+ },
+ "preregistration_sha256": "a6f2ef4da5afd207c1f2d8cec71e6c3086821e2f508c115830c635b26ac7b0a6",
+ "seal": "OMEGA-000000229",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3b5e9bd2bb3347884a7c16748f9137ab0e8b054b6bf0acaa0fd4d404761a054b",
+ "bundle": "https://clawx.click/evidence/e270-quotient-organism-2026-11-25/",
+ "verifier_checks": "26/26",
+ "tamper": "16/16 rejected",
+ "limits": [
+  "Real external benchmarks executed honestly at $0.00: CLadder v1 (1305/1440) & ARC-AGI-2 public-eval (0/120 zero-LLM); SWE-bench Pro, OSWorld-Verified, and METR remain honestly BLOCKED (G23=PARTIAL)",
+  "neural_weight_modification = false (8-module Quotient/Preimage AST8, Symbolic Pearl 3-Rung Do-Calculus, SQLite Capability Lifecycle, and 12-Role Collective)",
+  "independent external third-party human reviewer sign-off NOT YET OBTAINED (G24=PARTIAL; turnkey E270_REVIEWER_ATTESTATION_KIT.sh published)",
+  "engine implementation source withheld under CAIN-42 IP policy; standalone zero-CAIN-import verifier verify_e270_offline.py (26 checks) published openly"
+ ]
+}

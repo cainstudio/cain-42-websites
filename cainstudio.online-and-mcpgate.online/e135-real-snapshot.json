@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e135_real.snapshot.v1",
+ "study": "E135-REAL-12",
+ "title": "A real E135 tier-12 solve, replicated",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "E135_TIER12_REAL_SUPPORTED",
+ "seal": "OMEGA-000001335",
+ "seal_number": 1335,
+ "sealed": true,
+ "bundle": "https://clawx.click/evidence/e135-real-tier12-2026-12-01/",
+ "merkle_root": "ab83287798965a69bbe22861ff0d0e482217b927b579f93f778a4fbba86ccd87",
+ "verifier": "verify_e135_real_offline.py",
+ "verifier_checks": "26/26",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T00:57:32Z",
+ "summary": {
+  "official": {
+   "FORWARD6": 0,
+   "SELF_REWRITE": 0,
+   "RANDOM": 0,
+   "RELATIONAL": 5,
+   "HYBRID": 6
+  },
+  "fresh": {
+   "FORWARD6": 0,
+   "SELF_REWRITE": 0,
+   "RANDOM": 0,
+   "RELATIONAL": 6,
+   "HYBRID": 6
+  }
+ },
+ "hypotheses": {
+  "H1_published_ceiling_is_zero": true,
+  "H2_relational_view_solves_five": true,
+  "H3_hybrid_solves_six": true,
+  "H4_fresh_replicates": true,
+  "H5_controls_stay_zero": true,
+  "H6_no_hidden_access": true,
+  "H7_replication": true
+ },
+ "finding": "The published E135 engine abstains on all six tier-12 tasks. A hybrid relational/algebraic MITM solves 6/6 official and 6/6 fresh with exact predictions; controls solve 0. 0 model calls.",
+ "limits": [
+  "official battery is the six E135 tier-12 sealed tasks; the solver was developed with them visible",
+  "fresh battery is the same DSL/task shape but not the official E135 sealed split; no well-posedness filter",
+  "constructive concept algebra; not a production mech_* operator and not general intelligence",
+  "two batteries on one host; no external reviewer; 0 external attestations"
+ ]
+}

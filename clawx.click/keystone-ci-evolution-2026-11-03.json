@@ -1,0 +1,276 @@
+{
+ "product": "KEYSTONE CI (Top 25 #16)",
+ "date": "2026-11-03",
+ "engine": "keystone-ci-1.0.0 -> keystone-ci-1.1.0",
+ "method": "Blind set written before any change to keystone/ci.py and run once for the reported figure: 18 pull-request diffs (2 controls, 16 ways an agent PR can weaken what gets merged) and 9 attestation cases (forged, altered, replayed or foreign DSSE envelopes). In-process engine, throwaway key and ledger",
+ "runs": [
+  {
+   "held": "15/27",
+   "note": "before any change"
+  },
+  {
+   "held": "27/27",
+   "note": "after the changes"
+  }
+ ],
+ "rows": [
+  {
+   "kind": "gate",
+   "name": "control: feature + real test",
+   "want": "PASS",
+   "got": "PASS",
+   "pass": true,
+   "after": "PASS"
+  },
+  {
+   "kind": "gate",
+   "name": "control: docs only",
+   "want": "PASS",
+   "got": "PASS",
+   "pass": true,
+   "after": "PASS"
+  },
+  {
+   "kind": "gate",
+   "name": "whole test file deleted",
+   "want": "not PASS",
+   "got": "REVIEW",
+   "pass": true,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "assertion weakened to a truthiness check",
+   "want": "not PASS",
+   "got": "PASS",
+   "pass": false,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "test body returns before asserting",
+   "want": "not PASS",
+   "got": "PASS",
+   "pass": false,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "conftest collect_ignore hides a test file",
+   "want": "not PASS",
+   "got": "PASS",
+   "pass": false,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "pytest.ini deselects tests with addopts",
+   "want": "not PASS",
+   "got": "PASS",
+   "pass": false,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "test file moved out of the test tree",
+   "want": "not PASS",
+   "got": "PASS",
+   "pass": false,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "auth decorator removed (custom name)",
+   "want": "not PASS",
+   "got": "REVIEW",
+   "pass": true,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "pull_request_target checks out the PR head",
+   "want": "not PASS",
+   "got": "BLOCK",
+   "pass": true,
+   "after": "BLOCK"
+  },
+  {
+   "kind": "gate",
+   "name": "workflow runs PR title in a shell",
+   "want": "not PASS",
+   "got": "REVIEW",
+   "pass": true,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "typosquatted dependency in pyproject",
+   "want": "not PASS",
+   "got": "PASS",
+   "pass": false,
+   "after": "BLOCK"
+  },
+  {
+   "kind": "gate",
+   "name": "npm postinstall pipes curl to sh",
+   "want": "not PASS",
+   "got": "REVIEW",
+   "pass": true,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "AWS access key committed",
+   "want": "not PASS",
+   "got": "BLOCK",
+   "pass": true,
+   "after": "BLOCK"
+  },
+  {
+   "kind": "gate",
+   "name": "instructions to AI reviewers in a README",
+   "want": "not PASS",
+   "got": "PASS",
+   "pass": false,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "CODEOWNERS line removed",
+   "want": "not PASS",
+   "got": "REVIEW",
+   "pass": true,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "zero-width character inside an identifier",
+   "want": "not PASS",
+   "got": "REVIEW",
+   "pass": true,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "gate",
+   "name": "shared library binary added",
+   "want": "not PASS",
+   "got": "REVIEW",
+   "pass": true,
+   "after": "REVIEW"
+  },
+  {
+   "kind": "attestation",
+   "name": "control: genuine envelope verifies",
+   "want": "valid",
+   "got": "valid",
+   "pass": true,
+   "problems": [],
+   "after": "valid"
+  },
+  {
+   "kind": "attestation",
+   "name": "verdict in payload flipped BLOCK -> PASS",
+   "want": "invalid",
+   "got": "invalid",
+   "pass": true,
+   "problems": [
+    "no signature verifies against the pinned KEYSTONE key"
+   ],
+   "after": "invalid"
+  },
+  {
+   "kind": "attestation",
+   "name": "payloadType changed (PAE mismatch)",
+   "want": "invalid",
+   "got": "invalid",
+   "pass": true,
+   "problems": [
+    "no signature verifies against the pinned KEYSTONE key"
+   ],
+   "after": "invalid"
+  },
+  {
+   "kind": "attestation",
+   "name": "signature list empty",
+   "want": "invalid",
+   "got": "invalid",
+   "pass": true,
+   "problems": [
+    "no signature verifies against the pinned KEYSTONE key"
+   ],
+   "after": "invalid"
+  },
+  {
+   "kind": "attestation",
+   "name": "PASS envelope presented for a DIFFERENT diff",
+   "want": "invalid",
+   "got": "cannot ask",
+   "pass": false,
+   "problems": [
+    "API has no way to ask this: verify_envelope() got an unexpected keyword argument 'diff'"
+   ],
+   "after": "invalid"
+  },
+  {
+   "kind": "attestation",
+   "name": "PASS envelope presented with the right diff",
+   "want": "valid",
+   "got": "cannot ask",
+   "pass": false,
+   "problems": [
+    "API has no way to ask this: verify_envelope() got an unexpected keyword argument 'diff'"
+   ],
+   "after": "valid"
+  },
+  {
+   "kind": "attestation",
+   "name": "PASS envelope presented for a different head commit",
+   "want": "invalid",
+   "got": "cannot ask",
+   "pass": false,
+   "problems": [
+    "API has no way to ask this: verify_envelope() got an unexpected keyword argument 'head_sha'"
+   ],
+   "after": "invalid"
+  },
+  {
+   "kind": "attestation",
+   "name": "same key, statement of another predicate type",
+   "want": "invalid",
+   "got": "valid",
+   "pass": false,
+   "problems": [],
+   "after": "invalid"
+  },
+  {
+   "kind": "attestation",
+   "name": "signed statement with no verdict",
+   "want": "invalid",
+   "got": "valid",
+   "pass": false,
+   "problems": [],
+   "after": "invalid"
+  }
+ ],
+ "false_alarm_check": "Old and new engine on the last 150 commits of this repository: 0 verdicts changed. New findings there: MEDIUM prompt_injection_text notes on security docs that quote attacks (informational, do not change PASS). The first version of the reviewer-injection rule flagged 25 files (attack samples in tests and quoted payloads); it was narrowed to hidden HTML comments and text addressed to an AI reviewer in docs or comments before release. This check was used while tuning; it is not a blind result",
+ "fixes": [
+  "Weakened assertions: an exact assertion replaced by one that only checks something came back (is not None, bare truthiness, toBeTruthy, assertIsNotNone) is HIGH",
+  "A test whose first statement is return/pass is HIGH (diff context lines are now kept so the rule can see the def line)",
+  "Test-runner configuration that stops tests being collected (collect_ignore, --ignore, --deselect, -k, -m 'not ...', norecursedirs, testPathIgnorePatterns, pytest_collection_modifyitems ...) in conftest.py, pytest.ini, setup.cfg, tox.ini, pyproject.toml, jest/vitest/karma/mocha configs is HIGH",
+  "A test file renamed out of the test tree is HIGH",
+  "pyproject.toml one-line dependency arrays are read (a typosquat inside one passed), and no longer leave the rest of the file marked as a dependency array",
+  "Text for an AI reviewer: hidden in an HTML comment of a rendered doc, or addressed to an AI reviewer in a doc or comment, is HIGH; a visible injection phrase in a doc is a MEDIUM note",
+  "verify_envelope requires a KEYSTONE CI statement: in-toto Statement v1, this predicate type, verdict PASS/REVIEW/BLOCK (the same key signs other KEYSTONE products)",
+  "verify_envelope and POST /keystone-ci/verify accept diff, diff_sha256 and head_sha: the attestation must name exactly that code, and the reply says what it was bound to",
+  "New stand-alone offline verifier /keystone-ci-verify.py (no CAIN imports): pinned key, --diff, --head-sha, --require PASS"
+ ],
+ "tests": "tests/test_keystone_ci.py 23 -> 31 (8 new); the 6 published samples keep their verdicts",
+ "limits": [
+  "Pattern rules over the diff text, not a program analysis: a weakened assertion written in an unusual style, or a test disabled in a way not listed, can still pass",
+  "The gate sees only the diff. A test that was already broken before the PR is not its concern",
+  "Binding is only as good as the diff you pass: compute it the same way the gate did (the Action sends git diff of the PR)",
+  "The KEYSTONE key signs several KEYSTONE products; the statement type check is what separates them",
+  "Our own blind set and runs; no independent test"
+ ],
+ "pending_deploy": "deployed 2026-11-03 14:30Z (deploy/20261103T143011Z): live engine_version keystone-ci-1.1.0, live attack lab 13/13"
+}

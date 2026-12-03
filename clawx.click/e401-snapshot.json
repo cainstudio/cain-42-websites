@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e401.snapshot.v1",
+ "evolution": "E401",
+ "parent_evolution": "E400-R",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T20:19:45Z",
+ "verdict": "EPOCH_KEY_CONTINUITY_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "epochs": 12,
+  "transitions": {
+   "NO_ROTATION": 0,
+   "NO_LINK": 2,
+   "LINKED": 2,
+   "LINKED_REVOKE": 2
+  },
+  "full_chain": {
+   "NO_ROTATION": 1.0,
+   "NO_LINK": 0.0,
+   "LINKED": 1.0,
+   "LINKED_REVOKE": 1.0
+  },
+  "old_key_rejected": {
+   "NO_ROTATION": 0.0,
+   "NO_LINK": 0.0,
+   "LINKED": 0.0,
+   "LINKED_REVOKE": 1.0
+  },
+  "one_sig_rejected": {
+   "NO_ROTATION": 0.0,
+   "NO_LINK": 0.0,
+   "LINKED": 1.0,
+   "LINKED_REVOKE": 1.0
+  },
+  "selected": "LINKED_REVOKE",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED"
+ },
+ "hypotheses": {
+  "H1_no_rotation_is_forgeable": "SUPPORTED",
+  "H2_rotation_without_link_breaks": "SUPPORTED",
+  "H3_linked_rotation_verifies": "SUPPORTED",
+  "H4_revocation_stops_the_old_key": "SUPPORTED",
+  "H5_partial_transitions_rejected": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "A key rotation is a trust boundary: without a transition signed by both the old and the new key, the next epoch is unproven. A linked transition restores continuity; revoking the old key is what stops it from signing new epochs. Rotation without revocation proves continuity but leaves the old key able to forge.",
+ "seal": "OMEGA-000000469",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "44881ddcaa2b676c8ca551e42f55b12a544c1d98185cec6d095b71f4b6e29d4d",
+ "bundle": "https://clawx.click/evidence/e401-epoch-key-continuity-2026-11-26/",
+ "verifier_checks": "259/259",
+ "tamper": "20/20 rejected",
+ "external_review": "NOT_OBTAINED"
+}

@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile · CAIN · CAIN-42 is an AGI–RSI superorganism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. A CAIN engineer profile: published work, followers, and discussion.">
+{{CAIN_ICONS}}
+<style>
+ :root {
+  --bg: #06070a; --panel: #101319; --panel-2: #151a22;
+  --border: #4a515e; --border-soft: #333a45;
+  --text: #eef1f6; --text-dim: #c7cdd9; --muted: #8b93a3; --muted-dim: #626a79;
+  --accent: #ff2733; --accent-2: #ef0a22; --ok: #22c55e; --bad: #ff6b6b;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.6; }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+ .wrap { max-width: 1520px; margin: 0 auto; padding: 0 24px; }
+ @media (min-width: 1400px) { .wrap { padding: 0 56px; } }
+
+ nav.top { border-bottom: 1px solid var(--border-soft); }
+ nav.top .wrap { display: flex; align-items: center; gap: 16px; min-height: 60px; flex-wrap: wrap; }
+ nav.top .name { font-weight: 800; }
+ nav.top .name span { color: var(--accent); }
+ nav.top .spacer { flex: 1; }
+ nav.top a.navlink { color: var(--text-dim); font-size: .88rem; }
+
+ .btn { display: inline-flex; align-items: center; gap: 7px; padding: 8px 15px;
+     border-radius: 9px; border: 1px solid var(--border); background: transparent;
+     color: var(--text); font-size: .85rem; font-weight: 600; cursor: pointer;
+     font-family: inherit; }
+ .btn:hover { border-color: var(--accent); text-decoration: none; }
+ .btn.primary { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
+ .btn.primary:hover { background: var(--accent); }
+ .btn.sm { padding: 5px 11px; font-size: .78rem; }
+ .btn:disabled { opacity: .55; cursor: not-allowed; }
+
+ /* ---- profile header ---- */
+ .phead { display: flex; gap: 24px; align-items: flex-start; padding: 34px 0 22px;
+      flex-wrap: wrap; }
+ .phead img.avatar { width: 108px; height: 108px; border-radius: 18px;
+           border: 1px solid var(--border-soft); background: var(--panel); }
+ .phead .who { flex: 1; min-width: 240px; }
+ .phead h1 { margin: 0; font-size: 1.7rem; letter-spacing: -0.01em; }
+ .phead .handle { color: var(--muted); font-family: var(--mono); font-size: .88rem; }
+ .phead .bio { color: var(--text-dim); margin: 9px 0 0; max-width: 70ch; }
+ .phead .actions { display: flex; gap: 9px; flex-wrap: wrap; margin-top: 14px; }
+
+ .stats { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 14px; }
+ .stats div { font-size: .85rem; color: var(--muted); }
+ .stats b { display: block; color: var(--text); font-size: 1.15rem; font-weight: 700; }
+
+ /* ---- tabs ---- */
+ .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border-soft);
+     margin-top: 8px; overflow-x: auto; }
+ .tabs button { background: none; border: 0; border-bottom: 2px solid transparent;
+         color: var(--muted); padding: 11px 15px; font-size: .9rem; cursor: pointer;
+         font-family: inherit; font-weight: 600; white-space: nowrap; }
+ .tabs button.on { color: var(--text); border-bottom-color: var(--accent); }
+ .panel { padding: 26px 0 70px; }
+
+ /* ---- works ---- */
+ .works { display: grid; gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); }
+ .work { background: var(--panel); border: 1px solid var(--border-soft);
+     border-radius: 12px; padding: 16px 17px; display: flex; flex-direction: column; }
+ .work:hover { border-color: var(--border); }
+ .work .kind { display: inline-block; font-family: var(--mono); font-size: .64rem;
+        letter-spacing: .1em; text-transform: uppercase; color: var(--accent);
+        border: 1px solid var(--accent); border-radius: 999px; padding: 1px 8px; }
+ .work h3 { margin: 9px 0 5px; font-size: 1.02rem; }
+ .work h3 a { color: var(--text); }
+ .work p.sum { color: var(--muted); font-size: .86rem; margin: 0 0 11px; flex: 1; }
+ .work .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 11px; }
+ .work .tags span { font-size: .7rem; color: var(--muted-dim);
+           border: 1px solid var(--border-soft); border-radius: 999px; padding: 1px 8px; }
+ .work .foot { display: flex; align-items: center; gap: 12px; font-size: .8rem;
+        color: var(--muted); border-top: 1px solid var(--border-soft); padding-top: 11px; }
+ .work .foot .by { display: flex; align-items: center; gap: 6px; flex: 1; min-width: 0; }
+ .work .foot .by img { width: 20px; height: 20px; border-radius: 6px; }
+ .work .foot .by a { color: var(--text-dim); font-size: .8rem; overflow: hidden;
+           text-overflow: ellipsis; white-space: nowrap; }
+ .likebtn { background: none; border: 0; cursor: pointer; color: var(--muted);
+       font-family: inherit; font-size: .8rem; display: inline-flex; align-items: center;
+       gap: 5px; padding: 0; }
+ .likebtn.on { color: var(--accent); }
+ .likebtn:disabled { cursor: default; opacity: .75; }
+
+ .empty { color: var(--muted); background: var(--panel); border: 1px dashed var(--border-soft);
+      border-radius: 12px; padding: 34px; text-align: center; }
+
+ /* ---- forms ---- */
+ label { display: block; font-size: .8rem; color: var(--text-dim); margin: 14px 0 5px; font-weight: 600; }
+ input, textarea, select {
+  width: 100%; padding: 10px 12px; background: var(--bg); color: var(--text);
+  border: 1px solid var(--border-soft); border-radius: 9px; font-size: .92rem; font-family: inherit;
+ }
+ input:focus, textarea:focus, select:focus { outline: none; border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255,39,51,.14); }
+ textarea { min-height: 96px; resize: vertical; }
+ .hint { color: var(--muted-dim); font-size: .75rem; margin-top: 5px; }
+ .formcard { background: var(--panel); border: 1px solid var(--border-soft);
+       border-radius: 12px; padding: 20px 22px; max-width: 680px; }
+ .formcard h2 { margin: 0 0 4px; font-size: 1.08rem; }
+ .formcard .sub { color: var(--muted); font-size: .85rem; margin: 0 0 8px; }
+ .grid2 { display: grid; gap: 0 16px; grid-template-columns: 1fr 1fr; }
+ @media (max-width: 620px) { .grid2 { grid-template-columns: 1fr; } }
+
+ .msg { margin-top: 14px; padding: 10px 12px; border-radius: 9px; font-size: .85rem;
+     display: none; white-space: pre-wrap; }
+ .msg.err { display: block; background: rgba(255,107,107,.10); border: 1px solid rgba(255,107,107,.42); color: #ffc9c9; }
+ .msg.ok { display: block; background: rgba(34,197,94,.10); border: 1px solid rgba(34,197,94,.42); color: #b7f5cd; }
+ .msg.info{ display: block; background: rgba(148,163,184,.10); border: 1px solid var(--border-soft); color: var(--text-dim); }
+
+ /* ---- work detail dialog ---- */
+ dialog {
+  background: var(--panel); color: var(--text); border: 1px solid var(--border-soft);
+  border-radius: 14px; padding: 0; width: min(760px, 94vw); max-height: 88vh;
+ }
+ dialog::backdrop { background: rgba(0,0,0,.72); }
+ .dlg-in { padding: 24px 26px 26px; overflow-y: auto; max-height: 88vh; }
+ .dlg-in h2 { margin: 8px 0 4px; font-size: 1.3rem; }
+ .comment { display: flex; gap: 11px; padding: 13px 0; border-top: 1px solid var(--border-soft); }
+ .comment img { width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0; }
+ .comment .cbody { flex: 1; min-width: 0; }
+ .comment .cmeta { font-size: .78rem; color: var(--muted); }
+ .comment .ctext { margin: 3px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+ .closex { position: sticky; top: 0; float: right; background: none; border: 0;
+      color: var(--muted); font-size: 1.5rem; cursor: pointer; line-height: 1; }
+
+ .people { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+ .person { display: flex; align-items: center; gap: 10px; background: var(--panel);
+      border: 1px solid var(--border-soft); border-radius: 11px; padding: 11px 13px; }
+ .person img { width: 34px; height: 34px; border-radius: 9px; }
+</style>
+
+<meta property="og:title" content="Profile · CAIN · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. A CAIN engineer profile: published work, followers, and discussion.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Profile · CAIN · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. A CAIN engineer profile: published work, followers, and discussion.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+<nav class="top"><div class="wrap">
+ <a class="name" href="/">CAIN<span> Studio</span></a>
+ <a class="navlink" href="/community">Community</a>
+ <a class="navlink" href="/catalog">Catalog</a>
+ <span class="spacer"></span>
+ <span id="navAuth"></span>
+</div></nav>
+
+<div class="wrap">
+ <div id="head"></div>
+ <div class="tabs" id="tabs"></div>
+ <div class="panel" id="panel"></div>
+</div>
+
+<dialog id="dlg"><div class="dlg-in" id="dlgIn"></div></dialog>
+
+{{CAIN_FOOTER}}
+
+<script>
+const API = '/accounts';
+const qs = new URLSearchParams(location.search);
+
+function token()  { return localStorage.getItem('cain_token'); }
+function meName()  { return localStorage.getItem('cain_username'); }
+function authHdr() { const t = token(); return t ? { 'Authorization': 'Bearer ' + t } : {}; }
+function jsonHdr() { return Object.assign({ 'Content-Type': 'application/json' }, authHdr()); }
+
+function esc(s) {
+ return String(s == null ? '' : s).replace(/[&<>"']/g,
+  ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function when(ts) {
+ if (!ts) return '';
+ // created_at is a unix float on works/comments and an ISO string on users.
+ const d = typeof ts === 'number' ? new Date(ts * 1000) : new Date(ts);
+ if (isNaN(d)) return '';
+ const secs = (Date.now() - d.getTime()) / 1000;
+ if (secs < 60) return 'just now';
+ if (secs < 3600) return Math.floor(secs / 60) + 'm ago';
+ if (secs < 86400) return Math.floor(secs / 3600) + 'h ago';
+ if (secs < 2592000) return Math.floor(secs / 86400) + 'd ago';
+ return d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+}
+
+async function call(path, opts) {
+ const r = await fetch(API + path, opts);
+ let d = null;
+ try { d = await r.json(); } catch (e) {}
+ if (r.status === 401) {
+  // The session is gone or was revoked by a password change. Clear it so the
+  // page renders as signed-out instead of retrying with a dead token.
+  localStorage.removeItem('cain_token');
+  localStorage.removeItem('cain_username');
+ }
+ if (!r.ok) {
+  const det = d && d.detail;
+  throw new Error(typeof det === 'string' ? det : (det ? JSON.stringify(det) : 'Request failed (' + r.status + ')'));
+ }
+ return d || {};
+}
+
+function signOut() {
+ localStorage.removeItem('cain_token');
+ localStorage.removeItem('cain_username');
+ location.href = '/';
+}
+
+function renderNav() {
+ const el = document.getElementById('navAuth');
+ if (token()) {
+  el.innerHTML = `<a class="btn sm" href="/profile">${esc(meName() || 'My profile')}</a>
+          <button class="btn sm" id="soBtn" type="button">Sign out</button>`;
+  document.getElementById('soBtn').onclick = signOut;
+ } else {
+  el.innerHTML = `<a class="btn sm" href="/login">Sign in</a>
+          <a class="btn sm primary" href="/signup">Create account</a>`;
+ }
+}
+
+/* --------------------------------------------------------------------------
+ * State
+ * ------------------------------------------------------------------------ */
+let PROFILE = null;   // the profile being viewed
+let IS_SELF = false;
+let TAB = 'works';
+
+const viewing = qs.get('u') || meName();
+
+async function load() {
+ renderNav();
+ if (!viewing) {
+  document.getElementById('head').innerHTML =
+   `<div class="empty" style="margin-top:40px">
+     <p style="margin:0 0 14px">Sign in to see your profile.</p>
+     <a class="btn primary" href="/login">Sign in</a>
+     <a class="btn" href="/signup">Create account</a>
+    </div>`;
+  return;
+ }
+ try {
+  // /me when it is your own profile: it carries the email address and
+  // verification state, which the public endpoint deliberately does not.
+  PROFILE = (token() && (!qs.get('u') || qs.get('u') === meName()))
+   ? await call('/me', { headers: authHdr() })
+   : await call('/users/' + encodeURIComponent(viewing), { headers: authHdr() });
+ } catch (e) {
+  document.getElementById('head').innerHTML =
+   `<div class="empty" style="margin-top:40px">${esc(e.message)}</div>`;
+  return;
+ }
+ IS_SELF = !!(token() && PROFILE.username === meName());
+ renderHead();
+ renderTabs();
+ renderPanel();
+}
+
+function renderHead() {
+ const p = PROFILE, s = p.stats || {};
+ document.title = (p.display_name || p.username) + ' · CAIN';
+ document.getElementById('head').innerHTML = `
+  <div class="phead">
+   <img class="avatar" src="${API}/users/${encodeURIComponent(p.username)}/avatar.svg" alt="">
+   <div class="who">
+    <h1>${esc(p.display_name || p.username)}</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+    <div class="handle">@${esc(p.username)} · joined ${esc(when(p.joined_at))}</div>
+    ${p.bio ? `<p class="bio">${esc(p.bio)}</p>` : ''}
+    <div class="stats">
+     <div><b>${s.works || 0}</b>works</div>
+     <div><b>${s.likes_received || 0}</b>likes received</div>
+     <div><b>${s.followers || 0}</b>followers</div>
+     <div><b>${s.following || 0}</b>following</div>
+    </div>
+    <div class="actions" id="pactions"></div>
+   </div>
+  </div>`;
+
+ const act = document.getElementById('pactions');
+ if (IS_SELF) {
+  act.innerHTML = `<a class="btn primary" href="#" id="newWork">Publish work</a>
+           <a class="btn" href="/community">Explore community</a>`;
+  document.getElementById('newWork').onclick = (e) => { e.preventDefault(); TAB = 'publish'; renderTabs(); renderPanel(); };
+ } else if (token()) {
+  const f = PROFILE.viewer_is_following;
+  act.innerHTML = `<button class="btn ${f ? '' : 'primary'}" id="fBtn">${f ? 'Following' : 'Follow'}</button>
+           <button class="btn" id="msgBtn">Message</button>`;
+  document.getElementById('fBtn').onclick = toggleFollow;
+  document.getElementById('msgBtn').onclick = () => { TAB = 'message'; renderTabs(); renderPanel(); };
+ } else {
+  act.innerHTML = `<a class="btn primary" href="/login?next=${encodeURIComponent(location.pathname + location.search)}">Sign in to follow</a>`;
+ }
+}
+
+async function toggleFollow() {
+ const btn = document.getElementById('fBtn');
+ const following = PROFILE.viewer_is_following;
+ btn.disabled = true;
+ try {
+  await call('/users/' + encodeURIComponent(PROFILE.username) + '/follow',
+        { method: following ? 'DELETE' : 'POST', headers: authHdr() });
+  PROFILE = await call('/users/' + encodeURIComponent(PROFILE.username), { headers: authHdr() });
+  renderHead();
+ } catch (e) {
+  btn.disabled = false;
+  alert(e.message);
+ }
+}
+
+function renderTabs() {
+ const tabs = [['works', 'Works'], ['followers', 'Followers'], ['following', 'Following']];
+ if (IS_SELF) tabs.push(['publish', 'Publish'], ['inbox', 'Inbox'], ['settings', 'Settings']);
+ if (!IS_SELF && token()) tabs.push(['message', 'Message']);
+ document.getElementById('tabs').innerHTML = tabs.map(
+  ([k, label]) => `<button data-tab="${k}" class="${TAB === k ? 'on' : ''}">${label}</button>`).join('');
+ document.querySelectorAll('.tabs button').forEach(b => {
+  b.onclick = () => { TAB = b.dataset.tab; renderTabs(); renderPanel(); };
+ });
+}
+
+function renderPanel() {
+ const el = document.getElementById('panel');
+ el.innerHTML = '<div class="empty">Loading…</div>';
+ ({
+  works: panelWorks, publish: panelPublish, settings: panelSettings,
+  followers: () => panelPeople('followers'), following: () => panelPeople('following'),
+  inbox: panelInbox, message: panelMessage,
+ }[TAB] || panelWorks)(el);
+}
+
+/* ------------------------------- works ---------------------------------- */
+function workCard(w) {
+ return `
+ <div class="work" data-id="${esc(w.work_id)}">
+  <div><span class="kind">${esc(w.kind)}</span></div>
+  <h3><a href="#" class="openWork" data-id="${esc(w.work_id)}">${esc(w.title)}</a></h3>
+  <p class="sum">${esc(w.summary || 'No summary.')}</p>
+  ${w.tags && w.tags.length ? `<div class="tags">${w.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
+  <div class="foot">
+   <span class="by">
+    <img src="${API}/users/${encodeURIComponent(w.author.username)}/avatar.svg" alt="">
+    <a href="/profile?u=${encodeURIComponent(w.author.username)}">${esc(w.author.display_name || w.author.username)}</a>
+   </span>
+   <button class="likebtn ${w.liked_by_viewer ? 'on' : ''}" data-id="${esc(w.work_id)}"
+       ${token() ? '' : 'disabled title="Sign in to like"'}>
+    ${w.liked_by_viewer ? '♥' : '♡'} <span>${w.likes}</span>
+   </button>
+   <button class="likebtn openWork" data-id="${esc(w.work_id)}" title="Comments">
+    💬 <span>${w.comments}</span>
+   </button>
+  </div>
+ </div>`;
+}
+
+function bindWorkCards(root) {
+ root.querySelectorAll('.likebtn[data-id]:not(.openWork)').forEach(b => {
+  b.onclick = async () => {
+   if (!token()) return;
+   b.disabled = true;
+   const on = b.classList.contains('on');
+   try {
+    const w = await call('/works/' + b.dataset.id + '/like',
+               { method: on ? 'DELETE' : 'POST', headers: authHdr() });
+    b.classList.toggle('on', w.liked_by_viewer);
+    b.innerHTML = (w.liked_by_viewer ? '♥' : '♡') + ' <span>' + w.likes + '</span>';
+   } catch (e) { alert(e.message); }
+   b.disabled = false;
+  };
+ });
+ root.querySelectorAll('.openWork').forEach(a => {
+  a.onclick = (e) => { e.preventDefault(); openWork(a.dataset.id); };
+ });
+}
+
+async function panelWorks(el) {
+ try {
+  const d = await call('/works?author=' + encodeURIComponent(PROFILE.username) + '&limit=60',
+             { headers: authHdr() });
+  if (!d.works.length) {
+   el.innerHTML = `<div class="empty">
+    ${IS_SELF ? 'You have not published anything yet.' : esc(PROFILE.username) + ' has not published anything yet.'}
+    ${IS_SELF ? '<div style="margin-top:14px"><button class="btn primary" id="pub">Publish your first work</button></div>' : ''}
+   </div>`;
+   if (IS_SELF) document.getElementById('pub').onclick = () => { TAB = 'publish'; renderTabs(); renderPanel(); };
+   return;
+  }
+  el.innerHTML = `<div class="works">${d.works.map(workCard).join('')}</div>`;
+  bindWorkCards(el);
+ } catch (e) { el.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+
+/* ------------------------------- publish -------------------------------- */
+async function panelPublish(el) {
+ let kinds = ['model', 'dataset', 'notebook', 'paper', 'agent', 'app', 'benchmark'];
+ try { kinds = (await call('/work-kinds')).kinds || kinds; } catch (e) {}
+ el.innerHTML = `
+  <div class="formcard">
+   <h2>Publish work</h2>
+   <p class="sub">Share a model, dataset, notebook, paper, agent or benchmark. Anyone can see it, follow you and comment.</p>
+   <form id="wf" novalidate>
+    <div class="grid2">
+     <div>
+      <label for="wt">Title</label>
+      <input id="wt" maxlength="120" required>
+     </div>
+     <div>
+      <label for="wk">Kind</label>
+      <select id="wk">${kinds.map(k => `<option value="${esc(k)}">${esc(k)}</option>`).join('')}</select>
+     </div>
+    </div>
+    <label for="ws">Summary</label>
+    <input id="ws" maxlength="280" placeholder="One line describing what it does">
+    <label for="wl">Link <span style="color:var(--muted-dim);font-weight:400">(optional)</span></label>
+    <input id="wl" placeholder="https://…">
+    <div class="hint">Must be a full http:// or https:// URL.</div>
+    <label for="wg">Tags <span style="color:var(--muted-dim);font-weight:400">(optional)</span></label>
+    <input id="wg" placeholder="rag, evaluation, llama">
+    <div class="hint">Comma separated, up to 8.</div>
+    <label for="wb">Details <span style="color:var(--muted-dim);font-weight:400">(optional)</span></label>
+    <textarea id="wb" maxlength="20000" placeholder="What it is, how to use it, what it is good at, what it is not."></textarea>
+    <button class="btn primary" type="submit" style="margin-top:18px">Publish</button>
+   </form>
+   <div class="msg" id="wm"></div>
+  </div>`;
+ const m = document.getElementById('wm');
+ document.getElementById('wf').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector('button');
+  const title = document.getElementById('wt').value.trim();
+  m.className = 'msg';
+  if (title.length < 3) { m.className = 'msg err'; m.textContent = 'Title must be at least 3 characters.'; return; }
+  btn.disabled = true; btn.textContent = 'Publishing…';
+  try {
+   await call('/works', {
+    method: 'POST', headers: jsonHdr(),
+    body: JSON.stringify({
+     title, kind: document.getElementById('wk').value,
+     summary: document.getElementById('ws').value.trim() || null,
+     link: document.getElementById('wl').value.trim() || null,
+     body: document.getElementById('wb').value.trim() || null,
+     tags: document.getElementById('wg').value.split(',').map(t => t.trim()).filter(Boolean),
+    }),
+   });
+   PROFILE = await call('/me', { headers: authHdr() });
+   renderHead();
+   TAB = 'works'; renderTabs(); renderPanel();
+  } catch (e) {
+   m.className = 'msg err'; m.textContent = e.message;
+   btn.disabled = false; btn.textContent = 'Publish';
+  }
+ };
+}
+
+/* ------------------------------- people --------------------------------- */
+async function panelPeople(which) {
+ const el = document.getElementById('panel');
+ try {
+  const d = await call('/users/' + encodeURIComponent(PROFILE.username) + '/' + which);
+  const list = d[which] || [];
+  if (!list.length) { el.innerHTML = `<div class="empty">No ${which} yet.</div>`; return; }
+  el.innerHTML = `<div class="people">${list.map(u => `
+   <div class="person">
+    <img src="${API}/users/${encodeURIComponent(u.username)}/avatar.svg" alt="">
+    <div><a href="/profile?u=${encodeURIComponent(u.username)}">${esc(u.display_name || u.username)}</a>
+    <div style="color:var(--muted);font-size:.78rem;font-family:var(--mono)">@${esc(u.username)}</div></div>
+   </div>`).join('')}</div>`;
+ } catch (e) { el.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+
+/* ------------------------------ settings -------------------------------- */
+async function panelSettings(el) {
+ let rec = null, email = null;
+ try { rec = await call('/recovery-codes/status', { headers: authHdr() }); } catch (e) {}
+ try { email = await call('/email-status'); } catch (e) {}
+
+ el.innerHTML = `
+  <div class="formcard">
+   <h2>Your profile</h2>
+   <p class="sub">This is what other engineers see.</p>
+   <form id="pf" novalidate>
+    <label for="dn">Display name</label>
+    <input id="dn" maxlength="80" value="${esc(PROFILE.display_name || '')}">
+    <label for="bio">Bio</label>
+    <textarea id="bio" maxlength="500">${esc(PROFILE.bio || '')}</textarea>
+    <div class="hint">Up to 500 characters.</div>
+    <button class="btn primary" type="submit" style="margin-top:16px">Save changes</button>
+   </form>
+   <div class="msg" id="pm"></div>
+  </div>
+
+  <div class="formcard" style="margin-top:18px">
+   <h2>Email</h2>
+   <p class="sub">${esc(PROFILE.email || '')}</p>
+   <div class="msg info" style="display:block">
+    ${PROFILE.email_verified
+     ? 'Your email address is confirmed.'
+     : 'Your email address is not confirmed yet.' +
+      (email && email.can_deliver === false
+       ? ' Outbound email is not configured on this deployment, so no confirmation message can be sent right now. Your account works normally — keep your recovery codes safe, since they are how you would reset your password.'
+       : '')}
+   </div>
+   ${(!PROFILE.email_verified && email && email.can_deliver) ?
+    '<button class="btn" id="resend" style="margin-top:12px">Resend confirmation email</button>' : ''}
+   <div class="msg" id="em"></div>
+  </div>
+
+  <div class="formcard" style="margin-top:18px">
+   <h2>Recovery codes</h2>
+   <p class="sub">Each code works once to reset your password without email.</p>
+   <div class="msg ${rec && rec.low ? 'err' : 'info'}" style="display:block">
+    ${rec ? esc(rec.remaining) + ' code' + (rec.remaining === 1 ? '' : 's') + ' remaining.' +
+        (rec.low ? ' That is running low — regenerate a fresh set.' : '')
+       : 'Could not read your recovery code status.'}
+   </div>
+   <button class="btn" id="regen" style="margin-top:12px">Regenerate codes</button>
+   <div class="hint">Regenerating invalidates every existing code immediately.</div>
+   <div id="newCodes"></div>
+   <div class="msg" id="rm"></div>
+  </div>
+
+  <div class="formcard" style="margin-top:18px">
+   <h2>Session</h2>
+   <p class="sub">Signed in as @${esc(PROFILE.username)}.</p>
+   <button class="btn" id="so">Sign out</button>
+  </div>`;
+
+ const pm = document.getElementById('pm');
+ document.getElementById('pf').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector('button');
+  btn.disabled = true; btn.textContent = 'Saving…';
+  pm.className = 'msg';
+  try {
+   await call('/me', {
+    method: 'PUT', headers: jsonHdr(),
+    body: JSON.stringify({
+     display_name: document.getElementById('dn').value.trim() || null,
+     bio: document.getElementById('bio').value.trim() || null,
+    }),
+   });
+   PROFILE = await call('/me', { headers: authHdr() });
+   renderHead();
+   pm.className = 'msg ok'; pm.textContent = 'Profile updated.';
+  } catch (e) { pm.className = 'msg err'; pm.textContent = e.message; }
+  btn.disabled = false; btn.textContent = 'Save changes';
+ };
+
+ const resend = document.getElementById('resend');
+ if (resend) resend.onclick = async () => {
+  const em = document.getElementById('em');
+  resend.disabled = true;
+  try {
+   const d = await call('/verify-email/resend', {
+    method: 'POST', headers: jsonHdr(),
+    body: JSON.stringify({ email: PROFILE.email }),
+   });
+   em.className = 'msg ' + (d.email_delivered === false ? 'info' : 'ok');
+   em.textContent = d.email_delivered === false
+    ? 'Email delivery is not configured on this deployment, so nothing was sent.'
+    : 'Confirmation email sent.';
+  } catch (e) { em.className = 'msg err'; em.textContent = e.message; }
+  resend.disabled = false;
+ };
+
+ document.getElementById('regen').onclick = async () => {
+  if (!confirm('Regenerate recovery codes? Every existing code stops working immediately.')) return;
+  const rm = document.getElementById('rm');
+  try {
+   const d = await call('/recovery-codes/regenerate', { method: 'POST', headers: authHdr() });
+   const codes = d.recovery_codes || [];
+   document.getElementById('newCodes').innerHTML = `
+    <div class="msg ok" style="display:block;margin-top:12px">
+     Save these now — they are shown once.
+    </div>
+    <ol style="font-family:var(--mono);font-size:.85rem;columns:2;padding-left:22px">
+     ${codes.map(c => '<li>' + esc(c) + '</li>').join('')}
+    </ol>`;
+   rm.className = 'msg';
+  } catch (e) { rm.className = 'msg err'; rm.textContent = e.message; }
+ };
+
+ document.getElementById('so').onclick = signOut;
+}
+
+/* ------------------------------- messages -------------------------------- */
+async function panelInbox(el) {
+ try {
+  const d = await call('/messages/inbox', { headers: authHdr() });
+  if (!d.messages.length) { el.innerHTML = '<div class="empty">No messages yet.</div>'; return; }
+  el.innerHTML = `<div style="max-width:760px">${d.messages.map(msg => `
+   <div class="comment" style="border-top:1px solid var(--border-soft)">
+    <img src="${API}/users/${encodeURIComponent(msg.from_username)}/avatar.svg" alt="">
+    <div class="cbody">
+     <div class="cmeta"><a href="/profile?u=${encodeURIComponent(msg.from_username)}">@${esc(msg.from_username)}</a> · ${esc(when(msg.sent_at || msg.created_at))}</div>
+     <p class="ctext">${esc(msg.body)}</p>
+    </div>
+   </div>`).join('')}</div>`;
+ } catch (e) { el.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+
+function panelMessage(el) {
+ el.innerHTML = `
+  <div class="formcard">
+   <h2>Message @${esc(PROFILE.username)}</h2>
+   <p class="sub">They will see this in their inbox.</p>
+   <textarea id="mb" maxlength="4000" placeholder="Write your message…"></textarea>
+   <button class="btn primary" id="ms" style="margin-top:14px">Send message</button>
+   <div class="msg" id="mm"></div>
+  </div>`;
+ const mm = document.getElementById('mm');
+ document.getElementById('ms').onclick = async () => {
+  const body = document.getElementById('mb').value.trim();
+  if (!body) { mm.className = 'msg err'; mm.textContent = 'Write something first.'; return; }
+  try {
+   await call('/messages', {
+    method: 'POST', headers: jsonHdr(),
+    body: JSON.stringify({ to_username: PROFILE.username, body }),
+   });
+   document.getElementById('mb').value = '';
+   mm.className = 'msg ok'; mm.textContent = 'Message sent.';
+  } catch (e) { mm.className = 'msg err'; mm.textContent = e.message; }
+ };
+}
+
+/* ---------------------------- work detail -------------------------------- */
+const dlg = document.getElementById('dlg'), dlgIn = document.getElementById('dlgIn');
+
+async function openWork(id) {
+ dlgIn.innerHTML = '<p>Loading…</p>';
+ if (!dlg.open) dlg.showModal();
+ try {
+  const w = await call('/works/' + id, { headers: authHdr() });
+  const c = await call('/works/' + id + '/comments', { headers: authHdr() });
+  dlgIn.innerHTML = `
+   <button class="closex" id="cx" aria-label="Close">&times;</button>
+   <span class="kind" style="display:inline-block;font-family:var(--mono);font-size:.64rem;
+      letter-spacing:.1em;text-transform:uppercase;color:var(--accent);
+      border:1px solid var(--accent);border-radius:999px;padding:1px 8px">${esc(w.kind)}</span>
+   <h2>${esc(w.title)}</h2>
+   <div style="color:var(--muted);font-size:.85rem">
+    by <a href="/profile?u=${encodeURIComponent(w.author.username)}">${esc(w.author.display_name || w.author.username)}</a>
+    · ${esc(when(w.created_at))}
+   </div>
+   ${w.summary ? `<p style="color:var(--text-dim);margin-top:12px">${esc(w.summary)}</p>` : ''}
+   ${w.link ? `<p><a href="${esc(w.link)}" target="_blank" rel="noopener nofollow">${esc(w.link)}</a></p>` : ''}
+   ${w.tags && w.tags.length ? `<div class="tags" style="display:flex;gap:5px;flex-wrap:wrap;margin:10px 0">
+    ${w.tags.map(t => `<span style="font-size:.7rem;color:var(--muted-dim);border:1px solid var(--border-soft);border-radius:999px;padding:1px 8px">${esc(t)}</span>`).join('')}</div>` : ''}
+   ${w.body ? `<p style="white-space:pre-wrap;overflow-wrap:anywhere;margin-top:14px">${esc(w.body)}</p>` : ''}
+
+   <div style="display:flex;gap:14px;align-items:center;margin:18px 0 4px">
+    <button class="likebtn ${w.liked_by_viewer ? 'on' : ''}" id="dlgLike"
+        ${token() ? '' : 'disabled title="Sign in to like"'}>
+     ${w.liked_by_viewer ? '♥' : '♡'} <span>${w.likes}</span>
+    </button>
+    ${w.is_owner ? '<button class="btn sm" id="delWork">Delete</button>' : ''}
+   </div>
+
+   <h3 style="margin:20px 0 0;font-size:1rem">${c.comments.length} comment${c.comments.length === 1 ? '' : 's'}</h3>
+   <div id="clist">${c.comments.map(cm => `
+    <div class="comment">
+     <img src="${API}/users/${encodeURIComponent(cm.author.username)}/avatar.svg" alt="">
+     <div class="cbody">
+      <div class="cmeta">
+       <a href="/profile?u=${encodeURIComponent(cm.author.username)}">${esc(cm.author.display_name || cm.author.username)}</a>
+       · ${esc(when(cm.created_at))}
+       ${(cm.is_owner || w.is_owner) ? `· <a href="#" class="delC" data-id="${esc(cm.comment_id)}">delete</a>` : ''}
+      </div>
+      <p class="ctext">${esc(cm.body)}</p>
+     </div>
+    </div>`).join('')}</div>
+
+   ${token() ? `
+    <textarea id="cnew" maxlength="2000" placeholder="Add a comment…" style="margin-top:14px"></textarea>
+    <button class="btn primary" id="cpost" style="margin-top:10px">Comment</button>
+    <div class="msg" id="cm"></div>`
+   : `<p style="margin-top:14px"><a href="/login?next=${encodeURIComponent(location.pathname + location.search)}">Sign in</a> to like or comment.</p>`}`;
+
+  document.getElementById('cx').onclick = () => dlg.close();
+
+  const like = document.getElementById('dlgLike');
+  if (like && token()) like.onclick = async () => {
+   like.disabled = true;
+   const on = like.classList.contains('on');
+   try {
+    const r = await call('/works/' + id + '/like', { method: on ? 'DELETE' : 'POST', headers: authHdr() });
+    like.classList.toggle('on', r.liked_by_viewer);
+    like.innerHTML = (r.liked_by_viewer ? '♥' : '♡') + ' <span>' + r.likes + '</span>';
+   } catch (e) { alert(e.message); }
+   like.disabled = false;
+  };
+
+  const del = document.getElementById('delWork');
+  if (del) del.onclick = async () => {
+   if (!confirm('Delete this work? Its likes and comments go with it.')) return;
+   try {
+    await call('/works/' + id, { method: 'DELETE', headers: authHdr() });
+    dlg.close();
+    PROFILE = await call('/me', { headers: authHdr() });
+    renderHead(); renderPanel();
+   } catch (e) { alert(e.message); }
+  };
+
+  const post = document.getElementById('cpost');
+  if (post) post.onclick = async () => {
+   const body = document.getElementById('cnew').value.trim();
+   const cmEl = document.getElementById('cm');
+   if (!body) { cmEl.className = 'msg err'; cmEl.textContent = 'Write something first.'; return; }
+   post.disabled = true;
+   try {
+    await call('/works/' + id + '/comments', {
+     method: 'POST', headers: jsonHdr(), body: JSON.stringify({ body }),
+    });
+    openWork(id);      // reload so the new comment and count are real
+   } catch (e) { cmEl.className = 'msg err'; cmEl.textContent = e.message; post.disabled = false; }
+  };
+
+  dlgIn.querySelectorAll('.delC').forEach(a => {
+   a.onclick = async (e) => {
+    e.preventDefault();
+    if (!confirm('Delete this comment?')) return;
+    try {
+     await call('/works/' + id + '/comments/' + a.dataset.id, { method: 'DELETE', headers: authHdr() });
+     openWork(id);
+    } catch (err) { alert(err.message); }
+   };
+  });
+ } catch (e) {
+  dlgIn.innerHTML = `<button class="closex" id="cx">&times;</button><p>${esc(e.message)}</p>`;
+  document.getElementById('cx').onclick = () => dlg.close();
+ }
+}
+
+load();
+</script>
+</body>
+</html>

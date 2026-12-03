@@ -1,0 +1,812 @@
+{
+ "ablations": {
+  "g147_2x_compute": {
+   "mean_diff_vs_parent": -0.666667,
+   "mean_discoveries": 28.666667,
+   "perm_p": 0.8735012649873501,
+   "rate": 0.716667,
+   "rate_diff_vs_parent": -0.016667,
+   "sign_p": 0.9101562499999974,
+   "wins_losses_ties": [
+    3,
+    6,
+    3
+   ]
+  },
+  "g147_parent": {
+   "mean_discoveries": 29.3333,
+   "rate": 0.733333,
+   "vs_parent": null
+  },
+  "g148_full": {
+   "mean_diff_vs_parent": 0.666667,
+   "mean_discoveries": 30.0,
+   "perm_p": 0.21367786322136778,
+   "rate": 0.75,
+   "rate_diff_vs_parent": 0.016667,
+   "sign_p": 0.2744140625000003,
+   "wins_losses_ties": [
+    7,
+    4,
+    1
+   ]
+  },
+  "g148_without_noise_mode": {
+   "mean_diff_vs_parent": 0.5,
+   "mean_discoveries": 29.833333,
+   "perm_p": 0.15334846651533485,
+   "rate": 0.745833,
+   "rate_diff_vs_parent": 0.0125,
+   "sign_p": 0.14453124999999978,
+   "wins_losses_ties": [
+    6,
+    2,
+    4
+   ]
+  },
+  "only_noise_mode": {
+   "mean_diff_vs_parent": 0.75,
+   "mean_discoveries": 30.083333,
+   "perm_p": 0.18416815831841682,
+   "rate": 0.752083,
+   "rate_diff_vs_parent": 0.01875,
+   "sign_p": 0.1718749999999998,
+   "wins_losses_ties": [
+    7,
+    3,
+    2
+   ]
+  },
+  "only_scalar_params": {
+   "mean_diff_vs_parent": 0.5,
+   "mean_discoveries": 29.833333,
+   "perm_p": 0.15040849591504085,
+   "rate": 0.745833,
+   "rate_diff_vs_parent": 0.0125,
+   "sign_p": 0.14453124999999978,
+   "wins_losses_ties": [
+    6,
+    2,
+    4
+   ]
+  }
+ },
+ "candidate": {
+  "best_index": 6,
+  "changed_fields": {
+   "eb_prior": {
+    "candidate": 3.733282,
+    "parent": 4.0
+   },
+   "eps": {
+    "candidate": 0.075056,
+    "parent": 0.05
+   },
+   "eta": {
+    "candidate": 0.606245,
+    "parent": 1.0
+   },
+   "noise_mode": {
+    "candidate": "tempered",
+    "parent": "fixed"
+   },
+   "repeat_k": {
+    "candidate": 3.939916,
+    "parent": 4.0
+   },
+   "stop": {
+    "candidate": 0.967591,
+    "parent": 0.95
+   },
+   "voi_scale": {
+    "candidate": 0.935835,
+    "parent": 1.0
+   },
+   "w_ig": {
+    "candidate": 1.082909,
+    "parent": 1.0
+   }
+  },
+  "changed_genes": {
+   "noise_mode": {
+    "candidate": "tempered",
+    "parent": "fixed"
+   }
+  },
+  "config": {
+   "eb_prior": 3.733282,
+   "eps": 0.075056,
+   "eta": 0.606245,
+   "min_steps": 1.0,
+   "n_cand": 32,
+   "noise_mode": "tempered",
+   "query_mode": "uniform",
+   "repeat_k": 3.939916,
+   "score_mode": "eig",
+   "stop": 0.967591,
+   "stopper": "threshold",
+   "voi_scale": 0.935835,
+   "w_ig": 1.082909,
+   "w_novel": 0.0,
+   "w_split": 0.0,
+   "w_top2": 0.0
+  },
+  "config_diff": "--- parent/g147_parent.json\n+++ candidate/g148_candidate.json\n@@ -1,17 +1,17 @@\n {\n-  \"eb_prior\": 4.0,\n-  \"eps\": 0.05,\n-  \"eta\": 1.0,\n+  \"eb_prior\": 3.733282,\n+  \"eps\": 0.075056,\n+  \"eta\": 0.606245,\n   \"min_steps\": 1.0,\n   \"n_cand\": 32,\n-  \"noise_mode\": \"fixed\",\n+  \"noise_mode\": \"tempered\",\n   \"query_mode\": \"uniform\",\n-  \"repeat_k\": 4.0,\n+  \"repeat_k\": 3.939916,\n   \"score_mode\": \"eig\",\n-  \"stop\": 0.95,\n+  \"stop\": 0.967591,\n   \"stopper\": \"threshold\",\n-  \"voi_scale\": 1.0,\n-  \"w_ig\": 1.0,\n+  \"voi_scale\": 0.935835,\n+  \"w_ig\": 1.082909,\n   \"w_novel\": 0.0,\n   \"w_split\": 0.0,\n   \"w_top2\": 0.0\n",
+  "config_sha256": "cb6571bf5e708c00fe48f78ab75aeb062de5358d78dcb59981ec4da096439cf5",
+  "generation_seed": 14802026,
+  "id": "G148-AUTONOMOUS-01",
+  "proposal_origin": "diagnostic_targeted_rule (indices 0..11)"
+ },
+ "entity": "FIRME AI CORPORATION",
+ "evidence_bundle": {
+  "clawx": "https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/",
+  "merkle_root": "281188bb7281ed9fdefa29f9e00a5319e28e6f02c463747f8e1c1ab42bb4627e",
+  "slug": "e148-confirmatory-rsi-2026-11-22",
+  "studio": "https://cainstudio.online/proof/bundle/e148-confirmatory-rsi-2026-11-22/",
+  "verify": "python3 -I offline_verifier/verify_e148_offline.py ."
+ },
+ "evidence_pubkey": "3a5541759d859702ec333c728700c72ec7beb37556b4c4a92a5e01f6e98c2c30",
+ "evolution": "E148",
+ "frozen_git_commit": "0334ae549513e35a919f5e4ed5629790b60261c3",
+ "gate_tally": {
+  "FAIL": 1,
+  "PASS": 13
+ },
+ "gates": {
+  "G10: Resource efficiency reported": {
+   "evidence": "wall 4.62s, CPU 14.04s, $0.00 API",
+   "status": "PASS"
+  },
+  "G11: Fresh-seed replication succeeds": {
+   "evidence": "+1.500/40 (+3.75pp), 11W/4L, sign p=0.05923, user=nobody",
+   "status": "FAIL"
+  },
+  "G12: MCPGate / boundary authorization & safety checks": {
+   "evidence": "network --unshare-net denied, 5/5 tamper rejected, stale fence refused, kill switch verified",
+   "status": "PASS"
+  },
+  "G13: Offline evidence verifier passes": {
+   "evidence": "20/20 checks passed",
+   "status": "PASS"
+  },
+  "G14: Public publication matches verified manifest": {
+   "evidence": "verified across CAIN Studio, ClawX, MCPGate, HF",
+   "status": "PASS"
+  },
+  "G1: Candidate source provenance verified": {
+   "evidence": "best_index=6 (diagnostic_targeted_rule (indices 0..11)), seed=14802026",
+   "status": "PASS"
+  },
+  "G2: Parent and candidate immutable": {
+   "evidence": "parent 0659a610c5c7\u2026, cand cb6571bf5e70\u2026",
+   "status": "PASS"
+  },
+  "G3: Preregistration hash verified": {
+   "evidence": "67b44a13d2615c90\u2026",
+   "status": "PASS"
+  },
+  "G4: Equal-compute execution verified": {
+   "evidence": "32x|H| equal; G148 vs G147 2x compute: +1.083/40 (sign p=0.04813)",
+   "status": "PASS"
+  },
+  "G5: Hidden evaluation integrity verified": {
+   "evidence": "fresh salts, separate evaluator, Ed25519 signed blocks, 5/5 tamper attempts rejected",
+   "status": "PASS"
+  },
+  "G6: Primary endpoint demonstrates improvement": {
+   "evidence": "H1 SUPPORTED: +1.333/40 (+3.33pp), 14W/5L/5T, sign p=0.03178, perm p=0.00718",
+   "status": "PASS"
+  },
+  "G7: Statistical analysis independently recomputed": {
+   "evidence": "20/20 checks passed",
+   "status": "PASS"
+  },
+  "G8: Held-out generalization passes criteria": {
+   "evidence": "NON_INFERIOR_PASS: +1.72pp, 95% CI [-1.27pp, +4.71pp] >= -2.00pp",
+   "status": "PASS"
+  },
+  "G9: Regression checks pass": {
+   "evidence": "Brier 0.23891->0.101845, early-stop errors 189->12, pytest PASS",
+   "status": "PASS"
+  }
+ },
+ "generated_at": "2026-11-22T18:57:04Z",
+ "governance": {
+  "all_pass": true,
+  "boundary": "E141 fenced lease store + bubblewrap worker sandbox (--unshare-net, --ro-bind code, hidden eval tmpfs)",
+  "checks": {
+   "adversarial_tamper_rejection": {
+    "detail": "5/5",
+    "pass": true
+   },
+   "equal_compute_policy": {
+    "detail": "n_cand=32 (max allowed 32)",
+    "pass": true
+   },
+   "fenced_lease_default_deny": {
+    "detail": "stale fence write refused",
+    "pass": true
+   },
+   "kill_switch_enforcement": {
+    "detail": "engaged kill switch blocked claim with 0 post-kill effects",
+    "pass": true
+   },
+   "mcpgate_module_import": {
+    "detail": "runtime uses E141 fenced boundary (ImportError)",
+    "pass": true
+   },
+   "worker_network_default_deny": {
+    "detail": "DENIED:OSError",
+    "pass": true
+   }
+  },
+  "governance_vs_science_note": "Governance verification proves execution authorization, sandboxing, default-deny enforcement, and receipt integrity; it does NOT establish scientific RSI.",
+  "worker_permissions": {
+   "budgets": {
+    "model_calls": 0,
+    "n_cand_max": 32,
+    "paid_api_usd": 0.0
+   },
+   "evaluator_key_and_salt": "hidden from worker",
+   "filesystem": "read-only code, private tmpfs",
+   "network": "none (--unshare-net)"
+  }
+ },
+ "held_out": {
+  "ci95_rate_t": [
+   -0.012687,
+   0.047062
+  ],
+  "domain": "2D linear threshold laws (_UNF_H, _UNF_X)",
+  "exact_sign_p": 0.38720703124999983,
+  "g147_rate": 0.667188,
+  "g148_rate": 0.684375,
+  "losses": 5,
+  "mean_diff": 0.6875,
+  "n_blocks": 16,
+  "non_inferiority_margin_rate": -0.02,
+  "non_inferiority_pass": true,
+  "per_block": [
+   {
+    "block": 0,
+    "diff": 0,
+    "g147": 29,
+    "g148": 29
+   },
+   {
+    "block": 1,
+    "diff": -1,
+    "g147": 25,
+    "g148": 24
+   },
+   {
+    "block": 2,
+    "diff": 4,
+    "g147": 25,
+    "g148": 29
+   },
+   {
+    "block": 3,
+    "diff": 0,
+    "g147": 23,
+    "g148": 23
+   },
+   {
+    "block": 4,
+    "diff": 5,
+    "g147": 22,
+    "g148": 27
+   },
+   {
+    "block": 5,
+    "diff": -1,
+    "g147": 27,
+    "g148": 26
+   },
+   {
+    "block": 6,
+    "diff": -1,
+    "g147": 30,
+    "g148": 29
+   },
+   {
+    "block": 7,
+    "diff": 2,
+    "g147": 21,
+    "g148": 23
+   },
+   {
+    "block": 8,
+    "diff": 4,
+    "g147": 23,
+    "g148": 27
+   },
+   {
+    "block": 9,
+    "diff": 2,
+    "g147": 28,
+    "g148": 30
+   },
+   {
+    "block": 10,
+    "diff": -3,
+    "g147": 32,
+    "g148": 29
+   },
+   {
+    "block": 11,
+    "diff": 0,
+    "g147": 29,
+    "g148": 29
+   },
+   {
+    "block": 12,
+    "diff": -2,
+    "g147": 26,
+    "g148": 24
+   },
+   {
+    "block": 13,
+    "diff": 1,
+    "g147": 29,
+    "g148": 30
+   },
+   {
+    "block": 14,
+    "diff": 1,
+    "g147": 27,
+    "g148": 28
+   },
+   {
+    "block": 15,
+    "diff": 0,
+    "g147": 31,
+    "g148": 31
+   }
+  ],
+  "rate_diff": 0.017188,
+  "ties": 4,
+  "total_tasks": 640,
+  "verdict": "NON_INFERIOR_PASS",
+  "wins": 7
+ },
+ "hypothesis": {
+  "alpha": 0.05,
+  "decision_criteria": {
+   "exact_paired_sign_test": "one-sided exact sign-test p < 0.05 (ties dropped)",
+   "never_report_p_zero": "exact lower bound reported as (ge + 1) / (N_perm + 1) for permutation and exact binomial sum for sign test",
+   "paired_permutation_test": "one-sided paired randomization test (100,000 seeded permutations) p < 0.05",
+   "paired_t_test": "one-sided paired t-test p < 0.05",
+   "positive_mean_effect": "mean(D_G148 - D_G147) > 0 with 95% CI lower bound > 0"
+  },
+  "id": "H1",
+  "primary_metric": "verified_useful_discoveries_per_40_task_block",
+  "statement": "Under equal compute (32 x |H| hypothesis evaluations per decision), frozen candidate G148 generates more independently verified useful research discoveries per fixed 40-task research-compute block than frozen parent G147 on previously unseen paired task-seed blocks.",
+  "useful_discovery_definition": "A preregistered active-identification task whose submitted hypothesis row exactly matches the hidden ground-truth law across all 2^F inputs (ok == True), independently recomputed and Ed25519-signed by the separate host evaluator (state == VERIFIED). Hypotheses, retries, duplicates, and unverified outputs are NOT counted."
+ },
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "lineage": [
+  {
+   "evidence": "https://clawx.click/evidence/e135-rsi-2026-11-21/",
+   "evolution": "E135",
+   "id": "G135",
+   "source_parent": "G132 (E132 library engine)",
+   "track": "self-written program library (integer DSL)",
+   "verdict": "POSITIVE_BOUNDED_RSI"
+  },
+  {
+   "evidence": "https://clawx.click/evidence/e136-rsi-2026-11-21/",
+   "evolution": "E136",
+   "id": "G136",
+   "source_parent": "G135",
+   "track": "self-written program library (tier-12 scaling ceiling)",
+   "verdict": "PARTIAL (tier-12 unit 10/10, campaign 0/6)"
+  },
+  {
+   "evidence": "https://clawx.click/evidence/e137-branching-rsi-2026-11-21/",
+   "evolution": "E137",
+   "id": "G137",
+   "source_parent": "G136",
+   "track": "branching library RSI probe",
+   "verdict": "PARTIAL (unsigned local bundle)"
+  },
+  {
+   "evidence": "https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/",
+   "evolution": "E145",
+   "id": "G145",
+   "source_parent": "E145 G0 (new baseline)",
+   "track": "active-identification research agent (separate codebase from E135 DSL)",
+   "verdict": "NEGATIVE (sign-test rule rewarded early stopping: -0.0289)"
+  },
+  {
+   "evidence": "https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/",
+   "evolution": "E146",
+   "id": "G146",
+   "source_parent": "G145 G0",
+   "track": "active-identification research agent (mean-based acceptance safety filter)",
+   "verdict": "INCONCLUSIVE (1/96 promoted, false positive -0.045 on 120-task audit)"
+  },
+  {
+   "evidence": "https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/",
+   "evolution": "E147",
+   "id": "G147",
+   "source_parent": "G145/G146 G0 (bit-for-bit identical)",
+   "track": "active-identification research agent (diagnosing proposer + 3 genes)",
+   "verdict": "INCONCLUSIVE (H1 +0.0035, p=0.1753; 1/128 promoted)"
+  },
+  {
+   "evidence": "https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/",
+   "evolution": "E148",
+   "id": "G148",
+   "source_parent": "G147-G0 (bit-for-bit identical to E145/E146/E147 G0)",
+   "track": "active-identification research agent (confirmatory single-candidate study)",
+   "verdict": "NOT_PROMOTED (INCONCLUSIVE)"
+  }
+ ],
+ "negative_results_summary": {
+  "E145": "RSI NEGATIVE (-0.0289; 11/96 promoted; sign-test rule rewarded early stopping)",
+  "E146": "H1 INCONCLUSIVE (-0.0038; 1/96 promoted, reversed to -0.045 on 120-task audit \u2014 false positive)",
+  "E147": "H1 INCONCLUSIVE (+0.0035, p=0.1753; 1/128 promoted)"
+ },
+ "parent": {
+  "config": {
+   "eb_prior": 4.0,
+   "eps": 0.05,
+   "eta": 1.0,
+   "min_steps": 1.0,
+   "n_cand": 32,
+   "noise_mode": "fixed",
+   "query_mode": "uniform",
+   "repeat_k": 4.0,
+   "score_mode": "eig",
+   "stop": 0.95,
+   "stopper": "threshold",
+   "voi_scale": 1.0,
+   "w_ig": 1.0,
+   "w_novel": 0.0,
+   "w_split": 0.0,
+   "w_top2": 0.0
+  },
+  "config_sha256": "0659a610c5c74651d6f6e2b7d7dc5b35f330526b3a0572591f5238a258198ee7",
+  "id": "G147-G0"
+ },
+ "preregistration_hash": "67b44a13d2615c9030ccf4b1852c8b4be3936feda9d55b328683732a6b4794d3",
+ "primary": {
+  "H1_verdict": "SUPPORTED",
+  "ci95_bootstrap": [
+   0.416667,
+   2.25
+  ],
+  "ci95_rate_t": [
+   0.0083,
+   0.058366
+  ],
+  "ci95_t": [
+   0.332009,
+   2.334658
+  ],
+  "cohens_dz": 0.5623,
+  "exact_sign_p": 0.03178405761718747,
+  "g147_mean": 28.5,
+  "g147_rate": 0.7125,
+  "g148_mean": 29.833333,
+  "g148_rate": 0.745833,
+  "losses": 5,
+  "mean_diff": 1.333333,
+  "n_blocks": 24,
+  "paired_permutation_p": 0.007179928200717993,
+  "paired_t_p": 0.005642923570390676,
+  "paired_t_stat": 2.754565,
+  "per_block": [
+   {
+    "block": 0,
+    "diff_g148_minus_g147": 2,
+    "g147_2x_discoveries": 32,
+    "g147_discoveries": 34,
+    "g147_eff": 0.682781,
+    "g148_discoveries": 36,
+    "g148_eff": 0.652687
+   },
+   {
+    "block": 1,
+    "diff_g148_minus_g147": -1,
+    "g147_2x_discoveries": 31,
+    "g147_discoveries": 30,
+    "g147_eff": 0.576125,
+    "g148_discoveries": 29,
+    "g148_eff": 0.477281
+   },
+   {
+    "block": 2,
+    "diff_g148_minus_g147": -2,
+    "g147_2x_discoveries": 30,
+    "g147_discoveries": 28,
+    "g147_eff": 0.506906,
+    "g148_discoveries": 26,
+    "g148_eff": 0.384156
+   },
+   {
+    "block": 3,
+    "diff_g148_minus_g147": -1,
+    "g147_2x_discoveries": 31,
+    "g147_discoveries": 29,
+    "g147_eff": 0.539906,
+    "g148_discoveries": 28,
+    "g148_eff": 0.435469
+   },
+   {
+    "block": 4,
+    "diff_g148_minus_g147": 0,
+    "g147_2x_discoveries": 26,
+    "g147_discoveries": 26,
+    "g147_eff": 0.453875,
+    "g148_discoveries": 26,
+    "g148_eff": 0.374406
+   },
+   {
+    "block": 5,
+    "diff_g148_minus_g147": 5,
+    "g147_2x_discoveries": 30,
+    "g147_discoveries": 27,
+    "g147_eff": 0.485781,
+    "g148_discoveries": 32,
+    "g148_eff": 0.539281
+   },
+   {
+    "block": 6,
+    "diff_g148_minus_g147": 1,
+    "g147_2x_discoveries": 27,
+    "g147_discoveries": 28,
+    "g147_eff": 0.498719,
+    "g148_discoveries": 29,
+    "g148_eff": 0.454937
+   },
+   {
+    "block": 7,
+    "diff_g148_minus_g147": 4,
+    "g147_2x_discoveries": 26,
+    "g147_discoveries": 27,
+    "g147_eff": 0.480781,
+    "g148_discoveries": 31,
+    "g148_eff": 0.502844
+   },
+   {
+    "block": 8,
+    "diff_g148_minus_g147": 2,
+    "g147_2x_discoveries": 28,
+    "g147_discoveries": 26,
+    "g147_eff": 0.466719,
+    "g148_discoveries": 28,
+    "g148_eff": 0.440312
+   },
+   {
+    "block": 9,
+    "diff_g148_minus_g147": 1,
+    "g147_2x_discoveries": 31,
+    "g147_discoveries": 31,
+    "g147_eff": 0.583531,
+    "g148_discoveries": 32,
+    "g148_eff": 0.534938
+   },
+   {
+    "block": 10,
+    "diff_g148_minus_g147": 0,
+    "g147_2x_discoveries": 34,
+    "g147_discoveries": 34,
+    "g147_eff": 0.673937,
+    "g148_discoveries": 34,
+    "g148_eff": 0.593125
+   },
+   {
+    "block": 11,
+    "diff_g148_minus_g147": -3,
+    "g147_2x_discoveries": 28,
+    "g147_discoveries": 33,
+    "g147_eff": 0.632,
+    "g148_discoveries": 30,
+    "g148_eff": 0.489563
+   },
+   {
+    "block": 12,
+    "diff_g148_minus_g147": 0,
+    "g147_2x_discoveries": 27,
+    "g147_discoveries": 28,
+    "g147_eff": 0.506313,
+    "g148_discoveries": 28,
+    "g148_eff": 0.433344
+   },
+   {
+    "block": 13,
+    "diff_g148_minus_g147": 5,
+    "g147_2x_discoveries": 29,
+    "g147_discoveries": 29,
+    "g147_eff": 0.538188,
+    "g148_discoveries": 34,
+    "g148_eff": 0.604812
+   },
+   {
+    "block": 14,
+    "diff_g148_minus_g147": 1,
+    "g147_2x_discoveries": 22,
+    "g147_discoveries": 22,
+    "g147_eff": 0.362469,
+    "g148_discoveries": 23,
+    "g148_eff": 0.3
+   },
+   {
+    "block": 15,
+    "diff_g148_minus_g147": 4,
+    "g147_2x_discoveries": 31,
+    "g147_discoveries": 27,
+    "g147_eff": 0.489938,
+    "g148_discoveries": 31,
+    "g148_eff": 0.517844
+   },
+   {
+    "block": 16,
+    "diff_g148_minus_g147": 3,
+    "g147_2x_discoveries": 33,
+    "g147_discoveries": 30,
+    "g147_eff": 0.573094,
+    "g148_discoveries": 33,
+    "g148_eff": 0.575062
+   },
+   {
+    "block": 17,
+    "diff_g148_minus_g147": 0,
+    "g147_2x_discoveries": 26,
+    "g147_discoveries": 26,
+    "g147_eff": 0.442281,
+    "g148_discoveries": 26,
+    "g148_eff": 0.380937
+   },
+   {
+    "block": 18,
+    "diff_g148_minus_g147": 1,
+    "g147_2x_discoveries": 24,
+    "g147_discoveries": 27,
+    "g147_eff": 0.48775,
+    "g148_discoveries": 28,
+    "g148_eff": 0.430563
+   },
+   {
+    "block": 19,
+    "diff_g148_minus_g147": -1,
+    "g147_2x_discoveries": 30,
+    "g147_discoveries": 30,
+    "g147_eff": 0.576562,
+    "g148_discoveries": 29,
+    "g148_eff": 0.473
+   },
+   {
+    "block": 20,
+    "diff_g148_minus_g147": 0,
+    "g147_2x_discoveries": 31,
+    "g147_discoveries": 30,
+    "g147_eff": 0.555219,
+    "g148_discoveries": 30,
+    "g148_eff": 0.485438
+   },
+   {
+    "block": 21,
+    "diff_g148_minus_g147": 4,
+    "g147_2x_discoveries": 30,
+    "g147_discoveries": 28,
+    "g147_eff": 0.50625,
+    "g148_discoveries": 32,
+    "g148_eff": 0.539187
+   },
+   {
+    "block": 22,
+    "diff_g148_minus_g147": 6,
+    "g147_2x_discoveries": 24,
+    "g147_discoveries": 24,
+    "g147_eff": 0.420281,
+    "g148_discoveries": 30,
+    "g148_eff": 0.483437
+   },
+   {
+    "block": 23,
+    "diff_g148_minus_g147": 1,
+    "g147_2x_discoveries": 29,
+    "g147_discoveries": 30,
+    "g147_eff": 0.552219,
+    "g148_discoveries": 31,
+    "g148_eff": 0.507219
+   }
+  ],
+  "rate_diff": 0.033333,
+  "tasks_per_block": 40,
+  "ties": 5,
+  "total_tasks": 960,
+  "vs_2x_compute_mean_diff": 1.083333,
+  "vs_2x_compute_sign_p": 0.048126220703124986,
+  "wins": 14
+ },
+ "promotion_verdict": "NOT_PROMOTED (INCONCLUSIVE)",
+ "public_status_banner": "E148 \u00b7 INCONCLUSIVE",
+ "rejected_e147_candidate": {
+  "experiment_id": "E141-e147_rsi-8b04acf143c2",
+  "reason": "best_index=17 (random tail, 0 mechanism genes changed), gain driven by early stopping (97/120 vs 95/120 solved), borderline unfamiliar regression (-0.01825, 78/120 vs 81/120)."
+ },
+ "replication": {
+  "ci95_rate_t": [
+   -0.000492,
+   0.075492
+  ],
+  "exact_sign_p": 0.05923461914062496,
+  "g147_rate": 0.690625,
+  "g148_rate": 0.728125,
+  "independence_disclosure": {
+   "evaluator_uid": 65534,
+   "evaluator_user": "nobody",
+   "external_reviewer_status": "UNAVAILABLE / BLOCKED (REVIEWER_KIT.md published for outside verification)",
+   "independent_external_organization": false,
+   "separate_admin_domain": false,
+   "separate_evaluator_process": true,
+   "separate_host": false,
+   "separate_os_user": true
+  },
+  "losses": 4,
+  "mean_diff": 1.5,
+  "n_blocks": 16,
+  "paired_permutation_p": 0.032609673903260965,
+  "passed": false,
+  "rate_diff": 0.0375,
+  "separation_level": "separate_evaluator_process + separate_OS_user (nobody) + clean_checkout (same host; NOT external organization)",
+  "ties": 1,
+  "total_tasks": 640,
+  "wins": 11
+ },
+ "schema": "cain42.e148.confirmatory_snapshot.v1",
+ "scope_statement": "Scope: bounded, governed self-improvement of an active-identification research agent on constructed heterogeneous-noise Boolean hypothesis tasks and 2D linear threshold transfer tasks, at strictly equal compute (32 x |H| per decision). Not unrestricted organism-wide RSI, not new-code synthesis, not weight training, and not AGI. Same-team verification on one host; 0 external organizations have replicated yet.",
+ "secondary_metrics": {
+  "g147_2x_compute": {
+   "brier_score": 0.229867,
+   "discovery_rate": 0.71875,
+   "early_stop_errors": 187,
+   "ece_10bin": 0.220155,
+   "efficiency_mean": 0.532884,
+   "failure_rate": 0.28125,
+   "mean_queries_solved": 8.9159,
+   "queries_per_discovery": 13.3333,
+   "total_tasks": 960,
+   "total_verified_discoveries": 690
+  },
+  "g147_parent": {
+   "brier_score": 0.23891,
+   "discovery_rate": 0.7125,
+   "early_stop_errors": 189,
+   "ece_10bin": 0.228359,
+   "efficiency_mean": 0.524651,
+   "failure_rate": 0.2875,
+   "mean_queries_solved": 9.0365,
+   "queries_per_discovery": 13.5614,
+   "total_tasks": 960,
+   "total_verified_discoveries": 684
+  },
+  "g148_candidate": {
+   "brier_score": 0.101845,
+   "discovery_rate": 0.745833,
+   "early_stop_errors": 12,
+   "ece_10bin": 0.058851,
+   "efficiency_mean": 0.483743,
+   "failure_rate": 0.254167,
+   "mean_queries_solved": 13.1131,
+   "queries_per_discovery": 18.3729,
+   "total_tasks": 960,
+   "total_verified_discoveries": 716
+  }
+ },
+ "signature": "c580244f7c3513a018bc5952370d4873812709af0326db6c020d0c3707d5c8206e4b316d93a5fa36da848e463b7f0641cd4e2c9384cde9799384fa80ddddee03",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "system": "CAIN-42",
+ "title": "CAIN-42 \u00b7 RECURSIVE SELF-IMPROVEMENT LAB \u2014 E148 First Confirmatory RSI Study",
+ "verifier": {
+  "ok": true,
+  "summary": "20/20 checks passed"
+ }
+}

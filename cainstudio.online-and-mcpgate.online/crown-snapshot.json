@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.crown.snapshot.v1",
+ "study": "CROWN-1 / CROWN-1b / CROWN-2",
+ "seal": "OMEGA-000000996",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f4a075085435395dc28148ec478d9a55e5de376e2282d77be3c26b3aab45ac58",
+ "bundle": "https://clawx.click/evidence/crown-improver-selection-2026-11-30/",
+ "verdict": "CROWN1 NOT_SUPPORTED \u00b7 CROWN1B NOT_SUPPORTED \u00b7 CROWN2 CLAUDE_PROPOSER_SUPPORTED (no compounding)",
+ "verdicts": {
+  "CROWN1": "NOT_SUPPORTED",
+  "CROWN1B": "NOT_SUPPORTED",
+  "CROWN2": "CLAUDE_PROPOSER_SUPPORTED"
+ },
+ "hypotheses": {
+  "CROWN1": {
+   "H1_primary": "NOT_SUPPORTED",
+   "H2_compounding": "NOT_SUPPORTED",
+   "H3_B_vs_random": "SUPPORTED",
+   "H4_first_order": "SUPPORTED",
+   "H5_retention": "SUPPORTED",
+   "kill_clause": "not triggered"
+  },
+  "CROWN1B": {
+   "H1_primary": "NOT_SUPPORTED",
+   "H2_compounding": "NOT_SUPPORTED",
+   "H3_B_vs_random": "SUPPORTED",
+   "H4_first_order": "SUPPORTED",
+   "H5_retention": "SUPPORTED",
+   "kill_clause": "not triggered"
+  },
+  "CROWN2": {
+   "H1_primary": "SUPPORTED",
+   "H2_growing_advantage": "NOT_SUPPORTED",
+   "H3_M_vs_frozen": "SUPPORTED",
+   "H4_validity": "SUPPORTED"
+  }
+ },
+ "crown2_curves": {
+  "A": [
+   0.3183,
+   0.2995,
+   0.3125,
+   0.3125,
+   0.3016,
+   0.2995
+  ],
+  "M": [
+   0.5938,
+   0.5851,
+   0.4819,
+   0.4549,
+   0.3889,
+   0.3585
+  ],
+  "D": [
+   0.2153,
+   0.2292,
+   0.225,
+   0.2014,
+   0.2143,
+   0.1901
+  ]
+ },
+ "crown2_api": {
+  "calls": 72,
+  "errors": 0,
+  "budget_refused": 0,
+  "input_tokens": 214011,
+  "output_tokens": 41310,
+  "cost_usd": 1.6822,
+  "models_served": [
+   "claude-opus-5-5"
+  ]
+ },
+ "limits": [
+  "constructed domain (deceptive traps, GA genomes)",
+  "operator-declared genome space",
+  "Claude's prompt described the objective: prior knowledge random mutation lacks",
+  "one host; same team wrote study and verifier",
+  "no external reproduction"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

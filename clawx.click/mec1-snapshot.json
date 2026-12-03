@@ -1,0 +1,133 @@
+{
+ "schema": "cain42.mec1.snapshot.v1",
+ "study": "MEC-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T11:57:53Z",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000905",
+ "seal_number": 905,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "25df6690913b505854adb603a20c0104eb94a4db2a4b89851c5334ad14317ad7",
+ "bundle": "mec1-mechanism-class-2026-11-29",
+ "verifier": "verify_mec1_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_beats_flat": false,
+  "H2_beats_backfit": false,
+  "H3_recovers_structure": false,
+  "H4_shallow_no_harm": true,
+  "H5_deterministic": true,
+  "H6_two_group_near_perfect": false,
+  "H7_three_group_ceiling": true,
+  "H8_external_review": "BLOCKED"
+ },
+ "depth3": {
+  "d377d4e1c7a5fb0a469a93a9fbe6acac": {
+   "FLAT": 0.7221,
+   "BACKFIT": 0.8133,
+   "SEARCH": 0.8356,
+   "SEARCH_ONLY": 0.7596,
+   "BLOAT": 0.724,
+   "ORACLE": 0.8869
+  },
+  "eaa58f0eb14347f8b1ccca00a97d69a7": {
+   "FLAT": 0.7477,
+   "BACKFIT": 0.8275,
+   "SEARCH": 0.8408,
+   "SEARCH_ONLY": 0.7858,
+   "BLOAT": 0.7513,
+   "ORACLE": 0.8883
+  }
+ },
+ "two_group": {
+  "d377d4e1c7a5fb0a469a93a9fbe6acac": {
+   "FLAT": 0.8163,
+   "BACKFIT": 0.9571,
+   "SEARCH": 0.8871,
+   "SEARCH_ONLY": 0.7788,
+   "BLOAT": 0.8163,
+   "ORACLE": 0.9579
+  },
+  "eaa58f0eb14347f8b1ccca00a97d69a7": {
+   "FLAT": 0.7258,
+   "BACKFIT": 0.8617,
+   "SEARCH": 0.8542,
+   "SEARCH_ONLY": 0.8196,
+   "BLOAT": 0.7258,
+   "ORACLE": 0.9237
+  }
+ },
+ "three_group": {
+  "d377d4e1c7a5fb0a469a93a9fbe6acac": {
+   "FLAT": 0.6279,
+   "BACKFIT": 0.6696,
+   "SEARCH": 0.7842,
+   "SEARCH_ONLY": 0.7404,
+   "BLOAT": 0.6317,
+   "ORACLE": 0.8158
+  },
+  "eaa58f0eb14347f8b1ccca00a97d69a7": {
+   "FLAT": 0.7696,
+   "BACKFIT": 0.7933,
+   "SEARCH": 0.8275,
+   "SEARCH_ONLY": 0.7521,
+   "BLOAT": 0.7767,
+   "ORACLE": 0.8529
+  }
+ },
+ "depth1": {
+  "d377d4e1c7a5fb0a469a93a9fbe6acac": {
+   "FLAT": 1.0,
+   "BACKFIT": 1.0,
+   "SEARCH": 1.0,
+   "SEARCH_ONLY": 0.7117,
+   "BLOAT": 1.0,
+   "ORACLE": 1.0
+  },
+  "eaa58f0eb14347f8b1ccca00a97d69a7": {
+   "FLAT": 1.0,
+   "BACKFIT": 1.0,
+   "SEARCH": 1.0,
+   "SEARCH_ONLY": 0.6883,
+   "BLOAT": 1.0,
+   "ORACLE": 1.0
+  }
+ },
+ "depth2": {
+  "d377d4e1c7a5fb0a469a93a9fbe6acac": {
+   "FLAT": 1.0,
+   "BACKFIT": 1.0,
+   "SEARCH": 1.0,
+   "SEARCH_ONLY": 0.7325,
+   "BLOAT": 1.0,
+   "ORACLE": 1.0
+  },
+  "eaa58f0eb14347f8b1ccca00a97d69a7": {
+   "FLAT": 0.96,
+   "BACKFIT": 0.96,
+   "SEARCH": 0.9575,
+   "SEARCH_ONLY": 0.685,
+   "BLOAT": 0.96,
+   "ORACLE": 0.96
+  }
+ },
+ "member_true": {
+  "d377d4e1c7a5fb0a469a93a9fbe6acac": {
+   "STUMP": 0.6902,
+   "TREE2": 0.7223,
+   "X2B": 0.7706,
+   "XP": 0.7596,
+   "RANDPAIR": 0.505
+  },
+  "eaa58f0eb14347f8b1ccca00a97d69a7": {
+   "STUMP": 0.6652,
+   "TREE2": 0.7525,
+   "X2B": 0.7942,
+   "XP": 0.7858,
+   "RANDPAIR": 0.4917
+  }
+ },
+ "evidence_url": "https://clawx.click/evidence/mec1-mechanism-class-2026-11-29/",
+ "finding": "Structural joint search beats FLAT by +0.1135/+0.0931 and lifts three-group accuracy, but it does not beat residual backfitting by 0.10 and does not reach 0.90: the ceiling is not one operator's fault."
+}

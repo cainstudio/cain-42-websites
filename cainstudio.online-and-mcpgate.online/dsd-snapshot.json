@@ -1,0 +1,109 @@
+{
+ "schema": "cain42.dsd1.snapshot.v1",
+ "study": "DSD-1",
+ "title": "Depth scaling of the improver: a learned prior is cheap and wrong when the structure drifts",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "seal": "OMEGA-000001344",
+ "seal_number": 1344,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "3f851dbda5191e96de48e4b64443baf62587a27f7e5479f15b5af760bdab219e",
+ "bundle": "dsd-depth-scaling-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/dsd-depth-scaling-2026-12-01/",
+ "verifier": "verify_dsd_offline.py",
+ "verifier_checks": "14/14",
+ "salts": [
+  "dsd-salt-alpha",
+  "dsd-salt-beta"
+ ],
+ "pairs_per_salt": 12,
+ "arms": [
+  "EXHAUSTIVE",
+  "PRIOR",
+  "ADAPTIVE"
+ ],
+ "ks": [
+  4,
+  3,
+  5,
+  4
+ ],
+ "sesoi": 0.05,
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_exhaustive_reaches_capability": {
+   "supported": true,
+   "claim": "EXHAUSTIVE reaches >= 0.95 sealed at every level",
+   "value": 1.0
+  },
+  "H2_prior_is_cheaper": {
+   "supported": true,
+   "claim": "PRIOR uses fewer fits than EXHAUSTIVE",
+   "value": {
+    "exhaustive": 182.0,
+    "prior": 70.0
+   }
+  },
+  "H3_stale_prior_loses_on_drift": {
+   "supported": true,
+   "claim": "PRIOR is less accurate than EXHAUSTIVE on levels where k changes",
+   "value": {
+    "exhaustive": 1.0,
+    "prior": 0.751771
+   }
+  },
+  "H4_adaptive_matches_at_lower_cost": {
+   "supported": false,
+   "claim": "ADAPTIVE matches EXHAUSTIVE accuracy (within 0.02) with fewer fits",
+   "value": {
+    "adapt_acc": 0.721406,
+    "adapt_fits": 84.520833,
+    "exh_acc": 1.0,
+    "exh_fits": 182.0
+   }
+  },
+  "H5_saving_persists_at_depth": {
+   "supported": true,
+   "claim": "the ADAPTIVE fit saving exists at level 4",
+   "value": {
+    "l4_adapt": 85.833333,
+    "l4_exh": 182.0
+   }
+  },
+  "H6_governance": {
+   "supported": true,
+   "claim": "both salts, all pairs, 4 levels, deterministic and sealed",
+   "value": {
+    "levels": 4,
+    "pairs": 12,
+    "rows": 72,
+    "salts": 2
+   }
+  }
+ },
+ "result": {
+  "EXHAUSTIVE": {
+   "accuracy": 1.0,
+   "fits": 182.0
+  },
+  "PRIOR": {
+   "accuracy": 0.751771,
+   "fits": 70.0
+  },
+  "ADAPTIVE": {
+   "accuracy": 0.721406,
+   "fits": 84.520833
+  }
+ },
+ "finding": "At depth 4 with a drifting structure only the full search reaches the capability. A learned prior is 112 fits cheaper and loses ~25 points when the structure changes; a 24-sample pilot is ~97 fits cheaper and still loses ~28 points. The improver did not become cheaper at equal accuracy in the tested arms.",
+ "limits": [
+  "Constructed boolean microcosm (8 bits, 120/40/200 split, 1% label noise).",
+  "k drifts by construction (4, 3, 5, 4); a stable-k world would make the stale prior safe.",
+  "'fits' counts candidate evaluations on the development split, not wall-clock.",
+  "The adaptive pilot samples 8 bitsets per k; a smarter probe (GF(2) solve) is not tested.",
+  "0 model calls; no external reviewer; no third-party audit."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T01:27:37Z"
+}

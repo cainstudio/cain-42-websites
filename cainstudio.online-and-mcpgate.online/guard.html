@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Guard - Unified Agent Protection Layer · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+ :root {
+  --bg: #090c12; --panel: #11151f; --panel-2: #151a26; --border: #1f2531;
+  --text: #eef1f6; --text-dim: #c7cdd9; --muted: #7c8598; --muted-dim: #5b6479;
+  --accent: #5b8cff; --accent-soft: #5b8cff26; --accent2: #ef0a22; --accent2-soft: #ef0a2222;
+  --price: #ffd166; --danger: #ff6b6b; --success: #22c55e; --warning: #f59e0b;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, Inter, system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+ .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+ header { border-bottom: 1px solid var(--border); padding: 14px 0; position: sticky; top: 0; background: rgba(9,12,18,0.95); backdrop-filter: blur(10px); z-index: 50; }
+ header .wrap { display: flex; align-items: center; justify-content: space-between; }
+ .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.95rem; }
+ .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 6px var(--success); }
+ .nav-links { display: flex; gap: 20px; font-size: 0.85rem; color: var(--text-dim); }
+ .nav-links a:hover { color: var(--text); }
+
+ .hero { padding: 60px 0 40px; text-align: center; }
+ .hero .badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; }
+ .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 16px; letter-spacing: -0.02em; }
+ .hero h1 span { background: linear-gradient(90deg, var(--accent), #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+ .hero p { color: var(--muted); font-size: 1.15rem; max-width: 680px; margin: 0 auto 24px; }
+
+ .demo-section { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin: 30px 0; }
+ .demo-section h2 { font-size: 1.1rem; margin: 0 0 6px; }
+ .demo-section > p { color: var(--muted); font-size: 0.88rem; margin: 0 0 20px; }
+
+ .tabs { display: flex; gap: 4px; margin-bottom: 20px; background: var(--panel-2); padding: 4px; border-radius: 8px; }
+ .tab { padding: 10px 16px; border-radius: 6px; border: none; background: transparent; color: var(--text-dim); font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.15s; }
+ .tab.active { background: var(--panel); color: var(--text); }
+ .tab:hover:not(.active) { color: var(--text); }
+
+ .form-grid { display: grid; gap: 12px; }
+ .form-row { display: flex; gap: 12px; flex-wrap: wrap; }
+ .form-row > * { flex: 1; min-width: 200px; }
+ input, select, textarea { padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; width: 100%; }
+ textarea { min-height: 100px; font-family: var(--mono); resize: vertical; }
+ button { padding: 12px 20px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 0.9rem; transition: all 0.15s; }
+ .btn-primary { background: var(--accent); color: white; }
+ .btn-primary:hover { filter: brightness(1.1); }
+ .btn-secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+
+ .demo-result { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 18px; font-family: var(--mono); font-size: 0.85rem; max-height: 400px; overflow-y: auto; }
+ .demo-result pre { margin: 0; white-space: pre-wrap; word-break: break-all; }
+
+ .verdict { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 0.85rem; }
+ .verdict.allow { background: rgba(34,197,94,0.15); color: var(--success); border: 1px solid rgba(34,197,94,0.3); }
+ .verdict.deny { background: rgba(239,10,34,0.15); color: var(--accent2); border: 1px solid rgba(239,10,34,0.3); }
+ .verdict.block { background: rgba(239,10,34,0.15); color: var(--accent2); border: 1px solid rgba(239,10,34,0.3); }
+ .verdict.require { background: rgba(245,158,11,0.15); color: var(--warning); border: 1px solid rgba(245,158,11,0.3); }
+
+ .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 24px 0; }
+ .stat-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+ .stat-value { font-size: 1.6rem; font-weight: 700; color: var(--accent); font-family: var(--mono); }
+ .stat-value.success { color: var(--success); }
+ .stat-value.danger { color: var(--accent2); }
+ .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+ .feature-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+ .feature-card h3 { font-size: 1rem; margin: 0 0 8px; color: var(--accent); }
+ .feature-card p { font-size: 0.85rem; color: var(--muted); margin: 0; }
+ .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 24px 0; }
+
+ .live-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 3px 10px; border-radius: 20px; }
+
+ footer { border-top: 1px solid var(--border); padding: 24px 0; margin-top: 50px; }
+ footer p { color: var(--muted); font-size: 0.85rem; margin: 0; }
+
+ .hidden { display: none; }
+ .error { color: var(--danger); font-size: 0.85rem; margin-top: 8px; }
+ .success { color: var(--success); font-size: 0.85rem; margin-top: 8px; }
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Guard - Unified Agent Protection Layer · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Guard - Unified Agent Protection Layer · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+
+<main class="wrap">
+ <section class="hero">
+  <div class="badge">Product #12 — Now Available</div>
+  <h1>CAIN <span>Guard</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Unified agent protection layer. Three guards in one: hallucination detection, action verification, and A2A trust.</p>
+ </section>
+
+ <section class="demo-section">
+  <h2>System Statistics</h2>
+  <div class="stats-grid" id="statsGrid">
+   <div class="stat-card">
+    <div class="stat-value" id="stat-total">-</div>
+    <div class="stat-label">Total Checks</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value success" id="stat-allows">-</div>
+    <div class="stat-label">Allowed</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value danger" id="stat-denies">-</div>
+    <div class="stat-label">Denied</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-a2a">-</div>
+    <div class="stat-label">A2A Cards</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="demo-section">
+  <h2>Protection Tools</h2>
+  <div class="tabs">
+   <button class="tab active" data-cain-h="h1">Hallucination Check</button>
+   <button class="tab" data-cain-h="h2">Action Verification</button>
+   <button class="tab" data-cain-h="h3">A2A Guard</button>
+  </div>
+
+  <div id="tab-hallucination">
+   <p>Check LLM output self-consistency by providing multiple samples of the same prompt response.</p>
+   <form class="form-grid" data-cain-h="h4">
+    <div class="form-row">
+     <input type="text" id="hall-prompt-id" placeholder="Prompt ID (optional)">
+     <input type="number" id="hall-max-disagreement" placeholder="Max disagreement (0-1)" step="0.01" min="0" max="1">
+    </div>
+    <textarea id="hall-samples" placeholder="LLM responses (one per line, min 2)&#10;Sample 1: The capital of France is Paris.&#10;Sample 2: Paris is the capital of France.&#10;Sample 3: France's capital city is Paris." required>Sample 1: The capital of France is Paris.
+Sample 2: Paris is the capital of France.
+Sample 3: France's capital city is Paris.</textarea>
+    <button type="submit" class="btn-primary">Check Self-Consistency</button>
+   </form>
+   <div id="hall-result" class="demo-result" style="margin-top: 16px;"></div>
+  </div>
+
+  <div id="tab-action" class="hidden">
+   <p>Verify an action plan against Z3-backed policy rules (VALUE_THRESHOLD_APPROVAL, FORBIDDEN_COMBINATION, RATE_LIMIT).</p>
+   <form class="form-grid" data-cain-h="h5">
+    <textarea id="action-plan" aria-label="Action plan (JSON)" placeholder='Action plan JSON&#10;[{ "index": 0, "action": "click", "value": 100 }, { "index": 1, "action": "approve", "approver": "admin" }]' required>[{ "index": 0, "action": "click", "value": 100 }, { "index": 1, "action": "approve", "approver": "admin" }]</textarea>
+    <textarea id="action-rules" aria-label="Rules (JSON)" placeholder='Rules JSON&#10;[{ "id": "rule1", "type": "VALUE_THRESHOLD_APPROVAL", "action": "click", "threshold": 50, "approval_action": "approve", "min_distinct_approvers": 1 }]' required>[{ "id": "rule1", "type": "VALUE_THRESHOLD_APPROVAL", "action": "click", "threshold": 50, "approval_action": "approve", "min_distinct_approvers": 1 }]</textarea>
+    <button type="submit" class="btn-primary">Verify Action Plan</button>
+   </form>
+   <div id="action-result" class="demo-result" style="margin-top: 16px;"></div>
+  </div>
+
+  <div id="tab-a2a" class="hidden">
+   <p>A2A Guard: Register, verify, and manage A2A Agent Cards with Ed25519 signing and capability drift detection.</p>
+   <div class="form-grid">
+    <div class="form-row">
+     <input type="text" id="a2a-agent-id" placeholder="Agent ID" value="research-agent">
+    </div>
+    <textarea id="a2a-caps" aria-label="Capabilities, one per line" placeholder='Capabilities (one per line)&#10;code_generation&#10;file_operations&#10;web_search'>code_generation
+web_search</textarea>
+    <div class="form-row">
+     <button class="btn-primary" data-cain-h="h6">Register Card</button>
+     <button class="btn-secondary" data-cain-h="h7">Verify Card</button>
+     <button class="btn-secondary" data-cain-h="h8">Check Drift</button>
+     <button class="btn-secondary" style="background: var(--accent2); color: white;" data-cain-h="h9">Revoke</button>
+    </div>
+   </div>
+   <div id="a2a-result" class="demo-result" style="margin-top: 16px;"></div>
+  </div>
+ </section>
+
+ <section class="feature-grid">
+  <div class="feature-card">
+   <h3>Hallucination Firewall</h3>
+   <p>Self-consistency scoring for ungrounded LLM outputs. Call the same prompt N times at temperature&gt;0. Consistent answers = low risk.</p>
+  </div>
+  <div class="feature-card">
+   <h3>Action Firewall</h3>
+   <p>Z3-verified policy enforcement for GUI/OS-level actions. Fails-closed: UNDECIDABLE = BLOCK.</p>
+  </div>
+  <div class="feature-card">
+   <h3>A2A Guard</h3>
+   <p>Ed25519 signing, replay protection, and capability drift detection for the Agent2Agent protocol.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>CAIN Guard — Unified Agent Protection Layer</p>
+ </div>
+</footer>
+
+<script>
+const API = '/fabric/guard';
+const TENANT = 'demo-tenant';
+
+function getHeaders() {
+ return {
+  'Content-Type': 'application/json',
+  'X-Tenant-ID': TENANT,
+  'X-Actor-ID': 'dashboard-user'
+ };
+}
+
+function showTab(name) {
+ document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+ document.querySelectorAll('[id^="tab-"]').forEach(t => t.classList.add('hidden'));
+ document.getElementById('tab-' + name).classList.remove('hidden');
+ event.target.classList.add('active');
+}
+
+async function apiCall(method, path, body = null) {
+ const opts = { method, headers: getHeaders() };
+ if (body) opts.body = JSON.stringify(body);
+ const r = await fetch(API + path, opts);
+ return r.json();
+}
+
+async function loadStats() {
+ try {
+  const stats = await apiCall('GET', '/stats');
+  document.getElementById('stat-total').textContent = stats.total_events || 0;
+  document.getElementById('stat-allows').textContent = stats.by_verdict?.ALLOW || 0;
+  document.getElementById('stat-denies').textContent = (stats.by_verdict?.DENY || 0) + (stats.by_verdict?.BLOCK || 0);
+  document.getElementById('stat-a2a').textContent = stats.registered_cards || 0;
+ } catch (e) {
+  console.error('Stats error:', e);
+ }
+}
+
+function getVerdictClass(verdict) {
+ if (verdict === 'ALLOW' || verdict === 'PROCEED') return 'allow';
+ if (verdict === 'DENY' || verdict === 'BLOCK') return 'deny';
+ if (verdict === 'REQUIRE_APPROVAL') return 'require';
+ return '';
+}
+
+async function checkHallucination(e) {
+ e.preventDefault();
+ const samples = document.getElementById('hall-samples').value.split('\n').filter(s => s.trim());
+ const promptId = document.getElementById('hall-prompt-id').value;
+ const maxDis = parseFloat(document.getElementById('hall-max-disagreement').value) || undefined;
+
+ try {
+  const result = await apiCall('POST', '/hallucination/check', {
+   samples,
+   prompt_id: promptId,
+   max_disagreement: maxDis
+  });
+
+  const div = document.getElementById('hall-result');
+  div.innerHTML = `<span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+<span style="margin-left: 12px;">${result.reason}</span>
+<pre>${JSON.stringify(result.details, null, 2)}</pre>`;
+ } catch (e) {
+  document.getElementById('hall-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+ return false;
+}
+
+async function verifyAction(e) {
+ e.preventDefault();
+ const plan = JSON.parse(document.getElementById('action-plan').value);
+ const rules = JSON.parse(document.getElementById('action-rules').value);
+
+ try {
+  const result = await apiCall('POST', '/action/verify', {
+   plan,
+   rules,
+   agent_id: 'test-agent'
+  });
+
+  const div = document.getElementById('action-result');
+  div.innerHTML = `<span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+<span style="margin-left: 12px;">${result.reason}</span>
+<pre>${JSON.stringify(result.details, null, 2)}</pre>`;
+ } catch (e) {
+  document.getElementById('action-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+ return false;
+}
+
+// The card returned by the last Register; Verify checks against its signature. (Verify used to read `result` inside
+// its own declaration, which always threw, and empty fields sent requests the API rejects with 422/404.)
+let lastCard = null;
+function a2aInputs() {
+ const agentId = document.getElementById('a2a-agent-id').value.trim();
+ const caps = document.getElementById('a2a-caps').value.split('\n').map(s => s.trim()).filter(Boolean);
+ if (!agentId || !caps.length) {
+  document.getElementById('a2a-result').innerHTML = '<p class="error">Enter an agent ID and at least one capability (one per line).</p>';
+  return null;
+ }
+ return { agentId, caps };
+}
+
+async function registerCard() {
+ const inp = a2aInputs(); if (!inp) return;
+ const { agentId, caps } = inp;
+
+ try {
+  const result = await apiCall('POST', '/a2a/register', {
+   agent_id: agentId,
+   capabilities: caps
+  });
+  lastCard = result && result.details ? result.details : null;
+
+  document.getElementById('a2a-result').innerHTML = `<span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+<span style="margin-left: 12px;">${result.reason}</span>
+<pre>${JSON.stringify(result.details, null, 2)}</pre>`;
+  loadStats();
+ } catch (e) {
+  document.getElementById('a2a-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+}
+
+async function verifyCard() {
+ const inp = a2aInputs(); if (!inp) return;
+ const { agentId, caps } = inp;
+ if (!lastCard || lastCard.agent_id !== agentId) {
+  document.getElementById('a2a-result').innerHTML = '<p class="error">Register this agent card first; Verify checks the signature Register returned. Change a capability after registering to see verification fail.</p>';
+  return;
+ }
+
+ try {
+  const result = await apiCall('POST', '/a2a/verify', {
+   agent_id: agentId,
+   capabilities: caps,
+   signature: lastCard.signature,
+   signer_public_key: lastCard.signer_public_key
+  });
+
+  document.getElementById('a2a-result').innerHTML = `<span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+<span style="margin-left: 12px;">${result.reason}</span>
+<pre>${JSON.stringify(result.details, null, 2)}</pre>`;
+ } catch (e) {
+  document.getElementById('a2a-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+}
+
+async function checkDrift() {
+ const agentId = document.getElementById('a2a-agent-id').value.trim();
+ if (!agentId) { document.getElementById('a2a-result').innerHTML = '<p class="error">Enter an agent ID first.</p>'; return; }
+
+ try {
+  const result = await apiCall('GET', `/a2a/drift/${encodeURIComponent(agentId)}`);
+
+  document.getElementById('a2a-result').innerHTML = `<span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+<span style="margin-left: 12px;">${result.reason}</span>
+<pre>${JSON.stringify(result.details, null, 2)}</pre>`;
+ } catch (e) {
+  document.getElementById('a2a-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+}
+
+async function revokeCard() {
+ const agentId = document.getElementById('a2a-agent-id').value;
+
+ try {
+  const result = await apiCall('POST', `/a2a/revoke/${agentId}`);
+
+  document.getElementById('a2a-result').innerHTML = `<span class="verdict ${getVerdictClass(result.verdict)}">${result.verdict}</span>
+<span style="margin-left: 12px;">${result.reason}</span>`;
+  loadStats();
+ } catch (e) {
+  document.getElementById('a2a-result').innerHTML = '<p class="error">Error: ' + e.message + '</p>';
+ }
+}
+
+loadStats();
+</script>
+
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { showTab('hallucination'); });
+ on('h2', 'click', function (event) { showTab('action'); });
+ on('h3', 'click', function (event) { showTab('a2a'); });
+ on('h4', 'submit', function (event) { return checkHallucination(event); });
+ on('h5', 'submit', function (event) { return verifyAction(event); });
+ on('h6', 'click', function (event) { registerCard(); });
+ on('h7', 'click', function (event) { verifyCard(); });
+ on('h8', 'click', function (event) { checkDrift(); });
+ on('h9', 'click', function (event) { revokeCard(); });
+})();
+</script>
+</body>
+</html>

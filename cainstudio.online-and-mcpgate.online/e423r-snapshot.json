@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.e423r.snapshot.v1",
+ "study": "E423-R — The reliability of a governed memory's ranking",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T15:28:23Z",
+ "verdict": "PARTIAL",
+ "preregistered_verdict": "PARTIAL",
+ "exploratory_label": "POST_HOC_NOT_PREREGISTERED",
+ "headline": {
+  "whole_rank_rho_40": {
+   "primary": 0.950291,
+   "replication": 0.861892
+  },
+  "whole_rank_rho_8": {
+   "primary": 0.891186,
+   "replication": 0.840812
+  },
+  "top6_membership_overlap": {
+   "primary": 6,
+   "replication": 6
+  },
+  "top6_order_rho_40": {
+   "primary": 0.5,
+   "replication": -0.5
+  },
+  "top1_agreement_40": {
+   "primary": 1.0,
+   "replication": 0.0
+  },
+  "top1_agreement_8": {
+   "primary": 0.807143,
+   "replication": 0.285714
+  },
+  "worlds_evaluated": 1920,
+  "fabrication": {
+   "twenty_bad_4_rows": 0.946985,
+   "one_row_36_rows": 0.9
+  }
+ },
+ "hypotheses": {
+  "H10_integrity": "SUPPORTED",
+  "H11_external_review": "BLOCKED",
+  "H1_eight_is_unreliable": "NOT_SUPPORTED",
+  "H2_thirty_two_still_short": "NOT_SUPPORTED",
+  "H3_reliability_monotone": "SUPPORTED",
+  "H4_spearman_brown": "SUPPORTED",
+  "H5_more_than_forty": "NOT_SUPPORTED",
+  "H6_pooling_gain": "NOT_SUPPORTED",
+  "H7_plateau_set_is_findable": "SUPPORTED",
+  "H8_fabrication_frontier": "SUPPORTED",
+  "H9_replication": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000585",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "407c15d25732837340af5842afb383d3bad92d344bf48905aa3891dd977707e4",
+ "bundle": "https://clawx.click/evidence/e423r-ranking-reliability-2026-11-27/",
+ "verifier_checks": "E423-R",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed DNF worlds; deterministic agents, not LLM agents; 0 model calls.",
+  "One host, one SQLite file; memory is evidence, never authority.",
+  "A world outcome is one boolean; panels are fixed and balanced across pools.",
+  "Reliability is estimated by repeated split-half and out-of-sample rank correlation; it is not a proof.",
+  "The 12-procedure candidate set is stratified after a pilot on separate salts; the pilot is disclosed.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

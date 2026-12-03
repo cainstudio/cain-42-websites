@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.e250.snapshot.v1",
+ "evolution": "E250",
+ "parent_evolution": "E249",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T10:45:43Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "G0": 0.6885416666666667,
+   "final": 0.6921875,
+   "compute48": 0.6916666666666667,
+   "random": 0.6682291666666667
+  },
+  "checkpoints": 4,
+  "model_calls": 3,
+  "api_spend_usd": 0.039954,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_synth_gt_G0": "NOT_SUPPORTED",
+  "H2_gt_compute": "NOT_SUPPORTED",
+  "H3_gt_random": "SUPPORTED",
+  "H4_checkpoints": "SUPPORTED",
+  "H5_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000198",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "47d013f60d4c4e6f37553013c3017607504fbdf5d6d625e56554e76e1c18ac15",
+ "bundle": "https://clawx.click/evidence/e250-synth-checkpoints-2026-11-25/",
+ "verifier_checks": "28/28",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed graph property task; 12 dev + 16 sealed worlds",
+  "one model; 24 trace calls at most; DSL is human-designed",
+  "external reviewer NOT OBTAINED; gate BLOCKED",
+  "same team; no third-party audit",
+  "negative results preserved",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

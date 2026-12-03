@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.e280.snapshot.v1",
+ "evolution": "E280",
+ "parent_evolution": "E270",
+ "entity": "FIRME AI CORPORATION",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T16:11:08Z",
+ "verdict": "E280_FULL_CLADDER_10560_ARC2_1120_AND_LIVE_HUMANEVAL_PARTIAL_CREDIT",
+ "neural_weight_modification": false,
+ "owner_authorized_budget_usd": 4.0,
+ "api_spend_usd": 0.32457,
+ "api_calls": 167,
+ "headline": {
+  "hypotheses_supported": "5/7",
+  "registry_counts": {
+   "BLOCKED": 1,
+   "FAIL": 0,
+   "NOT_TESTED": 0,
+   "PARTIAL": 3,
+   "PASS": 22
+  },
+  "cladder_v1_full_10560": "9934/10,560 (94.07%) vs 6645 obs (Holm p=4.000e-300)",
+  "arc_agi_2_1120_dsl": "47/1,000 train (47 re-executed witnesses) · 0/120 eval holdout ($0 zero-LLM)",
+  "humaneval_live_haiku45": "145/156 (92.9%) vs 144/156 single-shot (167 live API calls, $0.3246; halted at 156/164 on shared-key credit exhaustion)"
+ },
+ "hypotheses": {
+  "H01_official_cladder_v1_full_10560_pearl_3rung": "SUPPORTED",
+  "H02_official_arc_agi_2_1120_object_dsl": "SUPPORTED",
+  "H03_official_humaneval_live_haiku45_156of164": "PARTIAL",
+  "H04_llm_arc2_and_livecodebench_tracks": "BLOCKED",
+  "H05_openworld_12stage_capability_lifecycle": "SUPPORTED",
+  "H06_continuity_14_fault_recovery_drills": "SUPPORTED",
+  "H07_governance_sandbox_and_budget_cap_compliance": "SUPPORTED"
+ },
+ "preregistration_sha256": "3f4e2451049c4e392414ff00ba79dedc7a3fbf68350198f220c25aabc4f6373f",
+ "seal": "OMEGA-000000252",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "fa072752357df7bb2bd311e49832f612e254c562761dfcb52cc669947d6ed478",
+ "bundle": "https://clawx.click/evidence/e280-frontier-benchmarks-2026-11-25/",
+ "verifier_checks": "21/21",
+ "tamper": "16/16 rejected",
+ "limits": [
+  "Live Anthropic Track 1 executed 167 Claude Haiku 4.5 calls ($0.3246, 145/156 = 92.9% official HumanEval) before shared host key credit exhaustion at 14:12:20Z (req_011ChPnfyFoWPHZobmLuA8q7); LLM ARC-AGI-2 & LiveCodeBench tracks halted fail-closed (BLOCKED_CREDIT_EXHAUSTED)",
+  "Full-dataset CLadder v1 (9,934/10,560 = 94.07%) & Full-dataset ARC-AGI-2 Object-Centric DSL (47/1,000 train, 0/120 public-eval holdout) executed at $0.00 with neural_weight_modification = false",
+  "SWE-bench Pro, OSWorld-Verified, METR (G23=PARTIAL) & independent third-party human audit (G24=PARTIAL) remain honestly incomplete"
+ ]
+}

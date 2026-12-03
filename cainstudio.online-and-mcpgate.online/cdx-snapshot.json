@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.cdx.snapshot.v1",
+ "bundle": "e479-cdx-capability-dominance-2026-11-29",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "question": "Does adding ONE new capability (a hybrid DNF/parity fitter chosen by sample fit) produce a policy that strictly beats the incumbent on fresh tasks? E478 excluded every selection-rule fix; this tests whether the ceiling is the capability set.",
+ "verifier": "verify_cdx_offline.py: exit 0, 0 failures (record level)",
+ "aggregate": {
+  "salt1": {
+   "inc": {
+    "AB": 0.835938,
+    "A": 0.920593,
+    "B": 0.751282,
+    "C": 0.746361
+   },
+   "old": {
+    "AB": 0.877769,
+    "A": 0.99353,
+    "B": 0.762009,
+    "C": 0.799767
+   },
+   "new": {
+    "AB": 0.856613,
+    "A": 0.966919,
+    "B": 0.746307,
+    "C": 0.707985
+   },
+   "route": {
+    "AB": 0.861328,
+    "A": 0.971497,
+    "B": 0.75116,
+    "C": 0.735619
+   }
+  },
+  "salt2": {
+   "inc": {
+    "AB": 0.837708,
+    "A": 0.921997,
+    "B": 0.753418,
+    "C": 0.741592
+   },
+   "old": {
+    "AB": 0.870911,
+    "A": 0.991333,
+    "B": 0.750488,
+    "C": 0.801346
+   },
+   "new": {
+    "AB": 0.853622,
+    "A": 0.970337,
+    "B": 0.736908,
+    "C": 0.699066
+   },
+   "route": {
+    "AB": 0.858597,
+    "A": 0.974609,
+    "B": 0.742584,
+    "C": 0.733734
+   }
+  }
+ },
+ "checks": {
+  "H1": false,
+  "H2": false,
+  "H3": false
+ },
+ "limits": [
+  "Constructed boolean-rule microcosm. The hybrid fitter is a 2-way composition chosen by sample fit, not a new inference rule.",
+  "16 replicates x 2 salts; fresh families A/B/C; 0 model calls; one host; same team wrote engine, tasks, verifier.",
+  "No gate and no selection rule here: this is a direct capability probe.",
+  "Record-level verifier; no external reviewer."
+ ],
+ "model_calls": 0,
+ "evidence": "/evidence/e479-cdx-capability-dominance-2026-11-29/",
+ "omega_seal": "OMEGA-000000915",
+ "seal_verdict": "ALLOWED"
+}

@@ -1,0 +1,500 @@
+{
+ "schema": "cain42.lve11.snapshot.v1",
+ "study": "LVE-11",
+ "title": "Operator supply: one new primitive vs the same process without it",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001552",
+ "seal_number": 1552,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d8c5c5ed8485594351dc98a71faf6e2c667e5ea1d40f942f71f652d0cafb4e8b",
+ "bundle": "https://clawx.click/evidence/lve11-operator-supply-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/lve11-operator-supply-2026-12-01/verify_lve11_offline.py",
+ "verifier_checks": "21/21 from a clean copy",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T15:57:54Z",
+ "design": {
+  "generations": 6,
+  "lineages": 12,
+  "worlds_per_lineage": 12,
+  "salts": 2,
+  "paired_units": 288,
+  "sesoi": 0.05,
+  "mde80": 0.0,
+  "unit": "world",
+  "successor_types": [
+   9,
+   10,
+   11
+  ]
+ },
+ "means": {
+  "lve11-salt-322ca80a970c": {
+   "0": {
+    "A": 0.558919,
+    "BEXT": 0.558919,
+    "D": 0.784017,
+    "ENO": 0.558919,
+    "ESUP": 0.558919
+   },
+   "1": {
+    "A": 0.558919,
+    "BEXT": 0.646159,
+    "D": 0.784017,
+    "ENO": 0.6486,
+    "ESUP": 0.6486
+   },
+   "2": {
+    "A": 0.558919,
+    "BEXT": 0.686903,
+    "D": 0.784017,
+    "ENO": 0.714193,
+    "ESUP": 0.714193
+   },
+   "3": {
+    "A": 0.558919,
+    "BEXT": 0.720432,
+    "D": 0.784017,
+    "ENO": 0.714193,
+    "ESUP": 0.714193
+   },
+   "4": {
+    "A": 0.558919,
+    "BEXT": 0.739855,
+    "D": 0.784017,
+    "ENO": 0.714193,
+    "ESUP": 0.714193
+   },
+   "5": {
+    "A": 0.558919,
+    "BEXT": 0.757758,
+    "D": 0.784017,
+    "ENO": 0.714193,
+    "ESUP": 0.714193
+   }
+  },
+  "lve11-salt-912735ec93e5": {
+   "0": {
+    "A": 0.562717,
+    "BEXT": 0.562717,
+    "D": 0.757541,
+    "ENO": 0.562717,
+    "ESUP": 0.562717
+   },
+   "1": {
+    "A": 0.562717,
+    "BEXT": 0.646918,
+    "D": 0.757541,
+    "ENO": 0.704264,
+    "ESUP": 0.704264
+   },
+   "2": {
+    "A": 0.562717,
+    "BEXT": 0.72035,
+    "D": 0.757541,
+    "ENO": 0.720106,
+    "ESUP": 0.720106
+   },
+   "3": {
+    "A": 0.562717,
+    "BEXT": 0.739638,
+    "D": 0.757541,
+    "ENO": 0.720106,
+    "ESUP": 0.720106
+   },
+   "4": {
+    "A": 0.562717,
+    "BEXT": 0.750326,
+    "D": 0.757541,
+    "ENO": 0.720106,
+    "ESUP": 0.720106
+   },
+   "5": {
+    "A": 0.562717,
+    "BEXT": 0.748752,
+    "D": 0.757541,
+    "ENO": 0.720106,
+    "ESUP": 0.720106
+   }
+  }
+ },
+ "by_family": {
+  "lve11-salt-322ca80a970c": {
+   "9": {
+    "0": {
+     "A": 0.563232,
+     "BEXT": 0.563232,
+     "D": 0.692871,
+     "ENO": 0.563232,
+     "ESUP": 0.563232
+    },
+    "1": {
+     "A": 0.563232,
+     "BEXT": 0.57194,
+     "D": 0.692871,
+     "ENO": 0.604574,
+     "ESUP": 0.604574
+    },
+    "2": {
+     "A": 0.563232,
+     "BEXT": 0.586019,
+     "D": 0.692871,
+     "ENO": 0.602132,
+     "ESUP": 0.602132
+    },
+    "3": {
+     "A": 0.563232,
+     "BEXT": 0.601074,
+     "D": 0.692871,
+     "ENO": 0.602132,
+     "ESUP": 0.602132
+    },
+    "4": {
+     "A": 0.563232,
+     "BEXT": 0.619873,
+     "D": 0.692871,
+     "ENO": 0.602132,
+     "ESUP": 0.602132
+    },
+    "5": {
+     "A": 0.563232,
+     "BEXT": 0.654622,
+     "D": 0.692871,
+     "ENO": 0.602132,
+     "ESUP": 0.602132
+    }
+   },
+   "10": {
+    "0": {
+     "A": 0.61792,
+     "BEXT": 0.61792,
+     "D": 0.855957,
+     "ENO": 0.61792,
+     "ESUP": 0.61792
+    },
+    "1": {
+     "A": 0.61792,
+     "BEXT": 0.715332,
+     "D": 0.855957,
+     "ENO": 0.596436,
+     "ESUP": 0.596436
+    },
+    "2": {
+     "A": 0.61792,
+     "BEXT": 0.771729,
+     "D": 0.855957,
+     "ENO": 0.804199,
+     "ESUP": 0.804199
+    },
+    "3": {
+     "A": 0.61792,
+     "BEXT": 0.80721,
+     "D": 0.855957,
+     "ENO": 0.804199,
+     "ESUP": 0.804199
+    },
+    "4": {
+     "A": 0.61792,
+     "BEXT": 0.833496,
+     "D": 0.855957,
+     "ENO": 0.804199,
+     "ESUP": 0.804199
+    },
+    "5": {
+     "A": 0.61792,
+     "BEXT": 0.842448,
+     "D": 0.855957,
+     "ENO": 0.804199,
+     "ESUP": 0.804199
+    }
+   },
+   "11": {
+    "0": {
+     "A": 0.495605,
+     "BEXT": 0.495605,
+     "D": 0.803223,
+     "ENO": 0.495605,
+     "ESUP": 0.495605
+    },
+    "1": {
+     "A": 0.495605,
+     "BEXT": 0.651204,
+     "D": 0.803223,
+     "ENO": 0.744792,
+     "ESUP": 0.744792
+    },
+    "2": {
+     "A": 0.495605,
+     "BEXT": 0.702962,
+     "D": 0.803223,
+     "ENO": 0.736247,
+     "ESUP": 0.736247
+    },
+    "3": {
+     "A": 0.495605,
+     "BEXT": 0.753011,
+     "D": 0.803223,
+     "ENO": 0.736247,
+     "ESUP": 0.736247
+    },
+    "4": {
+     "A": 0.495605,
+     "BEXT": 0.766195,
+     "D": 0.803223,
+     "ENO": 0.736247,
+     "ESUP": 0.736247
+    },
+    "5": {
+     "A": 0.495605,
+     "BEXT": 0.776204,
+     "D": 0.803223,
+     "ENO": 0.736247,
+     "ESUP": 0.736247
+    }
+   }
+  },
+  "lve11-salt-912735ec93e5": {
+   "9": {
+    "0": {
+     "A": 0.563965,
+     "BEXT": 0.563965,
+     "D": 0.616374,
+     "ENO": 0.563965,
+     "ESUP": 0.563965
+    },
+    "1": {
+     "A": 0.563965,
+     "BEXT": 0.58138,
+     "D": 0.616374,
+     "ENO": 0.562093,
+     "ESUP": 0.562093
+    },
+    "2": {
+     "A": 0.563965,
+     "BEXT": 0.592773,
+     "D": 0.616374,
+     "ENO": 0.605469,
+     "ESUP": 0.605469
+    },
+    "3": {
+     "A": 0.563965,
+     "BEXT": 0.589681,
+     "D": 0.616374,
+     "ENO": 0.605469,
+     "ESUP": 0.605469
+    },
+    "4": {
+     "A": 0.563965,
+     "BEXT": 0.604004,
+     "D": 0.616374,
+     "ENO": 0.605469,
+     "ESUP": 0.605469
+    },
+    "5": {
+     "A": 0.563965,
+     "BEXT": 0.608398,
+     "D": 0.616374,
+     "ENO": 0.605469,
+     "ESUP": 0.605469
+    }
+   },
+   "10": {
+    "0": {
+     "A": 0.615072,
+     "BEXT": 0.615072,
+     "D": 0.868408,
+     "ENO": 0.615072,
+     "ESUP": 0.615072
+    },
+    "1": {
+     "A": 0.615072,
+     "BEXT": 0.709473,
+     "D": 0.868408,
+     "ENO": 0.816406,
+     "ESUP": 0.816406
+    },
+    "2": {
+     "A": 0.615072,
+     "BEXT": 0.829346,
+     "D": 0.868408,
+     "ENO": 0.816488,
+     "ESUP": 0.816488
+    },
+    "3": {
+     "A": 0.615072,
+     "BEXT": 0.861491,
+     "D": 0.868408,
+     "ENO": 0.816488,
+     "ESUP": 0.816488
+    },
+    "4": {
+     "A": 0.615072,
+     "BEXT": 0.875732,
+     "D": 0.868408,
+     "ENO": 0.816488,
+     "ESUP": 0.816488
+    },
+    "5": {
+     "A": 0.615072,
+     "BEXT": 0.881673,
+     "D": 0.868408,
+     "ENO": 0.816488,
+     "ESUP": 0.816488
+    }
+   },
+   "11": {
+    "0": {
+     "A": 0.509115,
+     "BEXT": 0.509115,
+     "D": 0.787842,
+     "ENO": 0.509115,
+     "ESUP": 0.509115
+    },
+    "1": {
+     "A": 0.509115,
+     "BEXT": 0.649902,
+     "D": 0.787842,
+     "ENO": 0.734294,
+     "ESUP": 0.734294
+    },
+    "2": {
+     "A": 0.509115,
+     "BEXT": 0.738932,
+     "D": 0.787842,
+     "ENO": 0.738363,
+     "ESUP": 0.738363
+    },
+    "3": {
+     "A": 0.509115,
+     "BEXT": 0.767741,
+     "D": 0.787842,
+     "ENO": 0.738363,
+     "ESUP": 0.738363
+    },
+    "4": {
+     "A": 0.509115,
+     "BEXT": 0.77124,
+     "D": 0.787842,
+     "ENO": 0.738363,
+     "ESUP": 0.738363
+    },
+    "5": {
+     "A": 0.509115,
+     "BEXT": 0.756185,
+     "D": 0.787842,
+     "ENO": 0.738363,
+     "ESUP": 0.738363
+    }
+   }
+  }
+ },
+ "contrasts": {
+  "ESUP-ENO|gen5": {
+   "n": 288,
+   "mean": 0.0,
+   "sd": 0.0,
+   "se": 0.0,
+   "t": 0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "ESUP-BEXT|gen5": {
+   "n": 288,
+   "mean": -0.036106,
+   "sd": 0.062069,
+   "se": 0.003657,
+   "t": -9.8719,
+   "p": 0.0,
+   "ci95": [
+    -0.043274,
+    -0.028937
+   ],
+   "mde80": 0.010247,
+   "wins": 65,
+   "losses": 194,
+   "outcome": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "ESUP-A|gen5": {
+   "n": 288,
+   "mean": 0.156331,
+   "sd": 0.095143,
+   "se": 0.005606,
+   "t": 27.8846,
+   "p": 0.0,
+   "ci95": [
+    0.145343,
+    0.16732
+   ],
+   "mde80": 0.015707,
+   "wins": 250,
+   "losses": 7,
+   "outcome": "CONFIRMED"
+  },
+  "ESUP-D|gen5": {
+   "n": 288,
+   "mean": -0.05363,
+   "sd": 0.069678,
+   "se": 0.004106,
+   "t": -13.0619,
+   "p": 0.0,
+   "ci95": [
+    -0.061677,
+    -0.045582
+   ],
+   "mde80": 0.011503,
+   "wins": 57,
+   "losses": 224,
+   "outcome": "NEGATIVE"
+  },
+  "ENO-A|gen5": {
+   "n": 288,
+   "mean": 0.156331,
+   "sd": 0.095143,
+   "se": 0.005606,
+   "t": 27.8846,
+   "p": 0.0,
+   "ci95": [
+    0.145343,
+    0.16732
+   ],
+   "mde80": 0.015707,
+   "wins": 250,
+   "losses": 7,
+   "outcome": "CONFIRMED"
+  }
+ },
+ "hypotheses": {
+  "H1_supply": false,
+  "H2_beats_random": false,
+  "H3_beats_frozen": true,
+  "H4_matches_existing": false,
+  "H5_retention": true
+ },
+ "hypotheses_supported": 2,
+ "hypotheses_total": 5,
+ "adopted_ops": {
+  "ENO": [
+   "or2",
+   "xor2"
+  ],
+  "ESUP": [
+   "or2",
+   "xor2"
+  ]
+ },
+ "finding": "The cardinality primitive was rejected 0/48 times by the measured process: the admission gate is measured on the known task types, where the primitive adds nothing, so a primitive whose value lies only on unseen types can never be justified. Random acquisition (no justification) got it by luck and scored 0.758 against 0.714. The existing CAIN process (0.784) still wins. Level E not established; the limit is justification, not supply and not the gate.",
+ "limits": [
+  "constructed boolean families; the cardinality primitive is declared by the operator",
+  "the successor types are unseen by the gate, which is the point: a primitive's value there cannot be measured on known types",
+  "near transfer only; one host; two salts; no external reviewer",
+  "the random arm is a strong baseline and is reported as the winner, not hidden"
+ ]
+}

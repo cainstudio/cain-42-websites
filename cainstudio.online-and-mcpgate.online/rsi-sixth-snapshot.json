@@ -1,0 +1,246 @@
+{
+ "schema": "cain42.rsi_sixth.snapshot.v1",
+ "study": "RSI-SIXTH",
+ "title": "Representation expansion reaches the sixth rung",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "RSI_SIXTH_RUNG_SUPPORTED",
+ "seal": "OMEGA-000001316",
+ "seal_number": 1316,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "a999a27d49318ec2feb632a24b37f3fa7925285801d4062d6ca936def80860c5",
+ "bundle": "https://clawx.click/evidence/rsi-sixth-rung-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rsi-sixth-rung-2026-11-30/verify_sixth_offline.py",
+ "verifier_checks": "22/22",
+ "tamper": "n/a",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T23:43:39Z",
+ "rungs": {
+  "R3_base": 20,
+  "R4_goal": 20,
+  "R5_goal": 20,
+  "R6_goal": 20,
+  "goal_packages": 3,
+  "random_packages": 5.25
+ },
+ "summary": {
+  "salt1": {
+   "FIXED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0,
+     "6": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "SELF_REWRITE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0,
+     "6": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "OPEN_STREAM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0,
+     "6": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_RANDOM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20.0,
+     "5": 20.0,
+     "6": 20.0
+    },
+    "tools": 40,
+    "packages": 5.25,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_GOAL": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20,
+     "6": 20
+    },
+    "tools": 48,
+    "packages": 3,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "UNVERIFIED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20,
+     "6": 20
+    },
+    "tools": 54,
+    "packages": 3,
+    "false_tools_admitted": 6,
+    "claimed_coverage": 100.0
+   },
+   "ORACLE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20,
+     "6": 20
+    },
+    "tools": 48,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   }
+  },
+  "salt2": {
+   "FIXED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0,
+     "6": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "SELF_REWRITE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0,
+     "6": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "OPEN_STREAM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0,
+     "6": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_RANDOM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20.0,
+     "5": 20.0,
+     "6": 20.0
+    },
+    "tools": 40,
+    "packages": 5.25,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_GOAL": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20,
+     "6": 20
+    },
+    "tools": 48,
+    "packages": 3,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "UNVERIFIED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20,
+     "6": 20
+    },
+    "tools": 54,
+    "packages": 3,
+    "false_tools_admitted": 6,
+    "claimed_coverage": 100.0
+   },
+   "ORACLE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20,
+     "6": 20
+    },
+    "tools": 48,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_base_saturates_at_rung_3": true,
+  "H2_self_rewrite_cannot_move_the_ceiling": true,
+  "H3_non_saturating_stream_alone_does_not_help": true,
+  "H4_verified_exchange_reaches_rungs_4_5_6": true,
+  "H5_goal_direction_beats_random_exchange": true,
+  "H6_unverified_exchange_admits_false_tools": true,
+  "H7_replication": true
+ },
+ "finding": "Six-family representation: base 20/20 at rung 3 but 0/20 at rungs 4-6; 1,000 rewrites and open stream 0/20; verified failure-directed exchange 20/20, 20/20, 20/20 in 3 packages (random 5.25), 0 poison. Two salts.",
+ "lineage": "RSI-ALPHABET (rungs 4-5) -> RSI-SIXTH (sixth rung).",
+ "namespace_note": "Constructive coverage microcosm; tools are exact labels; no production mech_* operator claimed.",
+ "limits": [
+  "constructive coverage microcosm; no production mech_* operator is claimed",
+  "two salts; tools are exact labels; probe is truthful",
+  "0 model calls; no external reviewer"
+ ]
+}

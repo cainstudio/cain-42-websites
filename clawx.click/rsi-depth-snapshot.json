@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.depth.snapshot.v1",
+ "study": "RSI-DEPTH",
+ "title": "One hundred recursion levels: where the improver stops improving, measured",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "DEPTH_SATURATION_MEASURED",
+ "seal": "OMEGA-000001336",
+ "seal_number": 1336,
+ "sealed": true,
+ "merkle_root": "c0237d4b0e7a293a8cc37665f2d32b0ffa1569ec48b6e17a2211fe78434639c1",
+ "bundle": "https://clawx.click/evidence/rsi-depth-100-2026-12-01/",
+ "verifier": "verify_depth_offline.py",
+ "verifier_checks": "19/19",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:04:24Z",
+ "levels": 100,
+ "results": {
+  "7153921d06b067465d70081ca341ed6a": {
+   "base": 0.9634476711063162,
+   "final": 0.6361347345484037,
+   "flat": 0.11278842584613519,
+   "d_star": 1
+  },
+  "2bec3a0d74b4b8aff98c6585a5efaabb": {
+   "base": 0.9817477027822745,
+   "final": 0.8040902295141585,
+   "flat": 0.3079821865996733,
+   "d_star": 2
+  }
+ },
+ "hypotheses_supported": 13,
+ "hypotheses_total": 13,
+ "finding": "The recursion tower was run for 100 levels. It improves the base policy, accepts only D* upgrades and then plateaus: the remaining levels add no verified improvement. A compute-matched flat search is far better than the tower, so depth is not a substitute for compute. This is the measured saturation depth, not a 100-level capability claim.",
+ "limits": [
+  "constructed anisotropic quadratic landscapes and coordinate descent; not a model, not a benchmark",
+  "the upgrade library is operator-declared (step, order, restarts); composition of upgrades is not searched",
+  "the tower is run for 100 levels; the measured value is the saturation depth and the plateau, not a 100-level capability claim",
+  "the compute-matched flat control spends the same total evaluations directly on the base policy",
+  "one host; two committed salts; no external reviewer; no independent reproduction"
+ ]
+}

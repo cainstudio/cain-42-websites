@@ -1,0 +1,132 @@
+{
+ "schema": "cain42.rsd.snapshot.v1",
+ "study": "RSD-1",
+ "title": "RSI Decidability Docket",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "RSI_DECIDABILITY_AUDITED",
+ "seal": "OMEGA-000000995",
+ "seal_number": 995,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "0c531c1006e3e1f6163d42ea6b5b263bce91974da731e1e3c203c16d4fb25b3e",
+ "bundle": "https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/verify_rsd_offline.py",
+ "verifier_checks": "32/32",
+ "tamper": "11/11 rejected including re-signed semantic mutations",
+ "external_review": "NOT_OBTAINED",
+ "independent_reproductions": 0,
+ "model_calls": 0,
+ "generated_at": "2026-11-30T07:59:05Z",
+ "headline": {
+  "decision_grade": 7,
+  "finding": "A majority of the audited RSI contrasts are underpowered to detect a 5-point effect at the n used",
+  "median_mde": 0.16437746376367313,
+  "n_contrasts": 50,
+  "sesoi": 0.05,
+  "share_underpowered": 0.8
+ },
+ "aggregates": {
+  "n_contrasts": 50,
+  "n_rows": 1952,
+  "by_class": {
+   "CONFIRMED": 13,
+   "IDENTICAL_BY_CONSTRUCTION": 4,
+   "INFORMATIVE_NULL": 4,
+   "SIGNIFICANT_BELOW_SESOI": 1,
+   "UNDERPOWERED": 28
+  },
+  "share_underpowered": 0.8,
+  "median_mde": 0.16437746376367313,
+  "decision_grade": 7,
+  "sesoi": 0.05,
+  "alpha": 0.05,
+  "power": 0.8
+ },
+ "hypotheses": {
+  "H1_majority_underpowered": true,
+  "H2_second_order_harder": false,
+  "H3_positive_below_sesoi": true,
+  "H4_informative_nulls_exist": true,
+  "H5_first_order_replicates": true,
+  "H6_decision_grade_exists": true
+ },
+ "in_scope": [
+  "PRS-1",
+  "META-1",
+  "CMP-1",
+  "XGR-1"
+ ],
+ "excluded": [
+  {
+   "id": "ACE-2",
+   "reason": "published per-world `sealed` vector does not reproduce the report's `final` endpoint (salt 1 ADAPT 0.5721 vs 0.6519; FROZEN 0.6380 vs 0.4123); the claimed endpoint has one value per salt"
+  },
+  {
+   "id": "SYNTH-2",
+   "reason": "publishes 10 arm-budget aggregates, no per-world rows; no honest variance available"
+  },
+  {
+   "id": "SYNTH-1",
+   "reason": "publishes arm aggregates only"
+  },
+  {
+   "id": "COE-1",
+   "reason": "publishes per-lineage curves (4 points), not paired per-world rows"
+  },
+  {
+   "id": "IOP-2",
+   "reason": "publishes per-salt curves and a collective table, not paired per-world rows"
+  },
+  {
+   "id": "ORG-1",
+   "reason": "publishes stage aggregates and 12-world transfer vectors; no matched arm rows for the internal generations"
+  },
+  {
+   "id": "ORG-2",
+   "reason": "publishes generation aggregates and transfer vectors only"
+  },
+  {
+   "id": "CLW",
+   "reason": "publishes stage metrics and a research-call log, not paired arm rows"
+  },
+  {
+   "id": "CIC-6",
+   "reason": "publishes arm aggregates (accuracy, fits), no per-task rows"
+  }
+ ],
+ "key_findings": [
+  {
+   "finding": "First-order inheritance is decision-grade and replicated",
+   "detail": "PRS-1 I1 vs I0: +0.300 and +0.313, p < 1e-8, both salts.",
+   "class": "CONFIRMED"
+  },
+  {
+   "finding": "PRS-1's structure-vs-random control was never decidable",
+   "detail": "I1 vs RAND: +0.0125 and -0.0625, MDE 0.080 and 0.092 at n=80. The published reading that a random generalisation is 'at least as good' is not a decisive test.",
+   "class": "UNDERPOWERED"
+  },
+  {
+   "finding": "Two PRS-1 'moves' are identical by construction",
+   "detail": "I3 vs I2 and I4 vs I3 have sd=0 and d=0: the arms produced the same output, so the nulls are structural, not empirical.",
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  {
+   "finding": "META-1's later moves are small, not absent",
+   "detail": "G3 vs G2 is underpowered per lineage (+0.037 to +0.046) and significant but below 5 points pooled (+0.041); G4 vs G3 is an informative null (-0.004).",
+   "class": "INFORMATIVE_NULL"
+  },
+  {
+   "finding": "Most CMP-1 and XGR-1 contrasts cannot decide a 5-point effect",
+   "detail": "At 24-36 units, 20 of 24 contrasts are underpowered. Their headline gates are not the same thing as a decision-grade effect.",
+   "class": "UNDERPOWERED"
+  }
+ ],
+ "limits": [
+  "record-level re-analysis: no engine is re-executed and no verdict is relabelled",
+  "only five studies publish matched per-unit rows; eight are excluded and named",
+  "MDE and n_required are design quantities, not post-hoc power claims about the observed effect",
+  "SESOI=0.05 is declared for this audit; a study whose own gate is smaller is still graded at 0.05",
+  "the normal approximation is used only for n_required (disclosed); p and CI use Student-t",
+  "same team, one host, no external reviewer, no independent reproduction"
+ ]
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>ILP-10 — recursive foundry · CAIN-42</title>
+<style>body{margin:0;background:#060a17;color:#dbe3f4;font:16px/1.6 system-ui,sans-serif}
+main{max-width:900px;margin:0 auto;padding:44px 24px}h1{font-size:26px;color:#fff}
+h2{color:#f7c948;font-size:19px;margin-top:28px}.status{background:#101c36;border-left:3px solid #f7c948;padding:10px 14px;font-weight:600}
+.dim{color:#8fa2c4}code{background:#0c1730;padding:2px 5px;border-radius:4px}</style></head><body><main>
+<h1>ILP-10 — recursive foundry: level 1 holds, level 2 plateaus</h1>
+<div class="status">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</div>
+<p class="dim">DEV-A chooses the rule, DEV-B chooses the scorer, HOLDOUT evaluates once.</p>
+<h2>Held-out (salt a)</h2>
+<p>Fixed rule <b>2.302</b> · improved rule <b>2.338</b>
+(<code>value_stop</code>) · second-level rule <b>2.338</b> (<code>value_stop</code>).</p>
+<h2>The plateau</h2><p>The scorer search returned <code>S0_mean</code> — the original scorer. So the
+second level selects the same rule as the first and adds <b>nothing</b> on held-out data. Reported
+as a plateau, not as recursive improvement.</p>
+<h2>Limits</h2><ul><li>Constructed decision families; efficiency objective.</li>
+<li>0 model calls, no external reviewer, bundle unsealed.</li></ul>
+<h2>Verify</h2><pre>python3 verify_ilp10_offline.py bundle/</pre>
+<p class="dim">Merkle <code>9392963ea7147e7112b777b5b90957c086f4cff087a4225adfdfdf0713ab4d52</code></p></main></body></html>

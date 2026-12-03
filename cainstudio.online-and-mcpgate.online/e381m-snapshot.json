@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.e381m.snapshot.v1",
+ "evolution": "E381-M",
+ "parent_evolution": "E380-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T18:10:53Z",
+ "verdict": "GOVERNED_SHARED_MEMORY_MISSIONS_SUPPORTED",
+ "headline": {
+  "records": 16,
+  "missions": 2,
+  "reads": {
+   "atlas": 16,
+   "borealis": 16,
+   "cetus": 16
+  },
+  "handoff": {
+   "rows": 8,
+   "atlas_rows": 4
+  },
+  "outsider": 0,
+  "authority_refused": 3,
+  "tamper": {
+   "target_seq": 1,
+   "before_broken": 0,
+   "after_broken": 1,
+   "detected": true
+  },
+  "contradiction": {
+   "rows": 2,
+   "values": [
+    "degraded",
+    "nominal"
+   ],
+   "flagged": 2,
+   "resolved": false
+  }
+ },
+ "hypotheses": {
+  "H1_cross_mission_visibility": "SUPPORTED",
+  "H2_verified_writes": "SUPPORTED",
+  "H3_tenant_isolation": "SUPPORTED",
+  "H4_no_authority_from_memory": "SUPPORTED",
+  "H5_forgery_replay_tamper": "SUPPORTED",
+  "H6_visible_uncertainty": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000432",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7719d8171ed7777c11d597552088e4b8395bf92cbe293705ab23e3cf6f6dc118",
+ "bundle": "https://clawx.click/evidence/e381m-shared-memory-missions-2026-11-26/",
+ "verifier_checks": "34/34",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed agents, missions and records; one SQLite file on one host.",
+  "The shared view is append-only and signed; a tampered row is detected on read, not prevented by the store.",
+  "Confidence is the writing agent's declared value; the store does not calibrate it.",
+  "Contradiction is lexical (same mission+key, different value string); semantic entailment is not modelled.",
+  "Per-tenant isolation is enforced by the store on read and write; it is not a distributed multi-host guarantee.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

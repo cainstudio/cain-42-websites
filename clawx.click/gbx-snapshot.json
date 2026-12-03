@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.gbx.snapshot.v1",
+ "evolution": "GBX",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "SUCCESSION_BROWSER_VERIFIED",
+ "generated_at": "2026-11-28T22:13:39Z",
+ "finding": "The successor certificate is now verifiable in the visitor's browser. A single WebCrypto module verifies the successor signature, the predecessor signature, and the monotone carry rules: 16/16 checks on the real successor, and each of four anti-retraction attacks (drop a negative, swap a root, upgrade a negative, add a fake member) is rejected. No CAIN code runs in the browser.",
+ "headline": {
+  "clean_passed": 16,
+  "clean_total": 16,
+  "attacks": 4,
+  "attacks_rejected": 4,
+  "node": "v22.22.1",
+  "webcrypto": true
+ },
+ "seal": "OMEGA-000000834",
+ "seal_number": 834,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "11ec318dbf7fb58aabf968d872441eebe02fc5175fb6b7957ca6a449ee32ad12",
+ "verifier": "verify_gbx_offline.py",
+ "verifier_checks": "11/11",
+ "external_review": "NOT_OBTAINED",
+ "evidence": "https://clawx.click/evidence/e473-gbx-succession-verifier-2026-11-29/",
+ "model_calls": 0
+}

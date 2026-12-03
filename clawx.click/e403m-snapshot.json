@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e403m.snapshot.v1",
+ "evolution": "E403-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T12:32:13Z",
+ "verdict": "GOVERNED_SHARED_MEMORY_COMPOSITION_SUPPORTED",
+ "as_shipped_verdict": "NOT_SUPPORTED",
+ "headline": {
+  "shared_salt1": 24,
+  "shared_salt2": 24,
+  "isolated_best_salt1": 2,
+  "isolated_best_salt2": 6,
+  "baseline_salt1": 2,
+  "baseline_salt2": 4,
+  "entries": 70,
+  "poison_admitted": 0,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_shared_library_larger": "SUPPORTED",
+  "H2_cross_agent_coverage": "SUPPORTED",
+  "H3_compounding": "SUPPORTED",
+  "H4_poison_refused": "SUPPORTED",
+  "H5_integrity": "SUPPORTED",
+  "H6_replication": "NOT_SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000553",
+ "seal_number": 553,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7924dc72d6e0bfc94d67abe739f3699353b668eca801dde2f2be3aec582a0282",
+ "bundle": "https://clawx.click/evidence/e403m-governed-memory-rsi-2026-11-27/",
+ "verifier_checks": "34/34",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "analysis_correction": {
+  "as_shipped": {
+   "isolated_best": {
+    "salt1": {
+     "gen2": 2,
+     "gen3": 1,
+     "best_agent": "borealis",
+     "total": 3
+    },
+    "salt2": {
+     "gen2": 5,
+     "gen3": 2,
+     "best_agent": "borealis",
+     "total": 7
+    }
+   },
+   "H6": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED"
+  },
+  "corrected": "GOVERNED_SHARED_MEMORY_COMPOSITION_SUPPORTED",
+  "raw_rows_changed": false
+ },
+ "limits": [
+  "A constructed microcosm: 17 values, six unary primitives, 36 two-primitive macros.",
+  "Agents are deterministic in-process research agents with study-derived Ed25519 keys; they are not LLM agents.",
+  "The shared library supplies compositional coverage; this is not general intelligence or RSI established.",
+  "One host, one tenant; admission recomputes every claim, but the store is SQLite, not a distributed service.",
+  "0 model calls, $0 API; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

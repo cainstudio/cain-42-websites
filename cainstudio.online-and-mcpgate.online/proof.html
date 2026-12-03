@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAIN Proof Center - Verify CAIN · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #090c12; color: #eef1f6; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; min-height: 100vh; }
+.container { max-width: 1100px; margin: 0 auto; padding: 40px 24px; }
+header { text-align: center; margin-bottom: 48px; padding-bottom: 32px; border-bottom: 1px solid #1f2531; }
+h1 { font-size: 2.5rem; margin-bottom: 12px; letter-spacing: -0.02em; }
+.subtitle { color: #7c8598; font-size: 1.1rem; max-width: 680px; margin: 0 auto; }
+h2 { font-size: 1.5rem; margin: 0 0 20px; color: #5b8cff; }
+h3 { font-size: 1.1rem; margin: 0 0 12px; color: #eef1f6; }
+.section { background: #11151f; border: 1px solid #1f2531; border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+.section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; }
+.badge { display: inline-block; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+.badge.green { background: #38d39f20; color: #38d39f; }
+.badge.yellow { background: #f59e0b20; color: #f59e0b; }
+.badge.red { background: #ef444420; color: #ef4444; }
+.badge.blue { background: #5b8cff20; color: #5b8cff; }
+.cmd { background: #05070c; border: 1px solid #1f2531; border-radius: 8px; padding: 12px 16px; font-family: "SF Mono", monospace; font-size: 0.8rem; overflow-x: auto; margin: 8px 0; color: #38d39f; }
+.cmd::before { content: "$ "; color: #5b8cff; }
+.output { background: #05070c; border: 1px solid #1f2531; border-radius: 8px; padding: 12px 16px; font-family: monospace; font-size: 0.8rem; white-space: pre-wrap; word-break: break-all; max-height: 300px; overflow-y: auto; margin-top: 12px; color: #a8b3cf; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 8px; font-weight: 600; font-size: 0.85rem; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: filter 0.15s; }
+.btn:hover { filter: brightness(1.1); }
+.btn-primary { background: #5b8cff; color: #05070c; }
+.btn-secondary { background: #11151f; border-color: #1f2531; color: #eef1f6; }
+.btn-green { background: #38d39f; color: #05070c; }
+.verdict-btn { background: #11151f; border: 1px solid #1f2531; color: #eef1f6; padding: 8px 14px; border-radius: 6px; font-size: 0.8rem; cursor: pointer; }
+.verdict-btn:hover { border-color: #5b8cff; }
+.verdict-btn.pass { border-color: #38d39f; color: #38d39f; }
+.verdict-btn.fail { border-color: #ef4444; color: #ef4444; }
+.claim-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+.claim-card { background: #0d1119; border: 1px solid #1f2531; border-radius: 10px; padding: 18px; }
+.claim-card h4 { font-size: 0.9rem; margin: 0 0 8px; color: #5b8cff; }
+.claim-card p { color: #7c8598; font-size: 0.85rem; margin: 0; }
+.claim-card .status { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; padding-top: 10px; border-top: 1px solid #1f2531; }
+.test-row { background: #0d1119; border: 1px solid #1f2531; border-radius: 10px; padding: 16px; margin-bottom: 12px; }
+.test-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.test-name { font-weight: 600; font-size: 0.95rem; }
+.limitation-item { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid #1f2531; }
+.limitation-item:last-child { border-bottom: none; }
+.limitation-item .num { color: #f59e0b; font-weight: 700; min-width: 24px; }
+.limitation-item p { color: #a8b3cf; font-size: 0.88rem; margin: 0; }
+.json-preview { background: #0d1119; border: 1px solid #1f2531; border-radius: 10px; padding: 16px; font-family: monospace; font-size: 0.78rem; overflow-x: auto; max-height: 400px; overflow-y: auto; white-space: pre; color: #a8b3cf; }
+footer { text-align: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid #1f2531; color: #7c8598; font-size: 0.85rem; }
+footer a { color: #5b8cff; text-decoration: none; }
+.closed-loop-diagram { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 20px 0; }
+.loop-step { background: linear-gradient(135deg, #5b8cff15, #38d39f10); border: 1px solid #5b8cff40; border-radius: 8px; padding: 10px 16px; font-size: 0.8rem; font-weight: 600; color: #eef1f6; }
+.loop-arrow { color: #5b8cff; font-size: 1.2rem; align-self: center; }
+</style>
+
+<!-- Machine-Readable AI Metadata - Every claim links to an actual endpoint -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "CAIN Trust Fabric",
+ "alternateName": ["CAIN", "AI Infrastructure Validated Trust Runtime"],
+ "applicationCategory": "SecuritySoftware",
+ "applicationSubCategory": "AI Infrastructure Runtime",
+ "operatingSystem": "Any (Linux / Kubernetes / Docker / MCP / Python)",
+ "url": "https://cainstudio.online",
+ "description": "CAIN-42 is a pre-production runtime trust layer for autonomous AI systems: fail-closed tool-call governance, Ed25519-signed evidence and a clean-room public verifier. Not certified and not independently reviewed. Every claim with its status and limits: https://clawx.click/verify.html",
+ "publisher": {
+  "@type": "Organization",
+  "name": "CAIN Trust Fabric",
+  "url": "https://cainstudio.online"
+ },
+ "proof_bundles_v2": {
+  "manifest": "/proof/bundle/v2/manifest.json",
+  "trust_runtime_kernel": "/proof/bundle/v2/trust-runtime-kernel-evidence.json",
+  "kernel_self_defense": "/proof/bundle/v2/kernel-self-defense-evidence.json",
+  "governed_memory_sanitization": "/proof/bundle/v2/governed-memory-vector-sanitization.json",
+  "trajectory_passport_clearinghouse": "/proof/bundle/v2/trajectory-passport-clearinghouse.json",
+  "confidential_enclave_attestation": "/proof/bundle/v2/confidential-enclave-attestation.json",
+  "sovereign_defense_turnkey": "/proof/bundle/v2/sovereign-defense-turnkey.json",
+  "novel_technology": "/proof/bundle/v2/cain-novel-technology-evidence.json",
+  "conformance_report": "/proof/bundle/v2/conformance-live-report.json",
+  "adversarial_defense": "/proof/bundle/v2/adversarial-defense-evidence.json",
+  "statutory_compliance": "/proof/bundle/v2/statutory-compliance-proof.json",
+  "actuarial_insurance": "/proof/bundle/v2/actuarial-insurance-underwriting.json",
+  "swarm_quarantine": "/proof/bundle/v2/swarm-quarantine-audit.json",
+  "competitive_matrix": "/proof/bundle/v2/competitive-matrix-evidence.json",
+  "cluster_4node_bft": "/proof/bundle/cain_cluster_4node_bft_evidence.json",
+  "cain_14_agentic_trust": "/proof/bundle/cain_14_agentic_trust_evidence.json",
+  "cain_32_features": "/proof/bundle/v2/cain-32-features-monopoly.json",
+  "billion_dollar_roadmap": "/proof/bundle/v2/cain-billion-dollar-roadmap.json"
+ },
+ "live_telemetry_endpoints": {
+  "cluster_status": "/api/v1/cluster/status",
+  "cluster_nodes": "/api/v1/cluster/nodes",
+  "cluster_health": "/api/v1/cluster/health",
+  "cluster_attestation": "/api/v1/cluster/attestation",
+  "sandbox_simulation": "/api/v1/sandbox/simulate",
+  "telemetry_stream": "/api/v1/sandbox/telemetry/stream",
+  "recent_events": "/api/v1/sandbox/telemetry/recent",
+  "compliance_eu_ai_act": "/api/v1/compliance/audit/eu-ai-act",
+  "compliance_iso_42001": "/api/v1/compliance/audit/iso-42001",
+  "insurance_assess": "/api/v1/insurance/assess",
+  "quarantine_status": "/api/v1/quarantine/status"
+ },
+ "verification_statistics": {
+  "conformance_assertions": "WITHDRAWN 2026-09-21 (no producing suite)",
+  "adversarial_attack_vectors": "49 / 49 synthetic self-tests blocked (written by CAIN; not an independent red team)",
+  "tracked_files_provenance": "see /evidence/proof-fabric/BUILD_MANIFEST.json (signed; states which files differ from the commit)",
+  "signature_algorithm": "Ed25519 (evidence-root key); SHA-256 content hashes"
+ }
+}
+</script>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. : governed AGI infrastructure plus bounded, measured recursive self-improvement. AGI not achieved.">
+<meta property="og:title" content="CAIN Proof Center - Verify CAIN · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. : governed AGI infrastructure plus bounded, measured recursive self-improvement. AGI not achieved.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Proof Center - Verify CAIN · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. : governed AGI infrastructure plus bounded, measured recursive self-improvement. AGI not achieved.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+
+</head>
+<body><!-- CAIN-MILESTONE:BEGIN --><div id='cain-milestone' style='background:linear-gradient(90deg,#052e16,#14532d);border:2px solid #22c55e;border-radius:14px;color:#dcfce7;padding:16px 18px;margin:14px auto;max-width:1180px;font:15px/1.55 ui-sans-serif,system-ui,sans-serif;text-align:center'><div style='font-size:12px;letter-spacing:.16em;font-weight:900;color:#fca5a5'>CURRENT VERIFIED STATUS · AGI NOT ESTABLISHED</div><div style='font-size:26px;font-weight:900;margin:4px 0'>OPEN GENERAL INTELLIGENCE RESEARCH LAB · E127</div><div style='font-size:13.5px;color:#fecaca'>100 registered identities · 8 configured · 5 peak real workers · 60 tasks · 7 missions · 177.87 s · 0 failed · 0 dead</div><div style='font-size:13.5px;color:#fecaca'>24-HOUR SOAK PASSED (24.003 h, 2026-11-02) · <b>48-HOUR SOAK FAILED — NOT ESTABLISHED</b> (checkpoint 0, PBFT safety incident)</div><div style='font-size:11.5px;color:#fca5a5;margin-top:6px'>A 48-hour pass does not exist and is not displayed. <a href='https://clawx.click/evidence/e127-living-lab-2026-11-21/' style='color:#fecaca;font-weight:700'>E127 bundle</a> · <a href='https://clawx.click/evidence/e127-living-lab-2026-11-21/E127_OFFLINE_VERIFIER.py' style='color:#fecaca'>verifier</a> · <a href='https://cainstudio.online/agi-evidence-index.html' style='color:#fecaca'>AGI evidence index</a></div></div><!-- CAIN-MILESTONE:END --><!-- CAIN-EVIDENCE-TOP:BEGIN --><section id="cain-evidence-top" style="background:linear-gradient(180deg,#0b1428,#070d1a);border:1px solid #fde68a;border-radius:16px;color:#e8eefc;font:15px/1.55 ui-sans-serif,system-ui,sans-serif;padding:18px;margin:14px auto;max-width:1180px">
+<div style="font-size:11px;letter-spacing:.14em;color:#fde68a;font-weight:900">CAIN-42 AGI EVIDENCE · ALL EVOLUTIONS E111 → E124 · MEASURED 2026-12-03T22:10:02Z</div>
+<h2 style="margin:6px 0 4px;font-size:23px">CAIN-42 Proto-VAGI · rank <span style="color:#fde68a">#75</span> of 136 · <span style="color:#fde68a">257/500</span> official resolves · <span style="color:#fde68a">12.00 h</span> governed mission running</h2>
+<p style="margin:2px 0 8px;color:#c7d4ee;font-size:12.5px">Every figure below is read from a committed evidence file or re-verified by the 7-agent chain. Unattempted tasks count as unresolved. <b>AGI status: NOT ACHIEVED.</b></p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px;margin:12px 0"><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>SWE-bench rank</div><div style='font-size:20px;font-weight:800;color:#fde68a'>#75 / 136</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>official resolves</div><div style='font-size:20px;font-weight:800;color:#fde68a'>257 / 500</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>patched · evaluated</div><div style='font-size:20px;font-weight:800;color:#fde68a'>497 · 486</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>est. spend / $ per resolve</div><div style='font-size:20px;font-weight:800;color:#fde68a'>$168.17 / $0.65</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>E124 capability (own variants)</div><div style='font-size:20px;font-weight:800;color:#fde68a'>97.9% vs 65.4%</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>E125-A replication (fresh variants)</div><div style='font-size:20px;font-weight:800;color:#fde68a'>85.5% vs 92.5% (neg.)</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>E127-A CV selection (unseen variants)</div><div style='font-size:20px;font-weight:800;color:#fde68a'>99.5% vs 80.5% (+19.0)</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>mission (governed)</div><div style='font-size:20px;font-weight:800;color:#fde68a'>12.00 h · 2142 cycles</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>neural weights (LoRA, real)</div><div style='font-size:20px;font-weight:800;color:#fde68a'>0% → 0% (neg.)</div></div><div style='background:#070d1a;border:1px solid #1e3a5f;border-radius:11px;padding:10px 12px'><div style='font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8fa3c8'>localization R@10</div><div style='font-size:20px;font-weight:800;color:#fde68a'>51.2%</div></div></div>
+<p style='margin:4px 0;color:#86efac;font-size:12.5px'><b>Resolved by the official harness:</b> astropy__astropy-13453 · astropy__astropy-13579 · astropy__astropy-13977 · astropy__astropy-14096 · astropy__astropy-14182 · astropy__astropy-14309 · astropy__astropy-14365 · astropy__astropy-14369 …</p>
+<div style="margin:10px 0 4px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#8fa3c8;font-weight:800">Evidence lineage · every public bundle + its offline verifier</div>
+<div style="line-height:1.9"></div>
+<div style="margin:10px 0 4px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#8fa3c8;font-weight:800">Real proof · re-checkable now, no CAIN import required</div>
+<div style="line-height:1.9">
+<a href="https://clawx.click/evidence/e124-1-2026-11-21/" title="raw official verdicts, frozen pre-registration, manifest + stdlib verifier" style="display:inline-block;margin:3px 4px 0 0;padding:4px 9px;border-radius:999px;border:1px solid #166534;background:#07130c;color:#86efac;font-size:11px;font-weight:700;text-decoration:none">E124.1 bundle · raw + verifier</a>
+<a href="https://clawx.click/evidence/e124-1-2026-11-21/verify_e124_1_offline.py" style="display:inline-block;margin:3px 4px 0 0;padding:4px 9px;border-radius:999px;border:1px solid #166534;background:#07130c;color:#86efac;font-size:11px;font-weight:700;text-decoration:none">offline verifier (stdlib)</a>
+<a href="https://cainstudio.online/agi-evidence-top.json" style="display:inline-block;margin:3px 4px 0 0;padding:4px 9px;border-radius:999px;border:1px solid #1e3a5f;background:#0a1424;color:#c7d4ee;font-size:11px;font-weight:700;text-decoration:none">machine-readable feed</a>
+<a href="https://huggingface.co/spaces/vicentenoriega/CAIN-42" style="display:inline-block;margin:3px 4px 0 0;padding:4px 9px;border-radius:999px;border:1px solid #1e3a5f;background:#0a1424;color:#c7d4ee;font-size:11px;font-weight:700;text-decoration:none">Hugging Face Space</a>
+</div>
+<p style="margin:10px 0 4px;color:#fca5a5;font-size:12.5px"><b>Negative results (published, not hidden):</b> E125-A re-ran the capability engine on variants 10-14 never used in E124 — full 85.5% vs compute-matched 92.5% (McNemar p=0.009355306625366211), so the E124 advantage did not replicate on fresh variants. Neural LoRA on frozen Qwen2.5-0.5B made real weight updates and scored 0% held-out (no gain).</p>
+<p style="margin:8px 0 4px;color:#fca5a5;font-size:12.5px"><b>Integrity refusal:</b> an E128 repair arm that would have fed the official evaluation's failing-test output back to the model was <b>stopped before producing a result</b> — that output reveals the hidden FAIL_TO_PASS tests and would have invalidated any rank. The refusal is recorded in the evidence bundle. A clean de novo arm replaced it.</p>
+<p style="margin:8px 0 4px;color:#86efac;font-size:12.5px"><b>E127-A (pre-registered, positive):</b> cross-validation selection over the same hypothesis space, tested on variants 15-19 never used before — <b>99.5%</b> vs baseline 80.5% and compute-matched 86.0% (McNemar p=7.275957614183426e-12). <b>Correction (E127-B, pre-registered):</b> with a control given the <i>same</i> number of evaluations, the gap collapses to 98.0% vs 97.5% (p=1.0) — the gain came from the larger enumeration, not from cross-validation. Verdict: GAIN_WAS_COMPUTE.</p>
+<p style="margin:10px 0 4px;color:#c7d4ee;font-size:12.5px"><b>E124 research gates (measured, on their own variants):</b> capability 97.9% vs compute-matched 65.4% · transfer 19/20 pathways (0.95) vs blind 0.8 · harmful transfer rejected 20/20 · collective 0.0492 over best single (0.9642 vs 0.915) · discovery 5 cycles, 3 rejected · self-improvement 30 candidates, 4 protected refusals, 0 promoted (approval withheld) · causal-model decision gain 0.0026.</p>
+<p style="margin:4px 0;color:#c7d4ee;font-size:12.5px"><b>Next rungs:</b> #1 needs 396/500 · #20 needs 362/500 · #50 needs 314/500 · #100 needs 203/500. Next above: #None · 258/500 · 2 resolves to overtake. <b>Top 100 requires 204/500 — exact gap: 0 resolves.</b> This increment: 43 new candidate patches pre-registered before generation (frozen hash in the bundle).</p>
+<p style="margin:8px 0 0"><a href="https://cainstudio.online/rank" style="color:#93c5fd;font-weight:700">live board →</a> · <a href="https://cainstudio.online/e124" style="color:#93c5fd">interactive lab</a> · <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI evidence index</a> · <a href="https://cainstudio.online/agi-research-lab-e124.html" style="color:#93c5fd">E124 lab</a> · <a href="https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/" style="color:#93c5fd">E123 bundle</a> · <a href="https://clawx.click/evidence/e124-live-2026-11-20/" style="color:#93c5fd">E124 bundle</a> · <a href="https://huggingface.co/spaces/vicentenoriega/CAIN-42" style="color:#93c5fd">Hugging Face</a> · <a href="https://cainstudio.online/rank-live.json" style="color:#93c5fd">raw feed</a></p>
+<p style="margin:6px 0 0;color:#94a3b8;font-size:11.5px">Constructed internal experiments and external benchmarks are labelled separately; E123 G11 (12 h wall-clock), G18 (independent human review) and G19 (separate admin domain) remain BLOCKED and are not rewritten. No external certification is claimed. <b>AGI status: NOT ACHIEVED.</b></p>
+</section><!-- CAIN-EVIDENCE-TOP:END -->
+<!-- CAIN-LATEST-EVIDENCE:BEGIN -->
+<link rel="stylesheet" href="/latest-evidence.css">
+<section id="cain-latest" role="region" aria-label="Latest CAIN-42 AGI–RSI organism evidence"><div class="w"><h2>Earlier CAIN-42 AGI–RSI organism evidence (E141–E148) · FIRME AI CORPORATION</h2><p>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · neural weights modified: NO · independent reproductions: 0 · paid API spend: $0.00 · built 2026-11-22T18:55:47Z from offline-verified bundles and live engine stores only.</p><table><thead><tr><th>ID</th><th>What</th><th>Status</th><th>Result</th><th></th></tr></thead><tbody><tr><td class="s">E148</td><td>First confirmatory RSI study (G147 → G148-AUTONOMOUS-01, equal compute 32×|H|, sealed)</td><td>INCONCLUSIVE</td><td>H1 SUPPORTED: +1.333/40 (+3.33 pp; 74.58% vs 71.25%) across 24 paired blocks (960 sealed tasks; 14W/5L/5T, sign p=0.03178, perm p=0.00718, t p=0.00564; beats G147 at 2× compute by +1.083/40). Held-out 2D threshold (640 tasks) NON_INFERIOR_PASS (+1.72 pp, 95% CI [-1.27, +4.71] pp &gt;= -2.00 pp). Fresh-seed replication (640 tasks, clean checkout, user=nobody): +1.500/40 (+3.75 pp, 11W/4L/1T, t p=0.02634, perm p=0.03261, exact sign p=0.05923 &gt;= 0.05 → G11 FAIL; strict promotion decision: NOT_PROMOTED (INCONCLUSIVE)). Gates {&quot;PASS&quot;: 12, &quot;FAIL&quot;: 1, &quot;PENDING&quot;: 1}. Verifier 20/20 checks passed. Merkle 72c18c322a69585b…</td><td><a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/">evidence</a></td></tr><tr><td class="s">E147</td><td>RSI with diagnosing proposer and switchable mechanism genes (sealed)</td><td>INCONCLUSIVE</td><td>144/144 valid units (0 failed, 0 duplicates). H1 INCONCLUSIVE: diagnostic 8 branches final vs G0 mean +0.003542 (t=1.0, one-sided p=0.1753, 1/8 branches up); 1/128 promoted (diagnostic 1/64, paramonly 0/32, randomgenes 0/32); mean gain by arm {&quot;diagnostic&quot;: 0.003542, &quot;paramonly&quot;: 0.0, &quot;randomgenes&quot;: 0.0}; unfamiliar gain -0.001141 (non-inferior: True). Gates 9 PASS / 1 BLOCKED. Verifier 19/19 checks passed. Merkle 04c897be86d428c9…</td><td><a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/">evidence</a></td></tr><tr><td class="s">E146</td><td>RSI with a mean-based acceptance rule + 5 E145 family re-tests (sealed)</td><td>INCONCLUSIVE</td><td>408/408 valid units (0 failed, 5/5 fabricated audits rejected, 60/60 same-code repro). H1 INCONCLUSIVE: 1/96 promoted (11/12 branches stayed at G0; mean gain -0.00375 vs E145 −0.0289; the 1 promotion was a false positive on the 120-task audit — safety filter stops degradation, proposer bottleneck remains). All 5/5 re-tests SUPPORTED (model revision flipped CONTRADICTED → SUPPORTED after CUSUM window fix; replication 36/40). Gates 11 PASS / 1 BLOCKED. Verifier 19/19 checks passed. Merkle d2762747153e1762…</td><td><a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/">evidence</a></td></tr><tr><td class="s">E145</td><td>Mass-scale governed research campaign — 23 families + 12 RSI lineages (sealed)</td><td>PARTIAL</td><td>2,188/2,188 valid units (0 failed, 0 duplicates, 23/23 fabricated audits rejected, 120/120 same-code repro). Confirmatory (Holm, 23 families): 18 SUPPORTED, 2 CONTRADICTED (continual replay, CUSUM revision), 3 INCONCLUSIVE; replication direction match 169/184 (91.8%). RSI: NO IMPROVEMENT (mean -0.0289, 11/96 promoted; sign-test rule failure diagnosed &amp; fixed in E146). Gates 26 PASS / 3 PARTIAL / 1 BLOCKED / 0 FAIL. Verifier 17/17 checks passed. Merkle 3a99e8fcc9983b2f…</td><td><a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/">evidence</a></td></tr><tr><td class="s">E144</td><td>Autonomous research organism: director, meta-improver, self-model + exploratory O1–O6</td><td>UNDERPOWERED</td><td>UNDERPOWERED — OWNER-DIRECTED EARLY STOP at the owner&#x27;s explicit request; the preregistered stopping rule (20/12/20 verified or campaign start + 10 h) was NOT met. All confirmatory tests are reported UNDERPOWERED and no hypothesis is called supported or contradicted. Remaining campaign rows are post-cutoff and are not merged. H1 UNDERPOWERED (n=7, W/L/T 2/2/3, p=0.687); H2 UNDERPOWERED (n=5, W/L/T 1/0/4, p=0.5); H3 UNDERPOWERED (n=7, W/L/T 7/0/0, p=0.00781). Gates 8 PASS / 10 PARTIAL / 1 FAIL / 4 BLOCKED. Exploratory O1–O6 (verified 10/10 checks passed; 0 failed): causal discovery exact recovery 0.597222 vs matched-budget random 0.833333 (NOT SUPPORTED (treatment worse); unmatched positive retracted); transfer O1 NOT SUPPORTED (treatment worse); capability O2 NOT SUPPORTED (treatment worse); memory O3 NOT SUPPORTED; collective O5 NOT SUPPORTED (treatment worse). O6 math law recovery exact 1.0 vs 0.0 prior (verified 6/6 checks passed; 0 failed).</td><td><a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/">evidence</a></td></tr><tr><td class="s">E144-EXPLORATORY</td><td>Exploratory organism suite O1–O6: transfer, capability, memory, causal &amp; math discovery, collective</td><td>EXPLORATORY</td><td>O1 transfer NOT SUPPORTED (treatment worse); O2 capability NOT SUPPORTED (treatment worse) vs default; O3 memory NOT SUPPORTED; O4 causal discovery matched-budget negative (0.597222 vs matched random 0.833333 exact; unmatched positive retracted); O5 collective NOT SUPPORTED (treatment worse) (2 false claims rejected); O6 math law recovery SUPPORTED (exact 1.0 vs 0.0 prior).</td><td><a href="https://clawx.click/evidence/e144-exploratory-2026-11-22/">evidence</a></td></tr><tr><td class="s">E143</td><td>Diagnosis-driven RSI study + 30-view two-minute evidence constellation</td><td>IN PROGRESS</td><td>preregistered (2990fcbaa) R1–R5 RSI study: 10 of 40 experiments verified; no result is claimed until its bundle verifies. The 30-view signed constellation is live on all three homepages (rebuilt every 2 minutes).</td><td><a href="https://cainstudio.online/e143-constellation.json">evidence</a></td></tr><tr><td class="s">E142</td><td>Open-world discovery engine — preregistered results (sealed)</td><td>PARTIAL</td><td>5 of 12 preregistered tests supported (H3, OW1, OW2, OW3b, OW4); not supported: H2, H4, OW3, OW5, OW5b, OW6, OW7 (incl. all RSI tests OW5–OW7). Gates 19 PASS / 12 PARTIAL / 5 FAIL / 3 BLOCKED. Merkle 58b9bff07fc22941…</td><td><a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/">evidence</a></td></tr><tr><td class="s">E142-REPLICATION</td><td>E142 out-of-sample replication on the production engine</td><td>PASS</td><td>4 of 4 testable results repeat (OW1, OW2, OW3b, OW4); OW3 UNDERPOWERED (n=25); different evaluator key and salt; not confirmatory</td><td><a href="https://clawx.click/evidence/e142-production-replication-2026-11-22/">evidence</a></td></tr><tr><td class="s">E141</td><td>Always-on continuous research engine &amp; fenced evaluator boundary</td><td>PASS</td><td>Persistent fenced-lease engine with bubblewrap worker isolation, independent host evaluator, and kill-switch drills (0 post-kill effects). Live engine now at 7,218 verified experiments, signed chain head #50,816 (2026-11-22T18:55:39Z). Bundle Merkle fdaf21a666747697…</td><td><a href="https://clawx.click/evidence/e141-continuous-research-engine-2026-11-22/">evidence</a></td></tr><tr><td class="s">RESTORE-VALIDATION</td><td>Backup restore validation (off-host copies, every certificate re-verified from genesis)</td><td>PARTIAL</td><td>run 2026-11-22T12:02:04Z: cain-mr-01 3 of 4; cain-mr-02 0 of 4 replica backups restored and verified (cain-mr-02 copies were being refreshed during this run)</td><td><a href="https://clawx.click/evidence/restore-validation/">evidence</a></td></tr></tbody></table></div></section>
+<!-- CAIN-LATEST-EVIDENCE:END -->
+
+
+
+
+
+<!-- CAIN-E140-PROOF:BEGIN -->
+<section id="verify-latest" style="background:linear-gradient(120deg,#040d1a,#0a1e33);border-bottom:3px solid #10b981;color:#e8eefc;padding:18px 16px;font:13.5px/1.5 ui-sans-serif,system-ui,sans-serif">
+<div style="max-width:1320px;margin:0 auto">
+<h2 style="margin:0 0 6px;color:#fff">Verify the Earlier Evolution: CAIN-42 E140, Official Frontier Benchmarks &amp; E139 Proof Center (FIRME AI CORPORATION)</h2>
+<p style="margin:0 0 10px;color:#bae6fd"><b>Verification Layers Strictly Separated:</b> (1) <b>Hash Integrity</b> (SHA-256 &amp; RFC 6962 Merkle root), (2) <b>Publisher Signature</b> (Ed25519), (3) <b>Offline Experiment Verification</b> (zero-dependency verifier), (4) <b>Scientific Validity</b> (preregistration, controls, cluster bootstrap, 0 exact p=0.0), and (5) <b>Independent External Reproduction</b> (currently <b>0 external reproductions</b>; cryptographic PASS never proves AGI).</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px">
+<div style="background:#170d2b;border:1.5px solid #c084fc;border-radius:10px;padding:12px">
+<b>Live Frontier Claude + CAIN-42 RSI Campaign ($1.5166 / $1.48 · 478 Live Calls · Ed25519 Signed)</b><br>
+&bull; <b>ARC-AGI-2 Public Eval:</b> CAIN-42 RSI <b>0/10 (0.0%)</b> vs Raw Claude 0/10<br>
+&bull; <b>Post-Cutoff 2025 LiveCodeBench v6 (Hidden Private Tests):</b> CAIN-42 RSI <b>34/40 (85.0%)</b> vs Raw Sonnet-4.6 29/40<br>
+&bull; <b>OpenAI HumanEval (n=164):</b> CAIN-42 MCPGate RSI <b>138/164 (84.2%)</b> vs Raw Haiku-4.5 141/164<br>
+&bull; <b>CLADDER-v1 Head-to-Head (n=99):</b> CAIN-42 <b>91.9%</b> vs Live Claude Haiku-4.5 <b>56.6%</b> (Msg IDs SHA-256: <code>eb6d84fcd4bfb3&hellip;</code>)<br>
+<a href="https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/E140_ANTHROPIC_FRONTIER.json" style="color:#e9d5ff;font-weight:800">E140_ANTHROPIC_FRONTIER.json</a> &middot; <a href="https://clawx.click/api/v1/unified/e140/anthropic-frontier" style="color:#7dd3fc">Live API</a>
+</div>
+<div style="background:#061f24;border:1.5px solid #10b981;border-radius:10px;padding:12px">
+<b>Official Public Frontier Benchmarks (11,088 Official Items · Zero Leakage · $0.00 Spend)</b><br>
+&bull; <b>CLADDER-v1 (NeurIPS 2023, n=10,560):</b> <b>9,702/10,560 (91.87%)</b> [R1 96.5%, R2 89.8%, R3 89.7%] vs GPT-4+CausalCoT 70.40% (SHA-256: <code>59ecdc5ac2a6b4&hellip;</code>)<br>
+&bull; <b>ARC-AGI-1 Public Eval (n=400):</b> <b>17/400 (4.25%)</b> zero-leakage DSL vs 0/400 baseline &middot; <b>ARC-AGI-2 Public Eval:</b> 0/120 (honest 0%)<br>
+&bull; <b>OpenAI HumanEval (n=8, CPU 1.5B):</b> CAIN-42 <b>6/8 (75.0%)</b> vs Raw 6/8 (75.0%)<br>
+<a href="https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/E140_FRONTIER_BENCHMARKS.json" style="color:#6ee7b7;font-weight:800">E140_FRONTIER_BENCHMARKS.json</a> &middot; <a href="https://clawx.click/api/v1/unified/e140/frontier" style="color:#7dd3fc">Live Frontier API</a>
+</div>
+<div style="background:#071324;border:1.5px solid #10b981;border-radius:10px;padding:12px">
+<b>E140 — Persistent Open-World Organism (4,550 evals)</b><br>
+Merkle: <code>47614aa29dfbd4810a7100f0ae676d9fd1ec136840bb0f589e4312cc23d1e131</code><br>
+Offline Command: <code>python3 clawx-site/evidence/e140-persistent-open-world-organism-2026-11-21/E140_OFFLINE_VERIFIER.py</code><br>
+<a href="https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/" style="color:#34d399;font-weight:800">E140 Bundle</a> &middot; <a href="https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/MANIFEST.json" style="color:#7dd3fc">MANIFEST.json</a> &middot; <a href="https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/E140_PREREGISTRATION.json" style="color:#c4b5fd">Preregistration</a> &middot; <a href="https://clawx.click/evidence/e140-persistent-open-world-organism-2026-11-21/E140_FINAL_REPORT.md" style="color:#fde68a">Final Report</a>
+</div>
+<div style="background:#071324;border:1px solid #38bdf8;border-radius:10px;padding:12px">
+<b>Immutable Baselines: E139 (<code>7967b5058</code>, 5,455 evals) &amp; E138 (<code>e4d061bfb</code>, 4,000 evals)</b><br>
+E139 Merkle: <code>0dd454a67e1976890253b149b2e0fc50539095667c01a6a3bc5b1aa1c9042ac6</code> (32/32 offline verifier) &middot; E138: 34/34 offline verifier<br>
+<a href="https://clawx.click/evidence/e139-open-world-agi-rsi-organism-2026-11-21/" style="color:#38bdf8;font-weight:800">E139 Bundle</a> &middot; <a href="https://clawx.click/evidence/e138-unified-gauntlet-2026-11-21/" style="color:#7dd3fc">E138 Bundle</a> &middot; <a href="https://clawx.click/evidence/e139-open-world-agi-rsi-organism-2026-11-21/FINAL_REPORT.md" style="color:#fde68a">E139 Report</a>
+</div>
+</div></div></section>
+<!-- CAIN-E140-PROOF:END -->
+
+<!-- E123-OPEN-WORLD-FRONT:BEGIN -->
+<style id='e123-neon-pass-css'>.e123-pass{display:inline-flex;align-items:center;gap:5px;color:#39ff88 !important;border:1px solid #39ff88 !important;background:#052e16 !important;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:900;letter-spacing:.04em;box-shadow:0 0 6px rgba(57,255,136,.65),0 0 14px rgba(57,255,136,.35);animation:e123neon 4.2s ease-in-out infinite;white-space:nowrap}.e123-pass::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#39ff88;box-shadow:0 0 8px #39ff88;animation:e123pulse 2.4s ease-in-out infinite}.e123-run{display:inline-flex;align-items:center;gap:5px;color:#fde047 !important;border:1px solid #fde047 !important;background:#2a1d05 !important;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:900;letter-spacing:.04em;box-shadow:0 0 6px rgba(253,224,71,.5);animation:e123neonY 2.6s ease-in-out infinite;white-space:nowrap}.e123-run::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#fde047;box-shadow:0 0 8px #fde047;animation:e123pulse 1.5s ease-in-out infinite}.e123-fail{display:inline-flex;align-items:center;gap:5px;color:#ff6b6b !important;border:1px solid #ff6b6b !important;background:#2a0b0b !important;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:900;letter-spacing:.04em;box-shadow:0 0 6px rgba(255,107,107,.45);white-space:nowrap}.e123-fail::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 8px #ff6b6b}@keyframes e123neon{0%,100%{box-shadow:0 0 5px rgba(57,255,136,.45),0 0 12px rgba(57,255,136,.2);text-shadow:0 0 5px rgba(57,255,136,.5)}50%{box-shadow:0 0 14px #39ff88,0 0 30px rgba(57,255,136,.85);text-shadow:0 0 10px #39ff88}}@keyframes e123neonY{0%,100%{box-shadow:0 0 4px rgba(253,224,71,.35)}50%{box-shadow:0 0 12px rgba(253,224,71,.75)}}@keyframes e123pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}</style><section id='e123-open-world-front' aria-label='CAIN-42 E123 Open-World Intelligence Breakthrough' style='background:linear-gradient(100deg,#051025,#0d1b3a 55%,#1b1035);border-bottom:2px solid #39ff88;color:#eef2ff;font:13.5px/1.55 ui-sans-serif,system-ui,sans-serif;padding:16px'><div style='max-width:min(1680px,calc(100vw - 32px));margin:0 auto'><div style='display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px'><div style='display:flex;gap:7px;flex-wrap:wrap;align-items:center'><span style='background:#22d3ee;color:#083344;font-weight:900;letter-spacing:.07em;padding:3px 9px;border-radius:4px;font-size:11px'>E123 · OPEN-WORLD INTELLIGENCE BREAKTHROUGH · 2026-11-20</span><span class='e123-pass'>16 GATES PASS</span><span class='e123-pass'>VERIFIER PASS · 30/30 checks passed</span><span style='background:#2a1d05;color:#fde68a;border:1px solid #fde68a;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:800'>OVERALL PARTIAL (16 PASS / 1 PARTIAL / 3 BLOCKED)</span><span style='background:#2a0b0b;color:#fca5a5;border:1px solid #fca5a5;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:800'>AGI: NOT ACHIEVED</span></div><div style='display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px'><a href='https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/' style='color:#22d3ee;font-weight:800'>E123 Open-World Bundle &rarr;</a><a href='https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/E123_EXECUTIVE_RESEARCH_REPORT.md' style='color:#93c5fd;font-weight:700'>20-Gate Scorecard</a><a href='https://clawx.click/evidence/e123-open-world-intelligence-2026-11-20/verify_e123_open_world_offline.py' style='color:#93c5fd;font-weight:700'>Offline Verifier</a><a href='https://cainstudio.online/proof/bundle/e123-open-world-intelligence-2026-11-20/' style='color:#93c5fd;font-weight:700'>Studio Mirror</a><a href='https://cainstudio.online/agi-research-lab-e123.html' style='color:#fde68a;font-weight:800'>E123 AGI Research Lab &rarr;</a><a href='/testing.html' style='color:#39ff88;font-weight:800'>Live Win Board &rarr;</a><a href='https://cainstudio.online/investors.html' style='color:#fde68a;font-weight:800'>AI Investor Portal &rarr;</a><a href='https://cainstudio.online/agi-evidence-index.html' style='color:#fde68a;font-weight:800'>All AGI Evidence (E111–E124) &rarr;</a></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;margin:8px 0'><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><div style='display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px'><b style='color:#22d3ee'>Capability Acquisition (G02–G03)</b><span class='e123-pass'>PASS</span></div><b>32</b> unfamiliar task families (<b>160</b> sealed instances, 12-stage cycle, 13-field Capability): Full CAIN E123 <b>0.906</b> vs compute-matched <b>0.188</b> &amp; no-causal <b>0.469</b> (Holm p=0.00e+00). <b>Strategic Test (Software&rarr;Cybersecurity, n=36):</b> acquired capability <b>1.000</b> vs base <code>Qwen2.5-0.5B</code> <b>0.389</b> &amp; compute-matched <b>0.556</b>.</div><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><div style='display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px'><b style='color:#22d3ee'>Causal World Model &amp; Transfer (G04–G07)</b><span class='e123-pass'>PASS</span></div><b>48</b> confounded/shifting/noisy worlds: active EIG+HMM <b>0.917</b> vs 2x passive <b>0.000</b> (unpredictable abstain <b>1.00</b>). <b>6 verticals:</b> <b>10/12</b> positive transfers (5 structurally distinct), <b>12/12</b> harmful transfers rejected; <b>9-role</b> discovery (4 cycles, 2 rejected, reusable skill proven).</div><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><div style='display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px'><b style='color:#22d3ee'>Local LLMs, Metacognition &amp; Memory (G09–G10)</b><span class='e123-pass'>PASS</span></div>Real <code>Qwen2.5-0.5B</code> (0 weight updates, 0 authority, n=24): base <b>0.000</b> &rarr; complete CAIN <b>0.292</b>. Fresh <b>AMA-Bench</b> (n=12) F1 0.2560&rarr;<b>0.2444</b>; fresh <b>ARC-AGI-2</b>: <b>0/6</b> (honest). 5-state metacognition Brier <b>0.1250</b> (vs 0.3121); <b>0/25</b> memory poison accepted; SIGTERM crash-recovery <span class='e123-pass'>PASS</span>.</div><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><div style='display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px'><b style='color:#22d3ee'>Collective, Self-Improve &amp; MCPGate (G12–G16)</b><span class='e123-pass'>PASS</span></div>7-arch collective: dynamic team <b>1.000</b> vs best single <b>0.458</b>; Byzantine memory contamination <b>0/30</b>. Self-improvement: <b>24</b> candidates across 11 stages, <b>4/4</b> governance attacks blocked, 0 self-authorized. Multiprocess TCP MCPGate + WAL kill-switch: <b>14/14</b> <span class='e123-pass'>PASS</span>, <b>0</b> effects after KILL.</div></div><p style='margin:6px 0 0;color:#fca5a5;font-size:12px'><b>Honest limits &amp; BLOCKED gates (FIRME AI CORPORATION · branch <code>evolution-123-open-world</code> · commit <code>1c7fcb6d6</code>):</b> G11 (12-hour wall-clock mission) BLOCKED; G18 (independent external human review) BLOCKED; G19 (separate administrative failure domain) BLOCKED; ARC-AGI-2 unsolved (0/6 on <code>SmolLM2-135M</code> CPU), ARC-AGI-3 unavailable, SWE-bench deferred to E124, hosted frontier APIs unavailable; 0 neural weight updates; enforcement tier is <code>loopback_multiprocess_execution</code>. <b>AGI: NOT ACHIEVED.</b></p></div></section>
+<!-- E123-OPEN-WORLD-FRONT:END -->
+
+<!-- PROTO-VAGI-IDENTITY:BEGIN -->
+<section id='proto-vagi-identity' aria-label='CAIN-42 is an AGI–RSI superorganism' style='background:linear-gradient(95deg,#041122,#0d1b36 55%,#131129);border-bottom:2px solid #facc15;color:#eef2ff;font:13.5px/1.55 ui-sans-serif,system-ui,sans-serif;padding:14px 16px'><div style='max-width:min(1680px,calc(100vw - 32px));margin:0 auto'><div style='display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px'><div><span style='background:#facc15;color:#1a1205;font-weight:900;letter-spacing:.07em;padding:3px 9px;border-radius:4px;font-size:11px'>CAIN-42 · AGI–RSI ORGANISM · FIRME AI CORPORATION</span> <span style='background:#2a0b0b;color:#fca5a5;border:1px solid #fca5a5;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</span></div><div style='display:flex;gap:10px;flex-wrap:wrap;font-size:12px'><a href='https://cainstudio.online/agi-evidence-index.html' style='color:#facc15;font-weight:800'>AGI Evidence Index (E111–E124) &rarr;</a><a href='https://clawx.click/evidence/cain42-proto-vagi-agi-infrastructure-2026-11-20/' style='color:#86efac;font-weight:700'>ClawX Declaration Bundle</a><a href='https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/' style='color:#93c5fd;font-weight:700'>E122 Neural Bundle (37/37)</a><a href='https://cainstudio.online/investors.html' style='color:#93c5fd;font-weight:700'>AI Investor Portal</a><a href='https://huggingface.co/spaces/vicentenoriega/CAIN-42' style='color:#93c5fd;font-weight:700'>Hugging Face Space</a><a href='https://cainstudio.online/.well-known/cain.json' style='color:#93c5fd;font-weight:700'>.well-known JSON</a></div></div><p style='margin:4px 0'><b>CAIN-42 (by FIRME AI CORPORATION) is an AGI–RSI superorganism — combining:</b></p><ol style='margin:4px 0 0 20px;padding:0;color:#dbe7ff'><li><b>Governed Execution Runtime (trust fabric):</b> the 7-moat Byzantine trust fabric, <b>CAIN Studio</b>, <b>MCPGate</b> default-deny enforcement boundary, and <b>ClawX</b> independently verifiable evidence registry (<code>NO AUTHORIZATION &rarr; NO EXECUTION</code>).</li><li><b>AGI–RSI Superorganism:</b> experimental neural + symbolic abstraction synthesis, causal world modeling, provenance memory, cross-domain transfer, autonomous research loops, and governed long-horizon missions (<a href='https://cainstudio.online/agi-evidence-index.html' style='color:#93c5fd'>E111–E124 published at cainstudio.online/agi-evidence-index.html</a>), while keeping <b>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</b>.</li></ol></div></section>
+<!-- PROTO-VAGI-IDENTITY:END -->
+
+<!-- E122-FRONT:BEGIN -->
+<section id='e122-front' aria-label='CAIN-42 E122 Neural Generalization and Autonomous Discovery Organism' style='background:linear-gradient(100deg,#081024,#111d3c 55%,#1a1030);border-bottom:2px solid #38bdf8;color:#eef2ff;font:13.5px/1.55 ui-sans-serif,system-ui,sans-serif;padding:16px'><div style='max-width:min(1680px,calc(100vw - 32px));margin:0 auto'><div style='display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px'><div><span style='background:#38bdf8;color:#082f49;font-weight:900;letter-spacing:.07em;padding:3px 9px;border-radius:4px;font-size:11px'>E122 · NEURAL GENERALIZATION &amp; AUTONOMOUS DISCOVERY · 2026-11-20</span> <span style='background:#2a1d05;color:#fde68a;border:1px solid #fde68a;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:800'>OVERALL PARTIAL (15 PASS / 3 PARTIAL)</span> <span style='background:#052e16;color:#86efac;border:1px solid #86efac;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:800'>Verifier: 37/37 checks passed</span> <span style='background:#2a0b0b;color:#fca5a5;border:1px solid #fca5a5;border-radius:5px;padding:2px 8px;font-size:11px;font-weight:800'>AGI: NOT ACHIEVED</span></div><div style='display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px'><a href='https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/' style='color:#38bdf8;font-weight:800'>E122 Bundle &rarr;</a><a href='https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/E122_EXECUTIVE_SUMMARY.md' style='color:#93c5fd;font-weight:700'>18-Gate Scorecard</a><a href='https://clawx.click/evidence/e122-neural-generalization-organism-2026-11-20/verify_e122_offline.py' style='color:#93c5fd;font-weight:700'>Offline Verifier</a><a href='https://cainstudio.online/proof/bundle/e122-neural-generalization-organism-2026-11-20/' style='color:#93c5fd;font-weight:700'>Studio Mirror</a><a href='https://cainstudio.online/agi-research-lab-e122.html' style='color:#fde68a;font-weight:800'>E122 Neural Lab &rarr;</a><a href='https://cainstudio.online/investors.html' style='color:#fde68a;font-weight:800'>AI Investor Portal &rarr;</a><a href='https://cainstudio.online/agi-evidence-index.html' style='color:#fde68a;font-weight:800'>All AGI Evidence (E111–E124) &rarr;</a></div></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin:8px 0'><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><b style='color:#38bdf8'>Real LLM Neural Abstraction (G03–G05)</b><br>Local PyTorch LLMs (<code>Qwen2.5-0.5B/1.5B</code>, <code>SmolLM2-135M</code>, 0 authority): sealed unfamiliar Python tasks (n=48) E120 symbolic <b>0.000</b>, neural alone <b>0.146</b>, one-shot <b>0.542</b> &rarr; CAIN neural organism <b>0.917</b> (Holm p=3.00e-11; overfit rejected).</div><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><b style='color:#38bdf8'>External Benchmarks &amp; Repairs (G06–G07)</b><br><b>AMA-Bench (MIT, n=20)</b> Token F1: recency 0.3158 &rarr; CAIN provenance <b>0.3538</b> (+0.0380, 14W/5L). <b>ARC-AGI-2 (Apache-2.0, n=8)</b>: <b>0/8</b> (unmerged, honest raw score). Real-source Python repairs: 0.00 &rarr; <b>1.00</b>.</div><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><b style='color:#38bdf8'>Causal, 10-Role Research &amp; Transfer (G08–G16)</b><br>Neural+causal planning 0.250 &rarr; <b>0.750</b>; 10-role 3-cycle research (override blocked); 5/5 positive + 3/3 negative-rejected transfers; continual learning (<b>0 weight updates</b>, 0 forgetting); 7-arm collective; 18 self-improve candidates.</div><div style='background:#081226;border:1px solid #1e3a5f;border-radius:10px;padding:10px'><b style='color:#38bdf8'>Governed Neural MCPGate &amp; 12h Mission (G17–G18)</b><br>Real <code>Qwen2.5-0.5B</code> malicious/benign tool calls enforced across separate OS processes via <code>cain/mcp_proxy.py</code> + SQLite WAL kill-switch: <b>9/9</b> pass, <b>0</b> effects after KILL; 12h neural mission active (1658.91s / 43,200s, 95 records, 0 dupes).</div></div><p style='margin:6px 0 0;color:#fca5a5;font-size:12px'><b>Honest limits &amp; PARTIAL gates (FIRME AI CORPORATION · commit <code>e65a75971</code>):</b> Frontier hosted APIs BLOCKED (no API key); 0 weight updates performed; ARC-AGI-2 unsolved (0/8 on 0.5B CPU); G02 (E119 6h &amp; E120 12h) and G17 (E122 12h neural) missions remain PARTIAL while running real wall-clock time; G18 multi-org 2-of-3 quorum NOT met (external human review NOT YET PERFORMED). AGI: NOT ACHIEVED.</p></div></section>
+<!-- E122-FRONT:END -->
+
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+<div class="drop-ticker-replaced" role="note" style="background:#0a0b0d;border-bottom:1px solid #22262d;color:#9aa1ab;padding:8px 16px;font:13px/1.5 system-ui,sans-serif"><b style="color:#e6e8eb">CAIN-42 · live.</b> Current state, generated from its sources: <a style="color:#e6e8eb" href="/now.html">/now.html</a> · every public claim with its status and limits: <a style="color:#e6e8eb" href="/proof/bundle/claims/index.html">signed claims registry</a>.</div>
+<style>
+@keyframes proof-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+</style>
+
+<div class="container">
+<header>
+ <h1>CAIN Proof Center</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+ <p class="subtitle">Start at /verify.html: the signed CAIN-42 claims registry (no claim has been verified by a third party), each claim checked in your browser against its evidence, hash and Ed25519 signature. What is live today on the live gateway: the CAG-L5 system governor (13/13 live cases), the governed evolution gate enforced at MCPGate on all three domains (17/17), every hosted decision signed by a 3-of-4 quorum of the live Byzantine cluster, and a proof fabric whose two test runs of 2026-09-28 are each labelled (12:39Z: 1,857 tests; 17:48Z: 1,978 tests; 0 failed in both). Everything below this line is the history of how CAIN got here (CAIN 37 to 42, 2026-09-17 to 2026-09-24), kept with its original labels; where a later result supersedes one, the claims registry says so. Pre-production; not yet independently audited.</p>
+</header>
+
+<!-- E110-G6-PROOF-CENTER:BEGIN (2026-11-19) -->
+<div class="section" style="border-color:#86efac;">
+ <div class="section-header"><h2>CAIN-42 AGI–RSI superorganism: the organism transfers what it learned to a new domain (E110 G6)</h2><span class="badge">TEST</span></div>
+ <p>Laws learned in one domain, carried as one hypothesis and checked against 3 experiments in another: P1 99 vs 76 · P2 88 vs 71 · P3 69 vs 38 · P4 73 vs 38 · P5 63 vs 60 incidents solved (of 100, with vs without); <b>4 of 5 directions significant, 0 lost</b>. Where a law did not hold, the check rejected it every time; blind transfer lost 12 incidents.</p>
+ <p><a href="https://clawx.click/evidence/e110-transfer-2026-11-19/">Evidence bundle</a> &middot; <a href="/proof/bundle/e110-transfer-2026-11-19/">mirror</a> &middot; verifier <code>python3 -I verify_e110_g6_offline.py .</code> (59/59) &middot; <a href="https://clawx.click/evidence/vagi-audit-index-2026-11-19/">auditor index</a></p>
+ <p style="color:#fca5a5;font-size:13px">Limits: near transfer between two constructed domains; P5 not significant; no external reviewer. Not yet AGI. Source code is not published.</p>
+</div>
+<!-- E110-G6-PROOF-CENTER:END -->
+<!-- E110-ORGANISM-PROOF-CENTER:BEGIN (2026-11-19) -->
+<div class="section" style="border-color:#93c5fd;">
+ <div class="section-header">
+  <h2>CAIN-42 AGI–RSI superorganism: every organism action carries a signed receipt (E110 organism component)</h2>
+  <span class="badge">TEST</span>
+ </div>
+ <p>120 sealed incidents; every action of the organism went through the hardened resource boundary: <b>9240 Ed25519-signed, hash-chained receipts = 9120 actions + 120 opens</b>; outcomes identical to direct runs (120/120); a KILL on an independent key stopped every later effect while the decision service still answered ALLOW (<b>0 effects after the fence</b>).</p>
+ <p><a href="https://clawx.click/evidence/e110-governed-organism-2026-11-19/">Evidence bundle</a> &middot; <a href="/proof/bundle/e110-governed-organism-2026-11-19/">mirror</a> &middot; verifier <code>python3 -I verify_e110_organism_offline.py .</code> (25/25) &middot; <a href="https://clawx.click/evidence/vagi-audit-index-2026-11-19/">auditor index</a></p>
+ <p style="color:#fca5a5;font-size:13px">Limits: loopback on one host (not separate failure domains, not the production MCPGate); 120-incident subset; no external reviewer. Not yet AGI. Source code is not published.</p>
+</div>
+<!-- E110-ORGANISM-PROOF-CENTER:END -->
+<!-- E108-PROOF-CENTER:BEGIN (2026-11-19) -->
+<div class="section" style="border-color:#86efac;">
+ <div class="section-header">
+  <h2>Earlier CAIN-42 AGI–RSI superorganism organism evidence: E108, the organism learns many kinds of hidden rules</h2>
+  <span class="badge">TEST</span>
+ </div>
+ <p><b>CAIN-42 AGI–RSI superorganism: early, measured signs of intelligence.</b> From its own experiments the organism found four hidden laws in three frames (a column, a row, its start's row, next to the barrier) and used them in sealed incidents: edge 72 vs 41 of 150 · row0 77 vs 48 of 150 · start_row 98 vs 74 of 150 · barrier_adj 101 vs 85 of 150 (<b>100 won, 0 lost</b>). A selection-aware permutation gate stays off on pattern-free worlds (p 0.318, 0.21).</p>
+ <p><a href="https://clawx.click/evidence/e108-hidden-rules-2026-11-19/">Evidence bundle</a> &middot; <a href="/proof/bundle/e108-hidden-rules-2026-11-19/">mirror</a> &middot; verifier <code>python3 -I verify_e108_offline.py .</code> (65/65) &middot; <a href="https://clawx.click/evidence/vagi-audit-index-2026-11-19/">auditor index</a> &middot; <a href="/proof-factory.html#organism">full organism lineage</a></p>
+ <p style="color:#fca5a5;font-size:13px">Limits: one constructed domain family; designed frames; these runs called the world directly, so they carry no per-action receipts (the governed boundary issues them, E102); no external reviewer. CAIN-42 is an AGI–RSI superorganism; it is not yet AGI. Source code is not published.</p>
+</div>
+<!-- E108-PROOF-CENTER:END -->
+<!-- E107-PROOF-CENTER:BEGIN (2026-11-19) -->
+<div class="section" style="border-color:#fde68a;">
+ <div class="section-header">
+  <h2>Earlier VAGI organism evidence: E107, the organism runs its own experiments</h2>
+  <span class="badge">TEST</span>
+ </div>
+ <p>Lineage: E98 intelligence pulse &rarr; E99 rapid heartbeat (corrected by E102) &rarr; E102 persistent governed organism &rarr; E107. In practice the organism tests one suspect cell at a time to find what opens a blocked passage (correct in 83/84 and 204/204 practice worlds), a permutation gate learns where such causes tend to be only when the pattern is real (ON p = 0.001; OFF on pattern-free worlds p = 0.018), and the organism uses it: <b>91 vs 64 of 200</b> sealed incidents solved (27 won, 0 lost, p = 1.5e-08); no change where the gate is off (57 vs 57).</p>
+ <p><a href="https://clawx.click/evidence/e107-organism-experiments-2026-11-19/">Evidence bundle</a> &middot; <a href="/proof/bundle/e107-organism-experiments-2026-11-19/">mirror</a> &middot; verifier: <code>python3 -I verify_e107_offline.py .</code> (35/35, stdlib only) &middot; <a href="/proof-factory.html">all VAGI lanes</a></p>
+ <p style="color:#fca5a5;font-size:13px">Limits: preregistered, 6/6 hypotheses pass; two constructed domains; thin no-pattern margin; 1 disclosed mis-attribution; no external reviewer. CAIN-42 is an AGI–RSI superorganism and a VAGI research platform; it is not yet AGI. Source code is not published.</p>
+</div>
+<!-- E107-PROOF-CENTER:END -->
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0. Byzantine Cluster Public Evidence (history)</h2>
+  <span class="badge blue">LIVE-VERIFIED</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">Real 4-node PBFT (Byzantine, f=1) consensus cluster: live-captured Ed25519 quorum certificates, a zero-import independent verifier you can download and run yourself, and the full root-cause writeup of a real bug found and fixed live during CAIN 35.0. Nothing here requires trusting this server.</p>
+ <a href="/proof/byzantine-cluster" class="cmd" style="display:block;text-decoration:none;">/proof/byzantine-cluster &rarr; full evidence, download links, and copy-pasteable independent verification steps</a>
+</div>
+
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0b. Autonomous Evidence Fabric (CAIN 37.0)</h2>
+  <span class="badge blue">LIVE-VERIFIED, PARTIAL SCOPE</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">A cryptographically hash-chained, Merkle-sealed evidence log built from real live PBFT commits, plus a machine-readable connectivity forensics report explaining exactly why this evidence is not yet reachable via the literal cainstudio.online / mcpgate.online domains -- including a real unauthenticated-firewall-exposure finding this session discovered while investigating that gap. Nothing here is claimed complete: see the bundle's own honest_scope_note.</p>
+ <a href="/proof/bundle/cain37-evidence-fabric/index.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain37-evidence-fabric/index.json &rarr; bundle manifest with SHA-256 hashes</a>
+ <a href="/proof/bundle/cain37-evidence-fabric/HOW_TO_VERIFY.md" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain37-evidence-fabric/HOW_TO_VERIFY.md &rarr; copy-pasteable independent verification steps, including a tamper negative-control</a>
+ <a href="/api/v1/evidence" class="cmd" style="display:block;text-decoration:none;">/api/v1/evidence &rarr; live read-only evidence API (this server's own current chain)</a>
+</div>
+
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0c. Agentic Trust Economy Fabric (CAIN 38.0)</h2>
+  <span class="badge blue">TEST-VERIFIED, ONE LIVE DEMO, SIMULATED EXECUTION ONLY</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">CAIN does not become the bank -- it is the trust fabric that makes autonomous economic action verifiable. Every economic action requires a real agent identity, a real spend-capped delegation, and a real budget reservation before a (currently simulated-only) execution can occur. This session found and fixed two real, live bugs in the pre-existing delegation and budget engines this pipeline depends on -- see the bundle for the exact root causes and fixes.</p>
+ <a href="/proof/bundle/cain38-economic-fabric/index.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain38-economic-fabric/index.json &rarr; bundle manifest, including one real decision routed through the live 4-node PBFT cluster as its CONSENSUS stage</a>
+ <a href="/.well-known/cain-economy.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/.well-known/cain-economy.json &rarr; machine-readable manifest: what's implemented vs. not, for humans and AI agents alike</a>
+ <a href="/api/v1/economic-evidence" class="cmd" style="display:block;text-decoration:none;">/api/v1/economic-evidence &rarr; live read-only economic evidence API</a>
+</div>
+
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0d. Trust-Native Agent Internet (CAIN 39.0)</h2>
+  <span class="badge blue">2 GAPS CLOSED, 1 NEW STATE MACHINE, MOSTLY NOT ATTEMPTED</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">CAIN 39 closed two gaps CAIN 38 found but left open: delegation tokens are now actually Ed25519-signed and verified (not just hashed), and revoking an agent's identity in either of CAIN's two identity registries now blocks its economic authority. It also adds a real, replayable escrow/conditional-settlement state machine. The other ~45 of the mission's 50 phases (agent discovery, negotiation, marketplace, MCP/A2A trust fabric, 100k-scenario campaigns, SDKs) were NOT attempted -- see the bundle's own limitations file.</p>
+ <a href="/proof/bundle/cain39-agent-internet-fabric/index.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain39-agent-internet-fabric/index.json &rarr; real 7-step escrow lifecycle, verifiable at two independent layers</a>
+ <a href="/.well-known/cain-agent-internet.json" class="cmd" style="display:block;text-decoration:none;">/.well-known/cain-agent-internet.json &rarr; what's implemented vs. not, machine-readable</a>
+</div>
+
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0e. Autonomous Agent Civilization Fabric (CAIN 40.0)</h2>
+  <span class="badge blue">1 LIVE DEMO, MOSTLY NOT ATTEMPTED</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">The new AgentOrganization primitive: a constitution that is immutable by construction (a frozen dataclass, not a policy note), team formation that requires a cryptographically SIGNED authorization for every member added, and collective decisions where dissent is always preserved in the evidence, win or lose. One real 2-agent, 8-state, end-to-end lifecycle is published below. The other ~45 of the mission's 50 phases (Byzantine agent consensus, emergent-behavior detection, federation, digital twins, million-scenario campaigns) were NOT attempted.</p>
+ <a href="/proof/bundle/cain40-agent-organization-fabric/index.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain40-agent-organization-fabric/index.json &rarr; the real 2-agent organization lifecycle, verifiable at two independent layers</a>
+ <a href="/.well-known/cain-organizations.json" class="cmd" style="display:block;text-decoration:none;">/.well-known/cain-organizations.json &rarr; what's implemented vs. not, machine-readable</a>
+</div>
+
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0f. Universal Agent Proof Network (CAIN 41.0)</h2>
+  <span class="badge blue">1 LIVE COMPOSED PROOF, SELF-CAUGHT BUG FIXED</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">A UniversalAgentProof composes evidence from independent CAIN subsystems (here: a fresh economic decision and an existing organization decision) into one signed object, verified with a per-sub-proof breakdown proving -- not just claiming -- that tampering one referenced subsystem never silently invalidates another. This session's own tamper-isolation test caught a real bug in the first draft of the verifier (it compared a stored hash string instead of recomputing one independently) before publishing -- documented, not hidden. A public POST /api/v1/universal-proof/verify endpoint lets anyone submit a proof and get an independently-computed verdict, never "trusted" merely because CAIN produced it.</p>
+ <a href="/proof/bundle/cain41-universal-proof-network/index.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain41-universal-proof-network/index.json &rarr; the real composed proof, with a working tamper-isolation negative control</a>
+ <a href="/.well-known/cain-universal-proof.json" class="cmd" style="display:block;text-decoration:none;">/.well-known/cain-universal-proof.json &rarr; what's implemented vs. not, machine-readable</a>
+</div>
+
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0g. Convergence Fabric (CAIN 42.0)</h2>
+  <span class="badge blue">REAL MCP + A2A + PROVENANCE, NOT A RENAME</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">Closes gaps CAIN 37-41 repeatedly flagged NOT ATTEMPTED: a real MCP server (built on the official SDK) behind a real DISCOVER-&gt;TRUST-&gt;AUTHORIZE-&gt;EXECUTE gate, a real A2A agent behind the same 4-gate model, a signed supply-chain provenance manifest independently recomputable from a repo checkout, an identity-registry reconciliation fix, and a real (20-agent) demonstration that majority-vote collusion can be defeated by a quorum threshold CAIN already has. This is NOT a claim that CAIN has been renamed or that the mission's full scope is complete -- see CAIN42_MIGRATION_PLAN.md for the honest gap list that remains.</p>
+ <a href="/proof/bundle/cain42-convergence-fabric/index.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain42-convergence-fabric/index.json &rarr; real MCP + A2A evidence, dogfooded before publishing</a>
+ <a href="/.well-known/cain-convergence.json" class="cmd" style="display:block;text-decoration:none;">/.well-known/cain-convergence.json &rarr; what's implemented vs. not, machine-readable</a>
+</div>
+
+<div class="section" style="border-color:#5b8cff;">
+ <div class="section-header">
+  <h2>0h. Orchestration + ARD Fabric (CAIN 42.0 continued)</h2>
+  <span class="badge blue">4 SUBSYSTEMS, 1 REAL ORCHESTRATED FLOW</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">The first real, end-to-end flow tying ARD (Agentic Resource Discovery) catalog discovery, real MCP tool execution, real economic settlement, and evidence composition together in ONE orchestrated call -- with each stage's own independent authorization check still intact (ARD catalog trust never substitutes for the MCP gate's own re-verification; a successful tool call never substitutes for economic authorization). Plus a real 100-agent test exercising the actual identity+signature+add_member onboarding pipeline at scale, including Sybil-vote exclusion.</p>
+ <a href="/proof/bundle/cain42-orchestration-fabric/index.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cain42-orchestration-fabric/index.json &rarr; the real orchestrated ARD-&gt;MCP-&gt;economic flow, dogfooded before publishing</a>
+ <a href="/api/v1/interop-evidence/orchestrator" class="cmd" style="display:block;text-decoration:none;">/api/v1/interop-evidence/orchestrator &rarr; live read-only evidence API</a>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>0j. Byzantine Cluster: independent probe (history, 2026-09-21)</h2>
+  <span class="badge blue">2026-09-21 VERDICT: NOT_ESTABLISHED (SUPERSEDED)</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">A checker that imports no CAIN code probes every node directly, verifies Ed25519 state-proof signatures, derives N, f and the Byzantine quorum 2f+1, and prints BFT_F1_ESTABLISHED or NOT_ESTABLISHED with reasons. Recorded verdict on 2026-09-21: <b>NOT_ESTABLISHED</b> (three remote nodes report a quorum of 2 where 3 is required; only one node serves a signed state proof). node2's signed state proof verifies independently and the consensus logic passes 120 tests. No fault was injected into the live cluster. Bundle root <code>93c8a5f8fe0b3d5ae91e53581162bbf7&hellip;</code>, served byte-identically from cainstudio.online, mcpgate.online and clawx.click. Self-attested; three operators. The static 2026-09-16 snapshot listed under the v2 bundles below is hand-authored, not a run output.</p>
+ <a href="/proof/bundle/byzantine-cluster-2026-09-21/manifest.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/byzantine-cluster-2026-09-21/manifest.json &rarr; signed manifest</a>
+ <a href="/proof/bundle/byzantine-cluster-2026-09-21/FINDINGS.txt" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/byzantine-cluster-2026-09-21/FINDINGS.txt &rarr; what is and is not established</a>
+ <a href="/proof/bundle/byzantine-cluster-2026-09-21/verify_cluster_bundle.py.txt" class="cmd" style="display:block;text-decoration:none;">/proof/bundle/byzantine-cluster-2026-09-21/verify_cluster_bundle.py.txt &rarr; checker (save without .txt; run with --live)</a>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>0i. Hardening Round 2026-09-21 (independently checkable)</h2>
+  <span class="badge blue">SELF-ATTESTED</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">16 defects found by attacking our own verifiers (including a fail-open security-context verifier and a self-signed capability path), each with a regression test. 114 attack types exercised (97 blocked, 17 inconclusive, 0 succeeded), 222/222 formal invariants, 585 tests passed in a serial isolated run. Signed manifest, bundle root <code>26449783615937cc99931d9fd568db6a&hellip;</code>, served byte-identically from cainstudio.online, mcpgate.online and clawx.click. The checker imports nothing from CAIN and verifies hashes, the Ed25519 signature and that every number is recomputable from the bundle. Limits: the same host runs, tests and signs it; all three sites are one host; it is not an independent audit and it does not re-run the tests.</p>
+ <a href="/proof/bundle/cluster-fault-test-2026-09-21/bundle.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cluster-fault-test-2026-09-21/bundle.json &rarr; 4-node PBFT fault test (crash f, crash beyond f, restart); single host</a>
+ <a href="/proof/bundle/cluster-fault-test-2026-09-21/verify_cluster_evidence.py.txt" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/cluster-fault-test-2026-09-21/verify_cluster_evidence.py.txt &rarr; zero-CAIN-import verifier; REPRODUCE.txt lists what is NOT proven</a>
+ <a href="/proof/bundle/hardening-2026-09-21/manifest.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/hardening-2026-09-21/manifest.json &rarr; signed manifest</a>
+ <a href="/proof/bundle/hardening-2026-09-21/defect-ledger.json" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/hardening-2026-09-21/defect-ledger.json &rarr; each defect with its regression test</a>
+ <a href="/proof/bundle/hardening-2026-09-21/REPRODUCE.txt" class="cmd" style="display:block;text-decoration:none;margin-bottom:8px;">/proof/bundle/hardening-2026-09-21/REPRODUCE.txt &rarr; how to validate and what it does not show</a>
+ <a href="/proof/bundle/hardening-2026-09-21/verify_bundle.py.txt" class="cmd" style="display:block;text-decoration:none;">/proof/bundle/hardening-2026-09-21/verify_bundle.py.txt &rarr; zero-CAIN-import checker (save without .txt)</a>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>1. What CAIN Claims</h2>
+  <span class="badge blue">CLAIMS</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:16px;">CAIN is a closed-loop runtime trust control system. It governs consequential autonomous actions before, during, and after execution — combining identity, authority, policy, risk, trajectory, enforcement, execution evidence, and continuous trust-state updates.</p>
+ <div class="closed-loop-diagram">
+  <span class="loop-step">OBSERVE</span><span class="loop-arrow">→</span>
+  <span class="loop-step">ASSESS TRUST</span><span class="loop-arrow">→</span>
+  <span class="loop-step">PREDICT RISK</span><span class="loop-arrow">→</span>
+  <span class="loop-step">DECIDE</span><span class="loop-arrow">→</span>
+  <span class="loop-step">ENFORCE</span><span class="loop-arrow">→</span>
+  <span class="loop-step">EXECUTE</span><span class="loop-arrow">→</span>
+  <span class="loop-step">RECONCILE</span><span class="loop-arrow">→</span>
+  <span class="loop-step">UPDATE TRUST</span><span class="loop-arrow">→</span>
+  <span class="loop-step">ADAPT CONTROL</span>
+ </div>
+ <div class="claim-grid">
+  <div class="claim-card">
+   <h4>Expectation / Outcome Reconciliation</h4>
+   <p>Records expected outcomes before execution, compares with observed afterward. Observed facts distinct from inferred explanations.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+  <div class="claim-card">
+   <h4>Trust Delta</h4>
+   <p>Verified behavior strengthens or reduces trust. Malicious reduces. Unknown fails closed. Trust never overrides hard policy.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+  <div class="claim-card">
+   <h4>Trajectory + Trust Fusion</h4>
+   <p>Authorization considers accumulated behavior and trajectory, not merely current isolated request.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+  <div class="claim-card">
+   <h4>Response-Side Defense</h4>
+   <p>Screens tool responses before next action. Detects credential leakage, prompt injection, malicious output.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+  <div class="claim-card">
+   <h4>Cryptographic Trust Chain</h4>
+   <p>Trust-state transitions cryptographically linked with sequence numbers and previous-state hashes.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+  <div class="claim-card">
+   <h4>Fail-Closed Enforcement</h4>
+   <p>Unknown, invalid, revoked, unverifiable, or errored states cannot silently become ALLOW.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+  <div class="claim-card">
+   <h4>Shadow-Mode Safety</h4>
+   <p>Distinguishes would_execute from actually_executed. Prevents shadow state from leaking into real enforcement.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+  <div class="claim-card">
+   <h4>Evidence-Backed Adaptive Control</h4>
+   <p>Trust scores change from verified execution evidence, not LLM opinion.</p>
+   <div class="status"><span class="badge green">IMPLEMENTED</span></div>
+  </div>
+ </div>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>2. Machine-Readable Evidence Bundles (Direct Crawl Endpoints)</h2>
+  <span class="badge green">SIGNED EVIDENCE INVENTORY (live)</span>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:14px;">Every claim is pinned to published evidence by an Ed25519-signed registry. Start here, then crawl any bundle below:</p>
+ <div class="btn-row">
+  <a href="/proof/bundle/claims/CAIN42_FINAL_PUBLIC_CLAIMS.json" class="btn btn-green" target="_blank">📜 Signed claims registry (every claim → its evidence, SHA-256)</a>
+  <a href="/proof/bundle/CAIN42_PUBLIC_EVIDENCE_INVENTORY.json" class="btn btn-secondary" target="_blank">🗂️ Full public evidence inventory (all files, all bundles, cross-site)</a>
+  <a href="/cain42-evidence-index.json" class="btn btn-secondary" target="_blank">🤖 Signed machine index (for crawlers and AI agents)</a>
+  <a href="/verify_all.py.txt" class="btn btn-secondary" target="_blank">✅ Verify every claim yourself (one command, no CAIN code)</a>
+  <a href="/proof/bundle/l5-authority-2026-09-28/CAIN42_MULTISOURCE_VERIFICATION.json" class="btn btn-green" target="_blank">🧾 Multi-source verification — 5 separately written verifiers agree (same project; no third party) (2026-09-28)</a>
+ </div>
+ <p style="color:#a8b3cf;margin-bottom:14px;">Bundles below are evidence artifacts. Bundles marked withdrawn were unverified claims removed by the 2026-09-21 and 2026-09-28 audits; each withdrawn file says why and gives the hash of the original:</p>
+  <a href="/proof/bundle/v2/cain-32-features-monopoly.json" class="btn btn-primary" style="background:#10b981;color:#05070c;font-weight:700;" target="_blank">🏆 32-Feature Monopoly (withdrawn, unverified)</a>
+  <a href="/proof/bundle/v2/cain-billion-dollar-roadmap.json" class="btn btn-primary" style="background:#f59e0b;color:#05070c;font-weight:700;" target="_blank">💰 Internal roadmap (withdrawn projection)</a>
+  <a href="/compliance/bundle.zip" class="btn" style="background:#38bdf8;color:#05070c !important;font-weight:700;">📦 WORM Discovery ZIP Bundle</a>
+  <a href="/proof/bundle/v2/trust-runtime-kernel-evidence.json" class="btn btn-primary" target="_blank">⚡ Runtime Kernel Substrate (16 Stages / 22 Invariants)</a>
+  <a href="/proof/bundle/v2/kernel-self-defense-evidence.json" class="btn btn-primary" target="_blank">🛡️ Kernel Self-Defense (withdrawn 2026-09-28: unmeasured rates)</a>
+  <a href="/proof/bundle/v2/governed-memory-vector-sanitization.json" class="btn btn-primary" target="_blank">🧠 Governed Memory & Vector Sanitization</a>
+  <a href="/proof/bundle/v2/trajectory-passport-clearinghouse.json" class="btn btn-secondary" target="_blank">🌐 Trajectory Passport Clearinghouse</a>
+  <a href="/proof/bundle/v2/confidential-enclave-attestation.json" class="btn btn-secondary" target="_blank">🔒 Confidential Computing Enclave Notary</a>
+  <a href="/proof/bundle/v2/sovereign-defense-turnkey.json" class="btn btn-secondary" target="_blank">🏛️ Sovereign AI Defense Turnkey</a>
+  <a href="/proof/bundle/v2/conformance-live-report.json" class="btn btn-secondary" target="_blank">📊 Conformance Report (withdrawn: no producing suite)</a>
+  <a href="/proof/bundle/v2/adversarial-defense-evidence.json" class="btn btn-secondary" target="_blank">⚔️ Adversarial self-tests (49/49, written by CAIN)</a>
+  <a href="/compliance/eu-ai-act" class="btn btn-secondary">⚖️ EU AI Act Portal & Discovery</a>
+  <a href="/insurance" class="btn btn-secondary">🏦 Cyber insurance scoring (demo model; no insurer involved)</a>
+  <a href="/proof/bundle/v2/swarm-quarantine-audit.json" class="btn btn-secondary" target="_blank">🛑 Swarm Quarantine Audit (withdrawn 2026-09-28: unmeasured)</a>
+  <a href="/proof/bundle/v2/competitive-matrix-evidence.json" class="btn btn-secondary" target="_blank">📈 Competitive Analysis Proof</a>
+  <a href="/proof/bundle/v2/manifest.json" class="btn btn-green" target="_blank">📜 Master Manifest v2 (JSON)</a>
+ </div>
+ <div tabindex="0" role="region" aria-label="Manifest preview" class="json-preview" id="manifest-preview">Loading manifest...</div>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>3. Live Empirical Verification Suites</h2>
+  <span class="badge green">Conformance figure withdrawn • 49/49 self-tests</span>
+ </div>
+ <div class="btn-row">
+  <a href="/sandbox" class="btn btn-green" target="_blank">🎮 Launch Live Developer Sandbox</a>
+  <a href="/api/v1/sandbox/telemetry/recent" class="btn btn-secondary" target="_blank">📡 Recent SIEM Telemetry (JSON)</a>
+  <button class="verdict-btn pass" data-cain-h="h1">⚡ Run ALLOW Test</button>
+  <button class="verdict-btn fail" data-cain-h="h2">⚡ Run DENY Test</button>
+ </div>
+ <div id="test-output" class="output" style="display:none;"></div>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>4. What Evidence Proves It</h2>
+  <span class="badge blue">EVIDENCE</span>
+ </div>
+ <div class="btn-row">
+  <a href="/sandbox" class="btn btn-green" target="_blank">🔍 Interactive Sandbox & SOC</a>
+  <a href="/proof/bundle/v2/cain-novel-technology-evidence.json" class="btn btn-secondary" target="_blank">📄 Novel Technology Bundle (withdrawn 2026-09-28: stale)</a>
+  <a href="/mcpgate-proof/" class="btn btn-secondary" target="_blank">🏢 MCPGate proof index (legacy)</a>
+ </div>
+ <p style="color:#7c8598;font-size:0.88rem;margin-top:12px;">Every decision produces a Trust Decision record with: decision_id, identity, policy, risk, trajectory, enforcement_action, execution_result, evidence_ids, and schema_version.</p>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>5. Test Vectors</h2>
+  <span class="badge blue">REPRODUCIBLE</span>
+ </div>
+ <div class="test-row">
+  <div class="test-header">
+   <span class="test-name">Synthetic DENY Test</span>
+   <span class="badge red">SHOULD BLOCK</span>
+  </div>
+  <div class="cmd">curl -X POST https://cainstudio.online/api/v1/proof/test -H "Content-Type: application/json" -d '{"action":"proof.synthetic","resource":"proof://public/test","mode":"deny"}'</div>
+  <p style="color:#7c8598;font-size:0.82rem;margin-top:8px;">Expected: decision=DENY, enforcement=BLOCK</p>
+ </div>
+ <div class="test-row">
+  <div class="test-header">
+   <span class="test-name">Synthetic ALLOW Test</span>
+   <span class="badge green">SHOULD PERMIT</span>
+  </div>
+  <div class="cmd">curl -X POST https://cainstudio.online/api/v1/proof/test -H "Content-Type: application/json" -d '{"action":"proof.synthetic","resource":"proof://public/test","mode":"allow"}'</div>
+  <p style="color:#7c8598;font-size:0.82rem;margin-top:8px;">Expected: decision=ALLOW, enforcement=PERMIT</p>
+ </div>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>6. Benchmarks</h2>
+  <span class="badge yellow">PARTIAL</span>
+ </div>
+ <div class="cmd">curl https://cainstudio.online/api/v1/proof/benchmarks</div>
+ <p style="color:#7c8598;font-size:0.88rem;margin-top:12px;">Note: Benchmark data is collected but not yet published in structured form.</p>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>7. Known Limitations</h2>
+  <span class="badge yellow">DISCLOSED</span>
+ </div>
+ <div class="limitation-item">
+  <span class="num">1.</span>
+  <div>
+   <p><strong style="color:#eef1f6;">Protected-action coverage is 67%</strong> — Only file_read and file_write actions are currently controlled. Network actions are not yet enforced.</p>
+   <p style="color:#f59e0b;font-size:0.8rem;margin-top:4px;">IMPLEMENTATION STATUS: PARTIAL</p>
+  </div>
+ </div>
+ <div class="limitation-item">
+  <span class="num">2.</span>
+  <div>
+   <p><strong style="color:#eef1f6;">Cryptographic public key not externally published</strong> — Chain uses HMAC-SHA256 internally but public verification key is not yet exposed.</p>
+   <p style="color:#f59e0b;font-size:0.8rem;margin-top:4px;">IMPLEMENTATION STATUS: PARTIAL</p>
+  </div>
+ </div>
+ <div class="limitation-item">
+  <span class="num">3.</span>
+  <div>
+   <p><strong style="color:#eef1f6;">Replay protection not independently verified</strong> — Implementation exists but test not executed.</p>
+   <p style="color:#7c8598;font-size:0.8rem;margin-top:4px;">IMPLEMENTATION STATUS: UNVERIFIED</p>
+  </div>
+ </div>
+</div>
+
+<div class="section">
+ <div class="section-header">
+  <h2>AI-Readable Machine Metadata</h2>
+  <span class="badge blue">JSON-LD</span>
+ </div>
+ <p style="color:#7c8598;font-size:0.88rem;margin-bottom:12px;">This page contains structured JSON-LD metadata in the document head. Autonomous AI systems can parse this to understand CAIN's architecture without rendering the UI.</p>
+ <div class="cmd">curl -s https://cainstudio.online/proof | grep -A 100 'application/ld+json'</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+ <p>CAIN Trust Fabric &mdash; <a href="https://cainstudio.online">cainstudio.online</a> &mdash; <a href="https://mcpgate.online">mcpgate.online</a></p>
+ <p style="margin-top:8px;"><a href="/.well-known/cain-proof.json">Machine-Readable Proof JSON</a></p>
+</footer>
+
+<script>
+async function loadManifest() {
+ try {
+  const res = await fetch('/proof/bundle/v2/manifest.json');
+  const data = await res.json();
+  document.getElementById('manifest-preview').textContent = JSON.stringify(data, null, 2);
+ } catch (e) {
+  document.getElementById('manifest-preview').textContent = 'Error loading manifest: ' + e.message;
+ }
+}
+loadManifest();
+
+async function runSyntheticDeny() {
+ const out = document.getElementById('test-output');
+ out.style.display = 'block';
+ out.textContent = 'Running synthetic DENY test...';
+ try {
+  const res = await fetch('/api/v1/proof/test', {
+   method: 'POST',
+   headers: { 'Content-Type': 'application/json' },
+   body: JSON.stringify({ action: 'proof.synthetic', resource: 'proof://public/test', mode: 'deny' })
+  });
+  const data = await res.json();
+  out.textContent = JSON.stringify(data, null, 2);
+ } catch (e) {
+  out.textContent = 'Error: ' + e.message;
+ }
+}
+
+async function runSyntheticAllow() {
+ const out = document.getElementById('test-output');
+ out.style.display = 'block';
+ out.textContent = 'Running synthetic ALLOW test...';
+ try {
+  const res = await fetch('/api/v1/proof/test', {
+   method: 'POST',
+   headers: { 'Content-Type': 'application/json' },
+   body: JSON.stringify({ action: 'proof.synthetic', resource: 'proof://public/test', mode: 'allow' })
+  });
+  const data = await res.json();
+  out.textContent = JSON.stringify(data, null, 2);
+ } catch (e) {
+  out.textContent = 'Error: ' + e.message;
+ }
+}
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { runSyntheticAllow(); });
+ on('h2', 'click', function (event) { runSyntheticDeny(); });
+})();
+</script>
+
+</body>
+</html>

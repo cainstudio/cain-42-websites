@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.level_e_status.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "source": "reconciliation of sealed records; no new claim",
+ "records": [
+  {
+   "id": "LEVEL-E-1",
+   "seal": "OMEGA-000001444",
+   "verdict": "LEVEL_E_NOT_PROVEN",
+   "design": "a fixed improvement operator applied to its own evidence",
+   "result": "P2 == C2 exactly on both salts (gain 0.000, MDE 0.000): a fixed operator is a fixed point.",
+   "means": "tests whether a process that does not change its acceptance rule can improve its successor; it cannot by construction.",
+   "page": "/leve1.html"
+  },
+  {
+   "id": "LEV-E1",
+   "seal": "OMEGA-000001484",
+   "verdict": "LEVEL_E_COMPOUNDING_SUPPORTED",
+   "design": "repairing the evaluation / promotion rule, same 4,800-evaluation cap",
+   "result": "next-generation solved 0.42 vs 0.05 (salt 1) and 0.50 vs 0.03 (salt 2); paired +0.38 and +0.47 CONFIRMED.",
+   "means": "the only Level-E positive: changing which candidates are accepted changes the next generation. Next-generation endpoint is deterministic; same team; not independently replicated.",
+   "page": "/leve.html"
+  },
+  {
+   "id": "LEVEL-E3",
+   "seal": "OMEGA-000001487",
+   "verdict": "LEVEL_E_NOT_SUPPORTED",
+   "design": "a stronger research process (screen + held-out confirmation + regression gate) on a product with a ceiling",
+   "result": "both processes selected `joint` on both salts; \u0394 = 0.0000 on both held-out families.",
+   "means": "a process improvement cannot show when the product is already at its ceiling; this is a product-ceiling negative, not a refutation of Level E.",
+   "page": "/level-e3.html"
+  }
+ ],
+ "combined": {
+  "status": "PARTIAL \u2014 DESIGN-DEPENDENT, NOT ROBUSTLY ESTABLISHED",
+  "positive": "LEV-E1 (1484): changing the promotion rule improves the next generation (+0.38/+0.47), same team.",
+  "structural_negatives": "LEVEL-E-1 (1444) fixed point; LEVEL-E-3 (1487) product ceiling.",
+  "not_independent": "all three are the same team; 0 external reproductions; 0 third-party audits.",
+  "what_would_establish_it": "a fresh-salt, compute-matched, independent replication of the evaluation-repair effect, with the next-generation endpoint fixed before the run and a falsifier that the gain disappears when the promotion rule is held fixed."
+ },
+ "model_calls": 0,
+ "generated_at": "2026-12-01T02:39:18Z"
+}

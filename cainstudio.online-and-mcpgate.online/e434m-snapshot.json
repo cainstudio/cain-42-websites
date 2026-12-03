@@ -1,0 +1,45 @@
+{
+ "schema": "cain42.e434m.snapshot.v1",
+ "evolution": "E434-M",
+ "parent_evolution": "E356 / E360 / E363 / E424-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:35:41Z",
+ "verdict": "QUESTION_SELECTION_DEFENSE_SUPPORTED",
+ "finding": "E434-M: when the adversary controls which rows the colony may ask, correctness collapses to 0.083/0.000. Colony-controlled selection reaches 0.875/0.958; a colony-chosen 24-row audit has zero false accepts and recovery reaches 0.833/0.875; independent row portfolios reach 1.000/0.958. Question selection is a first-class attack surface; the defense is owning the question set, not only the votes.",
+ "headline": {
+  "primary": {
+   "adversary_only": 0.083333,
+   "colony_random": 0.875,
+   "colony_active": 0.833333,
+   "adv_plus_audit": 0.083333,
+   "adv_plus_recover": 0.833333,
+   "portfolio": 1.0
+  },
+  "replication": {
+   "adversary_only": 0.0,
+   "colony_random": 0.958333,
+   "colony_active": 0.791667,
+   "adv_plus_audit": 0.0,
+   "adv_plus_recover": 0.875,
+   "portfolio": 0.958333
+  },
+  "verdict": "QUESTION_SELECTION_DEFENSE_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "BLOCKED"
+ },
+ "seal": "OMEGA-000000611",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6f64b3ba62b2acfd400f26dedb5b0a51e93e691d2de85d02e24f5dedbdf251f8",
+ "bundle": "https://clawx.click/evidence/e434m-question-selection-2026-11-27/",
+ "verifier_checks": "17/17",
+ "tamper": "6/6 rejected"
+}

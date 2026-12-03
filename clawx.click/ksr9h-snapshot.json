@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.ksr9h.snapshot.v1",
+ "study": "KSR-9H",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "CALIBRATION_CLOSES_GAP_POWERED",
+ "seal": "OMEGA-000001612",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c38627dd33dff3a1ec534d32032d31da6b9cb085428b98259f349ce64453e816",
+ "bundle": "https://clawx.click/evidence/ksr9h-powered-calibration-2026-12-01/",
+ "pooled": {
+  "RESTART": 0.002703,
+  "REUSE_A": 0.104054,
+  "CALIBRATE": 0.891892,
+  "TARGET_B": 1.0,
+  "FLAT": 0.578378
+ },
+ "paired": {
+  "n": 740,
+  "mean": 0.787838,
+  "sd": 0.408839,
+  "mde80": 0.042112
+ },
+ "hypotheses": [
+  {
+   "id": "H05_POWERED_CALIBRATION",
+   "statement": "A 14-task calibration recovers held-out macros and closes the KSR-9F gap on 740 independent held-out tasks.",
+   "test": "CALIBRATE - REUSE_A >= 0.20 and MDE80 <= 0.05",
+   "result": "mean +0.7878, MDE80 0.0421, n 740",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H1_NO_CALIBRATION_FAILS",
+   "statement": "Learned-only library does not transfer to held-out macros.",
+   "test": "REUSE_A - RESTART < 0.10",
+   "result": "+0.1014",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "H2_CALIBRATION_BEATS_RESTART",
+   "statement": "Calibrated reuse beats restart.",
+   "test": "CALIBRATE - RESTART >= 0.20",
+   "result": "+0.8892",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H3_CALIBRATION_BEATS_FLAT",
+   "statement": "Calibrated reuse beats flat random search.",
+   "test": "CALIBRATE - FLAT >= 0.20",
+   "result": "+0.3135",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H4_REPLICATION",
+   "statement": "Direction repeats on both fresh salts.",
+   "test": "both salts calibrate > restart + 0.20",
+   "result": "[('ksr9h-alpha-2026-12-01', 0.9), ('ksr9h-beta-2026-12-01', 0.878)]",
+   "verdict": "SUPPORTED"
+  }
+ ],
+ "class": "CONSTRUCTED_MICROCOSM_POWERED_CALIBRATED_TRANSFER_NOT_GENERAL_RSI",
+ "external_reproductions": 0,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T22:14:43Z",
+ "erratum": {
+  "study": "KSR-9I",
+  "seal": "OMEGA-000001614",
+  "finding": "content-specific interpretation withdrawn; gain is compositional coverage",
+  "effect": "H05 calibration-vs-no-calibration stands"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.e186.readonly_audit.v1",
+ "generated_at": "2026-11-24T17:12:06Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "readonly": true,
+ "e186": {
+  "title": "E186 — When does self-improvement compound?",
+  "bundle": "https://clawx.click/evidence/e186-compounding-conditions-2026-11-24/",
+  "verifier": "verify_e186_offline.py: 12/12 checks passed",
+  "seal": "OMEGA-000000138 ALLOWED",
+  "verdict": "CONDITIONAL_COMPOUNDING_SUPPORTED",
+  "claim_status": "CONDITIONAL_SUPPORTED_NEAR_TRANSFER_ONLY",
+  "main_curve": [
+   0.211,
+   0.405,
+   0.602,
+   0.802,
+   1.0,
+   1.0
+  ],
+  "rep_curve": [
+   0.221,
+   0.413,
+   0.607,
+   0.805,
+   1.0,
+   1.0
+  ],
+  "steps": "steps 1-4 supported (+0.193 to +0.201, Holm p<1e-91); step 5 = 0.000",
+  "controls": {
+   "random_macro_library": 0.785,
+   "equal_total_compute_frozen": 0.732
+  },
+  "concept_replacement": {
+   "0_of_6": 0.789,
+   "1_of_6": 0.343,
+   "3_of_6": 0.079,
+   "6_of_6": 0.001,
+   "6_of_6_p": 0.079
+  },
+  "finding": "Near-transfer inside the constructed concept hierarchy; no transfer to fully new concepts (6/6 replaced: +0.001, p 0.079). The report itself states H1-H3 were expected by construction, the smoke run before the freeze reached the ceiling, a child library contains its parent's, and the last step is bounded by the 30-task ceiling. This is a test of controls and conditions, not a new capability.",
+  "limits": [
+   "64 random domains per salt, 30 sealed tasks per domain; domain is the unit of inference",
+   "constructed integer-tuple domain; designed learner; no model; $0; one host",
+   "concept hierarchy present in development tasks; smoke run before freeze reached the ceiling",
+   "child library contains the parent's, so losses are structurally hard",
+   "no transfer to fully new concepts; no external reviewer"
+  ]
+ },
+ "e192": {
+  "status": "PREREGISTERED_NO_RESULT",
+  "question": "After concept drift, does continuing self-improvement from the old library with few new development tasks recover better than relearning from scratch (including an ungated, search-matched scratch learner) or keeping the stale library?",
+  "verdict_rule": "RECOVERY_SUPPORTED iff H1 (adapt > scratchx on drift 1 and 3) and H2 (adapt > frozen on drift 1 and 3) hold on both salts; H3 and H4 reported separately.",
+  "disclosures": [
+   "smoke-tested before freeze on a throwaway salt; scratchx added after the first smoke showed adapt used 5-20x more search than gated scratch",
+   "source-phase search is an additional cost of adapt and is reported, not matched",
+   "constructs integer-tuple domains; concepts shared by design at drift 1 and 3; no model; $0; same team; no external review",
+   "supersedes the void E188 prereg 63803fad4 (three sessions shared the path/engine; first launch crashed with zero rows; no result seen)"
+  ],
+  "note": "Separate session; no result is published here; this verification layer did not run E192."
+ },
+ "no_changes": true,
+ "note": "Read-only audit of the published E186 bundle; no E186 file was modified. The E186 seal is its own (OMEGA-000000138); E188-V does not claim it."
+}

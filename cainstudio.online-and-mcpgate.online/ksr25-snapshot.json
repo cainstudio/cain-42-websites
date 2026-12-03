@@ -1,0 +1,513 @@
+{
+  "schema": "cain42.ksr25.snapshot.v1",
+  "study": "KSR-25-LATENT-SUBGOAL-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "omega_seal": "OMEGA-000001653",
+  "omega_verdict": "ALLOWED",
+  "merkle_root": "dbb7d181ab9fc9a74dabf654baee98f50a6e16b2b91d516e2d917d5357f881a5",
+  "bundle": "https://clawx.click/evidence/ksr25-latent-subgoal-rsi-2026-12-02/",
+  "page": "/ksr25.html",
+  "generated_at": "2026-12-02T21:24:26Z",
+  "external_reproductions_completed": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING",
+  "api_spend_usd": 0.0,
+  "arms": {
+    "FROZEN": {
+      "n": 128,
+      "primary": 0.200073,
+      "depth2": 0.303223,
+      "depth3": 0.096924,
+      "transfer": 0.192383,
+      "charged_evals": 1120,
+      "useful_evals": 1119,
+      "efficiency_per_1k_useful": 0.178724,
+      "bridges": 0
+    },
+    "FROZEN_2X": {
+      "n": 128,
+      "primary": 0.270752,
+      "depth2": 0.369873,
+      "depth3": 0.171631,
+      "transfer": 0.243896,
+      "charged_evals": 2240,
+      "useful_evals": 2239,
+      "efficiency_per_1k_useful": 0.120903,
+      "bridges": 0
+    },
+    "RESERVE": {
+      "n": 128,
+      "primary": 0.181763,
+      "depth2": 0.29126,
+      "depth3": 0.072266,
+      "transfer": 0.178711,
+      "charged_evals": 1120,
+      "useful_evals": 1120,
+      "efficiency_per_1k_useful": 0.162288,
+      "bridges": 0
+    },
+    "SG": {
+      "n": 128,
+      "primary": 0.39563,
+      "depth2": 0.455566,
+      "depth3": 0.335693,
+      "transfer": 0.327393,
+      "charged_evals": 1120,
+      "useful_evals": 1116,
+      "efficiency_per_1k_useful": 0.354507,
+      "bridges": 20
+    },
+    "SG_RANDOM": {
+      "n": 128,
+      "primary": 0.099243,
+      "depth2": 0.177246,
+      "depth3": 0.02124,
+      "transfer": 0.109863,
+      "charged_evals": 1120,
+      "useful_evals": 1116,
+      "efficiency_per_1k_useful": 0.088928,
+      "bridges": 20
+    },
+    "SG_2X": {
+      "n": 128,
+      "primary": 0.425415,
+      "depth2": 0.487793,
+      "depth3": 0.363037,
+      "transfer": 0.363281,
+      "charged_evals": 2240,
+      "useful_evals": 2236,
+      "efficiency_per_1k_useful": 0.190257,
+      "bridges": 20
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H01",
+      "name": "SUBGOAL_BEATS_FROZEN_ON_DEPTH3",
+      "sesoi": 0.05,
+      "direction": "greater",
+      "endpoint": "sealed_depth3",
+      "contrast": "SG - FROZEN",
+      "unit": "world",
+      "stats": {
+        "n": 128,
+        "mean": 0.23877,
+        "sd": 0.176722,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.20786,
+          0.269679
+        ],
+        "mde80": 0.043761,
+        "p_holm": 0.0
+      },
+      "status": "CONFIRMED_DECISION_GRADE"
+    },
+    {
+      "id": "H02",
+      "name": "SUBGOAL_BEATS_FROZEN_ON_PRIMARY",
+      "sesoi": 0.04,
+      "direction": "greater",
+      "endpoint": "sealed_primary",
+      "contrast": "SG - FROZEN",
+      "unit": "world",
+      "stats": {
+        "n": 128,
+        "mean": 0.195557,
+        "sd": 0.119737,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.174614,
+          0.216499
+        ],
+        "mde80": 0.02965,
+        "p_holm": 0.0
+      },
+      "status": "CONFIRMED_DECISION_GRADE"
+    },
+    {
+      "id": "H03",
+      "name": "MINED_BRIDGES_BEAT_RANDOM_BRIDGES",
+      "sesoi": 0.05,
+      "direction": "greater",
+      "endpoint": "sealed_depth3",
+      "contrast": "SG - RESERVE",
+      "unit": "world",
+      "stats": {
+        "n": 128,
+        "mean": 0.263428,
+        "sd": 0.158652,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.235679,
+          0.291177
+        ],
+        "mde80": 0.039287,
+        "p_holm": 0.0
+      },
+      "status": "CONFIRMED_DECISION_GRADE"
+    },
+    {
+      "id": "H04",
+      "name": "SUBGOAL_BEATS_2X_NO_SUBGOAL_ON_DEPTH3",
+      "sesoi": 0.05,
+      "direction": "greater",
+      "endpoint": "sealed_depth3",
+      "contrast": "SG - FROZEN_2X",
+      "unit": "world",
+      "stats": {
+        "n": 128,
+        "mean": 0.164062,
+        "sd": 0.194584,
+        "p_one_sided": 1.1102230246251565e-16,
+        "ci95": [
+          0.130029,
+          0.198096
+        ],
+        "mde80": 0.048185,
+        "p_holm": 1.1102230246251565e-16
+      },
+      "status": "CONFIRMED_DECISION_GRADE"
+    },
+    {
+      "id": "H05",
+      "name": "SUBGOAL_TRANSFERS_ZERO_SHOT",
+      "sesoi": 0.04,
+      "direction": "greater",
+      "endpoint": "sealed_transfer",
+      "contrast": "SG - FROZEN",
+      "unit": "world",
+      "stats": {
+        "n": 128,
+        "mean": 0.13501,
+        "sd": 0.126403,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.112901,
+          0.157118
+        ],
+        "mde80": 0.031301,
+        "p_holm": 0.0
+      },
+      "status": "CONFIRMED_DECISION_GRADE"
+    },
+    {
+      "id": "H06",
+      "name": "SUBGOAL_CAPABILITY_PER_USEFUL_EVAL",
+      "sesoi": 0.03,
+      "direction": "greater",
+      "endpoint": "efficiency_per_1k_useful",
+      "contrast": "SG - FROZEN_2X",
+      "unit": "world",
+      "stats": {
+        "n": 128,
+        "mean": 0.233604,
+        "sd": 0.090191,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.217829,
+          0.249379
+        ],
+        "mde80": 0.022334,
+        "p_holm": 0.0
+      },
+      "status": "CONFIRMED_DECISION_GRADE"
+    },
+    {
+      "id": "H07",
+      "name": "DEPTH2_RETENTION_NON_INFERIOR",
+      "sesoi": 0.03,
+      "direction": "non_inferior",
+      "endpoint": "sealed_depth2",
+      "contrast": "SG - FROZEN",
+      "unit": "world",
+      "stats": {
+        "n": 128,
+        "mean": 0.152344,
+        "sd": 0.124507,
+        "p_one_sided": 0.0,
+        "ci95": [
+          0.130567,
+          0.174121
+        ],
+        "mde80": 0.030831,
+        "p_holm": 0.0
+      },
+      "status": "CONFIRMED_NONINFERIOR"
+    },
+    {
+      "id": "H08",
+      "name": "EXACT_CHARGED_PARITY",
+      "family": "integrity",
+      "gate": true,
+      "status": "PENDING_SEALED_RUN"
+    },
+    {
+      "id": "H09",
+      "name": "ZERO_LABEL_AST_AUDIT",
+      "family": "integrity",
+      "gate": true,
+      "status": "PENDING_SEALED_RUN"
+    },
+    {
+      "id": "H10",
+      "name": "SUBGOAL_LEAKAGE_GUARD",
+      "family": "integrity",
+      "gate": true,
+      "status": "PENDING_SEALED_RUN"
+    },
+    {
+      "id": "H11",
+      "name": "OFFLINE_VERIFIER_AND_TAMPER",
+      "family": "integrity",
+      "gate": true,
+      "status": "PENDING_SEALED_RUN"
+    },
+    {
+      "id": "H12",
+      "name": "LIVE_MODEL_ZERO_TRUNCATION_AND_HEADROOM",
+      "family": "integrity",
+      "gate": true,
+      "status": "PENDING_SEALED_RUN"
+    }
+  ],
+  "gates": [
+    {
+      "name": "H08_EXACT_CHARGED_PARITY",
+      "passed": true,
+      "detail": "768 rows; 1x=1120, 2x=2240"
+    },
+    {
+      "name": "H09_ZERO_LABEL_AST_AUDIT",
+      "passed": true,
+      "detail": "regime reads=0, depth_class reads=0"
+    },
+    {
+      "name": "H10_SUBGOAL_LEAKAGE_GUARD",
+      "passed": true,
+      "detail": "sealed hash -> ValueError(LEAKAGE_GUARD)"
+    },
+    {
+      "name": "H12_OFFLINE_VERIFIER_CLEAN",
+      "passed": true,
+      "detail": "834/834 checks pass"
+    },
+    {
+      "name": "H12_LIVE_MODEL_TRACK",
+      "passed": false,
+      "detail": "NOT_RUN: frozen api_hard_cap_usd=0.00; Track 2 deferred until Track 1 is decision-grade"
+    },
+    {
+      "name": "H11_OFFLINE_VERIFIER_AND_TAMPER",
+      "passed": true,
+      "detail": "clean=True, tamper 12/12 rejected"
+    }
+  ],
+  "tamper": {
+    "rejected": 12,
+    "total": 12
+  },
+  "track2": {
+    "verdict": "BLOCKED_INSUFFICIENT_HEADROOM",
+    "headroom_tasks": 2,
+    "required": 8
+  },
+  "limits": [
+    "constructed permutation substrate; one host; deterministic agents, not LLM agents",
+    "the suffix vocabulary, support rule and reserve size are operator-declared",
+    "near-transfer only; 0 external reproductions; no third-party audit",
+    "Track 2 live model was not run (API cap $0.00); its KSR-24 suite has 2/16 headroom tasks, below the 8 required"
+  ],
+  "post_seal_addendum": {
+    "label": "model-authored held-out set; not in the sealed bundle",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 388,
+      "output_tokens": 976,
+      "cost_usd_estimate": 0.015804
+    },
+    "cap_usd": 0.5,
+    "verdict": "UNSEEN_BRIDGE_TRANSFER_NOT_SUPPORTED",
+    "arms": {
+      "FROZEN": {
+        "n": 16,
+        "mean": 0.0
+      },
+      "FROZEN_2X": {
+        "n": 16,
+        "mean": 0.005208
+      },
+      "SG": {
+        "n": 16,
+        "mean": 0.005208
+      },
+      "SG_RANDOM": {
+        "n": 16,
+        "mean": 0.0
+      }
+    },
+    "triples": [
+      [
+        0,
+        3,
+        5,
+        0
+      ],
+      [
+        2,
+        7,
+        1,
+        1
+      ],
+      [
+        4,
+        9,
+        6,
+        0
+      ],
+      [
+        5,
+        1,
+        8,
+        1
+      ],
+      [
+        8,
+        3,
+        2,
+        0
+      ],
+      [
+        6,
+        0,
+        9,
+        1
+      ],
+      [
+        9,
+        2,
+        4,
+        0
+      ],
+      [
+        3,
+        8,
+        7,
+        1
+      ],
+      [
+        7,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        6,
+        3,
+        1
+      ],
+      [
+        0,
+        5,
+        9,
+        0
+      ],
+      [
+        2,
+        9,
+        6,
+        1
+      ]
+    ],
+    "review": {
+      "weakest_inference": "That any depth-3 gain comes from the bridge's compositional content rather than from the mined (a,b) pair simply being a memorized dev-label lookup, which collapses depth-3 to depth-2 only for pairs already seen and does not show transfer to unseen pairs at matched compute.",
+      "falsifying_test": "Evaluate on held-out triples whose (a,b) pair never appeared in dev labels, against a matched-compute control that mines an equally costly non-bridge permutation (e.g. a random pair composition or m_b o m_a); if the bridge's lift over that control is not significantly above zero, the claim is falsified."
+    }
+  },
+  "post_seal_bridge_basis": {
+    "verdict": "MOTIF_COVERAGE_IS_BINDING",
+    "mean_solved_rate_upper_bound": 0.385417,
+    "mean_motifs": 7.88,
+    "mean_bridges": 63.38,
+    "note": "upper bound: full bridge basis over the motifs the library already contains; storage capacity is ignored. Compare with the measured SG 0.0052."
+  },
+  "post_seal_two_level": {
+    "verdict": "INFORMATION_PRESENT_BUDGET_BOUND",
+    "mean_solved_rate": 1.0,
+    "candidates_per_world": {
+      "motifs": 64,
+      "bridges_max": 4096
+    },
+    "note": "information bound, not a learned policy; ignores storage and search cost"
+  },
+  "post_seal_budget_curve": {
+    "verdict": "BUDGET_CURVE_MEASURED",
+    "curve": {
+      "1120": 0.5,
+      "2240": 0.739583,
+      "4480": 1.0,
+      "8192": 1.0
+    },
+    "full_basis_cost": {
+      "motifs": 64,
+      "bridges": 4096,
+      "total": 4160
+    },
+    "note": "structural solver, not learned RSI"
+  },
+  "post_seal_frontier": {
+    "decompositions_per_target": 2,
+    "random_coverage": {
+      "64": 0.031,
+      "256": 0.1211,
+      "1056": 0.4492,
+      "2176": 0.7803,
+      "4096": 1.0
+    },
+    "note": "Each target has exactly 2 valid (bridge, motif) decompositions. Exact random-order coverage is 1 - C(4094,N)/C(4096,N); at N=4096 it is 1.0. The measured deterministic curve 0.50/0.74/1.00 beats the random expectation at 1,056 and 2,176, so lexicographic order is favourable but not a guarantee below 4,096."
+  },
+  "post_seal_space_time": {
+    "materialized": {
+      "storage_evals": 4160,
+      "inference_ops_per_target": 64,
+      "rate": 1.0
+    },
+    "compressed": {
+      "storage_evals": 64,
+      "inference_bridge_compositions_per_world": 4096,
+      "inference_ops_per_target": 64,
+      "rate": 1.0
+    },
+    "materialized_1120": {
+      "storage_evals": 1120,
+      "inference_ops_per_target": 64,
+      "rate": 0.5
+    }
+  },
+  "ksr27_powered_curve": {
+    "verdict": "BUDGET_CURVE_REPLICATED_PRIOR_NULL",
+    "curve": {
+      "1120": 0.421875,
+      "2240": 0.783854,
+      "4480": 1.0
+    },
+    "prior": 0.395833,
+    "note": "unsealed development result"
+  },
+  "cross_lineage_ksr26": {
+    "cl_final_depth3": 0.3469,
+    "sg_depth3": 0.3357,
+    "difference": -0.0032,
+    "mde": 0.0506,
+    "verdict": "UNDERPOWERED",
+    "note": "model-invented miners do not beat the deterministic miner"
+  },
+  "ksr28_allocation": {
+    "dev_fitted_d3": 0.970703,
+    "oracle_d3": 1.0,
+    "sg_d3": 0.316406,
+    "entries": 26,
+    "note": "allocation, not information"
+  }
+}

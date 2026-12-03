@@ -1,0 +1,56 @@
+{
+ "schema": "cain42.e318.snapshot.v1",
+ "evolution": "E318",
+ "parent_evolution": "E317",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:50:45Z",
+ "verdict": "DISJOINT_CAP_SUPPORTED",
+ "headline": {
+  "runs": 48,
+  "families": 24,
+  "fraction_pair": 0.9167,
+  "fraction_triple": 0.0417,
+  "fraction_quad": 0.0,
+  "mean_kd": 1.958,
+  "full_denial": 0.5521,
+  "disjoint_denial": 0.5347,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_disjoint_pair_exists": "SUPPORTED",
+  "H2_no_disjoint_quad": "SUPPORTED",
+  "H3_disjoint_price_law": "SUPPORTED",
+  "H4_disjoint_not_worse": "SUPPORTED",
+  "H5_disjoint_family_is_small": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "finding": {
+  "statement": "Disjoint redundancy is scarce. The learner's four certificates can rarely be made row-disjoint: the largest disjoint sub-family is usually two and never four. Two disjoint certificates (one-lie denial 50%) are about as good as four overlapping ones (~53% in E317), so the overlap is not buying much and disjoint redundancy cannot be scaled by issuing more certificates from the same learner.",
+  "fraction_pair": 0.9167,
+  "fraction_quad": 0.0,
+  "mean_kd": 1.958,
+  "mean_full_denial": 0.5521,
+  "mean_disjoint_denial": 0.5347
+ },
+ "seal": "OMEGA-000000283",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4f24b487827c57aba8f149011c0dc905874e06c26e7d69c35ac1539873783ed0",
+ "bundle": "https://clawx.click/evidence/e318-disjoint-cap-2026-11-25/",
+ "verifier_checks": "41/41",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; E306 engines and the E317 family analysis pinned by SHA-256",
+  "the disjoint sub-family is selected from four certificates produced with different query orders; a learner explicitly constrained to unused rows might find larger disjoint families at a higher label cost",
+  "the denial price is combinatorial given the published row sets; the verifier audits one certificate uniformly",
+  "a disjoint family's denial is 1/k by construction; the empirical question is the supply of disjoint certificates, not the price formula",
+  "6 worlds per grammar per salt; 48 runs; up to 4 certificates per run; one host; 0 model calls",
+  "truth is used only for scoring and to compute the per-certificate contamination",
+  "external reviewer NOT OBTAINED; same team wrote worlds, certificates, disjoint selection and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence"
+ ]
+}

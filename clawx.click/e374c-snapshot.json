@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.e374c.snapshot.v1",
+ "evolution": "E374-C",
+ "parent_evolution": "E372-N",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T16:44:38Z",
+ "verdict": "NOT_SUPPORTED_READ_INDEPENDENCE",
+ "headline": {
+  "episodes": 48,
+  "cells": {
+   "INDEP_R3": {
+    "wrong_mean": 19.4375,
+    "wrong_max": 54,
+    "false_rev_mean": 9.083333333333334,
+    "labels_mean": 5958.9375,
+    "final_correct": 31
+   },
+   "SINGLE_SHARED": {
+    "wrong_mean": 54.208333333333336,
+    "wrong_max": 60,
+    "false_rev_mean": 5.4375,
+    "labels_mean": 2052.5416666666665,
+    "final_correct": 5
+   },
+   "SHARED_R3": {
+    "wrong_mean": 54.208333333333336,
+    "wrong_max": 60,
+    "false_rev_mean": 5.4375,
+    "labels_mean": 6157.625,
+    "final_correct": 5
+   },
+   "DUAL_SOURCE": {
+    "wrong_mean": 2.3125,
+    "wrong_max": 15,
+    "false_rev_mean": 0.0,
+    "labels_mean": 11867.125,
+    "final_correct": 48
+   },
+   "DUAL_WORLD": {
+    "wrong_mean": 52.541666666666664,
+    "wrong_max": 60,
+    "false_rev_mean": 6.604166666666667,
+    "labels_mean": 12310.0,
+    "final_correct": 6
+   }
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "NOT_SUPPORTED"
+ },
+ "hypotheses": {
+  "H1_independent_reads_work": "NOT_SUPPORTED",
+  "H2_shared_read_fault_breaks_majority": "SUPPORTED",
+  "H3_second_source_repairs_source_fault": "SUPPORTED",
+  "H4_world_fault_defeats_both_sources": "NOT_SUPPORTED",
+  "H5_second_source_cost": "SUPPORTED",
+  "H6_replication": "NOT_SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "theorem": "A majority of three reads removes one independent noisy read. It does not remove a fault shared by all three; a second independent source does, but a fault in the world is shared by both sources and cannot be repaired by source diversity.",
+ "seal": "OMEGA-000000412",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "fc9a0184b0cfa809c8a501ad7ef786fb4182463cf0fb604e1b7a42a1cf030b23",
+ "bundle": "https://clawx.click/evidence/e374c-read-independence-2026-11-26/",
+ "verifier_checks": "E374-C",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED"
+}

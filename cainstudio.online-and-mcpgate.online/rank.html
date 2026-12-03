@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 is an AGI–RSI superorganism · Live competition board · SWE-bench Verified</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Live, evidence-linked SWE-bench Verified competition board: CAIN-42 rank, resolve rate, gap to every competitor, and the seven VAGI desk agents that refresh it.">
+<style>
+:root{--bg:#050914;--panel:#0a1224;--line:#1e3a5f;--ink:#e8eefc;--dim:#8fa3c8;--gold:#fde68a;--red:#fca5a5;--green:#86efac;--blue:#93c5fd}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -100px,#0b1a33 0%,var(--bg) 60%);color:var(--ink);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,sans-serif}
+a{color:var(--blue)}
+main{max-width:1240px;margin:0 auto;padding:18px 16px 90px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#0b1a33;border:1px solid var(--line);border-radius:12px;padding:10px 14px;position:sticky;top:8px;z-index:20;backdrop-filter:blur(8px)}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.14em;font-weight:900;color:var(--gold)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(134,239,172,.7);animation:p 1.8s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(134,239,172,.65)}70%{box-shadow:0 0 0 12px rgba(134,239,172,0)}100%{box-shadow:0 0 0 0 rgba(134,239,172,0)}}
+.hero{display:grid;grid-template-columns:minmax(280px,1.1fr) minmax(320px,2fr);gap:16px;margin-top:18px}
+.card{background:linear-gradient(180deg,#0b1428,#070d1a);border:1px solid var(--line);border-radius:16px;padding:18px}
+.rankbig{font:900 84px/0.95 ui-sans-serif,system-ui;letter-spacing:-.04em;color:var(--gold)}
+.rankbig small{font-size:22px;color:var(--dim);font-weight:700;letter-spacing:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:#070d1a;border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.kpi b{display:block;font-size:24px;letter-spacing:-.02em}
+.kpi span{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
+.kpi a{font-size:10px;letter-spacing:.04em}
+.bar{height:12px;border-radius:8px;background:#111c33;overflow:hidden;border:1px solid var(--line);margin-top:10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#fca5a5,#fde68a,#86efac);transition:width .6s ease}
+h2{font-size:19px;margin:26px 0 10px}
+h3{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.grid2{display:grid;grid-template-columns:1.35fr .65fr;gap:16px}
+@media(max-width:900px){.hero,.grid2{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{padding:6px 8px;border-top:1px solid var(--line);text-align:left;white-space:nowrap}
+th{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.08em;cursor:pointer;user-select:none}
+tr.cain td{background:#2a1d05;color:var(--gold);font-weight:800}
+tbody tr:hover td{background:#0e1a30}
+.scroll{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:12px}
+input,select{background:#070d1a;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:7px 10px;font:13px ui-sans-serif}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.pill{font-size:10px;padding:2px 7px;border-radius:999px;border:1px solid var(--line);color:var(--dim);letter-spacing:.06em}
+.pill.ok{color:var(--green);border-color:#14532d}
+.pill.bad{color:var(--red);border-color:#7f1d1d}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px}
+canvas{width:100%;height:230px;display:block}
+.agents{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.agent{background:#070d1a;border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+.agent b{font-size:12px;letter-spacing:.08em}
+.agent .ms{float:right;font-size:10px;color:var(--dim)}
+.honesty{background:#1a1205;border:1px solid #7c5a12;border-radius:12px;padding:12px 14px;color:#fde68a;font-size:12.5px}
+.whatif{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+input[type=range]{width:min(420px,100%);accent-color:#fde68a}
+.big{font-size:34px;font-weight:900;letter-spacing:-.02em}
+.tiny{font-size:11px;color:var(--dim)}
+.h2h{background:#070d1a;border:1px solid var(--line);border-radius:12px;padding:12px}
+ul{margin:6px 0 0 18px;padding:0}
+</style>
+
+<meta property="og:title" content="CAIN-42 is an AGI–RSI superorganism · Live competition board · SWE-bench Verified">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Live, evidence-linked SWE-bench Verified competition board: CAIN-42 rank, resolve rate, gap to every competitor, and the seven VAGI desk agents that refresh it.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN-42 is an AGI–RSI superorganism · Live competition board · SWE-bench Verified">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Live, evidence-linked SWE-bench Verified competition board: CAIN-42 rank, resolve rate, gap to every competitor, and the seven VAGI desk agents that refresh it.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<main>
+ <div class="top">
+  <span class="live"><span class="dot"></span> LIVE · VAGI RANK DESK</span>
+  <span id="strip" class="mono">loading…</span>
+  <span class="tiny">auto-refresh <b id="cd">–</b>s · <a id="ev" href="#">evidence</a> · <a href="/">home</a></span>
+ </div>
+
+ <div class="hero">
+  <div class="card">
+   <div class="tiny" style="letter-spacing:.14em;font-weight:900;color:var(--gold)">SWE-BENCH VERIFIED · 500 TASKS · OFFICIAL EVALUATOR</div>
+   <div class="rankbig"><span id="rank">–</span><small> / <span id="of">–</span></small></div>
+   <div id="plabel" class="tiny">–</div>
+   <div class="bar"><i id="rankbar" style="width:0%"></i></div>
+   <div class="tiny" id="ranknote" style="margin-top:8px">–</div>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><span>Resolved</span><b id="resolved">–</b><a id="e1" href="#">raw run →</a></div>
+   <div class="kpi"><span>Resolve rate</span><b id="rate">–</b><a id="e2" href="#">leaderboard →</a></div>
+   <div class="kpi"><span>Tasks to pass next rank</span><b id="tonext">–</b><a id="e3" href="#">method →</a></div>
+   <div class="kpi"><span>Tasks to top 100</span><b id="to100">–</b><a id="e4b" href="#method">target line →</a></div>
+   <div class="kpi"><span>Tasks to #1</span><b id="totop">–</b><a id="e4" href="#">method →</a></div>
+   <div class="kpi"><span>50% time horizon</span><b id="p50">–</b><a id="e5" href="#">definition →</a></div>
+   <div class="kpi"><span>Last change</span><b id="delta">–</b><a id="e6" href="#">history →</a></div>
+  </div>
+ </div>
+
+ <h2>Campaign targets — exact measured thresholds</h2>
+ <div class="card">
+  <div class="tiny" style="margin-bottom:8px">A target is arithmetic, not a promise: it is the resolved count of the submission currently holding that rank. The campaign is pre-registered in <a href="/rank-pipeline.md">the pipeline doc</a> and stops if the pilot cannot support the target.</div>
+  <div id="milestones">–</div>
+  <div class="tiny" id="campnote" style="margin-top:8px">–</div>
+ </div>
+
+ <h2>Official evaluation stream</h2>
+ <div class="card">
+  <div class="kpis" id="pstream">–</div>
+  <div class="prog" style="margin-top:10px"><i id="pprog" style="width:0%"></i></div>
+  <div class="tiny" id="pnote" style="margin-top:8px">–</div>
+ </div>
+
+ <h2>Rank trajectory — every point is a real snapshot</h2>
+ <div class="card">
+  <canvas id="chart" width="1200" height="230"></canvas>
+  <div class="tiny" id="chartnote">–</div>
+ </div>
+
+ <div class="grid2">
+  <div>
+   <h2>Head-to-head with all <span id="ncomp">–</span> public submissions</h2>
+   <div class="card">
+    <div class="controls">
+     <input id="q" placeholder="search submission / model / scaffold" size="34">
+     <select id="fam"><option value="">all model families</option></select>
+     <label class="tiny"><input type="checkbox" id="near"> neighbours only</label>
+     <span class="pill" id="shown">–</span>
+    </div>
+    <div class="scroll" id="tblwrap">
+     <table>
+      <thead><tr>
+       <th data-sort="rank">#</th><th data-sort="submission">submission</th>
+       <th data-sort="resolved">resolved</th><th data-sort="rate">rate</th>
+       <th data-sort="p50_minutes">50% horizon</th><th>gap for CAIN</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+     </table>
+    </div>
+    <div id="cainpin" style="margin-top:8px;padding:8px 10px;border:1px solid #7c5a12;border-radius:10px;background:#2a1d05;color:#fde68a;font-weight:800;font-size:13px">–</div>
+   </div>
+  </div>
+  <div>
+   <h2>Overtake calculator <span class="pill">WHAT-IF</span></h2>
+   <div class="card">
+    <div class="whatif">
+     <input id="extra" type="range" min="0" max="400" value="0" step="1">
+     <div><span class="big" id="xval">0</span> <span class="tiny">extra resolved</span></div>
+    </div>
+    <div style="margin-top:10px">projected rank <b class="big" id="xrank">–</b> <span class="tiny">(measured leaderboard arithmetic — not a forecast)</span></div>
+    <div class="tiny" id="xpass" style="margin-top:8px">–</div>
+    <div class="tiny" style="margin-top:8px">This is arithmetic on today's public leaderboard. It is not a prediction that CAIN will resolve those tasks.</div>
+   </div>
+   <h2>Model-family standings</h2>
+   <div class="card"><div class="scroll" style="max-height:260px"><table><thead><tr><th>family</th><th>best</th><th>CAIN gap</th></tr></thead><tbody id="fams"></tbody></table></div>
+    <div class="tiny" style="margin-top:8px">Best public submission per model family vs CAIN. Scaffolds differ; this is a family-level view of the same leaderboard.</div>
+   </div>
+   <h2>Difficulty bands</h2>
+   <div class="card"><div id="buckets">–</div>
+    <div class="tiny" style="margin-top:8px"><a id="e7" href="#">full_results.json buckets →</a></div>
+   </div>
+  </div>
+ </div>
+
+ <h2>VAGI desk agents — the feed is produced, signed, and re-verified every run</h2>
+ <div class="card">
+  <div class="agents" id="agents">–</div>
+  <div class="tiny" style="margin-top:10px">chain <span class="mono" id="chain">–</span> · <span id="vbadge" class="pill">–</span> · <a id="ledger" href="#">agent ledger →</a> · <a id="pipe" href="#">pipeline source →</a></div>
+ </div>
+
+ <h2>Run integrity</h2>
+ <div class="card" id="integrity">–</div>
+
+ <h2>What this board does and does not claim</h2>
+ <div class="honesty">
+  <b>Measured, not asserted.</b> Rank is <span class="mono">1 + count(submissions with resolved &gt; CAIN resolved)</span> over the public SWE-bench Verified submission leaderboard. CAIN's row comes from one official 500-task run with one attempt per task; 0/500 resolved is reported as 0/500. Competitor rows are their published submissions; scaffolds and model versions differ, so this is a SWE-bench rank, <b>not</b> METR HCAST and not a claim of general capability.
+  <br><br><b>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> This board shows a benchmark position and its evidence chain; it is not proof of AGI.
+  <br><br>Every figure links to the raw file it came from. The seven agents recompute from source on each run and the VERIFY agent refuses to publish on any mismatch.
+ </div>
+
+ <div class="tiny" style="margin-top:14px">
+  feed checksum <span class="mono" id="cksum">–</span> · generated <span id="gen">–</span> ·
+  source sha256 <span class="mono" id="srcs">–</span>
+ </div>
+</main>
+<script>
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let LIVE=null, hist=[], sortKey='rank', sortDir=1, SEL=null;
+const fmtPct=x=>(x*100).toFixed(1)+'%';
+const fmtH=m=>m==null?'—':(m/60).toFixed(1)+' h';
+const nf=n=>n.toLocaleString('en-US');
+
+function kpi(id,v){const el=$(id); if(el) el.textContent=v;}
+function render(){
+ if(!LIVE) return;
+ const r=LIVE.run, rk=LIVE.rank;
+ kpi('#rank', rk.rank); kpi('#of', rk.of);
+ kpi('#plabel', 'percentile '+rk.percentile+' of the public leaderboard');
+ $('#rankbar').style.width = Math.max(2, 100*(rk.of-rk.rank)/Math.max(1,rk.of-1))+'%';
+ const t100b=(rk.rank_thresholds||{})['100'];
+ $('#ranknote').innerHTML = 'leader <b>'+rk.leader.submission+'</b> — '+rk.leader.resolved+'/500 ('+fmtPct(rk.leader.rate)+')'+
+  (t100b?(' · <b style="color:#93c5fd">top-100 line: #100 at '+t100b.resolved+'/500 ('+fmtPct(t100b.rate)+')</b>'):'');
+ kpi('#resolved', r.resolved+' / '+r.n);
+ kpi('#rate', fmtPct(r.rate));
+ kpi('#tonext', rk.next_above?('+'+rk.next_above.tasks_to_overtake):'—');
+ kpi('#totop', '+'+rk.tasks_to_leader);
+ const t100=rk.rank_thresholds&&rk.rank_thresholds['100'];
+ kpi('#to100', t100?('+'+t100.tasks_to_reach):'—');
+ if(t100){$('#to100').parentElement.title='rank #100 = '+t100.submission+' at '+t100.resolved+'/500 ('+(t100.rate*100).toFixed(1)+'%)';}
+ kpi('#p50', fmtH(r.p50_minutes));
+ const d=LIVE.delta||{};
+ kpi('#delta', d.rank_delta==null?'first snapshot':(d.rank_delta===0&&d.resolved_delta===0?'no change':(d.rank_delta>0?'▲ '+d.rank_delta+' places':'▼ '+Math.abs(d.rank_delta)+' places')));
+ const ev=LIVE.provenance.evidence, raw=LIVE.provenance.raw_results_public, lbk=LIVE.provenance.leaderboard_public;
+ $('#e1').href=raw; $('#e2').href=lbk; $('#e3').href='#method'; $('#e4').href='#method'; $('#e5').href=ev; $('#e6').href=ev;
+ $('#e7').href=raw; $('#ev').href=ev;
+ $('#strip').innerHTML='<b style="color:var(--gold)">RANK '+rk.rank+' / '+rk.of+'</b> · '+fmtPct(r.rate)+' ('+r.resolved+'/500) · to next +'+(rk.next_above?rk.next_above.tasks_to_overtake:'—')+' · to #1 +'+rk.tasks_to_leader;
+ $('#ncomp').textContent=rk.of;
+ const cr=LIVE.competitors.find(c=>c.is_cain);
+ if(cr){$('#cainpin').innerHTML=`CAIN-42 is #${cr.rank} of ${rk.of} · ${cr.resolved}/500 · ${fmtPct(cr.rate)} · the table above shows all ${rk.of} rows (scroll) · <a href="#tblwrap" onclick="document.getElementById('tblwrap').scrollTop=1e9;return false;">jump to the bottom →</a>`;}
+ const fs=rk.family_standings||[];
+ $('#fams').innerHTML=fs.map(f=>`<tr><td>${f.family} <span class="pill">${f.submissions}</span></td><td>${f.best_resolved}/500 <span class="tiny">${f.best_submission.slice(0,24)}</span></td><td>+${f.cain_tasks_needed}</td></tr>`).join('');
+ $('#cksum').textContent=LIVE.checksum;
+ $('#gen').textContent=LIVE.generated_at;
+ $('#srcs').textContent=Object.entries(LIVE.provenance.source_files_sha256).map(([k,v])=>k+':'+v.slice(0,12)).join(' · ');
+ // campaign milestones
+ const ms=rk.milestones||[];
+ $('#milestones').innerHTML=ms.map(m=>`<div style="margin:9px 0"><div class="row" style="justify-content:space-between"><span><b>#${m.rank}</b> · ${m.resolved}/500 (${(m.rate*100).toFixed(1)}%) <span class="tiny">${m.submission.slice(0,42)}</span></span><span class="pill">CAIN needs +${m.tasks_needed}</span></div><div class="prog" style="height:8px;margin-top:4px"><i style="width:${Math.max(0,100*m.progress)}%"></i></div></div>`).join('');
+ const rn0=LIVE.runner||{}, pg0=LIVE.run_progress||{};
+ $('#campnote').innerHTML=`campaign state: <b>${esc(rn0.state||pg0.state||'NOT_STARTED')}</b>${rn0.spend?' · spend $'+rn0.spend.usd+' of cap $'+((LIVE.campaign||{}).hard_cap_usd||'—'):''} · the #20 line needs 363/500 — it moves only on official verdicts.`;
+ // evaluation stream
+ const pg=LIVE.run_progress||{}, rn=LIVE.runner||{};
+ const evaluated=pg.evaluated||0, total=pg.total||500, res=pg.resolved||0;
+ $('#pstream').innerHTML=[
+  ['state',esc(pg.state||rn.state||'—')],['evaluated',evaluated+' / '+total],['resolved',res],
+  ['official rate',(100*res/total).toFixed(1)+'%'],['batches',(pg.batches||[]).length],
+  ['last batch', pg.batches&&pg.batches.length?((pg.batches[pg.batches.length-1].resolved||0)+' resolved'):'—']
+ ].map(([k,v])=>`<div class="kpi"><span>${k}</span><b>${v}</b></div>`).join('');
+ $('#pprog').style.width=Math.min(100,100*evaluated/total)+'%';
+ $('#pnote').innerHTML=(rn.state==='BLOCKED_BILLING')
+  ? 'Provider probe returned: <span class="mono">'+esc(rn.probe||'')+'</span> — the run starts automatically when the key is funded; no progress is invented meanwhile.'
+  : 'Verdicts come from the official SWE-bench harness, batch by batch. The rank above changes only when a verdict lands.';
+ // buckets
+ const B=LIVE.run.buckets||{};
+ const order=['<15 min fix','15 min - 1 hour','1-4 hours','>4 hours'];
+ $('#buckets').innerHTML=order.filter(k=>B[k]).map(k=>{
+  const b=B[k], pct=100*b.n/500;
+  return `<div style="margin:7px 0"><div class="tiny">${k} — <b>${b.resolved}/${b.n}</b> resolved</div>
+   <div class="bar" style="height:9px"><i style="width:${pct}%;background:#60a5fa"></i></div></div>`;
+ }).join('')+'<div class="tiny">0 resolved in every band. The run covered all bands, so this is not cherry-picking.</div>';
+ // agents
+ const A=LIVE.agents||[];
+ $('#agents').innerHTML=A.map(a=>`<div class="agent"><span class="ms">${a.ms} ms</span><b>${a.agent}</b>
+   <div class="tiny">seq ${a.seq} · <span class="pill ${a.ok?'ok':'bad'}">${a.ok?'OK':'FAIL'}</span></div>
+   <div class="mono">${a.hash}…</div></div>`).join('');
+ const v=LIVE.verify||{}, passed=Object.values(v).filter(Boolean).length, total=Object.keys(v).length;
+ const chained=total>0&&passed===total;
+ $('#chain').textContent=A.length+' signed receipts';
+ $('#vbadge').className='pill '+(chained?'ok':'bad');
+ $('#vbadge').textContent=chained?('VERIFIED '+passed+'/'+total+' CHECKS'):('CHECKS '+passed+'/'+total);
+ $('#ledger').href=LIVE.provenance.evidence;
+ $('#pipe').href='/rank-pipeline.md';
+ // integrity
+ const p=r.patches||{};
+ $('#integrity').innerHTML=`<div class="kpis">
+  <div class="kpi"><span>Tasks attempted</span><b>${r.n}</b><div class="tiny">1 attempt each</div></div>
+  <div class="kpi"><span>Predictions written</span><b>${p.n||0}</b><div class="tiny">${p.unique_instances||0} unique instances</div></div>
+  <div class="kpi"><span>Non-empty patches</span><b>${p.nonempty_patches||0}</b><div class="tiny">${p.empty_patches||0} empty</div></div>
+  <div class="kpi"><span>Model</span><b style="font-size:14px">${r.model||'—'}</b><div class="tiny">scaffold ${r.scaffold||'—'}</div></div>
+  <div class="kpi"><span>Dataset</span><b style="font-size:14px">${r.dataset||'—'}</b><div class="tiny">${r.note||''}</div></div>
+  <div class="kpi"><span>Wilson 95% CI</span><b style="font-size:16px">${(r.wilson95||[0,0]).map(fmtPct).join(' – ')}</b><div class="tiny">on 0/500</div></div>
+ </div><div class="tiny" style="margin-top:10px">limits: ${(r.limits||[]).join(' · ')}</div>`;
+ // family select
+ const fams=[...new Set(LIVE.competitors.map(c=>c.family))].sort();
+ $('#fam').innerHTML='<option value="">all model families</option>'+fams.map(f=>`<option>${f}</option>`).join('');
+ renderTable(); renderChart();
+}
+
+function gapText(c){
+ if(c.is_cain) return '<b>THIS IS CAIN</b>';
+ const d=c.rank-LIVE.rank.rank;
+ if(d<0) return 'CAIN needs +'+Math.max(0,c.resolved-LIVE.run.resolved+1)+' to pass';
+ return 'CAIN leads by '+(LIVE.run.resolved-c.resolved)+' resolved';
+}
+function renderTable(){
+ const q=$('#q').value.toLowerCase(), fam=$('#fam').value, near=$('#near').checked;
+ let rs=LIVE.competitors.filter(c=>(!q||c.submission.toLowerCase().includes(q)||c.family.includes(q)||c.scaffold.includes(q))&&(!fam||c.family===fam));
+ if(near) rs=rs.filter(c=>Math.abs(c.rank-LIVE.rank.rank)<=8);
+ rs=rs.slice().sort((a,b)=>{const k=sortKey; let x=a[k],y=b[k];
+  if(x==null)x=1e9; if(y==null)y=1e9;
+  return (x>y?1:x<y?-1:0)*sortDir;});
+ $('#shown').textContent=rs.length+' rows · sorted by '+sortKey+(sortDir>0?' ↑':' ↓');
+ $('#rows').innerHTML=rs.map(c=>`<tr class="${c.is_cain?'cain':''}" data-s="${c.submission}">
+  <td>${c.rank}</td><td>${c.submission} <span class="pill">${c.family}</span></td>
+  <td>${c.resolved}/500</td><td>${fmtPct(c.rate)}</td><td>${fmtH(c.p50_minutes)}</td><td>${gapText(c)}</td></tr>`).join('');
+ $$('#rows tr').forEach(tr=>tr.onclick=()=>{SEL=tr.dataset.s;});
+}
+
+function renderChart(){
+ const cv=$('#chart'), ctx=cv.getContext('2d');
+ const W=cv.width, H=cv.height, pad=42;
+ ctx.clearRect(0,0,W,H);
+ const pts=hist.length?hist:[{ts:Date.now()/1000,rank:LIVE.rank.rank,resolved:LIVE.run.resolved,rate:LIVE.run.rate}];
+ const xs=pts.map(p=>p.ts), ys=pts.map(p=>p.rank);
+ const x0=Math.min(...xs), x1=Math.max(...xs), y0=Math.max(...ys), y1=Math.min(...ys);
+ const X=t=>pad+(W-pad-14)*((t-x0)/Math.max(1,x1-x0));
+ const Y=r=>pad+(H-pad-14)*((r-y0)/Math.max(1,y1-y0));
+ ctx.strokeStyle='#1e3a5f'; ctx.lineWidth=1;
+ for(let i=0;i<=4;i++){const y=pad+(H-pad-14)*i/4;ctx.beginPath();ctx.moveTo(pad,y);ctx.lineTo(W-14,y);ctx.stroke();}
+ ctx.fillStyle='#8fa3c8'; ctx.font='11px ui-sans-serif';
+ ctx.fillText('rank '+y1, 4, pad+4); ctx.fillText('rank '+y0, 4, H-18);
+ ctx.fillText(new Date(x0*1000).toISOString().slice(5,16), pad, H-4);
+ ctx.fillText(new Date(x1*1000).toISOString().slice(5,16), W-110, H-4);
+ ctx.strokeStyle='#fde68a'; ctx.lineWidth=2.4; ctx.beginPath();
+ pts.forEach((p,i)=>{const x=X(p.ts),y=Y(p.rank); i?ctx.lineTo(x,y):ctx.moveTo(x,y);});
+ ctx.stroke();
+ ctx.fillStyle='#fde68a';
+ pts.forEach(p=>{ctx.beginPath();ctx.arc(X(p.ts),Y(p.rank),3.2,0,7);ctx.fill();});
+ const first=pts[0], last=pts[pts.length-1];
+ $('#chartnote').textContent=`${pts.length} real snapshot(s) · rank ${first.rank} → ${last.rank} · resolved ${first.resolved} → ${last.resolved} · a flat line means no measured change yet — the board reports that honestly.`;
+}
+
+function renderWhatIf(){
+ const extra=+$('#extra').value;
+ $('#xval').textContent=extra;
+ const target=LIVE.run.resolved+extra;
+ const projected=1+LIVE.competitors.filter(c=>!c.is_cain&&c.resolved>target).length;
+ $('#xrank').textContent=projected+' / '+LIVE.rank.of;
+ const passed=LIVE.competitors.filter(c=>!c.is_cain&&c.resolved<=target).length;
+ $('#xpass').textContent=`would pass ${passed} of ${LIVE.competitors.length-1} submissions · resolves ${target}/500 (${fmtPct(target/500)})`;
+}
+
+async function boot(){
+ try{
+  const res=await fetch('/rank-live.json?t='+Date.now(),{cache:'no-store'});
+  LIVE=await res.json();
+  try{const h=await fetch('/rank-history.jsonl?t='+Date.now(),{cache:'no-store'});const t=await h.text();hist=t.trim().split('\n').filter(Boolean).map(JSON.parse);}catch(e){hist=[];}
+  render();
+  if(!window.__e124timer){window.__e124timer=setInterval(boot, Math.max(30,LIVE.next_refresh_seconds||60)*1000);}
+ }catch(e){$('#strip').textContent='feed unavailable: '+e.message;}
+}
+$('#q').oninput=renderTable; $('#fam').onchange=renderTable; $('#near').onchange=renderTable; $('#extra').oninput=renderWhatIf;
+$$('th[data-sort]').forEach(th=>th.onclick=()=>{const k=th.dataset.sort; if(sortKey===k)sortDir*=-1; else {sortKey=k;sortDir=1;} renderTable();});
+$('#extra').addEventListener('input',renderWhatIf);
+boot();
+</script>
+</body>
+</html>

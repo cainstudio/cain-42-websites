@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.e393m.snapshot.v1",
+ "evolution": "E393-M",
+ "parent_evolution": "E392-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:05:03Z",
+ "verdict": "QUORUM_ORDERED_COMPACTED_MEMORY_SUPPORTED",
+ "headline": {
+  "entries": 6,
+  "refusal": {
+   "status": 503,
+   "appended": 0,
+   "refused": "ACCEPTED"
+  },
+  "destruction": {
+   "target": "b2c2de8c1ea85f262bfdcbdbc1fa15a6d76f184956687816a0999c09f1037d0b",
+   "tombstone": "5adf7a6d7f2ebdec95f1b23855d46a9dafb67fd18cf69050538e33768caf6da2",
+   "receipt_sig_ok": true,
+   "key_absent": true,
+   "decrypt_after": "KEY_DESTROYED"
+  },
+  "compaction": {
+   "before_lines": 7,
+   "after_lines": 7,
+   "identical_hosts": true,
+   "destroyed": [
+    "b2c2de8c1ea85f262bfdcbdbc1fa15a6d76f184956687816a0999c09f1037d0b"
+   ],
+   "retained": 6,
+   "ciphertext_absent_local": true,
+   "ciphertext_absent_remote": true,
+   "old_head": "5adf7a6d7f2ebdec95f1b23855d46a9dafb67fd18cf69050538e33768caf6da2",
+   "old_receipt_ok": "NOTARIZED"
+  },
+  "audit": {
+   "remote": [
+    0,
+    [
+     "12/12 checks passed"
+    ]
+   ],
+   "artifact_tamper": [
+    1,
+    [
+     "10/12 checks passed"
+    ]
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_quorum_ordered_append": "SUPPORTED",
+  "H2_quorum_refusal": "SUPPORTED",
+  "H3_attested_destruction": "SUPPORTED",
+  "H4_compaction_removes_ciphertext": "SUPPORTED",
+  "H5_compacted_audit": "SUPPORTED",
+  "H6_tamper_rejected": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000450",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "50dcf710fa7d0477737fac028f8f0246a82c71a8a67e7851e0f76335167f44e2",
+ "bundle": "https://clawx.click/evidence/e393m-quorum-ordered-memory-2026-11-26/",
+ "verifier_checks": "12/12",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Four real in-process PBFT engines; two hosts in one administrative domain; the custodian is a software Ed25519 key, not an HSM.",
+  "The quorum orders the entry payload digest before the append; the append itself is a file write on two hosts, not a replicated state-machine apply.",
+  "Compaction overwrites the pre-compaction log; there is no secure-wipe guarantee on the underlying disk.",
+  "A retained entry whose predecessor was destroyed keeps its original prev pointer; the checkpoint declares the destroyed set so the gap is auditable.",
+  "The auditor verifies integrity, quorum receipts and declared omissions, not the truth of a record.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

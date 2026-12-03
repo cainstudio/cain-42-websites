@@ -1,0 +1,168 @@
+{
+ "schema": "cain42.sia6.snapshot.v1",
+ "study": "SIA-6",
+ "title": "Heterogeneous shock loadings: a regression control variate repairs the discovery method",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "HETEROGENEITY_ROBUST_METHOD_SUPPORTED",
+ "seal": "OMEGA-000001026",
+ "seal_number": 1026,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "f6c37a30aa34c2a06835c54c0f24cc07516b3cb77bf6c2b4d33661964113fabd",
+ "bundle": "https://clawx.click/evidence/sia6-heterogeneous-loading-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia6-heterogeneous-loading-2026-11-30/verify_sia6_offline.py",
+ "verifier_checks": "28/28",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T15:06:04Z",
+ "headline": {
+  "avg": {
+   "homog": {
+    "cv": 1.771875,
+    "halving": 0.915625,
+    "sia5": 1.7875
+   },
+   "mild": {
+    "cv": 1.753125,
+    "halving": 0.8875000000000001,
+    "sia5": 1.525
+   },
+   "strong": {
+    "cv": 1.784375,
+    "halving": 0.628125,
+    "sia5": 1.059375
+   }
+  },
+  "avg_salt2": {
+   "homog": {
+    "cv": 1.790625,
+    "halving": 0.990625,
+    "sia5": 1.778125
+   },
+   "mild": {
+    "cv": 1.859375,
+    "halving": 0.840625,
+    "sia5": 1.528125
+   },
+   "strong": {
+    "cv": 1.80625,
+    "halving": 0.746875,
+    "sia5": 0.96875
+   }
+  },
+  "noshock": {
+   "cv": 1.75,
+   "halving": 1.825,
+   "sia5": 1.75
+  },
+  "null_false_cv": {
+   "null|homog|0.00|4800": 0.0,
+   "null|mild|0.00|4800": 0.0,
+   "null|strong|0.00|4800": 0.0
+  },
+  "strong_cells": {
+   "sparse|strong|0.15|2400": {
+    "cv": 0.7875,
+    "halving": 0.2375,
+    "sia5": 0.4375
+   },
+   "sparse|strong|0.15|4800": {
+    "cv": 1.4,
+    "halving": 0.525,
+    "sia5": 0.675
+   },
+   "sparse|strong|0.20|2400": {
+    "cv": 2.1625,
+    "halving": 0.55,
+    "sia5": 1.325
+   },
+   "sparse|strong|0.20|4800": {
+    "cv": 2.7875,
+    "halving": 1.2,
+    "sia5": 1.8
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_sia5_degrades_under_strong_heterogeneity": true,
+  "H2_cv_beats_sia5_under_strong_heterogeneity": true,
+  "H3_cv_no_harm_homogeneous": true,
+  "H4_cv_beats_halving_every_level": true,
+  "H5_false_discoveries_bounded": true,
+  "H6_precision": true,
+  "H7_no_harm_without_shock": true,
+  "H8_budget_respected": true,
+  "H9_replication": true
+ },
+ "decidability": {
+  "cv_vs_halving_homog (salt 2)": [
+   "CONFIRMED",
+   0.8,
+   0.17
+  ],
+  "cv_vs_halving_mild (salt 2)": [
+   "CONFIRMED",
+   1.019,
+   0.168
+  ],
+  "cv_vs_halving_strong (salt 2)": [
+   "CONFIRMED",
+   1.059,
+   0.17
+  ],
+  "cv_vs_sia5_homog (salt 2)": [
+   "INFORMATIVE_NULL",
+   0.013,
+   0.063
+  ],
+  "cv_vs_sia5_mild (salt 2)": [
+   "CONFIRMED",
+   0.331,
+   0.124
+  ],
+  "cv_vs_sia5_strong (salt 2)": [
+   "CONFIRMED",
+   0.838,
+   0.161
+  ],
+  "cv_vs_halving_homog (salt 1)": [
+   "CONFIRMED",
+   0.856,
+   0.171
+  ],
+  "cv_vs_halving_mild (salt 1)": [
+   "CONFIRMED",
+   0.866,
+   0.173
+  ],
+  "cv_vs_halving_strong (salt 1)": [
+   "CONFIRMED",
+   1.156,
+   0.179
+  ],
+  "cv_vs_sia5_homog (salt 1)": [
+   "INFORMATIVE_NULL",
+   -0.016,
+   0.07
+  ],
+  "cv_vs_sia5_mild (salt 1)": [
+   "CONFIRMED",
+   0.228,
+   0.113
+  ],
+  "cv_vs_sia5_strong (salt 1)": [
+   "CONFIRMED",
+   0.725,
+   0.161
+  ]
+ },
+ "finding": "SIA-5 assumed every candidate loads equally on the shared shock. With heterogeneous loadings (beta in U(0,2)) SIA-5 falls from 1.79 to 1.06 true discoveries per world while a per-candidate regression control variate stays at 1.78 (salt 2: 0.97 vs 1.81); paired +0.84/+0.73, CONFIRMED. With equal loadings the two are indistinguishable (INFORMATIVE_NULL). 0 false discoveries on null worlds. Without a shared shock it trails halving by 0.075, inside the 0.30 bound.",
+ "lineage": "SIA-3 (cost) -> SIA-5 (paired method halves cost) -> SIA-6 (regression method survives unequal loadings where SIA-5 breaks)",
+ "limits": [
+  "simulated linear loading model; loadings uniform in a declared range",
+  "the regression uses a noisy shock estimate (reference-panel mean), so loadings are estimated, not known",
+  "null-majority reference panel; normal quantile on OLS standard errors",
+  "SIA-5 engine imported unchanged as the baseline; one host; no external reviewer"
+ ]
+}

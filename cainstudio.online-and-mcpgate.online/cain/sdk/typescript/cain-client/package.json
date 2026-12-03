@@ -1,0 +1,41 @@
+{
+  "name": "@cain-sdk/client",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for CAIN Trust Fabric",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.module.json",
+    "prepublishOnly": "npm run build",
+    "test": "node dist/test.js"
+  },
+  "keywords": [
+    "cain",
+    "trust",
+    "authorization",
+    "autonomous",
+    "ai"
+  ],
+  "author": "CAIN Project",
+  "license": "MIT",
+  "peerDependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cain/cain"
+  },
+  "homepage": "https://cainstudio.online"
+}

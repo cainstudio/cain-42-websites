@@ -1,0 +1,40 @@
+{
+  "schema": "firme-ai.cap-table.v1",
+  "as_of": "2026-10-14",
+  "jurisdiction": "California",
+  "status": "PROPOSED_AT_FORMATION",
+  "note": "Proposed capitalization at formation of FIRME AI CORPORATION, a California corporation. Not yet issued; subject to board action and execution. Percentages are of issued shares; the option pool is reserved but unissued. Interim structure: intended to be flipped to a Delaware C-Corp at the first priced financing.",
+  "authorized": {
+    "common_shares": 10000000,
+    "par_value_usd": 0.0,
+    "note": "California has no share-count-based fee; 10,000,000 is costless here. The authorized-share count will be chosen deliberately at the Delaware flip, because it drives Delaware's filing fee and franchise tax."
+  },
+  "issued": [
+    {
+      "holder": "Vicente Fernando Noriega",
+      "holder_type": "FOUNDER",
+      "shares": 9000000,
+      "percentage_of_issued": 100.0,
+      "percentage_fully_diluted": 90.0,
+      "consideration": "IP assignment + cash ($90.00)",
+      "vesting": "4 years, 1-year cliff",
+      "83b_election_required": true
+    }
+  ],
+  "reserved_unissued": [
+    {
+      "pool": "Employee Stock Option Plan (proposed)",
+      "shares": 1000000,
+      "percentage_fully_diluted": 10.0
+    }
+  ],
+  "totals": {
+    "issued_shares": 9000000,
+    "reserved_shares": 1000000,
+    "unissued_authorized_shares": 0,
+    "fully_diluted_shares": 10000000
+  },
+  "prior_financings": [],
+  "outstanding_safes_or_convertibles": [],
+  "disclaimer": "Proposed cap table for a not-yet-filed corporation. Not an offer to sell securities. Not legal, tax or investment advice."
+}

@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAIN Observability - Trust-Aware Agent Observability · CAIN-42 is an AGI–RSI superorganism</title>
+  <link rel="stylesheet" href="/cain_shared.css">
+  <style>
+    :root {
+      --cain-bg: #0a0e17;
+      --cain-surface: #111827;
+      --cain-surface-2: #1f2937;
+      --cain-border: #374151;
+      --cain-text: #f9fafb;
+      --cain-text-muted: #9ca3af;
+      --cain-primary: #3b82f6;
+      --cain-success: #10b981;
+      --cain-warning: #f59e0b;
+      --cain-danger: #ef4444;
+      --cain-info: #06b6d4;
+      --cain-purple: #8b5cf6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--cain-bg);
+      color: var(--cain-text);
+      min-height: 100vh;
+    }
+
+    .header {
+      background: var(--cain-surface);
+      border-bottom: 1px solid var(--cain-border);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header .badge {
+      background: var(--cain-primary);
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+
+    .status-indicator {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      color: var(--cain-text-muted);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cain-success);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .main-container {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      min-height: calc(100vh - 70px);
+    }
+
+    .sidebar {
+      background: var(--cain-surface);
+      border-right: 1px solid var(--cain-border);
+      padding: 1rem;
+      overflow-y: auto;
+    }
+
+    .nav-section {
+      margin-bottom: 1.5rem;
+    }
+
+    .nav-section h3 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--cain-text-muted);
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.625rem 0.75rem;
+      border-radius: 0.5rem;
+      color: var(--cain-text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+      font-size: 0.875rem;
+    }
+
+    .nav-item:hover {
+      background: var(--cain-surface-2);
+      color: var(--cain-text);
+    }
+
+    .nav-item.active {
+      background: var(--cain-primary);
+      color: white;
+    }
+
+    .nav-item .icon {
+      width: 18px;
+      height: 18px;
+      opacity: 0.8;
+    }
+
+    .content {
+      padding: 1.5rem;
+      overflow-y: auto;
+    }
+
+    .panel {
+      background: var(--cain-surface);
+      border: 1px solid var(--cain-border);
+      border-radius: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .panel-header {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--cain-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-header h2 {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .panel-body {
+      padding: 1.25rem;
+    }
+
+    .filters {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .filter-group label {
+      font-size: 0.75rem;
+      color: var(--cain-text-muted);
+    }
+
+    .filter-group select, .filter-group input {
+      background: var(--cain-surface-2);
+      border: 1px solid var(--cain-border);
+      border-radius: 0.375rem;
+      padding: 0.5rem 0.75rem;
+      color: var(--cain-text);
+      font-size: 0.875rem;
+      min-width: 150px;
+    }
+
+    .filter-group select:focus, .filter-group input:focus {
+      outline: none;
+      border-color: var(--cain-primary);
+    }
+
+    .btn {
+      padding: 0.5rem 1rem;
+      border-radius: 0.375rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--cain-primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #2563eb;
+    }
+
+    .btn-secondary {
+      background: var(--cain-surface-2);
+      color: var(--cain-text);
+      border: 1px solid var(--cain-border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--cain-border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--cain-border);
+      font-size: 0.875rem;
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--cain-text-muted);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    tr:hover td {
+      background: var(--cain-surface-2);
+    }
+
+    .badge-status {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.625rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+
+    .badge-success { background: rgba(16, 185, 129, 0.2); color: var(--cain-success); }
+    .badge-danger { background: rgba(239, 68, 68, 0.2); color: var(--cain-danger); }
+    .badge-warning { background: rgba(245, 158, 11, 0.2); color: var(--cain-warning); }
+    .badge-info { background: rgba(6, 182, 212, 0.2); color: var(--cain-info); }
+    .badge-purple { background: rgba(139, 92, 246, 0.2); color: var(--cain-purple); }
+
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0.5rem;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--cain-border);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 1.5rem;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -1.625rem;
+      top: 0.25rem;
+      width: 0.75rem;
+      height: 0.75rem;
+      border-radius: 50%;
+      background: var(--cain-primary);
+      border: 2px solid var(--cain-surface);
+    }
+
+    .timeline-item.decision::before { background: var(--cain-warning); }
+    .timeline-item.security::before { background: var(--cain-danger); }
+    .timeline-item.success::before { background: var(--cain-success); }
+    .timeline-item.error::before { background: var(--cain-danger); }
+
+    .timeline-time {
+      font-size: 0.75rem;
+      color: var(--cain-text-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-stage {
+      font-weight: 600;
+      font-size: 0.875rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-event {
+      font-size: 0.875rem;
+      color: var(--cain-text-muted);
+    }
+
+    .timeline-details {
+      margin-top: 0.5rem;
+      padding: 0.75rem;
+      background: var(--cain-surface-2);
+      border-radius: 0.375rem;
+      font-family: 'Monaco', 'Menlo', monospace;
+      font-size: 0.8125rem;
+      overflow-x: auto;
+    }
+
+    .health-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .health-card {
+      background: var(--cain-surface-2);
+      border-radius: 0.5rem;
+      padding: 1rem;
+    }
+
+    .health-card h4 {
+      font-size: 0.75rem;
+      color: var(--cain-text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .health-score {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    .health-score.good { color: var(--cain-success); }
+    .health-score.warning { color: var(--cain-warning); }
+    .health-score.bad { color: var(--cain-danger); }
+
+    .health-bar {
+      height: 4px;
+      background: var(--cain-border);
+      border-radius: 2px;
+      margin-top: 0.5rem;
+      overflow: hidden;
+    }
+
+    .health-bar-fill {
+      height: 100%;
+      border-radius: 2px;
+      transition: width 0.3s;
+    }
+
+    .health-bar-fill.good { background: var(--cain-success); }
+    .health-bar-fill.warning { background: var(--cain-warning); }
+    .health-bar-fill.bad { background: var(--cain-danger); }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--cain-surface);
+      border: 1px solid var(--cain-border);
+      border-radius: 0.5rem;
+      padding: 1rem;
+    }
+
+    .stat-card h4 {
+      font-size: 0.75rem;
+      color: var(--cain-text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-card .value {
+      font-size: 1.75rem;
+      font-weight: 700;
+    }
+
+    .stat-card .sub {
+      font-size: 0.75rem;
+      color: var(--cain-text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem;
+      color: var(--cain-text-muted);
+    }
+
+    .empty-state svg {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 1rem;
+      opacity: 0.5;
+    }
+
+    .endpoint-badge {
+      font-family: monospace;
+      font-size: 0.75rem;
+      background: var(--cain-surface-2);
+      padding: 0.125rem 0.375rem;
+      border-radius: 0.25rem;
+      color: var(--cain-info);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 1200px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .graph-container {
+      min-height: 400px;
+      background: var(--cain-surface-2);
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    pre { white-space: pre-wrap; word-wrap: break-word; }
+  </style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Observability - Trust-Aware Agent Observability · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Observability - Trust-Aware Agent Observability · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+  <header class="header">
+    <h1>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="10"/>
+        <circle cx="12" cy="12" r="4"/>
+        <line x1="12" y1="2" x2="12" y2="6"/>
+        <line x1="12" y1="18" x2="12" y2="22"/>
+        <line x1="2" y1="12" x2="6" y2="12"/>
+        <line x1="18" y1="12" x2="22" y2="12"/>
+      </svg>
+      CAIN Observability
+      <span class="badge">TRUST-AWARE</span>
+    </h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+    <div class="status-indicator">
+      <span class="status-dot"></span>
+      <span>SSE Stream: <span id="stream-status">PLANNED (requires Redis for multi-worker)</span></span>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <aside class="sidebar">
+      <nav class="nav-section">
+        <h3>Explorer</h3>
+        <div class="nav-item active" data-view="runs">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+          Live Runs
+        </div>
+        <div class="nav-item" data-view="timeline">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          Timeline
+        </div>
+        <div class="nav-item" data-view="graph">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="18" cy="5" r="3"/>
+            <circle cx="6" cy="12" r="3"/>
+            <circle cx="18" cy="19" r="3"/>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+          </svg>
+          Trust Graph
+        </div>
+      </nav>
+
+      <nav class="nav-section">
+        <h3>Analysis</h3>
+        <div class="nav-item" data-view="health">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+          </svg>
+          Agent Health
+        </div>
+        <div class="nav-item" data-view="trust-health">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          Trust Health
+        </div>
+        <div class="nav-item" data-view="trajectory">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+          Trajectory
+        </div>
+      </nav>
+
+      <nav class="nav-section">
+        <h3>Security</h3>
+        <div class="nav-item" data-view="security">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          Security Events
+        </div>
+        <div class="nav-item" data-view="memory">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+            <line x1="9" y1="21" x2="9" y2="9"/>
+          </svg>
+          Memory Influence
+        </div>
+      </nav>
+
+      <nav class="nav-section">
+        <h3>Investigate</h3>
+        <div class="nav-item" data-view="incidents">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+            <line x1="12" y1="9" x2="12" y2="13"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+          Incidents
+        </div>
+        <div class="nav-item" data-view="search">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          Search
+        </div>
+        <div class="nav-item" data-view="forensics">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+          Decision Forensics
+        </div>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <!-- LIVE RUNS VIEW -->
+      <div id="view-runs" class="view">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Agent Runs <span style="font-size:0.7em;color:var(--muted)">(polling)</span></h2>
+            <button class="btn btn-primary" data-cain-h="h1">Refresh</button>
+          </div>
+          <div class="panel-body">
+            <div class="filters">
+              <div class="filter-group">
+                <label>Agent</label>
+                <input type="text" id="filter-agent" placeholder="Agent ID">
+              </div>
+              <div class="filter-group">
+                <label for="filter-status">Status</label>
+                <select id="filter-status">
+                  <option value="">All</option>
+                  <option value="running">Running</option>
+                  <option value="completed">Completed</option>
+                  <option value="failed">Failed</option>
+                  <option value="blocked">Blocked</option>
+                </select>
+              </div>
+              <div class="filter-group">
+                <label for="filter-time">Time Range</label>
+                <select id="filter-time">
+                  <option value="1">Last Hour</option>
+                  <option value="6">Last 6 Hours</option>
+                  <option value="24" selected>Last 24 Hours</option>
+                  <option value="168">Last 7 Days</option>
+                  <option value="720">Last 30 Days</option>
+                </select>
+              </div>
+            </div>
+            <div id="runs-table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Run ID</th>
+                    <th>Agent</th>
+                    <th>Principal</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                    <th>Duration</th>
+                    <th>Final Decision</th>
+                    <th>Started</th>
+                  </tr>
+                </thead>
+                <tbody id="runs-tbody">
+                  <tr><td colspan="8" class="empty-state">Loading runs...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TIMELINE VIEW -->
+      <div id="view-timeline" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Trust Timeline</h2>
+            <div>
+              <input type="text" id="timeline-run-id" placeholder="Run ID" style="width:200px;padding:0.5rem;background:var(--cain-surface-2);border:1px solid var(--cain-border);border-radius:0.375rem;color:var(--cain-text);">
+              <button class="btn btn-primary" data-cain-h="h2">Load</button>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div class="timeline" id="timeline-container">
+              <div class="empty-state">Enter a Run ID to view its timeline</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRUST GRAPH VIEW -->
+      <div id="view-graph" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Trust Graph</h2>
+            <div>
+              <input type="text" id="graph-run-id" placeholder="Run ID" style="width:200px;padding:0.5rem;background:var(--cain-surface-2);border:1px solid var(--cain-border);border-radius:0.375rem;color:var(--cain-text);">
+              <button class="btn btn-primary" data-cain-h="h3">Load</button>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div class="grid-2">
+              <div class="graph-container" id="graph-visualization">
+                <div class="empty-state">Enter a Run ID to view its trust graph</div>
+              </div>
+              <div>
+                <h4 style="margin-bottom:1rem;">Node Details</h4>
+                <div id="graph-node-details" class="empty-state">Select a node to view details</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AGENT HEALTH VIEW -->
+      <div id="view-health" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Agent Health Metrics</h2>
+          </div>
+          <div class="panel-body">
+            <div class="filters" style="margin-bottom:1.5rem;">
+              <div class="filter-group">
+                <label>Agent ID</label>
+                <input type="text" id="health-agent-id" placeholder="agent_xxx">
+              </div>
+              <div class="filter-group">
+                <label for="health-period">Period</label>
+                <select id="health-period">
+                  <option value="1">Last Hour</option>
+                  <option value="6">Last 6 Hours</option>
+                  <option value="24" selected>Last 24 Hours</option>
+                  <option value="168">Last 7 Days</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" data-cain-h="h4">Load</button>
+            </div>
+            <div id="health-metrics" class="health-grid">
+              <div class="empty-state">Enter an Agent ID to view health metrics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRUST HEALTH VIEW -->
+      <div id="view-trust-health" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Trust Health Score</h2>
+            <span class="endpoint-badge">GET /fabric/observability/health</span>
+          </div>
+          <div class="panel-body">
+            <div class="health-grid" id="trust-health-grid">
+              <div class="empty-state">Loading trust health...</div>
+            </div>
+            <div style="margin-top:1.5rem;">
+              <h4 style="margin-bottom:1rem;">Component Details</h4>
+              <div id="trust-health-components"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRAJECTORY VIEW -->
+      <div id="view-trajectory" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Agent Trajectory Analysis</h2>
+            <div>
+              <input type="text" id="traj-run-id" placeholder="Run ID" style="width:200px;padding:0.5rem;background:var(--cain-surface-2);border:1px solid var(--cain-border);border-radius:0.375rem;color:var(--cain-text);">
+              <button class="btn btn-primary" data-cain-h="h5">Analyze</button>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div class="stats-row" id="traj-stats"></div>
+            <div id="traj-anomalies"></div>
+            <div id="traj-sequences" style="margin-top:1.5rem;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECURITY EVENTS VIEW -->
+      <div id="view-security" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Security Events</h2>
+            <span class="endpoint-badge">GET /fabric/observability/security/events</span>
+          </div>
+          <div class="panel-body">
+            <div id="security-events-container">
+              <div class="empty-state">Loading security events...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INCIDENTS VIEW -->
+      <div id="view-incidents" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Incidents</h2>
+          </div>
+          <div class="panel-body">
+            <div id="incidents-container">
+              <div class="empty-state">Loading incidents...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SEARCH VIEW -->
+      <div id="view-search" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Search</h2>
+            <span class="endpoint-badge">GET /fabric/observability/search</span>
+          </div>
+          <div class="panel-body">
+            <div class="filters" style="margin-bottom:1.5rem;">
+              <div class="filter-group" style="flex:1;">
+                <label>Query</label>
+                <input type="text" id="search-query" placeholder="Search events, runs, decisions..." style="width:100%;">
+              </div>
+              <div class="filter-group">
+                <label for="search-event-type">Event Type</label>
+                <select id="search-event-type">
+                  <option value="">All</option>
+                  <option value="identity">Identity</option>
+                  <option value="intent">Intent</option>
+                  <option value="policy">Policy</option>
+                  <option value="decision">Decision</option>
+                  <option value="execution">Execution</option>
+                  <option value="security_event">Security</option>
+                </select>
+              </div>
+              <button class="btn btn-primary" data-cain-h="h6">Search</button>
+            </div>
+            <div id="search-results"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DECISION FORENSICS VIEW -->
+      <div id="view-forensics" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Decision Forensics</h2>
+          </div>
+          <div class="panel-body">
+            <div class="filters" style="margin-bottom:1.5rem;">
+              <div class="filter-group" style="flex:1;">
+                <label>Decision ID</label>
+                <input type="text" id="forensics-decision-id" placeholder="dec_xxx" style="width:100%;">
+              </div>
+              <button class="btn btn-primary" data-cain-h="h7">Investigate</button>
+            </div>
+            <div id="forensics-result"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MEMORY INFLUENCE VIEW -->
+      <div id="view-memory" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Memory Influence on Run</h2>
+            <span class="endpoint-badge">GET /fabric/observability/memory/influence/{run_id}</span>
+          </div>
+          <div class="panel-body">
+            <div class="filters" style="margin-bottom:1.5rem;">
+              <div class="filter-group">
+                <label>Run ID</label>
+                <input type="text" id="memory-run-id" placeholder="run_xxx" style="width:300px;">
+              </div>
+              <button class="btn btn-primary" data-cain-h="h8">Analyze</button>
+            </div>
+            <div id="memory-influence-result"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAUSAL VIEW -->
+      <div id="view-causal" class="view" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Causal Execution Chain</h2>
+            <span class="endpoint-badge">GET /fabric/observability/causal/{run_id}</span>
+          </div>
+          <div class="panel-body">
+            <div class="filters" style="margin-bottom:1.5rem;">
+              <div class="filter-group">
+                <label>Run ID</label>
+                <input type="text" id="causal-run-id" placeholder="run_xxx" style="width:300px;">
+              </div>
+              <button class="btn btn-primary" data-cain-h="h9">Reconstruct</button>
+            </div>
+            <div id="causal-result"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const API_BASE = '/fabric/observability';
+    let currentView = 'runs';
+    let eventSource = null;
+
+    const tenantHeaders = () => {
+      const key = (() => { try { return localStorage.getItem('cainstudio_api_key') || localStorage.getItem('cain_api_key') || ''; } catch (e) { return ''; } })(); // signed in: your key picks your workspace
+      if (key) return { 'X-API-Key': key };
+      const tenant = localStorage.getItem('tenant_id') || 'demo-tenant';
+      return { 'X-Tenant-ID': tenant };
+    };
+
+    function formatTimestamp(ts) {
+      if (!ts) return 'N/A';
+      return new Date(ts).toLocaleString();
+    }
+
+    function formatDuration(ms) {
+      if (!ms) return 'N/A';
+      if (ms < 1000) return `${ms}ms`;
+      if (ms < 60000) return `${(ms/1000).toFixed(1)}s`;
+      return `${(ms/60000).toFixed(1)}m`;
+    }
+
+    function showView(view) {
+      document.querySelectorAll('.view').forEach(v => v.style.display = 'none');
+      document.getElementById(`view-${view}`).style.display = 'block';
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+      document.querySelector(`.nav-item[data-view="${view}"]`)?.classList.add('active');
+      currentView = view;
+
+      if (view === 'trust-health') loadTrustHealth();
+      if (view === 'runs') refreshRuns();
+      if (view === 'security') loadSecurityEvents();
+      if (view === 'incidents') loadIncidents();
+    }
+
+    document.querySelectorAll('.nav-item').forEach(item => {
+      item.addEventListener('click', () => showView(item.dataset.view));
+    });
+
+    async function apiCall(method, path, body = null) {
+      const options = { method, headers: { ...tenantHeaders(), 'Content-Type': 'application/json' } };
+      if (body) options.body = JSON.stringify(body);
+      const res = await fetch(`${API_BASE}${path}`, options);
+      if (!res.ok) {
+        const err = await res.text();
+        throw new Error(`${res.status}: ${err}`);
+      }
+      return res.json();
+    }
+
+    async function refreshRuns() {
+      try {
+        const agent = document.getElementById('filter-agent')?.value;
+        const status = document.getElementById('filter-status')?.value;
+        let path = '/runs?limit=100';
+        if (agent) path += `&agent_id=${encodeURIComponent(agent)}`;
+        if (status) path += `&status=${encodeURIComponent(status)}`;
+
+        const data = await apiCall('GET', path);
+        const tbody = document.getElementById('runs-tbody');
+
+        if (!data.runs || data.runs.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="8" class="empty-state">No runs found</td></tr>';
+          return;
+        }
+
+        tbody.innerHTML = data.runs.map(run => `
+          <tr data-cain-click="showRunDetail" data-cain-arg="${run.run_id}" style="cursor:pointer;">
+            <td><code>${run.run_id}</code></td>
+            <td>${run.agent_id}</td>
+            <td>${run.principal}</td>
+            <td><span class="badge-status badge-${run.status === 'completed' ? 'success' : run.status === 'failed' ? 'danger' : run.status === 'running' ? 'info' : 'warning'}">${run.status}</span></td>
+            <td>${run.actions_attempted} / ${run.actions_allowed} / ${run.actions_denied}</td>
+            <td>${formatDuration(run.duration_ms)}</td>
+            <td>${run.final_decision || 'N/A'}</td>
+            <td>${formatTimestamp(run.start_time)}</td>
+          </tr>
+        `).join('');
+      } catch (e) {
+        console.error('Failed to load runs:', e);
+        document.getElementById('runs-tbody').innerHTML = `<tr><td colspan="8" class="empty-state">Error: ${e.message}</td></tr>`;
+      }
+    }
+
+    async function showRunDetail(runId) {
+      document.getElementById('timeline-run-id').value = runId;
+      document.getElementById('graph-run-id').value = runId;
+      document.getElementById('traj-run-id').value = runId;
+      showView('timeline');
+      loadTimeline();
+    }
+
+    async function loadTimeline() {
+      const runId = document.getElementById('timeline-run-id').value;
+      if (!runId) return;
+
+      try {
+        const data = await apiCall('GET', `/runs/${runId}/timeline`);
+        const container = document.getElementById('timeline-container');
+
+        if (!data.events || data.events.length === 0) {
+          container.innerHTML = '<div class="empty-state">No events found for this run</div>';
+          return;
+        }
+
+        container.innerHTML = data.events.map(evt => `
+          <div class="timeline-item ${evt.decision === 'deny' ? 'error' : evt.event_type.includes('security') ? 'security' : evt.decision === 'allow' ? 'success' : 'decision'}">
+            <div class="timeline-time">${formatTimestamp(evt.timestamp)}</div>
+            <div class="timeline-stage">${evt.stage.toUpperCase()}</div>
+            <div class="timeline-event">${evt.actor} → ${evt.action} ${evt.resource ? `on ${evt.resource}` : ''} → ${evt.decision || 'no decision'}</div>
+            <div style="margin-top:0.5rem;font-size:0.75rem;color:var(--cain-text-muted);">
+              Type: ${evt.event_type} | Latency: ${evt.latency_ms}ms
+              ${evt.decision_id ? ` | Decision: <code>${evt.decision_id}</code>` : ''}
+              ${evt.evidence_id ? ` | Evidence: <code>${evt.evidence_id}</code>` : ''}
+            </div>
+            ${Object.keys(evt.details || {}).length > 0 ? `<pre class="timeline-details">${JSON.stringify(evt.details, null, 2)}</pre>` : ''}
+          </div>
+        `).join('');
+      } catch (e) {
+        document.getElementById('timeline-container').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadGraph() {
+      const runId = document.getElementById('graph-run-id').value;
+      if (!runId) return;
+
+      try {
+        const data = await apiCall('GET', `/runs/${runId}/graph`);
+        const container = document.getElementById('graph-visualization');
+
+        if (!data.nodes || data.nodes.length === 0) {
+          container.innerHTML = '<div class="empty-state">No graph data for this run</div>';
+          return;
+        }
+
+        const nodeMap = {};
+        data.nodes.forEach(n => nodeMap[n.id] = n);
+
+        let html = '<div style="width:100%;height:400px;overflow:auto;padding:1rem;">';
+        html += '<table><thead><tr><th>Node</th><th>Type</th><th>Stage</th><th>Action</th><th>Decision</th><th>Timestamp</th></tr></thead><tbody>';
+
+        data.nodes.forEach(node => {
+          const type = node.type || 'unknown';
+          const badgeClass = type.includes('security') ? 'danger' : type === 'decision' ? 'warning' : 'info';
+          html += `<tr data-cain-click="showNodeDetails" data-cain-arg="${node.id}" style="cursor:pointer;">
+            <td><code>${node.id.substring(0,12)}...</code></td>
+            <td><span class="badge-status badge-${badgeClass}">${type}</span></td>
+            <td>${node.stage}</td>
+            <td>${node.action || 'N/A'}</td>
+            <td>${node.decision || 'N/A'}</td>
+            <td>${formatTimestamp(node.timestamp)}</td>
+          </tr>`;
+        });
+
+        html += '</tbody></table></div>';
+        container.innerHTML = html;
+      } catch (e) {
+        document.getElementById('graph-visualization').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    function showNodeDetails(nodeId) {
+      document.getElementById('graph-node-details').innerHTML = '<div class="empty-state">Node details loading...</div>';
+    }
+
+    async function loadAgentHealth() {
+      const agentId = document.getElementById('health-agent-id').value;
+      const period = document.getElementById('health-period')?.value || 24;
+      if (!agentId) return;
+
+      try {
+        const data = await apiCall('GET', `/agents/${agentId}/health?period_hours=${period}`);
+        const container = document.getElementById('health-metrics');
+
+        const scoreClass = data.error_rate < 0.05 ? 'good' : data.error_rate < 0.15 ? 'warning' : 'bad';
+        const approvalRate = (data.approval_rate * 100).toFixed(1);
+        const p95 = data.p95_latency_ms?.toFixed(0) || 'N/A';
+
+        container.innerHTML = `
+          <div class="health-card">
+            <h4>Total Runs</h4>
+            <div class="value">${data.total_runs}</div>
+            <div class="sub">${data.successful_runs} successful, ${data.failed_runs} failed</div>
+          </div>
+          <div class="health-card">
+            <h4>Error Rate</h4>
+            <div class="health-score ${scoreClass}">${(data.error_rate * 100).toFixed(1)}%</div>
+            <div class="health-bar"><div class="health-bar-fill ${scoreClass}" style="width:${Math.min(100, data.error_rate * 100 * 5)}%"></div></div>
+          </div>
+          <div class="health-card">
+            <h4>Approval Rate</h4>
+            <div class="health-score good">${approvalRate}%</div>
+            <div class="health-bar"><div class="health-bar-fill good" style="width:${approvalRate}%"></div></div>
+          </div>
+          <div class="health-card">
+            <h4>P95 Latency</h4>
+            <div class="health-score">${p95}ms</div>
+            <div class="sub">avg: ${data.avg_latency_ms?.toFixed(0)}ms</div>
+          </div>
+          <div class="health-card">
+            <h4>Denials</h4>
+            <div class="value">${data.denied_actions}</div>
+            <div class="sub">${(data.policy_denial_rate * 100).toFixed(1)}% denial rate</div>
+          </div>
+          <div class="health-card">
+            <h4>Security Interventions</h4>
+            <div class="value">${data.trajectory_anomalies}</div>
+            <div class="sub">${(data.security_intervention_rate * 100).toFixed(1)}% rate</div>
+          </div>
+        `;
+      } catch (e) {
+        document.getElementById('health-metrics').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadTrustHealth() {
+      try {
+        const data = await apiCall('GET', '/health');
+        const container = document.getElementById('trust-health-grid');
+        const components = document.getElementById('trust-health-components');
+
+        const overallClass = data.overall_score >= 0.9 ? 'good' : data.overall_score >= 0.7 ? 'warning' : 'bad';
+
+        const healthItems = [
+          { key: 'identity_health', label: 'Identity' },
+          { key: 'policy_health', label: 'Policy' },
+          { key: 'authorization_health', label: 'Authorization' },
+          { key: 'risk_health', label: 'Risk' },
+          { key: 'verification_health', label: 'Verification' },
+          { key: 'security_health', label: 'Security' },
+          { key: 'execution_health', label: 'Execution' },
+          { key: 'evidence_health', label: 'Evidence' },
+          { key: 'observability_health', label: 'Observability' },
+        ];
+
+        container.innerHTML = `
+          <div class="health-card" style="grid-column: span 2;">
+            <h4>Overall Trust Health</h4>
+            <div class="health-score ${overallClass}">${(data.overall_score * 100).toFixed(0)}%</div>
+            <div class="health-bar"><div class="health-bar-fill ${overallClass}" style="width:${data.overall_score * 100}%"></div></div>
+            <div class="sub">Confidence: ${(data.confidence * 100).toFixed(0)}% | Coverage: ${(data.coverage * 100).toFixed(0)}%</div>
+          </div>
+          ${healthItems.map(item => {
+            const score = data[item.key] || 0;
+            const cls = score >= 0.9 ? 'good' : score >= 0.7 ? 'warning' : 'bad';
+            return `
+              <div class="health-card">
+                <h4>${item.label}</h4>
+                <div class="health-score ${cls}">${(score * 100).toFixed(0)}%</div>
+                <div class="health-bar"><div class="health-bar-fill ${cls}" style="width:${score * 100}%"></div></div>
+              </div>
+            `;
+          }).join('')}
+        `;
+
+        components.innerHTML = `
+          <div style="background:var(--cain-surface-2);padding:1rem;border-radius:0.5rem;font-size:0.875rem;">
+            <p><strong>Explanation:</strong> ${data.explanation}</p>
+            <p style="margin-top:0.5rem;"><strong>Components:</strong></p>
+            <ul style="margin-top:0.5rem;padding-left:1.5rem;">
+              ${(data.components || []).map(c => `<li>${c.name}: ${(c.score * 100).toFixed(0)}% (${c.formula})</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      } catch (e) {
+        document.getElementById('trust-health-grid').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadTrajectory() {
+      const runId = document.getElementById('traj-run-id').value;
+      if (!runId) return;
+
+      try {
+        const data = await apiCall('GET', `/runs/${runId}/trajectory`);
+        const statsEl = document.getElementById('traj-stats');
+        const anomaliesEl = document.getElementById('traj-anomalies');
+        const seqEl = document.getElementById('traj-sequences');
+
+        statsEl.innerHTML = `
+          <div class="stat-card">
+            <h4>Events</h4>
+            <div class="value">${data.event_count}</div>
+          </div>
+          <div class="stat-card">
+            <h4>Actions</h4>
+            <div class="value">${data.actions?.length || 0}</div>
+          </div>
+          <div class="stat-card">
+            <h4>Tools Used</h4>
+            <div class="value">${data.tools?.length || 0}</div>
+          </div>
+          <div class="stat-card">
+            <h4>Decisions</h4>
+            <div class="value">${data.decisions?.length || 0}</div>
+          </div>
+        `;
+
+        anomaliesEl.innerHTML = data.anomalies_detected?.length > 0
+          ? `<div class="panel"><div class="panel-header"><h2 style="color:var(--cain-danger);">Anomalies Detected</h2></div><div class="panel-body"><ul>${data.anomalies_detected.map(a => `<li>${a}</li>`).join('')}</ul></div></div>`
+          : '<div style="color:var(--cain-success);padding:1rem;">No anomalies detected</div>';
+
+        seqEl.innerHTML = data.actions?.length > 0
+          ? `<div class="panel"><div class="panel-header"><h2>Action Sequence</h2></div><div class="panel-body"><table><thead><tr><th>Time</th><th>Action</th><th>Decision</th><th>Actor</th></tr></thead><tbody>${data.actions.map(a => `<tr><td>${formatTimestamp(a.timestamp)}</td><td>${a.action}</td><td>${a.decision}</td><td>${a.actor}</td></tr>`).join('')}</tbody></table></div></div>`
+          : '';
+      } catch (e) {
+        document.getElementById('traj-stats').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadSecurityEvents() {
+      try {
+        const data = await apiCall('GET', '/security/events');
+        const container = document.getElementById('security-events-container');
+
+        const allEvents = [...(data.guard_events || []), ...(data.observability_events || [])];
+        
+        if (allEvents.length === 0) {
+          container.innerHTML = '<div class="empty-state">No security events found</div>';
+          return;
+        }
+
+        container.innerHTML = `
+          <div class="data-source-info">Sources: ${data.sources?.join(', ') || 'unknown'} | Guard: ${data.guard_count || 0} | Observability: ${data.observability_count || 0}</div>
+          <table>
+            <thead>
+              <tr><th>Source</th><th>Event ID</th><th>Type</th><th>Agent</th><th>Verdict</th><th>Risk/Reason</th></tr>
+            </thead>
+            <tbody>
+              ${allEvents.map(e => `
+                <tr>
+                  <td><span class="badge-status badge-info">${e.source || 'unknown'}</span></td>
+                  <td><code>${(e.event_id || e.verification_id || 'N/A').substring(0, 20)}...</code></td>
+                  <td><span class="badge-status badge-danger">${e.guard_type || e.event_type || 'N/A'}</span></td>
+                  <td>${e.agent_id || 'N/A'}</td>
+                  <td><span class="badge-status ${(e.verdict === 'ALLOW' || e.verdict === 'PROCEED') ? 'badge-success' : 'badge-danger'}">${e.verdict || 'N/A'}</span></td>
+                  <td><code>${(e.reason || e.risk_level || 'N/A').substring(0, 50)}</code></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      } catch (e) {
+        document.getElementById('security-events-container').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadIncidents() {
+      try {
+        const data = await apiCall('GET', '/incidents');
+        const container = document.getElementById('incidents-container');
+
+        if (!data.incidents || data.incidents.length === 0) {
+          container.innerHTML = '<div class="empty-state">No incidents found</div>';
+          return;
+        }
+
+        container.innerHTML = `
+          <table>
+            <thead>
+              <tr><th>ID</th><th>Title</th><th>Severity</th><th>Status</th><th>Created</th><th>Risk</th><th>Security</th></tr>
+            </thead>
+            <tbody>
+              ${data.incidents.map(i => `
+                <tr>
+                  <td><code>${i.incident_id}</code></td>
+                  <td>${i.title}</td>
+                  <td><span class="badge-status badge-${i.severity === 'critical' ? 'danger' : i.severity === 'high' ? 'warning' : 'info'}">${i.severity}</span></td>
+                  <td>${i.status}</td>
+                  <td>${formatTimestamp(i.created_at)}</td>
+                  <td>${i.risk_event ? 'Yes' : 'No'}</td>
+                  <td>${i.security_event ? 'Yes' : 'No'}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      } catch (e) {
+        document.getElementById('incidents-container').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function performSearch() {
+      const query = document.getElementById('search-query')?.value;
+      const eventType = document.getElementById('search-event-type')?.value;
+
+      try {
+        let path = `/search?q=${encodeURIComponent(query || '')}`;
+        if (eventType) path += `&event_type=${encodeURIComponent(eventType)}`;
+
+        const data = await apiCall('GET', path);
+        const container = document.getElementById('search-results');
+
+        container.innerHTML = `
+          <p style="margin-bottom:1rem;color:var(--cain-text-muted);">Found ${data.count} results</p>
+          ${data.events?.length > 0 ? `
+            <table>
+              <thead><tr><th>Time</th><th>Type</th><th>Stage</th><th>Actor</th><th>Action</th><th>Decision</th></tr></thead>
+              <tbody>
+                ${data.events.slice(0, 50).map(e => `<tr><td>${formatTimestamp(e.timestamp)}</td><td>${e.event_type}</td><td>${e.stage}</td><td>${e.actor}</td><td>${e.action}</td><td>${e.decision}</td></tr>`).join('')}
+              </tbody>
+            </table>
+          ` : '<div class="empty-state">No results</div>'}
+        `;
+      } catch (e) {
+        document.getElementById('search-results').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadForensics() {
+      const decisionId = document.getElementById('forensics-decision-id').value;
+      if (!decisionId) return;
+
+      try {
+        const data = await apiCall('GET', `/decisions/${decisionId}`);
+        const container = document.getElementById('forensics-result');
+
+        container.innerHTML = `
+          <div class="grid-2">
+            <div>
+              <h4 style="margin-bottom:1rem;">Request Details</h4>
+              <div style="background:var(--cain-surface-2);padding:1rem;border-radius:0.5rem;">
+                <p><strong>Actor:</strong> ${data.actor}</p>
+                <p><strong>Action:</strong> ${data.action}</p>
+                <p><strong>Resource:</strong> ${data.resource || 'N/A'}</p>
+                <p><strong>Requested At:</strong> ${formatTimestamp(data.requested_at)}</p>
+              </div>
+            </div>
+            <div>
+              <h4 style="margin-bottom:1rem;">Decision</h4>
+              <div style="background:var(--cain-surface-2);padding:1rem;border-radius:0.5rem;">
+                <p><strong>Verdict:</strong> <span class="badge-status badge-${data.final_verdict === 'allow' ? 'success' : data.final_verdict === 'deny' ? 'danger' : 'warning'}">${data.final_verdict}</span></p>
+                <p><strong>Policy:</strong> ${data.policy_id || 'N/A'} (v${data.policy_version || 'N/A'})</p>
+                <p><strong>Authorization Rule:</strong> ${data.authorization_rule || 'N/A'}</p>
+                <p><strong>Enforcement:</strong> ${data.enforcement_action || 'N/A'}</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:1.5rem;">
+            <h4 style="margin-bottom:1rem;">Controls</h4>
+            <div class="grid-2">
+              <div style="background:var(--cain-surface-2);padding:1rem;border-radius:0.5rem;">
+                <p><strong>Risk Controls:</strong> ${(data.risk_controls_fired || []).join(', ') || 'None'}</p>
+                <p><strong>Security Controls:</strong> ${(data.security_controls_fired || []).join(', ') || 'None'}</p>
+              </div>
+              <div style="background:var(--cain-surface-2);padding:1rem;border-radius:0.5rem;">
+                <p><strong>ActionProof Ran:</strong> ${data.actionproof_ran ? 'Yes' : 'No'}</p>
+                <p><strong>ActionProof Verdict:</strong> ${data.actionproof_verdict || 'N/A'}</p>
+                <p><strong>Evidence ID:</strong> ${data.evidence_id || 'N/A'}</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:1.5rem;">
+            <h4 style="margin-bottom:1rem;">Stages</h4>
+            <pre class="timeline-details">${JSON.stringify(data.stages || [], null, 2)}</pre>
+          </div>
+        `;
+      } catch (e) {
+        document.getElementById('forensics-result').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadMemoryInfluence() {
+      const runId = document.getElementById('memory-run-id').value;
+      if (!runId) return;
+
+      try {
+        const data = await apiCall('GET', `/memory/influence/${runId}`);
+        const container = document.getElementById('memory-influence-result');
+
+        const memoryEntries = data.memory_entries || [];
+        const memoryEvents = data.memory_events || [];
+        
+        if (memoryEntries.length === 0 && memoryEvents.length === 0) {
+          container.innerHTML = '<div class="empty-state">No memory data found (cain_memory.db may be empty)</div>';
+          return;
+        }
+
+        let html = `<div class="data-source-info">Source: ${data.source} | Entries: ${data.memory_count} | Events: ${data.observability_count}</div>`;
+        
+        if (memoryEntries.length > 0) {
+          html += `<h4>CAIN Memory Entries</h4><table><thead><tr><th>Memory ID</th><th>Agent</th><th>Type</th><th>Source</th><th>Confidence</th><th>Trust</th><th>Admission</th></tr></thead><tbody>`;
+          html += memoryEntries.map(e => `<tr><td><code>${(e.memory_id || 'N/A').substring(0, 20)}...</code></td><td>${e.agent_id || 'N/A'}</td><td>${e.memory_type || 'N/A'}</td><td>${e.source || 'N/A'}</td><td>${e.confidence || 'N/A'}</td><td>${e.trust_score || 'N/A'}</td><td>${e.admission_decision || 'N/A'}</td></tr>`).join('');
+          html += '</tbody></table>';
+        }
+        
+        if (memoryEvents.length > 0) {
+          html += `<h4>Memory Events</h4><table><thead><tr><th>Time</th><th>Type</th><th>Actor</th><th>Action</th></tr></thead><tbody>`;
+          html += memoryEvents.map(e => `<tr><td>${formatTimestamp(e.timestamp)}</td><td>${e.event_type}</td><td>${e.actor}</td><td>${e.action}</td></tr>`).join('');
+          html += '</tbody></table>';
+        }
+        
+        container.innerHTML = html;
+      } catch (e) {
+        document.getElementById('memory-influence-result').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    async function loadCausalView() {
+      const runId = document.getElementById('causal-run-id').value;
+      if (!runId) return;
+
+      try {
+        const data = await apiCall('GET', `/causal/${runId}`);
+        const container = document.getElementById('causal-result');
+
+        if (!data.causal_chain || data.causal_chain.length === 0) {
+          container.innerHTML = '<div class="empty-state">No causal chain found</div>';
+          return;
+        }
+
+        const causalStages = ['INTENT', 'DECISION', 'ACTION', 'ENFORCEMENT', 'EXECUTION', 'RESULT', 'EVIDENCE'];
+
+        container.innerHTML = `
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Causal Execution Chain</h2>
+              <span>${data.chain_length} steps</span>
+            </div>
+            <div class="panel-body">
+              ${data.causal_chain.map((step, i) => `
+                <div style="display:flex;align-items:flex-start;gap:1rem;padding:1rem;border-bottom:1px solid var(--cain-border);">
+                  <div style="min-width:100px;font-weight:600;color:var(--cain-primary);">${step.stage.toUpperCase()}</div>
+                  <div style="flex:1;">
+                    <div style="font-size:0.875rem;">${step.actor} → ${step.observed} ${step.resource ? `on ${step.resource}` : ''}</div>
+                    <div style="font-size:0.75rem;color:var(--cain-text-muted);margin-top:0.25rem;">
+                      Decision: ${step.decision || 'N/A'} | Type: ${step.type}
+                      ${step.decision_id ? ` | Decision ID: <code>${step.decision_id}</code>` : ''}
+                      ${step.evidence_id ? ` | Evidence: <code>${step.evidence_id}</code>` : ''}
+                    </div>
+                    ${Object.keys(step.details || {}).length > 0 ? `<pre class="timeline-details" style="margin-top:0.5rem;">${JSON.stringify(step.details, null, 2)}</pre>` : ''}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } catch (e) {
+        document.getElementById('causal-result').innerHTML = `<div class="empty-state">Error: ${e.message}</div>`;
+      }
+    }
+
+    function connectEventStream() {
+      if (eventSource) eventSource.close();
+
+      const tenant = localStorage.getItem('tenant_id') || 'demo-tenant';
+      eventSource = new EventSource(`${API_BASE}/stream?tenant=${encodeURIComponent(tenant)}`);
+
+      eventSource.onopen = () => {
+        document.getElementById('stream-status').textContent = 'CONNECTED (PLANNED - in-memory only)';
+      };
+
+      eventSource.onerror = () => {
+        document.getElementById('stream-status').textContent = 'RECONNECTING...';
+      };
+
+      eventSource.onmessage = (event) => {
+        try {
+          const data = JSON.parse(event.data);
+          if (data.status === 'connected') return;
+
+          console.log('Event:', data);
+        } catch (e) {
+          console.log('Raw event:', event.data);
+        }
+      };
+    }
+
+    function init() {
+      if (!localStorage.getItem('tenant_id')) {
+        localStorage.setItem('tenant_id', 'demo-tenant-' + Math.random().toString(36).substring(7));
+      }
+      connectEventStream();
+      refreshRuns();
+    }
+
+    init();
+  </script>
+<script>
+/* cain: delegated clicks for markup built at runtime (inline handlers do not run under the CSP) */
+document.addEventListener('click', function (e) {
+ var t = e.target.closest('[data-cain-click],[data-cain-remove-parent]');
+ if (!t) return;
+ if (t.hasAttribute('data-cain-remove-parent')) { t.parentElement.remove(); return; }
+ var fn = window[t.getAttribute('data-cain-click')];
+ if (typeof fn !== 'function') return;
+ var args = [t.getAttribute('data-cain-arg')];
+ if (t.hasAttribute('data-cain-arg2')) args.push(t.getAttribute('data-cain-arg2'));
+ fn.apply(t, args);
+});
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { refreshRuns(); });
+ on('h2', 'click', function (event) { loadTimeline(); });
+ on('h3', 'click', function (event) { loadGraph(); });
+ on('h4', 'click', function (event) { loadAgentHealth(); });
+ on('h5', 'click', function (event) { loadTrajectory(); });
+ on('h6', 'click', function (event) { performSearch(); });
+ on('h7', 'click', function (event) { loadForensics(); });
+ on('h8', 'click', function (event) { loadMemoryInfluence(); });
+ on('h9', 'click', function (event) { loadCausalView(); });
+})();
+</script>
+</body>
+</html>

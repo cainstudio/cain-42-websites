@@ -1,0 +1,508 @@
+{
+  "schema": "cain42.rsi.technical-paper.v2",
+  "at": "2026-12-02T11:27:13Z",
+  "title": "CAIN-42: Governed Recursive Self-Improvement — KSR-18 to KSR-20 with an independent audit",
+  "version": "1.0.1",
+  "pdf_edition": "text edition generated from the composed markdown (includes Addendum A)",
+  "date": "2026-12-02",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: PENDING",
+  "external_reproduction": "EXTERNAL_REPRODUCTION_PENDING (0 attestations)",
+  "paper_sha256": "a00e3e3100914721e265b71d9fac4734af1ab6237705e7a3201646906f7de513",
+  "addendum_sha256": "68fb12db8c3009fbe93e67ff253c585fda211b66adc7b10a9ed70c713a0b41c1",
+  "new_evidence": {
+    "ksr18": {
+      "state": "sealed OMEGA-000001628",
+      "recomputed": {
+        "H1_engine_vs_linear": {
+          "wins": 45,
+          "losses": 3,
+          "ties": 0,
+          "p": 6.562927978848165e-11
+        },
+        "H2_engine_vs_random128": {
+          "wins": 47,
+          "losses": 1,
+          "p": 1.7408297026122455e-13
+        },
+        "H3_engine_vs_random256": {
+          "wins": 47,
+          "losses": 1,
+          "p": 1.7408297026122455e-13
+        },
+        "H4_share": 0.9375,
+        "H5_bank": true,
+        "H6_batches": true,
+        "H7_calls_spend": [
+          3,
+          0.125766
+        ],
+        "means": {
+          "engine_score": -7.602222481153996,
+          "linear_score": -11.483342815008983,
+          "random_score": -16.1630174262543,
+          "random_2x_score": -14.845427245309613
+        },
+        "holm": {
+          "H4": 0.0,
+          "H5": 0.0,
+          "H6": 0.0,
+          "H7": 0.0,
+          "H2": 5.222489107836736e-13,
+          "H3": 5.222489107836736e-13,
+          "H1": 6.562927978848165e-11
+        },
+        "supported": 7
+      },
+      "clean_copy_verifier": "10/10",
+      "narrowing": {
+        "engine_vs_raw_random": {
+          "treatment": "engine",
+          "control": "ksr18_random",
+          "wins": 47,
+          "losses": 1,
+          "p_one_sided": 1.7408297026122455e-13,
+          "mean_diff": 8.560794945100303,
+          "engine_reproduced": 48,
+          "n": 48
+        },
+        "randfit128_vs_raw_random": {
+          "treatment": "randfit_128",
+          "control": "ksr18_random",
+          "wins": 47,
+          "losses": 1,
+          "p_one_sided": 1.7408297026122455e-13,
+          "mean_diff": 9.728537096385317,
+          "engine_reproduced": 48,
+          "n": 48
+        },
+        "randfit128_vs_linear": {
+          "treatment": "randfit_128",
+          "control": "ksr18_linear",
+          "wins": 46,
+          "losses": 2,
+          "p_one_sided": 4.1815439999481896e-12,
+          "mean_diff": 5.048862485140002,
+          "engine_reproduced": 48,
+          "n": 48
+        },
+        "engine_vs_engine_nofit": {
+          "treatment": "engine",
+          "control": "engine_nofit",
+          "wins": 47,
+          "losses": 1,
+          "p_one_sided": 1.7408297026122455e-13,
+          "mean_diff": 8.966432789443711,
+          "engine_reproduced": 48,
+          "n": 48
+        },
+        "engine_vs_randfit128": {
+          "treatment": "engine",
+          "control": "randfit_128",
+          "wins": 36,
+          "losses": 12,
+          "p_one_sided": 0.00035863483669729135,
+          "mean_diff": -1.1677421512850146,
+          "engine_reproduced": 48,
+          "n": 48
+        },
+        "engine_vs_randfit256": {
+          "treatment": "engine",
+          "control": "randfit_256",
+          "wins": 30,
+          "losses": 18,
+          "p_one_sided": 0.055701445530509375,
+          "mean_diff": -3.1182793638081447,
+          "engine_reproduced": 48,
+          "n": 48
+        },
+        "engine_vs_linear": {
+          "treatment": "engine",
+          "control": "ksr18_linear",
+          "wins": 45,
+          "losses": 3,
+          "p_one_sided": 6.562927978848165e-11,
+          "mean_diff": 3.8811203338549873,
+          "engine_reproduced": 48,
+          "n": 48
+        },
+        "mean_seconds": {
+          "engine": 24.401666666666667,
+          "randfit128": 1.1264583333333333
+        }
+      }
+    },
+    "ksr19": {
+      "state": "confirmation rows exist; owning-session report pending; auditor recomputation below",
+      "n_rows": 48,
+      "arm_mean_capability": {
+        "EXH_2X": 0.8721286838482362,
+        "EXH_2X@start": 0.8652591336708265,
+        "EXH_EQ": 0.8474635540882497,
+        "EXH_EQ@start": 0.8486096950321164,
+        "G1": 0.7967771987396098,
+        "G1@start": 0.8377132120495474,
+        "G2": 0.7967771987396098,
+        "G3": 0.7967771987396098,
+        "G4": 0.7967771987396098,
+        "G5": 0.7967771987396098,
+        "G6": 0.7967771987396098,
+        "I0": 0.6794791043044475,
+        "I0@start": 0.7298935219151957,
+        "MODEL": 0.7819149078557937,
+        "MODEL@start": 0.8277374622533773,
+        "NODIAG": 0.6613390441712805,
+        "NONE": 0.46195991987553064,
+        "RANDPICK": 0.40968816894802706,
+        "RANDSEL": 0.5551386558346441,
+        "START": 0.4130226385922995
+      },
+      "contrasts": {
+        "H01": {
+          "mean_diff": 0.11729809443516237,
+          "p": 0.00011762395883652133,
+          "ci95": [
+            0.06112818918455455,
+            0.1734679996857702
+          ],
+          "mde80": 0.07988425478860563,
+          "class_": "CONFIRMED"
+        },
+        "H02": {
+          "mean_diff": 0.10781969013435165,
+          "p": 8.047424784707324e-05,
+          "ci95": [
+            0.05759675744263178,
+            0.1580426228260715
+          ],
+          "mde80": 0.07142653229476344,
+          "class_": "CONFIRMED"
+        },
+        "H03": {
+          "mean_diff": -0.050686355348639904,
+          "p": 0.04222927124915099,
+          "ci95": [
+            -0.09951812756391153,
+            -0.0018545831333682816
+          ],
+          "mde80": 0.06944803834045456,
+          "class_": "CONFIRMED"
+        },
+        "H04": {
+          "mean_diff": -0.07535148510862628,
+          "p": 0.003266123430330392,
+          "ci95": [
+            -0.12425136335016838,
+            -0.026451606867084185
+          ],
+          "mde80": 0.06954489802235997,
+          "class_": "CONFIRMED"
+        },
+        "H05a": {
+          "mean_diff": 0.24163854290496578,
+          "p": 3.816058580241588e-12,
+          "ci95": [
+            0.1890450313640267,
+            0.2942320544459049
+          ],
+          "mde80": 0.07479794486778818,
+          "class_": "CONFIRMED"
+        },
+        "H05b": {
+          "mean_diff": 0.3870890297915828,
+          "p": 1.5485390747471683e-12,
+          "ci95": [
+            0.30525680809677613,
+            0.4689212514863894
+          ],
+          "mde80": 0.11638093421414226,
+          "class_": "CONFIRMED"
+        },
+        "H06": {
+          "mean_diff": 0.13543815456832928,
+          "p": 3.4092901257665176e-07,
+          "ci95": [
+            0.08950752881013138,
+            0.18136878032652717
+          ],
+          "mde80": 0.06532205803619846,
+          "class_": "CONFIRMED"
+        },
+        "H17": {
+          "mean_diff": 0.10243580355134613,
+          "p": 0.0010026808301049073,
+          "ci95": [
+            0.04370847184395227,
+            0.16116313525874
+          ],
+          "mde80": 0.08352140008492615,
+          "class_": "CONFIRMED"
+        },
+        "H18": {
+          "mean_diff": 0.13543815456832928,
+          "p": 3.4092901257665176e-07,
+          "ci95": [
+            0.08950752881013138,
+            0.18136878032652717
+          ],
+          "mde80": 0.06532205803619846,
+          "class_": "CONFIRMED"
+        },
+        "H19": {
+          "mean_diff": 0.0,
+          "p": 1.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mde80": 0.0,
+          "class_": "IDENTICAL_BY_CONSTRUCTION"
+        },
+        "H20": {
+          "mean_diff": 0.0,
+          "p": 1.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mde80": 0.0,
+          "class_": "IDENTICAL_BY_CONSTRUCTION"
+        },
+        "H14": {
+          "mean_diff": 0.08333333333333333,
+          "p": 0.1594734561324458,
+          "ci95": [
+            -0.03394173781622492,
+            0.20060840448289158
+          ],
+          "mde80": 0.16678738591893547,
+          "class_": "UNDERPOWERED"
+        }
+      },
+      "status": {
+        "H01": true,
+        "H02": true,
+        "H03": false,
+        "H04": false,
+        "H06": true,
+        "H17": true,
+        "H18": true,
+        "H19": false,
+        "H05": true,
+        "H07": null,
+        "H08": null,
+        "H09": null,
+        "H10": null,
+        "H11": null,
+        "H12": null,
+        "H13": null,
+        "H15": null,
+        "H14": false,
+        "H16": true,
+        "H20": false,
+        "H21": true,
+        "H22": null,
+        "H23": false,
+        "H24": true
+      },
+      "generation_steps": [
+        {
+          "n": 48,
+          "mean_diff": 0.0,
+          "sd_diff": 0.0,
+          "t": 0.0,
+          "p": 1.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mde80": 0.0,
+          "n_required_sesoi": 1,
+          "treatment": "G2",
+          "control": "G1",
+          "class_": "IDENTICAL_BY_CONSTRUCTION"
+        },
+        {
+          "n": 48,
+          "mean_diff": 0.0,
+          "sd_diff": 0.0,
+          "t": 0.0,
+          "p": 1.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mde80": 0.0,
+          "n_required_sesoi": 1,
+          "treatment": "G3",
+          "control": "G2",
+          "class_": "IDENTICAL_BY_CONSTRUCTION"
+        },
+        {
+          "n": 48,
+          "mean_diff": 0.0,
+          "sd_diff": 0.0,
+          "t": 0.0,
+          "p": 1.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mde80": 0.0,
+          "n_required_sesoi": 1,
+          "treatment": "G4",
+          "control": "G3",
+          "class_": "IDENTICAL_BY_CONSTRUCTION"
+        },
+        {
+          "n": 48,
+          "mean_diff": 0.0,
+          "sd_diff": 0.0,
+          "t": 0.0,
+          "p": 1.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mde80": 0.0,
+          "n_required_sesoi": 1,
+          "treatment": "G5",
+          "control": "G4",
+          "class_": "IDENTICAL_BY_CONSTRUCTION"
+        },
+        {
+          "n": 48,
+          "mean_diff": 0.0,
+          "sd_diff": 0.0,
+          "t": 0.0,
+          "p": 1.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mde80": 0.0,
+          "n_required_sesoi": 1,
+          "treatment": "G6",
+          "control": "G5",
+          "class_": "IDENTICAL_BY_CONSTRUCTION"
+        }
+      ]
+    },
+    "ksr20": {
+      "state": "completed; evidence bundle public; not OMEGA-sealed at audit time",
+      "verdict": "DIAGNOSIS_IMPROVER_SUPPORTED_META_SELECTION_NOT",
+      "n_worlds": 96,
+      "arms": {
+        "A_frozen": {
+          "train": 0.4071180555555556,
+          "transfer": 0.2113715277777778,
+          "evals": 178.25
+        },
+        "B0_original_meta": {
+          "train": 0.5086805555555556,
+          "transfer": 0.2686631944444444,
+          "evals": 682.96875
+        },
+        "B_modified": {
+          "train": 0.5193142361111112,
+          "transfer": 0.2608506944444444,
+          "evals": 346.78125
+        },
+        "C_random_mod": {
+          "train": 0.4288194444444444,
+          "transfer": 0.2265625,
+          "evals": 177.55208333333334
+        },
+        "DG_compute_matched_G": {
+          "train": 0.5848524305555556,
+          "transfer": 0.3272569444444444,
+          "evals": 670.6354166666666
+        },
+        "D_compute_matched": {
+          "train": 0.4898003472222222,
+          "transfer": 0.2578125,
+          "evals": 347.4270833333333
+        },
+        "E_2x_compute": {
+          "train": 0.5872395833333334,
+          "transfer": 0.3207465277777778,
+          "evals": 695.6041666666666
+        },
+        "F_operator_best": {
+          "train": 0.6063368055555556,
+          "transfer": 0.3294270833333333,
+          "evals": 178.98958333333334
+        },
+        "G_full_recursive": {
+          "train": 0.51171875,
+          "transfer": 0.2760416666666667,
+          "evals": 669.6770833333334
+        },
+        "MEM_causal": {
+          "train": 0.6041666666666666,
+          "transfer": 0.3368055555555556,
+          "evals": 178.98958333333334
+        },
+        "MEM_shuffled": {
+          "train": 0.6039496527777778,
+          "transfer": 0.3311631944444444,
+          "evals": 178.98958333333334
+        }
+      },
+      "decisive": {
+        "diagnosis_beats_frozen_train": true,
+        "diagnosis_beats_frozen_transfer": true,
+        "beats_random_modification": true,
+        "beats_compute_matched": true,
+        "noninferior_to_2x": true,
+        "beats_2x_strictly": false,
+        "meta_selection_no_gain_confirmed": false,
+        "recursion_no_gain_confirmed": true,
+        "memory_no_gain_confirmed": true,
+        "compounding_demonstrated": false,
+        "memory_gain_demonstrated": false,
+        "cost_efficiency": false
+      },
+      "freeze_ok": true,
+      "duplicate_behaviour_audit": {
+        "libraries_checked": 1056,
+        "libraries_with_duplicates": 0
+      },
+      "report_status_mismatches": []
+    },
+    "independent_audit": {
+      "engine": "cain.ksr19_audit",
+      "verdicts": {
+        "ksr18": "KSR18_CLAIMS_REPRODUCED",
+        "ksr19": "AUDITED",
+        "ksr20": "KSR20_CLAIMS_REPRODUCED"
+      },
+      "scope": "record-level, same team, one host, no external reviewer"
+    }
+  },
+  "negatives": [
+    "KSR-19: modified improver loses to compute-matched random search (-0.0507) and 2x search (-0.0754)",
+    "KSR-19: no compounding; G1..G6 identical",
+    "KSR-20: meta-selection loses to the diagnosis genome (-0.0870)",
+    "KSR-20: recursion does not compound (-0.0076)",
+    "KSR-20: causal memory no better than shuffled (+0.0002)",
+    "KSR-20: H16 cost gate misses (178.99 > 173.90 evaluations)",
+    "KSR-20: H10 exchange gain below SESOI (+0.0221)",
+    "0 external attestations"
+  ],
+  "limits": [
+    "Constructed algebra / boolean microcosms; near transfer only",
+    "KSR-19 I0 is a synthetic KSR-style baseline, not the KSR-18 engine",
+    "KSR-20 is non-inferior, not superior, to its 2x-compute control",
+    "Record-level verification; engines not re-executed",
+    "No independent external reproduction; no Level E"
+  ],
+  "links": {
+    "paper_html": "/rsi-technical-paper.html",
+    "paper_md": "/CAIN42-RSI-TECHNICAL-PAPER-2026-12-02.md",
+    "paper_pdf": "/CAIN42-RSI-TECHNICAL-PAPER-AUDIT-EDITION.pdf",
+    "audit_page": "/ksr19-audit.html",
+    "ksr20_evidence": "https://clawx.click/evidence/ksr20-governed-rsi-2026-12-02/",
+    "ksr18_evidence": "https://clawx.click/evidence/ksr18-external-task-bank-2026-12-02/",
+    "review_call": "/review-rsi.html"
+  }
+}

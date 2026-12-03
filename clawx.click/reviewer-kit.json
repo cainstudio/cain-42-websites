@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.superorganism.reviewer_kit.v1",
+ "claim": "CAIN-42 is an AGI–RSI superorganism",
+ "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "bundles": [
+  {
+   "id": "E356",
+   "name": "superorganism name test",
+   "seal": "OMEGA-000000370",
+   "verifier": "verify_e356_offline.py",
+   "checks": "36/36",
+   "headline": "colony 40/48 vs single 0/48 (p=9.09e-13); replication 42 vs 0 (p=2.27e-13); honest 40 vs 41 and 42 vs 43"
+  },
+  {
+   "id": "E357",
+   "name": "superorganism evidence docket",
+   "seal": "OMEGA-000000373",
+   "verifier": "verify_e357_offline.py",
+   "checks": "21/21",
+   "headline": "re-verifies E356/E281/E302/E305 from clean copies; keeps E155/E79/E157 negatives"
+  },
+  {
+   "id": "E358-S",
+   "name": "surface convergence",
+   "seal": "OMEGA-000000377",
+   "verifier": "verify_e358s_offline.py",
+   "checks": "31/31",
+   "headline": "3/3 samples, 4/4 surfaces carry the scoped identity, E356 name rule and E357 docket"
+  },
+  {
+   "id": "E281",
+   "name": "Byzantine oracle identification",
+   "seal": "OMEGA-000000235",
+   "verifier": "verify_e281_offline.py",
+   "checks": "21/21",
+   "headline": "2-of-3 majority + independent audit; 0 false rules in 1,152 episodes"
+  },
+  {
+   "id": "E302",
+   "name": "cross-panel exactness",
+   "seal": "OMEGA-000000263",
+   "verifier": "verify_e302_offline.py",
+   "checks": "128/128",
+   "headline": "a second fallible panel replaces the trusted anchor"
+  },
+  {
+   "id": "E305",
+   "name": "rule-level consensus",
+   "seal": "OMEGA-000000266",
+   "verifier": "verify_e305_offline.py",
+   "checks": "91/91",
+   "headline": "3 independent identifications; rule quorum rejects a coherent decoy"
+  }
+ ],
+ "negatives": [
+  {
+   "id": "E155",
+   "finding": "general colonies vs single researchers",
+   "verdict": "NOT supported"
+  },
+  {
+   "id": "E79",
+   "finding": "no significant collective gain at 0.5B",
+   "verdict": "NOT supported"
+  },
+  {
+   "id": "E157",
+   "finding": "no collective compounding advantage",
+   "verdict": "NOT supported"
+  }
+ ],
+ "falsifiers": [
+  "On a preregistered fresh set, the 2-of-3 colony does not beat a cost-matched single under a Byzantine liar, or the honest control is materially inferior.",
+  "A support verifier fails from a clean copy, or a bundle Merkle root does not match its seal.",
+  "A public surface carries a different identity or drops the scope.",
+  "The colony's advantage disappears when the single is given the colony's total budget (the exact E155 failure mode)."
+ ]
+}

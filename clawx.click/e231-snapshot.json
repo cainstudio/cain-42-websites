@@ -1,0 +1,114 @@
+{
+ "schema": "cain42.e231.snapshot.v1",
+ "evolution": "E231",
+ "parent_evolution": "E205",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-24T19:38:36Z",
+ "head_at_publication": "80cccd233128a4bbc82b95238eb48a0c1b933342",
+ "verdict": "TRANSFER_SUPPORTED",
+ "question": "Does the E202/E205 dev-only macro-learning METHOD, learned on string families, transfer to the structurally different E186 integer-tuple domain better than scratch, and does context-aware method reuse beat raw random memory?",
+ "source_method": "E202/E205 dev-only macro-library method (string families)",
+ "target_domain": "E186 integer-tuple hierarchy (M=101, LEN=5, P=12 primitives)",
+ "headline": {
+  "context": 59,
+  "raw": 54,
+  "scratch": 37,
+  "compute": 37,
+  "sealed_total": 90
+ },
+ "per_domain": {
+  "d0": {
+   "context": 18,
+   "raw": 18,
+   "scratch": 12,
+   "compute": 12,
+   "sealed": 30
+  },
+  "d1": {
+   "context": 23,
+   "raw": 18,
+   "scratch": 13,
+   "compute": 13,
+   "sealed": 30
+  },
+  "d2": {
+   "context": 18,
+   "raw": 18,
+   "scratch": 12,
+   "compute": 12,
+   "sealed": 30
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "claim": "context-aware method beats raw random memory",
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 5,
+    "parent_only": 0,
+    "n": 5,
+    "p_one_sided": 0.03125
+   },
+   "holm": 0.03125
+  },
+  "H2": {
+   "claim": "method beats scratch on the integer target",
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 22,
+    "parent_only": 0,
+    "n": 22,
+    "p_one_sided": 2.384185791015625e-07
+   },
+   "holm": 4.76837158203125e-07
+  },
+  "H11": {
+   "claim": "no negative transfer vs scratch",
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 22,
+    "parent_only": 0,
+    "n": 22,
+    "p_one_sided": 2.384185791015625e-07
+   }
+  },
+  "EXPLORATORY_compute": {
+   "claim": "method vs primitive depth-4 with 2x budget",
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 22,
+    "parent_only": 0,
+    "n": 22,
+    "p_one_sided": 2.384185791015625e-07
+   }
+  }
+ },
+ "holm": {
+  "H2": 4.76837158203125e-07,
+  "H1": 0.03125
+ },
+ "preregistration_sha256": "0410ee84527fa2f7239da3a18abdf8bfe70448d61bcc217dea3f0eae565bf585",
+ "executed_engine_sha256": "84f517ae73fd8e3c9564e204c0b3a675142d44c6a1acf23acb6fbd2489d38533",
+ "deviation": "DEVIATION-1: the preregistered engine sketch passed primitive indices to the E186 solver, which requires a library of sequences. Corrected after freeze to a sequence library; hypotheses, arms, budgets, salt commitments and promotion rule unchanged. Recorded in E231_DEVIATIONS.json.",
+ "seal": "OMEGA-000000158",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "eafe6f598b13d17f387c660cf776807cd11563837463d1f432c17a778b3741fb",
+ "bundle": "https://clawx.click/evidence/e231-open-world-2026-11-24/",
+ "verifier": "verify_e231_offline.py",
+ "verifier_checks": "48/48",
+ "tamper": "14/14 rejected",
+ "same_code_reproduction": "24/24",
+ "model_calls": 0,
+ "api_spend_usd": 0.0,
+ "limits": [
+  "constructed domains",
+  "method transfer, not content transfer",
+  "candidate budget matched; primitive depth not matched",
+  "same team",
+  "no external reviewer",
+  "record-level public verification",
+  "engine source withheld"
+ ],
+ "next": "content transfer: learn macros on one domain and evaluate them on a second with no target-domain development"
+}

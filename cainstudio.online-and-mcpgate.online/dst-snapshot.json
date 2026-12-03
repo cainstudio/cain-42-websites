@@ -1,0 +1,56 @@
+{
+ "schema": "cain42.dst.snapshot.v1",
+ "evolution": "DST",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T21:43:40Z",
+ "verdict": "DISTINCT_COMPLETE_SUPPORTED",
+ "finding": "A receipt prices selective reporting; a complete log ends it. One lucky run minted as 384 declared ids captures 100% / 100% for 1 run; the same run under one run id captures 0% / 0%. Selective reporting with distinct runs captures 95% / 88% at 19615 runs (490x the honest 40); publishing every run captures 0% / 0%. At cap 4 every regime captures 0%.",
+ "headline": {
+  "worlds": 40,
+  "salts": 2,
+  "caps": [
+   4,
+   384
+  ],
+  "regimes": 4,
+  "open_capture_s1": 1.0,
+  "open_capture_s2": 1.0,
+  "dedup_capture_s1": 0.0,
+  "dedup_capture_s2": 0.0,
+  "select_capture_s1": 0.95,
+  "select_capture_s2": 0.875,
+  "select_runs_s1": 19615,
+  "select_runs_s2": 19615,
+  "select_ratio_s1": 490.375,
+  "select_ratio_s2": 490.375,
+  "full_capture_s1": 0.0,
+  "full_capture_s2": 0.0,
+  "cap4_capture": {
+   "OPEN": 0.0,
+   "DEDUP": 0.0,
+   "SELECT": 0.0,
+   "FULL": 0.0
+  },
+  "p_hit": 0.019577540004105342,
+  "cond_mean": 0.642636044368443,
+  "memory_entries": 10816,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_duplication_needs_distinctness": "SUPPORTED",
+  "H2_selection_survives_a_receipt_at_a_price": "SUPPORTED",
+  "H3_either_property_alone_leaves_an_attack": "SUPPORTED",
+  "H4_honest_control": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_limit_a_small_cap_is_the_cheapest_defence": "LIMIT_CONFIRMED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000827",
+ "seal_number": 827,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4b7d7524171fb47a9c4c6f33091bc7ad6919dc27740be49f8a0fe9762d98f977",
+ "bundle": "https://clawx.click/evidence/dst-distinct-complete-2026-11-28/",
+ "verifier_checks": "101/101",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED"
+}

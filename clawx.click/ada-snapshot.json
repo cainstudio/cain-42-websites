@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.ada.snapshot.v1",
+ "evolution": "ADA",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T21:20:02Z",
+ "verdict": "ADAPTIVE_CONFORMAL_SUPPORTED",
+ "headline": {
+  "coverage": {
+   "static": [
+    0.4401041666666667,
+    0.4427083333333333
+   ],
+   "fixed": [
+    0.09895833333333333,
+    0.08072916666666666
+   ],
+   "adaptive": [
+    0.8125,
+    0.8046875
+   ],
+   "oracle": [
+    1.0,
+    1.0
+   ]
+  },
+  "coverage_last6": {
+   "static": [
+    0.4427083333333333,
+    0.453125
+   ],
+   "adaptive": [
+    0.9270833333333334,
+    0.9322916666666666
+   ]
+  },
+  "width": [
+   0.6005339300559029,
+   0.6237513630873295
+  ],
+  "q0": [
+   0.1896649842344946,
+   0.18446708435410328
+  ],
+  "scale_final": [
+   1.812887242011562,
+   1.9232357945965333
+  ],
+  "entries": [
+   253,
+   253
+  ],
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_static_loses": "SUPPORTED",
+  "H2_adaptive_recovers": "SUPPORTED",
+  "H3_adaptive_beats_static": "SUPPORTED",
+  "H4_width": "SUPPORTED",
+  "H5_budget": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000820",
+ "seal_number": 820,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/ada-adaptive-conformal-2026-11-29/",
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The regime change is a family rotation at evaluation; the test set is 12 candidates, not a long stream.",
+  "The adaptive scale is one fixed update rule (eta 0.5); other rules and rates are not tested.",
+  "Coverage is scored against the known truth for the 12 test candidates; a deployment would need delayed labels.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

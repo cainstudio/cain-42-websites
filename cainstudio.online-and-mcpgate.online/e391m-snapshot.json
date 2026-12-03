@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.e391m.snapshot.v1",
+ "evolution": "E391-M",
+ "parent_evolution": "E381-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T18:31:50Z",
+ "verdict": "QUORUM_SEALED_MEMORY_PROOFS_SUPPORTED",
+ "headline": {
+  "records": 20,
+  "seals": [
+   1,
+   2
+  ],
+  "grants": [
+   "GRANT_REQUIRED",
+   "GRANT_MISMATCH"
+  ],
+  "retention": {
+   "visible": 18,
+   "hidden": 2
+  },
+  "deletion": {
+   "target": "81daf07882da6745eb824e74f0b7dfa3190cc7212c7b06f5b488134e72e9ad8e",
+   "tombstone": "52b0e5ee9d98e844ba9dd1d5c4892c399d18c6878705da517d156685ca7feb86",
+   "tombstone_targets": "deleted:81daf07882da6745eb824e74f0b7dfa3190cc7212c7b06f5b488134e72e9ad8e",
+   "visible_after": 18,
+   "chain_after": 21,
+   "broken": 0,
+   "proof_ok": true
+  },
+  "audit": {
+   "clean": [
+    0,
+    [
+     "8/8 checks passed"
+    ]
+   ],
+   "tampered": [
+    1,
+    [
+     "6/8 checks passed"
+    ]
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_quorum_seal": "SUPPORTED",
+  "H2_auditor_verifies": "SUPPORTED",
+  "H3_read_grants": "SUPPORTED",
+  "H4_retention": "SUPPORTED",
+  "H5_deletion_proof": "SUPPORTED",
+  "H6_tamper_detected": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000437",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7dd4f5f3ff9b3ae3271edd4b9788882e4ec133c980af33dda7136af0a24ae929",
+ "bundle": "https://clawx.click/evidence/e391m-quorum-sealed-memory-2026-11-26/",
+ "verifier_checks": "22/22",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "In-process PBFT quorum (four real engines), not the live WAN cluster; the memory log is one SQLite file on one host.",
+  "Deletion is an append-only tombstone (logical redaction): the original entry remains in the log, hidden by the tombstone. True erasure needs encryption keys and is not claimed.",
+  "Read grants are signed by a study grantor key; real identity/KMS is not solved.",
+  "Retention hides expired records from the service view; the chain keeps them for the auditor.",
+  "The auditor verifies signatures, the hash chain and the quorum receipt; it does not prove the truth of a record.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

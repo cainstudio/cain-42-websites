@@ -1,0 +1,115 @@
+{
+ "schema": "cain42.leve2.snapshot.v1",
+ "study": "LEV-E2",
+ "title": "Six generations: does each generation improve the next, and can the order be discovered?",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "primary_claim_supported": false,
+ "hypotheses": {
+  "supported": 11,
+  "total": 12
+ },
+ "seal": "OMEGA-000001508",
+ "seal_number": 1508,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "b757c0858b7bd54b9f728fdb53f04f087be8f20d808ae980eca828b2264905c0",
+ "bundle": "https://clawx.click/evidence/leve2-six-generations-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/leve2-six-generations-2026-12-01/verify_leve2_offline.py",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T03:12:45Z",
+ "headline": {
+  "curves": {
+   "30bd7b51a3e8a48efdef96dac9d62f45": {
+    "A_FROZEN": [
+     0.9306
+    ],
+    "B_RANDOM": [
+     0.9306,
+     1.0833,
+     0.9444,
+     1.0972,
+     0.8333,
+     1.0556,
+     2.6111
+    ],
+    "D_HUMAN": [
+     0.9306,
+     1.0833,
+     2.4444,
+     2.4444,
+     2.4444,
+     2.2639,
+     2.6111
+    ],
+    "E_GUIDED": [
+     0.9306,
+     2.4167,
+     2.6667,
+     2.6806,
+     2.6806,
+     2.6806,
+     2.6806
+    ]
+   },
+   "d95041028207dd68327728a8754a274c": {
+    "A_FROZEN": [
+     0.9167
+    ],
+    "B_RANDOM": [
+     0.9167,
+     1.2917,
+     1.4583,
+     2.5139,
+     2.4722,
+     2.4444,
+     2.4306
+    ],
+    "D_HUMAN": [
+     0.9167,
+     1.0972,
+     2.25,
+     2.25,
+     2.25,
+     2.2361,
+     2.4306
+    ],
+    "E_GUIDED": [
+     0.9167,
+     2.1944,
+     2.4167,
+     2.4306,
+     2.4306,
+     2.4306,
+     2.4306
+    ]
+   }
+  },
+  "oracle": {
+   "30bd7b51a3e8a48efdef96dac9d62f45": 2.6944,
+   "d95041028207dd68327728a8754a274c": 2.5139
+  },
+  "guided_order": {
+   "30bd7b51a3e8a48efdef96dac9d62f45": [
+    "material",
+    "abandon",
+    "tq"
+   ],
+   "d95041028207dd68327728a8754a274c": [
+    "material",
+    "abandon",
+    "tq"
+   ]
+  }
+ },
+ "finding": "Six generations compound to 2.61 from 0.93 (salt 1) and 2.43 from 0.92 (salt 2). Experience-guided order reached 2.68 / 2.43 without the human script; random order 2.61 / 2.43. The gain lands in the first generations and then plateaus; the plateau is reported, not hidden.",
+ "limits": [
+  "the mechanism library is operator-declared; this measures discovering the ORDER, not inventing mechanisms",
+  "F and G (self-improved / repeatedly self-improved discovery process) are not run: no second-order improver exists in this substrate",
+  "six generations on one constructed world family; a fresh family is not tested",
+  "the endpoint is deterministic given the inherited set; no extra search budget is spent there",
+  "one host; no external reviewer; no independent implementation"
+ ]
+}

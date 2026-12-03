@@ -1,0 +1,186 @@
+{
+ "schema": "cain42.e179.snapshot.v1",
+ "generated_at": "2026-11-24T15:41:24Z",
+ "evolution": "E179",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E179 \u2014 Compounding self-improvement over generations",
+ "answer": "Each generation started from the researcher the previous generation produced and had to beat its own parent on 16 fresh sealed campaigns. Two consecutive compounding generations held in 4 of 4 independent chains (main + 3 replications from a clean code archive with fresh salts); every chain chose the same improvements (generation 1: +0.075 to +0.092; generation 2: +0.168 to +0.197). Every chain stopped at generation 3 because the finite 8-patch library had no compatible improvement left, so the preregistered 3-generation bar was not reached: verdict COMPOUNDING_NOT_ESTABLISHED.",
+ "verdict": "COMPOUNDING_NOT_ESTABLISHED",
+ "consecutive_supported_generations": {
+  "main": 2,
+  "rep1": 2,
+  "rep2": 2,
+  "rep3": 2
+ },
+ "rows": [
+  {
+   "chain": "main",
+   "generation": 1,
+   "added": [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   "mean_diff": 0.080295,
+   "ci95": [
+    0.068721,
+    0.09187
+   ],
+   "p": 5.197624271174999e-37,
+   "supported": true
+  },
+  {
+   "chain": "main",
+   "generation": 2,
+   "added": [
+    "halving"
+   ],
+   "mean_diff": 0.177565,
+   "ci95": [
+    0.157805,
+    0.197325
+   ],
+   "p": 3.760888464107354e-56,
+   "supported": true
+  },
+  {
+   "chain": "main",
+   "generation": 3,
+   "stopped": true,
+   "reason": "no development episode found an improvement on top of the parent"
+  },
+  {
+   "chain": "rep1",
+   "generation": 1,
+   "added": [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   "mean_diff": 0.074708,
+   "ci95": [
+    0.063181,
+    0.086235
+   ],
+   "p": 4.6022509699357926e-33,
+   "supported": true
+  },
+  {
+   "chain": "rep1",
+   "generation": 2,
+   "added": [
+    "halving"
+   ],
+   "mean_diff": 0.168031,
+   "ci95": [
+    0.14998,
+    0.186081
+   ],
+   "p": 2.5521528431394936e-59,
+   "supported": true
+  },
+  {
+   "chain": "rep1",
+   "generation": 3,
+   "stopped": true,
+   "reason": "no development episode found an improvement on top of the parent"
+  },
+  {
+   "chain": "rep2",
+   "generation": 1,
+   "added": [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   "mean_diff": 0.091991,
+   "ci95": [
+    0.080725,
+    0.103257
+   ],
+   "p": 2.98795931469035e-48,
+   "supported": true
+  },
+  {
+   "chain": "rep2",
+   "generation": 2,
+   "added": [
+    "halving"
+   ],
+   "mean_diff": 0.176523,
+   "ci95": [
+    0.15827,
+    0.194775
+   ],
+   "p": 6.555805241941215e-63,
+   "supported": true
+  },
+  {
+   "chain": "rep2",
+   "generation": 3,
+   "stopped": true,
+   "reason": "no development episode found an improvement on top of the parent"
+  },
+  {
+   "chain": "rep3",
+   "generation": 1,
+   "added": [
+    "lexicon",
+    "neg_scope",
+    "provenance",
+    "retraction",
+    "shrink",
+    "uncertainty"
+   ],
+   "mean_diff": 0.078722,
+   "ci95": [
+    0.068119,
+    0.089325
+   ],
+   "p": 2.2484428504294303e-41,
+   "supported": true
+  },
+  {
+   "chain": "rep3",
+   "generation": 2,
+   "added": [
+    "halving"
+   ],
+   "mean_diff": 0.196749,
+   "ci95": [
+    0.17859,
+    0.214908
+   ],
+   "p": 1.2692753868124999e-74,
+   "supported": true
+  },
+  {
+   "chain": "rep3",
+   "generation": 3,
+   "stopped": true,
+   "reason": "no development episode found an improvement on top of the parent"
+  }
+ ],
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e179-compounding-generations-2026-11-24/",
+  "merkle_root": "88cae42d5570a318d5c2c4319b716b49d3e71c69d0550f285b5c4956e89825a6",
+  "verifier": "16/16 checks passed"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_label": "OMEGA-000000131",
+ "limits": [
+  "constructed research substrate; a finite library of 8 human-designed patches, so compounding saturates (the stop at generation 3 is the library running out)",
+  "the organism selects and combines designed patches with the improvement process it chose for itself (E172); it does not write new patches here (E180 tests a self-written library)",
+  "$0, no model calls; same team; external review NOT COMPLETED"
+ ]
+}

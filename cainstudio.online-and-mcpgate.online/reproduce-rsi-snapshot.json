@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.rsi.kit.snapshot.v1",
+ "study": "RSI-KIT",
+ "title": "Clean-copy reproduction of the four RSI records",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "RECORD_LEVEL_REPRODUCTION_4_OF_4",
+ "seal": "OMEGA-000001013",
+ "seal_number": 1013,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "48dfe66c45162982191d0a3196338d6c3f647e62f316d381f115dcf25307ce79",
+ "bundle": "https://clawx.click/evidence/rsi-reviewer-kit-2026-11-30/",
+ "records": [
+  {
+   "id": "RSD-1",
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "seal": "OMEGA-000000995",
+   "seal_verdict": "ALLOWED",
+   "seal_root": "0c531c1006e3e1f6163d42ea6b5b263bce91974da731e1e3c203c16d4fb25b3e",
+   "bundle_root": "0c531c1006e3e1f6163d42ea6b5b263bce91974da731e1e3c203c16d4fb25b3e",
+   "root_matches": true,
+   "verifier_exit": 0,
+   "verifier_failed": [],
+   "ok": true
+  },
+  {
+   "id": "SIA-1",
+   "bundle": "sia-1-adaptive-allocation-2026-11-30",
+   "seal": "OMEGA-000001001",
+   "seal_verdict": "ALLOWED",
+   "seal_root": "4d12205f4177eba19ac9b7d9828ed97dc812f5076db88c24c3298e5964155eba",
+   "bundle_root": "4d12205f4177eba19ac9b7d9828ed97dc812f5076db88c24c3298e5964155eba",
+   "root_matches": true,
+   "verifier_exit": 0,
+   "verifier_failed": [],
+   "ok": true
+  },
+  {
+   "id": "SIA-2",
+   "bundle": "sia2-sparse-discovery-2026-11-30",
+   "seal": "OMEGA-000001004",
+   "seal_verdict": "ALLOWED",
+   "seal_root": "9e90ed609990d052eddf7146506a1646f8e059757e69b67dc17e7745dd2cfeec",
+   "bundle_root": "9e90ed609990d052eddf7146506a1646f8e059757e69b67dc17e7745dd2cfeec",
+   "root_matches": true,
+   "verifier_exit": 0,
+   "verifier_failed": [],
+   "ok": true
+  },
+  {
+   "id": "SIA-3",
+   "bundle": "sia3-discovery-cost-2026-11-30",
+   "seal": "OMEGA-000001009",
+   "seal_verdict": "ALLOWED",
+   "seal_root": "1ed62669954b659a75d08586ab8f159f85e31a7432895792824d1a8ae78f78f1",
+   "bundle_root": "1ed62669954b659a75d08586ab8f159f85e31a7432895792824d1a8ae78f78f1",
+   "root_matches": true,
+   "verifier_exit": 0,
+   "verifier_failed": [],
+   "ok": true
+  }
+ ],
+ "passed": 4,
+ "total": 4,
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T11:03:56Z",
+ "honesty": "record-level reproduction by the same team, not an independent external review; each bundle's verifier imports no CAIN code; engines are not re-executed",
+ "run": "python3 verify_rsi_kit.py --repo <path>"
+}

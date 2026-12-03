@@ -1,0 +1,31 @@
+/* recorder-keystone-demo.js (self-hosted for clawx.click's CSP) */
+#recorder-keystone .rk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;margin-top:18px}
+@media (max-width:900px){#recorder-keystone .rk{grid-template-columns:minmax(0,1fr)}}
+#recorder-keystone .rk-pane{min-width:0;padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(8,12,24,.55)}
+#recorder-keystone .rk-btn{padding:7px 11px;border-radius:9px;border:1px solid rgba(255,255,255,.2);font-weight:700;font-size:12.5px;cursor:pointer;color:#cfd6ea;background:transparent;text-decoration:none;display:inline-block}
+#recorder-keystone .rk-primary{color:#03140a;background:linear-gradient(90deg,#39ff14,#22d3ee);border-color:transparent}
+#recorder-keystone .rk-bad{border-color:rgba(255,92,108,.45);color:#ffc2c8}
+#recorder-keystone .rk-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#recorder-keystone .rk-timeline{display:grid;gap:6px;margin-top:10px}
+#recorder-keystone .rk-ev{padding:8px 10px;border-radius:9px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);min-width:0;animation:rkin .3s ease}
+@keyframes rkin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+#recorder-keystone .rk-child{margin-left:18px}
+#recorder-keystone .rk-err{border-left:3px solid #ffb300}
+#recorder-keystone .rk-broken{border-color:rgba(255,92,108,.7);background:rgba(255,92,108,.1)}
+#recorder-keystone .rk-ev-h{display:flex;gap:8px;align-items:baseline;font-size:13px;flex-wrap:wrap}
+#recorder-keystone .rk-seq{font:700 11px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.55}
+#recorder-keystone .rk-verdict{font:800 10.5px ui-monospace,SFMono-Regular,Menlo,monospace;padding:1px 6px;border-radius:5px}
+#recorder-keystone .rk-v-allow{background:rgba(57,255,20,.15);color:#b6ff9e}#recorder-keystone .rk-v-deny{background:rgba(255,92,108,.2);color:#ffc2c8}
+#recorder-keystone .rk-hash{display:block;margin-top:3px;font:10.5px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.6;overflow-wrap:anywhere}
+#recorder-keystone .rk-payload{display:block;margin-top:4px;font:11px ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.85;overflow-wrap:anywhere;white-space:pre-wrap}
+#recorder-keystone .rk-redacted{color:#ffd98a;opacity:.9}
+#recorder-keystone .rk-seal{margin-top:10px;font-size:12.5px}
+#recorder-keystone .rk-seal code{display:block;margin-top:6px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,.4);font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+#recorder-keystone .rk-out{margin-top:12px}
+#recorder-keystone .rk-res{display:grid;gap:3px;padding:10px 12px;border-radius:10px;font-size:12.5px;line-height:1.45;overflow-wrap:anywhere}
+#recorder-keystone .rk-res small{opacity:.8}
+#recorder-keystone .rk-ok{background:rgba(57,255,20,.07);border-left:3px solid #39ff14}
+#recorder-keystone .rk-no{background:rgba(255,92,108,.09);border-left:3px solid #ff5c6c}
+#recorder-keystone .rk-livebadge{display:inline-block;margin-left:10px;font:900 .55em/1 system-ui,sans-serif;letter-spacing:.08em;vertical-align:middle;padding:5px 8px;border-radius:999px}
+#recorder-keystone .rk-live{color:#b6ff9e;background:rgba(57,255,20,.1);border:1px solid rgba(57,255,20,.45)}
+#recorder-keystone .rk-caution{color:#ffd98a;background:rgba(255,179,0,.1);border:1px solid rgba(255,179,0,.45)}

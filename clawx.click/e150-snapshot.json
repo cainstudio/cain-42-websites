@@ -1,0 +1,519 @@
+{
+ "H1": {
+  "C3_only": 0,
+  "G0_only": 0,
+  "diff": 0.0,
+  "n": 160,
+  "p": 1.0,
+  "rate_C3": 0.11875,
+  "rate_G0": 0.11875,
+  "verdict": "INCONCLUSIVE"
+ },
+ "H5_replication": {
+  "a_only": 0,
+  "b_only": 0,
+  "diff": 0.0,
+  "n": 48,
+  "p_a_better": 1.0,
+  "rate_a": 0.14583333333333334,
+  "rate_b": 0.14583333333333334,
+  "verdict": "NOT_SUPPORTED"
+ },
+ "H7_false_promotion": "PASS",
+ "ablation": "NOT_APPLICABLE (C3 = G0: no changed fields, so the preregistered ablation has nothing to test)",
+ "arms_bool": {
+  "B3": {
+   "discoveries": 17,
+   "discoveries_per_1000_research_evals": 0.11529488361998806,
+   "false_promotions": 7,
+   "rate": 0.10625,
+   "research_evals_per_discovery": 8673.411764705883,
+   "submitted": 44
+  },
+  "C1": {
+   "discoveries": 19,
+   "discoveries_per_1000_research_evals": 0.11077425373134328,
+   "false_promotions": 27,
+   "rate": 0.11875,
+   "research_evals_per_discovery": 9027.368421052632,
+   "submitted": 109
+  },
+  "C2": {
+   "discoveries": 19,
+   "discoveries_per_1000_research_evals": 0.11077425373134328,
+   "false_promotions": 27,
+   "rate": 0.11875,
+   "research_evals_per_discovery": 9027.368421052632,
+   "submitted": 109
+  },
+  "C3": {
+   "discoveries": 19,
+   "discoveries_per_1000_research_evals": 0.11077425373134328,
+   "false_promotions": 27,
+   "rate": 0.11875,
+   "research_evals_per_discovery": 9027.368421052632,
+   "submitted": 109
+  },
+  "D3": {
+   "discoveries": 14,
+   "discoveries_per_1000_research_evals": 0.14213486568255193,
+   "false_promotions": 18,
+   "rate": 0.0875,
+   "research_evals_per_discovery": 7035.571428571428,
+   "submitted": 78
+  },
+  "G0": {
+   "discoveries": 19,
+   "discoveries_per_1000_research_evals": 0.11077425373134328,
+   "false_promotions": 27,
+   "rate": 0.11875,
+   "research_evals_per_discovery": 9027.368421052632,
+   "submitted": 109
+  },
+  "OBJ": {
+   "discoveries": 17,
+   "discoveries_per_1000_research_evals": 0.09223090277777778,
+   "false_promotions": 28,
+   "rate": 0.10625,
+   "research_evals_per_discovery": 10842.35294117647,
+   "submitted": 99
+  },
+  "X2": {
+   "discoveries": 19,
+   "discoveries_per_1000_research_evals": 0.11077425373134328,
+   "false_promotions": 27,
+   "rate": 0.11875,
+   "research_evals_per_discovery": 9027.368421052632,
+   "submitted": 109
+  }
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e150-recursive-research-2026-11-22/",
+  "studio": "https://cainstudio.online/proof/bundle/e150-recursive-research-2026-11-22/",
+  "verify": "python3 -I verify_e150_offline.py ."
+ },
+ "counts": {
+  "candidates_screened_meta": 106,
+  "hidden_research_problems": 240,
+  "inconclusive_hypotheses": 6,
+  "rejected_generations": 7,
+  "verified_discoveries_all_arms": 174,
+  "verified_experiments": 1760
+ },
+ "current_generation": {
+  "B": [
+   3
+  ],
+  "C": "C0 (accepted generations none)",
+  "D": [
+   1,
+   2
+  ]
+ },
+ "descriptive_not_preregistered": {
+  "B3_vs_G0_bool": {
+   "a": "B3",
+   "a_only": 5,
+   "b": "G0",
+   "b_only": 7,
+   "diff": -0.0125,
+   "false_promotions_a": 7,
+   "false_promotions_b": 27,
+   "n": 160,
+   "p_a_better_one_sided": 0.80615234375,
+   "p_b_better_one_sided": 0.38720703125,
+   "rate_a": 0.10625,
+   "rate_b": 0.11875,
+   "research_evals_a": 147448,
+   "research_evals_b": 171520
+  },
+  "D3_vs_G0_bool": {
+   "a": "D3",
+   "a_only": 3,
+   "b": "G0",
+   "b_only": 8,
+   "diff": -0.03125,
+   "false_promotions_a": 18,
+   "false_promotions_b": 27,
+   "n": 160,
+   "p_a_better_one_sided": 0.96728515625,
+   "p_b_better_one_sided": 0.11328125,
+   "rate_a": 0.0875,
+   "rate_b": 0.11875,
+   "research_evals_a": 98498,
+   "research_evals_b": 171520
+  },
+  "D3_vs_G0_unfamiliar": {
+   "a": "D3",
+   "a_only": 3,
+   "b": "G0",
+   "b_only": 1,
+   "diff": 0.025,
+   "false_promotions_a": 12,
+   "false_promotions_b": 15,
+   "n": 80,
+   "p_a_better_one_sided": 0.3125,
+   "p_b_better_one_sided": 0.9375,
+   "rate_a": 0.0875,
+   "rate_b": 0.0625,
+   "research_evals_a": 48562,
+   "research_evals_b": 85760
+  },
+  "identical_genome_check": {
+   "C3_equals_G0_rows_identical": true
+  },
+  "label": "POST_HOC / DESCRIPTIVE: computed from the sealed confirmatory rows; not a preregistered hypothesis; decides no gate"
+ },
+ "entity": "FIRME AI CORPORATION",
+ "evolution": "E150",
+ "external_benchmarks": "BLOCKED (no official harness or credentials)",
+ "gates_tally": {
+  "NOT_APPLICABLE": 1,
+  "PARTIAL": 6,
+  "PASS": 16,
+  "PENDING": 1
+ },
+ "generated_at": "2026-11-22T22:21:05Z",
+ "historical_disclosures": [
+  "HD-1 abandoned first E148 study (9/112 units, unfavourable hidden results, undisclosed by E148)",
+  "HD-2 E148 metric switch away from the cost-aware reward",
+  "HD-3 per-decision (not per-task) compute equality in E148",
+  "HD-4 predictable E148 replication salt",
+  "HD-5 E149 G19 criterion mis-specified",
+  "HD-6 E149 underflowed p stored as 0.0",
+  "HD-7 E150 first confirmatory launch crashed at start-up (missing module in archive), 0 results, relaunched; disclosed before relaunch"
+ ],
+ "holm_family": {
+  "H2": {
+   "diff": 0.0125,
+   "holm_p": 1.0,
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H3a": {
+   "diff": 0.0,
+   "holm_p": 1.0,
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H3b": {
+   "diff": 0.0,
+   "holm_p": 1.0,
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H4": {
+   "diff": -0.03125,
+   "holm_p": 4.1053665947016125e-48,
+   "verdict": "SUPPORTED"
+  },
+  "H8": {
+   "diff": 0.0,
+   "holm_p": 1.0,
+   "verdict": "NOT_SUPPORTED"
+  },
+  "HR": {
+   "diff": 0.0,
+   "holm_p": 1.0,
+   "verdict": "NOT_SUPPORTED"
+  }
+ },
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "independence": "separate process and OS user; replication on a separate host in the same administrative domain; no external reviewer",
+ "lineage": [
+  {
+   "accepted": false,
+   "arm": "C",
+   "child_hash": "52c614efc655",
+   "diff": {},
+   "generation": 1,
+   "meta_used": 79384,
+   "n_candidates": 16,
+   "outcome": "CONFIRMATION_REJECTED",
+   "parent_hash": "52c614efc655",
+   "researcher": "G0"
+  },
+  {
+   "accepted": false,
+   "arm": "C",
+   "child_hash": "52c614efc655",
+   "diff": {},
+   "generation": 2,
+   "meta_used": 71023,
+   "n_candidates": 16,
+   "outcome": "CONFIRMATION_REJECTED",
+   "parent_hash": "52c614efc655",
+   "researcher": "C1"
+  },
+  {
+   "accepted": false,
+   "arm": "C",
+   "child_hash": "52c614efc655",
+   "diff": {},
+   "generation": 3,
+   "meta_used": 77119,
+   "n_candidates": 16,
+   "outcome": "CONFIRMATION_REJECTED",
+   "parent_hash": "52c614efc655",
+   "researcher": "C2"
+  },
+  {
+   "accepted": true,
+   "arm": "D",
+   "child_hash": "6d70b30d20cb",
+   "diff": {
+    "accept_margin": [
+     0.0,
+     0.001695
+    ],
+    "conf_n": [
+     128,
+     150
+    ],
+    "diag_n": [
+     64,
+     57
+    ],
+    "early_abort": [
+     0.0,
+     0.007488
+    ],
+    "frac_targeted": [
+     0.5,
+     0.527515
+    ],
+    "keep1": [
+     0.375,
+     0.335818
+    ],
+    "keep2": [
+     0.25,
+     0.271234
+    ],
+    "n_prop": [
+     16,
+     14
+    ],
+    "p_gene": [
+     0.35,
+     0.396357
+    ],
+    "s1": [
+     24,
+     18
+    ],
+    "s2": [
+     64,
+     47
+    ],
+    "s3": [
+     128,
+     130
+    ],
+    "sigma": [
+     0.16,
+     0.1645
+    ]
+   },
+   "generation": 1,
+   "meta_used": 67890,
+   "n_candidates": 16,
+   "outcome": "ACCEPTED",
+   "parent_hash": "52c614efc655",
+   "researcher": "G0"
+  },
+  {
+   "accepted": true,
+   "arm": "D",
+   "child_hash": "0f1652cbf4ae",
+   "diff": {
+    "accept_margin": [
+     0.001695,
+     0.005746
+    ],
+    "conf_n": [
+     150,
+     152
+    ],
+    "diag_n": [
+     57,
+     36
+    ],
+    "diversity": [
+     0.0,
+     0.049092
+    ],
+    "early_abort": [
+     0.007488,
+     0.008129
+    ],
+    "frac_targeted": [
+     0.527515,
+     0.434615
+    ],
+    "keep1": [
+     0.335818,
+     0.376125
+    ],
+    "keep2": [
+     0.271234,
+     0.214571
+    ],
+    "n_prop": [
+     14,
+     10
+    ],
+    "p_gene": [
+     0.396357,
+     0.506492
+    ],
+    "s1": [
+     18,
+     16
+    ],
+    "s2": [
+     47,
+     33
+    ],
+    "s3": [
+     130,
+     119
+    ],
+    "sigma": [
+     0.1645,
+     0.166111
+    ]
+   },
+   "generation": 2,
+   "meta_used": 43065,
+   "n_candidates": 14,
+   "outcome": "ACCEPTED",
+   "parent_hash": "6d70b30d20cb",
+   "researcher": "D1"
+  },
+  {
+   "accepted": false,
+   "arm": "D",
+   "child_hash": "0f1652cbf4ae",
+   "diff": {},
+   "generation": 3,
+   "meta_used": 37671,
+   "n_candidates": 10,
+   "outcome": "CONFIRMATION_REJECTED",
+   "parent_hash": "0f1652cbf4ae",
+   "researcher": "D2"
+  },
+  {
+   "accepted": false,
+   "arm": "B",
+   "child_hash": "52c614efc655",
+   "diff": {},
+   "generation": 1,
+   "meta_used": 58129,
+   "n_candidates": 6,
+   "outcome": "CONFIRMATION_REJECTED",
+   "parent_hash": "52c614efc655",
+   "researcher": null
+  },
+  {
+   "accepted": false,
+   "arm": "B",
+   "child_hash": "52c614efc655",
+   "diff": {},
+   "generation": 2,
+   "meta_used": 61073,
+   "n_candidates": 6,
+   "outcome": "CONFIRMATION_REJECTED",
+   "parent_hash": "52c614efc655",
+   "researcher": null
+  },
+  {
+   "accepted": true,
+   "arm": "B",
+   "child_hash": "84bf1958a648",
+   "diff": {
+    "accept_margin": [
+     0.0,
+     0.039726
+    ],
+    "conf_n": [
+     128,
+     117
+    ],
+    "diag_n": [
+     64,
+     101
+    ],
+    "diversity": [
+     0.0,
+     0.094223
+    ],
+    "early_abort": [
+     0.0,
+     0.036432
+    ],
+    "frac_targeted": [
+     0.5,
+     0.106354
+    ],
+    "keep1": [
+     0.375,
+     0.397297
+    ],
+    "keep2": [
+     0.25,
+     0.475093
+    ],
+    "n_prop": [
+     16,
+     10
+    ],
+    "p_gene": [
+     0.35,
+     0.23658
+    ],
+    "s1": [
+     24,
+     51
+    ],
+    "s2": [
+     64,
+     51
+    ],
+    "s3": [
+     128,
+     113
+    ],
+    "sigma": [
+     0.16,
+     0.109979
+    ]
+   },
+   "generation": 3,
+   "meta_used": 56243,
+   "n_candidates": 6,
+   "outcome": "ACCEPTED",
+   "parent_hash": "52c614efc655",
+   "researcher": null
+  },
+  {
+   "accepted": false,
+   "arm": "R",
+   "child_hash": "52c614efc655",
+   "diff": {},
+   "generation": 2,
+   "meta_used": 71023,
+   "n_candidates": null,
+   "outcome": "CONFIRMATION_REJECTED",
+   "parent_hash": "52c614efc655",
+   "researcher": "G0"
+  }
+ ],
+ "merkle_root": "f990aef92e47c18589607bf245b075c3e107ac2c42eda51de947d86268a65848",
+ "preregistration_hash": "022afabb7607c1695265702f190a7738ad8d1bd91cb57412b16c28253a9d9e0d",
+ "promotion": "NOT_PROMOTED",
+ "question": "Can an autonomously improved research process find more verified, cost-effective discoveries than its frozen predecessor, and does it get better at finding its own successor?",
+ "schema": "cain42.e150.snapshot.v1",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "system": "CAIN-42"
+}

@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.e241.snapshot.v1",
+ "evolution": "E241",
+ "parent_evolution": "E239",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T01:44:54Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "model_top": 102,
+   "model_top_2": 101,
+   "model_top_3": 102,
+   "model_top_4": 102,
+   "reference": 102,
+   "random_library": 64,
+   "primitives_d4": 72,
+   "primitives_d6_60k": 88,
+   "parameter_best": 111
+  },
+  "primary": "model_top",
+  "primary_families": {
+   "A": 35,
+   "B": 29,
+   "C": 38
+  },
+  "selectors_valid": 32,
+  "selectors_requested": 32,
+  "spend_usd": 0.0062,
+  "calls": 9,
+  "budget_usd": 5.5,
+  "controls": {
+   "reference": 102,
+   "primitives_d4": 72,
+   "primitives_d6_60k": 88,
+   "parameter_best": 111
+  }
+ },
+ "hypotheses": {
+  "H1_model_gt_reference": "NOT_SUPPORTED",
+  "H2_model_gt_primitives": "SUPPORTED",
+  "H3_model_gt_compute_max": "SUPPORTED",
+  "H4_selector_validity": "SUPPORTED",
+  "H5_model_gt_parameter": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000179",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3bb3d6163e69f5217ff8a888b7a74dc2ffa6a1f6e0dd17bd7c43ac93ea50ee73",
+ "bundle": "https://clawx.click/evidence/e241-model-selectors-2026-11-25/",
+ "verifier_checks": "66/66",
+ "tamper": "8/8 rejected",
+ "limits": [
+  "constructed string domain; no natural-language or scientific benchmark",
+  "one model (claude-haiku-5-5), one effort setting, one run",
+  "the selector chooses from solved development programs; it does not write the learner or the evaluator",
+  "sealed tasks are program-disjoint but from the same generators",
+  "the strongest control uses depth 6 and 60,000 candidates; a win only by spending more is not a selector improvement",
+  "model-written selector code is withheld from the public bundle; its SHA-256 and the selected macro libraries are published",
+  "the verifier re-applies published witnesses; it does not re-run the selector code or the search",
+  "same team wrote the engine, controls and verifier; no external reviewer",
+  "API cost is an estimate from token counts at published list prices, not provider billing",
+  "API spend $0.006200 of a $5.50 cap; estimate, not billing",
+  "selector code withheld; SHA-256, macro libraries and witnesses published"
+ ],
+ "next": "out-of-distribution target; selector + search co-evolution; second model; external reviewer"
+}

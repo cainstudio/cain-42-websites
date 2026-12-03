@@ -1,0 +1,249 @@
+/* CAIN-42 Maximum Frontier Organism — Very-Top Slow-Rolling Ticker & Flashing Live Updates
+ * CSP-safe external stylesheet (works on cainstudio.online, mcpgate.online, clawx.click, HF Space)
+ */
+@keyframes mfoTickerScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes mfoPulseDot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.85); }
+  50% { opacity: 0.45; box-shadow: 0 0 0 7px rgba(52, 211, 153, 0); }
+}
+@keyframes mfoFlashBadge {
+  0%, 100% { border-color: rgba(56, 189, 248, 0.85); background: rgba(14, 165, 233, 0.22); color: #e0f2fe; }
+  50% { border-color: rgba(250, 204, 21, 0.95); background: rgba(250, 204, 21, 0.22); color: #fef08a; }
+}
+
+#mfo-top-ticker {
+  position: relative;
+  z-index: 9999;
+  width: 100%;
+  box-sizing: border-box;
+  background: linear-gradient(90deg, #040917 0%, #0b1633 50%, #040917 100%);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.45);
+  color: #e2e8f0;
+  font: 600 12.5px/1.35 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 7px 0;
+}
+#mfo-top-ticker .mfo-tk-label {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px;
+  margin-left: 10px;
+  margin-right: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.8);
+  animation: mfoFlashBadge 2.2s ease-in-out infinite;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-decoration: none;
+}
+#mfo-top-ticker .mfo-tk-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+  animation: mfoPulseDot 1.6s ease-in-out infinite;
+  display: inline-block;
+}
+#mfo-top-ticker .mfo-tk-viewport {
+  flex: 1 1 auto;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 3%, #000 97%, transparent 100%);
+}
+#mfo-top-ticker .mfo-tk-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  width: max-content;
+  animation: mfoTickerScroll 68s linear infinite;
+  will-change: transform;
+}
+#mfo-top-ticker:hover .mfo-tk-track,
+#mfo-top-ticker:focus-within .mfo-tk-track {
+  animation-play-state: paused;
+}
+#mfo-top-ticker a.mfo-tk-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #e2e8f0;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.2s, background 0.2s, transform 0.15s;
+}
+#mfo-top-ticker a.mfo-tk-item:hover {
+  border-color: #38bdf8;
+  background: rgba(14, 165, 233, 0.22);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+#mfo-top-ticker .mfo-tag {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.06em;
+}
+#mfo-top-ticker .mfo-tag-pass { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.5); }
+#mfo-top-ticker .mfo-tag-part { background: rgba(245, 158, 11, 0.22); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.5); }
+#mfo-top-ticker .mfo-tag-fail { background: rgba(239, 68, 68, 0.22); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.5); }
+#mfo-top-ticker .mfo-tag-new  { background: rgba(56, 189, 248, 0.22); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.55); }
+
+/* Front-of-Homepage MFO Showcase Block */
+#mfo-front {
+  background: linear-gradient(135deg, #060d20 0%, #0c1936 55%, #071225 100%);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 14px;
+  margin: 18px auto;
+  max-width: 1140px;
+  padding: 22px 24px;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+}
+#mfo-front .mfo-f-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+#mfo-front .mfo-flash-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid rgba(56, 189, 248, 0.8);
+  animation: mfoFlashBadge 2.4s ease-in-out infinite;
+}
+#mfo-front .mfo-f-title {
+  font-size: clamp(20px, 2.6vw, 28px);
+  line-height: 1.2;
+  margin: 6px 0 10px;
+  color: #f8fafc;
+}
+#mfo-front .mfo-f-sub {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #cbd5e1;
+  margin: 0 0 16px;
+}
+#mfo-front .mfo-f-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+#mfo-front .mfo-f-card {
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 10px;
+  padding: 13px 14px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, transform 0.15s;
+}
+#mfo-front .mfo-f-card:hover {
+  border-color: #38bdf8;
+  transform: translateY(-2px);
+}
+#mfo-front .mfo-f-big {
+  font-size: 20px;
+  font-weight: 800;
+  color: #7dd3fc;
+  margin-bottom: 4px;
+}
+#mfo-front .mfo-f-card p {
+  font-size: 12.5px;
+  color: #cbd5e1;
+  margin: 0;
+  line-height: 1.45;
+}
+#mfo-front .mfo-f-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+#mfo-front .mfo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  background: rgba(14, 165, 233, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  color: #bae6fd;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+#mfo-front .mfo-btn:hover {
+  background: rgba(14, 165, 233, 0.32);
+  color: #fff;
+}
+
+/* Portal Live Extension Panel inside #cain-portal */
+.mfo-portal-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: rgba(7, 15, 34, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  color: #e2e8f0;
+  font-size: 13px;
+}
+.mfo-portal-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.mfo-portal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.mfo-portal-tab {
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.8);
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 700;
+}
+.mfo-portal-tab.active, .mfo-portal-tab:hover {
+  border-color: #38bdf8;
+  background: rgba(14, 165, 233, 0.25);
+  color: #ffffff;
+}
+.mfo-portal-body {
+  background: rgba(15, 23, 42, 0.65);
+  border-radius: 8px;
+  padding: 10px 12px;
+  line-height: 1.5;
+}

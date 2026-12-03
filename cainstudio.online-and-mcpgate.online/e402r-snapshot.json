@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.e402r.snapshot.v1",
+ "evolution": "E402-R",
+ "parent_evolution": "E400-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T20:21:57Z",
+ "verdict": "CROSS_HOST_EPOCH_ROTATION_SUPPORTED",
+ "headline": {
+  "replication": {
+   "remote_lines": 8,
+   "identical": true
+  },
+  "remote_only": {
+   "entries": 8,
+   "sigs": 8,
+   "chain": true,
+   "proofs": 8
+  },
+  "epoch_chain": {
+   "ok": true,
+   "roots": [
+    "b18e75326241",
+    "77cb35b16951"
+   ]
+  },
+  "old_epoch": {
+   "valid_after_rotation": true
+  },
+  "wrong_epoch": {
+   "rejected": true
+  },
+  "tamper": {
+   "rejected": true
+  },
+  "truncation": {
+   "rejected": true
+  },
+  "audit": {
+   "clean": [
+    0,
+    [
+     "12/12 checks passed"
+    ]
+   ],
+   "tampered": [
+    1,
+    [
+     "10/12 checks passed"
+    ]
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_remote_only": "SUPPORTED",
+  "H2_epoch_chain": "SUPPORTED",
+  "H3_old_epoch_after_rotation": "SUPPORTED",
+  "H4_wrong_epoch_rejected": "SUPPORTED",
+  "H5_tamper_rejected": "SUPPORTED",
+  "H6_auditor": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000472",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1d65aada7ec86ab2767a1e8d765f6d8fb0562c003a4aeb290b6cc2b4a8867c8d",
+ "bundle": "https://clawx.click/evidence/e402r-cross-host-epochs-2026-11-26/",
+ "verifier_checks": "12/12",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Two hosts in one administrative domain; four real in-process PBFT engines; the epoch signer is a study key.",
+  "The log is appended over SSH with no distributed transaction.",
+  "The proof shows membership in the epoch root and chain, not truth.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

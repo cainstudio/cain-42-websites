@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.e438c.snapshot.v1",
+ "evolution": "E438-C",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:53:57Z",
+ "verdict": "CROSS_HOST_REPLICATION_SUPPORTED",
+ "headline": {
+  "identical": [
+   true,
+   true
+  ],
+  "rows": [
+   16,
+   16
+  ],
+  "reader_after_delete": [
+   "missing",
+   "missing"
+  ],
+  "repush": [
+   true,
+   true
+  ],
+  "truncation_detected": [
+   true,
+   true
+  ],
+  "capability": [
+   24,
+   24
+  ],
+  "model_calls": 0
+ },
+ "doctrine": "The signed memory replicates byte-identically to a second host; deleting the remote fails closed and a re-push restores it; a remote tail truncation passes the per-line check but the locally pinned head detects it. The remote is a replica, not an authority.",
+ "hypotheses": {
+  "H1_remote_identity": "SUPPORTED",
+  "H2_remote_loss": "SUPPORTED",
+  "H3_remote_truncation": "SUPPORTED",
+  "H4_capability": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000617",
+ "seal_number": 617,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "959325e522210027df7edb6404e4a8a16dcbfb4e14d45d46ed731e5b21fb76e7",
+ "bundle": "https://clawx.click/evidence/e438-c-2026-11-27/",
+ "verifier_checks": "47/47",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm; deterministic arithmetic, not LLM agents; 0 model calls.",
+  "The remote is written by an SSH push after the local commit, not a remote-first append.",
+  "Two hosts in one administrative domain; the remote reader is a file check.",
+  "External reviewer NOT OBTAINED; not general RSI."
+ ]
+}

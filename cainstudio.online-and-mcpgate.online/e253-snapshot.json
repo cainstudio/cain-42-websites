@@ -1,0 +1,44 @@
+{
+ "schema": "cain42.e253.snapshot.v1",
+ "evolution": "E253",
+ "parent_evolution": "E251",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T11:34:18Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "G0": 0.5790494444444444,
+   "final": 0.6850194444444444,
+   "compute48": 0.6850194444444444,
+   "random": 0.5468288888888889,
+   "train_selected": 0.6850194444444444
+  },
+  "checkpoints": 4,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_cv_gt_G0": "SUPPORTED",
+  "H2_gt_compute": "NOT_SUPPORTED",
+  "H3_gt_random": "SUPPORTED",
+  "H5_val_gt_train": "NOT_SUPPORTED",
+  "H4_hardening": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000203",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "37838d9f41d064bcf1e4a6f498a8e73773fa884cbdc30de77a23c1b4c500a76d",
+ "bundle": "https://clawx.click/evidence/e253-nested-cv-2026-11-25/",
+ "verifier_checks": "33/33",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed DNF task; 16 train + 16 val + 24 sealed worlds",
+  "non-LLM DSL; 0 API calls",
+  "external reviewer NOT OBTAINED",
+  "same team; no third-party audit",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

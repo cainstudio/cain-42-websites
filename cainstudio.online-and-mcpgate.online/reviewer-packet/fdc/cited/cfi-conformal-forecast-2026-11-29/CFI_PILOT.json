@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.cfi.pilot.v1",
+ "note": "Pilot on two non-sealed salts, used to set thresholds; not part of the sealed result.",
+ "salt_commitment": {
+  "salt1": "a4c9480d2f9e032930823f7c9682930191d0cba9c645b19b2a3efc20144beed3",
+  "salt2": "57a69cff4f13355bb0f28316750061c6c8ad91f094adc1d1d62c3986c959e564"
+ },
+ "arms": {
+  "salt1": {
+   "point": {
+    "promoted_p_mean": 0.5808811958958152,
+    "coverage_conformal": 0.9375,
+    "width_mean": 0.33127693421840276
+   },
+   "normal": {
+    "promoted_p_mean": 0.5808811958958152,
+    "coverage_conformal": 0.9375,
+    "width_mean": 0.33127693421840276
+   },
+   "conformal90": {
+    "promoted_p_mean": 0.5783740427736025,
+    "coverage_conformal": 0.9375,
+    "width_mean": 0.33127693421840276
+   },
+   "conformal80": {
+    "promoted_p_mean": 0.5808811958958152,
+    "coverage_conformal": 0.9375,
+    "width_mean": 0.33127693421840276
+   },
+   "oracle": {
+    "promoted_p_mean": 0.6548046412343211,
+    "coverage_conformal": 0.9375,
+    "width_mean": 0.33127693421840276
+   }
+  },
+  "salt2": {
+   "point": {
+    "promoted_p_mean": 0.5761798438014264,
+    "coverage_conformal": 0.9409722222222222,
+    "width_mean": 0.3775185334694335
+   },
+   "normal": {
+    "promoted_p_mean": 0.5761798438014264,
+    "coverage_conformal": 0.9409722222222222,
+    "width_mean": 0.3775185334694335
+   },
+   "conformal90": {
+    "promoted_p_mean": 0.5761798438014264,
+    "coverage_conformal": 0.9409722222222222,
+    "width_mean": 0.3775185334694335
+   },
+   "conformal80": {
+    "promoted_p_mean": 0.5761798438014264,
+    "coverage_conformal": 0.9409722222222222,
+    "width_mean": 0.3775185334694335
+   },
+   "oracle": {
+    "promoted_p_mean": 0.6499284617611354,
+    "coverage_conformal": 0.9409722222222222,
+    "width_mean": 0.3775185334694335
+   }
+  }
+ }
+}

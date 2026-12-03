@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.level_e.protocol.v1",
+ "id": "LEVEL-E-6G",
+ "status": "PREREGISTERED_NOT_RUN",
+ "objective": "Test whether an improved research process produces superior subsequent improvements at matched budget, on held-out families, with independent evaluation.",
+ "generations": 6,
+ "arms": {
+  "A": "frozen original process",
+  "B": "randomized process",
+  "C": "compute-matched stronger search",
+  "D": "human-designed improvement library",
+  "E": "experience-guided discovery",
+  "F": "self-improved discovery process",
+  "G": "repeatedly self-improved process"
+ },
+ "design": {
+  "lineages": 12,
+  "fresh_salts_per_lineage": 2,
+  "held_out_families": 4,
+  "matched_budget": "equal candidate evaluations, selection opportunities, evaluator calls and wall-clock cap",
+  "primary_unit": "one downstream improvement produced by the process and evaluated on a fresh held-out family",
+  "sesoi": 0.05,
+  "power": 0.8,
+  "alpha": 0.05,
+  "multiplicity": "Holm across 5 primary hypotheses",
+  "stopping": "fixed 6 generations; no peeking; stop early only on governance failure"
+ },
+ "primary_hypotheses": {
+  "H1": "G produces more verified downstream improvements than A (paired, SESOI 0.05)",
+  "H2": "G beats C at matched compute",
+  "H3": "G beats D at the same library size",
+  "H4": "the gain survives a fresh lineage and fresh salt",
+  "H5": "the gain survives removal of the operator-designed library"
+ },
+ "controls": [
+  "randomized process",
+  "compute-matched stronger search",
+  "human-designed library",
+  "frozen process",
+  "negative-transfer suite"
+ ],
+ "adversarial": [
+  "task-family leakage",
+  "seed dependence",
+  "selection bias",
+  "adaptive stopping",
+  "compute imbalance",
+  "false compounding",
+  "memory poisoning",
+  "statistical underpowering"
+ ],
+ "evidence_required": [
+  "preregistration hash",
+  "frozen configurations",
+  "fresh salts",
+  "per-generation lineage",
+  "independent evaluator",
+  "offline verifier",
+  "Merkle root",
+  "tamper suite",
+  "complete negative rows"
+ ],
+ "current_status": "NOT_RUN",
+ "limits": [
+  "protocol only; no result",
+  "no external reviewer",
+  "does not establish Level E"
+ ]
+}

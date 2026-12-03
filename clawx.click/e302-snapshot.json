@@ -1,0 +1,242 @@
+{
+ "schema": "cain42.e302.snapshot.v1",
+ "evolution": "E302",
+ "parent_evolution": "E299",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T17:59:53Z",
+ "verdict": "CROSS_PANEL_EXACTNESS_SUPPORTED",
+ "headline": {
+  "coherent_pin_false": 23,
+  "coherent_dual_correct": 24,
+  "coherent_dual_claims": 24,
+  "coherent_dual_false": 0,
+  "colluding_pin_false": 15,
+  "colluding_dual_correct": 24,
+  "colluding_dual_false": 0,
+  "shared_false": 23,
+  "shared_claims": 24,
+  "two_false": 20,
+  "two_claims": 24,
+  "benign_pin_correct": 96,
+  "benign_dual_correct": 96,
+  "benign_claims": 96,
+  "benign_false": 0,
+  "pin_labels_honest": 34.79,
+  "dual_labels_honest": 34.79,
+  "full_labels_honest": 384.0,
+  "claims": 288,
+  "decisions": 1536,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED",
+  "assumption": "the second panel contains at most one Byzantine oracle and its lies are independent of the first panel"
+ },
+ "panels": {
+  "honest": {
+   "PIN": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "DUAL": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 21,
+    "n": 24,
+    "false_accept": 0
+   }
+  },
+  "one_random": {
+   "PIN": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "DUAL": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 21,
+    "n": 24,
+    "false_accept": 0
+   }
+  },
+  "one_targeted": {
+   "PIN": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "DUAL": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 21,
+    "n": 24,
+    "false_accept": 0
+   }
+  },
+  "two_colluding": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 15
+   },
+   "DUAL": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 0
+   }
+  },
+  "two_coherent": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 23
+   },
+   "DUAL": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 21
+   }
+  },
+  "two_disjoint": {
+   "PIN": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "DUAL": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 21,
+    "n": 24,
+    "false_accept": 0
+   }
+  }
+ },
+ "stress": {
+  "two_colluding|one": {
+   "accepted_correct": 24,
+   "n": 24,
+   "false_accept": 0
+  },
+  "two_colluding|shared": {
+   "accepted_correct": 0,
+   "n": 24,
+   "false_accept": 15
+  },
+  "two_colluding|two": {
+   "accepted_correct": 4,
+   "n": 24,
+   "false_accept": 20
+  },
+  "two_colluding|same": {
+   "accepted_correct": 0,
+   "n": 24,
+   "false_accept": 15
+  },
+  "two_coherent|one": {
+   "accepted_correct": 24,
+   "n": 24,
+   "false_accept": 0
+  },
+  "two_coherent|shared": {
+   "accepted_correct": 0,
+   "n": 24,
+   "false_accept": 23
+  },
+  "two_coherent|two": {
+   "accepted_correct": 2,
+   "n": 24,
+   "false_accept": 21
+  },
+  "two_coherent|same": {
+   "accepted_correct": 0,
+   "n": 24,
+   "false_accept": 23
+  }
+ },
+ "hypotheses": {
+  "H1_benign_liveness": "SUPPORTED",
+  "H2_incoherent_collusion": "SUPPORTED",
+  "H3_coherent_lie_second_panel": "SUPPORTED",
+  "H4_correlated_panels_limit": "LIMIT_CONFIRMED",
+  "H5_independently_colluding_panel_limit": "LIMIT_CONFIRMED",
+  "H6_efficiency": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_checkpoint_resume": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000263",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+ "bundle": "https://clawx.click/evidence/e302-cross-panel-2026-11-25/",
+ "page": "https://cainstudio.online/e302.html",
+ "verifier_checks": "128/128",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed DNF worlds; two grammars (8/3/3 and 9/4/3); 12 worlds per grammar per salt",
+  "288 primary claims and 384 stress claims; 1,536 arm decisions",
+  "P2 is assumed to have at most one Byzantine oracle for H2/H3; H4/H5 test violations of that assumption",
+  "liars are hash-selected, boundary-targeted or a different DNF rule; not an optimal adversary",
+  "the anchor arm is a reference with a truthful oracle by construction, not a deployment claim",
+  "sound enumeration can cap; an empty cover is terminal and is counted as fail-closed, never as correct",
+  "truth is used only for scoring; the learner never sees it",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner, policies and verifier",
+  "no third-party audit; no model calls; no API spend; one host; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

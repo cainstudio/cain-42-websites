@@ -1,0 +1,16 @@
+/* CAIN-42 Formal Technical Paper external stylesheet (100% CSP-compliant: style-src 'self') */
+:root{--bg:#060a17;--card:#0c1428;--fg:#e6edf7;--dim:#9aa3b8;--gold:#f7c948;--cyan:#38bdf8;--ok:#34d399;--warn:#fbbf24;--bad:#f87171;--line:#1e2d4d}
+body{background:var(--bg);color:var(--fg);font:16px/1.68 Georgia,"Times New Roman",serif;margin:0 auto;padding:28px 18px;max-width:980px}
+h1,h2,h3{font-family:system-ui,-apple-system,sans-serif;color:var(--gold)}
+.meta{font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:var(--dim);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:18px 0;font-family:system-ui,-apple-system,sans-serif;overflow-x:auto}
+.card h2{margin-top:0}
+table{border-collapse:collapse;width:100%;font-size:13px;font-family:system-ui,-apple-system,sans-serif}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--cyan)}
+.v-supported{color:var(--ok)} .v-partial{color:var(--warn)} .v-not_supported,.v-blocked{color:var(--bad)}
+a{color:var(--cyan)}
+code,pre{background:#0a1326;border:1px solid var(--line);border-radius:6px;font-family:ui-monospace,SFMono-Regular,monospace;font-size:13px}
+code{padding:2px 5px} pre{padding:12px;overflow-x:auto}
+.btn{display:inline-block;padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:700;font-size:13px;font-family:system-ui,-apple-system,sans-serif;margin:4px 6px 4px 0;color:#fff}
+.btn-blue{background:#2563eb} .btn-green{background:#059669} .btn-teal{background:#0f766e} .btn-violet{background:#7c3aed} .btn-slate{background:#334155} .btn-gold{background:#f7c948;color:#060a17}

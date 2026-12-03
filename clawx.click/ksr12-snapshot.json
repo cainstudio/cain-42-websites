@@ -1,0 +1,202 @@
+{
+  "schema": "cain42.ksr12.snapshot.v1",
+  "study": "KSR-12 Supreme Recursive Discovery & Compounding",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-01T23:26:35Z",
+  "bundle": "ksr12-recursive-discovery-compounding-2026-12-01",
+  "bundle_url": "https://clawx.click/evidence/ksr12-recursive-discovery-compounding-2026-12-01/",
+  "seal": "OMEGA-000001616",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "39340911deefbfe55758e09535dabb2a3d73cbb7f0544d53c3e4b78fb137cbac",
+  "headline": "KSR-12 Supreme Recursive Discovery (OMEGA-000001616 ALLOWED): Track 2 Foundry & Second-Order Recursion (n=1440 paired sealed, 6 domains, $0): KSR-11 0.533 | NR_DOUBLE (2x) 0.548 | RND_EXPANDED 0.602 -> KSR-12 Bayesian Causal Selector 0.710 (Adaptive VoI saved 10.9% evals; G5 second-order fresh 0.696 vs G0 0.438; 30-pair transfer +0.151, 0/30 neg); Track 1 Live Claude Haiku 4.5 6-Domain 7-Arm Factorial (n=18/18, $0.9519): G0 66.7% -> Blind3x 83.3% -> Static 77.8% -> FuzzWitness 77.8% -> Full KSR-12 77.8% (witness coverage 100.0%). 16/20 Holm-supported; Adversarial 12/12; Tamper 12/12 rejected.",
+  "hypotheses_supported": 16,
+  "hypotheses_total": 20,
+  "gate_counts": {
+    "SUPPORTED": 17,
+    "PARTIAL": 2,
+    "NOT_SUPPORTED": 2,
+    "BLOCKED": 1
+  },
+  "gates": {
+    "A": "SUPPORTED",
+    "B": "SUPPORTED",
+    "C": "SUPPORTED",
+    "D": "SUPPORTED",
+    "E": "SUPPORTED",
+    "F": "SUPPORTED",
+    "G": "PARTIAL",
+    "H": "SUPPORTED",
+    "I": "SUPPORTED",
+    "J": "SUPPORTED",
+    "K": "SUPPORTED",
+    "L": "SUPPORTED",
+    "M": "SUPPORTED",
+    "N": "SUPPORTED",
+    "O": "SUPPORTED",
+    "P": "NOT_SUPPORTED",
+    "Q": "NOT_SUPPORTED",
+    "R": "SUPPORTED",
+    "S": "SUPPORTED",
+    "T": "BLOCKED",
+    "U": "PARTIAL",
+    "V": "SUPPORTED"
+  },
+  "track1_live_summary": {
+    "model": "claude-haiku-4-5-20251001",
+    "n_tasks": 18,
+    "planned_tasks": 18,
+    "blocked_tasks": 0,
+    "arm_summary": {
+      "G0_ONESHOT": {
+        "passed": 12,
+        "total": 18,
+        "pass_rate": 0.6667
+      },
+      "C1_BLIND_3X": {
+        "passed": 15,
+        "total": 18,
+        "pass_rate": 0.8333
+      },
+      "F1_STATIC_TRINITY": {
+        "passed": 14,
+        "total": 18,
+        "pass_rate": 0.7778
+      },
+      "F2_WITNESS_ONLY": {
+        "passed": 14,
+        "total": 18,
+        "pass_rate": 0.7778
+      },
+      "F3_STRUCTURAL_NO_MEM": {
+        "passed": 14,
+        "total": 18,
+        "pass_rate": 0.7778
+      },
+      "F4_STRUCTURAL_WITH_MEM": {
+        "passed": 14,
+        "total": 18,
+        "pass_rate": 0.7778
+      },
+      "F5_KSR12_FULL": {
+        "passed": 14,
+        "total": 18,
+        "pass_rate": 0.7778
+      }
+    },
+    "by_domain": {
+      "swe": {
+        "G0_ONESHOT": 0.3333,
+        "C1_BLIND_3X": 0.6667,
+        "F1_STATIC_TRINITY": 0.3333,
+        "F2_WITNESS_ONLY": 0.3333,
+        "F3_STRUCTURAL_NO_MEM": 0.3333,
+        "F4_STRUCTURAL_WITH_MEM": 0.3333,
+        "F5_KSR12_FULL": 0.3333
+      },
+      "sec": {
+        "G0_ONESHOT": 0.6667,
+        "C1_BLIND_3X": 1.0,
+        "F1_STATIC_TRINITY": 1.0,
+        "F2_WITNESS_ONLY": 1.0,
+        "F3_STRUCTURAL_NO_MEM": 1.0,
+        "F4_STRUCTURAL_WITH_MEM": 1.0,
+        "F5_KSR12_FULL": 1.0
+      },
+      "math": {
+        "G0_ONESHOT": 1.0,
+        "C1_BLIND_3X": 1.0,
+        "F1_STATIC_TRINITY": 1.0,
+        "F2_WITNESS_ONLY": 1.0,
+        "F3_STRUCTURAL_NO_MEM": 1.0,
+        "F4_STRUCTURAL_WITH_MEM": 1.0,
+        "F5_KSR12_FULL": 1.0
+      },
+      "sci": {
+        "G0_ONESHOT": 0.3333,
+        "C1_BLIND_3X": 0.3333,
+        "F1_STATIC_TRINITY": 0.3333,
+        "F2_WITNESS_ONLY": 0.3333,
+        "F3_STRUCTURAL_NO_MEM": 0.3333,
+        "F4_STRUCTURAL_WITH_MEM": 0.3333,
+        "F5_KSR12_FULL": 0.3333
+      },
+      "plan": {
+        "G0_ONESHOT": 1.0,
+        "C1_BLIND_3X": 1.0,
+        "F1_STATIC_TRINITY": 1.0,
+        "F2_WITNESS_ONLY": 1.0,
+        "F3_STRUCTURAL_NO_MEM": 1.0,
+        "F4_STRUCTURAL_WITH_MEM": 1.0,
+        "F5_KSR12_FULL": 1.0
+      },
+      "mac": {
+        "G0_ONESHOT": 0.6667,
+        "C1_BLIND_3X": 1.0,
+        "F1_STATIC_TRINITY": 1.0,
+        "F2_WITNESS_ONLY": 1.0,
+        "F3_STRUCTURAL_NO_MEM": 1.0,
+        "F4_STRUCTURAL_WITH_MEM": 1.0,
+        "F5_KSR12_FULL": 1.0
+      }
+    },
+    "witness_valid_coverage": 1.0,
+    "spent_usd": 0.951948,
+    "hard_cap_usd": 1.9
+  },
+  "track2_summary": {
+    "n_paired_sealed_tasks": 1440,
+    "selector_means": {
+      "RND_EXPANDED": 0.6021,
+      "UNIFORM_SELECT": 0.6493,
+      "KSR11_SELECT": 0.5326,
+      "HUMAN_BEST": 0.5083,
+      "EXHAUSTIVE_MATCHED": 0.2653,
+      "NR_MATCHED": 0.5083,
+      "NR_DOUBLE": 0.5479,
+      "BAYESIAN_CAUSAL": 0.7104,
+      "ORACLE_UPPER": 0.6993
+    },
+    "generation_means": {
+      "G0": 0.5326,
+      "G1": 0.5479,
+      "G2": 0.6472,
+      "G3": 0.7014,
+      "G4": 0.7104,
+      "G5_second_order_fresh": 0.6958,
+      "G0_on_G5_fresh": 0.4375,
+      "G6_successor_fresh": 0.6951,
+      "G0_on_G6_fresh": 0.4521
+    },
+    "memory_means": {
+      "NO_MEM": 0.7104,
+      "PASSIVE_MEM": 0.7014,
+      "SHUFFLED_MEM": 0.6708,
+      "RANDOM_MEM": 0.6951,
+      "EXEC_FAILURE_MEM": 0.7104,
+      "CROSS_LINEAGE_MEM": 0.7104,
+      "FULL_CAUSAL_MEM": 0.7104
+    },
+    "meta_evals_saved_pct": 0.1088,
+    "transfer_30pair_diff": 0.1515,
+    "negative_transfer_pairs": 0,
+    "collective_verified_mean": 0.6993,
+    "collective_best_ind_mean": 0.6993
+  },
+  "governance": {
+    "permits_issued": 51,
+    "permits_consumed_ok": 51,
+    "unauthorized_executions": 0,
+    "proposer_revocation_100pct_refused": true,
+    "replay_100pct_refused": true,
+    "bwrap_unshare_all_active": true,
+    "hidden_test_access_to_proposers": 0
+  },
+  "adversarial": {
+    "rejected": 12,
+    "total": 12
+  },
+  "tamper": "12/12",
+  "external_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING"
+}

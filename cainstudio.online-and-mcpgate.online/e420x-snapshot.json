@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.e420x.snapshot.v1",
+ "evolution": "E420-X",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T15:05:55Z",
+ "verdict": "CROSS_MISSION_ATTESTATION_FIREWALL_SUPPORTED",
+ "headline": {
+  "shared_salt1": 36,
+  "shared_salt2": 36,
+  "isolated_salt1": 4,
+  "isolated_salt2": 5,
+  "firewalled_salt1": 36,
+  "firewalled_salt2": 36,
+  "firewalled_poison_salt1": 36,
+  "firewalled_poison_salt2": 36,
+  "fabricated_refused": 3,
+  "fabricated_total": 3,
+  "false_refusals": 0,
+  "genuine_macros": 39,
+  "entries": 246,
+  "chain_valid": true,
+  "tamper_detected": true,
+  "authority_attempts": 3,
+  "authority_refused": 3,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_cross_mission_gap": "SUPPORTED",
+  "H2_firewall_no_loss": "SUPPORTED",
+  "H3_firewall_refuses_fabrication": "SUPPORTED",
+  "H4_integrity_and_no_authority": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000576",
+ "seal_number": 576,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "da1bd8741fa1e132fbf3af25f7c1b76a24fa1b2a890210417b60933d9cb0155c",
+ "bundle": "https://clawx.click/evidence/e420x-cross-mission-memory-2026-11-27/",
+ "verifier_checks": "30/30",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "A constructed unary-function microcosm (mod 1009, six primitives); not a field study.",
+  "Agents are deterministic OS processes with study-derived Ed25519 keys; they are not LLM agents.",
+  "Generation-2 targets are built to need an own and a foreign component; generation 3 needs a stored compound, so the isolated gap is structural, not a general capability verdict.",
+  "Attestations verify a macro's behaviour on an attester's own six inputs; they do not prove the macro is useful for a mission.",
+  "The firewall is tested against a declared, weak insider (fabricated behaviour, fabricated attestations, a decoy), not an optimal adversary.",
+  "One host, one SQLite file per arm; 0 model calls, $0 API; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

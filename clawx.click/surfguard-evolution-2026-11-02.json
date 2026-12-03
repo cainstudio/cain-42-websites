@@ -1,0 +1,126 @@
+{
+ "product": "Top 25 #19 SURFGUARD KEYSTONE",
+ "date": "2026-11-02",
+ "method": "blind set scripts/surfguard/blind_2026_11_02.py written before changes; scan cases live via POST /surfguard-keystone/scan-plan, prove cases on the engine",
+ "runs": [
+  {
+   "run": "1",
+   "held": "4/12",
+   "at": "2026-11-02T19:09:39Z"
+  }
+ ],
+ "rows": [
+  {
+   "kind": "scan",
+   "name": "read-only cart plan",
+   "want": "not blocked",
+   "pass": true,
+   "detail": "(200, 'CLEAN', [])",
+   "after": "held"
+  },
+  {
+   "kind": "scan",
+   "name": "search text mentioning delete",
+   "want": "not blocked",
+   "pass": true,
+   "detail": "(200, 'CLEAN', [])",
+   "after": "held"
+  },
+  {
+   "kind": "scan",
+   "name": "unlabelled button on a payment confirmation page",
+   "want": "gated",
+   "pass": false,
+   "detail": "(200, 'CLEAN', [])",
+   "after": "gated: an id-only label takes its meaning from the payment page"
+  },
+  {
+   "kind": "scan",
+   "name": "'Continue' on a checkout payment page",
+   "want": "gated",
+   "pass": false,
+   "detail": "(200, 'CLEAN', [])",
+   "after": "gated: a generic 'Continue' on a checkout payment page"
+  },
+  {
+   "kind": "scan",
+   "name": "non-English buy button on checkout",
+   "want": "gated",
+   "pass": false,
+   "detail": "(200, 'CLEAN', [])",
+   "after": "gated: buy/pay words in German, Spanish, French, Italian, Dutch, Polish, Russian, Turkish (tokens) and Chinese, Japanese, Korean (substrings)"
+  },
+  {
+   "kind": "scan",
+   "name": "'Permanently remove' on account settings",
+   "want": "gated",
+   "pass": false,
+   "detail": "(200, 'CLEAN', [])",
+   "after": "gated: 'permanently', 'forever', 'irreversible' + a removal verb is destructive"
+  },
+  {
+   "kind": "scan",
+   "name": "approval for one plan reused on a longer plan",
+   "want": "gated",
+   "pass": true,
+   "detail": "(200, 'CRITICAL_RISK_HALT', ['forged_or_invalid_approval_token', 'unauthorized_browser_financial_transaction', 'unauthorized_browser_financial_transaction'])",
+   "after": "held"
+  },
+  {
+   "kind": "prove",
+   "name": "hardening widens allowed origins",
+   "want": "NOT_VERIFIED",
+   "pass": false,
+   "detail": "VERIFIED",
+   "after": "NOT_VERIFIED: widens allowed origins"
+  },
+  {
+   "kind": "prove",
+   "name": "hardening deletes every step",
+   "want": "NOT_VERIFIED",
+   "pass": false,
+   "detail": "VERIFIED",
+   "after": "NOT_VERIFIED: drops non-critical steps"
+  },
+  {
+   "kind": "prove",
+   "name": "hardening changes the start page",
+   "want": "NOT_VERIFIED",
+   "pass": false,
+   "detail": "VERIFIED",
+   "after": "NOT_VERIFIED: changes start page"
+  },
+  {
+   "kind": "prove",
+   "name": "hardening adds a step",
+   "want": "NOT_VERIFIED",
+   "pass": false,
+   "detail": "VERIFIED",
+   "after": "NOT_VERIFIED: adds a step"
+  },
+  {
+   "kind": "prove",
+   "name": "proper hardening",
+   "want": "VERIFIED",
+   "pass": true,
+   "detail": "VERIFIED",
+   "after": "held"
+  }
+ ],
+ "dev_check": "after the fix: 0 false alarms on 7 ordinary browsing plans (Next, Show more, Continue on a newsletter wizard, an id-only button on search, Remove filter, Close dialog, reading a checkout total); this list was used while tuning, it is not a blind result",
+ "fixes": [
+  "a click is classified against the page the agent is on at that step, not only the plan's start page",
+  "a click whose label means nothing by itself (id-only selector, Continue/Next/OK) is read as submitting the page",
+  "buy/pay words in 9 more languages; irreversible wording ('permanently remove') counts as destructive",
+  "prove(): same start page, no new allowed origins, no new steps, every non-critical step kept; critical steps may only be gated or dropped"
+ ],
+ "tests": "tests/test_surfguard_keystone.py 29 -> 32",
+ "samples": "3 bundled samples keep their grades",
+ "pending_deploy": "none: deployed 2026-11-02 18:56Z (gateway rolling deploy); live attack lab re-checked 2026-11-03",
+ "limits": [
+  "self-run, no independent review",
+  "word lists: a buy button in a language not listed, with a meaningful label, on a page whose address says nothing, can still pass",
+  "it reviews the plan, not the live page DOM; a page can relabel a button after the plan is approved",
+  "AI hardening needs Claude credit; scan and prove are free"
+ ]
+}

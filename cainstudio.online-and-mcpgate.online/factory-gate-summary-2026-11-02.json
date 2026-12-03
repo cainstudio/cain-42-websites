@@ -1,0 +1,13 @@
+{
+  "day": "2026-11-02",
+  "agents_asking": 3,
+  "by_decision": {
+    "ALLOW": 3
+  },
+  "all_time_receipts": 3,
+  "public_key_hex": "30593228480428751594139de3ca3f6baf8f67d463c00c0890789fdac55d1c83",
+  "receipts_in_file": 3,
+  "what_this_shows": "FIRME AI CORPORATION's own internal marketing/office agents asking the CAIN factory gate before acting, with every ALLOW and DENY signed and hash-chained.",
+  "what_this_does_not_show": "customer or third-party agents, revenue, independent review, or that agents ran on many machines. Self-run by the team; the signing key is held by the same team.",
+  "how_to_verify": "pip install cryptography && python3 verify_gate_receipts.py receipts.jsonl public_key.hex"
+}

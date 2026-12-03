@@ -1,0 +1,35 @@
+{
+ "schema": "cain42.surfsel.snapshot.v1",
+ "label": "SURF-SEL",
+ "evolution": "SURF-SEL",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T22:30:50Z",
+ "verdict": "SURFACES_CONVERGED",
+ "finding": "Five sealed records (SEL-1, E422-X, E436-D, E443-M, E445-M) checked live on four public hosts: 155/155 checks passed, 0 divergences. Page, snapshot, tamper file, bundle manifest, homepage block seal, claim ledger and changelog converge.",
+ "summary": {
+  "checks": 155,
+  "passed": 155,
+  "failed": 0,
+  "converged": true
+ },
+ "records": [
+  "SEL-1",
+  "E422-X",
+  "E436-D",
+  "E443-M",
+  "E445-M"
+ ],
+ "sites": [
+  "cainstudio",
+  "mcpgate",
+  "clawx",
+  "huggingface"
+ ],
+ "seal": "OMEGA-000000686",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e688650d55be3601d89372caf9eb675c2ba7fd924ac72d2ff8d079fc65b77064",
+ "bundle": "https://clawx.click/evidence/e452m-surface-convergence-2026-11-27/",
+ "verifier_checks": "9/9",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED"
+}

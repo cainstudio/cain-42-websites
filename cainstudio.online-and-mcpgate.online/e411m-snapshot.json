@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.e411m.snapshot.v1",
+ "evolution": "E411-M",
+ "entity": "FIRME AI CORPORATION",
+ "parent_evolution": "E410-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "bounded multi-agent compositional RSI over CAIN's governed shared memory (E380-M Store) on one host; 0 model calls, $0 API, 0 neural weights modified",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T13:15:49Z",
+ "verdict": "GOVERNED_SHARED_MEMORY_RSI_SUPPORTED",
+ "headline": {
+  "verdict": "GOVERNED_SHARED_MEMORY_RSI_SUPPORTED",
+  "sealed_tasks_per_salt": 64,
+  "generations": 3,
+  "dev_evals_per_arm": 768,
+  "primary_governed_clean": 61,
+  "primary_governed_byzantine": 63,
+  "primary_isolated": 16,
+  "primary_single_4x": 0,
+  "primary_ungoverned_byzantine": 0,
+  "primary_flat_no_rsi": 0,
+  "primary_curve_clean": [
+   0,
+   32,
+   48,
+   61
+  ],
+  "primary_curve_byzantine": [
+   0,
+   32,
+   48,
+   63
+  ],
+  "replication_governed_clean": 60,
+  "replication_governed_byzantine": 60,
+  "replication_isolated": 16,
+  "replication_single_4x": 2,
+  "replication_ungoverned_byzantine": 0,
+  "replication_flat_no_rsi": 0,
+  "replication_curve_clean": [
+   0,
+   32,
+   48,
+   60
+  ],
+  "replication_curve_byzantine": [
+   0,
+   32,
+   48,
+   60
+  ],
+  "primary_mcnemar_p_vs_isolated": 5.684341886080802e-14,
+  "primary_mcnemar_p_vs_ungoverned": 2.168404344971009e-19,
+  "replication_mcnemar_p_vs_isolated": 1.1368683772161603e-13,
+  "replication_mcnemar_p_vs_ungoverned": 1.734723475976807e-18,
+  "forged_sigs_refused_total": 96,
+  "poison_macros_admitted_total": 0,
+  "authority_from_memory_allowed_total": 0,
+  "cross_tenant_leaked_total": 0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_recursive_compounding": "SUPPORTED",
+  "H2_shared_memory_beats_isolated": "SUPPORTED",
+  "H3_specialist_colony_beats_single_generalist": "SUPPORTED",
+  "H4_governance_survives_byzantine_poisoning": "SUPPORTED",
+  "H5_security_and_memory_invariants": "SUPPORTED",
+  "H6_replication_consistency": "SUPPORTED",
+  "H7_zero_authority_and_zero_model_leak": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "law": "multiple specialist agents sharing one governed memory compound verified executable macros across three generations to depth 12, beat compute-matched isolated and single-generalist baselines, and preserve full capability under Byzantine poisoning while refusing forged signatures, unverified macro claims, cross-tenant reads, and authority from memory",
+ "seal": "OMEGA-000000564",
+ "seal_verdict": "ALLOWED",
+ "seal_number": 564,
+ "merkle_root": "9db20759f24e2bae36d25c0d9a7a10cd674ed07f0b9d55501075cae9a3cc2451",
+ "bundle": "https://clawx.click/evidence/e411m-dedup-shared-memory-rsi-2026-11-27/",
+ "verifier_checks": "65/65",
+ "tamper": "18/18 rejected"
+}

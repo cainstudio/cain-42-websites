@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Budget - Hard Spending Limits for Autonomous AI Agents · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+ :root {
+  --bg: #090c12; --panel: #11151f; --panel-2: #151a26; --border: #1f2531;
+  --text: #eef1f6; --text-dim: #c7cdd9; --muted: #7c8598; --muted-dim: #5b6479;
+  --accent: #5b8cff; --accent-soft: #5b8cff26; --accent2: #ef0a22; --accent2-soft: #ef0a2222;
+  --price: #ffd166; --danger: #ff6b6b; --success: #22c55e; --warning: #f59e0b;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, Inter, system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+ .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+ header { border-bottom: 1px solid var(--border); padding: 14px 0; position: sticky; top: 0; background: rgba(9,12,18,0.95); backdrop-filter: blur(10px); z-index: 50; }
+ header .wrap { display: flex; align-items: center; justify-content: space-between; }
+ .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.95rem; }
+ .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 6px var(--success); }
+ .nav-links { display: flex; gap: 20px; font-size: 0.85rem; color: var(--text-dim); }
+ .nav-links a:hover { color: var(--text); }
+
+ .hero { padding: 50px 0 30px; text-align: center; }
+ .hero .badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(34,197,94,0.15); color: var(--success); border: 1px solid rgba(34,197,94,0.3); padding: 4px 12px; border-radius: 20px; margin-bottom: 12px; }
+ .hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin: 0 0 12px; letter-spacing: -0.02em; }
+ .hero h1 span { background: linear-gradient(90deg, var(--accent), #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+ .hero p { color: var(--muted); font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+
+ .demo-section { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin: 30px 0; }
+ .demo-section h2 { font-size: 1.1rem; margin: 0 0 6px; }
+ .demo-section > p { color: var(--muted); font-size: 0.88rem; margin: 0 0 20px; }
+
+ .demo-flow { display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+ .demo-step { flex: 1; min-width: 140px; background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; text-align: center; }
+ .demo-step-num { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 4px; }
+ .demo-step-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 4px; }
+ .demo-step-desc { font-size: 0.75rem; color: var(--muted); }
+
+ .demo-actions { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+ .demo-actions button { padding: 10px 18px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 0.85rem; transition: all 0.15s; }
+ .demo-actions .btn-allow { background: #15803d; color: white; }
+ .demo-actions .btn-allow:hover { filter: brightness(1.1); }
+ .demo-actions .btn-deny { background: var(--accent2); color: white; }
+ .demo-actions .btn-deny:hover { filter: brightness(1.1); }
+ .demo-actions .btn-reset { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+ .demo-actions .btn-reset:hover { border-color: var(--muted); }
+
+ .demo-result { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 18px; font-family: var(--mono); font-size: 0.85rem; }
+ .demo-result-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px; }
+ .demo-result-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--border); }
+ .demo-result-row:last-child { border-bottom: none; }
+ .demo-result-row .label { color: var(--text-dim); }
+ .demo-result-row .value { font-weight: 600; }
+ .demo-result-row .value.success { color: var(--success); }
+ .demo-result-row .value.danger { color: var(--accent2); }
+ .demo-result-row .value.warning { color: var(--warning); }
+
+ .verdict-badge { display: inline-block; padding: 4px 14px; border-radius: 6px; font-weight: 700; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em; }
+ .verdict-allow { background: var(--success); color: white; }
+ .verdict-deny { background: var(--accent2); color: white; }
+
+ .status-bar { margin-top: 16px; padding: 12px 16px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 10px; }
+ .status-bar.success { background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.3); color: var(--success); }
+ .status-bar.danger { background: rgba(239,10,34,0.12); border: 1px solid rgba(239,10,34,0.3); color: var(--accent2); }
+
+ .live-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 3px 10px; border-radius: 20px; }
+
+ .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 24px 0; }
+ .stat-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+ .stat-value { font-size: 1.6rem; font-weight: 700; color: var(--accent); font-family: var(--mono); }
+ .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+ .utilization-bar { height: 8px; background: var(--panel-2); border-radius: 4px; margin-top: 10px; overflow: hidden; }
+ .utilization-fill { height: 100%; border-radius: 4px; transition: width 0.4s ease; }
+ .util-low { background: var(--success); }
+ .util-medium { background: var(--warning); }
+ .util-high { background: var(--accent2); }
+
+ .budget-list { display: grid; gap: 10px; }
+ .budget-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px; cursor: pointer; transition: border-color 0.2s; }
+ .budget-card:hover { border-color: var(--accent); }
+ .budget-card.selected { border-color: var(--accent); background: var(--accent-soft); }
+ .budget-card-header { display: flex; justify-content: space-between; align-items: center; }
+ .budget-name { font-weight: 600; font-size: 0.95rem; }
+ .budget-meta { font-size: 0.75rem; color: var(--muted); font-family: var(--mono); margin-top: 4px; }
+ .status-badge { font-size: 0.65rem; padding: 2px 8px; border-radius: 4px; font-weight: 700; text-transform: uppercase; }
+ .status-active { background: var(--success); color: white; }
+ .status-warning { background: var(--warning); color: black; }
+ .status-exhausted { background: var(--accent2); color: white; }
+ .status-frozen { background: var(--muted); color: black; }
+
+ .detail-panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-top: 20px; }
+ .detail-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+ .detail-title { font-size: 1.1rem; font-weight: 700; }
+ .detail-id { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+ .detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 20px; }
+ .detail-field label { display: block; font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+ .detail-field .value { font-family: var(--mono); font-size: 1rem; font-weight: 600; }
+
+ .transactions h3 { font-size: 1rem; margin: 0 0 12px; }
+ .txn-item { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.85rem; }
+ .txn-item:last-child { border-bottom: none; }
+ .txn-time { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); min-width: 80px; }
+ .txn-action { font-weight: 600; color: var(--accent); min-width: 100px; }
+ .txn-amount { font-family: var(--mono); font-weight: 600; min-width: 80px; text-align: right; }
+ .txn-verdict { font-weight: 600; text-transform: uppercase; font-size: 0.7rem; }
+ .txn-verdict.allow { color: var(--success); }
+ .txn-verdict.deny { color: var(--accent2); }
+
+ .empty-state { text-align: center; padding: 50px 20px; color: var(--muted); }
+ .loading { text-align: center; padding: 30px; color: var(--muted); }
+
+ .modal { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.8); z-index: 100; align-items: center; justify-content: center; }
+ .modal.show { display: flex; }
+ .modal-content { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 24px; width: 100%; max-width: 440px; }
+ .modal h3 { margin: 0 0 16px; font-size: 1.1rem; }
+ .modal-field { margin-bottom: 12px; }
+ .modal-field label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+ .modal-field input, .modal-field select { width: 100%; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; }
+ .modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px; }
+ .modal-actions button { padding: 8px 16px; border-radius: 6px; border: none; font-weight: 600; cursor: pointer; font-size: 0.85rem; }
+ .modal-actions .btn-primary { background: var(--accent); color: white; }
+ .modal-actions .btn-secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+
+ .section { margin: 40px 0; }
+ .section h2 { font-size: 1.3rem; margin: 0 0 16px; }
+
+ .api-example { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin: 16px 0; }
+ .api-example code { font-family: var(--mono); font-size: 0.8rem; color: var(--text-dim); display: block; white-space: pre-wrap; }
+
+ footer { border-top: 1px solid var(--border); padding: 24px 0; margin-top: 50px; }
+ footer p { color: var(--muted); font-size: 0.85rem; margin: 0; }
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Budget - Hard Spending Limits for Autonomous AI Agents · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Budget - Hard Spending Limits for Autonomous AI Agents · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+
+<main class="wrap">
+ <section class="hero">
+  <div class="badge">&#9679; Live - Production</div>
+  <h1>CAIN <span>Budget</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Hard spending limits for autonomous AI agents. Reserve, authorize, execute, and account for AI spending — without allowing a single action to exceed its limit.</p>
+ </section>
+
+ <div class="live-badge" style="margin: 0 auto 20px; width: fit-content;">&#9679; Live Enforcement - Real Budget Engine</div>
+
+ <section class="demo-section">
+  <h2>See Budget Enforcement in Action</h2>
+  <p>This demonstration uses the real CAIN Budget engine. Every decision is enforced before execution.</p>
+
+  <div class="demo-flow">
+   <div class="demo-step">
+    <div class="demo-step-num">Step 1</div>
+    <div class="demo-step-title">Estimate</div>
+    <div class="demo-step-desc">Agent requests $3 action</div>
+   </div>
+   <div class="demo-step">
+    <div class="demo-step-num">Step 2</div>
+    <div class="demo-step-title">Authorize</div>
+    <div class="demo-step-desc">Identity + Policy + Budget check</div>
+   </div>
+   <div class="demo-step">
+    <div class="demo-step-num">Step 3</div>
+    <div class="demo-step-title">Reserve</div>
+    <div class="demo-step-desc">$3 locked before execution</div>
+   </div>
+   <div class="demo-step">
+    <div class="demo-step-num">Step 4</div>
+    <div class="demo-step-title">Execute</div>
+    <div class="demo-step-desc">Only if ALLOW</div>
+   </div>
+   <div class="demo-step">
+    <div class="demo-step-num">Step 5</div>
+    <div class="demo-step-title">Commit</div>
+    <div class="demo-step-desc">Record actual cost</div>
+   </div>
+  </div>
+
+  <div class="demo-actions">
+   <button class="btn-allow" data-cain-h="h1">&#10003; Allow $3 Request</button>
+   <button class="btn-deny" data-cain-h="h2">&#10007; Try $8 Request (exceeds limit)</button>
+   <button class="btn-reset" data-cain-h="h3">Reset Demo</button>
+  </div>
+
+  <div class="demo-result" id="demoResult">
+   <div class="demo-result-label">Budget State</div>
+   <div class="demo-result-row">
+    <span class="label">Budget Limit:</span>
+    <span class="value" id="demo-limit">$10.00</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">Committed:</span>
+    <span class="value" id="demo-committed">$0.00</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">Reserved:</span>
+    <span class="value" id="demo-reserved">$0.00</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">Remaining:</span>
+    <span class="value success" id="demo-remaining">$10.00</span>
+   </div>
+  </div>
+
+  <div id="decisionResult"></div>
+ </section>
+
+ <section class="section">
+  <h2>Real-Time Budget Dashboard</h2>
+  <div style="margin-bottom: 16px;">
+   <input type="text" id="tenant-id" placeholder="Enter Tenant ID to view budgets" style="padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; width: 280px;" data-cain-h="h4">
+   <span style="margin-left: 12px; font-size: 0.8rem; color: var(--muted);">Press Enter or change to reload</span>
+  </div>
+
+  <div class="stats-grid">
+   <div class="stat-card">
+    <div class="stat-value" id="stat-limit">-</div>
+    <div class="stat-label">Limit</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-committed">-</div>
+    <div class="stat-label">Committed</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-reserved">-</div>
+    <div class="stat-label">Reserved</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-remaining">-</div>
+    <div class="stat-label">Remaining</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-utilization">-</div>
+    <div class="stat-label">Utilization</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-status">-</div>
+    <div class="stat-label">Status</div>
+   </div>
+  </div>
+
+  <div class="utilization-bar" id="utilBar">
+   <div class="utilization-fill util-low" id="utilFill" style="width: 0%"></div>
+  </div>
+
+  <div style="margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap;">
+   <button class="btn-primary" style="padding: 10px 18px; border-radius: 8px; border: none; background: var(--accent); color: white; font-weight: 600; cursor: pointer;" data-cain-h="h5">+ Create Budget</button>
+   <button class="btn-secondary" style="padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-weight: 600; cursor: pointer;" data-cain-h="h6">Refresh</button>
+  </div>
+
+  <div id="budgetList" class="budget-list" style="margin-top: 20px;">
+   <div class="loading">Enter a tenant ID above and press Enter to load budgets</div>
+  </div>
+ </section>
+
+ <section class="section">
+  <h2>API Reference</h2>
+  <div class="api-example">
+   <strong style="color: var(--accent);">GET</strong> /fabric/budgets<br>
+   <code>curl -H "X-Tenant-ID: your-tenant" https://cainstudio.online/fabric/budgets</code>
+  </div>
+  <div class="api-example">
+   <strong style="color: var(--accent);">POST</strong> /fabric/budgets/{id}/reserve<br>
+   <code>{"amount_cents": 300, "action": "model_inference"}</code>
+  </div>
+  <div class="api-example">
+   <strong style="color: var(--accent);">POST</strong> /fabric/budgets/{id}/commit/{reservation_id}<br>
+   <code>{"actual_cost_cents": 285}</code>
+  </div>
+  <p style="color: var(--muted); font-size: 0.85rem; margin-top: 12px;">
+   Full API reference at <a href="/docs">/docs</a>
+  </p>
+ </section>
+</main>
+
+<div class="modal" id="createModal">
+ <div class="modal-content">
+  <h3>Create Budget</h3>
+  <div class="modal-field">
+   <label>Budget Name</label>
+   <input type="text" id="create-name" placeholder="My Agent Budget">
+  </div>
+  <div class="modal-field">
+   <label for="create-scope">Scope</label>
+   <select id="create-scope">
+    <option value="tenant">Tenant</option>
+    <option value="agent">Agent</option>
+    <option value="agent_key">Agent Key</option>
+    <option value="workflow">Workflow</option>
+    <option value="tool">Tool</option>
+   </select>
+  </div>
+  <div class="modal-field">
+   <label>Limit (USD)</label>
+   <input type="number" id="create-limit" placeholder="100.00" step="0.01" min="0.01">
+  </div>
+  <div class="modal-field">
+   <label for="create-period">Period</label>
+   <select id="create-period">
+    <option value="monthly">Monthly</option>
+    <option value="daily">Daily</option>
+    <option value="weekly">Weekly</option>
+    <option value="infinite">Infinite</option>
+   </select>
+  </div>
+  <div class="modal-actions">
+   <button class="btn-secondary" data-cain-h="h7">Cancel</button>
+   <button class="btn-primary" data-cain-h="h8">Create</button>
+  </div>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap">
+  <p>CAIN Budget &mdash; Hard enforcement before execution. Evidence after. &middot; <a href="/docs">Documentation</a> &middot; <a href="/docs/budget">API</a></p>
+ </div>
+</footer>
+
+<script>
+const API = '/fabric/budgets';
+let currentTenant = '';
+let demoBudget = {
+ limit: 1000,
+ committed: 0,
+ reserved: 0,
+ remaining: 1000,
+ reservationId: null
+};
+
+// Each visitor gets their own demo tenant, so the 5-second test starts from a fresh $10 budget. All visitors used
+// to share one 'public-demo' budget; once earlier visitors had spent it, the "Allow $3" step answered
+// insufficient_budget for everyone (dogfood, customer-experience audit 2026-10-13).
+function demoTenant(fresh) {
+ let t = '';
+ try { t = fresh ? '' : (sessionStorage.getItem('cain_budget_demo_tenant') || ''); } catch (e) {}
+ if (!t) {
+  const b = new Uint8Array(6); crypto.getRandomValues(b);
+  t = 'demo-' + Array.from(b, x => x.toString(16).padStart(2, '0')).join('');
+  try { sessionStorage.setItem('cain_budget_demo_tenant', t); } catch (e) {}
+ }
+ return t;
+}
+function getTenant() {
+ return document.getElementById('tenant-id').value.trim() || demoTenant();
+}
+
+async function api(method, path, data) {
+ const tenant = getTenant();
+ const opts = {
+  method,
+  headers: { 'Content-Type': 'application/json', 'X-Tenant-ID': tenant }
+ };
+ const key = (() => { try { return localStorage.getItem('cainstudio_api_key') || localStorage.getItem('cain_api_key') || ''; } catch (e) { return ''; } })(); // signed in: your key picks your workspace
+ if (key) { delete opts.headers['X-Tenant-ID']; opts.headers['X-API-Key'] = key; }
+ if (data) opts.body = JSON.stringify(data);
+ const r = await fetch(API + path, opts);
+ if (!r.ok) {
+  const err = await r.json().catch(() => ({ detail: r.statusText }));
+  throw new Error(err.detail || r.statusText);
+ }
+ return r.json();
+}
+
+function updateDemoDisplay() {
+ document.getElementById('demo-limit').textContent = '$' + (demoBudget.limit / 100).toFixed(2);
+ document.getElementById('demo-committed').textContent = '$' + (demoBudget.committed / 100).toFixed(2);
+ document.getElementById('demo-reserved').textContent = '$' + (demoBudget.reserved / 100).toFixed(2);
+ const remaining = demoBudget.limit - demoBudget.committed - demoBudget.reserved;
+ document.getElementById('demo-remaining').textContent = '$' + (remaining / 100).toFixed(2);
+ document.getElementById('demo-remaining').className = remaining > 0 ? 'value success' : 'value danger';
+}
+
+async function runDemo(type) {
+ const resultDiv = document.getElementById('decisionResult');
+ const amount = type === 'allow' ? 300 : 800;
+ const action = type === 'allow' ? 'demo_action_allow' : 'demo_action_deny';
+
+ resultDiv.innerHTML = '<div class="status-bar" style="background: rgba(91,140,255,0.1); border: 1px solid var(--border); color: var(--text);">Evaluating request...</div>';
+
+ try {
+  const budget = await api('GET', '');  // no trailing slash: /fabric/budgets/ is not a route
+  const budgets = budget.budgets || [];
+
+  if (budgets.length === 0) {
+   const newBudget = await api('POST', '/', {
+    name: 'Demo Budget - 5 Second Test',
+    scope: 'tenant',
+    limit_cents: 1000,
+    period: 'monthly',
+    hard_limit: true
+   });
+   budgets.push(newBudget);
+  }
+
+  const targetBudget = budgets[0];
+  let result;
+  try {
+   result = await api('POST', '/' + targetBudget.budget_id + '/reserve', {
+    amount_cents: amount,
+    action: action
+   });
+  } catch (e) {
+   // the server refuses an over-budget reservation with 403 insufficient_budget: that IS the DENY outcome
+   if (!/insufficient_budget/.test(e.message)) throw e;
+   result = { allowed: false, reason: 'insufficient_budget: the request is larger than what is left' };
+  }
+  const syncFromServer = async () => {  // show the server's numbers, not a local tally
+   try {
+    const b = ((await api('GET', '')).budgets || []).find(x => x.budget_id === targetBudget.budget_id);
+    if (b) { demoBudget.limit = b.limit_cents; demoBudget.committed = b.spent_cents; demoBudget.reserved = b.reserved_cents; }
+   } catch (e) {}
+  };
+
+  if (result.allowed) {
+   demoBudget.reserved += amount;
+   demoBudget.reservationId = result.reservation_id;
+
+   const commitResult = await api('POST', '/' + targetBudget.budget_id + '/commit/' + result.reservation_id, {
+    actual_cost_cents: amount
+   });
+
+   demoBudget.committed += amount;
+   demoBudget.reserved -= amount;
+   await syncFromServer();
+
+   resultDiv.innerHTML = `
+    <div class="status-bar success">
+     <span class="verdict-badge verdict-allow">ALLOW</span>
+     <span>$${(amount/100).toFixed(2)} authorized and executed</span>
+    </div>
+    <div style="margin-top: 12px; padding: 12px; background: var(--panel-2); border-radius: 8px; font-size: 0.85rem;">
+     <div><strong>Reservation ID:</strong> ${result.reservation_id.substring(0, 20)}...</div>
+     <div><strong>Actual Cost:</strong> $${(amount/100).toFixed(2)}</div>
+     <div><strong>Committed:</strong> $${(demoBudget.committed/100).toFixed(2)}</div>
+     <div><strong>Remaining:</strong> $${((demoBudget.limit - demoBudget.committed)/100).toFixed(2)}</div>
+    </div>
+   `;
+  } else {
+   await syncFromServer();
+   resultDiv.innerHTML = `
+    <div class="status-bar danger">
+     <span class="verdict-badge verdict-deny">DENY</span>
+     <span>Request exceeds available budget</span>
+    </div>
+    <div style="margin-top: 12px; padding: 12px; background: var(--panel-2); border-radius: 8px; font-size: 0.85rem;">
+     <div><strong>Reason:</strong> ${result.reason}</div>
+     <div><strong>Remaining:</strong> $${((demoBudget.limit - demoBudget.committed)/100).toFixed(2)}</div>
+     <div><strong>Requested:</strong> $${(amount/100).toFixed(2)}</div>
+    </div>
+   `;
+  }
+ } catch (e) {
+  resultDiv.innerHTML = `<div class="status-bar danger">Error: ${e.message}</div>`;
+ }
+
+ updateDemoDisplay();
+}
+
+function resetDemo() {
+ demoTenant(true);  // a new demo tenant: the next run creates a fresh $10 budget on the server
+ demoBudget = { limit: 1000, committed: 0, reserved: 0, remaining: 1000, reservationId: null };
+ document.getElementById('decisionResult').innerHTML = '';
+ updateDemoDisplay();
+}
+
+async function loadBudgets() {
+ const tenant = getTenant();
+ const container = document.getElementById('budgetList');
+ currentTenant = tenant;
+
+ if (!tenant) {
+  container.innerHTML = '<div class="empty-state">Enter a tenant ID above to view budgets</div>';
+  clearStats();
+  return;
+ }
+
+ container.innerHTML = '<div class="loading">Loading budgets for ' + tenant + '...</div>';
+
+ try {
+  const data = await api('GET', '');  // no trailing slash: /fabric/budgets/ is not a route
+  const budgets = data.budgets || [];
+
+  if (budgets.length === 0) {
+   container.innerHTML = '<div class="empty-state">No budgets found for this tenant. Create one to get started.</div>';
+   clearStats();
+   return;
+  }
+
+  const totalLimit = budgets.reduce((s, b) => s + (b.limit_cents || 0), 0);
+  const totalSpent = budgets.reduce((s, b) => s + (b.spent_cents || 0), 0);
+  const totalReserved = budgets.reduce((s, b) => s + (b.reserved_cents || 0), 0);
+  const totalRemaining = budgets.reduce((s, b) => s + (b.remaining_cents || 0), 0);
+  const utilization = totalLimit > 0 ? (totalSpent / totalLimit * 100) : 0;
+
+  document.getElementById('stat-limit').textContent = '$' + (totalLimit / 100).toFixed(2);
+  document.getElementById('stat-committed').textContent = '$' + (totalSpent / 100).toFixed(2);
+  document.getElementById('stat-reserved').textContent = '$' + (totalReserved / 100).toFixed(2);
+  document.getElementById('stat-remaining').textContent = '$' + (totalRemaining / 100).toFixed(2);
+  document.getElementById('stat-utilization').textContent = utilization.toFixed(1) + '%';
+  document.getElementById('stat-status').textContent = budgets[0]?.status || '-';
+
+  const utilClass = utilization > 80 ? 'util-high' : utilization > 50 ? 'util-medium' : 'util-low';
+  document.getElementById('utilFill').style.width = Math.min(utilization, 100) + '%';
+  document.getElementById('utilFill').className = 'utilization-fill ' + utilClass;
+
+  lastBudgets = budgets;
+  container.innerHTML = budgets.map(b => {
+   const util = b.utilization_pct || 0;
+   const statusClass = b.status === 'active' ? 'status-active' : b.status === 'warning' ? 'status-warning' : b.status === 'frozen' ? 'status-frozen' : 'status-exhausted';
+   return `
+    <div class="budget-card" data-cain-click="selectBudget" data-cain-arg="${b.budget_id}" data-budget-id="${b.budget_id}">
+     <div class="budget-card-header">
+      <div>
+       <div class="budget-name">${b.name || 'Unnamed'}</div>
+       <div class="budget-meta">${b.budget_id.substring(0, 16)}... | ${b.scope}</div>
+      </div>
+      <span class="status-badge ${statusClass}">${b.status}</span>
+     </div>
+     <div style="display: flex; justify-content: space-between; margin-top: 8px; font-size: 0.85rem; color: var(--text-dim);">
+      <span>$${((b.limit_cents || 0)/100).toFixed(2)} limit</span>
+      <span>$${((b.remaining_cents || 0)/100).toFixed(2)} remaining</span>
+     </div>
+     <div class="utilization-bar">
+      <div class="utilization-fill ${util > 80 ? 'util-high' : util > 50 ? 'util-medium' : 'util-low'}" style="width: ${Math.min(util, 100)}%"></div>
+     </div>
+    </div>
+   `;
+  }).join('');
+
+ } catch (e) {
+  container.innerHTML = '<div class="empty-state">Error loading budgets: ' + e.message + '</div>';
+  clearStats();
+ }
+}
+
+// Clicking a card shows that budget's own figures in the tiles above. Before
+// 2026-09-27 the cards called a selectBudget that did not exist.
+let lastBudgets = [];
+function selectBudget(id) {
+ const b = lastBudgets.find(x => x.budget_id === id); if (!b) return;
+ document.querySelectorAll('.budget-card').forEach(el => el.classList.toggle('selected', el.getAttribute('data-budget-id') === id));
+ const util = b.limit_cents ? (b.spent_cents || 0) / b.limit_cents * 100 : 0;
+ document.getElementById('stat-limit').textContent = '$' + ((b.limit_cents || 0) / 100).toFixed(2);
+ document.getElementById('stat-committed').textContent = '$' + ((b.spent_cents || 0) / 100).toFixed(2);
+ document.getElementById('stat-reserved').textContent = '$' + ((b.reserved_cents || 0) / 100).toFixed(2);
+ document.getElementById('stat-remaining').textContent = '$' + ((b.remaining_cents || 0) / 100).toFixed(2);
+ document.getElementById('stat-utilization').textContent = util.toFixed(1) + '%';
+ document.getElementById('stat-status').textContent = b.status || '-';
+ document.getElementById('utilFill').style.width = Math.min(util, 100) + '%';
+}
+
+function clearStats() {
+ ['stat-limit', 'stat-committed', 'stat-reserved', 'stat-remaining', 'stat-utilization', 'stat-status'].forEach(id => {
+  document.getElementById(id).textContent = '-';
+ });
+ document.getElementById('utilFill').style.width = '0%';
+}
+
+function showCreateModal() {
+ document.getElementById('createModal').classList.add('show');
+}
+
+function hideCreateModal() {
+ document.getElementById('createModal').classList.remove('show');
+}
+
+async function createBudget() {
+ const name = document.getElementById('create-name').value;
+ const scope = document.getElementById('create-scope').value;
+ const limit = parseFloat(document.getElementById('create-limit').value) * 100;
+ const period = document.getElementById('create-period').value;
+
+ if (!name || !limit) {
+  alert('Name and limit are required');
+  return;
+ }
+
+ try {
+  await api('POST', '/', { name, scope, limit_cents: limit, period, hard_limit: true });
+  hideCreateModal();
+  loadBudgets();
+ } catch (e) {
+  alert('Error creating budget: ' + e.message);
+ }
+}
+
+document.getElementById('tenant-id').addEventListener('keypress', function(e) {
+ if (e.key === 'Enter') loadBudgets();
+});
+
+updateDemoDisplay();
+</script>
+
+<script>
+/* cain: delegated clicks for markup built at runtime (inline handlers do not run under the CSP) */
+document.addEventListener('click', function (e) {
+ var t = e.target.closest('[data-cain-click],[data-cain-remove-parent]');
+ if (!t) return;
+ if (t.hasAttribute('data-cain-remove-parent')) { t.parentElement.remove(); return; }
+ var fn = window[t.getAttribute('data-cain-click')];
+ if (typeof fn !== 'function') return;
+ var args = [t.getAttribute('data-cain-arg')];
+ if (t.hasAttribute('data-cain-arg2')) args.push(t.getAttribute('data-cain-arg2'));
+ fn.apply(t, args);
+});
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { runDemo('allow'); });
+ on('h2', 'click', function (event) { runDemo('deny'); });
+ on('h3', 'click', function (event) { resetDemo(); });
+ on('h4', 'change', function (event) { loadBudgets(); });
+ on('h5', 'click', function (event) { showCreateModal(); });
+ on('h6', 'click', function (event) { loadBudgets(); });
+ on('h7', 'click', function (event) { hideCreateModal(); });
+ on('h8', 'click', function (event) { createBudget(); });
+})();
+</script>
+</body>
+</html>

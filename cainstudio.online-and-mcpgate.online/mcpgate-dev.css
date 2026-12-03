@@ -1,0 +1,176 @@
+/* mcpgate.online developer theme (owner directive 2026-11-11): dark IDE/terminal look with teal accents, docs layout.
+   Deliberately unlike cainstudio.online and clawx.click; the only red is the CAIN-42 mark. */
+:root{
+ --bg:#0b0f14;--bg2:#10161d;--panel:#121a23;--panel2:#17212c;--line:#22303e;--line2:#1b2631;
+ --ink:#d6e2ee;--ink2:#9fb1c3;--muted:#6f8396;--accent:#2dd4bf;--accent2:#5eead4;--link:#67e8f9;
+ --ok:#34d399;--warn:#fbbf24;--bad:#f87171;--na:#94a3b8;
+ --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+ --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body.mg{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--sans)}
+.mg a{color:var(--link);text-decoration:none}.mg a:hover{text-decoration:underline}
+.mg code{font:13px var(--mono);background:var(--panel2);border:1px solid var(--line2);border-radius:4px;padding:1px 5px;color:var(--accent2)}
+.mg-wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.mg-skip{position:absolute;left:-9999px}.mg-skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:6px;z-index:9}
+
+.mg-net{background:#070a0e;border-bottom:1px solid var(--line2);font:12px var(--mono);color:var(--muted)}
+.mg-net .mg-wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.mg .c42-sites{display:flex;gap:6px;flex-wrap:wrap}
+.mg .c42-sites a{color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+.mg .c42-sites a small{color:var(--muted)}
+.mg .c42-sites a[aria-current]{border-color:var(--accent);color:var(--accent2)}
+
+.mg-head{position:sticky;top:0;z-index:40;background:rgba(11,15,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.mg-head-in{display:flex;align-items:center;gap:22px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.mg-brand{display:flex;align-items:center;gap:9px;color:var(--ink)!important;font:600 17px var(--mono)}
+.mg-tag{font:11px var(--mono);color:var(--muted)}
+.mg-nav{display:flex;gap:2px;flex-wrap:wrap}
+.mg-nav a{color:var(--ink2);font-size:13.5px;padding:6px 10px;border-radius:6px}
+.mg-nav a:hover{background:var(--panel2);color:var(--ink);text-decoration:none}
+.mg-head-r{margin-left:auto;display:flex;gap:10px;align-items:center}
+.mg-pill{font:12px var(--mono);color:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.mg-pill.ok{border-color:#1f6f5a;color:var(--ok)}.mg-pill.warn{border-color:#7a5d14;color:var(--warn)}.mg-pill.bad{border-color:#7a2626;color:var(--bad)}
+.mg-btn{display:inline-block;background:var(--accent);color:#04201c!important;font:600 13.5px var(--sans);padding:8px 14px;border-radius:7px;border:1px solid var(--accent);cursor:pointer;white-space:nowrap}
+.mg-btn:hover{background:var(--accent2);text-decoration:none!important}
+.mg-btn.ghost{background:transparent;color:var(--accent2)!important}
+.mg-btn[disabled]{opacity:.6;cursor:default}
+
+@keyframes mg-rot{to{transform:rotate(360deg)}}
+.mg-spin{animation:mg-rot 10s linear infinite;flex:none}
+.mg-spin-s{width:18px;height:18px;margin-right:9px;vertical-align:-3px}
+@media (prefers-reduced-motion:reduce){.mg-spin{animation:none}}
+
+.mg-hero{padding:44px 0 26px;background:radial-gradient(900px 340px at 75% 0%,rgba(45,212,191,.10),transparent 70%)}
+.mg-hero-in{display:grid;grid-template-columns:1fr 240px;gap:36px;align-items:center}
+.mg-kicker{font:13px var(--mono);color:var(--accent);margin:0 0 10px}
+.mg-hero h1{font:700 40px/1.12 var(--sans);margin:0 0 14px;letter-spacing:-.5px;color:#f1f6fb}
+.mg-hero h1 span{color:var(--accent2)}
+.mg-lede{color:var(--ink2);max-width:760px;font-size:16px;margin:0 0 18px}
+.mg-cta{display:flex;gap:10px;flex-wrap:wrap}
+.mg-mark{width:220px;height:auto;display:block;filter:drop-shadow(0 0 30px rgba(239,10,34,.35))}
+.mg-term{margin-top:26px;background:#05080b;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.mg-term-bar{display:flex;gap:6px;align-items:center;padding:8px 12px;background:#0d131a;border-bottom:1px solid var(--line2);font:12px var(--mono);color:var(--muted)}
+.mg-term-bar i{width:10px;height:10px;border-radius:50%;background:#2a3542;display:inline-block}
+.mg-term-bar span{margin-left:8px}
+.mg-term pre{margin:0;padding:14px 16px;font:12.5px/1.6 var(--mono);color:var(--ink);overflow-x:auto}
+.mg-term .c{color:var(--muted)}.mg-term .k{color:var(--accent)}
+.mg-fine{font-size:12.5px;color:var(--muted);margin:8px 0}
+
+.mg-layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:34px;padding-top:10px}
+/* A single long code line must never set the page's minimum width. Without this the grid's
+   auto minimum resolves to the widest <pre>, the content column grows past the phone screen,
+   and every section is clipped at the right edge instead of wrapping. */
+.mg-main,.mg-sec,.mg-two,.mg-three,.mg-card,.mg-panel,.mg-code,.mg-term,.mg-out,.mg-scroll,
+.mg-tabs,.mg-row,.mg-diagram{min-width:0}
+.mg-code,.mg-code pre,.mg-term,.mg-term pre,.mg-diagram,.mg-table,.mg-scroll{max-width:100%}
+.mg-out{overflow-x:auto}
+.mg-row{min-width:0;align-items:center}
+.mg-row select,.mg-row input{min-width:0;flex:1 1 auto;max-width:100%}
+.mg-side nav{position:sticky;top:76px;font-size:13px;border-left:1px solid var(--line);padding-left:14px}
+.mg-side p{font:11px var(--mono);text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin:14px 0 4px}
+.mg-side a{display:block;color:var(--ink2);padding:3px 0}
+.mg-side a.on{color:var(--accent2)}
+
+.mg-sec{padding:26px 0 8px;scroll-margin-top:80px;border-bottom:1px solid var(--line2)}
+.mg-sec h2{font:650 22px var(--sans);margin:0 0 10px;color:#f1f6fb;display:flex;align-items:center}
+.mg-sec h3{font:600 15px var(--sans);margin:0 0 8px;color:#e8f0f7}
+.mg-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mg-three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mg-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--ink)}
+a.mg-card:hover{border-color:var(--accent);text-decoration:none}
+.mg-card p{color:var(--ink2);margin:0 0 6px;font-size:14px}
+.mg-card ul{margin:0;padding-left:18px;color:var(--ink2);font-size:14px}.mg-card li{margin:0 0 6px}
+.mg-here{border-color:var(--accent)}.mg-here small{font:11px var(--mono);color:var(--accent)}
+.mg-diagram{background:#05080b;border:1px solid var(--line);border-radius:10px;padding:14px;font:12px/1.35 var(--mono);color:var(--accent2);overflow-x:auto}
+.mg-steps{margin:0;padding-left:22px;color:var(--ink2)}.mg-steps li{margin:0 0 10px}.mg-steps b{color:var(--ink)}
+
+.mg-tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:12px 0 0}
+.mg-tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--ink2);font:500 13.5px var(--sans);padding:8px 12px;cursor:pointer}
+.mg-tabs button[aria-selected=true]{color:var(--accent2);border-bottom-color:var(--accent)}
+.mg-panel{background:var(--panel);border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;padding:14px 16px}
+.mg-panel p{color:var(--ink2);margin:0 0 10px;font-size:14px}
+.mg-route{display:inline-block;font:12px var(--mono);color:var(--accent);border:1px solid #1f4e48;border-radius:5px;padding:0 6px;margin-left:4px}
+.mg-row{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.mg select,.mg textarea,.mg input{background:#070b10;color:var(--ink);border:1px solid var(--line);border-radius:7px;font:13px var(--mono);padding:7px 9px}
+.mg textarea{width:100%;resize:vertical}
+.mg-out{margin-top:10px;font-size:13.5px}
+.mg-out table,.mg-table{width:100%;border-collapse:collapse;font-size:13px}
+.mg-out td,.mg-out th,.mg-table td,.mg-table th{border-bottom:1px solid var(--line2);padding:6px 8px;text-align:left;vertical-align:top}
+.mg-table th{color:var(--muted);font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.5px}
+.mg-scroll{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.mg-st{display:inline-block;font:600 11px/1.6 var(--mono);padding:0 7px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.mg-st.ok{color:var(--ok)}.mg-st.warn{color:var(--warn)}.mg-st.bad{color:var(--bad)}.mg-st.na{color:var(--na)}
+.mg-lim{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+
+.mg-code{background:#05080b;border:1px solid var(--line);border-radius:10px;margin:12px 0;overflow:hidden}
+.mg-code-h{display:flex;justify-content:space-between;align-items:center;padding:6px 12px;background:#0d131a;border-bottom:1px solid var(--line2);font:12px var(--mono);color:var(--muted)}
+.mg-code pre{margin:0;padding:12px 14px;font:12.5px/1.55 var(--mono);color:var(--ink);overflow-x:auto}
+.mg-copy{background:none;border:1px solid var(--line);color:var(--ink2);border-radius:5px;font:11px var(--mono);padding:1px 8px;cursor:pointer}
+.mg-copy:hover{border-color:var(--accent);color:var(--accent2)}
+
+.mg-foot{margin-top:40px;background:#070a0e;border-top:1px solid var(--line);padding:26px 0;font-size:13.5px;color:var(--ink2)}
+.mg-foot-top{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line2);padding-bottom:14px;margin-bottom:14px}
+.mg-foot-top p{margin:0;max-width:880px}
+.mg-foot-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.mg-foot h4{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.7px;color:#e8f0f7;margin:0 0 6px}
+.mg-foot a{display:block;color:var(--ink2);padding:2px 0}
+
+@media (max-width:980px){
+ .mg-layout{grid-template-columns:minmax(0,1fr)}.mg-side{display:none}
+ .mg-hero-in{grid-template-columns:1fr}.mg-mark{width:150px;margin:0 auto}
+ .mg-hero h1{font-size:30px}
+ .mg-two,.mg-three{grid-template-columns:1fr}
+ .mg-foot-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mg-head-r{margin-left:0}
+ .mg-wrap{padding:0 16px}
+}
+
+/* Phones: one clear column, stacked full-width controls, nothing clipped. */
+@media (max-width:640px){
+ .mg-head{position:static}
+ .mg-head-in{gap:8px 14px;padding-top:8px;padding-bottom:8px}
+ .mg-net .mg-wrap{gap:8px 10px;padding-top:5px;padding-bottom:5px}
+ .mg-brand{font-size:15px}
+ .mg-tag{display:none}
+ .mg-head-r{margin-left:0;flex-wrap:wrap;width:100%;gap:8px}
+ .mg-head-r .mg-pill{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+ .mg-hero{padding:26px 0 18px}
+ .mg-hero h1{font-size:25px;letter-spacing:-.3px}
+ .mg-lede{font-size:15px}
+ .mg-mark{width:120px}
+ .mg-cta{display:grid;grid-template-columns:1fr;gap:8px}
+ .mg-cta .mg-btn{width:100%;text-align:center}
+ /* Button rows written as inline links in a paragraph become tidy full-width rows. */
+ .mg-sec > p .mg-btn{display:block;width:100%;text-align:center;margin:0 0 8px}
+ .mg-sec > p .mg-btn:last-child{margin-bottom:0}
+ .mg-tabs{display:grid;grid-template-columns:1fr;gap:0}
+ .mg-tabs button{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line2);border-left:2px solid transparent}
+ .mg-tabs button[aria-selected=true]{border-left-color:var(--accent);border-bottom-color:var(--line2)}
+ .mg-panel{border-radius:0 0 10px 10px}
+ .mg-sec{padding:22px 0 6px}
+ .mg-sec h2{font-size:19px}
+ .mg-steps{padding-left:18px}
+ .mg-diagram{font-size:10.5px;padding:10px}
+ /* 75-product cards: one per row instead of two cramped ones with broken lines. */
+ .mg .a75l{margin:14px 0;padding:14px 14px}
+ .mg .a75l-grid{grid-template-columns:1fr}
+ .mg .a75l-card{padding:10px 12px}
+ .mg .a75l-card b{font-size:13.5px}
+ .mg .a75l-card span{font-size:11.5px}
+ .mg-foot-cols{grid-template-columns:1fr 1fr;gap:14px}
+ .mg-foot-top{flex-direction:column;gap:8px}
+ /* The signed claims register is a 3-column table; on a phone each row becomes its own card. */
+ #mg-claims table,#mg-claims tbody,#mg-claims tr,#mg-claims td,#mg-claims th{display:block;width:100%}
+ #mg-claims tr:first-child{display:none}
+ #mg-claims tr{border:1px solid var(--line);border-radius:9px;background:var(--panel);padding:10px 12px;margin:0 0 10px}
+ #mg-claims td{border:0;padding:0;margin:0 0 6px;font-size:13px}
+ #mg-claims td:last-child{margin-bottom:0}
+ #mg-claims td:first-child{font:600 11px/1.6 var(--mono);letter-spacing:.04em;color:var(--accent2);word-break:break-word}
+ #mg-claims td:nth-child(2){margin:2px 0 8px}
+ .mg [aria-label="CAIN-42 canonical definition"]{padding:10px 12px!important}
+ .mg [aria-label="CAIN-42 canonical definition"] > div{gap:8px!important;align-items:flex-start}
+ .mg [aria-label="CAIN-42 canonical definition"] strong{font-size:14px!important}
+ .mg [aria-label="CAIN-42 canonical definition"] span{font-size:12.5px!important}
+}

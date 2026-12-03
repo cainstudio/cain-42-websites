@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.loss.snapshot.v1",
+ "evolution": "E427-L",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T16:37:44Z",
+ "verdict": "AGENT_LOSS_DEGRADATION_AND_RECOVERY_SUPPORTED",
+ "headline": {
+  "loss_curve": [
+   24,
+   15,
+   3,
+   3
+  ],
+  "loss_curve_salt2": [
+   24,
+   15,
+   8,
+   1
+  ],
+  "replacement": [
+   24,
+   24
+  ],
+  "persistence": [
+   24,
+   24
+  ],
+  "solo": [
+   24,
+   24
+  ],
+  "memory_entries": 21,
+  "probes": "6/6",
+  "model_calls": 0
+ },
+ "doctrine": "Capability loss follows missing content, not missing agents. With the library intact, three dead agents change nothing; with a field missing, the colony loses the tasks that need it; replace the field's content and the capability returns exactly.",
+ "hypotheses": {
+  "H1_equal_content_parity": "SUPPORTED",
+  "H2_monotone_degradation": "SUPPORTED",
+  "H3_one_field_boundary": "SUPPORTED",
+  "H4_replacement": "SUPPORTED",
+  "H5_persistence": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000593",
+ "seal_number": 593,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "5ce1f92326bb531849b20c126d8162bb0d9f906a38d1fb09aadb2a59582bb7e4",
+ "bundle": "https://clawx.click/evidence/e427-loss-2026-11-27/",
+ "verifier_checks": "341/341",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm; deterministic arithmetic, not LLM agents; 0 model calls.",
+  "Agent loss is modelled by removing its field's macros, not by killing an OS process.",
+  "PERSIST_3_DEAD is arithmetically identical to LOSS_0, by construction.",
+  "One host; two salts; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

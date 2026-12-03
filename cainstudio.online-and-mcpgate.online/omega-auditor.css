@@ -1,0 +1,28 @@
+/* OMEGA Auditor — homepage-native, browser-side seal verification. */
+#omega-auditor{position:relative;z-index:55;background:linear-gradient(180deg,#070b14,#0b1220 55%,#120a0e);border-bottom:1px solid rgba(255,42,61,.55);color:#e8eefc;font:14px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:18px 16px}
+#omega-auditor .oa-wrap{max-width:1120px;margin:0 auto}
+#omega-auditor .oa-kicker{display:inline-flex;gap:8px;align-items:center;background:#ef4444;color:#fff;font-weight:900;font-size:10.5px;letter-spacing:.12em;padding:3px 9px;border-radius:4px;text-transform:uppercase}
+#omega-auditor h2{font-size:clamp(20px,2.6vw,30px);line-height:1.12;margin:10px 0 6px;color:#fff}
+#omega-auditor .oa-lead{color:#c7d4ee;max-width:82ch;margin:0 0 12px}
+#omega-auditor .oa-lead b{color:#fff}
+#omega-auditor .oa-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 8px}
+#omega-auditor select{background:#0b1220;color:#e8eefc;border:1px solid #334155;border-radius:6px;padding:8px 10px;font:600 13px/1.2 ui-monospace,Menlo,Consolas,monospace;max-width:100%}
+#omega-auditor button{cursor:pointer;border:1px solid #ef4444;background:#1a0b0f;color:#fff;font-weight:800;border-radius:6px;padding:9px 14px;font-size:13px}
+#omega-auditor button:hover{background:#2a1016}
+#omega-auditor button.oa-secondary{border-color:#334155;background:#0b1220;color:#c7d4ee;font-weight:700}
+#omega-auditor button:disabled{opacity:.55;cursor:wait}
+#omega-auditor .oa-status{font:800 12px/1.2 ui-monospace,Menlo,Consolas,monospace;padding:4px 8px;border-radius:4px;border:1px solid #334155;color:#c7d4ee}
+#omega-auditor .oa-status.ok{color:#bbf7d0;border-color:#22c55e;background:#0b2a1a}
+#omega-auditor .oa-status.bad{color:#fecaca;border-color:#ef4444;background:#2a0b10}
+#omega-auditor .oa-status.warn{color:#fde68a;border-color:#f59e0b;background:#2a1e0b}
+#omega-auditor ol.oa-log{list-style:none;margin:8px 0 0;padding:0;border:1px solid #1e293b;border-radius:8px;overflow:hidden;background:#060a12}
+#omega-auditor ol.oa-log li{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:8px 10px;border-top:1px solid #111c2e;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace;color:#c7d4ee}
+#omega-auditor ol.oa-log li:first-child{border-top:0}
+#omega-auditor ol.oa-log .oa-pill{font-weight:900;font-size:10px;letter-spacing:.06em;text-align:center;border-radius:3px;padding:2px 4px;height:fit-content}
+#omega-auditor .oa-pass{background:#0b2a1a;color:#86efac;border:1px solid #22c55e}
+#omega-auditor .oa-fail{background:#2a0b10;color:#fecaca;border:1px solid #ef4444}
+#omega-auditor .oa-note{background:#0b1220;color:#c7d4ee;border:1px solid #334155}
+#omega-auditor .oa-foot{color:#8fa3c8;font-size:11.5px;margin:10px 0 0;max-width:92ch}
+#omega-auditor .oa-foot a{color:#86efac}
+#omega-auditor .oa-meta{color:#93c5fd;font-size:11.5px;margin-top:4px;font-family:ui-monospace,Menlo,Consolas,monospace}
+@media(max-width:640px){#omega-auditor{padding:14px 10px}#omega-auditor ol.oa-log li{grid-template-columns:64px 1fr;font-size:11.5px}}

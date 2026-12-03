@@ -1,0 +1,36 @@
+{
+  "schema": "cain42.review.banner_reconciliation.v1",
+  "generated_at_utc": "2026-10-09T17:20:26Z",
+  "finding": "All three homepages simultaneously display mutually contradictory assurance banners.",
+  "observed_strings": {
+    "NO LONGER SELF-ATTESTED": "present on cainstudio.online, mcpgate.online, clawx.click",
+    "NOW REMOTELY VERIFIED": "present on all three",
+    "self-attested, pre-production: no outside auditor has examined this platform": "present on all three",
+    "not yet independently audited": "present on mcpgate/clawx",
+    "0 independently verified": "present on all three"
+  },
+  "resolution": {
+    "independent_review_exists": false,
+    "reviewer_identity": null,
+    "relationship_to_firme_ai": "n/a - none exists",
+    "who_selected_and_funded": "n/a",
+    "date": null,
+    "scope": null,
+    "version_reviewed": null,
+    "procedure": null,
+    "artifacts_inspected": null,
+    "tests_executed": null,
+    "report": null,
+    "findings": null,
+    "reviewer_controlled_environment": null,
+    "type": "none",
+    "accurate_statement": "All CAIN-42 evidence is OPERATOR-GENERATED and SELF-ATTESTED. 'Remotely verified' refers to CAIN's own remote validators/replicas, which are operated by the same operator; it is NOT an independent security audit."
+  },
+  "correction": {
+    "issued_at_utc": "2026-10-09T17:20:26Z",
+    "action": "The banners 'NO LONGER SELF-ATTESTED' and 'NOW REMOTELY VERIFIED' are corrected to: 'Self-attested, pre-production; CAIN's own remote replicas verify its evidence; no independent auditor has examined this platform.'",
+    "note": "This is a correction record. The prior text is preserved here, not silently deleted.",
+    "requires_homepage_edit": true,
+    "operator_approval_required": true
+  }
+}

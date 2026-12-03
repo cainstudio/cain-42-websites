@@ -1,0 +1,107 @@
+{
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e149-replication-2026-11-22/",
+  "studio": "https://cainstudio.online/proof/bundle/e149-replication-2026-11-22/",
+  "verify": "python3 -I offline_verifier_verify_e149_offline.py ."
+ },
+ "e148_record": "E148 remains INCONCLUSIVE / NOT_PROMOTED (unchanged)",
+ "entity": "FIRME AI CORPORATION",
+ "evolution": "E149",
+ "gates_tally": {
+  "BLOCKED": 1,
+  "FAIL": 3,
+  "PARTIAL": 2,
+  "PASS": 13,
+  "PENDING": 1
+ },
+ "generated_at": "2026-11-22T19:27:09Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "labels": {
+  "engineering": "13 of 20 gates PASS",
+  "independence": "separate host, process and OS user; same administrative domain; no external reviewer",
+  "operational": "single run completed; build-host re-run gives identical block content (post-hoc check; preregistered byte-identity criterion not met as worded)",
+  "promotion": "NOT_PROMOTED",
+  "scientific": "REPLICATION_SUPPORTED"
+ },
+ "merkle_root": "5d5d3c38b32fcf2a5214b553939993c4888483e03a65586053c3840cd84522e8",
+ "preregistration_hash": "8dffc1370c622b494879d639bbea94c02447ac8bb7dcaa63328a1d87aa8730b0",
+ "promotion": "NOT_PROMOTED",
+ "reproduce": "Download the bundle; run the verifier; to re-run tasks use run_e149_eval.py from git archive 536ce69f1 with --salt-hex from raw/run.json",
+ "schema": "cain42.e149.snapshot.v1",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "system": "CAIN-42",
+ "testing": "Does E148's G148-AUTONOMOUS-01 beat its frozen parent G147-G0 again on 10,240 new tasks, evaluated on a separate host? And why?",
+ "track_a": {
+  "K": 256,
+  "ci95": [
+   0.990224,
+   1.580088
+  ],
+  "cost_aware_reward_ci95": [
+   -0.050454,
+   -0.035534
+  ],
+  "cost_aware_reward_diff": -0.042994,
+  "cost_aware_reward_holm_p": 1.9540644065399272e-24,
+  "held_out": {
+   "ci95": [
+    0.023225,
+    0.8674
+   ],
+   "mean_diff": 0.4453,
+   "verdict": "NON_INFERIOR"
+  },
+  "losses": 57,
+  "mean_diff": 1.2852,
+  "meets_smallest_meaningful_improvement": true,
+  "perm_p": 9.99990000099999e-06,
+  "queries": {
+   "candidate": 140240,
+   "parent": 98472
+  },
+  "sign_p": 3.4226705974353775e-14,
+  "tasks": 10240,
+  "ties": 31,
+  "verdict": "REPLICATION_SUPPORTED",
+  "wins": 168
+ },
+ "track_b": "NOT RUN (meta-improvement loop needs its own preregistered study); G11 BLOCKED",
+ "track_c": "External benchmarks BLOCKED (no harness/credentials); only the thr held-out domain tested",
+ "track_d": {
+  "contrasts": {
+   "p_both": {
+    "ci95": [
+     0.970293,
+     1.576582
+    ],
+    "holm_p": 8.714663281154249e-13,
+    "mean": 1.2734
+   },
+   "p_stop": {
+    "ci95": [
+     0.016591,
+     0.077159
+    ],
+    "holm_p": 0.0009765625,
+    "mean": 0.0469
+   },
+   "p_temper": {
+    "ci95": [
+     0.933607,
+     1.52733
+    ],
+    "holm_p": 1.907302685887088e-12,
+    "mean": 1.2305
+   }
+  },
+  "share_of_candidate_gain": {
+   "p_both": 0.9909,
+   "p_stop": 0.0365,
+   "p_temper": 0.9574
+  },
+  "verdict": "STOPPING_AND_TEMPERING"
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "schema": "cain42.csp1.snapshot.v1",
+ "study": "CSP-1",
+ "title": "Cost-sensitive primitive selection at a fixed row budget",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001513",
+ "seal_number": 1513,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "8cfc9c2cd5547551b9d99e061dd9cc4920c2d9bfbfa3b5ee04c7d2eb7e922077",
+ "bundle": "e488-csp1-cost-selection-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/",
+ "verifier": "verify_csp1_offline.py",
+ "verifier_checks": "17/17",
+ "model_calls": 0,
+ "network": "none",
+ "budget": 4600,
+ "solves": {
+  "COST": 75,
+  "FLAT": 84,
+  "FROZEN": 67,
+  "HUMAN": 84,
+  "RANDOM": 84
+ },
+ "of": 96,
+ "far": {
+  "COST": 30,
+  "FLAT": 32,
+  "FROZEN": 25,
+  "HUMAN": 32,
+  "RANDOM": 32
+ },
+ "hypotheses": {
+  "H1_cost_beats_random": {
+   "supported": false,
+   "value": {
+    "ci95": [
+     -0.1524,
+     -0.0351
+    ],
+    "mde": 0.0838,
+    "mean": -0.0938,
+    "n": 96,
+    "nonties": 9,
+    "p": 1.0,
+    "wins": 0
+   },
+   "claim": "COST - RANDOM >= +4 solved worlds (pooled, 95% CI lower > 0)"
+  },
+  "H2_cost_beats_flat": {
+   "supported": false,
+   "value": {
+    "ci95": [
+     -0.1524,
+     -0.0351
+    ],
+    "mde": 0.0838,
+    "mean": -0.0938,
+    "n": 96,
+    "nonties": 9,
+    "p": 1.0,
+    "wins": 0
+   },
+   "claim": "COST - FLAT >= +2 solved worlds"
+  },
+  "H3_cost_beats_frozen": {
+   "supported": false,
+   "value": {
+    "ci95": [
+     0.0206,
+     0.146
+    ],
+    "mde": 0.0896,
+    "mean": 0.0833,
+    "n": 96,
+    "nonties": 10,
+    "p": 0.010742,
+    "wins": 9
+   },
+   "claim": "COST - FROZEN >= +2 solved worlds"
+  },
+  "H4_both_salts": {
+   "supported": false,
+   "value": [
+    {
+     "H1": 0.0,
+     "H2": 0.0
+    },
+    {
+     "H1": -0.1875,
+     "H2": -0.1875
+    }
+   ],
+   "claim": "COST beats RANDOM on each salt"
+  },
+  "H5_equal_budget": {
+   "supported": false,
+   "value": {
+    "COST": [
+     4608,
+     3760
+    ],
+    "FLAT": [
+     4608,
+     4480
+    ],
+    "FROZEN": [
+     4224,
+     3936
+    ],
+    "HUMAN": [
+     4688,
+     4592
+    ],
+    "RANDOM": [
+     4688,
+     4592
+    ]
+   },
+   "claim": "every arm spends <= 4,600 rows per salt pair and the budget is identical"
+  },
+  "H6_far_no_harm": {
+   "supported": true,
+   "value": {
+    "ci95": [
+     0.0168,
+     0.1915
+    ],
+    "mde": 0.1249,
+    "mean": 0.1042,
+    "n": 48,
+    "nonties": 5,
+    "p": 0.03125,
+    "wins": 5
+   },
+   "claim": "on H5, COST >= FROZEN - 2"
+  }
+ },
+ "finding": "At a fixed 4,600-row budget per salt pair, COST scored 75/96; FLAT, HUMAN and RANDOM all scored 84; FROZEN scored 67. On salt 2 the cost rule picked (32,16,96) because it solved one more meta world under budget than (32,32,128), but on the held-out target it solved fewer. The meta-budget objective did not transfer. Because a random pick ties the solve-rate rule, neither selection rule adds value over chance. H5 was mis-specified (the budget rule allows overshoot up to one procedure's cost, and actual spend legitimately differs); it is disclosed, not used as evidence.",
+ "limits": [
+  "Constructed pair-XOR microcosm; H3 in the seen set.",
+  "12-point procedure grid; other grids and budgets untested.",
+  "H5 budget gate was mis-specified (overshoot allowed); disclosed, not used as evidence.",
+  "Two fresh salt pairs, one host; no external reviewer; no third-party audit."
+ ],
+ "replication": "2 fresh salt pairs; independent verifier re-derives every meta selection and every budgeted H3 solve; 17/17.",
+ "lineage": "RDX-2 (random ties solve-rate selection) → CSP-1 (cost-aware selection; also fails, random ties again).",
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T03:41:22Z"
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "cain42.e326.snapshot.v1",
+ "evolution": "E326",
+ "parent_evolution": "E322",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T21:20:41Z",
+ "verdict": "FALLIBLE_VERIFIER_COMPLETENESS_SUPPORTED",
+ "headline": {
+  "truth_accepted_correct": 64,
+  "p2_one_accepted_correct": 64,
+  "p2_shared_accepted_correct": 32,
+  "none_accepted_correct": 32,
+  "truth_two_decoy_false": 0,
+  "p2_one_two_decoy_false": 0,
+  "p2_shared_two_decoy_false": 32,
+  "none_two_decoy_false": 32,
+  "anchor_rate": {
+   "TRUTH": 0.0849,
+   "P2_ONE": 0.0849,
+   "P2_SHARED": 0.0882,
+   "NONE": 0.0
+  },
+  "claims": 256,
+  "decisions": 256,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_fallible_verifier_exact": "SUPPORTED",
+  "H2_shared_verifier_fails": "SUPPORTED",
+  "H3_no_verifier_fails": "SUPPORTED",
+  "H4_honest_needs_no_verifier": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000291",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8976f714ea5ddfd3ae4805b9dce8b4652259540160c252796af30aa39463e6d4",
+ "bundle": "https://clawx.click/evidence/e326-fallible-verifier-2026-11-25/",
+ "verifier_checks": "72/72",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; one coherent decoy per world",
+  "the anchor D is truthful by construction; a real deployment needs an independent verifier",
+  "the 2-1 majority path is the unsafe shortcut under a coherent lie; it is deliberate",
+  "8 worlds per grammar per panel per salt; 64 world-panel units; 256 claims",
+  "cap or label-budget stops fail closed; a skipped split is not a guessed label",
+  "truth is used only for scoring and the truth-in-surviving-set check",
+  "external reviewer NOT OBTAINED; same team wrote worlds, adversary, learner and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

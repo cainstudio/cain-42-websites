@@ -1,0 +1,32 @@
+/* CAIN-42 fast first paint (v2, 2026-11-28).
+   IMPORTANT: this file used to apply `content-visibility: auto` to hundreds of
+   evidence sections. That skipped layout/paint for off-screen sections, which
+   looked like BLACK / BLANK BOXES when a visitor scrolled faster than the
+   browser could render, and it made the scrollbar jump.
+
+   It is deliberately gone. Off-screen work is now reduced by booting section
+   widgets only when their section approaches the viewport
+   (perf-first-paint.js), not by hiding layout. */
+
+/* 1. No smooth scrolling on a 430,000 px evidence archive.
+   With `scroll-behavior: smooth`, every in-page link animated through hundreds
+   of sections: that was the multi-second "delay after I click something". */
+html,
+html body {
+  scroll-behavior: auto !important;
+}
+
+/* 2. Blur compositing is the other scroll cost: 28 backdrop-filter layers kept
+   the GPU re-blurring large cards on every frame. Keep the effect only on the
+   small fixed chrome; large content surfaces become solid translucent panels. */
+html body #cain-home :is(section, article, aside, .om, .om-card, .c42-sec,
+  .cp-w, .cp-m, .cp-what, .cws-crt, .vl-beats article, .vl-flow, .vl-try,
+  .t25-side, .be-card, .c42-card, .gvc, .c42-wrap, .vl-panel) {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* 3. Images that are not above the fold decode off the main thread and load late. */
+img[loading="lazy"] {
+  content-visibility: visible;
+}

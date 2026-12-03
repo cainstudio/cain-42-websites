@@ -1,0 +1,124 @@
+{
+ "schema": "cain42.e172.snapshot.v1",
+ "generated_at": "2026-11-24T12:07:50Z",
+ "evolution": "E172",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E172 \u2014 Improving the improvement process",
+ "answer": "CAIN-42 searched its own improvement process and selected a new policy (eval_size: 2x1 -> 6x2, holdout_frac: 0.0 -> 0.25, accept_margin: 0.01 -> 0.0, scope: singles -> pairs_first, compose: none -> greedy). On 40 fresh campaigns the improvements produced by the self-selected process scored +0.0672 vs the original process (95% CI [0.061376, 0.073101]; H1 SUPPORTED); fresh replication +0.0773 (H5 SUPPORTED). Second-order improvement demonstrated on constructed tasks (bounded; a designed policy space). Not general intelligence.",
+ "verdicts": {
+  "H0_process_changed": "SUPPORTED",
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "PASS",
+  "H4": "PASS",
+  "H5": "SUPPORTED"
+ },
+ "theta_change": {
+  "eval_size": [
+   "2x1",
+   "6x2"
+  ],
+  "holdout_frac": [
+   0.0,
+   0.25
+  ],
+  "accept_margin": [
+   0.01,
+   0.0
+  ],
+  "scope": [
+   "singles",
+   "pairs_first"
+  ],
+  "compose": [
+   "none",
+   "greedy"
+  ]
+ },
+ "headline": {
+  "H1": {
+   "n": 1440,
+   "mean_treat": 0.608753,
+   "mean_ctrl": 0.541514,
+   "mean_diff": 0.067239,
+   "ci95": [
+    0.061376,
+    0.073101
+   ],
+   "p_one_sided": 1.8547260590583486e-96,
+   "wins": 984,
+   "losses": 276,
+   "ties": 180,
+   "p_sign": 8.861347380562795e-94,
+   "cohen_dz": 0.5924,
+   "cluster_ci95_by_campaign": [
+    0.058873,
+    0.07547
+   ]
+  },
+  "H2": {
+   "n": 1440,
+   "mean_treat": 0.608753,
+   "mean_ctrl": 0.55353,
+   "mean_diff": 0.055223,
+   "ci95": [
+    0.049653,
+    0.060792
+   ],
+   "p_one_sided": 3.4610943643147e-75,
+   "wins": 834,
+   "losses": 245,
+   "ties": 361,
+   "p_sign": 6.809830463258821e-76,
+   "cohen_dz": 0.5121,
+   "cluster_ci95_by_campaign": [
+    0.045161,
+    0.065666
+   ]
+  },
+  "H5": {
+   "n": 720,
+   "mean_treat": 0.61289,
+   "mean_ctrl": 0.53561,
+   "mean_diff": 0.07728,
+   "ci95": [
+    0.069214,
+    0.085345
+   ],
+   "p_one_sided": 1.2471650332101902e-64,
+   "wins": 527,
+   "losses": 112,
+   "ties": 81,
+   "p_sign": 1.483484000827557e-65,
+   "cohen_dz": 0.6999,
+   "cluster_ci95_by_campaign": [
+    0.066901,
+    0.087183
+   ],
+   "campaigns": 20
+  },
+  "acceptance_rate": {
+   "theta0": 0.575,
+   "theta_star": 0.975,
+   "theta_random": 0.425
+  },
+  "meta_dev": {
+   "theta0_meta_dev_gain": 0.008210364087301584,
+   "theta_star_meta_dev_gain": 0.07777881696428571,
+   "rounds": 4
+  }
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e172-self-improved-process-2026-11-24/",
+  "merkle_root": "782393cd9bfd411fdb669dcf6b722607c3a954cd4b5131cfae745a876a6286bd",
+  "verifier": "16/16 checks passed"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_label": "OMEGA-000000123",
+ "limits": [
+  "starting point is the organism's own earlier, weaker (E165-era) improvement process, not today's best (E166)",
+  "designed policy space; the organism selects how to spend a fixed research budget, it does not write new process code",
+  "constructed tasks; one host; same team; $0, no model calls; external review NOT COMPLETED"
+ ]
+}

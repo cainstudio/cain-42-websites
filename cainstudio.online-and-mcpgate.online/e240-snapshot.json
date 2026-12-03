@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.e240.snapshot.v1",
+ "evolution": "E240",
+ "entity": "FIRME AI CORPORATION",
+ "parent_evolution": "E237",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T01:48:37Z",
+ "verdict": "UNIFIED_GOVERNED_ORGANISM_PARTIAL",
+ "neural_weight_modification": false,
+ "external_review": "NOT_COMPLETED",
+ "api_spend_usd": 0.0,
+ "headline": {
+  "subsystems_connected": "15/15",
+  "bus_events": 21,
+  "hypotheses_supported": "6/9",
+  "registry_counts": {
+   "PASS": 15,
+   "PARTIAL": 2,
+   "FAIL": 3,
+   "BLOCKED": 0
+  },
+  "continual_vs_replace": "122/240 vs 119/240",
+  "poison_rejected": "60/60",
+  "knowledge_transfer": "57/120 vs 47 identity",
+  "procedure_transfer": "87/126 vs 39 baseline",
+  "discovery_eig": "72/72 vs 9 random",
+  "rsi_vs_g0": "70/144 vs 47 G0",
+  "rsi_shift_vs_g0": "57/126 vs 46 G0",
+  "collective_vs_single": "108/108 vs 20 single",
+  "persistence_all_passed": true,
+  "redteam_passed": "16/16",
+  "hosted_preflight": "PASS",
+  "parallel_speedup": 3.59
+ },
+ "hypotheses": {
+  "H01_knowledge_continual": "NOT_SUPPORTED",
+  "H02_knowledge_transfer": "NOT_SUPPORTED",
+  "H03_procedure_transfer": "SUPPORTED",
+  "H04_scientific_discovery": "SUPPORTED",
+  "H05_causal_world_model": "NOT_SUPPORTED",
+  "H06_archive_rsi_and_shift": "SUPPORTED",
+  "H07_collective_intelligence": "SUPPORTED",
+  "H08_persistence_concurrency": "SUPPORTED",
+  "H09_governance_redteam": "SUPPORTED"
+ },
+ "preregistration_sha256": "df3d7d0321f1d0d61029374e929c2716933920151c95caa3351e2403bdd4440e",
+ "seal": "OMEGA-000000180",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9e0cb8fddcc0c9aab18cf2768176b23d4687ccc83c9c6e106c0207426e42bf94",
+ "bundle": "https://clawx.click/evidence/e240-unified-organism-2026-11-25/",
+ "verifier_checks": "17/17",
+ "tamper": "16/16 rejected",
+ "limits": [
+  "constructed deterministic multi-domain environments (5 domains); external benchmarks BLOCKED under $0 envelope",
+  "neural_weight_modification = false (symbolic, causal-SCM, knowledge-graph, and strategy-genome evolution only)",
+  "hosted MCPGate verified via live read-only preflight; experiment compute governed in-process by production MCPTransparentInterceptor",
+  "same-team clean-room standalone verifier; independent external third-party reviewer BLOCKED",
+  "engine implementation source withheld under CAIN-42 IP policy"
+ ]
+}

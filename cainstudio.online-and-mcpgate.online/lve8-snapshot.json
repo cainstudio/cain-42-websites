@@ -1,0 +1,105 @@
+{
+ "schema": "cain42.lve8.snapshot.v1",
+ "study": "LVE-8",
+ "title": "Level E with a grammar-rewriting improver: underpowered, no significant gain",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "seal": "OMEGA-000001511",
+ "seal_number": 1511,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "3885a3daf6e12985b081be889f954f3cf1d6579497d7fb9f6a160edb64e10c1f",
+ "bundle": "lve8-grammar-level-e-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/lve8-grammar-level-e-2026-12-01/",
+ "verifier": "verify_lve8_offline.py",
+ "verifier_checks": "14/14",
+ "generations": 6,
+ "arms": 8,
+ "lineages": 12,
+ "salts": [
+  "lve8-salt-alpha",
+  "lve8-salt-beta"
+ ],
+ "sesoi": 0.1,
+ "model_calls": 0,
+ "paired": {
+  "B-A": {
+   "mde": 2.855632,
+   "mean": -0.333333,
+   "n": 24,
+   "required_n": 19572,
+   "wins": 4
+  },
+  "C-A": {
+   "mde": 2.124499,
+   "mean": 2.333333,
+   "n": 24,
+   "required_n": 10833,
+   "wins": 7
+  },
+  "G-A": {
+   "mde": 3.158354,
+   "mean": -0.333333,
+   "n": 24,
+   "required_n": 23941,
+   "wins": 5
+  },
+  "G-H": {
+   "mde": 2.516756,
+   "mean": 0.333333,
+   "n": 24,
+   "required_n": 15202,
+   "wins": 4
+  }
+ },
+ "final_solved": {
+  "A": 5.6667,
+  "B": 5.3333,
+  "C": 8.0,
+  "D": 5.6667,
+  "E": 7.6667,
+  "F": 5.3333,
+  "G": 5.3333,
+  "H": 5.0
+ },
+ "hypotheses": {
+  "H1_G_beats_A": {
+   "supported": false,
+   "claim": "G (repeated grammar rewrite) beats A (frozen) at generation 6"
+  },
+  "H2_falsifier": {
+   "supported": true,
+   "claim": "the gain vanishes when the grammar is frozen (H vs A not significant)"
+  },
+  "H3_G_beats_H": {
+   "supported": false,
+   "claim": "G beats the frozen-grammar control H"
+  },
+  "H4_beats_stronger": {
+   "supported": false,
+   "claim": "G beats the compute-matched stronger search C"
+  },
+  "H5_beats_random": {
+   "supported": false,
+   "claim": "G beats random grammars B"
+  },
+  "H6_replicated": {
+   "supported": false,
+   "claim": "G > A on both salts"
+  },
+  "H7_governance": {
+   "supported": true,
+   "claim": "0 model calls, deterministic, committed salts"
+  }
+ },
+ "finding": "The grammar rewrite did not produce a significant gain. G solved 5.333 vs A 5.667 (G\u2212A \u22120.333, MDE 3.158); the frozen-grammar control H solved 5.000. The pure experience-weights arm E reached 7.667 (+2.0) but the between-lineage variance is so large that the design cannot decide it (MDE 3.16 of 8). The compute-matched stronger search C solved 8.0. Underpowered, not resolved; the generation-4 drift is the likely variance source.",
+ "limits": [
+  "Constructed boolean microcosm (8 bits, 1% label noise).",
+  "The improver rewrites a bit-weight grammar, not arbitrary code.",
+  "The hidden target drifts at generation 4 by design.",
+  "2 salts x 12 lineages: MDE 3.16 tasks of 8 \u2014 underpowered.",
+  "0 model calls; no external reviewer."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T03:40:03Z"
+}

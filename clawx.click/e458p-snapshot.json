@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.e458p.snapshot.v1",
+ "evolution": "E458-P",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:28:25Z",
+ "verdict": "CAUSE_SET_PROVENANCE_SUPPORTED",
+ "headline": {
+  "records": 48,
+  "quorum": 4,
+  "worlds_per_salt": 24,
+  "salt1": {
+   "mean_support": 4.0,
+   "mean_random_reproduction": 0.0,
+   "spans_two_plus": 24,
+   "replay_ok": 24,
+   "minimal_ok": 24,
+   "poison_wins": 24,
+   "poison_in_support": 24,
+   "poison_rejected": 24,
+   "verified_ok": 24
+  },
+  "salt2": {
+   "mean_support": 4.0,
+   "mean_random_reproduction": 0.0,
+   "spans_two_plus": 24,
+   "replay_ok": 24,
+   "minimal_ok": 24,
+   "poison_wins": 24,
+   "poison_in_support": 24,
+   "poison_rejected": 24,
+   "verified_ok": 24
+  },
+  "entries": 2448,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_sufficient_minimal": "SUPPORTED",
+  "H2_compression": "SUPPORTED",
+  "H3_selection": "SUPPORTED",
+  "H4_cross_agent": "SUPPORTED",
+  "H5_poison": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000763",
+ "seal_number": 763,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "bde380a68ffd1f77ba2203cba39081f02790c7b12c56b315696ce18ff55e58ec",
+ "bundle": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/",
+ "verifier_checks": "42/42",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed scored-record microcosm; deterministic arithmetic, not LLM agents.",
+  "The eligibility quorum is four, so a candidate's minimal support includes four of its records; the measured questions are sufficiency, minimality, selection, cross-agent composition and poison.",
+  "The decision is a mean score with a fixed tie-break; it is not a trained model.",
+  "The insider is a declared weak adversary (three false 100-score records on the weakest candidate).",
+  "One host; two committed salts; external reviewer NOT OBTAINED."
+ ]
+}

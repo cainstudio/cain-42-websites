@@ -1,0 +1,182 @@
+{
+ "schema": "cain42.meta.snapshot.v1",
+ "study": "META-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T14:43:30Z",
+ "verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL",
+ "seal": "OMEGA-000000937",
+ "seal_number": 937,
+ "merkle_root": "c23b435ccac56b1ac282be51d694000f65415054c6681e8525e85e9b49299626",
+ "bundle": "meta-meta-recursive-improvement-2026-11-29",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_cost_usd": 0.0,
+ "independent_reproduction": 0,
+ "finding": "Three independent research lineages, five generations each, on campaigns the search never saw. The inherited research process raised sealed accuracy from 0.72-0.74 to 0.83-0.86. Expanding the candidate space to residual compositions lifted the parity-XOR families from about 0.73 to 1.000 at a third of the fit cost. One further improvement of the selection process (an error-driven fallback) added 0.037-0.046 on all three lineages at 0.86x the marginal cost, replicated. A second application of the same mechanism did not improve again: the campaign plateaus, and that plateau is published. A hand-written constant pipeline scores 0.918-0.924 against 0.968-0.972 for the process-selected policy, so the gap is measured selection, not composition alone. Pooling three lineages' evidence at equal volume changed nothing. A SIGKILLed writer resumed with zero duplicates and zero lost records.",
+ "headline": {
+  "l1": {
+   "L0": [
+    0.7356,
+    0.8308
+   ],
+   "L1": [
+    0.7194,
+    0.8494
+   ],
+   "L2": [
+    0.7256,
+    0.8594
+   ]
+  },
+  "l2": {
+   "L0": [
+    0.7067,
+    0.7517,
+    1.0,
+    1.0
+   ],
+   "L1": [
+    0.77,
+    0.77,
+    1.0,
+    1.0
+   ],
+   "L2": [
+    0.7467,
+    0.77,
+    1.0,
+    1.0
+   ]
+  },
+  "l3": {
+   "L0": [
+    0.9322,
+    0.9717,
+    0.863
+   ],
+   "L1": [
+    0.9325,
+    0.9697,
+    0.863
+   ],
+   "L2": [
+    0.9228,
+    0.9683,
+    0.863
+   ]
+  },
+  "plateau": {
+   "L0": [
+    0.9717,
+    0.9678,
+    1.551
+   ],
+   "L1": [
+    0.9697,
+    0.9661,
+    2.159
+   ],
+   "L2": [
+    0.9683,
+    0.9644,
+    1.522
+   ]
+  },
+  "control": {
+   "L0": [
+    0.9183,
+    0.9717
+   ],
+   "L1": [
+    0.9225,
+    0.9697
+   ],
+   "L2": [
+    0.9242,
+    0.9683
+   ]
+  },
+  "collective": [
+   0.96694444,
+   0.96694444
+  ],
+  "transfer": [
+   1.0,
+   0.4875
+  ],
+  "process_transfer": {
+   "G1_atomic": 0.8303,
+   "G2_pipeline": 0.9272,
+   "G3_conditional": 0.9647
+  },
+  "efficiency": {
+   "L0": [
+    9.0,
+    2.67
+   ],
+   "L1": [
+    9.0,
+    2.67
+   ],
+   "L2": [
+    9.0,
+    2.67
+   ]
+  },
+  "persistence": {
+   "killed_worker": true,
+   "resumed": true,
+   "records": 40,
+   "expected": 40,
+   "duplicates": 0,
+   "lost": 0,
+   "identical": true,
+   "chain_ok": true
+  }
+ },
+ "hypotheses": {
+  "H1_level1_cognitive_gain": {
+   "verdict": "SUPPORTED"
+  },
+  "H2_level2_composed_capability": {
+   "verdict": "SUPPORTED"
+  },
+  "H3_level3_improver_improved": {
+   "verdict": "SUPPORTED"
+  },
+  "H4_compounding_second_step": {
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H5_inheritance_saves_work": {
+   "verdict": "SUPPORTED"
+  },
+  "H6_controls_fail": {
+   "verdict": "SUPPORTED"
+  },
+  "H7_persistence": {
+   "verdict": "SUPPORTED"
+  },
+  "H8_collective_vs_isolated": {
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H9_transfer_unfamiliar": {
+   "verdict": "SUPPORTED"
+  },
+  "H11_process_transfers": {
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H12_process_transfer_final_policy": {
+   "verdict": "SUPPORTED"
+  },
+  "H10_governance": {
+   "verdict": "SUPPORTED"
+  }
+ },
+ "links": {
+  "evidence": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+  "page": "/meta.html",
+  "verifier": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/verify_meta_offline.py",
+  "preregistration": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/META_PREREGISTRATION.json",
+  "deviations": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/META_DEVIATIONS.json"
+ }
+}

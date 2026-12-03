@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.pvr.snapshot.v1",
+ "evolution": "PVR",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "generated_at": "2026-11-28T22:34:45Z",
+ "finding": "An imperfect verifier: q cancels in the ranking (BUDGET_Q1 and BUDGET_Q are identical at every q), the ranking still beats never verifying at q=0.5, but the q-aware stop threshold HURTS at q=0.5 (238.67 vs 227.33; 225.33 vs 224.33) because the budget is not binding. The preregistered verdict is NOT_SUPPORTED; the mechanism is reported.",
+ "headline": {
+  "qs": [
+   1.0,
+   0.8,
+   0.5
+  ],
+  "budget": 60,
+  "claims": 60,
+  "q1_stop": 144.0,
+  "q08_stop": 190.0,
+  "q05_stop": 238.67,
+  "q1_never": 303.33,
+  "q08_never": 275.0,
+  "q05_never": 319.67,
+  "q05_stop_q": 238.67,
+  "q05_stop_q1": 227.33,
+  "q05_stop_q_s2": 225.33,
+  "q05_stop_q1_s2": 224.33,
+  "q_cancels": true
+ },
+ "seal": "OMEGA-000000844",
+ "seal_number": 844,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b60155e8cbcca65901192bc5695e21a84f15ba8604148ad807de1e35050cd4e8",
+ "verifier": "verify_pvr_offline.py",
+ "verifier_checks": "18/18",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "evidence": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/",
+ "model_calls": 0
+}

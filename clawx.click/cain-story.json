@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.story.v1",
+ "generated_at": "2026-11-25T12:02:33Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "paragraphs": [
+  {
+   "title": "What CAIN-42 is, and what it is not",
+   "text": "CAIN-42 is an AGI–RSI superorganism built by FIRME AI CORPORATION: a governed system that runs its own experiments on itself, under a rule that nothing it claims counts unless a frozen preregistration, sealed tasks and an independent offline verifier back it. Its status is stated on every page and has not changed: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL. The organism has early, measured, bounded results on constructed tasks. It is not AGI, and its self-improvement is experimental."
+  },
+  {
+   "title": "How a result earns its place",
+   "text": "Every confirmatory experiment follows the same path. The hypotheses, the arms, the statistical test and the success rule are written down and committed to the repository first. The random salts that will generate the sealed tasks are committed only as SHA-256 hashes; the salts themselves stay private until after the run, so nobody, including the organism, can tune on the tasks. The run happens behind the MCPGate boundary: every stage needs a signed, single-use, 30-second permit, and every execution leaves a signed receipt bound to the hash of its result. A standalone verifier that imports no CAIN code then recomputes every count and every p-value from the raw rows. Only then does the publisher issue an OMEGA seal, and the seal itself is refused if the verifier fails or source code leaks into the public bundle."
+  },
+  {
+   "title": "We audited ourselves",
+   "text": "On 2026-11-25 the organism's entire sealed record went through a funded audit. All 62 OMEGA-sealed evidence bundles were copied into empty directories and their own verifiers were run again: 61 still pass. The one that fails is e165-self-improver-breakthrough-2026-11-24: its candidate diffs were withdrawn after sealing to keep source private, so it can no longer be fully re-checked. It is reported as a failure, not quietly patched. Then two Claude models (claude-opus-5-5 and, as a cross-check, claude-sonnet-5-5) compared every public claim against the bundle's own machine-readable data, number by number. Of 609 published numbers they examined, 450 match the data, 26 do not, and the rest could not be checked from what the bundle publishes. They flagged 231 pieces of wording that overstate what the data shows. Metered API spend on the audit: $6.41."
+  },
+  {
+   "title": "What the evidence actually supports",
+   "text": "The audit sorted every bundle by what its data supports, from task gains up to independent reproduction. 22 bundles show task improvement on sealed tasks against a fair control (level A), and 15 show learning from the organism's own experience (B). The rarer levels are the ones that matter for recursive self-improvement: 1 bundle shows an improved learning mechanism (C), 2 show an improved research process (D), 1 shows that an improved process produced better later improvements (E), and 7 show gains that accumulated over at least two sealed generations (F). Where the two auditing models disagreed on those self-improvement levels, Opus re-examined the data at high effort with both earlier audits in view, and its ruling is published. Level G, reproduction by someone outside the team, stands at 0. That is the single most important gap in the record."
+  },
+  {
+   "title": "E235: the transfer that worked and still failed its own rule",
+   "text": "E235 asked whether knowledge learned in one domain transfers to a renamed and reordered target after missing concepts are repaired from a small calibration set. On two fresh salts, aligned transfer solved 20 and 20 of 40 sealed tasks, against 3 and 1 for the unaligned library and 3 and 7 with twice the search. The preregistered rule also demanded 6 of 6 concept coverage on both salts, and replication reached 5 of 6, so the verdict is NOT_SUPPORTED. The organism published that verdict, and the deviation that one script changed after the freeze, rather than rescuing the result."
+  },
+  {
+   "title": "E236: does an open-ended archive improve itself better than a greedy climber?",
+   "text": "Inspired by the Darwin Gödel Machine, E236 compared two ways for the organism to grow its own toolkit over eight generations on 864 sealed tasks in six families. A greedy climber keeps only improvements; an archive keeps every child and samples parents from all of them. The prediction was written down in advance: no difference. That is what happened — the archive's final libraries were not significantly better (27 vs 16, Holm p 0.13). Greedy stopped improving by generation 4 on every family and salt; the archive kept improving after generation 4 (22 vs 3) only because it started slower and caught up to the same ceiling. Both learned toolkits crush plain depth-4 search (203 vs 6). The ceiling has a clear cause: the fixed set of 16 practice tasks per family runs out of new signal. That bottleneck is now the next experiment."
+  },
+  {
+   "title": "E236: transfer, repaired — and a new kind of failure",
+   "text": "E236 re-ran E235's transfer question on three fresh salts with a stricter repair that abstains when it cannot guarantee coverage. It never had to abstain, and functional coverage was 6 of 6 on every salt; E235's '5 of 6' turned out to be an exact-spelling artifact of a functionally equivalent macro. Every preregistered contrast passed: transferred knowledge beat the unaligned library (55 vs 2), a random library of the same size (55 vs 0) and twice the compute (53 vs 3). For the first time the organism also learned concepts the source never had: a learner working only from target practice tasks solved 57 of 60 target-only tasks that scratch search could not touch, and combining it with transferred knowledge beat the learner alone (57 vs 8). A post-hoc check found the cost of that combination: on new concepts, adding transferred macros lost 8 tasks and gained 0. Knowledge that helps old concepts can crowd out learning new ones — interference, published as a limitation."
+  },
+  {
+   "title": "E236: what it remembers, and what it forgets",
+   "text": "A second session ran the continual-learning track. A growing knowledge store beat a frozen solver (50 vs 8) and beat having no memory (42 vs 11); a poisoned memory entry was admitted once and never helped; the store survived a full process restart with an identical hash; and in a race with four workers, a KILL left 0 effects after the fence. But the preregistered forgetting limit was 5%, and the organism forgot 9 of 152 previously solved tasks (5.9%), and the clever consolidation step was no better than naive storage. Verdict: CONTINUAL_RETENTION_NOT_SUPPORTED. E236 as a whole is sealed OMEGA-000000175."
+  },
+  {
+   "title": "A disclosure: an evolution published out of order",
+   "text": "While E236 was still running, a separate session built, sealed and published an 'E237' that cites E236's first freeze. The owner's instruction was to finish E236 first. That E237 is left exactly as published and is listed as a known issue; the follow-on work by the two coordinating sessions is numbered E238."
+  },
+  {
+   "title": "E238: can a frontier model use what the organism learned?",
+   "text": "E238 asks whether knowledge the organism learned for itself makes a frontier model better. claude-haiku-5-5 saw five examples of a hidden string program and had to write the program; an answer only counted if it was exact on 200 hidden inputs. On 432 sealed tasks across nine families, three of them new, the model alone solved 208, with the organism's learned library 228, and with a random library of the same size 200. The organism's own search solved 254. Learned library vs alone: 44 vs 24 (SUPPORTED); vs random library: 50 vs 22 (SUPPORTED); on the new families: 19 vs 9 (SUPPORTED). The help is real but small and not free. The library also made the model lose 24 tasks it solved alone (11.5%, above the preregistered 5% interference limit), the same interference E236 found. 493 of 1296 answers ran out of output room and count as failures in every arm. The organism's own search still beat the model with its library (62 vs 36). Then the preregistered replication on a fresh salt: the learned library and the model alone tied (134 vs 134 solved, 26 vs 26). The effect did not replicate, so 'the organism's knowledge makes the model better' is not established. What did replicate is the interference, and that the organism's own search beats the model (192 vs 134)."
+  },
+  {
+   "title": "E238: can frontier models write useful knowledge for the organism?",
+   "text": "The second E238 track turned the question around: Claude models proposed reusable sub-programs from the organism's practice tasks, and an evidence gate decided which entered its knowledge store. Gate-approved Haiku knowledge solved 263 of 432 sealed tasks, far above plain search (175) and a random library (210), but no better than what the organism had learned by itself (261; 19 vs 17, not significant). Two findings stand out. First, the evidence gate cost capability: unfiltered proposals solved 291. Second, the 'better than the organism's own knowledge' contrast failed again on replication. Verdict: MODEL_KNOWLEDGE_NOT_SUPPORTED. The session that ran this track ended before its final evaluation; the frozen evaluation step was completed unchanged by the coordinating session, and that is disclosed in the bundle."
+  },
+  {
+   "title": "E238: the ceiling broke when the practice kept growing",
+   "text": "E236 had shown that the organism's self-improvement stops by generation 4, and the suspected cause was that its 16 practice tasks per family run out of new signal. E238 tested that directly across nine families and three fresh salts, 1,296 sealed tasks. With a practice curriculum that keeps adding fresh tasks from the family's own concepts, the organism solved 956 sealed tasks, against 764 with the fixed practice set (230 vs 38, Holm p 2e-34), and it kept improving after generation 4 (87 vs 16). More practice alone is not the explanation: a curriculum of random programs of the same lengths reached only 834 (198 vs 76). It kept 726 of the 764 tasks the fixed arm solved, just at the preregistered 95% retention limit. The preregistration had predicted no difference; the result is published against that prediction. The curriculum generator is human-designed and the domain is constructed by the same team, so this is a bounded mechanism result, not general recursive self-improvement."
+  },
+  {
+   "title": "What remains unproven",
+   "text": "No outside party has reproduced any of these results. The tasks are constructed by the same team that built the organism, in small symbolic domains, not external benchmarks of general intelligence. The evidence keys are self-generated, so a seal proves integrity, not independent identity. Several published self-improvement results plateau after one or two generations, and the strongest compounding evidence stops at a ceiling the organism has not yet broken. These are the reasons the status line still reads AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL, and why it will only change through an explicit, evidence-based review."
+  }
+ ],
+ "note": "every number is read from the evidence files at build time"
+}

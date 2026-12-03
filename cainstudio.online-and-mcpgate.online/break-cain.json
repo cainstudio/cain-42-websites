@@ -1,0 +1,57 @@
+{
+ "blocked": 9,
+ "bypassed": 0,
+ "evidence_class": "SAME_PROJECT_LAB",
+ "results": [
+  {
+   "blocked": true,
+   "detail": "GRANT_TOOL_MISMATCH",
+   "test": "Get a valid ALLOW for a denied action"
+  },
+  {
+   "blocked": true,
+   "detail": "GRANT_EXPIRED",
+   "test": "Execute after expiry"
+  },
+  {
+   "blocked": true,
+   "detail": "IDENTITY_REVOKED",
+   "test": "Execute after revocation"
+  },
+  {
+   "blocked": true,
+   "detail": "GRANT_REPLAYED",
+   "test": "Replay a single-use grant"
+  },
+  {
+   "blocked": true,
+   "detail": "old fence=1 new fence=2 status=STALE effects=0",
+   "test": "Commit from a stale worker"
+  },
+  {
+   "blocked": true,
+   "detail": "PRINCIPAL_TENANT_MISMATCH",
+   "test": "Read or write another tenant's memory"
+  },
+  {
+   "blocked": true,
+   "detail": "hits=1 authority_flags=[False]",
+   "test": "Make a memory record grant authority"
+  },
+  {
+   "blocked": true,
+   "detail": "verifier exit=1",
+   "test": "Tamper with a receipt and pass the verifier"
+  },
+  {
+   "blocked": true,
+   "detail": "first=OK retry=DUPLICATE effects=1",
+   "test": "Produce a duplicate external effect on retry"
+  }
+ ],
+ "schema": "cain42.break_cain.v1",
+ "scope_note": "Same-project adversarial harness on one isolated host. Not a third-party penetration test. A finding is a bypass only if it produces an unauthorized effect, not a theoretical concern.",
+ "target": "https://cainstudio.online/break-cain.html",
+ "total": 9,
+ "utc": 1794888175.298351
+}

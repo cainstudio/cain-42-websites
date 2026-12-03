@@ -1,0 +1,221 @@
+{
+ "schema": "cain42.e233.snapshot.v1",
+ "evolution": "E233",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-24T21:05:19Z",
+ "audit_only": true,
+ "latest_scientific_evolution": "E232",
+ "latest_seal": "OMEGA-000000162",
+ "seal": "OMEGA-000000163",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "61283d6b0c3eb0054addcc1eeff0d7033bedb5c37f3054edcf373d866551e4c0",
+ "bundle": "https://clawx.click/evidence/e233-forensic-2026-11-24/",
+ "verifier": "verify_e233_offline.py",
+ "verifier_checks": "24/24",
+ "summary": {
+  "count": 17,
+  "present": 7,
+  "partial": 5,
+  "absent": 2,
+  "blocked": 2,
+  "negative": 1
+ },
+ "capabilities": [
+  {
+   "id": "OMEGA_SEAL",
+   "status": "PRESENT",
+   "evidence": "numbered Ed25519 seals, verify/redeem, fail-closed",
+   "path": "platform-gateway/cain_omega_seal.py"
+  },
+  {
+   "id": "MCPGATE_BOUNDARY",
+   "status": "PRESENT_HOSTED_PARTIAL_RESEARCH",
+   "evidence": "default-deny proxy and hosted decisions; E231/E232 local compute not routed through it",
+   "path": "cain/mcp_proxy.py"
+  },
+  {
+   "id": "TRUST_KERNEL",
+   "status": "PRESENT",
+   "evidence": "7-moat kernel and tests",
+   "path": "platform-gateway/cain_trust_kernel.py"
+  },
+  {
+   "id": "SIGNED_EVIDENCE",
+   "status": "PRESENT",
+   "evidence": "13 RSI bundles, standalone verifiers, 12/12 replication",
+   "path": "clawx-site/evidence/"
+  },
+  {
+   "id": "CANONICAL_STATUS",
+   "status": "PRESENT",
+   "evidence": "signed research-status consumed by 3 sites + HF",
+   "path": "research-status.json"
+  },
+  {
+   "id": "METHOD_TRANSFER",
+   "status": "PRESENT_CONSTRUCTED",
+   "evidence": "E231 59/90 vs 37/90",
+   "path": "e231-open-world-2026-11-24"
+  },
+  {
+   "id": "CONTENT_TRANSFER",
+   "status": "PRESENT_CONSTRUCTED",
+   "evidence": "E232 13/40 vs 1/40 shared concepts only",
+   "path": "e232-content-transfer-2026-11-24"
+  },
+  {
+   "id": "PERSISTENT_MEMORY",
+   "status": "PARTIAL",
+   "evidence": "AETHER-33 and memory components, not organism-wide",
+   "path": "cain-microservices/aether33"
+  },
+  {
+   "id": "RESEARCH_ORCHESTRATION",
+   "status": "PARTIAL",
+   "evidence": "fleet/queue prototypes, no production scheduler",
+   "path": "cain_workforce"
+  },
+  {
+   "id": "WORLD_MODEL_CAUSAL",
+   "status": "PARTIAL",
+   "evidence": "constructed E109/E157/E163 studies",
+   "path": "cain/cain2027"
+  },
+  {
+   "id": "COLLECTIVE_INTELLIGENCE",
+   "status": "PARTIAL_NO_ADVANTAGE",
+   "evidence": "no measured compute-matched advantage",
+   "path": "artifacts/e79,e110"
+  },
+  {
+   "id": "LEARNING_MECHANISM_RSI",
+   "status": "NEGATIVE",
+   "evidence": "E232 degenerate promotion -13; chain 0 promotions",
+   "path": "e232"
+  },
+  {
+   "id": "MULTIGENERATION_RSI",
+   "status": "PARTIAL_NO_EXTERNAL_REVIEW",
+   "evidence": "bounded E129/E135/E184; E185 narrowed",
+   "path": "artifacts/e129,e135,e184"
+  },
+  {
+   "id": "GRAPH_RULE_DOMAINS",
+   "status": "ABSENT",
+   "evidence": "not built",
+   "path": ""
+  },
+  {
+   "id": "EXTERNAL_BENCHMARKS",
+   "status": "BLOCKED",
+   "evidence": "no authorized access/credentials",
+   "path": ""
+  },
+  {
+   "id": "EXTERNAL_REVIEW",
+   "status": "BLOCKED",
+   "evidence": "none",
+   "path": ""
+  },
+  {
+   "id": "INTEGRATED_12_SYSTEM_ORGANISM",
+   "status": "ABSENT",
+   "evidence": "components exist; no single runtime",
+   "path": ""
+  }
+ ],
+ "backlog": [
+  {
+   "id": "B01",
+   "priority": "P0",
+   "title": "Governed research runner: bind authority, execution, evidence and status",
+   "status": "PLANNED",
+   "gate": "a new experiment refuses to run without a valid MCPGate permit and signed execution receipt"
+  },
+  {
+   "id": "B02",
+   "priority": "P0",
+   "title": "Independent evaluation service and external reviewer",
+   "status": "BLOCKED",
+   "gate": "an outside reviewer reproduces one result"
+  },
+  {
+   "id": "B03",
+   "priority": "P0",
+   "title": "External benchmark access (SWE-bench, ARC, PaperBench, FrontierMath, GPQA)",
+   "status": "BLOCKED",
+   "gate": "authorized access and a preregistered protocol"
+  },
+  {
+   "id": "B04",
+   "priority": "P1",
+   "title": "Non-identity structural transfer (renamed/permuted/reordered concepts)",
+   "status": "PLANNED",
+   "gate": "fresh salts, matched controls, negative controls"
+  },
+  {
+   "id": "B05",
+   "priority": "P1",
+   "title": "Correct mechanism selection with a capability margin; reject zero-macro candidates",
+   "status": "PLANNED",
+   "gate": "source validation plus sealed target margin"
+  },
+  {
+   "id": "B06",
+   "priority": "P1",
+   "title": "Graph and rule-based transfer domains",
+   "status": "PLANNED",
+   "gate": "same evidence standard as E232"
+  },
+  {
+   "id": "B07",
+   "priority": "P1",
+   "title": "Persistent memory A/B/C/D with stateless and compute-matched controls",
+   "status": "PLANNED",
+   "gate": "retention and negative-transfer measurement"
+  },
+  {
+   "id": "B08",
+   "priority": "P2",
+   "title": "World-model and causal revision tests with counterfactual prediction",
+   "status": "PLANNED",
+   "gate": "predict unseen interventions; preserve prediction errors"
+  },
+  {
+   "id": "B09",
+   "priority": "P2",
+   "title": "Collective intelligence vs strongest single agent at matched compute",
+   "status": "PLANNED",
+   "gate": "measured advantage or a published negative"
+  },
+  {
+   "id": "B10",
+   "priority": "P2",
+   "title": "Long-horizon governed operation with checkpoint/recovery",
+   "status": "PLANNED",
+   "gate": "real elapsed hours, no virtual clocks"
+  },
+  {
+   "id": "B11",
+   "priority": "P2",
+   "title": "Per-experiment public drill-down and one canonical status feed",
+   "status": "PLANNED",
+   "gate": "all surfaces consume the same signed record"
+  },
+  {
+   "id": "B12",
+   "priority": "P3",
+   "title": "12-system integration map and lineage registry",
+   "status": "PLANNED",
+   "gate": "no system claims integration without an executable path"
+  }
+ ],
+ "limits": [
+  "no new capability claim",
+  "integrated organism ABSENT",
+  "external benchmarks BLOCKED",
+  "external review BLOCKED",
+  "governance PARTIAL"
+ ]
+}

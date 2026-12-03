@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verification and limitations — CAIN-42</title>
+<meta name="description" content="What a CAIN-42 evidence bundle proves, what it does not, and how to verify one offline.">
+<link rel="stylesheet" href="assets/site.css">
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="index.html"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></a>
+ <nav class="top"><a href="index.html#offers">Offers</a><a href="index.html">Home</a><a href="intake.html">Start</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<section style="padding-top:48px">
+ <p class="eyebrow">Verification</p>
+ <h1 style="max-width:24ch">What the evidence proves. What it does not.</h1>
+ <p class="lede">A CAIN-42 deliverable is a signed, hash-chained record with a standalone verifier. It is designed so a reader who does not trust us can check it. That is a narrower claim than "secure", and we keep the difference visible.</p>
+</section>
+
+<section>
+ <h2>Verify a bundle</h2>
+ <p class="small">For the $500 assessment, run this inside the unzipped <code>evidence.zip</code>. The current signing key is published at <a href="https://cainstudio.online/keystone/public-key">cainstudio.online/keystone/public-key</a>; compare it with the key we give you on the call.</p>
+ <pre>python3 verify_keystone.py --pinned-pub b6hfA2rpAdV29FOdhNXGkk4t91mCV0AnfFYwq0HO0R8=</pre>
+ <p class="small">It prints <code>ALL RECORDS VALID</code> and exits 0, or <code>TAMPERED OR INVALID</code> and exits 1. Other engagements, such as an MCPGate delivery, ship a different verifier:</p>
+ <pre>python3 verify.py ./bundle
+python3 verify.py ./bundle --pinned-pub &lt;sha256-of-issuer-public-key.pem&gt;</pre>
+ <table style="margin-top:16px">
+  <tr><th>Output</th><th>Exit</th><th>Meaning</th></tr>
+  <tr><td><code>INTACT</code></td><td>0</td><td>Every signature verifies, the chain is unbroken, the manifest matches the last record, and any included bodies match their digests.</td></tr>
+  <tr><td><code>FAILED</code></td><td>1</td><td>At least one check failed. The output lists each problem. Do not accept the artifact.</td></tr>
+  <tr><td><code>EMPTY</code></td><td>1</td><td>The ledger has no decisions. No evidence is not a pass.</td></tr>
+  <tr><td><code>MISSING</code> / <code>TOOLING_MISSING</code></td><td>1 / 2</td><td>Required files absent, or the verifier's own dependencies are unavailable.</td></tr>
+ </table>
+ <p class="small" style="margin-top:12px">Pin the key fingerprint out of band. A bundle that carries its own key can be forged self-consistently by anyone who controls the bundle; the pin is what makes it evidence of <em>our</em> issuance.</p>
+</section>
+
+<section>
+ <h2>What it proves</h2>
+ <div class="grid g2">
+  <div class="card"><h3>Integrity</h3><p>The records were not altered after signing. Any edit to a decision, a body, the manifest or the head breaks verification.</p></div>
+  <div class="card"><h3>Provenance</h3><p>The record was signed by the key you pinned, and the report and findings are bound to that signed record.</p></div>
+  <div class="card"><h3>Ordering</h3><p>Each entry commits to the previous one, so a deletion or reordering is detectable.</p></div>
+  <div class="card"><h3>Enforcement observation</h3><p>In an MCPGate delivery, the downstream tool's own call log shows which calls arrived. A denied call that does not appear there is evidence it did not execute on that host.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2>What it does not prove</h2>
+ <div class="callout warn">
+  <ul class="clean" style="margin:0">
+   <li><strong>It does not prove the system is secure.</strong> It proves a decision was recorded and not altered.</li>
+   <li><strong>It does not prove the action was a good idea.</strong> Authorization is not correctness.</li>
+   <li><strong>It is not an independent audit.</strong> The verifier shares no code with the producer, but it is written by the same company. No third party has reviewed it.</li>
+   <li><strong>It does not cover a bypass.</strong> A caller with direct network access to the tool server is outside the gate. The harness demonstrates this rather than hiding it.</li>
+   <li><strong>It does not prove the truth of the report.</strong> A person wrote the findings; the signature binds them to the record, not to reality.</li>
+   <li><strong>No certification.</strong> There is no SOC 2, ISO 27001, EU AI Act conformity assessment or legal opinion behind this.</li>
+  </ul>
+ </div>
+</section>
+
+<section>
+ <h2>Evidence you can ask for</h2>
+ <table>
+  <tr><th>Artifact</th><th>Path</th><th>What it shows</th></tr>
+  <tr><td>MCPGate harness report</td><td><code>artifacts/evolution43/mcpgate-verification/verification-report.json</code></td><td>19 cases, expected vs observed, and the downstream call log.</td></tr>
+  <tr><td>Evidence bundle</td><td><code>artifacts/evolution43/mcpgate-verification/mcpgate-evidence-bundle.zip</code></td><td>Signed decisions with the standalone verifier.</td></tr>
+  <tr><td>Package tests</td><td><code>deploy/mcpgate-standalone/tests</code></td><td>22 tests over config, policy, evidence and the edge.</td></tr>
+  <tr><td>Claims registry</td><td><code>platform-gateway/frontend/proof/bundle/claims/CAIN42_FINAL_PUBLIC_CLAIMS.json</code></td><td>70 registered claims, 0 independently verified. The registry says so.</td></tr>
+ </table>
+ <p class="small" style="margin-top:12px">Our source repository is private. Ask and we will send these report files before you pay. If we cannot produce one, treat that claim as unavailable.</p>
+</section>
+
+<section style="border-bottom:0">
+ <h2>Ask for the bundle before you pay the balance</h2>
+ <p class="lede" style="font-size:16px">Any engagement can be structured so you verify a sample artifact first. If a vendor will not let you run a verifier on a sample, that is the finding.</p>
+ <a class="btn primary" href="intake.html">Start an engagement</a>
+</section>
+
+</div></main>
+<footer class="site"><div class="wrap"><p>FIRME AI CORPORATION · <a href="index.html">CAIN-42</a> · <a href="mailto:firmeai2026@gmail.com">firmeai2026@gmail.com</a></p></div></footer>
+</body>
+</html>

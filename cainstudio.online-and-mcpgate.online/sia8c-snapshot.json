@@ -1,0 +1,215 @@
+{
+ "schema": "cain42.sia8c.snapshot.v1",
+ "study": "SIA-8C",
+ "title": "How sparse can a contrast shock be before the factor model stops seeing it?",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+ "seal": "OMEGA-000001037",
+ "seal_number": 1037,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "fd36fcb89785002835a250fe9a809206102c28e0fcbbccb52b15b664cbf0e31b",
+ "bundle": "https://clawx.click/evidence/sia8c-sparse-contrast-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia8c-sparse-contrast-2026-11-30/verify_sia8c_offline.py",
+ "verifier_checks": "28/28",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T17:09:43Z",
+ "hypotheses": {
+  "H1_detection_boundary": true,
+  "H2_conditional_gain_when_dense": true,
+  "H3_survives_sparse5": true,
+  "H4_safe_fallback_at_edge": true,
+  "H5_aggressive_threshold_extends_to_edge": true,
+  "H6_aggressive_threshold_stays_safe": true,
+  "H7_replication": true,
+  "H8_budget_respected": true
+ },
+ "headline": {
+  "f1": {
+   "sparse40|0.20|4800": {
+    "pair": 0.3083,
+    "mf4": 0.8183,
+    "mf25": 0.8183,
+    "mf25v": 0.5061,
+    "halving": 0.0
+   },
+   "sparse20|0.20|4800": {
+    "pair": 0.3692,
+    "mf4": 0.8333,
+    "mf25": 0.8333,
+    "mf25v": 0.4978,
+    "halving": 0.0
+   },
+   "sparse10|0.20|4800": {
+    "pair": 0.3271,
+    "mf4": 0.7233,
+    "mf25": 0.7233,
+    "mf25v": 0.455,
+    "halving": 0.0
+   },
+   "sparse5|0.20|4800": {
+    "pair": 0.45,
+    "mf4": 0.7033,
+    "mf25": 0.7033,
+    "mf25v": 0.4367,
+    "halving": 0.0
+   },
+   "sparse2|0.20|4800": {
+    "pair": 0.3333,
+    "mf4": 0.4833,
+    "mf25": 0.9611,
+    "mf25v": 0.6989,
+    "halving": 0.0
+   },
+   "common|0.20|4800": {
+    "pair": 0.8483,
+    "mf4": 0.84,
+    "mf25": 0.84,
+    "mf25v": 0.5467,
+    "halving": 0.0
+   },
+   "noshock|0.20|4800": {
+    "pair": 0.7967,
+    "mf4": 0.79,
+    "mf25": 0.79,
+    "mf25v": 0.4817,
+    "halving": 0.0
+   }
+  },
+  "detect_mf4": {
+   "sparse40|0.20|4800": 1.0,
+   "sparse20|0.20|4800": 1.0,
+   "sparse10|0.20|4800": 1.0,
+   "sparse5|0.20|4800": 1.0,
+   "sparse2|0.20|4800": 0.016666666666666666
+  },
+  "detect_mf25": {
+   "sparse40|0.20|4800": 1.0,
+   "sparse20|0.20|4800": 1.0,
+   "sparse10|0.20|4800": 1.0,
+   "sparse5|0.20|4800": 1.0,
+   "sparse2|0.20|4800": 0.8333333333333334
+  },
+  "null_false": {
+   "null10|0.00|4800": {
+    "pair": 0.0,
+    "mf4": 0.0,
+    "mf25": 0.0,
+    "mf25v": 0.016666666666666666
+   },
+   "null0|0.00|4800": {
+    "pair": 0.0,
+    "mf4": 0.0,
+    "mf25": 0.0,
+    "mf25v": 0.05
+   }
+  }
+ },
+ "descriptive": {
+  "D1_validation_cost": {
+   "note": "held-out factor validation (three-way split) was the attempted improvement; it is reported, not gated",
+   "salt1": {
+    "sparse40|0.20|4800": [
+     0.8183333333333334,
+     0.5061111166666666
+    ],
+    "sparse20|0.20|4800": [
+     0.8333333333333334,
+     0.49777778333333333
+    ],
+    "sparse10|0.20|4800": [
+     0.7233333333333333,
+     0.455
+    ],
+    "sparse5|0.20|4800": [
+     0.7033333333333334,
+     0.43666666666666665
+    ],
+    "sparse2|0.20|4800": [
+     0.9611111333333333,
+     0.6988889500000001
+    ]
+   },
+   "salt2": {
+    "sparse40|0.20|4800": [
+     0.7966666666666667,
+     0.5466666666666667
+    ],
+    "sparse20|0.20|4800": [
+     0.8083333333333333,
+     0.48666666666666664
+    ],
+    "sparse10|0.20|4800": [
+     0.7616666666666667,
+     0.5183333333333333
+    ],
+    "sparse5|0.20|4800": [
+     0.7516666666666667,
+     0.545
+    ],
+    "sparse2|0.20|4800": [
+     0.97222225,
+     0.6333334333333334
+    ]
+   },
+   "null_false_mf25v": {
+    "null0|0.00|4800": 0.05,
+    "null10|0.00|4800": 0.016666666666666666
+   }
+  }
+ },
+ "decidability": {
+  "mf4_vs_pair_dense (salt 1)": [
+   "CONFIRMED",
+   0.457,
+   0.075
+  ],
+  "mf4_vs_mf25_dense (salt 1)": [
+   "INFORMATIVE_NULL",
+   0.0,
+   0.0
+  ],
+  "mf4_vs_mf25v_dense (salt 1)": [
+   "CONFIRMED",
+   0.305,
+   0.066
+  ],
+  "mf4_vs_pair_sparse5 (salt 1)": [
+   "CONFIRMED",
+   0.253,
+   0.15
+  ],
+  "mf4_vs_pair_dense (salt 2)": [
+   "CONFIRMED",
+   0.434,
+   0.081
+  ],
+  "mf4_vs_mf25_dense (salt 2)": [
+   "INFORMATIVE_NULL",
+   0.0,
+   0.0
+  ],
+  "mf4_vs_mf25v_dense (salt 2)": [
+   "CONFIRMED",
+   0.272,
+   0.067
+  ],
+  "mf4_vs_pair_sparse5 (salt 2)": [
+   "CONFIRMED",
+   0.36,
+   0.179
+  ]
+ },
+ "finding": "SIA-7C recovered a DENSE contrast (+-1 on all 40 candidates). A contrast carried by a subset has a weaker covariance spike. Sealed boundary: the gap-4 rule detects the contrast in 100% of worlds at S=40/20/10/5 and in 1.7% at S=2; the gap-2.5 rule detects 83.3% at S=2 with 0 false discoveries on both null worlds. At S=5 the block mean reaches F1 0.450 and the factor model 0.703; at S=2 the gap-2.5 rule reaches 0.961 against 0.333. Held-out factor validation (three-way split) costs about 0.31 F1 in the dense regimes and is published as a negative diagnostic.",
+ "lineage": "SIA-5 paired -> SIA-6 single control -> SIA-7C differencing + multi-factor control (dense contrast) -> SIA-8C the sparsity boundary and the cheaper gap that extends it. Concurrent: SIA-7F rank-adaptive factor control, CTD confirm-to-decide, DG7 decisive stopping.",
+ "namespace_note": "SIA-8C. cain/sia8f is a concurrent DG7 x SIA-7F study; this study has its own package, bundle, page and claim.",
+ "limits": [
+  "simulated Gaussian factor model; the contrast is a +-1 sign pattern on a random subset",
+  "the three true effects are placed inside the affected subset (no placement dilution)",
+  "the factor-count rule is a fixed eigenvalue gap; other rank selectors are not tested",
+  "held-out validation costs sample (three-way split, T/3) and that cost is measured",
+  "one host; two salts; no external reviewer"
+ ]
+}

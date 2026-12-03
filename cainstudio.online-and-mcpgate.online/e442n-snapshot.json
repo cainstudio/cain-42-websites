@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.e442n.snapshot.v1",
+ "evolution": "E442-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:20:23Z",
+ "verdict": "RANDOMISED_AUDIT_SCHEDULING_SUPPORTED",
+ "headline": {
+  "det_p05_m8": 0.5,
+  "rand_p05_m8": 0.749375,
+  "det_p05_m0": 0.5,
+  "rand_p05_m0": 0.5,
+  "det_p10_m8": 0.5,
+  "rand_p10_m8": 0.5,
+  "gap_m8": 0.2494,
+  "model_calls": 0,
+  "verdict": "RANDOMISED_AUDIT_SCHEDULING_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_deterministic_flat": "SUPPORTED",
+  "H2_random_rises": "SUPPORTED",
+  "H3_randomisation_wins": "SUPPORTED",
+  "H4_all_poisoned_equal": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000630",
+ "seal_number": 630,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "dfaf65cefef118dc50fef304f1f99be2474f24ce74f7b3db209fc01a79bf170e",
+ "bundle": "https://clawx.click/evidence/e442n-audit-randomisation-2026-11-27/",
+ "verifier_checks": "20/20",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed audit-scheduling microcosm: 16 cells, one poisoned record each, binary recovery.",
+  "Deterministic simulation, not LLM agents. The adversarial model is declared: against a deterministic defender it targets unverified cells; against a random defender it poisons at random.",
+  "Verification is a fixed cost per cell; the study prices m cells, not wall-clock or money.",
+  "The law is arithmetic; the simulation demonstrates it under the declared adversary.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

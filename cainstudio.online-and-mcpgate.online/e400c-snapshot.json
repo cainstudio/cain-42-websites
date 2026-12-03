@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.e400c.snapshot.v1",
+ "generated_at": "2026-11-26T20:14:10Z",
+ "verdict": "CREDIBILITY_ATTESTED",
+ "samples": 3,
+ "surfaces": 4,
+ "checks": 11,
+ "check_results": 132,
+ "failed": 0,
+ "seal": "OMEGA-000000467",
+ "report_sha256": "c06545937203b8f2f9ad7aa12c266b0e5a301c4f111b5d6325db1985dc1068d0",
+ "bundle": "https://clawx.click/evidence/e400c-public-credibility-2026-11-26/",
+ "page": "https://cainstudio.online/e400c.html",
+ "limits": [
+  "live HTTP at sample time; a concurrent publish can change a surface after the sample",
+  "record-level: it does not re-execute the sealed bundles",
+  "three samples 10 s apart catch a stale surface, not a multi-hour outage",
+  "no external reviewer; no third-party audit; not a new capability",
+  "identity wording is checked verbatim, including the en dash"
+ ]
+}

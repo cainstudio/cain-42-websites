@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.mvc.snapshot.v1",
+ "evolution": "MVC",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:49:33Z",
+ "verdict": "CUSTOMER_VERIFIER_SUPPORTED",
+ "finding": "The evidence leaves our stack: one standard-library-only file verifies the ledger, the customer's acks and every mission receipt. 100/100 differential Ed25519 cases, 24/24 attacks rejected, and a second host verified with the tool and the payload alone under python3 -S -I.",
+ "law": "A customer should not have to trust our software, our packages or our word — only the mathematics. A verifier that needs nothing but Python is a verifier anyone can run.",
+ "headline": {
+  "tool_sha256": "9aa3c8d12687613f",
+  "tool_lines": 237,
+  "differential": "100/100",
+  "attacks_rejected": "24/24",
+  "imports": [
+   "base64",
+   "hashlib",
+   "json",
+   "sys"
+  ],
+  "machine_id": "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+  "heads": {
+   "acme": "85a7f35887f1d0aa2feb18f93ba57cbeb58e13bbb848a1f50d261634c9c66e55",
+   "globex": "b11292054faf7bd8f02905cbe465a46fce9a81b74bc7ebbb6c56f0be7f957b16"
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0,
+  "verdict": "CUSTOMER_VERIFIER_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_differential": "SUPPORTED",
+  "H2_customer_verifies": "SUPPORTED",
+  "H3_stdlib_only": "SUPPORTED",
+  "H4_portable": "SUPPORTED",
+  "H5_clean_exit": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "ordering": {
+  "kind": "engineering verification (no preregistration claim)",
+  "disclosure": "The tool and every check were fixed in code before the run, but the written plan was filed after the first successful run. The numbers are reproducible (deterministic tool over a fixed input) and are not presented as a preregistered confirmatory result.",
+  "plan_written_at": "2026-11-28T13:47:39Z"
+ },
+ "seal": "OMEGA-000000772",
+ "seal_number": 772,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1d1f5edb365a9cd96061410d9b2ed18fc121f5460c1debe38019e2d2b4073e8e",
+ "bundle": "https://clawx.click/evidence/mvc-customer-verifier-2026-11-28/",
+ "verifier_checks": "18/18",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "The tool verifies Ed25519, canonical JSON and Merkle roots; it does not judge whether the missions' contents are true or useful.",
+  "Pure-Python verification is slower than the reference library; speed is not measured as a claim.",
+  "The ldger object is the MLR study's; the customer key is study-generated.",
+  "The second host is in the same administrative domain.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

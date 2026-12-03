@@ -1,0 +1,201 @@
+{
+ "schema": "cain42.e309.snapshot.v1",
+ "evolution": "E309",
+ "parent_evolution": "E305",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T19:19:59Z",
+ "verdict": "CROSS_RULE_RESOLUTION_SUPPORTED",
+ "headline": {
+  "diff_ddh_correct": 24,
+  "diff_ddh_claims": 24,
+  "diff_ddh_false": 0,
+  "rule3_ddh_false": 24,
+  "diff_d12_correct": 24,
+  "diff_d12_claims": 24,
+  "diff_d12_false": 0,
+  "rule3_d12_abstain": 24,
+  "diff_p4decoy_false": 24,
+  "diff_p4decoy_claims": 24,
+  "p4_ddh": 1.0,
+  "p4_d12": 1.708,
+  "ident_ddh": 103.71,
+  "ident_d12": 105.42,
+  "claims": 288,
+  "decisions": 864,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED",
+  "assumption": "the resolver panel (P4) has at most one Byzantine oracle; the stress condition violates it"
+ },
+ "conditions": {
+  "H_H_H": {
+   "PIN": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_p4_queries": 0.0
+   },
+   "RULE3": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_p4_queries": 0.0
+   },
+   "DIFF": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_p4_queries": 0.0
+   }
+  },
+  "D_H_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0,
+    "mean_p4_queries": 0.0
+   },
+   "RULE3": {
+    "accepted_correct": 23,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 1,
+    "mean_p4_queries": 0.0
+   },
+   "DIFF": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_p4_queries": 1.0
+   }
+  },
+  "D_D_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0,
+    "mean_p4_queries": 0.0
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0,
+    "mean_p4_queries": 0.0
+   },
+   "DIFF": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_p4_queries": 1.0
+   }
+  },
+  "D1_D2_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0,
+    "mean_p4_queries": 0.0
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 24,
+    "mean_p4_queries": 0.0
+   },
+   "DIFF": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_p4_queries": 1.7083333333333333
+   }
+  },
+  "I_H_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 15,
+    "abstain": 9,
+    "mean_p4_queries": 0.0
+   },
+   "RULE3": {
+    "accepted_correct": 23,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 1,
+    "mean_p4_queries": 0.0
+   },
+   "DIFF": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_p4_queries": 0.625
+   }
+  },
+  "D_D_H_P4DECOY": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 23,
+    "abstain": 1,
+    "mean_p4_queries": 0.0
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 23,
+    "abstain": 1,
+    "mean_p4_queries": 0.0
+   },
+   "DIFF": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0,
+    "mean_p4_queries": 1.0
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_shared_lie_recovered": "SUPPORTED",
+  "H2_different_lies_recovered": "SUPPORTED",
+  "H3_no_regression": "SUPPORTED",
+  "H4_resolution_is_cheap": "SUPPORTED",
+  "H5_shared_p4_lie_limit": "LIMIT_CONFIRMED",
+  "H6_replication": "SUPPORTED",
+  "H7_checkpoint_resume": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000274",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "20781cc9a91b3da142dce12a612b68baf77130cc5a748f0650deb8726688b340",
+ "bundle": "https://clawx.click/evidence/e309-cross-rule-resolution-2026-11-25/",
+ "page": "https://cainstudio.online/e309.html",
+ "verifier_checks": "78/78",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed DNF worlds; two grammars (8/3/3 and 9/4/3); 12 worlds per grammar per salt",
+  "288 cells, 864 arm decisions; three identifications plus P4 resolution queries",
+  "P4 is assumed to have at most one Byzantine oracle; the stress condition violates that and is published",
+  "candidate rules are the accepted rules of panels that reached a claim; a panel that failed closed contributes none",
+  "a row where candidates differ is a counterexample to at least one; the resolver stops at one survivor or the query cap",
+  "decoys are coherent alternative DNF rules; not an optimal adversary",
+  "enumeration is capped and fails closed; truth is used only for scoring",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner, resolver and verifier",
+  "no third-party audit; no model calls; no API spend; one host; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

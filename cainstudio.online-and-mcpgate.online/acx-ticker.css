@@ -1,0 +1,13 @@
+#acx-ticker{display:flex;align-items:stretch;height:34px;background:#04070f;border-bottom:1px solid #1c2b4a;color:#d9e2f3;font:12px/34px ui-monospace,SFMono-Regular,Menlo,monospace;overflow:hidden;position:relative;z-index:9998}
+.acx-ticker-label{flex:0 0 auto;background:#f7c948;color:#101418;font-weight:800;letter-spacing:.1em;padding:0 12px;font-size:10px;display:flex;align-items:center;gap:6px}
+.acx-ticker-label .pulse{color:#0a3b1e;animation:acx-pulse 1.6s ease-in-out infinite}
+.acx-ticker-window{flex:1;overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.acx-ticker-track{display:inline-flex;white-space:nowrap;will-change:transform;animation:acx-roll 95s linear infinite}
+#acx-ticker:hover .acx-ticker-track{animation-play-state:paused}
+.acx-ticker-track a{color:#dbeafe;text-decoration:none;padding:0 6px}
+.acx-ticker-track a:hover{color:#f7c948;text-decoration:underline}
+.acx-ticker-track .dot{color:#f7c948;padding:0 4px;font-size:9px}
+@keyframes acx-roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes acx-pulse{0%,100%{opacity:.35}50%{opacity:1;text-shadow:0 0 7px #14532d}}
+@media (prefers-reduced-motion:reduce){.acx-ticker-track{animation:none}.acx-ticker-window{overflow-x:auto}}
+@media(max-width:640px){.acx-ticker-label{font-size:9px;padding:0 8px}#acx-ticker{font-size:11px}}

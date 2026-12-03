@@ -1,0 +1,131 @@
+{
+ "schema": "cain42.ace.snapshot.v1",
+ "study": "ACE",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T11:54:40Z",
+ "verdict": "PARTIAL_FIRST_ORDER_ONLY",
+ "seal": "OMEGA-000000904",
+ "seal_number": 904,
+ "sealed": true,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8494feb5d29b645058dbc9f7280b59b074e9965359d759bd44b7f46408cb2f0c",
+ "bundle": "ace-autonomous-cognitive-evolution-2026-11-29",
+ "verifier_checks": "61/61",
+ "tamper": {
+  "count": 7,
+  "rejected": 7,
+  "cases": [
+   {
+    "mutation": "report value",
+    "rejected": true
+   },
+   {
+    "mutation": "hypothesis flip",
+    "rejected": true
+   },
+   {
+    "mutation": "row value",
+    "rejected": true
+   },
+   {
+    "mutation": "merkle root",
+    "rejected": true
+   },
+   {
+    "mutation": "manifest signature",
+    "rejected": true
+   },
+   {
+    "mutation": "missing file",
+    "rejected": true
+   },
+   {
+    "mutation": "governance claim",
+    "rejected": true
+   }
+  ]
+ },
+ "external_review": "NOT_OBTAINED",
+ "arms": {
+  "BASELINE": {
+   "salt1_final": 0.397572,
+   "salt2_final": 0.40885
+  },
+  "FROZEN": {
+   "salt1_final": 0.724822,
+   "salt2_final": 0.714411
+  },
+  "DEV_GREEDY": {
+   "salt1_final": 0.712672,
+   "salt2_final": 0.738717
+  },
+  "ADAPT": {
+   "salt1_final": 0.780378,
+   "salt2_final": 0.725694
+  },
+  "RANDOM": {
+   "salt1_final": 0.5651,
+   "salt2_final": 0.51215
+  },
+  "ORACLE": {
+   "salt1_final": 0.780378,
+   "salt2_final": 0.756944
+  }
+ },
+ "hypotheses": {
+  "H1_first_order": "SUPPORTED",
+  "H2_second_order": "NOT_SUPPORTED",
+  "H3_longitudinal": "NOT_SUPPORTED",
+  "H4_diagnosis": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_recovery": "SUPPORTED",
+  "H7_transfer": "SUPPORTED",
+  "H8_collective": "SUPPORTED",
+  "H9_self_model": "SUPPORTED",
+  "H10_external_review": "BLOCKED"
+ },
+ "transfer": {
+  "frozen_final": 0.704867,
+  "adapt_frozen_final": 0.824667,
+  "gain": 0.1198,
+  "sealed": {
+   "FROZEN": [
+    1.0,
+    0.112,
+    1.0,
+    0.1719,
+    1.0,
+    0.1797,
+    1.0,
+    1.0,
+    0.112,
+    1.0,
+    1.0,
+    0.1146
+   ],
+   "ADAPT": [
+    1.0,
+    0.4766,
+    1.0,
+    0.4297,
+    1.0,
+    0.2995,
+    1.0,
+    1.0,
+    0.362,
+    1.0,
+    1.0,
+    0.474
+   ]
+  }
+ },
+ "recovery_equal": true,
+ "collective": {
+  "merged_dev": 0.682292,
+  "single_dev": 0.682292,
+  "gap": 0.0,
+  "n": 12
+ },
+ "model_calls": 0,
+ "limits": "constructed microcosm; deterministic mechanisms; record-level public verification; no external reviewer"
+}

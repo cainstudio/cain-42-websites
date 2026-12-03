@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e436n.snapshot.v1",
+ "evolution": "E436-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:49:23Z",
+ "verdict": "RSI_SURVIVES_BYZANTINE_CARRIER_SUPPORTED",
+ "headline": {
+  "honest_curve": [
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "byz_trust_curve": [
+   0.125,
+   0.25,
+   0.375,
+   0.5
+  ],
+  "union_hash_curve": [
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "worst_curve": [
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "no_memory_g3": 0.0,
+  "honest_gain": 0.75,
+  "trust_gap": 0.5,
+  "episodes": 2880,
+  "model_calls": 0,
+  "verdict": "RSI_SURVIVES_BYZANTINE_CARRIER_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_honest_compounds": "SUPPORTED",
+  "H2_trust_loses": "SUPPORTED",
+  "H3_union_hash_preserves": "SUPPORTED",
+  "H4_worst_preserves": "SUPPORTED",
+  "H5_no_memory": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000613",
+ "seal_number": 613,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "69e184dd8adaa95e2629635805a3494ff5c055af6a2ce5cbdb08f5e5a248e298",
+ "bundle": "https://clawx.click/evidence/e436n-rsi-byzantine-carrier-2026-11-27/",
+ "verifier_checks": "25/25",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed retrieval microcosm: 24 classes, 6 new entries per generation, 3 tasks per class.",
+  "Deterministic replicas; not LLM agents. The 'improvement' is a growing retrievable library, not a smarter procedure.",
+  "A liar omits the entries of even classes and forges their payloads; honest replicas always exist.",
+  "Union + pinned hash restores completeness and integrity, not authority.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.e397r.snapshot.v1",
+ "evolution": "E397-R",
+ "parent_evolution": "E396-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:33:39Z",
+ "verdict": "PER_REPLICA_INCLUSION_SUPPORTED",
+ "headline": {
+  "root": "49ec055781c30f165c4ae1be22abf646117bdc75dda1673ae63ca7d3f60f7adf",
+  "seal": {
+   "status": 200,
+   "sequence": 1,
+   "verify": "NOTARIZED"
+  },
+  "proofs": {
+   "total": 16,
+   "verified": 16
+  },
+  "single_replica": {
+   "replica": "r0",
+   "verified": true
+  },
+  "tamper": {
+   "rejected": true
+  },
+  "missing": {
+   "rejected": true
+  },
+  "audit": {
+   "clean": [
+    0,
+    [
+     "10/10 checks passed"
+    ]
+   ],
+   "tampered": [
+    1,
+    [
+     "8/10 checks passed"
+    ]
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_per_replica_proofs": "SUPPORTED",
+  "H2_quorum_committed_root": "SUPPORTED",
+  "H3_single_replica_verifies": "SUPPORTED",
+  "H4_tamper_rejected": "SUPPORTED",
+  "H5_missing_entry_rejected": "SUPPORTED",
+  "H6_auditor": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000458",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4a2c24cf526611eada7b32fe1a1a616cb870ff8d83d7c0f7e7a11a30be4f9e1f",
+ "bundle": "https://clawx.click/evidence/e397r-per-replica-proofs-2026-11-26/",
+ "verifier_checks": "10/10",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Four in-process replicas and four real in-process PBFT engines; not a multi-host deployment.",
+  "The proof shows an entry belongs to the committed Merkle root; it does not prove the entry is true.",
+  "The root is co-signed once for the four entries; a changing replica needs a fresh root.",
+  "A missing entry removes its own proof; availability of other entries is unaffected.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

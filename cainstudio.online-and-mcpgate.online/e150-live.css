@@ -1,0 +1,40 @@
+/* CAIN-42 E150 first screen, lineage explorer and verifier (source: scripts/evolution150/web/e150-live.css) */
+#cain-e150,#e150-verify{background:#090d1a;color:#e8eef8;font:14px/1.45 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:18px 16px;text-align:left}
+#cain-e150{border-bottom:1px solid #1b2742}#e150-verify{border-bottom:2px solid #22d3ee;padding-top:10px}
+#cain-e150 *,#e150-verify *{box-sizing:border-box}#cain-e150 a,#e150-verify a{color:#22d3ee}
+.e150-w,.e150v-h,.e150v-g{max-width:1480px;margin:0 auto}
+.e150-k{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#22d3ee;font-weight:800}
+#cain-e150 h2{margin:6px 0 4px;font-size:clamp(20px,2.6vw,32px);line-height:1.15;color:#fff}
+.e150-q{color:#c9d5ea;margin:0 0 10px}
+.e150-tag{display:inline-block;font-size:.62em;vertical-align:middle;border:1px solid;border-radius:6px;padding:1px 7px;letter-spacing:.04em}
+.e150-tag.ok{color:#34d399}.e150-tag.mid{color:#fbbf24}.e150-tag.bad{color:#f87171}
+.e150-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.e150-c{background:#0f1729;border:1px solid #1b2742;border-radius:12px;padding:10px 12px}
+.e150-c small{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#8d9cb8}
+.e150-c b{display:block;font-size:18px;margin:2px 0;color:#fff;overflow-wrap:anywhere}.e150-c b .e150-tag{font-size:13px}
+.e150-c p{margin:4px 0 0;font-size:12.5px;color:#c9d5ea}
+.e150-cnt{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0;font-size:12.5px;color:#c9d5ea}.e150-cnt b{color:#fff}
+.e150-lin{background:#0c1323;border:1px solid #1b2742;border-radius:12px;padding:10px 12px}
+.e150-cap{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8d9cb8;margin-bottom:4px}
+.e150-lin svg{width:100%;height:auto;display:block}
+.e150-lin .n0{fill:#1e293b;stroke:#94a3b8;stroke-width:2}.e150-lin .na{fill:#064e3b;stroke:#34d399;stroke-width:2}.e150-lin .nr{fill:#1f2937;stroke:#64748b;stroke-width:2;stroke-dasharray:4 3}
+.e150-lin .ea{stroke:#34d399;stroke-width:2.5}.e150-lin .er{stroke:#64748b;stroke-width:2;stroke-dasharray:5 4}
+.e150-lin .nt{fill:#fff;font-weight:800;font-size:13px}.e150-lin .ns{fill:#8d9cb8;font-size:10.5px}.e150-lin .nl{fill:#c9d5ea;font-size:11px}
+.e150-lin g:focus circle{stroke:#22d3ee;stroke-width:3}
+.e150-f{margin-top:8px;font-size:12px;color:#8d9cb8}
+.e150v-h{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:10px}.e150v-h b{font-size:16px;color:#fff}.e150v-h span{color:#8d9cb8;font-size:12.5px}
+.e150v-g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
+.e150v-l{list-style:none;margin:0;padding:0;font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+.e150v-l li{display:grid;grid-template-columns:34px 1fr auto;gap:8px;padding:5px 8px;border:1px solid #16213a;border-radius:8px;margin-bottom:4px;background:#0c1323}
+.e150v-l .st{font-weight:900;text-align:center}.e150v-l .dt{color:#8d9cb8;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:300px}
+.e150v-l li.run .st{color:#fbbf24}.e150v-l li.ok .st{color:#34d399}.e150v-l li.bad .st{color:#f87171}.e150v-l li.na .st{color:#94a3b8}
+.e150v-a{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+.e150v-b{font:inherit;font-weight:800;color:#0b0f1d;background:linear-gradient(90deg,#22d3ee,#34d399);border:0;border-radius:9px;padding:9px 14px;cursor:pointer}
+.e150v-b:disabled{opacity:.6;cursor:wait}.e150v-b:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.e150v-s{color:#34d399;font-weight:800}
+.e150v-c{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8d9cb8;margin:2px 0 4px}
+.e150v-bar{height:10px;background:#1b2742;border-radius:6px;overflow:hidden}.e150v-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#22d3ee,#34d399)}
+.e150v-n{font-size:12px;color:#c9d5ea;margin:4px 0 8px}
+.e150v-t{width:100%;border-collapse:collapse;font-size:12px}.e150v-t td,.e150v-t th{border-bottom:1px solid #16213a;padding:4px 6px;text-align:left}.e150v-t th{color:#8d9cb8;font-weight:600}
+@media (max-width:900px){.e150v-g{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){#cain-e150 *,#e150-verify *{animation:none!important;transition:none!important}}

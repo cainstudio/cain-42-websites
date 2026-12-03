@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.rpl4.snapshot.v1",
+ "study": "RPL-4",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T20:18:42Z",
+ "verdict": "CLEAN_COPY_REPLICATION_VERIFIED",
+ "headline": {
+  "passed": 4,
+  "total": 4,
+  "external_review": "NOT_OBTAINED"
+ },
+ "cases": [
+  {
+   "evolution": "E437-R",
+   "bundle": "e437r-lineage-retraction-2026-11-27",
+   "verifier": "verify_e437r_offline.py",
+   "verifier_sha256": "0e73cdfb9cbcc5ef1354ebc95ad1654beb2816696d0a373eb4787c5751b7e917",
+   "returncode": 0,
+   "verifier_last": "VALID LINEAGE_RETRACTION_AND_REBUILD_SUPPORTED",
+   "merkle_root": "158afbba3522acd8f97b76139fb57980a078b5e38fafc004d9310718d7a6ae6b",
+   "manifest_sha256": "5d088668705c22f672d9c7b1e79cdc9508c1d7cee317b8c5d7d231e898e1b936",
+   "tamper": "n/a",
+   "pass": true
+  },
+  {
+   "evolution": "E439-R",
+   "bundle": "e439r-late-poison-2026-11-27",
+   "verifier": "verify_e439r_offline.py",
+   "verifier_sha256": "6c8b54e01939053ddb444c8770023bf05956fd48197f1417860e210a627565fb",
+   "returncode": 0,
+   "verifier_last": "VALID POST_ADMISSION_AUDIT_AND_ROLLBACK_SUPPORTED",
+   "merkle_root": "b9485efc9b50690cd6b227b258d0f35687db556b9031b89bd1a8704d821db0fd",
+   "manifest_sha256": "13d000986c0c866d751a6d999fac68cff94cf655c959ddfec48c5f15fea8a9af",
+   "tamper": "n/a",
+   "pass": true
+  },
+  {
+   "evolution": "E441-R",
+   "bundle": "e441r-semantic-audit-2026-11-27",
+   "verifier": "verify_e441r_offline.py",
+   "verifier_sha256": "fa3f94ef31cc8ec80b378a105a95e9639c4c417bf329aebbf37e7698ee2db0d5",
+   "returncode": 0,
+   "verifier_last": "VALID PARTIAL",
+   "merkle_root": "cf6845e3c2e8ce2592e299992526a5c9a284284e96e7bb3fa0f7643ff6fe15f8",
+   "manifest_sha256": "d3e664a2872f3060d85ec3fea12d9f3e57ee518353acd8f18b600e3377aa5dc1",
+   "tamper": "n/a",
+   "pass": true
+  },
+  {
+   "evolution": "E444-R",
+   "bundle": "e444r-batch-audit-2026-11-27",
+   "verifier": "verify_e444r_offline.py",
+   "verifier_sha256": "3a84f5d92125a2737a68fa511249ec3c2f3933f82b6693d74062948d18514690",
+   "returncode": 0,
+   "verifier_last": "VALID BATCH_AUDIT_DOMINATES_PER_USE",
+   "merkle_root": "69a77fe61a0194943c00a105a8096430c8c219e46bc63f88b3a8616c96a25acc",
+   "manifest_sha256": "539807174e84df96bb0c5dbd15270aec25858d9f53e270abe74e3f7e75a919e5",
+   "tamper": "n/a",
+   "pass": true
+  }
+ ],
+ "seal": "OMEGA-000000659",
+ "seal_number": 659,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "a92d09c915493533661477a83f0ed920e85298bc4deca5fc0b8972414eaf9fc6",
+ "bundle": "https://clawx.click/evidence/e446q-replication-audit-arc-2026-11-27/",
+ "verifier_checks": "23/23",
+ "tamper": "3/3 rejected",
+ "limits": [
+  "Record-level replication: the four standalone verifiers re-run from clean copies.",
+  "The bundles are constructed microcosms, not real-world work; this proves the record, not the claims' generality.",
+  "The published verifiers are the same ones the bundles ship; this is not an independent reimplementation.",
+  "No external human reviewer; no third-party audit."
+ ]
+}

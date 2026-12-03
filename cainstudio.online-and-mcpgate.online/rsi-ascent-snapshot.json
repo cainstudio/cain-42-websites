@@ -1,0 +1,312 @@
+{
+ "schema": "cain42.rsi_ascent.snapshot.v1",
+ "study": "RSI-ASCENT",
+ "title": "The third-rung plateau is memorylessness; governed cross-campaign memory reaches the fifth rung",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "RSI_FIFTH_RUNG_SUPPORTED",
+ "seal": "OMEGA-000001313",
+ "seal_number": 1313,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "f255bc2fd34477721697e583419d2ab2a93fe282c4babadaf6c08207a56aec25",
+ "bundle": "https://clawx.click/evidence/rsi-ascent-fifth-rung-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rsi-ascent-fifth-rung-2026-11-30/verify_ascent_offline.py",
+ "verifier_checks": "31/31",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T23:20:58Z",
+ "rungs": {
+  "R1_frozen": 0.5,
+  "R2_current_selection": 0.610459,
+  "R3_2x_meta_step": 0.610459,
+  "R4_governed_memory_selection": 0.636142,
+  "R5_downstream_gain": 0.027167
+ },
+ "summary": {
+  "salt1": {
+   "FROZEN": {
+    "selected_true_mean": 0.5,
+    "selected_true_last20": 0.5,
+    "downstream_mean": 0.502217,
+    "downstream_ci95": [
+     0.500004,
+     0.50443
+    ],
+    "downstream_last20": 0.504029
+   },
+   "M0": {
+    "selected_true_mean": 0.610459,
+    "selected_true_last20": 0.607971,
+    "downstream_mean": 0.608948,
+    "downstream_ci95": [
+     0.603592,
+     0.614305
+    ],
+    "downstream_last20": 0.607842
+   },
+   "TWO_X": {
+    "selected_true_mean": 0.610459,
+    "selected_true_last20": 0.607971,
+    "downstream_mean": 0.610579,
+    "downstream_ci95": [
+     0.60518,
+     0.615978
+    ],
+    "downstream_last20": 0.607552
+   },
+   "M1": {
+    "selected_true_mean": 0.636142,
+    "selected_true_last20": 0.637025,
+    "downstream_mean": 0.636115,
+    "downstream_ci95": [
+     0.633523,
+     0.638707
+    ],
+    "downstream_last20": 0.638918
+   },
+   "M1_SHUFFLED": {
+    "selected_true_mean": 0.554448,
+    "selected_true_last20": 0.546761,
+    "downstream_mean": 0.554679,
+    "downstream_ci95": [
+     0.548907,
+     0.560451
+    ],
+    "downstream_last20": 0.550138
+   },
+   "RANDOM": {
+    "selected_true_mean": 0.545669,
+    "selected_true_last20": 0.556431,
+    "downstream_mean": 0.545489,
+    "downstream_ci95": [
+     0.53752,
+     0.553459
+    ],
+    "downstream_last20": 0.558819
+   },
+   "ORACLE": {
+    "selected_true_mean": 0.637025,
+    "selected_true_last20": 0.637025,
+    "downstream_mean": 0.636944,
+    "downstream_ci95": [
+     0.634914,
+     0.638974
+    ],
+    "downstream_last20": 0.639309
+   },
+   "M0_slope": -2.423e-05,
+   "M1_slope_after_10": 0.0,
+   "difference": {
+    "M1": {
+     "selected_mean": 0.025682,
+     "selected_ci95": [
+      0.020934,
+      0.030431
+     ],
+     "selected_wins": 63,
+     "downstream_mean": 0.027167,
+     "downstream_ci95": [
+      0.021663,
+      0.03267
+     ],
+     "downstream_wins": 83
+    },
+    "TWO_X": {
+     "selected_mean": 0.0,
+     "selected_ci95": [
+      0.0,
+      0.0
+     ],
+     "selected_wins": 0,
+     "downstream_mean": 0.001631,
+     "downstream_ci95": [
+      -0.001046,
+      0.004308
+     ],
+     "downstream_wins": 53
+    },
+    "M1_SHUFFLED": {
+     "selected_mean": -0.056011,
+     "selected_ci95": [
+      -0.062864,
+      -0.049159
+     ],
+     "selected_wins": 3,
+     "downstream_mean": -0.054269,
+     "downstream_ci95": [
+      -0.061295,
+      -0.047243
+     ],
+     "downstream_wins": 5
+    },
+    "RANDOM": {
+     "selected_mean": -0.06479,
+     "selected_ci95": [
+      -0.073363,
+      -0.056218
+     ],
+     "selected_wins": 7,
+     "downstream_mean": -0.063459,
+     "downstream_ci95": [
+      -0.072611,
+      -0.054306
+     ],
+     "downstream_wins": 12
+    }
+   },
+   "memory_head": "5926e56bab24639e6be0b64ad4fec42583d5efcd7fed400bcc587437674663ab"
+  },
+  "salt2": {
+   "FROZEN": {
+    "selected_true_mean": 0.5,
+    "selected_true_last20": 0.5,
+    "downstream_mean": 0.500623,
+    "downstream_ci95": [
+     0.49857,
+     0.502677
+    ],
+    "downstream_last20": 0.502516
+   },
+   "M0": {
+    "selected_true_mean": 0.602699,
+    "selected_true_last20": 0.5948,
+    "downstream_mean": 0.602733,
+    "downstream_ci95": [
+     0.597927,
+     0.607539
+    ],
+    "downstream_last20": 0.59484
+   },
+   "TWO_X": {
+    "selected_true_mean": 0.602699,
+    "selected_true_last20": 0.5948,
+    "downstream_mean": 0.601931,
+    "downstream_ci95": [
+     0.59692,
+     0.606942
+    ],
+    "downstream_last20": 0.596625
+   },
+   "M1": {
+    "selected_true_mean": 0.621916,
+    "selected_true_last20": 0.625327,
+    "downstream_mean": 0.622007,
+    "downstream_ci95": [
+     0.619002,
+     0.625011
+    ],
+    "downstream_last20": 0.625608
+   },
+   "M1_SHUFFLED": {
+    "selected_true_mean": 0.540735,
+    "selected_true_last20": 0.560817,
+    "downstream_mean": 0.54098,
+    "downstream_ci95": [
+     0.532881,
+     0.549078
+    ],
+    "downstream_last20": 0.563323
+   },
+   "RANDOM": {
+    "selected_true_mean": 0.531362,
+    "selected_true_last20": 0.531822,
+    "downstream_mean": 0.53013,
+    "downstream_ci95": [
+     0.524466,
+     0.535794
+    ],
+    "downstream_last20": 0.528531
+   },
+   "ORACLE": {
+    "selected_true_mean": 0.625327,
+    "selected_true_last20": 0.625327,
+    "downstream_mean": 0.626878,
+    "downstream_ci95": [
+     0.624686,
+     0.629069
+    ],
+    "downstream_last20": 0.62914
+   },
+   "M0_slope": -6.651e-05,
+   "M1_slope_after_10": 3.678e-05,
+   "difference": {
+    "M1": {
+     "selected_mean": 0.019217,
+     "selected_ci95": [
+      0.014404,
+      0.024031
+     ],
+     "selected_wins": 54,
+     "downstream_mean": 0.019273,
+     "downstream_ci95": [
+      0.014273,
+      0.024274
+     ],
+     "downstream_wins": 81
+    },
+    "TWO_X": {
+     "selected_mean": 0.0,
+     "selected_ci95": [
+      0.0,
+      0.0
+     ],
+     "selected_wins": 0,
+     "downstream_mean": -0.000802,
+     "downstream_ci95": [
+      -0.003849,
+      0.002245
+     ],
+     "downstream_wins": 49
+    },
+    "M1_SHUFFLED": {
+     "selected_mean": -0.061964,
+     "selected_ci95": [
+      -0.070153,
+      -0.053774
+     ],
+     "selected_wins": 5,
+     "downstream_mean": -0.061754,
+     "downstream_ci95": [
+      -0.070295,
+      -0.053212
+     ],
+     "downstream_wins": 12
+    },
+    "RANDOM": {
+     "selected_mean": -0.071336,
+     "selected_ci95": [
+      -0.078622,
+      -0.064051
+     ],
+     "selected_wins": 5,
+     "downstream_mean": -0.072603,
+     "downstream_ci95": [
+      -0.079678,
+      -0.065528
+     ],
+     "downstream_wins": 6
+    }
+   },
+   "memory_head": "ba71d0baf0197a07595f4595d9f7e2cdc9a841d8c322a89ea72a8f8ea66f69e5"
+  }
+ },
+ "hypotheses": {
+  "H1_current_rung_beats_frozen": true,
+  "H2_third_rung_plateaus": true,
+  "H3_memory_improves_the_process": true,
+  "H4_improved_process_produces_better_improvements": true,
+  "H5_final_rung_retention": true,
+  "H6_history_is_the_cause": true,
+  "H7_replication": true
+ },
+ "finding": "The third rung plateaus because each campaign reselects a research policy from a small, noisy development sample and carries nothing forward. Doubling the sample adds 0.000. A governed memory of prior campaigns (M1) raises selected true capability from 0.610 to 0.636 and raises the fresh-task gain over M0 by +0.0272 (95% CI +0.0217..+0.0327). Shuffled history loses the gain; 2x current samples does not reproduce it. Replicated on two salts. Rung sequence: 0.500 -> 0.610 -> 0.610 -> 0.636 -> +0.0272.",
+ "lineage": "RSI-1 capability -> RSI-2 research process -> RSI-3 plateau (IOP-2, ORG-1, META-1) -> RSI-ASCENT: the plateau is memorylessness; governed cross-campaign memory moves the ladder to rungs 4 and 5.",
+ "namespace_note": "RSI-ASCENT is a constructed policy-selection microcosm. The 40 policies are declared labels with latent capability, not deployed algorithms. The engine is withheld; the standalone verifier checks the record, the memory chain and every aggregate.",
+ "limits": [
+  "constructed microcosm: 40 declared research-policy labels with latent capability, not real algorithms",
+  "one host; two salts; the downstream tasks are simulated from the latent capability plus noise",
+  "the prior is a simple shrinkage weight (4 pseudo-observations); other meta-learners are not tested",
+  "0 model calls; no external reviewer"
+ ]
+}

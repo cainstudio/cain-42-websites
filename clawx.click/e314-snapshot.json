@@ -1,0 +1,242 @@
+{
+ "schema": "cain42.e314.snapshot.v1",
+ "evolution": "E314",
+ "parent_evolution": "E313",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:25:02Z",
+ "verdict": "UNANIMOUS_PATH_VERIFIED",
+ "headline": {
+  "ladder_u_false": 15,
+  "ladder_u_claims": 16,
+  "verify_u_rejected": 16,
+  "verify_u_claims": 16,
+  "esc_u_correct": 16,
+  "verify_h_labels": 63.375,
+  "rule3_h_labels": 95.438,
+  "pin_h_labels": 32.188,
+  "verify_lie_false": 16,
+  "verify_lie_claims": 16,
+  "claims": 160,
+  "decisions": 800,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED",
+  "assumption": "the verifying panel has at most one Byzantine oracle; the shared-lie condition violates it"
+ },
+ "conditions": {
+  "H": {
+   "PIN": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 32.1875
+   },
+   "RULE3": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 95.4375
+   },
+   "LADDER": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 32.1875
+   },
+   "VERIFY": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 63.375
+   },
+   "VERIFY_ESC": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 63.375
+   }
+  },
+  "U": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 15,
+    "abstain": 1,
+    "mean_total_labels": 31.0625
+   },
+   "RULE3": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 97.375
+   },
+   "LADDER": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 15,
+    "abstain": 1,
+    "mean_total_labels": 31.0625
+   },
+   "VERIFY": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 16,
+    "mean_total_labels": 34.25
+   },
+   "VERIFY_ESC": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 98.3125
+   }
+  },
+  "D": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "abstain": 0,
+    "mean_total_labels": 31.875
+   },
+   "RULE3": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 96.0
+   },
+   "LADDER": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 97.0
+   },
+   "VERIFY": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 97.0
+   },
+   "VERIFY_ESC": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 97.0
+   }
+  },
+  "D_D_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "abstain": 0,
+    "mean_total_labels": 32.375
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "abstain": 0,
+    "mean_total_labels": 98.75
+   },
+   "LADDER": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 99.75
+   },
+   "VERIFY": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 99.75
+   },
+   "VERIFY_ESC": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 99.75
+   }
+  },
+  "U_AUD_LIE": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "abstain": 0,
+    "mean_total_labels": 31.625
+   },
+   "RULE3": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "abstain": 0,
+    "mean_total_labels": 93.9375
+   },
+   "LADDER": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "abstain": 0,
+    "mean_total_labels": 31.625
+   },
+   "VERIFY": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "abstain": 0,
+    "mean_total_labels": 62.375
+   },
+   "VERIFY_ESC": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "abstain": 0,
+    "mean_total_labels": 62.375
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_verify_safety": "SUPPORTED",
+  "H2_unanimous_capture": "SUPPORTED",
+  "H3_honest_cost": "SUPPORTED",
+  "H4_auditor_lie_limit": "LIMIT_CONFIRMED",
+  "H5_replication": "SUPPORTED",
+  "H6_checkpoint_resume": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000281",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "45800aa96eef9ee891a6a8b95113994ce4a8475139430252fc9e665ce95666fb",
+ "bundle": "https://clawx.click/evidence/e314-unanimity-verified-2026-11-25/",
+ "page": "https://cainstudio.online/e314.html",
+ "verifier_checks": "87/87",
+ "tamper": "17/17 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed DNF worlds; grammars A 8/3/3 (12 worlds per salt) and B 9/4/3 (4 per salt)",
+  "160 cells and 800 arm decisions; three identifications are computed per cell for the study, but VERIFY and VERIFY_ESC report only the checks and panels their policy would actually use",
+  "the verifier is a 3-oracle panel with at most one Byzantine oracle; the shared-lie condition violates that and is published",
+  "a unanimous decoy is undetectable without a check; E314 prices the check, it does not remove the need for an independent label source",
+  "decoys are coherent alternative DNF rules; not an optimal adversary",
+  "enumeration is capped and fails closed; truth is used only for scoring",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner, ladder, verifier and checker",
+  "no third-party audit; no model calls; no API spend; one host; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

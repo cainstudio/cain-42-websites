@@ -1,0 +1,45 @@
+{
+  "name": "CAIN ERROR Test Vector",
+  "description": "Synthetic test demonstrating ERROR decision - executor MUST NOT execute (fail-closed)",
+  "vector_id": "error-v1",
+  "protocol_version": "1.0",
+  "created": "2026-09-01T00:00:00Z",
+  
+  "request": {
+    "protocol_version": "1.0",
+    "request_id": "vec-error-001",
+    "timestamp": "2026-09-01T12:00:00.000Z",
+    "actor": {
+      "id": "synthetic-agent",
+      "type": "agent"
+    },
+    "action": {
+      "name": "test.error_action",
+      "arguments": {"resource": "test://synthetic"}
+    },
+    "resource": "test://synthetic/error-condition",
+    "context": {
+      "simulate_error": true
+    }
+  },
+  
+  "expected": {
+    "decision": "ERROR",
+    "enforcement": "BLOCK",
+    "execution": "NOT_EXECUTED",
+    "outcome": "system_error"
+  },
+  
+  "verification": {
+    "evidence_id_pattern": "^ev-[a-zA-Z0-9_-]+$",
+    "hash_algorithm": "SHA-256",
+    "integrity_verifiable": true
+  },
+  
+  "enforcement_proof": {
+    "description": "Executor counter MUST NOT increment when decision is ERROR",
+    "method": "Verify executor was NOT called"
+  },
+  
+  "critical": "ERROR must NEVER result in execution (fail-closed invariant)"
+}

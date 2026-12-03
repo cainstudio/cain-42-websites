@@ -1,0 +1,688 @@
+{
+ "schema": "cain42.e256.canonical_index.v1",
+ "generated_at": "2026-11-25T11:50:03Z",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "scope": "published E239–E255 evidence only; no new scientific claim",
+ "totals": {
+  "evolutions": 16,
+  "seals": 16,
+  "allowed": 16,
+  "supported_hypotheses": 49,
+  "hypotheses": 97,
+  "external_review_obtained": 0,
+  "open_code": 11,
+  "other_sessions": 5
+ },
+ "evolutions": [
+  {
+   "id": "E239",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000174",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 3,
+   "hypotheses_total": 6,
+   "headline": {
+    "sealed": {
+     "model_top": 67,
+     "model_top_2": 67,
+     "model_top_3": 62,
+     "model_top_4": 67,
+     "random_best": 67,
+     "grid_best": 60,
+     "fixed": 67,
+     "compute2x": 67,
+     "compute_max": 67
+    },
+    "primary": "model_top",
+    "primary_families": {
+     "A": 19,
+     "B": 17,
+     "C": 31
+    },
+    "proposals": {
+     "requested": 64,
+     "accepted": 64,
+     "meta": {
+      "attempts": 8,
+      "invalid": []
+     },
+     "random": 64,
+     "grid": 64
+    },
+    "brier": 0.1836666666666667,
+    "brier_ci95": [
+     0.166,
+     0.2016666666666667
+    ],
+    "forecast_pairs": 15,
+    "critic_rho": 0.6390096504226938,
+    "critic_p": 0.04147926036981509,
+    "spend_usd": 0.008071,
+    "calls": 47,
+    "budget_usd": 5.6
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e239-model-policies-2026-11-25/",
+   "limits": [
+    "constructed string domain; no natural-language or scientific benchmark",
+    "one model (claude-haiku-5-5), one temperature/effort setting, one run",
+    "policy space is human-designed; the model selects within it, it does not write the engine",
+    "sealed tasks are program-disjoint but from the same generators",
+    "the strongest control uses the same maximum budget; if the model only wins by spending more, it is not a policy improvement",
+    "same team wrote engine, controls and verifier; no external reviewer"
+   ],
+   "url": "https://cainstudio.online/e239.html"
+  },
+  {
+   "id": "E240",
+   "owner": "Antigravity",
+   "title": "UNIFIED_GOVERNED_ORGANISM_PARTIAL",
+   "verdict": "UNIFIED_GOVERNED_ORGANISM_PARTIAL",
+   "seal": "OMEGA-000000180",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 6,
+   "hypotheses_total": 9,
+   "headline": {
+    "subsystems_connected": "15/15",
+    "bus_events": 21,
+    "hypotheses_supported": "6/9",
+    "registry_counts": {
+     "PASS": 15,
+     "PARTIAL": 2,
+     "FAIL": 3,
+     "BLOCKED": 0
+    },
+    "continual_vs_replace": "122/240 vs 119/240",
+    "poison_rejected": "60/60",
+    "knowledge_transfer": "57/120 vs 47 identity",
+    "procedure_transfer": "87/126 vs 39 baseline",
+    "discovery_eig": "72/72 vs 9 random",
+    "rsi_vs_g0": "70/144 vs 47 G0",
+    "rsi_shift_vs_g0": "57/126 vs 46 G0",
+    "collective_vs_single": "108/108 vs 20 single",
+    "persistence_all_passed": true,
+    "redteam_passed": "16/16",
+    "hosted_preflight": "PASS",
+    "parallel_speedup": 3.59
+   },
+   "external_review": "NOT_COMPLETED",
+   "bundle": "https://clawx.click/evidence/e240-unified-organism-2026-11-25/",
+   "limits": [
+    "constructed deterministic multi-domain environments (5 domains); external benchmarks BLOCKED under $0 envelope",
+    "neural_weight_modification = false (symbolic, causal-SCM, knowledge-graph, and strategy-genome evolution only)",
+    "hosted MCPGate verified via live read-only preflight; experiment compute governed in-process by production MCPTransparentInterceptor",
+    "same-team clean-room standalone verifier; independent external third-party reviewer BLOCKED",
+    "engine implementation source withheld under CAIN-42 IP policy"
+   ],
+   "url": "https://cainstudio.online/e240.html"
+  },
+  {
+   "id": "E241",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000179",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 3,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "model_top": 102,
+     "model_top_2": 101,
+     "model_top_3": 102,
+     "model_top_4": 102,
+     "reference": 102,
+     "random_library": 64,
+     "primitives_d4": 72,
+     "primitives_d6_60k": 88,
+     "parameter_best": 111
+    },
+    "primary": "model_top",
+    "primary_families": {
+     "A": 35,
+     "B": 29,
+     "C": 38
+    },
+    "selectors_valid": 32,
+    "selectors_requested": 32,
+    "spend_usd": 0.0062,
+    "calls": 9,
+    "budget_usd": 5.5,
+    "controls": {
+     "reference": 102,
+     "primitives_d4": 72,
+     "primitives_d6_60k": 88,
+     "parameter_best": 111
+    }
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e241-model-selectors-2026-11-25/",
+   "limits": [
+    "constructed string domain; no natural-language or scientific benchmark",
+    "one model (claude-haiku-5-5), one effort setting, one run",
+    "the selector chooses from solved development programs; it does not write the learner or the evaluator",
+    "sealed tasks are program-disjoint but from the same generators",
+    "the strongest control uses depth 6 and 60,000 candidates; a win only by spending more is not a selector improvement",
+    "model-written selector code is withheld from the public bundle; its SHA-256 and the selected macro libraries are published"
+   ],
+   "url": "https://cainstudio.online/e241.html"
+  },
+  {
+   "id": "E242",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000182",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 1,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "model_top": 61,
+     "model_top_2": 61,
+     "model_top_3": 61,
+     "model_top_4": 61,
+     "reference": 61,
+     "random_library": 56,
+     "primitives_d4": 62,
+     "primitives_d6_60k": 87,
+     "parameter_best": 80,
+     "e241_selector": 61
+    },
+    "primary": "model_top",
+    "primary_families": {
+     "D": 11,
+     "E": 32,
+     "F": 18
+    },
+    "selectors_valid": 24,
+    "selectors_requested": 24,
+    "spend_usd": 0.003569,
+    "calls": 7,
+    "budget_usd": 5.4,
+    "controls": {
+     "reference": 61,
+     "primitives_d4": 62,
+     "primitives_d6_60k": 87,
+     "parameter_best": 80,
+     "e241_selector": 61
+    }
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e242-ood-selectors-2026-11-25/",
+   "limits": [
+    "constructed string families; D/E/F share the generator family with A/B",
+    "one model (claude-haiku-5-5), one effort setting, one run; 24 selectors",
+    "selector code withheld; SHA-256, macro libraries and witnesses published",
+    "the strongest control is depth 6 / 60,000 candidates; a win only by spending more is not a selector improvement",
+    "the verifier re-applies witnesses; it does not re-run the selector or the search",
+    "same team wrote engine, controls and verifier; no external reviewer"
+   ],
+   "url": "https://cainstudio.online/e242.html"
+  },
+  {
+   "id": "E243",
+   "owner": "Antigravity",
+   "title": "E243_BREAKTHROUGH_PARTIAL",
+   "verdict": "E243_BREAKTHROUGH_PARTIAL",
+   "seal": "OMEGA-000000184",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 7,
+   "hypotheses_total": 9,
+   "headline": {
+    "hypotheses_supported": "7/9",
+    "registry_counts": {
+     "PASS": 16,
+     "PARTIAL": 2,
+     "FAIL": 2,
+     "BLOCKED": 0
+    },
+    "knowledge_hybrid_vs_replace": "113/180 vs 93 replace, 96 2x",
+    "transfer_6dom": "75/144 vs 54 identity",
+    "procedure_unseen": "112/156 vs 50 E240",
+    "noisy_discovery": "82/90 vs 30 E240 det",
+    "causal_12node_mae": "2.679773 vs 3.280004 random",
+    "rsi_5gen": "80/162 vs 48 G0, 82 greedy",
+    "collective_byzantine": "108/108 vs 0/108 majority",
+    "persistence_drills": "8/8",
+    "integrity_attacks_caught": "19/19",
+    "governance_redteam": "16/16",
+    "hosted_preflight": "PASS",
+    "parallel_speedup": 3.27
+   },
+   "external_review": "NOT_COMPLETED",
+   "bundle": "https://clawx.click/evidence/e243-breakthrough-2026-11-25/",
+   "limits": [
+    "constructed 6-domain internal proxy environments; external benchmarks (ARC-AGI/SWE-bench/OSWorld/RSIGym) BLOCKED under $0 envelope",
+    "neural_weight_modification = false (symbolic, hierarchical-abstraction, Bayesian-EIG, causal-SCM, and procedure evolution only)",
+    "same-team clean-room offline verifier; independent external third-party auditor BLOCKED",
+    "hosted MCPGate tested via live read-only preflight; experiment compute governed in-process by production MCPTransparentInterceptor",
+    "engine implementation source withheld under CAIN-42 IP policy"
+   ],
+   "url": "https://cainstudio.online/e243.html"
+  },
+  {
+   "id": "E244",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000185",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 0,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "model_top": 10,
+     "model_top_2": 8,
+     "model_top_3": 8,
+     "model_top_4": 8,
+     "reference": 8,
+     "fixed": 8,
+     "primitives_d4": 11,
+     "primitives_d6_60k": 12,
+     "random_policy": 9
+    },
+    "primary": "model_top",
+    "policies_requested": 20,
+    "policies_valid": 8,
+    "spend_usd": 0.009541,
+    "calls": 11,
+    "budget_usd": 5.2,
+    "controls": {
+     "reference": 8,
+     "fixed": 8,
+     "primitives_d4": 11,
+     "primitives_d6_60k": 12,
+     "random_policy": 9
+    }
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e244-integer-policy-2026-11-25/",
+   "limits": [
+    "constructed integer domain; 30 sealed tasks",
+    "one model, one run; 20 policies",
+    "DGP is the E186 generator; the policy chooses macros/search only",
+    "code withheld; witnesses published",
+    "same team; no external reviewer",
+    "API cost is an estimate, not billing"
+   ],
+   "url": "https://cainstudio.online/e244.html"
+  },
+  {
+   "id": "E245",
+   "owner": "Antigravity",
+   "title": "E245_RECURSIVE_AST_BREAKTHROUGH_PARTIAL",
+   "verdict": "E245_RECURSIVE_AST_BREAKTHROUGH_PARTIAL",
+   "seal": "OMEGA-000000188",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 6,
+   "hypotheses_total": 8,
+   "headline": {
+    "hypotheses_supported": "6/8",
+    "registry_counts": {
+     "PASS": 19,
+     "PARTIAL": 1,
+     "FAIL": 3,
+     "BLOCKED": 0
+    },
+    "ast_rsi_vs_champion": "103/168 vs 95 E243, 95 2x, 96 greedy-param",
+    "meta_research": "101/120 vs 30 hand",
+    "compositional_domain7": "91/132 vs 56 E243",
+    "discovery_rule_synthesis": "92/96 vs 71 fixed-catalog",
+    "causal_72worlds_mae": "1.771411 vs 2.195117 random, 2.735006 obs",
+    "collective_vs_best_spec": "72/108 vs 31/108 best-spec",
+    "continuity_drills": "10/10",
+    "integrity_and_gov": "19/19 integrity · 16/16 gov · hosted PASS"
+   },
+   "external_review": "NOT_COMPLETED",
+   "bundle": "https://clawx.click/evidence/e245-recursive-ast-2026-11-25/",
+   "limits": [
+    "7 internal constructed proxy domains (including brand-new grid_ca); official external benchmarks (ARC-AGI, SWE-bench, OSWorld, RSIGym) BLOCKED under $0 envelope",
+    "neural_weight_modification = false (typed symbolic AST evolution, meta-research, Bayesian synthesis, and causal SCM only)",
+    "independent external third-party auditor execution BLOCKED (E245_EXTERNAL_AUDIT_PACKAGE.md published for handoff)",
+    "hosted MCPGate verified via live read-only preflight; compute governed in-process by production MCPTransparentInterceptor",
+    "engine implementation source withheld under CAIN-42 IP policy"
+   ],
+   "url": "https://cainstudio.online/e245.html"
+  },
+  {
+   "id": "E246",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000187",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 1,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "G0": 0.3293970705489468,
+     "G1": 0.34420327329915745,
+     "G2": 0.3267281209968421,
+     "G3": 0.32924362181171063,
+     "compute192": 0.33133438418870276,
+     "independent192": 0.3303864080554895,
+     "greedy": 0.35372674419767647,
+     "random": 0.40540992385514185,
+     "marginal": 0.3722032330613604
+    },
+    "generations": {
+     "G0": 0.2644096859475795,
+     "G1": 0.22995959465964672,
+     "G2": 0.222084374670711,
+     "G3": 0.2158693758441496
+    },
+    "model_calls": 0,
+    "api_spend_usd": 0.0
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e246-recursive-policy-2026-11-25/",
+   "limits": [
+    "constructed linear SCM; 7 nodes; 16 sealed worlds",
+    "selection policy only, no model calls",
+    "the predecessor is a port of the E243 causal policy family, not a bit-identical E243 model",
+    "same team wrote environment, policies and verifier; no external reviewer",
+    "negative results are published unchanged",
+    "0 model calls and $0 API; constructed linear SCM; no external reviewer"
+   ],
+   "url": "https://cainstudio.online/e246.html"
+  },
+  {
+   "id": "E247",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000189",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 3,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "G0": 0.8587586805555555,
+     "final": 0.8587586805555555,
+     "compute16": 0.8471527777777778,
+     "random": 0.8196354166666667,
+     "G1": 0.8587586805555555,
+     "G2": 0.8587586805555555,
+     "G3": 0.8587586805555555
+    },
+    "generations": [
+     false,
+     false,
+     false
+    ],
+    "external_review": "NOT_OBTAINED",
+    "model_calls": 12,
+    "api_spend_usd": 0.003264
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e247-code-policies-2026-11-25/",
+   "limits": [
+    "constructed environments; 8 dev + 12 sealed worlds each",
+    "one model, one run; 36 model policies across 3 generations",
+    "code withheld; SHA-256 and per-world results published",
+    "the external reviewer is BLOCKED, not claimed",
+    "same team wrote environments, policies and verifier",
+    "negative results are published unchanged"
+   ],
+   "url": "https://cainstudio.online/e247.html"
+  },
+  {
+   "id": "E248",
+   "owner": "Antigravity",
+   "title": "E248_ROBUST_RECURSIVE_INTELLIGENCE_PARTIAL",
+   "verdict": "E248_ROBUST_RECURSIVE_INTELLIGENCE_PARTIAL",
+   "seal": "OMEGA-000000200",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 6,
+   "hypotheses_total": 8,
+   "headline": {
+    "hypotheses_supported": "6/8",
+    "registry_counts": {
+     "PASS": 19,
+     "PARTIAL": 1,
+     "FAIL": 3,
+     "BLOCKED": 0
+    },
+    "rsi_11_arms": "140/228 vs 127 strongest frozen (Holm p=0.0155), 128 2x, 127 greedy",
+    "causal_bma_96worlds": "MAE 1.5712 vs 1.9775 frozen (Holm p=9.08e-05), 2.565 E245 naive",
+    "continuity_drills": "12/12",
+    "integrity_and_gov": "19/19 integrity · 16/16 gov · 9/9 AST sandbox"
+   },
+   "external_review": "NOT_COMPLETED",
+   "bundle": "https://clawx.click/evidence/e248-robust-rsi-2026-11-25/",
+   "limits": [
+    "8 internal constructed symbolic/causal domains (adding unseen Domain 8 stack_vm); official external benchmarks (ARC-AGI, SWE-bench, OSWorld, RSIGym) BLOCKED under $0 envelope",
+    "neural_weight_modification = false (typed 5-module ResearchProgramAST evolution, Sparse-Shift BMA causal inference, Bayesian discovery, and collective verification only)",
+    "independent external third-party human auditor execution BLOCKED (G22 = PARTIAL; E248_EXTERNAL_AUDIT_PACKAGE.md published for handoff)",
+    "hosted MCPGate verified via live read-only preflight; compute governed in-process by production MCPTransparentInterceptor",
+    "engine implementation source withheld under CAIN-42 IP policy"
+   ],
+   "url": "https://cainstudio.online/e248.html"
+  },
+  {
+   "id": "E249",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000192",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 2,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "G0": 0.6619791666666667,
+     "final": 0.65703125,
+     "compute": 0.65703125,
+     "random": 0.6434895833333334
+    },
+    "generations": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "external_review": "NOT_OBTAINED",
+    "model_calls": 292,
+    "api_spend_usd": 2.538736
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e249-graph-policies-2026-11-25/",
+   "limits": [
+    "constructed graph property task; 9 dev + 16 sealed worlds per lineage",
+    "one model, six lineages, 240 model calls if completed",
+    "code withheld; SHA-256 and per-world results published",
+    "external reviewer NOT OBTAINED",
+    "same team; no third-party audit",
+    "external reviewer NOT OBTAINED; gate BLOCKED"
+   ],
+   "url": "https://cainstudio.online/e249.html"
+  },
+  {
+   "id": "E250",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000198",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 2,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "G0": 0.6885416666666667,
+     "final": 0.6921875,
+     "compute48": 0.6916666666666667,
+     "random": 0.6682291666666667
+    },
+    "checkpoints": 4,
+    "model_calls": 3,
+    "api_spend_usd": 0.039954,
+    "external_review": "NOT_OBTAINED"
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e250-synth-checkpoints-2026-11-25/",
+   "limits": [
+    "constructed graph property task; 12 dev + 16 sealed worlds",
+    "one model; 24 trace calls at most; DSL is human-designed",
+    "external reviewer NOT OBTAINED; gate BLOCKED",
+    "same team; no third-party audit",
+    "negative results preserved",
+    "external reviewer NOT OBTAINED; gate BLOCKED"
+   ],
+   "url": "https://cainstudio.online/e250.html"
+  },
+  {
+   "id": "E251",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000201",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 1,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "G0": 0.6069183333333333,
+     "final": 0.518285,
+     "compute48": 0.518285,
+     "random": 0.518285
+    },
+    "checkpoints": 4,
+    "model_calls": 6,
+    "api_spend_usd": 0.03408,
+    "external_review": "NOT_OBTAINED"
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e251-costseq-2026-11-25/",
+   "limits": [
+    "constructed DNF task; 12 dev + 16 sealed worlds",
+    "one model, two trace calls; DSL human-designed",
+    "external reviewer NOT OBTAINED",
+    "same team; no third-party audit",
+    "external reviewer NOT OBTAINED; gate BLOCKED"
+   ],
+   "url": "https://cainstudio.online/e251.html"
+  },
+  {
+   "id": "E252",
+   "owner": "Claude Code",
+   "title": "PARTIAL",
+   "verdict": "PARTIAL",
+   "seal": "OMEGA-000000204",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 4,
+   "hypotheses_total": 6,
+   "headline": {
+    "main": {
+     "G0": 0.7246484375,
+     "NAIVE": 0.808333995,
+     "SPLIT": 0.7893495825,
+     "RANDSEARCH": 0.7903193325
+    },
+    "replication": {
+     "G0": 0.731453125,
+     "NAIVE": 0.8288994125000001,
+     "SPLIT": 0.8087753775000001,
+     "RANDSEARCH": 0.805058585
+    },
+    "false_promotions": {
+     "SPLIT": "2/20",
+     "NAIVE": "29/93"
+    },
+    "model_calls": 0,
+    "api_spend_usd": 0.0
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e252-winners-curse-2026-11-25/",
+   "limits": [
+    "constructed rule-identification domain written by the same team",
+    "the proposer mutates a human-designed 5-gene configuration; it writes no code",
+    "sample-splitting against the winner's curse is a known statistical remedy; E252 tests whether it works inside this organism's loop, not a new statistical method",
+    "one host; same team wrote engine, tasks and verifier; no external reviewer",
+    "engine source withheld (IP rule); public verification is record-level",
+    "external reviewer NOT OBTAINED; gate BLOCKED"
+   ],
+   "url": "https://cainstudio.online/e252.html"
+  },
+  {
+   "id": "E253",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000203",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 3,
+   "hypotheses_total": 6,
+   "headline": {
+    "sealed": {
+     "G0": 0.5790494444444444,
+     "final": 0.6850194444444444,
+     "compute48": 0.6850194444444444,
+     "random": 0.5468288888888889,
+     "train_selected": 0.6850194444444444
+    },
+    "checkpoints": 4,
+    "model_calls": 0,
+    "api_spend_usd": 0.0,
+    "external_review": "NOT_OBTAINED"
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e253-nested-cv-2026-11-25/",
+   "limits": [
+    "constructed DNF task; 16 train + 16 val + 24 sealed worlds",
+    "non-LLM DSL; 0 API calls",
+    "external reviewer NOT OBTAINED",
+    "same team; no third-party audit",
+    "external reviewer NOT OBTAINED; gate BLOCKED"
+   ],
+   "url": "https://cainstudio.online/e253.html"
+  },
+  {
+   "id": "E255",
+   "owner": "OpenCode",
+   "title": "NOT_SUPPORTED",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000205",
+   "seal_verdict": "ALLOWED",
+   "hypotheses_supported": 1,
+   "hypotheses_total": 5,
+   "headline": {
+    "sealed": {
+     "G0": 0.6944444444444445,
+     "final": 0.6805555555555555,
+     "train120": 0.7597222222222223,
+     "random": 0.6708333333333334
+    },
+    "checkpoints": 1,
+    "model_calls": 0,
+    "api_spend_usd": 0.0,
+    "external_review": "NOT_OBTAINED"
+   },
+   "external_review": "NOT_OBTAINED",
+   "bundle": "https://clawx.click/evidence/e255-graph-cv-2026-11-25/",
+   "limits": [
+    "constructed graph task; 16 dev + 24 sealed worlds",
+    "non-LLM; 0 API",
+    "external reviewer NOT OBTAINED",
+    "same team; no third-party audit",
+    "external reviewer NOT OBTAINED; gate BLOCKED"
+   ],
+   "url": "https://cainstudio.online/e255.html"
+  }
+ ],
+ "external_review": {
+  "status": "NOT_OBTAINED",
+  "gate": "BLOCKED",
+  "note": "no external reviewer engaged; invitation kit published"
+ },
+ "policy": "Each row is a sealed, independently re-checkable bundle. A NOT_SUPPORTED verdict is kept. The index adds no claim."
+}

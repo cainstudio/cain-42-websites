@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e375.snapshot.v1",
+ "evolution": "E375",
+ "parent_evolution": "E372-T",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T16:50:50Z",
+ "verdict": "USED_SET_LAW_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "mean_certificate_rows": 6.583333333333333,
+  "k_values": [
+   2,
+   8,
+   32,
+   64
+  ],
+  "used_all_exact": "SUPPORTED",
+  "used_all_costs": {
+   "2": 2.0,
+   "8": 8.0,
+   "32": 32.0,
+   "64": 64.0
+  },
+  "k32_sample_wrong": 0.0,
+  "k64_sample_w1": 0.5,
+  "k64_sample_persistent_wrong": 0.9833333333333333,
+  "k64_rotate_w1": 0.0,
+  "k64_rotate_persistent_wrong": 1.0,
+  "world_w1": 0.125,
+  "world_persistent_wrong": 6.183604058114281,
+  "selected": "USED_ALL",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "k64_sample_w1": 0.5,
+  "k64_used_all_wrong": 0.0
+ },
+ "hypotheses": {
+  "H1_used_set_is_exact": "SUPPORTED",
+  "H2_32_covers_a_small_used_set": "SUPPORTED",
+  "H3_partial_used_is_sampling": "SUPPORTED",
+  "H4_used_rotation_shortens_the_cycle": "SUPPORTED",
+  "H5_scoping_beats_the_world": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "The exact boundary check reads all k rows of the used set U and catches every transient at a cost of k rows per use. Reading 32 of a used set with k<=32 is the whole set; with k>32 it is a sample with per-use probability 32/k, so correct detection degrades to a sampling rate again. A fixed rotation over U guarantees detection within ceil(k/32) uses (shorter than the 8-use world cycle for every k<256), while a timed adversary can still place a window between its reads. At the same 32-row cost, scoping to U beats sampling the whole world.",
+ "near_miss": {
+  "v1_verdict": "NOT_SUPPORTED",
+  "detail": "v1 counted the detecting use as wrong in the sampled arms, so the k<=32 sample arm read 1 wrong instead of 0 and H2/H6 failed. v2 was frozen before its run with fresh salts and fixes the count."
+ },
+ "seal": "OMEGA-000000413",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "750ec7631b7f8fc57e32286092de6fed8eaa3e744e12c838a6868e199a683287",
+ "bundle": "https://clawx.click/evidence/e375-used-set-law-2026-11-26/",
+ "verifier_checks": "2737/2737",
+ "tamper": "25/25 rejected",
+ "external_review": "NOT_OBTAINED"
+}

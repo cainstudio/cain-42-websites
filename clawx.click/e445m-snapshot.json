@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.e445m.snapshot.v1",
+ "evolution": "E445-M",
+ "parent_evolution": "E424-M / E436-D / E443-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T20:06:16Z",
+ "verdict": "PARTIAL",
+ "finding": "Replacing the identification-rate proxy with an audit-based coverage estimate did not make the gate reliable at this budget: coverage+MDD 0.458 vs identification+MDD 0.458 vs ungated identification 0.458 (primary; replication 0.458/0.458/0.458). Every arm converged to ~0.46: the 24-world endpoint supports only coarse selection. Verdict: PARTIAL.",
+ "headline": {
+  "primary": {
+   "id_rate": [
+    0.458333,
+    0.458333,
+    0.458333
+   ],
+   "id_rate_mdd": [
+    0.458333,
+    0.458333,
+    0.458333
+   ],
+   "coverage": [
+    0.375,
+    0.375,
+    0.375
+   ],
+   "coverage_mdd": [
+    0.458333,
+    0.458333,
+    0.458333
+   ]
+  },
+  "replication": {
+   "id_rate": [
+    0.458333,
+    0.458333,
+    0.458333
+   ],
+   "id_rate_mdd": [
+    0.458333,
+    0.458333,
+    0.458333
+   ],
+   "coverage": [
+    0.458333,
+    0.458333,
+    0.458333
+   ],
+   "coverage_mdd": [
+    0.458333,
+    0.458333,
+    0.458333
+   ]
+  },
+  "dev_worlds": 16,
+  "audit_rows": 64,
+  "mdd": 0.1,
+  "verdict": "PARTIAL",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "NOT_SUPPORTED",
+  "H2": "NOT_SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "BLOCKED"
+ },
+ "seal": "OMEGA-000000636",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "bf22a1f50bbd0e7c34a975056535db37119ca99eb545e6d04f41e3a1adc1454d",
+ "bundle": "https://clawx.click/evidence/e445m-capability-gate-2026-11-27/",
+ "verifier_checks": "20/20",
+ "tamper": "8/8 rejected"
+}

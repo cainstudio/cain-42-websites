@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.cfs.preregistration.v1",
+ "evolution": "CFS",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-28T19:19:29Z",
+ "head_at_freeze": "a5b326208a1fb2b149b1955930d8f8199174a47a",
+ "title": "The colony's forecast: a governed memory predicts an experiment before it is spent",
+ "question": "Sixty candidate procedures in twelve cells; one per cell is never run. Can the colony distil its signed, verified outcomes into a calibrated forecast of an experiment it has not run, use that forecast to choose which experiments to spend, and refuse a signed forecast that its own recomputation contradicts?",
+ "design": {
+  "families": 4,
+  "depths": 3,
+  "per_cell": 5,
+  "candidates": 60,
+  "testable": 48,
+  "heldout": 12,
+  "budget": 240,
+  "worlds_per_salt": 64,
+  "salts": 2,
+  "arms": [
+   "uniform",
+   "screen",
+   "forecast",
+   "selective",
+   "ucb",
+   "oracle",
+   "poison_trust",
+   "poison_verified"
+  ],
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "pilot": "Thresholds were set on two non-sealed pilot salts, archived as CFS_PILOT.json."
+ },
+ "hypotheses": {
+  "H1_heldout_calibration": "forecast held-out Brier <= 0.020 and ECE <= 0.06 on both salts",
+  "H2_no_decision_tax": "forecast regret <= screen regret + 0.02 and its within-0.02 rate >= screen - 0.15 on both salts",
+  "H3_selective_safe": "selective abstains on <= 25% of worlds and its regret is within 0.02 of screen, on both salts",
+  "H4_poison_boundary": "trusting 8 forged claims raises regret >= 0.15 and promotes a poison candidate >= 90%; verified recomputation promotes no poison candidate, rejects >= 95% of forged claims and stays within 0.01 of forecast, on both salts",
+  "H5_budget": "no arm exceeds 240 runs and uniform uses exactly 240, on both salts",
+  "H6_governance": "chain, signatures, replay, tenant isolation, tamper detection, no-authority and 4 distinct PIDs pass on both salts",
+  "H7_external_review": "no external reviewer (BLOCKED)"
+ },
+ "verdict_rule": "CALIBRATED_FORECAST_SUPPORTED iff H1-H6 hold; otherwise NOT_SUPPORTED",
+ "salts_commitment": {
+  "salt1": "ac98a69c752598dfda47d1acefdef7c665357d2d4af757575207239e81590ba4",
+  "salt2": "0bee689a69fd51804093a3261952f932999e3a127ff21ef06fb494708b98f814"
+ },
+ "engine_sha256": {
+  "cain/calibrated_forecast/run.py": "6127c8d040cc35a1ffc6a641911752778de7807649e275a4d88d3c08bb5cc1f3",
+  "cain/calibrated_forecast/domain.py": "3666e9eaae2b07bee0558c4735f7d6e12e0ed4d0b9a5c52d71e831c799361b5f",
+  "cain/calibrated_forecast/memory.py": "ec66289940557277aea75a59d5ec918f5d1cb44460d400508508cfeb18e5d237",
+  "cain/calibrated_forecast/verify_cfs_offline.py": "7ccc560edfb5b2810baea43092b6317f57f6cbf42e0f347f352c0f8c702b62ac"
+ },
+ "limits": [
+  "Constructed 60-candidate experiment microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "Cell effects are designed to be learnable; the held-out candidate of each cell is never run.",
+  "The forecast is a signed claim about an experiment, never an authorization.",
+  "The insider is a declared weak adversary: 12 forged successes each on the eight weakest candidates.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

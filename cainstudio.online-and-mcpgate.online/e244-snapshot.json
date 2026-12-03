@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e244.snapshot.v1",
+ "evolution": "E244",
+ "parent_evolution": "E242",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T02:27:12Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "model_top": 10,
+   "model_top_2": 8,
+   "model_top_3": 8,
+   "model_top_4": 8,
+   "reference": 8,
+   "fixed": 8,
+   "primitives_d4": 11,
+   "primitives_d6_60k": 12,
+   "random_policy": 9
+  },
+  "primary": "model_top",
+  "policies_requested": 20,
+  "policies_valid": 8,
+  "spend_usd": 0.009541,
+  "calls": 11,
+  "budget_usd": 5.2,
+  "controls": {
+   "reference": 8,
+   "fixed": 8,
+   "primitives_d4": 11,
+   "primitives_d6_60k": 12,
+   "random_policy": 9
+  }
+ },
+ "hypotheses": {
+  "H1_model_gt_reference": "NOT_SUPPORTED",
+  "H2_model_gt_primitives": "NOT_SUPPORTED",
+  "H3_model_gt_compute_max": "NOT_SUPPORTED",
+  "H5_model_gt_fixed": "NOT_SUPPORTED",
+  "H4_policy_validity": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000185",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8622c156bc5ab511e4ed7eff5c3ecfbbe1289633a7a94d591147fe6469e69ee2",
+ "bundle": "https://clawx.click/evidence/e244-integer-policy-2026-11-25/",
+ "verifier_checks": "39/39",
+ "tamper": "8/8 rejected",
+ "limits": [
+  "constructed integer domain; 30 sealed tasks",
+  "one model, one run; 20 policies",
+  "DGP is the E186 generator; the policy chooses macros/search only",
+  "code withheld; witnesses published",
+  "same team; no external reviewer",
+  "API cost is an estimate, not billing",
+  "API spend $0.009541 of a $5.20 cap; estimate, not billing",
+  "policy code withheld; SHA-256, macro libraries and witnesses published"
+ ],
+ "next": "rule-classification graph domain; schema-aware prompt; parameterized graphs; external reviewer"
+}

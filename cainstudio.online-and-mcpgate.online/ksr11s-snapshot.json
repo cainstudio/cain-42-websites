@@ -1,0 +1,198 @@
+{
+ "schema": "cain42.ksr11s.snapshot.v1",
+ "study": "KSR-11S",
+ "bundle": "ksr11s-structural-discovery-2026-12-01",
+ "seal": "OMEGA-000001602",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "415c22b8d0120f04478ccd442fa3b06138636f72021973370fccdfe2e4035138",
+ "omega_yes_total": 675,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "PARTIAL",
+ "hypotheses_confirmed": 7,
+ "hypotheses_total": 12,
+ "means_by_arm": {
+  "human": 0.67844,
+  "scalar": 0.667697,
+  "random": 0.583605,
+  "struct": 0.688856,
+  "credit": 0.708822,
+  "restart": 0.696723,
+  "double": 0.725586,
+  "diag": 0.865072,
+  "diag_credit": 0.865072
+ },
+ "means_by_family": {
+  "PAR4": {
+   "human": 0.477648,
+   "scalar": 0.450738,
+   "random": 0.463108,
+   "struct": 0.481988,
+   "credit": 0.58355,
+   "restart": 0.526259,
+   "double": 0.514323,
+   "diag": 1.0,
+   "diag_credit": 1.0
+  },
+  "XORAND": {
+   "human": 0.779731,
+   "scalar": 0.745009,
+   "random": 0.657986,
+   "struct": 0.729818,
+   "credit": 0.737196,
+   "restart": 0.759549,
+   "double": 0.738498,
+   "diag": 0.72309,
+   "diag_credit": 0.72309
+  },
+  "XORMAJ": {
+   "human": 0.45638,
+   "scalar": 0.475043,
+   "random": 0.485677,
+   "struct": 0.54362,
+   "credit": 0.51454,
+   "restart": 0.501085,
+   "double": 0.649523,
+   "diag": 0.737196,
+   "diag_credit": 0.737196
+  },
+  "DNF2": {
+   "human": 1.0,
+   "scalar": 1.0,
+   "random": 0.727648,
+   "struct": 1.0,
+   "credit": 1.0,
+   "restart": 1.0,
+   "double": 1.0,
+   "diag": 1.0,
+   "diag_credit": 1.0
+  }
+ },
+ "transfer": {
+  "cold": 0.655707,
+  "warm_search": 0.798828
+ },
+ "confirmed": {
+  "H1_DIAG_GT_HUMAN": true,
+  "H2_DIAG_GT_STRUCT": true,
+  "H3_DIAG_GT_RANDOM": true,
+  "H4_DIAG_GT_SCALAR": true,
+  "H5_DIAG_CREDIT_GT_DIAG": false,
+  "H6_DIAG_GT_RESTART": true,
+  "H7_DIAG_GT_DOUBLE": true,
+  "H8_DIAG_TRANSFER_GT_COLD": true,
+  "H9_MULTIGEN": false,
+  "H10_NO_REGRESSION": false,
+  "H11_SHUFFLED_LABELS": false,
+  "H12_EXTERNAL_REPRODUCTION": false
+ },
+ "tests": {
+  "H1_DIAG_GT_HUMAN": {
+   "n": 288,
+   "mean_diff": 0.186632,
+   "sd": 0.242622,
+   "t": 13.0543,
+   "p": 0.0,
+   "ci95": [
+    0.158611,
+    0.214653
+   ],
+   "mde80": 0.040059
+  },
+  "H2_DIAG_GT_STRUCT": {
+   "n": 288,
+   "mean_diff": 0.176215,
+   "sd": 0.231377,
+   "t": 12.9247,
+   "p": 0.0,
+   "ci95": [
+    0.149493,
+    0.202938
+   ],
+   "mde80": 0.038203
+  },
+  "H3_DIAG_GT_RANDOM": {
+   "n": 288,
+   "mean_diff": 0.281467,
+   "sd": 0.189938,
+   "t": 25.1484,
+   "p": 0.0,
+   "ci95": [
+    0.25953,
+    0.303404
+   ],
+   "mde80": 0.031361
+  },
+  "H4_DIAG_GT_SCALAR": {
+   "n": 288,
+   "mean_diff": 0.197374,
+   "sd": 0.243339,
+   "t": 13.765,
+   "p": 0.0,
+   "ci95": [
+    0.16927,
+    0.225478
+   ],
+   "mde80": 0.040178
+  },
+  "H5_DIAG_CREDIT_GT_DIAG": {
+   "n": 288,
+   "mean_diff": 0.0,
+   "sd": 0.0,
+   "t": 0.0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0
+  },
+  "H6_DIAG_GT_RESTART": {
+   "n": 288,
+   "mean_diff": 0.168349,
+   "sd": 0.224951,
+   "t": 12.7004,
+   "p": 0.0,
+   "ci95": [
+    0.142368,
+    0.194329
+   ],
+   "mde80": 0.037142
+  },
+  "H7_DIAG_GT_DOUBLE": {
+   "n": 288,
+   "mean_diff": 0.139486,
+   "sd": 0.220874,
+   "t": 10.7172,
+   "p": 0.0,
+   "ci95": [
+    0.113976,
+    0.164995
+   ],
+   "mde80": 0.036468
+  },
+  "H8_DIAG_TRANSFER_GT_COLD": {
+   "n": 144,
+   "mean_diff": 0.143121,
+   "sd": 0.191577,
+   "t": 8.9648,
+   "p": 0.0,
+   "ci95": [
+    0.11183,
+    0.174412
+   ],
+   "mde80": 0.044733
+  }
+ },
+ "limits": [
+  "constructed 8-feature boolean microcosm; the diagnostic template family and the search grammar are operator-declared",
+  "the diagnosis reads development rows only; the sealed split is never read during search",
+  "no model calls, no weights trained, one host",
+  "v1 (undirected structural search) was NOT_SUPPORTED and is preserved, not relabelled",
+  "parity-like families are designed to require structure; other classes are not tested",
+  "external reproduction NOT OBTAINED (0 attestations)"
+ ],
+ "headline": "Structural diagnosis 0.865 vs KSR-8 scalar 0.668 (+0.197) and vs undirected structure 0.689 (+0.176); held-out transfer 0.799 vs 0.656 (+0.143). Verdict PARTIAL, 7/12 confirmed.",
+ "external_reproductions": 0,
+ "api_usd": 0.0,
+ "model_calls": 0
+}

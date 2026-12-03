@@ -1,0 +1,23 @@
+{
+  "schema": "cain42.top25.keystone.rerun.v1",
+  "ran_at": "2026-11-02T04:43:18Z",
+  "who": "FIRME AI CORPORATION (self-run, NOT independent)",
+  "bundle_sha256": "6a7b5411df8121fc2ddc55ff8fd63f63589bff8b68bce1095c0171d20432f0dd",
+  "rerun_kit_sha256": "f9cd6f5ee76c90f9e118019ecc979f8ccfe3c5e5c20f4ad24ef05b18ada9eeaa",
+  "reference_tests_sha256": "d76326c118d3ccd5fa548d1fd98e7a48940ee6c905807adfc7ee0d3f7c838954",
+  "exit_code": 0,
+  "output": "seq  signed verdict   current rule                 result\n0    NOT_VERIFIED     -                            no code in record (nothing to re-run)\n1    VERIFIED_FIX     meets current rule           re-run matches the signed record\n2    VERIFIED_FIX     does NOT meet current rule   signed VERIFIED_FIX under an older rule; today it would be NOT_VERIFIED (no reference test)\n3    VERIFIED_FIX     meets current rule           re-run matches the signed record\n4    NOTHING_TO_FIX   -                            no code in record (nothing to re-run)\n5    NOT_VERIFIED     does NOT meet current rule   re-run matches the signed record\n6    VERIFIED_FIX     meets current rule           re-run matches the signed record\n7    VERIFIED_FIX     meets current rule           re-run matches the signed record\n\n8 record(s), 0 test-outcome mismatch(es)\n",
+  "tamper_check": "record-0003 fixed_code replaced with original_code -> MISMATCH, exit 1",
+  "summary": {
+    "records": 8,
+    "rerunnable": 6,
+    "mismatches": 0,
+    "verified_fix_signed": 5,
+    "verified_fix_meeting_current_rule": 4,
+    "distinct_samples_among_those_4": 1
+  },
+  "files": {
+    "kit": "https://cainstudio.online/keystone-rerun.py",
+    "reference_tests": "https://cainstudio.online/keystone-reference-tests.json"
+  }
+}

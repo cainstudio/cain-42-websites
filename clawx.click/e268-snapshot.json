@@ -1,0 +1,156 @@
+{
+ "schema": "cain42.e268.snapshot.v1",
+ "evolution": "E268",
+ "parent_evolution": "E265-X",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T13:33:59Z",
+ "title": "Complete SAT/ILP exact cover versus the consistency-first heuristic",
+ "verdict": "NOT_SUPPORTED",
+ "question": "E265-X recovered the exact 3/4-literal DNF rule in 47/48 and 48/48 worlds on one salt and 47/48 and 42/48 on a second. Is the residual failure caused by incomplete heuristic search, or is it intrinsic to the identification target (a true term covers no positive, or no consistent 4-term cover exists)? Replace only the search with a complete Z3 solver.",
+ "summary": {
+  "primary_primary": {
+   "z3_exact": {
+    "exact": 48,
+    "total": 48,
+    "mean_accuracy": 1.0,
+    "mean_evals": 1760.0
+   },
+   "exact_cover": {
+    "exact": 48,
+    "total": 48,
+    "mean_accuracy": 1.0,
+    "mean_evals": 1767.2708333333333
+   },
+   "consistent_greedy": {
+    "exact": 45,
+    "total": 48,
+    "mean_accuracy": 0.9970833333333333,
+    "mean_evals": 15.416666666666666
+   },
+   "accuracy_greedy": {
+    "exact": 43,
+    "total": 48,
+    "mean_accuracy": 0.993125,
+    "mean_evals": 7034.0
+   },
+   "table": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.7855208333333333,
+    "mean_evals": 66.0
+   },
+   "random": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.5092708333333333,
+    "mean_evals": 4.0
+   }
+  },
+  "primary_secondary": {
+   "z3_exact": {
+    "exact": 37,
+    "total": 48,
+    "mean_accuracy": 0.9916666666666667,
+    "mean_evals": 7920.0
+   },
+   "exact_cover": {
+    "exact": 42,
+    "total": 48,
+    "mean_accuracy": 0.9954166666666667,
+    "mean_evals": 7936.104166666667
+   },
+   "consistent_greedy": {
+    "exact": 34,
+    "total": 48,
+    "mean_accuracy": 0.9869791666666666,
+    "mean_evals": 64.0
+   },
+   "accuracy_greedy": {
+    "exact": 31,
+    "total": 48,
+    "mean_accuracy": 0.9836458333333332,
+    "mean_evals": 31674.0
+   },
+   "table": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.8197916666666667,
+    "mean_evals": 66.0
+   },
+   "random": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.655,
+    "mean_evals": 4.0
+   }
+  },
+  "replication_primary": {
+   "z3_exact": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0,
+    "mean_evals": 1760.0
+   },
+   "exact_cover": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0,
+    "mean_evals": 1765.0416666666667
+   },
+   "consistent_greedy": {
+    "exact": 23,
+    "total": 24,
+    "mean_accuracy": 0.9985416666666667,
+    "mean_evals": 14.166666666666666
+   },
+   "accuracy_greedy": {
+    "exact": 21,
+    "total": 24,
+    "mean_accuracy": 0.9914583333333334,
+    "mean_evals": 7034.0
+   },
+   "table": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.7720833333333333,
+    "mean_evals": 66.0
+   },
+   "random": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.5222916666666667,
+    "mean_evals": 4.0
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_primary_exact": "SUPPORTED",
+  "H2_beats_accuracy_greedy": "SUPPORTED",
+  "H3_secondary_exact": "NOT_SUPPORTED",
+  "H4_replication": "SUPPORTED",
+  "H5_search_bottleneck": "NOT_SUPPORTED",
+  "H6_checkpoint_resume": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "failure_taxonomy": {
+  "MULTIPLE_COVERS_RANKING": 11
+ },
+ "exploratory": {
+  "tested": 11,
+  "recovered_300": 3,
+  "recovered_20": 0
+ },
+ "seal": "OMEGA-000000224",
+ "seal_verdict": "ALLOWED",
+ "external_review": "NOT_OBTAINED",
+ "bundle": "https://clawx.click/evidence/e268-complete-solver-2026-11-25/",
+ "page": "https://cainstudio.online/e268.html",
+ "limits": [
+  "constructed noise-free DNF; hidden rule is inside the candidate grammar",
+  "same team wrote generator, arms and verifier",
+  "no external reviewer; self-generated evidence key",
+  "E265-X is another session's sealed result; imported read-only and pinned by SHA-256",
+  "a complete solver can only recover a cover that exists in the consistency-filtered grammar"
+ ]
+}

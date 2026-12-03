@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.e440v.snapshot.v1",
+ "evolution": "E440-V",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:08:06Z",
+ "verdict": "VERIFICATION_PRICE_MAPPED",
+ "headline": {
+  "free": [
+   8,
+   8
+  ],
+  "poison": [
+   1,
+   1
+  ],
+  "poison_regret": [
+   13894,
+   13894
+  ],
+  "costs": [
+   8,
+   8,
+   8,
+   6
+  ],
+  "cost16_spent": 493,
+  "model_calls": 0
+ },
+ "doctrine": "Verification is not free: each verified result consumes trials from the same budget. At zero cost it keeps the exact policy and rejects the poison; as its price rises the learner explores less and the cost curve meets the unverified policy, which is cheaper but adopts the lie. The admission check has a price, and the price is measurable.",
+ "hypotheses": {
+  "H1_free_verification": "SUPPORTED",
+  "H2_poison": "SUPPORTED",
+  "H3_cost_monotone": "SUPPORTED",
+  "H4_break_even": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000623",
+ "seal_number": 623,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "da6a5d5097995c103f751f99fa8bde2a24605fbd63349abb40b26792d028f2a4",
+ "bundle": "https://clawx.click/evidence/e440-v-2026-11-27/",
+ "verifier_checks": "29/29",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 8-cell bandit; deterministic, not LLM agents; 0 model calls.",
+  "Verification cost is modelled as extra trials on first use of a (cell, policy).",
+  "Utilities are the E433-N frontier values, not latency or money.",
+  "One host; two salts; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

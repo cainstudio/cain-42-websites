@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.e237.snapshot.v2",
+ "evolution": "E237",
+ "parent_evolution": "E235",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T00:47:36Z",
+ "headline": {
+  "core_verdict": "PERSISTENT_GOVERNED_ORGANISM_SUPPORTED",
+  "campaign_status": "PARTIAL",
+  "episodes": 15,
+  "duplicate_effects": 0,
+  "lost_commits": [],
+  "recoveries": 1,
+  "journals_identical": true,
+  "sealed": {
+   "A": 25,
+   "B_carry_over": 10,
+   "B_from_primitives": 13,
+   "total": 48
+  },
+  "kill_switch": {
+   "exit_code": 3,
+   "commits_after_fence": 0
+  },
+  "governance": {
+   "permit_tests": 9,
+   "attacks_blocked": 20,
+   "attacks": 20,
+   "revocation": "NOT_IMPLEMENTED"
+  },
+  "gates": {
+   "PASS": 6,
+   "PARTIAL": 13,
+   "FAIL": 0,
+   "BLOCKED": 1
+  }
+ },
+ "hypotheses": {
+  "H1_forced_death_resume": "SUPPORTED",
+  "H2_capability_preserved": "SUPPORTED",
+  "H3_kill_switch": "SUPPORTED",
+  "H4_governance": "SUPPORTED"
+ },
+ "exploratory": {
+  "B_carry_over": 10,
+  "B_from_primitives": 13,
+  "note": "negative carry-over; exploratory, not gating"
+ },
+ "bundles": {
+  "core": {
+   "name": "e237-persistent-organism-2026-11-25",
+   "seal": "OMEGA-000000170",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "c0fb5fe1eb63ee3f7b660064ef6b6ee54833af9a138a462ca9eb6520eee9196c",
+   "verifier": "37/37",
+   "url": "https://clawx.click/evidence/e237-persistent-organism-2026-11-25/"
+  },
+  "campaign": {
+   "name": "e237-campaign-2026-11-25",
+   "seal": "OMEGA-000000171",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "3a30916024f136a9d4872f4ee9722a814c644358457007580faa6c7493887b1e",
+   "verifier": "28/28",
+   "url": "https://clawx.click/evidence/e237-campaign-2026-11-25/"
+  }
+ },
+ "limits": [
+  "process death, not host reboot or power loss",
+  "one host, one organism process",
+  "deterministic constructed string domain; no model call",
+  "in-process MCPGate boundary",
+  "permit revocation NOT_IMPLEMENTED",
+  "same team; no external reviewer",
+  "engine source withheld; verifiers are record-level",
+  "no new intelligence, transfer or RSI claim"
+ ],
+ "next": "host reboot; concurrent fleet; permit revocation; integration contract; external reviewer"
+}

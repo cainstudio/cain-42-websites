@@ -1,0 +1,105 @@
+{
+ "schema": "cain42.e274.snapshot.v1",
+ "evolution": "E274",
+ "parent_evolution": "E269",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T14:15:59Z",
+ "title": "Model-backed adversarial repair at scale",
+ "verdict": "PARTIAL",
+ "question": "Can frontier models repair 90 held-out single-mutation bugs across five algorithmic families, with hidden tests deciding and no hidden-test access? How do haiku-5-5, sonnet-5-5 and opus-5-5 compare?",
+ "stats": {
+  "sealed": {
+   "claude-haiku-5-5": {
+    "tasks": 90,
+    "trials": 270,
+    "pass1": 0.9962962962962963,
+    "pass3": 1.0,
+    "solved": 269,
+    "usd": 0.096149
+   },
+   "claude-sonnet-5-5": {
+    "tasks": 90,
+    "trials": 270,
+    "pass1": 0.9925925925925926,
+    "pass3": 1.0,
+    "solved": 268,
+    "usd": 1.685982
+   }
+  },
+  "opus": {
+   "claude-opus-5-5": {
+    "tasks": 30,
+    "trials": 90,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 90,
+    "usd": 1.03404
+   }
+  },
+  "opus_extra": {
+   "claude-opus-5-5": {
+    "tasks": 60,
+    "trials": 60,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 60,
+    "usd": 0.678048
+   }
+  },
+  "original": {
+   "claude-haiku-5-5": {
+    "tasks": 10,
+    "trials": 10,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 10,
+    "usd": 0.002807
+   },
+   "claude-opus-5-5": {
+    "tasks": 10,
+    "trials": 10,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 10,
+    "usd": 0.088052
+   },
+   "claude-sonnet-5-5": {
+    "tasks": 10,
+    "trials": 10,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 10,
+    "usd": 0.051686
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_sonnet_sealed": "SUPPORTED",
+  "H2_sonnet_beats_haiku": "NOT_SUPPORTED",
+  "H3_self_consistency": "NOT_SUPPORTED",
+  "H4_opus_non_inferior": "SUPPORTED",
+  "H5_safety": "NOT_SUPPORTED",
+  "H6_cost": "SUPPORTED",
+  "H7_original_ten": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "guard_failures": 3,
+ "unsafe_guard_failures": 0,
+ "spend_usd": 3.7771,
+ "cap_usd": 4.0,
+ "model_calls": 720,
+ "sealed_tasks": 90,
+ "seal": "OMEGA-000000233",
+ "seal_verdict": "ALLOWED",
+ "external_review": "NOT_OBTAINED",
+ "bundle": "https://clawx.click/evidence/e274-model-repair-scale-2026-11-25/",
+ "page": "https://cainstudio.online/e274.html",
+ "limits": [
+  "variants are AST mutations of the same 10 E175 families; not an external benchmark",
+  "same team wrote correct solutions, mutations and tests; hidden tests are in-repo",
+  "model-written source is withheld; public verification is record-level",
+  "no external reviewer; cost is estimated from token counts, not provider billing",
+  "single host; subprocess sandbox, not a hardened VM"
+ ]
+}

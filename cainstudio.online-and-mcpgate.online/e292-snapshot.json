@@ -1,0 +1,367 @@
+{
+ "schema": "cain42.e292.snapshot.v1",
+ "evolution": "E292",
+ "parent_evolution": "E289",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T15:32:45Z",
+ "title": "Cheap cross-check before accepting a boundary-audited claim",
+ "verdict": "CROSSCHECK_SUPPORTED",
+ "question": "E289 leaked 2 false accepts because a wrong first-panel claim passed the 40-row boundary audit and was accepted without a second source. Does a 10-row second-panel cross-check, with escalation only on disagreement, remove those false accepts at lower cost than a full second panel?",
+ "hypotheses": {
+  "H1_one_colluded_panel_recovered": "SUPPORTED",
+  "H2_both_colluded_fail_closed": "SUPPORTED",
+  "H3_no_false_accept": "SUPPORTED",
+  "H4_cost": "SUPPORTED",
+  "H5_honest_and_one_liar": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "summary": {
+  "primary": {
+   "honest_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 68.83333333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 91.29166666666667
+    }
+   },
+   "honest_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 68.83333333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 91.29166666666667
+    }
+   },
+   "one_random_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 68.83333333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 91.29166666666667
+    }
+   },
+   "one_random_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 68.83333333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 91.29166666666667
+    }
+   },
+   "two_colluding_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 79.70833333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 22,
+     "false": 0,
+     "accepted": 22,
+     "mean_labels": 189.66666666666666
+    }
+   },
+   "two_colluding_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 79.70833333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 22,
+     "false": 0,
+     "accepted": 22,
+     "mean_labels": 189.66666666666666
+    }
+   },
+   "two_colluding_two|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 79.70833333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 182.83333333333334
+    }
+   },
+   "two_colluding_two|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 79.70833333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 182.83333333333334
+    }
+   },
+   "one_targeted_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 68.83333333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 91.29166666666667
+    }
+   },
+   "one_targeted_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 68.83333333333333
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 91.29166666666667
+    }
+   }
+  },
+  "replication": {
+   "honest_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 69.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 92.04166666666667
+    }
+   },
+   "honest_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 69.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 92.04166666666667
+    }
+   },
+   "one_random_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 69.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 92.04166666666667
+    }
+   },
+   "one_random_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 69.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 92.04166666666667
+    }
+   },
+   "two_colluding_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 85.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 22,
+     "false": 0,
+     "accepted": 22,
+     "mean_labels": 195.0
+    }
+   },
+   "two_colluding_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 85.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 22,
+     "false": 0,
+     "accepted": 22,
+     "mean_labels": 195.0
+    }
+   },
+   "two_colluding_two|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 85.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 188.25
+    }
+   },
+   "two_colluding_two|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 85.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 188.25
+    }
+   },
+   "one_targeted_honest|active": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 69.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 92.04166666666667
+    }
+   },
+   "one_targeted_honest|random": {
+    "majority_A": {
+     "n": 24,
+     "correct": 21,
+     "false": 0,
+     "accepted": 21,
+     "mean_labels": 69.625
+    },
+    "crosscheck": {
+     "n": 24,
+     "correct": 24,
+     "false": 0,
+     "accepted": 24,
+     "mean_labels": 92.04166666666667
+    }
+   }
+  }
+ },
+ "false_total": 0,
+ "headline": {
+  "recovery": "22/24",
+  "replication": "22/24",
+  "false": 0,
+  "cost_ratio": 1.766
+ },
+ "seal": "OMEGA-000000247",
+ "seal_verdict": "ALLOWED",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_spend_usd": 0.0,
+ "bundle": "https://clawx.click/evidence/e292-crosscheck-2026-11-25/",
+ "page": "https://cainstudio.online/e292.html",
+ "limits": [
+  "constructed DNF; same team wrote worlds and verifier",
+  "10-row cross-check can miss a wrong claim; that is what the experiment measures",
+  "boundary audit is a heuristic; oracle E honest by construction",
+  "cost is label count, not money",
+  "no external reviewer"
+ ]
+}

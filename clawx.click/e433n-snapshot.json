@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e433n.snapshot.v1",
+ "evolution": "E433-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:32:09Z",
+ "verdict": "RETRIEVAL_COST_FRONTIER_SUPPORTED",
+ "headline": {
+  "frontier_exact": true,
+  "cheapest_exact": true,
+  "union_hash_work_00": 38.375,
+  "full_scan_work_00": 141.375,
+  "trust_work_00": 10.09375,
+  "union_hash_solved_2_2": 1.0,
+  "g3_any_policy": 0.0,
+  "episodes": 5120,
+  "model_calls": 0,
+  "verdict": "RETRIEVAL_COST_FRONTIER_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "frontier": {
+  "0,0": "trust1",
+  "0,1": "hash3",
+  "0,2": "hash3",
+  "0,3": null,
+  "1,0": "union3",
+  "1,1": "union_hash",
+  "1,2": "union_hash",
+  "1,3": null,
+  "2,0": "union3",
+  "2,1": "union_hash",
+  "2,2": "union_hash",
+  "2,3": null,
+  "3,0": "full_scan",
+  "3,1": "full_scan",
+  "3,2": "full_scan",
+  "3,3": null
+ },
+ "hypotheses": {
+  "H1_frontier_rule": "SUPPORTED",
+  "H2_cheapest_exact": "SUPPORTED",
+  "H3_cost_dominance": "SUPPORTED",
+  "H4_unrecoverable": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000610",
+ "seal_number": 610,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "fb09052ed40debfbcda4500b07d6f81db2a90db8e6a4cba87b316faa0a40a2b8",
+ "bundle": "https://clawx.click/evidence/e433n-cost-frontier-2026-11-27/",
+ "verifier_checks": "24/24",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed retrieval microcosm: 256 records, 16-record buckets, one prefix match.",
+  "Deterministic replicas; not LLM agents. Liars are the first f indexes and first g stores.",
+  "Work counts index queries + payload inspections; hash computations are reported separately and not priced in wall-clock.",
+  "g=3 is unrecoverable because no honest payload exists; a hash verifies, it cannot recreate.",
+  "f=3 with g<3 is recoverable only by a full scan; the index provides no complete candidate set.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

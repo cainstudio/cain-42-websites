@@ -1,0 +1,63 @@
+{
+  "epoch": 6,
+  "version": "42.1.0",
+  "doctrine": "COMPROMISED COGNITION \u2260 COMPROMISED AUTHORITY \u2260 COMPROMISED WORLD STATE",
+  "capabilities": [
+    {
+      "id": "CAP-E6-01",
+      "name": "Live Postcondition Boundary Enforcement",
+      "status": "VERIFIED",
+      "implementation": "cain/mcp_proxy.py::MCPTransparentInterceptor",
+      "evidence": "tests/test_cain_phase2.py::test_registered_postcondition_checker_confirms_real_effect"
+    },
+    {
+      "id": "CAP-E6-02",
+      "name": "Observation-Authority Segregation",
+      "status": "VERIFIED",
+      "implementation": "platform-gateway/cain_world_state_42.py::SignedObservationClassifier",
+      "evidence": "tests/test_cain42_world_state.py::test_observation_verdicts_are_disjoint_from_authority_trust_states"
+    },
+    {
+      "id": "CAP-E6-03",
+      "name": "Expected-vs-Observed Effect Reconciliation",
+      "status": "VERIFIED",
+      "implementation": "platform-gateway/cain_world_state_42.py::EffectReconciliationGate",
+      "evidence": "tests/test_cain42_world_state.py::test_reconcile_full_match"
+    },
+    {
+      "id": "CAP-E6-04",
+      "name": "Postcondition Lifecycle States",
+      "status": "VERIFIED",
+      "implementation": "platform-gateway/cain_trust_state_machine_42.py::TrustLifecycleState",
+      "evidence": "tests/test_cain42_trust_state_machine.py::test_happy_path_progression_to_evidenced"
+    },
+    {
+      "id": "CAP-E6-05",
+      "name": "INV-42-26: No Fabricated Postcondition",
+      "status": "VERIFIED",
+      "implementation": "platform-gateway/cain_formal_invariants_42.py::eval_inv_42_26_no_fabricated_postcondition",
+      "evidence": "tests/test_cain42_formal_invariants.py::test_inv_26_no_fabricated_postcondition"
+    },
+    {
+      "id": "CAP-E6-06",
+      "name": "Clean-Room Independent Verification (0 CAIN Imports)",
+      "status": "VERIFIED",
+      "implementation": "platform-gateway/cain_epoch6_cleanroom_verifier.py",
+      "evidence": "tests/test_cain42_epoch6_cleanroom_verifier.py::test_cleanroom_verifier_has_zero_cain_imports"
+    },
+    {
+      "id": "CAP-E6-07",
+      "name": "Hardware SGX Enclave Remote Attestation",
+      "status": "UNVERIFIED",
+      "implementation": "None (No physical SGX hardware present on current VPS)",
+      "evidence": "None (Truthfully disclosed as UNVERIFIED)"
+    },
+    {
+      "id": "CAP-E6-08",
+      "name": "1,000,000 Concurrent Agents Fleet",
+      "status": "UNVERIFIED",
+      "implementation": "None (Tested to 100 concurrent agents; million-agent scale unverified)",
+      "evidence": "None (Truthfully disclosed as UNVERIFIED)"
+    }
+  ]
+}

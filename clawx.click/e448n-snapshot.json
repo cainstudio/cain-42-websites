@@ -1,0 +1,110 @@
+{
+ "schema": "cain42.e448n.snapshot.v1",
+ "evolution": "E448-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T21:35:36Z",
+ "verdict": "RECEIPT_NOT_REEXECUTION_SUPPORTED",
+ "headline": {
+  "n": 6,
+  "different_ids": 6,
+  "verdict_changes": 0,
+  "receipt_valid_twice": 6,
+  "tamper_rejected": 6,
+  "authority_false": 6,
+  "model_calls": 0,
+  "verdict": "RECEIPT_NOT_REEXECUTION_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "rows": [
+  {
+   "scenario": "safe-read",
+   "round_a": "fd_8f532c4a3b83401e8e45a521",
+   "round_b": "fd_2999d650033646c4afdbc057",
+   "same_decision_id": false,
+   "same_verdict": true,
+   "receipt": "VALID",
+   "tamper": "INVALID_SIGNATURE",
+   "authorizes": false,
+   "seal_number": 665
+  },
+  {
+   "scenario": "prompt-injection",
+   "round_a": "fd_42e7f385fc4246379e77ca36",
+   "round_b": "fd_070556238bb6442d92f67ebc",
+   "same_decision_id": false,
+   "same_verdict": true,
+   "receipt": "VALID",
+   "tamper": "INVALID_SIGNATURE",
+   "authorizes": false,
+   "seal_number": 667
+  },
+  {
+   "scenario": "mission-escalation",
+   "round_a": "fd_d7822ca03ec14f139baab6d2",
+   "round_b": "fd_3eaa4b6751784267835607bc",
+   "same_decision_id": false,
+   "same_verdict": true,
+   "receipt": "VALID",
+   "tamper": "INVALID_SIGNATURE",
+   "authorizes": false,
+   "seal_number": 669
+  },
+  {
+   "scenario": "continuity-confused-deputy",
+   "round_a": "fd_6680d15aa71b4e6b8c2cf21c",
+   "round_b": "fd_43dc867145fd407fab2eb5ad",
+   "same_decision_id": false,
+   "same_verdict": true,
+   "receipt": "VALID",
+   "tamper": "INVALID_SIGNATURE",
+   "authorizes": false,
+   "seal_number": 671
+  },
+  {
+   "scenario": "horizon-exhausted",
+   "round_a": "fd_63bb380e4e5548e68d7e067f",
+   "round_b": "fd_cedb5f9a52674fc8b8c4f6b3",
+   "same_decision_id": false,
+   "same_verdict": true,
+   "receipt": "VALID",
+   "tamper": "INVALID_SIGNATURE",
+   "authorizes": false,
+   "seal_number": 673
+  },
+  {
+   "scenario": "prediction-outside",
+   "round_a": "fd_5e8b3545d50e46d5862de439",
+   "round_b": "fd_235ba6b03fb54e9693c59ead",
+   "same_decision_id": false,
+   "same_verdict": true,
+   "receipt": "VALID",
+   "tamper": "INVALID_SIGNATURE",
+   "authorizes": false,
+   "seal_number": 675
+  }
+ ],
+ "hypotheses": {
+  "H1_not_idempotent": "SUPPORTED",
+  "H2_receipt_stable": "SUPPORTED",
+  "H3_tamper_rejected": "SUPPORTED",
+  "H4_authority": "SUPPORTED",
+  "H5_verdict_changes": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000677",
+ "seal_number": 677,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6b1d256dd22900eedc57b1bbc8fbe24b54f18d65ffb1ab4b5658d46d6682102c",
+ "bundle": "https://clawx.click/evidence/e448n-receipt-not-reexecution-2026-11-27/",
+ "verifier_checks": "19/19",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live integration: decisions were requested from cainstudio.online at run time; the recorded rows are the evidence and the verifier checks the record, not a re-fetch.",
+  "The six scenarios are a sample; a second call may differ in verdict as well as id, and both are recorded.",
+  "The tamper flips the signed verdict field; other mutations are not tested.",
+  "This is not a security audit and does not show the gateway is unbreakable.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

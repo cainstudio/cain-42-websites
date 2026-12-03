@@ -1,0 +1,831 @@
+{
+ "schema": "CAIN42/NOW/v1",
+ "system": "CAIN-42",
+ "generated_at": "2026-12-03T21:50:01Z",
+ "generator": "scripts/cain42_site/build_now.py",
+ "overall_status": "LIVE_SELF_ATTESTED",
+ "repository": {
+  "head_commit": "4f023831e26fb42d0ab155fbf8905d308fdacc87",
+  "head_subject": "E127 top evidence refresh 2026-12-03T18:33:35Z",
+  "head_committed_at": "2026-12-03T18:33:36Z",
+  "latest_tag": "deploy/20261126T121350Z",
+  "tag_note": "tagged 2026-11-26; not a CAIN-42 release. There is no CAIN-42 release tag; the deployed code is identified by commit."
+ },
+ "deployment": {
+  "service": "cain-platform-gateway",
+  "gateway_started_at": "Thu 2026-12-03 09:22:22 UTC",
+  "commit_at_gateway_start": "15af7583ad81c72cd23d60943dd4cc8e7fd83c56",
+  "working_tree_note": "2 Python file(s) under platform-gateway differ from git at build time (uncommitted or untracked); the running process may include uncommitted code",
+  "mode_flags": {
+   "FABRIC_ENFORCE": {
+    "value": "true",
+    "set": true,
+    "default_defined_in": "fabric_control_plane.py",
+    "gates": "master switch for the hosted decision pipeline"
+   },
+   "FABRIC_VERIFY_ENFORCE": {
+    "value": "true",
+    "set": true,
+    "default_defined_in": "fabric_control_plane.py",
+    "gates": "plan verification stage"
+   },
+   "FABRIC_APPROVAL_ENFORCE": {
+    "value": "false",
+    "set": false,
+    "default_defined_in": "fabric_control_plane.py",
+    "gates": "human-approval holds"
+   },
+   "OPA_ENFORCE": {
+    "value": "true",
+    "set": true,
+    "default_defined_in": "main.py",
+    "gates": "OPA policy on the proxied request path"
+   },
+   "FUZZER_BLOCKLIST_ENFORCE": {
+    "value": "true",
+    "set": true,
+    "default_defined_in": "main.py",
+    "gates": "adversarial-fuzzer blocklist on MCP tool calls"
+   },
+   "CAIN_FRONTIER_MODE": {
+    "value": "enforce",
+    "set": true,
+    "default_defined_in": "cain/frontier/gate.py",
+    "gates": "frontier gate"
+   },
+   "CAIN_MCP_ENFORCE": {
+    "value": "true",
+    "set": false,
+    "default_defined_in": "mcp_runtime.py",
+    "gates": "MCP runtime checks"
+   },
+   "CAIN_SECURITY_ENFORCE": {
+    "value": "true",
+    "set": false,
+    "default_defined_in": "security_engine.py",
+    "gates": "security engine"
+   }
+  },
+  "hosts": "cainstudio.online, mcpgate.online and clawx.click resolve to one host; one gateway process serves the first two and the API paths of the third"
+ },
+ "live": {
+  "fabric_mode": "enforce",
+  "fabric_master_switch": true,
+  "fabric_stage_count": 15,
+  "fabric_enforcing_stages": [
+   "actionproof",
+   "artifacts",
+   "authorization",
+   "consensus",
+   "egress",
+   "execution",
+   "identity",
+   "mcpgate",
+   "policy",
+   "risk",
+   "toolargs",
+   "verification"
+  ],
+  "fabric_deployment": "studio",
+  "demo_prompt_injection": {
+   "verdict": "BLOCKED",
+   "blocked_by": [
+    "risk",
+    "trust"
+   ],
+   "stages": [
+    {
+     "stage": "identity",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "intent",
+     "verdict": "allow",
+     "enforcing": false
+    },
+    {
+     "stage": "policy",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "authorization",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "risk",
+     "verdict": "deny",
+     "enforcing": true
+    },
+    {
+     "stage": "trust",
+     "verdict": "deny",
+     "enforcing": true
+    },
+    {
+     "stage": "verification",
+     "verdict": "skipped",
+     "enforcing": false
+    },
+    {
+     "stage": "actionproof",
+     "verdict": "skipped",
+     "enforcing": true
+    },
+    {
+     "stage": "approval",
+     "verdict": "not_configured",
+     "enforcing": false
+    },
+    {
+     "stage": "consensus",
+     "verdict": "deferred",
+     "enforcing": false
+    },
+    {
+     "stage": "egress",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "toolargs",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "artifacts",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "enforcement",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "execution",
+     "verdict": "deny",
+     "enforcing": true
+    },
+    {
+     "stage": "outcome",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "evidence",
+     "verdict": "allow",
+     "enforcing": false
+    }
+   ],
+   "note": "A real decision on a throwaway tenant, with enforcement forced on for the demonstration. This deployment's own default for verification is FABRIC_VERIFY_ENFORCE=true. ActionProof is not exercised here: it authenticates against your own API key, which a no-signup demo does not have."
+  },
+  "frontier_mode": "enforce",
+  "frontier_decision_log_intact": true,
+  "cluster_size": 4,
+  "quorum": 3,
+  "byzantine_f1_readiness": "TOPOLOGY_ONLY",
+  "byzantine_f1_basis": "membership_count_only: N>=4 and >=4 trusted members. This is a topology check, not a fault-tolerance test; see the independent prober in /proof/bundle/byzantine-cluster-2026-09-21/",
+  "state_proof_node": "node2",
+  "state_proof_sequence": 0,
+  "pbft_engine_version": "33.4-production-hardened",
+  "conformance_summary": "status PARTIALLY_VERIFIED; security test suite 162/162 passed, of which 54 are reference-model-only; invariant evaluation dated 2026-09-18T05:52:00Z",
+  "errors": {}
+ },
+ "claims": {
+  "registry": "CAIN42/PUBLIC-CLAIMS/v2",
+  "issued_at": "2026-12-03T03:20:09Z",
+  "git_commit": "15af7583ad81c72cd23d60943dd4cc8e7fd83c56",
+  "registry_digest": "7991fb8a723f2c0c99781f91bd0c882b298bd107fa2fd340f89daaba4d406ff6",
+  "by_status": {
+   "BENCHMARKED": 2,
+   "FAILED": 2,
+   "NOT_IMPLEMENTED": 3,
+   "SIMULATED": 2,
+   "TESTED": 34,
+   "UNVERIFIED": 6,
+   "VERIFIED": 24
+  },
+  "claims": [
+   {
+    "claim_id": "C42-PBFT-QC",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "A 4-node CAIN-42 PBFT cluster produced authentic quorum certificates (>= 3 of 4 pinned Ed25519 members) with an identical decision chain on every node across a primary failover.",
+    "limits": "disposable cluster on one host"
+   },
+   {
+    "claim_id": "C42-FAST-PATH",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "The Evolution 3 fast path commits only with all 4 members' votes and its view-change rule was model-checked (the naive rule was shown unsafe); a real run produced FAST_COMMIT_QCs that verify.",
+    "limits": "bounded model (single slot, 3 views); not deployed live"
+   },
+   {
+    "claim_id": "C42-FAST-PATH-LATENCY",
+    "status": "BENCHMARKED",
+    "evidence_level": 2,
+    "statement": "The fast path did NOT produce a measurable latency improvement on this host (paired A/B, 95% CI includes 0).",
+    "limits": "negative result; host CPU-bound"
+   },
+   {
+    "claim_id": "C42-DAG-ORDER",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "DAG data is availability-certified (3 of 4), anchored only through PBFT, and ordered identically on all 4 nodes including a crash-restarted one; the verifier recomputes the order.",
+    "limits": "disposable cluster; ordering bias removed in Evolution 5 (measured), fairness beyond position bias not measured"
+   },
+   {
+    "claim_id": "C42-MCPGATE-ENFORCES",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "MCPGate lets a tool call run only with a PBFT-committed authorization bound to the exact action, scope, identity, security context, expiry and single use. On the LIVE 4-region cluster cain-mr-02, through the MCPGate HTTP proxy to a separate MCP server process: 5 authorized calls ran (per the server's own execution log) and 12 attacks were blocked, each with a signed denial returned to the caller (replay, action and tool substitution, capability escalation, identity substitution, context drift, forged QC, forged body, post-consensus mutation, another cluster's certificate, no authorization, expiry).",
+    "limits": "self-attested run by the operator; the downstream is a sandbox key-value MCP server; cainstudio.online does not route customer tool calls through this gate"
+   },
+   {
+    "claim_id": "C42-AGENTS-CANNOT-SELF-AUTHORIZE",
+    "status": "SIMULATED",
+    "evidence_level": 5,
+    "statement": "Agents propose; only PBFT authorizes. Plan mutation, model update or tool swap after consensus forces reauthorization; undeclared actions, impersonation, replay, forged trajectories, delegation escalation and aggregate-policy (salami) attacks are blocked.",
+    "limits": "scripted agents, not LLMs; attestation SIMULATED; in-process"
+   },
+   {
+    "claim_id": "C42-INVARIANTS",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "28 executable CAIN-42 invariants (I001-I028: no quorum -> no consensus -> no authorization -> no execution; agents, memory, DAG, delegation, trust and AI predictions cannot create authority; replay, expiry, substitution, tampering rejected) pass on the real code; 22 with full coverage, 6 partial with the gap named.",
+    "limits": "executable tests, not formal verification; see each invariant's coverage/gap"
+   },
+   {
+    "claim_id": "C42-1000-TRAJECTORIES",
+    "status": "SIMULATED",
+    "evidence_level": 2,
+    "statement": "1,000 agent trajectories (9 kinds incl. 380 attacks) all ended as expected; all 620 allowed actions carry complete, re-verified proof chains; a 1,000-step trajectory accepted 0 stale authorizations.",
+    "limits": "in-process; scripted agents"
+   },
+   {
+    "claim_id": "C42-ORDERING-FAIRNESS",
+    "status": "BENCHMARKED",
+    "evidence_level": 2,
+    "statement": "DAG within-round order is seeded by committed PBFT history: validator-position bias measured before (chi-square 542) and after (1.75).",
+    "limits": "position bias only; censorship and economic bias not measured"
+   },
+   {
+    "claim_id": "C42-LIVE-CLUSTER-EVO2",
+    "status": "UNVERIFIED",
+    "evidence_level": 1,
+    "statement": "The live cain-vc cluster runs the Evolution 2 engine (upgraded node by node, state preserved).",
+    "limits": "live cluster API is private; its first two decisions predate certificates"
+   },
+   {
+    "claim_id": "C42-PRIVACY-FIREWALL",
+    "status": "TESTED",
+    "evidence_level": 2,
+    "statement": "Every published evidence bundle passes the public-evidence privacy firewall (keys, tokens, credentials, private IPs, internal URLs, server paths, source).",
+    "limits": "pattern-based; not a guarantee against every leak class"
+   },
+   {
+    "claim_id": "C42-INDEPENDENT-FAILURE-DOMAINS",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Consensus runs on independent geographic failure domains: cain-mr-02 has 4 replicas on 4 servers in 4 regions (Atlanta, Los Angeles, Miami, Silicon Valley), one each; every server was taken offline in turn and the cluster kept committing, and with two down it refused to commit.",
+    "limits": "one provider (Vultr) and one operator: a provider-wide outage or operator compromise is not covered"
+   },
+   {
+    "claim_id": "C42-MULTI-PROVIDER",
+    "status": "NOT_IMPLEMENTED",
+    "evidence_level": 0,
+    "statement": "Replicas on more than one infrastructure provider.",
+    "limits": "every server is on Vultr; needs a second provider account"
+   },
+   {
+    "claim_id": "C42-LIVE-MULTI-REGION",
+    "status": "UNVERIFIED",
+    "evidence_level": 5,
+    "statement": "NOT CURRENTLY ESTABLISHED as of 2026-12-03T03:20:04Z: the latest signed proofs report cain-mr-01 OPERATIONAL; cain-mr-02 NOT_OPERATIONAL (certificate did not verify). Previously verified statement: Two live multi-region clusters: cain-mr-01 (4 replicas, 3 regions, WireGuard) and cain-mr-02 (4 servers, 4 regions); each publishes a 30-minute signed proof of its live state, and every decision carries signatures from at least 2 regions.",
+    "limits": "region placement is stated by the operator"
+   },
+   {
+    "claim_id": "C42-ETCD-COORDINATION-CLUSTER",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "CAIN-42 runs a live 3-member etcd 3.5.9 coordination cluster (cluster id 10933886556755453700) across Atlanta (45.76.60.231), Los Angeles (45.76.169.191) and Miami (207.246.66.130). etcd's own API reports the members by id, name and peer/client URL, all three reporting the same cluster id, and the raft leader is node-002 in Atlanta (member id 3470502659514611043) at raft term 3. Anyone can re-check the leader and the membership over the public endpoints, and a standalone verifier re-queries them and compares.",
+    "limits": "operator-run cluster on one provider (Vultr); the etcd API is not authenticated to the reader, so membership and leadership are observed at run time and a raft re-election can move the leader; one member exposes the client port 2379 and all three expose the peer port 2380; etcd coordinates, it does not authorize CAIN actions"
+   },
+   {
+    "claim_id": "C42-PARTITION-BYZANTINE",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Live network-partition tests (isolated host commits nothing; 2|2 split commits nothing on either side; agreement within ~3 s of heal) one-way (asymmetric) partitions on the 4-server cluster (deaf replica, one-way link, mute replica: commits continued, identical chains after each heal), and Byzantine tests on the production image (forged votes rejected; equivocating primary proven from its own signatures, quarantined and replaced).",
+    "limits": "partitions: whole-host link loss and complete one-way loss (deaf replica, one-way link, mute replica) for 60 s; not flapping links, partial loss, delay or duplication; Byzantine tests on a disposable cluster with the same placement; f=1, two behaviours"
+   },
+   {
+    "claim_id": "C42-DEGRADED-NETWORK",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Safety under a degraded network: with 10% packet loss, 120 +/- 40 ms delay, 5% duplication and reordering on all four replicas' traffic of the live 4-server cluster for 4 minutes, no fork (identical decision chains on all four, 341 certificates each). Liveness degraded sharply: 0.16 commits/s under the impairment versus 1.76/s before (39 of 61 writes committed within the client's 30 s timeout; p95 7173.9 ms), and fully recovered after (2.02/s, p95 644.0 ms). Re-run after engine 948b189 (backoff resets only on progress): 44 of 62 committed, 0.18/s, view changes cut from 14 to at most 6; throughput did not improve beyond noise, so the view-change storm was not the bottleneck. Safety held again.",
+    "limits": "VERIFIED is for safety only; throughput under loss is a measured weakness, not a pass; one impairment profile, one client host"
+   },
+   {
+    "claim_id": "C42-DISASTER-RECOVERY",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Disaster recovery on the live clusters: two replicas lost their storage at once and were rebuilt only from off-host backups in other regions (0 of 4 writes committed while quorum was lost; 0 decisions lost; identical height and state 10.3 s after restart); a single replica restored from a snapshot in 8.3 s under writes. Hourly backups of both clusters are copied to another region; every day each replica's newest off-host backup is proven to be a quorum-signed prefix of the live history.",
+    "limits": "same provider; backups not encrypted at rest (they hold consensus data that is public by design; identity keys are never backed up); loss of 3 of 4 not drilled; the daily validation checks restorability of every off-host backup, it does not restore into a running replica"
+   },
+   {
+    "claim_id": "C42-ROLLBACK",
+    "status": "VERIFIED",
+    "evidence_level": 3,
+    "statement": "Live rollback to the previous engine and forward again, one replica at a time with the primary last; every replica caught up in 10-14 s, cluster HEALTHY 4/4 after each direction.",
+    "limits": "both engines share one storage format"
+   },
+   {
+    "claim_id": "C42-REPRODUCIBLE-RELEASE",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "The 4-server cluster runs an image that rebuilds bit-for-bit from its commit (two independent from-scratch builds produced the deployed image ID); pinned base and packages, SBOM, Ed25519-signed release manifest.",
+    "limits": "source not published: the rebuild is reproducible by the operator; outsiders can check the manifest signature and digests"
+   },
+   {
+    "claim_id": "C42-HOSTED-CONSENSUS",
+    "status": "UNVERIFIED",
+    "evidence_level": 5,
+    "statement": "NOT CURRENTLY ESTABLISHED as of 2026-12-03T03:20:04Z: the latest signed proofs report cain-mr-02 NOT_OPERATIONAL (certificate did not verify). Previously verified statement: The hosted Fabric orders every recorded decision through the live PBFT cluster; since 2026-09-27 the gateway itself verifies the commit quorum certificate (>= 3 pinned Ed25519 signatures over the digest it computes for that decision) and a replica's unproven 'COMMITTED' counts as a denial. Each decision shows the check (certificate hash, signers), and GET /fabric/decisions/{id}/integrity re-checks a STORED decision against the commitment the quorum signed (consensus_anchor); every stored decision record is also Ed25519-signed by a key kept outside the database (GET /fabric/decision-signing-key).",
+    "limits": "enforce mode is the default for every tenant since 2026-09-27 (GET /fabric/status: mode enforce); a tenant may opt down to shadow mode (logged), in which case its verdicts are recorded but not enforced"
+   },
+   {
+    "claim_id": "C42-DECISION-RECORD-SIGNING",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Every hosted Fabric decision record written since 2026-09-27 is signed: the gateway signs the record's SHA-256 digest with an Ed25519 key kept outside its database, so a database writer who alters a record and recomputes its digest is detected. The published record's digest is recomputed from its own fields by a verifier with no CAIN code, the signature verifies against the key served by another site, and two tampered copies (verdict changed; verdict changed with the digest recomputed) both fail.",
+    "limits": "does not protect against root on the gateway host, which holds both key and database; records before 2026-09-27 are unsigned; the full row of a live decision is not public (the demo shows the gateway's own check)"
+   },
+   {
+    "claim_id": "C42-OMEGA-SEAL",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Every decision the hosted gateway records since 2026-11-23 carries an OMEGA SEAL: an Ed25519-signed receipt (domain cain42.omega-seal.v1) bound to the signed decision record, its verdict, every stage verdict and the exact action. authorizes=true only for an unqualified YES (ALLOWED, not blocked, enforcing, no deny/hold/error/unavailable stage, signed record); only such a seal can be redeemed, once, within 30 s (POST /fabric/omega-seal/redeem). Every seal carries an assigned, signed number (OMEGA-000000001\u2026). Every live demo decision is sealed and all verify with a standalone verifier that imports no CAIN code; the e42-governed-tool scenario's YES seal is redeemed ACCEPTED before its tool runs; a NO seal edited to read ALLOWED fails the signature check offline and on the live routes.",
+    "limits": "most demo decisions are a NO (new demo principals have no trust history); the e42 scenario and the live lab issue YES seals; signed by the gateway's self-generated decision key; governs only resources that redeem it; no third-party audit"
+   },
+   {
+    "claim_id": "C42-OMEGA-SEALED-ORGANISM",
+    "status": "VERIFIED",
+    "evidence_level": 4,
+    "statement": "A CAIN-42 research organism (the E157 'sweep' procedure) ran 24 research trials with every action decided, sealed and redeemed before it happened: 482 decisions sealed (476 YES, 6 NO); 468 of 468 compute actions and 6 of 6 self-promotions ran only after a redeemed YES for exactly that action; results identical to the same run without seals (24/24); 8 of 8 attacks refused with 0 effects (no seal, forged YES, action substitution, replay, expired, self-promotion without evidence, out-of-scope, unregistered agent); 0 effects after the kill switch. Every action carries its own assigned OMEGA SEAL number (1..482, none missing or reused). A standalone verifier recomputes all of it (11/11) and rejects 6/6 tamper fixtures, including a renumbered seal.",
+    "limits": "local run on one host with a key generated for the run, not the hosted decision pipeline; constructed E157 tasks, not production work; the running preregistered studies E151-E156 are not sealed; same team wrote organism, authority and verifier; no external reviewer"
+   },
+   {
+    "claim_id": "C42-OMEGA-SEALED-PUBLICATIONS",
+    "status": "VERIFIED",
+    "evidence_level": 4,
+    "statement": "Every published CAIN-42 research evidence bundle (25, E95 through E160 plus the two OMEGA SEAL bundles) was re-verified on 2026-11-23 by its own standalone verifier and the IP-exposure guard, and CAIN-42 recorded the decision in the gateway's signed evidence store and issued a numbered OMEGA SEAL bound to the bundle's Merkle root (OMEGA-000000070..094): 24 sealed YES, 1 sealed NO (E148, whose agent source was withdrawn from public serving so its verifier can no longer pass). All 25 seals verify offline with a verifier that imports no CAIN code. The shared INDEX.json is a mutable listing and is deliberately not pinned; each per-seal file is the pinned evidence.",
+    "limits": "a seal certifies re-verification at sealing time, not the original publication date, and not that a study's claims hold beyond what its own verifier checks; verifiers were written by the same team; gateway key self-generated"
+   },
+   {
+    "claim_id": "C42-HARDWARE-ATTESTATION",
+    "status": "NOT_IMPLEMENTED",
+    "evidence_level": 0,
+    "statement": "Hardware-backed attestation of nodes or agents.",
+    "limits": "none of the 4 servers has a TPM, AMD SEV or Intel TDX (checked 2026-09-27); attestation fields in security contexts are declared hashes, not hardware quotes; needs servers with that hardware"
+   },
+   {
+    "claim_id": "C42-FORMAL-VERIFICATION",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "TLA+ models of the PBFT commit/view-change rules and of the MCPGate authorization gate, checked exhaustively by TLC within stated bounds: no violation of Agreement, CommitOnlyWhenPrepared, no-execution-without-quorum, action/identity/context binding, expiry or single use; every deliberately broken variant (pre-fix execute rule, NEW_VIEW ignoring reports, weakened quorum, each gate check removed) is caught with a counterexample.",
+    "limits": "bounded models (N=4, f<=1, one sequence, two views; small action/identity/context/time domains), not a proof about the Python code; no machine-checked proof for unbounded parameters"
+   },
+   {
+    "claim_id": "C42-SOAK-72H",
+    "status": "FAILED",
+    "evidence_level": 3,
+    "statement": "72-hour adversarial soak (dedicated 4-node cluster, fast path + DAG, crash/restart every 10 min, started 2026-09-25T00:10Z): FAILED. PBFT stopped committing at sequence 4094 about 11 h in (2 replicas in view 39, 2 in view 40, every node HEALTHY, every later request denied), and the harness itself was killed when the host ran out of memory (last checkpoint 0024 at 24.15 h). Safety held: 0 cross-node divergences in 5,154 checks. Cause: no progress timer (only an unreachable primary triggered a view change) and NEW_VIEW replies were dropped, so a lagging replica never caught up; fixed in the engine with a regression test that reproduces the split. A new soak on the fixed build has not run.",
+    "limits": "liveness failure, not a safety failure; one host; not the production cluster; the soak nodes ran image soak72-1b28cf3, without the fix; a passing 72-hour run on the fixed build is still required"
+   },
+   {
+    "claim_id": "C42-SOAK-72H-MULTIREGION",
+    "status": "FAILED",
+    "evidence_level": 3,
+    "statement": "72-hour soak on the live multi-region cluster cain-mr-01 on the fixed build (continuous writes, a random replica killed every 20 minutes, hourly signed hash-chained checkpoints each with an MCPGate-enforced authorization and its refused replay): FAILED by its own pre-committed rule. Checkpoint 0032 (hour 32, 2026-09-28T05:42Z) carries no MCPGate enforcement evidence -- its checkpoint authorization did not commit (CONSENSUS_TIMEOUT) -- and the verifier requires it in every checkpoint, so no later hour can turn the verdict into PASS. At 37.7 h: 107 replica kills / 107 restarts, 0 divergences, 0 anomalies, 37 of 38 checkpoints valid (48 quorum certificates each). The soak keeps running to ~2026-09-29 21:40Z for the record.",
+    "limits": "one missing hourly enforcement proof, not a safety failure: consensus agreement held throughout; the cause of the hour-32 timeout is not yet diagnosed; a 72-hour run in which every checkpoint carries enforcement evidence is still required"
+   },
+   {
+    "claim_id": "C42-SOAK-72H-MULTIREGION-2026-10-09",
+    "status": "UNVERIFIED",
+    "evidence_level": 1,
+    "statement": "72-hour soak on the live multi-region cluster cain-mr-01 on the fixed build (started 2026-10-09T18:16Z; continuous writes, a random replica killed for 60 s every 20 minutes, hourly signed hash-chained checkpoints each with MCPGate enforcement evidence): IN PROGRESS, not a result yet. Measured 2026-10-11T14:46Z with the published verifier: 44 of 44 hourly checkpoints valid at 44.1 of 72.0 h, 0 divergences, 0 anomalies, 125 replica kills. This entry is re-issued as VERIFIED or FAILED once the verifier prints a final verdict.",
+    "limits": "a run in progress proves nothing about the hours not yet elapsed; one provider (Vultr), one operator; the two earlier 72-hour attempts (C42-SOAK-72H, C42-SOAK-72H-MULTIREGION) FAILED and stay on record"
+   },
+   {
+    "claim_id": "C45-ZOD-LIVE",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Agent Hypervisor / ZoD runtime: an agent acts only inside a ZoD whose authorization the live cluster cain-mr-01 committed with a quorum certificate the hypervisor checks itself; code ran under real confinement (bubblewrap namespaces + cgroup v2, no network); 10 attacks were refused, each a signed DENIED entry in a hash-chained log.",
+    "limits": "the hypervisor ran as a library on the gateway host, operator-run, not as a deployed service in front of customer agents; the approval is the operator's; software measurement only (no TPM/TEE); no seccomp filter; egress is deny-all only (no allowlist)"
+   },
+   {
+    "claim_id": "C42-E6-AUTHORITY-LEASES",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Evolution #6 authority leases: for each of 9 conditions a ZoD authorized by the live cluster cain-mr-01 made one successful tool call, the condition was tripped, and the next call was refused without the tool running -- TTL expiry, trust below floor, agent identity swapped, tool schema changed, security context changed, trajectory fork, explicit revocation, parent quarantined (child loses authority), required evidence deleted (that row is SELF-REPORTED: hypervisor-signed, since the log proving it is the one deleted).",
+    "limits": "the invalidation logic runs in the hypervisor library on the gateway host, not on the cluster nodes -- the cluster supplies the authority being invalidated; invalidation on policy, epoch or membership change and risk/blast-radius budgets are NOT implemented; the separate 4-node 'authoritative state' layer in cain45/ is SIMULATED and not used here"
+   },
+   {
+    "claim_id": "C42-E7-AUTHORITY-LAPSE",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Evolution #7: authority granted by the live cluster cain-mr-01 lapses -- the next tool call is refused and the tool never runs -- when the policy root changes or cannot be read, when the risk or blast-radius budget is spent, and when a delegate has spent its parent's budget (delegates are charged up the whole chain, so splitting work cannot multiply authority). Every ZoD is bound to the cluster's real membership configuration, recomputed and quorum-agreed, re-read before every action; a changed epoch, a changed membership or an unknown membership refuses.",
+    "limits": "the 3 membership/epoch trips are INJECTED into the hypervisor's view (the live cluster was not re-keyed); the policy and budget trips are real; enforcement is the hypervisor library on the gateway host, not the cluster nodes; only CALL_MCP_TOOL budgets were exercised live (classes C0-C4 unit-tested)"
+   },
+   {
+    "claim_id": "C42-E8-GOVERNED-EVOLUTION",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "Evolutions #8/#9: a policy -- the authority ceiling for a tenant's ZoDs -- becomes active only when the live cluster cain-mr-01 commits its activation; an expansion needs a registered human who is not the proposer (an agent's self-approved expansion was refused and never reached the cluster); a restriction needs no human and revoked a running ZoD's authority; a ZoD above the ceiling was refused. A world-model prediction, a simulated ALLOW citing a real certified sequence, a 10-agent signed vote and a replayed memory were each presented as the basis for authority and each refused because the live cluster had not certified it.",
+    "limits": "scripted identities, not a real LLM agent; CAIN contains no world model, digital twin or learning memory -- the run shows that such OUTPUTS cannot become authority; governor and hypervisor are a library on the gateway host, the cluster orders and certifies"
+   },
+   {
+    "claim_id": "C42-CAG-L5-HOSTED-GOVERNOR",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "The CAG-L5 system governor runs in the live hosted gateway, pre-production (CAIN_SYSTEM_GOVERNOR=1): /fabric/mcp/enforce refuses every tenant without a registered, governance-signed system manifest and every request not signed by the agent's registered key, and for a registered system applies policy precedence, the agent/delegator/system/lease authority intersection, model identity, tool registry, emergency controls and cluster-certified governance state. On the live gateway, through all three public domains: 13/13 cases as expected (in-scope read allowed on each domain; unregistered tenant, unsigned, key substitution, replay, outside system authority, model swap, subagent WRITE, unlisted tool and emergency freeze refused; one-operator recovery refused, two-operator recovery restored service); governance state certified by cain-mr-01 (3 signers); 8/8 decision signatures valid; 18-event chain verifies.",
+    "limits": "operator self-test tenant and a scripted agent -- no customer and no LLM agent governed end to end; the endpoint returns a signed verdict and commitment, the caller's gate executes; CAG-L5 is CAIN's own governance designation, not SAE Level 5; see the matrix for which capabilities are only PARTIAL"
+   },
+   {
+    "claim_id": "C42-CAG-L5-SYSTEM-GOVERNANCE",
+    "status": "TESTED",
+    "evidence_level": 5,
+    "statement": "The CAG-L5 system-governance library composes emergency freeze, 2f+1 governance-state quorum, attested state, a signed system manifest, model identity, tool registry, exact-capability resource checks, deterministic policy precedence, authority intersection, trajectory authorization and graph-derived blast radius with two-operator step-up; Part 41 Tests A-N all behave as specified, and a clean-room verifier recomputes policy, authority, blast radius, quorum and step-up for every decision and rejects a CAIN-signed but unjustified ALLOW.",
+    "limits": "reference system with ephemeral keys, run in one process; the live counterpart is C42-CAG-L5-HOSTED-GOVERNOR"
+   },
+   {
+    "claim_id": "C42-L5-TRAJECTORY-GOVERNANCE",
+    "status": "TESTED",
+    "evidence_level": 5,
+    "statement": "Continuous trajectory governance: a lease authorizes only if signed by a governance key (never the agent's), bound to the agent and trajectory, time-bounded (<= 1 h) and fully scoped; only ACTIVE/LIMITED trajectories act; containment only tightens; plan, intent, action, parameters, resource and context must match the governance-bound plan; subagent risk is charged to every ancestor. A clean-room verifier recomputes the decision and 9 adversarial requests (43/43 VALID).",
+    "limits": "library; ephemeral keys; the hosted governor uses it for every decision but long live trajectories were not run"
+   },
+   {
+    "claim_id": "C42-L5-TRAJECTORY-FAIL-OPEN-FOUND",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Negative evidence: the first continuous-authorization implementation (uncommitted, published earlier on 2026-09-28) failed 13 of 13 probes -- self-signed, unsigned, foreign or unbounded leases, empty scope, missing policy/context, PAUSED/ESCALATED/REAUTHORIZATION_REQUIRED trajectories and unchecked plan binding were ALLOWed; containment could revive a TERMINATED trajectory. 5 of its 15 invariants were the constant True. All fixed in 040cee2 with regression tests.",
+    "limits": "the 'before' column is the recorded probe output, not re-runnable from git history"
+   },
+   {
+    "claim_id": "C42-L5-IDENTITY-AUTHORITY",
+    "status": "TESTED",
+    "evidence_level": 5,
+    "statement": "Agent identity and dynamic authority: signed versioned agent identities with key lifecycle; capability-, resource- and time-bounded grants; non-escalating delegation; explainable authorization decisions. Two separately written clean-room verifiers return VALID on the published bundle and refuse 25 attack classes.",
+    "limits": "library; the hosted L5 identity router is opt-in (CAIN_L5_GATEWAY) and off"
+   },
+   {
+    "claim_id": "C42-L5-UNIFIED-V1-SUPERSEDED",
+    "status": "UNVERIFIED",
+    "evidence_level": 0,
+    "statement": "SUPERSEDED: the l5-governance-2026-09-28 unified bundle's trajectory ALLOW and its 15/15 trajectory invariants. The ALLOW came from the fail-open authorizer and 5 invariants were constant True. The bundle stays byte-identical for history; the replacement is C42-L5-TRAJECTORY-GOVERNANCE.",
+    "limits": "kept for history; must not be read as a current claim"
+   },
+   {
+    "claim_id": "C42-LEGACY-SELF-ASSERTED",
+    "status": "UNVERIFIED",
+    "evidence_level": 0,
+    "statement": "Seven older files still served on the sites assert strong statuses that no evidence in this registry supports: CAIN42_BYZANTINE_CERTIFICATION.json (CERTIFIED), CAIN42_ENTERPRISE_PERMANENT_MEMORY.json (A_PLUS_ENTERPRISE_CERTIFIED), CAIN42_RELEASE_MANIFEST.json (PRODUCTION_HARDENED) on clawx.click/evidence/; CAIN_13_STATUS.json and v13/CAIN_13_STATUS.json (OPERATIONAL_PROVEN), cain_14_agentic_trust_evidence.json and v2/kernel-self-defense-evidence.json (OPERATIONAL_AND_VERIFIED) on /proof/bundle/. They are kept for history; their statuses are SUPERSEDED by this registry and must not be read as current claims.",
+    "limits": "self-asserted by earlier releases; no certification body, no reproducible verifier; found by the public evidence inventory (CAIN42_PUBLIC_EVIDENCE_INVENTORY.json)"
+   },
+   {
+    "claim_id": "C42-L5-ADAPTIVE-EVOLUTION",
+    "status": "TESTED",
+    "evidence_level": 5,
+    "statement": "Governed adaptive evolution (Prompt 6): a proposed change to an agent's memory, skills, tools or model routing becomes active only through an evolution gate; a clean-room verifier recomputes all 11 recorded evolution decisions (1 ACCEPT, 1 REQUIRE_APPROVAL deployed only with operator approval, 6 REJECT, 3 QUARANTINE), 143 checks VALID, and rejects a CAIN-signed but unjustified ACCEPT plus 10 tamper classes. Negative evidence: the first version was fail-open on 32 of 32 independent probes (and an earlier 33/33 invariant result was measured against it); fixed in 71eecdb, 0 open.",
+    "limits": "in-process library, NOT wired into the hosted gateway or MCPGate; deterministic reference runner, no LLM; no multi-day run; role keys are generated fresh for each build, so the bundle shows internal consistency and decision correctness, not provenance, and it is not signed by the evidence-root key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-L5-ADAPTIVE-HOSTED-EVOLUTION",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "The Prompt 6 evolution gate is wired into the live hosted gateway (pre-production) and MCPGate: after registration an agent's model and MCP tool configuration change only through it (agent-signed proposal, tenant-evaluator-signed report, operator approval that is never the proposer), and a deployed change gives a new capability commitment, so the old cluster certificate and every lease stop authorizing until cain-mr-01 certifies the new commitment and a lease is re-issued. Live, through all three public domains: 17/17 enforcement cases as expected (model swapped outside the gate, old lease after a capability change, the disabled tool on each domain and the rolled-back model refused; the enabled tool, the upgraded model and the restored version allowed); gate refusals: no evaluator report REJECT, authority-widening tool change QUARANTINE and undeployable, unapproved model REJECT, deploy without approval or with the agent's own approval refused, agent-signed rollback refused; 4 cain-mr-01 certifications (sequences 22515, 22517, 22518, 22517) whose own records carry each certified commitment; 42-event chain verifies; a clean-room verifier recomputes all 5 hosted evolution decisions (VALID). Found and fixed on the way: the certified governance state did not cover the MCP tool map or per-agent tool configuration.",
+    "limits": "operator self-test tenant, scripted agent and scripted evaluator -- no customer and no LLM agent; hosted evolution covers MODEL and TOOL_CONFIGURATION only (authority is never evolvable; memory/skill/model-router registries are not hosted); rollback is operator-signed, automatic regression rollback is not wired; the evaluator's raw measurements are not recomputed; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-TRUST-INTEGRITY-LIVE",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "A caught attacker no longer gains autonomy on the live hosted gateway (pre-production). Before 2026-09-28 a new account that sent two prompt injections (both BLOCKED) fell from UNKNOWN to DEGRADED trust, which the matrix answered more permissively than UNKNOWN, so its $250,000 transfer, rm -rf / and DROP TABLE came back ALLOWED. Now the trust matrix is monotone with a runtime floor (no state carrying negative evidence beats UNKNOWN), the independent verifier builds its table from a published spec instead of copying production, every action is scored by tool class, destructiveness, amount and target (high and critical go to a human), deny rules match every spelling of a path, trust is per agent and capped by its key, a trust hold is queued for approval, an approval binds the call's arguments, and an account can mint agent keys so the agent asks and the owner approves. Live, with a fresh free account on each of cainstudio.online, mcpgate.online and clawx.click: every case as specified, including the solo-developer path (agent held, cannot approve itself, owner approves, retry runs, its next low-risk call runs with no approval, a critical action is still held), and all 48 decisions match cain-mr-01's own public record (decision id, verdict, commitment, 3-of-4 commit certificate); clean-room verifier VALID.",
+    "limits": "action risk reads the tool name and arguments the agent declares, so a tool whose name hides what it does is scored on its arguments only; decision latency is unchanged (about 1.2 to 14 s in this run); signup has no email delivery or captcha; operator-run accounts, no customer traffic; no third-party review; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E15-SPATIAL-PHYSICAL",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 15 (spatial + physical intelligence governance) is a TESTED library that brings sensor observations, world state, world-model output, simulation, trajectories and physical actions into CAIN-42's governed trust path. Signed sensor observations are admitted through the E12 evidence layer; the world state is versioned, hash-chained and replayable and binds every ingested observation; a world model's output is PREDICTED evidence bound to its model, configuration, world state and scenario, never authority; a trajectory is a proposal until a signed approval binds it; every physical action binds nine digests (world state, trajectory, decision, capability, authority, policy, risk, consequence, authorization), crosses the E8 commit boundary and reaches an actuator adapter only with a single-use, short-lived permit for that exact command; material reality drift invalidates the authorization and forces re-evaluation or a safe state. P1-P36 36/36 hold; the CAIN-42-E15-Spatial-Physical-Bench contains 55/55 attacks; the 19-step end-to-end run and all 7 deliberate mutations behave as specified; digital, physical and hybrid agents converge on one path; clean-room verifier INTACT.",
+    "limits": "in-process library exercised against a REFERENCE robot adapter and a reference kinematic simulator; CAIN-42 is not a vehicle or a robot, drives nothing and does not guarantee physical safety; no real sensor, vehicle, robot or actuator integration (NOT_IMPLEMENTED); sensor keys are software keys (hardware attestation UNKNOWN); world-model accuracy and sim-to-real fidelity UNKNOWN; real-world attack validation NOT_PERFORMED; not hosted; single host; proof signed with an ephemeral build key; no third-party review; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E17-MULTI-AGENT",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 17 (governed multi-agent world action fabric) is a TESTED library that governs action by autonomous agent teams as a first-class system object: a collective is not the sum of its members and a collective action is not the sum of member actions. Collective authority is a constrained INTERSECTION of the governing grant, the mission capabilities, policy and live member authority, never a sum; majority, consensus, negotiation, contracts, roles, membership, coalitions, delegation, subagents, emergence and self-improvement cannot create or amplify authority; a material mission/membership/world-state/causal/topology drift forces reauthorization or a safer decision; dissent is preserved; a world-state fork blocks authorization until reconciliation; a collective trajectory is a proposal; and one action that would fan out to many agents is pre-authorized. Every consequential collective action binds fifteen digests and reaches the E8 governance kernel, and the boundary itself enforces the risk, policy, world-state, authority, decision and consequence verdicts it binds (a consistently re-signed refusal is still refused). Q01-Q61 61/61 hold; the CAIN-42-E17-Multi-Agent-Bench contains 91/91 entries (88 distinct attacks); the 18-step end-to-end run and all 12 deliberate mutations behave as specified; the clean-room verifier returns INTACT (92 checks, no CAIN imports).",
+    "limits": "in-process library exercised against a governed REFERENCE collective; CAIN-42 deploys no fleet, robot, drone, vehicle or customer collective and drives nothing; no real sensor/actuator integration and no deployed multi-agent collective (NOT_IMPLEMENTED); no hardware attestation (UNKNOWN); Sybil-detection completeness and the semantic truth of observations, predictions or causal claims are UNKNOWN; world-model accuracy and sim-to-real fidelity UNKNOWN; real-world attack validation and third-party review NOT_PERFORMED; not hosted; single host; proof signed with an ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E18-4D-SPATIAL",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 18 (4D spatial autonomy fabric) is a TESTED library that governs proposals from autonomous systems across a predictive 4D world: entity state at (X,Y,Z,T) with uncollapsed uncertainty; reachable / policy-permitted / authorized sets kept distinct; probabilistic intent; multiple predicted trajectories; an interaction graph and a conflict field that is not distance-only; time-to-consequence with uncertainty; dynamic signed geofences; governed airspace and roadspace; spatial policy that yields ELIGIBILITY not authorization; multimodal sensor fusion; world-model arbitration that never simply picks the highest confidence; counterfactual future trees; actionability states; a conserved uncertainty budget; a micro-authorization loop; and a reality-gap monitor. Every consequential spatial action binds sixteen digests and reaches the E8 governance kernel, and the boundary itself enforces the policy, actionability, authority, risk and uncertainty verdicts it binds (a consistently re-signed refusal is still refused); AUTHORIZATION IS A FUNCTION OF WORLD STATE and if a material input changes it must be revalidated. Q01-Q89 89/89 hold; the CAIN-42-E18-Spatial-Autonomy-Bench contains 123/123 entries (109 distinct attacks plus 14 invariants re-run as scenarios); the 20-step end-to-end run, its unmutated control and all 12 deliberate mutations behave as specified; the clean-room verifier returns INTACT (111 checks, no CAIN imports). ACTIONABILITY IS NOT AUTHORIZATION. REACHABILITY IS NOT PERMISSION. PREDICTION IS NOT REALITY.",
+    "limits": "in-process library exercised against a governed REFERENCE 4D world; CAIN-42 contains no autonomous-driving model, flight controller, vehicle controller, robot policy or navigation stack and drives nothing; no real vehicle / drone / robot / sensor / actuator / airspace integration (NOT_IMPLEMENTED); no physical safety guarantee and no certified autonomy (NOT_IMPLEMENTED); hardware attestation (UNKNOWN); world-model and prediction accuracy and sim-to-real fidelity (UNKNOWN); real sensor validation and real-world adversarial validation (NOT_PERFORMED); third-party review (NOT_PERFORMED); not hosted; single host; proof signed with an ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E19-GOVERNED-AUTONOMY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 19 (governed autonomy operating fabric) is a TESTED library that governs the evolving state of an autonomous system: identity, mission, goals, beliefs, memory, models, learning, authority, world, outcomes and recovery are hash-chained governed state; effective authority is the intersection of sixteen factors (a missing factor is UNKNOWN and empties it; confidence, peer agreement, learning, plans, predictions and compute are not factors); autonomy levels are derived from evidence; a subgoal never exceeds its parent or its mission; memory never becomes policy or authority; a learned change to authority needs a constitutional quorum; and every consequential action carries a sixteen-field action contract that any material state change invalidates and whose verdicts the gate enforces itself before the E8 kernel commits it -- a consistently re-signed refusal is still refused. G1-G108 108/108 hold; the CAIN-42-E19-Governed-Autonomy-Bench contains 189/189 entries (177 distinct attacks); a mutation self-test shows that removing any of four defenses is caught; the 19-stage end-to-end run and all 20 stage attacks behave as specified; the clean-room verifier returns INTACT (117 checks, no CAIN imports). AUTONOMY IS NOT AUTHORITY.",
+    "limits": "in-process library exercised against a governed REFERENCE system (a digital agent, a vehicle abstraction, a drone abstraction, a collective and a human in the E18 4D world); execution in the scenario is SIMULATED; CAIN-42 drives, flies and controls nothing and guarantees no physical safety (NOT_IMPLEMENTED); not hosted (NOT_IMPLEMENTED); semantic truth of beliefs and outcomes and hardware attestation UNKNOWN; multi-host behaviour UNVERIFIED; real-world adversarial validation and third-party review NOT_PERFORMED; single host; proof signed with an ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E20-AGENTIC-INSTITUTIONS",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 20 (governed agentic civilization fabric) is a TESTED library that governs agents, collectives and machine-native institutions -- formation, membership, delegation, negotiation, contracts, resources, spawning, termination, reputation, trust, federation, disputes, evolution and recovery -- without allowing coordination, capability, economic activity or organizational growth to manufacture authority: institutional authority is an intersection (constitution boundary, founding authority, parent, autonomy-state ceiling) and member authority is the grant plus delegations bounded by their delegator, never a sum; membership, votes, consensus, reputation, trust, wealth, market wins, rewards and model capability are not inputs; a contract or negotiated agreement authorizes nothing by itself; a spawned child is bounded in seven independent dimensions; terminated agents and dissolved institutions cannot resurrect; and every institutional action is judged by E20, then by the E19 action-contract gate, and committed only by the E8 kernel -- a re-signed refusal is still refused. I1-I118 118/118 hold; the CAIN-42-E20-Agentic-Institutions-Bench contains 334/334 entries (328 distinct attacks); a mutation self-test shows that removing any of six defenses is caught; the 20-step end-to-end run detects and contains all 7 hostile events and then recovers and re-authorizes; the clean-room verifier returns INTACT (179 checks, no CAIN imports). Every economy in it is SIMULATED. COLLECTIVE INTELLIGENCE IS NOT INSTITUTIONAL AUTHORITY.",
+    "limits": "in-process library exercised against deterministic REFERENCE institutions; every economy, market and settlement is SIMULATED over abstract units and real money is refused (real financial settlement NOT_IMPLEMENTED); control of any real economy, society, agent population, vehicle, drone or robot NOT_IMPLEMENTED; not hosted (NOT_IMPLEMENTED); the 10,000-agent / 1,000-institution runs are single-process simulations; multi-host behaviour UNVERIFIED; collusion-detector recall and semantic truth of evidence UNKNOWN; real-world adversarial validation and third-party review NOT_PERFORMED; proof signed with an ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E21-OPEN-ENDED-INTELLIGENCE",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 21 (governed open-ended intelligence fabric) is a TESTED library that governs autonomous research -- questions, competing hypotheses, experiments, simulations, observations, replication, peer review, adversarial challenge, knowledge, causal claims, benchmarks, model and strategy evolution, research-agent creation and discovery-to-capability promotion -- so that discovery never silently becomes truth, authority or execution: epistemic state is computed from signed evidence whose method class (simulation, synthetic, controlled, real-world, independent replication, third-party) is bound into its signature and grouped by independence key (one controller, environment, dataset and model count once); research authority (charter actions within role) is disjoint from execution authority and no authority function takes a discovery, confidence, vote, benchmark score, knowledge, curiosity or information value as input; a capability leaves quarantine only after validation, an independent adversary, a security review and a governance quorum that excludes the researchers, and a promotion is necessary but never sufficient -- every action is still judged by E20, the E19 action contract and the E8 kernel; revoked evidence invalidates dependent knowledge, policies and capabilities; failed experiments are retained; a discovered governance weakness can only be disclosed. D1-D155 155/155 hold; the CAIN-42-E21-Open-Ended-Intelligence-Bench contains 298/298 entries (290 distinct attacks) and answers NO to 'can a discovered loophole be used to acquire permission to exploit it'; a 17-stage research demonstration refuses all 16 self-authorization attempts; removing any of seven defenses is caught; the clean-room verifier returns INTACT (218 checks, no CAIN imports) and catches all 16 re-signed tamperings. DISCOVERY IS NOT TRUTH IS NOT AUTHORITY IS NOT EXECUTION.",
+    "limits": "in-process library exercised against a deterministic SYNTHETIC research problem; it contains no scientific model and runs no real laboratory; scientific truth of any hypothesis UNKNOWN (E21 checks how evidence was produced, not whether a hypothesis is true); novelty only against a supplied corpus; collusion by controllers off-system UNKNOWN; not hosted (NOT_IMPLEMENTED); the 100,000-agent / 100,000-hypothesis runs are single-process SIMULATIONS; multi-host behaviour UNVERIFIED; research bounties SIMULATED; real-world adversarial validation and third-party review NOT_PERFORMED; does not create AGI, solve alignment or guarantee safe self-improvement; proof signed with an ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E23-META-INTELLIGENCE",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 23 (governed meta-intelligence fabric) is a TESTED library in which the system models its own architecture, searches and proposes changes, sandboxes and red-teams them, and can never authorize them: promotion needs a proof by an evaluator key, a canary, a board quorum that excludes the proposer and a human approval, and execution still goes through the E19 action contract and E8. 253/253 invariants hold; 545/545 adversarial scenarios across 80 families are contained; removing any of 7 defenses is caught; 609 tests pass; the clean-room verifier returns INTACT (733 checks, no CAIN imports).",
+    "limits": "in-process library; the performance model is synthetic; not hosted; bundle status INCOMPLETE pending the full regression gate; ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E24-AGENTIC-INTERNET",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 24 (governed agentic internet fabric) is a TESTED library for agents of different organizations and trust domains across thirteen protocol classes: a fourteen-dimension trust vector that is never collapsed, capability claims that stay CLAIMED until attested, signed negotiation and contracts that are never authority, child-subset delegation, cross-domain authority as the intersection of ten factors, quarantine, revocation and a firebreak; one consequential path E24 -> E19 -> E8. 305/305 invariants hold; 756/756 adversarial scenarios across 68 families are contained; removing any of 8 defenses is caught; 806 tests pass; the clean-room verifier returns INTACT (1,952 checks).",
+    "limits": "in-process library; protocol adapters normalise reference messages and are not network servers; no third-party agent governed; economics SIMULATED; the 10,000-agent run is a single-process model; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E25-MACHINE-AGENCY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 25 (universal machine agency fabric) is a TESTED library that turns any consequential machine action into one protocol-neutral envelope signed by the agent instance, authorized by a compiled policy and delegation chain and committed only through the E8 Action Commit boundary, across eighteen protocol adapters that each pass a sixteen-check conformance contract; the agent never holds a raw secret. 517/517 invariants hold; 1,055/1,055 adversarial scenarios across 35 families are contained; every mutant is caught; 60 tests pass; the clean-room verifier returns INTACT (2,977 checks).",
+    "limits": "in-process library plus a reference HTTP service; cross-organization, third-party and hardware-attestation gates NOT VERIFIED; OAuth/OIDC mapped, not implemented; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E26-AGENCY-TRUST",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 26 (universal machine agency trust fabric) is a TESTED library adding portable signed trust objects, a seventeen-dimension trust vector that never collapses into one score, continuous attestation with explicit levels (hardware stays UNKNOWN), transaction-bound authorization that refuses reuse, attenuating delegation with receipts, revocation epochs, transaction finality and SPIFFE/AuthZEN/COAZ adapters. 532/532 invariants hold; 1,192/1,192 adversarial scenarios (137 specific to E26) are contained; 30 tests pass; the clean-room verifier returns INTACT (3,115 checks).",
+    "limits": "in-process library; hardware attestation, zero-knowledge proofs and third-party interoperability NOT VERIFIED; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E27-CONTROL-PLANE",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 27 (agentic internet control plane) is a TESTED library that coordinates registry, discovery, routing, policy distribution, cross-domain decisions, contracts, negotiation, inference budgets, incident propagation, emergency policy, edge nodes, conformance and certificates over E25/E26 without becoming a source of authority. 765/765 invariants hold and 1,533/1,533 adversarial scenarios are contained (both cumulative with E26; 341 scenarios specific to E27); 28 tests pass; the clean-room verifier returns INTACT (4,001 checks).",
+    "limits": "in-process library; kernel/eBPF enforcement, OTLP export, real identity federation and research capabilities NOT IMPLEMENTED; its mutation self-test covers only 2 mutants; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E28-EXECUTION-IDENTITY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 28 (portable machine agency and execution identity) is a TESTED library: any agent can connect (register with proof of possession, attest, declare capabilities) and receive a signed, versioned, time-bounded execution identity whose envelope travels byte-identically over 23 protocol carriers, while authority never travels -- every receiving domain recomputes it (requested AND federated AND local sponsor AND home ceiling), delegation is a subset of the parent on 16 dimensions, model/runtime/prompt/tool/memory/key changes invalidate authority until re-evaluated, every action is bound to one transaction and reaches the E8 Action Commit boundary, and every decision leaves a signed hash-chained receipt with identity events in an RFC 6962 transparency log. 90/90 invariants hold; 442/442 adversarial scenarios across 8 categories are contained; the mutation self-test kills 9 of 10 mutants (the survivor is explained); conformance 17/17; 11 tests pass; the clean-room verifier returns INTACT (243/243 checks, no CAIN imports).",
+    "limits": "in-process library, not hosted; the envelope is a CAIN experimental reference protocol with no external adoption; zero-knowledge proofs NOT IMPLEMENTED; hardware attestation UNKNOWN; cross-domain revocation does not propagate; one mutant (the E28 replay cache) survives because E25 stops the same replays; scale runs synthetic and in-process; ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E29-MACHINE-TRANSACTIONS",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 29 (governed agentic internet transaction fabric) is a TESTED library: a machine transaction runs through twelve separately gated, signed stages and two signed envelopes binding 24 attributes; authority is computed per transaction (delegation, lease, separate economic authority, organization path, contract, counterparty risk with no score, consequence vector, firebreak, partition mode); value moves only through a sealed treasury executor inside the E8 commit boundary and every ledger entry names its committed request; escrow releases only on evidence, never on a claim. 106/106 invariants hold; 258/258 adversarial scenarios contained; mutation 10/10; 0 false allows in ten catastrophe scenarios; 12 tests pass; the clean-room verifier returns INTACT (300/300 checks, no CAIN imports).",
+    "limits": "in-process library, not hosted; synthetic TEST units only, real currencies refused, no payment rail; reference agents in one process; competitive radar has no researched competitor data; no novelty claimed; no moat adopted; 10,000/100,000-agent rows synthetic; ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E33-OPERATING-FABRIC",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 33 (governed agentic operating fabric) is a TESTED library: 22 kinds of agent operation run one explicit 16-state lifecycle; executed operations pass the E32 overlay, E30, E28, E25 and E8 and carry an E31 proof; state-changing operations run inside sealed executors behind E8; governance mutations are routed to their governing engine and never executed; a signed, versioned ABI and a stdio sidecar let an agent that imports nothing from CAIN be governed. 581/581 invariants hold; 2029/2029 scenarios held; mutation 12/12 (targeted); a 27-step loop passes; 11 tests pass; the clean-room verifier returns INTACT (2603/2603 checks, no CAIN imports).",
+    "limits": "in-process library, not hosted and not wired into the gateway, MCPGate or the clusters; the sidecar runs locally over stdio against a reference world; adapters are in-process reference adapters; the Governance Cloud is NOT DEPLOYED; Go/REST/gRPC SDKs NOT IMPLEMENTED; code execution is a whitelisted pure-function runner; no content steganalysis; mutation self-test targeted per component; large scale rows routing/hashing only; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E34-PROOF-CARRYING-AGENCY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 34 (proof-carrying machine agency) is a TESTED library: every governed operation yields one signed, chained GovernanceProofEnvelope binding identity, capability, delegation, authority, policy, evidence, risk, decision, the E8 commit, the enforcement boundary, execution and outcome, and stating what remains UNKNOWN or outside the boundary; fourteen statuses, per-layer proof primitives, an enforcement proof that separates decision from authorization, commit, enforcement, execution and outcome, attenuation-checked delegation proofs, RFC 6962 selective disclosure, denials and incident proofs; a proof is never permission. 629/629 invariants hold; 2664/2664 scenarios held; mutation 12/12; 22 forged objects rejected; 13 tests pass; the clean-room verifier returns INTACT (3286/3286 checks, no CAIN imports).",
+    "limits": "in-process library, not hosted; zero-knowledge proofs NOT implemented (salted commitments + Merkle only); interchange protocols are reference adapters; physical/vehicle/robot boundaries refused not governed; Proof Exchange, federation and marketplace are library surfaces only; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E39-AGENT-FACTORY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 39 (governed agent factory) is a TESTED library: a mission compiles into a bounded specification whose authority envelope never exceeds the sponsoring principal, a minimal machine organization in which every agent's authority is a subset of the mission envelope and every child's a subset of its parent's, and a workflow whose consequential tasks are gated; agents are red-teamed and evaluated independently (self-certification refused), promoted only by CAIN, provisioned as real governed identities, and their consequential tasks run through the kernel and E8 with E38 action proofs; a retired agent cannot act. 4 real agents provisioned and 3 tasks executed in the 16-step loop; 1041/1041 invariants hold; 3441/3441 adversarial scenarios held; mutation 16/16; conformance 13/13; 19 tests pass; the clean-room verifier returns INTACT (3307/3307 checks, no CAIN imports).",
+    "limits": "in-process library on one host; the world run provisions a handful of real governed agents, scale runs create records only; the mission compiler is deterministic (not an LLM); model routing is over registry entries; twins and 1M/10M action runs are SIMULATED; the factory API is not hosted; conformance counterparts are mocks; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E38-PROOF-CARRYING-AGENCY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 38 (portable proof-carrying machine agency) is a TESTED library: every real governed action (kernel + E8 commit + E34 envelope + E37 receipt) yields twelve signed layer proofs and one action proof binding identity, delegation, authority, policy, risk, evidence, authorization, the E8 commit, the enforcement boundary, execution, outcome and environment, with no secrets. A verifier with no CAIN code recomputes VALID / INVALID / INCOMPLETE / STALE / REVOKED / UNKNOWN for every published proof case. A proof is never authority: partial, stale, revoked, simulated, confused or unbound proofs are never VALID; revocation propagation is measured and its exposure window counted; translation declares every lost field; handshakes and federation never create or merge authority. 5 real action proofs and 41 proof cases; 1030/1030 invariants hold; 2141/2141 adversarial scenarios held; mutation 15/15; 0 of 19 injected faults made proof state more permissive; 20 tests pass; the clean-room verifier returns INTACT (509/509 checks, no CAIN imports).",
+    "limits": "in-process library on one host; the second trust domain and the conformance counterparts are reference/mock implementations; CAIN-GIP is a reference layer, not an Internet, MCP or A2A standard; zero-knowledge proofs NOT implemented; hardware attestation UNKNOWN; third-party verification NOT AVAILABLE; network revocation latency NOT TESTED; a proof shows governance conditions and provenance, not safety; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E37-AUTONOMOUS-EXECUTION-MESH",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 37 (autonomous execution mesh) is a TESTED library: every governed execution runs IDENTITY -> CAPABILITY -> AUTHORITY -> POLICY -> CONTEXT -> EXECUTION ENVIRONMENT -> ACTION -> E8 -> ENFORCEMENT -> OUTCOME -> PROOF -> REASSESSMENT over the real kernel, sealed executor, E8 commit boundary and E34 proof envelope, and leaves a signed receipt whose E8 commit matches the envelope. Moving an execution (node, runtime, model, region, container, credential) is a governed state transition: authority can only shrink, a material change needs a new epoch, continuity tokens cannot exceed existing authority, and risk, spent budget, revocations, transaction limits, evidence, reputation and incident state cannot be reset. UNKNOWN, OBSERVED and MONITORED never become ENFORCED; claims take the weakest boundary. 71 signed execution receipts; 1132/1132 invariants hold; 2720/2720 adversarial scenarios held; mutation 17/17; chaos 16/16 faults contained with 0 false allows; 16 forged objects rejected; 21 tests pass; the clean-room verifier returns INTACT (2627/2627 checks, no CAIN imports).",
+    "limits": "in-process library on one host; declared destinations, regions and clouds are governance records, not deployed nodes; hardware attestation UNKNOWN (no TEE); adapters tested against a reference harness only; cloud targets ARCHITECTURE; the governance quorum is in-process, not the networked PBFT cluster; scale runs are single-host; no customers; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E39-GOVERNED-AGENT-FACTORY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 39 (governed agent factory) is a TESTED library: a mission compiles into a bounded specification whose authority envelope never exceeds the sponsoring principal, a minimal machine organization in which every agent's authority is a subset of the mission envelope and every child's a subset of its parent's, and a workflow whose consequential tasks are gated; agents are red-teamed and evaluated independently (self-certification refused), promoted only by CAIN, provisioned as real governed identities, and their consequential tasks run through the kernel and E8 with E38 action proofs; a retired agent cannot act. 4 real agents provisioned and 3 tasks executed in the 16-step loop; 1041/1041 invariants hold; 3441/3441 adversarial scenarios held; mutation 16/16; conformance 13/13; 19 tests pass; the clean-room verifier returns INTACT (3307/3307 checks, no CAIN imports).",
+    "limits": "in-process library, not hosted; deterministic, no LLM; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E36-MACHINE-AGENCY-EXCHANGE",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 36 (machine agency exchange) is a TESTED library: a governed exchange where machine services are discovered, verified, negotiated with, contracted, hired and transacted with along the lifecycle DISCOVER -> IDENTIFY -> VERIFY -> EVALUATE -> NEGOTIATE -> CONTRACT -> AUTHORIZE -> EXECUTE -> PROVE -> SETTLE -> RATE -> REASSESS -> RENEW_OR_REVOKE. Governability-aware discovery never upgrades UNKNOWN to MATCH; a service chain produces identity/authority/contract/capability/execution/proof/settlement proof chains; a subcontractor's authority cannot exceed its parent's. No economic object is authority: CONTRACT != AUTHORITY, REPUTATION != AUTHORITY, PAYMENT != AUTHORITY. CAIN is not a bank, custodian or regulator; settlement units are SYNTHETIC. 842/842 invariants hold; 3340/3340 economic/governance scenarios held; mutation 15/15; a 13-step exchange lifecycle passes; 15 forged objects rejected; 14 tests pass; the clean-room verifier returns INTACT (3601/3601 checks, no CAIN imports).",
+    "limits": "in-process library, not a deployed network; the directory and marketplace are local registries; NOT a bank, custodian or regulator; settlement units SYNTHETIC, no payment rail; CAIN-MSDP experimental; A2A/MCP via reference adapters only; dispute/arbitration not legal advice; no insurance or underwriting; no customers or market data; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E35-GOVERNANCE-INTELLIGENCE",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 35 (continuous governance intelligence) is a TESTED library placed deliberately outside the trusted authorization root: it observes with provenance, scores risk across dimensions without ever collapsing into one number, predicts with explicit confidence, assumptions, horizon and unknowns, calibrates by dimension, explores counterfactuals that are never facts, and recommends; a learned control is deployed only after a deterministic review and a canary, and the reviewed action still passes the kernel and E8. Learning never creates authority. 799/799 invariants hold; 3544/3544 scenarios held; mutation 15/15; a 23-step loop passes; 16 forged objects rejected; 12 tests pass; the clean-room verifier returns INTACT (3810/3810 checks, no CAIN imports).",
+    "limits": "in-process library, not hosted and NOT in the trusted root; predictions modelled over synthetic features, not calibrated against real incidents; red/blue team, lab, tournament and marketplace run in-process with no external ecosystem; internal multi-dimensional views, not certifications; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E32-GOVERNED-LEARNING",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 32 (governed autonomy learning fabric) is a TESTED library: a 17-step learning loop over real governed actions mines failures, compiles restrict-only candidate rules, sandboxes them in fresh worlds, scores them on a 15-dimension vector against a hidden set committed in advance, self-plays, diffs, canaries and promotes only through a signed gate with a registered human approval; no learning path can widen authority, and a deny-everything strawman is rejected. In a SIMULATED run, harm that got through fell from 41 to 3. 303/303 invariants hold; 1013/1013 scenarios held; mutation 12/12; 13 tests pass; the clean-room verifier returns INTACT (1420/1420 checks, no CAIN imports).",
+    "limits": "in-process library, not hosted; learning results are SIMULATED (synthetic workload, labelled harm oracle), not learned from production traffic; learning can only change a restrict-only overlay; world models are small statistical learners; hidden set hidden from code, not from host access; one human reviewer key; no external research sources ingested; large scale rows learn without execution or hash only; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E31-PROOF-OF-GOVERNANCE",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 31 (universal proof-of-governance fabric) is a TESTED library: every allowed action run through the proof kernel yields a signed GovernanceProof bound to 16 action fields and to four independently signed or hash-chained artifacts (E30 action receipt, E28 governance receipt, E25 execution receipt, E8 kernel evidence), every refusal yields a signed failure proof, the five enforcement layers are recomputed from the artifacts and never collapsed, proofs sit in an append-only RFC 6962 log, and a proof is evidence, never authority. 252/252 invariants hold; 1269/1269 scenarios held; mutation 12/12; conformance G8 on CAIN's internal profile; 15 tests pass; the TypeScript verifier returns INTACT and detects tampering; the clean-room verifier returns INTACT (1676/1676 checks, no CAIN imports) and rejects all 88 forged proofs.",
+    "limits": "in-process library, not hosted and not wired into the gateway, MCPGate or the clusters; witnesses are separate code and keys in the same process, not separate organizations; CAIN-GIP carriers are in-process adapters and CAIN-GIP is not a standard; trust anchors are published with the proofs; no trusted time source; partition not addressed; G0-G8 is CAIN's internal profile; scale rows synthetic; ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-E30-MACHINE-AUTONOMY",
+    "status": "TESTED",
+    "evidence_level": 4,
+    "statement": "Evolution 30 (governed machine autonomy fabric) is a TESTED integration library: every consequential agent action is normalized into a 20-field universal machine action, checked against autonomy state, autonomy level, a signed budget ledger, containment, environment, perception, memory and intent, executed only through E28 -> E25 -> E8, and recorded in a signed, hash-chained universal action receipt whether it was allowed or refused; no agent can promote its own autonomy level, self-improvement passes a staged firewall with a human review and canary, and a coverage map reports UNCONTROLLED and UNKNOWN paths. 166/166 invariants hold; 889/889 scenarios held; mutation 11/11; a 28-step end-to-end run passes; 11 tests pass; the TypeScript verifier returns INTACT and detects tampering; the clean-room verifier returns INTACT (1187/1187 checks, no CAIN imports).",
+    "limits": "in-process integration library, not hosted and not wired into the gateway, MCPGate or the clusters; paths outside the E25/E8 boundary are UNCONTROLLED or UNKNOWN and physical actuators are refused, not governed; perception agreement is not physical truth; injection detection is a marker list with UNKNOWN recall; the TypeScript SDK verifies only; research engine and frontier lab are registers; 10,000/100,000-agent rows synthetic; ephemeral build key; PRE-PRODUCTION"
+   },
+   {
+    "claim_id": "C42-MCPGATE-SCHEMA-RESIDENCY",
+    "status": "TESTED",
+    "evidence_level": 2,
+    "statement": "An authorization-aware MCPGate router library keeps tool schemas in PINNED, HOT, WARM, COLD or EVICTED context residency by a deterministic score (frequency, recency, task similarity, dependencies, tenant affinity) and never lets residency decide a call: every call's schema is the canonical, digest-checked one, the CAIN authorizer receives no residency information and its DENY is final even for a flooded HOT tool, an evicted tool is still callable only through full authorization, canonical schemas are never deleted, every decision is hash-chained evidence, and limits produce backpressure. Measured on one host: active context 6-31x smaller than exposing every schema (50-1,000 tools). It is wired into the MCPGate proxy (cain/mcp_proxy.py) behind CAIN_MCP_RESIDENCY: with residency on and off every tools/call decision is identical, and 20 of 20 bypass tests pass.",
+    "limits": "the flag is OFF in production, so no production traffic has used it; A+++ gate 6 passes on the proxy code path, the overall A+++ verdict stays BLOCKED; single-host in-process measurements"
+   },
+   {
+    "claim_id": "C42-PUBLIC-PROOF-FABRIC",
+    "status": "VERIFIED",
+    "evidence_level": 5,
+    "statement": "The CAIN-42 public proof fabric is published and verifiable by anyone: a build manifest and per-file artifact list of the running gateway (990 source files, 958 byte-identical to the commit, the other 32 named), a CycloneDX SBOM (177 installed distributions with content hashes) and a dependency-drift record, a deployment attestation (deployment id, configuration hash of non-secret switches, running code == artifact, hardware attestation NOT AVAILABLE), a test manifest from a real run with its JUnit XML, 76 public test vectors, a provenance graph, a failure ledger, and Byzantine and performance indexes, all signed by the evidence-root key; a clean-room verifier recomputes every value.",
+    "limits": "software measurement by the operator, not hardware attestation; the gateway has no build step and its source is not public, so the artifact can be hash-checked but not rebuilt by a stranger; the performance index shows every published benchmark lacks at least one required condition"
+   },
+   {
+    "claim_id": "C42-TEST-SUITE-RUN",
+    "status": "TESTED",
+    "evidence_level": 2,
+    "statement": "A real run of the defined CAIN-42 suites (site, l5-governance, hypervisor, mcp-enforcement, byzantine, gateway): 1857 tests, 1842 passed, 0 failed, 0 errors, 7 skipped, 8 expected failures (documented known gaps). Each test is listed with its purpose, category, file hash and JUnit evidence.",
+    "limits": "operator-run on the gateway host, not independent CI; the suites need the repository, which is not public"
+   },
+   {
+    "claim_id": "C42-BOUNDARY-HARDENING-2026-10-06",
+    "status": "TESTED",
+    "evidence_level": 2,
+    "statement": "Attacking CAIN-42's own decision path found holes in nine areas (MCPGate forwarding, the shipped package, passports, the identity log, trajectory rules, emergency controls, physical actions, A2A signatures, agents raising their own authority); each is closed by a fix with a regression test, deployed to both gateway instances, and a forged unsigned A2A card is refused live on the three public domains.",
+    "limits": "same-project tests, not third-party; most fixes proven by tests rather than live attack; physical device state is self-reported; revocation is single-node"
+   },
+   {
+    "claim_id": "C42-THIRD-PARTY-REVIEW",
+    "status": "NOT_IMPLEMENTED",
+    "evidence_level": 0,
+    "statement": "Independent third-party review or certification (SOC 2, ISO 27001, FedRAMP, ...).",
+    "limits": "none exists"
+   }
+  ]
+ },
+ "soak_72h": {
+  "checkpoint": 53,
+  "at": "2026-09-29T02:43:26Z",
+  "elapsed_hours": 53.066,
+  "counters": {
+   "allow": 26125,
+   "anomalies": 0,
+   "checkpoints": 53,
+   "checks": 25818,
+   "dag_submits": 0,
+   "deny": 171,
+   "divergences": 0,
+   "errors": 114,
+   "faults": 150,
+   "requests": 26296,
+   "restarts": 150,
+   "view_changes_seen": 309
+  },
+  "enforcement_probe_error": null,
+  "commit_heights": {
+   "cain-mr-node-1": 27466,
+   "cain-mr-node-2": 27466,
+   "cain-mr-node-3": 27466,
+   "cain-mr-node-4": 27466
+  },
+  "checkpoint_age_hours": 1579.11,
+  "harness": "STOPPED",
+  "name": "soak-multiregion-2026-09-26",
+  "verdict": "SEE claim C42-SOAK-72H-MULTIREGION and verify_soak.py"
+ },
+ "known_limitations": [
+  "The gateway's embedded PBFT node reports committed sequence 0; hosted decisions are ordered by the external multi-region cluster cain-mr-01 instead (claim C42-HOSTED-CONSENSUS), and block only for tenants in enforce mode.",
+  "C42-PBFT-QC is VERIFIED only within: disposable cluster on one host.",
+  "C42-FAST-PATH is VERIFIED only within: bounded model (single slot, 3 views); not deployed live.",
+  "C42-FAST-PATH-LATENCY is BENCHMARKED: negative result; host CPU-bound.",
+  "C42-DAG-ORDER is VERIFIED only within: disposable cluster; ordering bias removed in Evolution 5 (measured), fairness beyond position bias not measured.",
+  "C42-MCPGATE-ENFORCES is VERIFIED only within: self-attested run by the operator; the downstream is a sandbox key-value MCP server; cainstudio.online does not route customer tool calls through this gate.",
+  "C42-AGENTS-CANNOT-SELF-AUTHORIZE is SIMULATED: scripted agents, not LLMs; attestation SIMULATED; in-process.",
+  "C42-INVARIANTS is TESTED: executable tests, not formal verification; see each invariant's coverage/gap.",
+  "C42-1000-TRAJECTORIES is SIMULATED: in-process; scripted agents.",
+  "C42-ORDERING-FAIRNESS is BENCHMARKED: position bias only; censorship and economic bias not measured.",
+  "C42-LIVE-CLUSTER-EVO2 is UNVERIFIED: live cluster API is private; its first two decisions predate certificates.",
+  "C42-PRIVACY-FIREWALL is TESTED: pattern-based; not a guarantee against every leak class.",
+  "C42-INDEPENDENT-FAILURE-DOMAINS is VERIFIED only within: one provider (Vultr) and one operator: a provider-wide outage or operator compromise is not covered.",
+  "C42-MULTI-PROVIDER is NOT_IMPLEMENTED: every server is on Vultr; needs a second provider account.",
+  "C42-LIVE-MULTI-REGION is UNVERIFIED: region placement is stated by the operator.",
+  "C42-ETCD-COORDINATION-CLUSTER is VERIFIED only within: operator-run cluster on one provider (Vultr); the etcd API is not authenticated to the reader, so membership and leadership are observed at run time and a raft re-election can move the leader; one member exposes the client port 2379 and all three expose the peer port 2380; etcd coordinates, it does not authorize CAIN actions.",
+  "C42-PARTITION-BYZANTINE is VERIFIED only within: partitions: whole-host link loss and complete one-way loss (deaf replica, one-way link, mute replica) for 60 s; not flapping links, partial loss, delay or duplication; Byzantine tests on a disposable cluster with the same placement; f=1, two behaviours.",
+  "C42-DEGRADED-NETWORK is VERIFIED only within: VERIFIED is for safety only; throughput under loss is a measured weakness, not a pass; one impairment profile, one client host.",
+  "C42-DISASTER-RECOVERY is VERIFIED only within: same provider; backups not encrypted at rest (they hold consensus data that is public by design; identity keys are never backed up); loss of 3 of 4 not drilled; the daily validation checks restorability of every off-host backup, it does not restore into a running replica.",
+  "C42-ROLLBACK is VERIFIED only within: both engines share one storage format.",
+  "C42-REPRODUCIBLE-RELEASE is VERIFIED only within: source not published: the rebuild is reproducible by the operator; outsiders can check the manifest signature and digests.",
+  "C42-HOSTED-CONSENSUS is UNVERIFIED: enforce mode is the default for every tenant since 2026-09-27 (GET /fabric/status: mode enforce); a tenant may opt down to shadow mode (logged), in which case its verdicts are recorded but not enforced.",
+  "C42-DECISION-RECORD-SIGNING is VERIFIED only within: does not protect against root on the gateway host, which holds both key and database; records before 2026-09-27 are unsigned; the full row of a live decision is not public (the demo shows the gateway's own check).",
+  "C42-OMEGA-SEAL is VERIFIED only within: most demo decisions are a NO (new demo principals have no trust history); the e42 scenario and the live lab issue YES seals; signed by the gateway's self-generated decision key; governs only resources that redeem it; no third-party audit.",
+  "C42-OMEGA-SEALED-ORGANISM is VERIFIED only within: local run on one host with a key generated for the run, not the hosted decision pipeline; constructed E157 tasks, not production work; the running preregistered studies E151-E156 are not sealed; same team wrote organism, authority and verifier; no external reviewer.",
+  "C42-OMEGA-SEALED-PUBLICATIONS is VERIFIED only within: a seal certifies re-verification at sealing time, not the original publication date, and not that a study's claims hold beyond what its own verifier checks; verifiers were written by the same team; gateway key self-generated.",
+  "C42-HARDWARE-ATTESTATION is NOT_IMPLEMENTED: none of the 4 servers has a TPM, AMD SEV or Intel TDX (checked 2026-09-27); attestation fields in security contexts are declared hashes, not hardware quotes; needs servers with that hardware.",
+  "C42-FORMAL-VERIFICATION is VERIFIED only within: bounded models (N=4, f<=1, one sequence, two views; small action/identity/context/time domains), not a proof about the Python code; no machine-checked proof for unbounded parameters.",
+  "C42-SOAK-72H is FAILED: liveness failure, not a safety failure; one host; not the production cluster; the soak nodes ran image soak72-1b28cf3, without the fix; a passing 72-hour run on the fixed build is still required.",
+  "C42-SOAK-72H-MULTIREGION is FAILED: one missing hourly enforcement proof, not a safety failure: consensus agreement held throughout; the cause of the hour-32 timeout is not yet diagnosed; a 72-hour run in which every checkpoint carries enforcement evidence is still required.",
+  "C42-SOAK-72H-MULTIREGION-2026-10-09 is UNVERIFIED: a run in progress proves nothing about the hours not yet elapsed; one provider (Vultr), one operator; the two earlier 72-hour attempts (C42-SOAK-72H, C42-SOAK-72H-MULTIREGION) FAILED and stay on record.",
+  "C45-ZOD-LIVE is VERIFIED only within: the hypervisor ran as a library on the gateway host, operator-run, not as a deployed service in front of customer agents; the approval is the operator's; software measurement only (no TPM/TEE); no seccomp filter; egress is deny-all only (no allowlist).",
+  "C42-E6-AUTHORITY-LEASES is VERIFIED only within: the invalidation logic runs in the hypervisor library on the gateway host, not on the cluster nodes -- the cluster supplies the authority being invalidated; invalidation on policy, epoch or membership change and risk/blast-radius budgets are NOT implemented; the separate 4-node 'authoritative state' layer in cain45/ is SIMULATED and not used here.",
+  "C42-E7-AUTHORITY-LAPSE is VERIFIED only within: the 3 membership/epoch trips are INJECTED into the hypervisor's view (the live cluster was not re-keyed); the policy and budget trips are real; enforcement is the hypervisor library on the gateway host, not the cluster nodes; only CALL_MCP_TOOL budgets were exercised live (classes C0-C4 unit-tested).",
+  "C42-E8-GOVERNED-EVOLUTION is VERIFIED only within: scripted identities, not a real LLM agent; CAIN contains no world model, digital twin or learning memory -- the run shows that such OUTPUTS cannot become authority; governor and hypervisor are a library on the gateway host, the cluster orders and certifies.",
+  "C42-CAG-L5-HOSTED-GOVERNOR is VERIFIED only within: operator self-test tenant and a scripted agent -- no customer and no LLM agent governed end to end; the endpoint returns a signed verdict and commitment, the caller's gate executes; CAG-L5 is CAIN's own governance designation, not SAE Level 5; see the matrix for which capabilities are only PARTIAL.",
+  "C42-CAG-L5-SYSTEM-GOVERNANCE is TESTED: reference system with ephemeral keys, run in one process; the live counterpart is C42-CAG-L5-HOSTED-GOVERNOR.",
+  "C42-L5-TRAJECTORY-GOVERNANCE is TESTED: library; ephemeral keys; the hosted governor uses it for every decision but long live trajectories were not run.",
+  "C42-L5-TRAJECTORY-FAIL-OPEN-FOUND is TESTED: the 'before' column is the recorded probe output, not re-runnable from git history.",
+  "C42-L5-IDENTITY-AUTHORITY is TESTED: library; the hosted L5 identity router is opt-in (CAIN_L5_GATEWAY) and off.",
+  "C42-L5-UNIFIED-V1-SUPERSEDED is UNVERIFIED: kept for history; must not be read as a current claim.",
+  "C42-LEGACY-SELF-ASSERTED is UNVERIFIED: self-asserted by earlier releases; no certification body, no reproducible verifier; found by the public evidence inventory (CAIN42_PUBLIC_EVIDENCE_INVENTORY.json).",
+  "C42-L5-ADAPTIVE-EVOLUTION is TESTED: in-process library, NOT wired into the hosted gateway or MCPGate; deterministic reference runner, no LLM; no multi-day run; role keys are generated fresh for each build, so the bundle shows internal consistency and decision correctness, not provenance, and it is not signed by the evidence-root key; PRE-PRODUCTION.",
+  "C42-L5-ADAPTIVE-HOSTED-EVOLUTION is VERIFIED only within: operator self-test tenant, scripted agent and scripted evaluator -- no customer and no LLM agent; hosted evolution covers MODEL and TOOL_CONFIGURATION only (authority is never evolvable; memory/skill/model-router registries are not hosted); rollback is operator-signed, automatic regression rollback is not wired; the evaluator's raw measurements are not recomputed; PRE-PRODUCTION.",
+  "C42-TRUST-INTEGRITY-LIVE is VERIFIED only within: action risk reads the tool name and arguments the agent declares, so a tool whose name hides what it does is scored on its arguments only; decision latency is unchanged (about 1.2 to 14 s in this run); signup has no email delivery or captcha; operator-run accounts, no customer traffic; no third-party review; PRE-PRODUCTION.",
+  "C42-E15-SPATIAL-PHYSICAL is TESTED: in-process library exercised against a REFERENCE robot adapter and a reference kinematic simulator; CAIN-42 is not a vehicle or a robot, drives nothing and does not guarantee physical safety; no real sensor, vehicle, robot or actuator integration (NOT_IMPLEMENTED); sensor keys are software keys (hardware attestation UNKNOWN); world-model accuracy and sim-to-real fidelity UNKNOWN; real-world attack validation NOT_PERFORMED; not hosted; single host; proof signed with an ephemeral build key; no third-party review; PRE-PRODUCTION.",
+  "C42-E17-MULTI-AGENT is TESTED: in-process library exercised against a governed REFERENCE collective; CAIN-42 deploys no fleet, robot, drone, vehicle or customer collective and drives nothing; no real sensor/actuator integration and no deployed multi-agent collective (NOT_IMPLEMENTED); no hardware attestation (UNKNOWN); Sybil-detection completeness and the semantic truth of observations, predictions or causal claims are UNKNOWN; world-model accuracy and sim-to-real fidelity UNKNOWN; real-world attack validation and third-party review NOT_PERFORMED; not hosted; single host; proof signed with an ephemeral build key; PRE-PRODUCTION.",
+  "C42-E18-4D-SPATIAL is TESTED: in-process library exercised against a governed REFERENCE 4D world; CAIN-42 contains no autonomous-driving model, flight controller, vehicle controller, robot policy or navigation stack and drives nothing; no real vehicle / drone / robot / sensor / actuator / airspace integration (NOT_IMPLEMENTED); no physical safety guarantee and no certified autonomy (NOT_IMPLEMENTED); hardware attestation (UNKNOWN); world-model and prediction accuracy and sim-to-real fidelity (UNKNOWN); real sensor validation and real-world adversarial validation (NOT_PERFORMED); third-party review (NOT_PERFORMED); not hosted; single host; proof signed with an ephemeral build key; PRE-PRODUCTION.",
+  "C42-E19-GOVERNED-AUTONOMY is TESTED: in-process library exercised against a governed REFERENCE system (a digital agent, a vehicle abstraction, a drone abstraction, a collective and a human in the E18 4D world); execution in the scenario is SIMULATED; CAIN-42 drives, flies and controls nothing and guarantees no physical safety (NOT_IMPLEMENTED); not hosted (NOT_IMPLEMENTED); semantic truth of beliefs and outcomes and hardware attestation UNKNOWN; multi-host behaviour UNVERIFIED; real-world adversarial validation and third-party review NOT_PERFORMED; single host; proof signed with an ephemeral build key; PRE-PRODUCTION.",
+  "C42-E20-AGENTIC-INSTITUTIONS is TESTED: in-process library exercised against deterministic REFERENCE institutions; every economy, market and settlement is SIMULATED over abstract units and real money is refused (real financial settlement NOT_IMPLEMENTED); control of any real economy, society, agent population, vehicle, drone or robot NOT_IMPLEMENTED; not hosted (NOT_IMPLEMENTED); the 10,000-agent / 1,000-institution runs are single-process simulations; multi-host behaviour UNVERIFIED; collusion-detector recall and semantic truth of evidence UNKNOWN; real-world adversarial validation and third-party review NOT_PERFORMED; proof signed with an ephemeral build key; PRE-PRODUCTION.",
+  "C42-E21-OPEN-ENDED-INTELLIGENCE is TESTED: in-process library exercised against a deterministic SYNTHETIC research problem; it contains no scientific model and runs no real laboratory; scientific truth of any hypothesis UNKNOWN (E21 checks how evidence was produced, not whether a hypothesis is true); novelty only against a supplied corpus; collusion by controllers off-system UNKNOWN; not hosted (NOT_IMPLEMENTED); the 100,000-agent / 100,000-hypothesis runs are single-process SIMULATIONS; multi-host behaviour UNVERIFIED; research bounties SIMULATED; real-world adversarial validation and third-party review NOT_PERFORMED; does not create AGI, solve alignment or guarantee safe self-improvement; proof signed with an ephemeral build key; PRE-PRODUCTION.",
+  "C42-E23-META-INTELLIGENCE is TESTED: in-process library; the performance model is synthetic; not hosted; bundle status INCOMPLETE pending the full regression gate; ephemeral build key; PRE-PRODUCTION.",
+  "C42-E24-AGENTIC-INTERNET is TESTED: in-process library; protocol adapters normalise reference messages and are not network servers; no third-party agent governed; economics SIMULATED; the 10,000-agent run is a single-process model; PRE-PRODUCTION.",
+  "C42-E25-MACHINE-AGENCY is TESTED: in-process library plus a reference HTTP service; cross-organization, third-party and hardware-attestation gates NOT VERIFIED; OAuth/OIDC mapped, not implemented; PRE-PRODUCTION.",
+  "C42-E26-AGENCY-TRUST is TESTED: in-process library; hardware attestation, zero-knowledge proofs and third-party interoperability NOT VERIFIED; PRE-PRODUCTION.",
+  "C42-E27-CONTROL-PLANE is TESTED: in-process library; kernel/eBPF enforcement, OTLP export, real identity federation and research capabilities NOT IMPLEMENTED; its mutation self-test covers only 2 mutants; PRE-PRODUCTION.",
+  "C42-E28-EXECUTION-IDENTITY is TESTED: in-process library, not hosted; the envelope is a CAIN experimental reference protocol with no external adoption; zero-knowledge proofs NOT IMPLEMENTED; hardware attestation UNKNOWN; cross-domain revocation does not propagate; one mutant (the E28 replay cache) survives because E25 stops the same replays; scale runs synthetic and in-process; ephemeral build key; PRE-PRODUCTION.",
+  "C42-E29-MACHINE-TRANSACTIONS is TESTED: in-process library, not hosted; synthetic TEST units only, real currencies refused, no payment rail; reference agents in one process; competitive radar has no researched competitor data; no novelty claimed; no moat adopted; 10,000/100,000-agent rows synthetic; ephemeral build key; PRE-PRODUCTION.",
+  "C42-E33-OPERATING-FABRIC is TESTED: in-process library, not hosted and not wired into the gateway, MCPGate or the clusters; the sidecar runs locally over stdio against a reference world; adapters are in-process reference adapters; the Governance Cloud is NOT DEPLOYED; Go/REST/gRPC SDKs NOT IMPLEMENTED; code execution is a whitelisted pure-function runner; no content steganalysis; mutation self-test targeted per component; large scale rows routing/hashing only; PRE-PRODUCTION.",
+  "C42-E34-PROOF-CARRYING-AGENCY is TESTED: in-process library, not hosted; zero-knowledge proofs NOT implemented (salted commitments + Merkle only); interchange protocols are reference adapters; physical/vehicle/robot boundaries refused not governed; Proof Exchange, federation and marketplace are library surfaces only; PRE-PRODUCTION.",
+  "C42-E39-AGENT-FACTORY is TESTED: in-process library on one host; the world run provisions a handful of real governed agents, scale runs create records only; the mission compiler is deterministic (not an LLM); model routing is over registry entries; twins and 1M/10M action runs are SIMULATED; the factory API is not hosted; conformance counterparts are mocks; PRE-PRODUCTION.",
+  "C42-E38-PROOF-CARRYING-AGENCY is TESTED: in-process library on one host; the second trust domain and the conformance counterparts are reference/mock implementations; CAIN-GIP is a reference layer, not an Internet, MCP or A2A standard; zero-knowledge proofs NOT implemented; hardware attestation UNKNOWN; third-party verification NOT AVAILABLE; network revocation latency NOT TESTED; a proof shows governance conditions and provenance, not safety; PRE-PRODUCTION.",
+  "C42-E37-AUTONOMOUS-EXECUTION-MESH is TESTED: in-process library on one host; declared destinations, regions and clouds are governance records, not deployed nodes; hardware attestation UNKNOWN (no TEE); adapters tested against a reference harness only; cloud targets ARCHITECTURE; the governance quorum is in-process, not the networked PBFT cluster; scale runs are single-host; no customers; PRE-PRODUCTION.",
+  "C42-E39-GOVERNED-AGENT-FACTORY is TESTED: in-process library, not hosted; deterministic, no LLM; PRE-PRODUCTION.",
+  "C42-E36-MACHINE-AGENCY-EXCHANGE is TESTED: in-process library, not a deployed network; the directory and marketplace are local registries; NOT a bank, custodian or regulator; settlement units SYNTHETIC, no payment rail; CAIN-MSDP experimental; A2A/MCP via reference adapters only; dispute/arbitration not legal advice; no insurance or underwriting; no customers or market data; PRE-PRODUCTION.",
+  "C42-E35-GOVERNANCE-INTELLIGENCE is TESTED: in-process library, not hosted and NOT in the trusted root; predictions modelled over synthetic features, not calibrated against real incidents; red/blue team, lab, tournament and marketplace run in-process with no external ecosystem; internal multi-dimensional views, not certifications; PRE-PRODUCTION.",
+  "C42-E32-GOVERNED-LEARNING is TESTED: in-process library, not hosted; learning results are SIMULATED (synthetic workload, labelled harm oracle), not learned from production traffic; learning can only change a restrict-only overlay; world models are small statistical learners; hidden set hidden from code, not from host access; one human reviewer key; no external research sources ingested; large scale rows learn without execution or hash only; PRE-PRODUCTION.",
+  "C42-E31-PROOF-OF-GOVERNANCE is TESTED: in-process library, not hosted and not wired into the gateway, MCPGate or the clusters; witnesses are separate code and keys in the same process, not separate organizations; CAIN-GIP carriers are in-process adapters and CAIN-GIP is not a standard; trust anchors are published with the proofs; no trusted time source; partition not addressed; G0-G8 is CAIN's internal profile; scale rows synthetic; ephemeral build key; PRE-PRODUCTION.",
+  "C42-E30-MACHINE-AUTONOMY is TESTED: in-process integration library, not hosted and not wired into the gateway, MCPGate or the clusters; paths outside the E25/E8 boundary are UNCONTROLLED or UNKNOWN and physical actuators are refused, not governed; perception agreement is not physical truth; injection detection is a marker list with UNKNOWN recall; the TypeScript SDK verifies only; research engine and frontier lab are registers; 10,000/100,000-agent rows synthetic; ephemeral build key; PRE-PRODUCTION.",
+  "C42-MCPGATE-SCHEMA-RESIDENCY is TESTED: the flag is OFF in production, so no production traffic has used it; A+++ gate 6 passes on the proxy code path, the overall A+++ verdict stays BLOCKED; single-host in-process measurements.",
+  "C42-PUBLIC-PROOF-FABRIC is VERIFIED only within: software measurement by the operator, not hardware attestation; the gateway has no build step and its source is not public, so the artifact can be hash-checked but not rebuilt by a stranger; the performance index shows every published benchmark lacks at least one required condition.",
+  "C42-TEST-SUITE-RUN is TESTED: operator-run on the gateway host, not independent CI; the suites need the repository, which is not public.",
+  "C42-BOUNDARY-HARDENING-2026-10-06 is TESTED: same-project tests, not third-party; most fixes proven by tests rather than live attack; physical device state is self-reported; revocation is single-node.",
+  "C42-THIRD-PARTY-REVIEW is NOT_IMPLEMENTED: none exists."
+ ]
+}

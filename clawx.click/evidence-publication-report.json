@@ -1,0 +1,310 @@
+{
+ "counts": {
+  "external_reviewed": 0,
+  "families": [
+   "B1",
+   "CSP",
+   "E1",
+   "FRD",
+   "LEV",
+   "OEL",
+   "OTHER",
+   "PPS",
+   "RSD",
+   "RSI",
+   "SIA",
+   "audit",
+   "cross-lineage",
+   "evaluator",
+   "level-e",
+   "mechanism-library",
+   "recursion-depth"
+  ],
+  "negative_or_partial": 19,
+  "records": 110,
+  "sealed": 108,
+  "unsealed_or_pilot": 2
+ },
+ "cross_platform": {
+  "audit_mirror_reachable": false,
+  "checked_at": "2026-12-01T03:43:56Z",
+  "checks_attempted": 20,
+  "checks_passed": 16,
+  "destinations": {
+   "audit_mirror": {
+    "/evidence-registry.html": {
+     "error": "<urlopen error [Errno -2] Name or service not known>",
+     "status": null
+    },
+    "/evidence-registry.json": {
+     "error": "<urlopen error [Errno -2] Name or service not known>",
+     "status": null
+    },
+    "/research-changelog.html": {
+     "error": "<urlopen error [Errno -2] Name or service not known>",
+     "status": null
+    },
+    "/research-changelog.json": {
+     "error": "<urlopen error [Errno -2] Name or service not known>",
+     "status": null
+    }
+   },
+   "cainstudio": {
+    "/evidence-registry.html": {
+     "bytes": 63873,
+     "sha256": "5c0cd7c61ef3f222f4e025835f3c667e5a83f73b8c1a13b07e567ed105d4c5a8",
+     "status": 200
+    },
+    "/evidence-registry.json": {
+     "bytes": 193415,
+     "sha256": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+     "status": 200
+    },
+    "/research-changelog.html": {
+     "bytes": 40738,
+     "sha256": "2556c8eae0e4d3bd8f2829e3cdb440d1c6ba34cb76a1580f6dd95933b5dda847",
+     "status": 200
+    },
+    "/research-changelog.json": {
+     "bytes": 7273,
+     "sha256": "7e15204c0cdae035a11e9f9ee729d234fb28dc2d8e7935658d750dcab461c0d2",
+     "status": 200
+    }
+   },
+   "clawx": {
+    "/evidence-registry.html": {
+     "bytes": 50185,
+     "sha256": "5ab17dbead893e85a7916805f0c250df83bb954e69260790f26fa2f334500882",
+     "status": 200
+    },
+    "/evidence-registry.json": {
+     "bytes": 193415,
+     "sha256": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+     "status": 200
+    },
+    "/research-changelog.html": {
+     "bytes": 27030,
+     "sha256": "555a93192a43425ccfa6de4da3a5dff1e05d3d874d7a54a6e3980801b5b89adc",
+     "status": 200
+    },
+    "/research-changelog.json": {
+     "bytes": 7273,
+     "sha256": "7e15204c0cdae035a11e9f9ee729d234fb28dc2d8e7935658d750dcab461c0d2",
+     "status": 200
+    }
+   },
+   "huggingface": {
+    "/evidence-registry.html": {
+     "bytes": 27006,
+     "sha256": "115b308823fa59d290ea32b341bef9de085f89370172aa269f7bc53bc92bf8f3",
+     "status": 200
+    },
+    "/evidence-registry.json": {
+     "bytes": 193415,
+     "sha256": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+     "status": 200
+    },
+    "/research-changelog.html": {
+     "bytes": 3900,
+     "sha256": "d3ce2a9c344fc93c23aa9d27a1b56a2107e10a11b21b81c87f9959e1146e66b8",
+     "status": 200
+    },
+    "/research-changelog.json": {
+     "bytes": 7273,
+     "sha256": "7e15204c0cdae035a11e9f9ee729d234fb28dc2d8e7935658d750dcab461c0d2",
+     "status": 200
+    }
+   },
+   "mcpgate": {
+    "/evidence-registry.html": {
+     "bytes": 59240,
+     "sha256": "86032eb165bb5e2d5a780189a5f977e84ce546d28fa5b3185a4c115021c96fb4",
+     "status": 200
+    },
+    "/evidence-registry.json": {
+     "bytes": 193415,
+     "sha256": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+     "status": 200
+    },
+    "/research-changelog.html": {
+     "bytes": 36085,
+     "sha256": "8d6b4f97bef876366fb9c9be5d2e79c4da6fd3c0793e3c44e5c9d68ed201761c",
+     "status": 200
+    },
+    "/research-changelog.json": {
+     "bytes": 7273,
+     "sha256": "7e15204c0cdae035a11e9f9ee729d234fb28dc2d8e7935658d750dcab461c0d2",
+     "status": 200
+    }
+   }
+  },
+  "notes": [
+   "Hugging Face static Space serves the same registry JSON byte-for-byte; its HTML body is identical, HF injects a window.huggingface script/meta tags.",
+   "audit.cainstudio.online does not resolve from this host (reported, not hidden)."
+  ],
+  "registry_hashes": {
+   "cainstudio": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+   "clawx": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+   "huggingface": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+   "mcpgate": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e"
+  },
+  "registry_identical_live": true,
+  "schema": "cain42.consistency.v2"
+ },
+ "deliverables": [
+  {
+   "deliverable": "Complete evidence inventory",
+   "detail": "110 deduplicated records across 17 families",
+   "n": "1",
+   "path": "artifacts/rsi-audit/EVIDENCE_GRAPH.json; artifacts/evidence-registry/MASTER_INDEX.json",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Historical evidence preservation archive",
+   "detail": "sha256 e0a403ec1ad66b4d\u2026; restore tested ok=True; local disk only, no off-host replica",
+   "n": "2",
+   "path": "/root/cain-studio-platform/artifacts/evidence-registry/backup-20261201T033807Z.tar.gz",
+   "status": "PARTIALLY COMPLETED"
+  },
+  {
+   "deliverable": "Canonical machine-readable registry",
+   "detail": "registry sha256 18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+   "n": "3",
+   "path": "artifacts/evidence-registry/REGISTRY.json + REGISTRY.jsonl + REGISTRY.csv",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Experiment metadata schema",
+   "detail": "34 observed fields; required set; missing = null or NOT_RECORDED",
+   "n": "4",
+   "path": "artifacts/evidence-registry/SCHEMA.json",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Artifact integrity manifests",
+   "detail": "merkle root + seal recorded per sealed record",
+   "n": "5",
+   "path": "each bundle MANIFEST.json + MERKLE_ROOT.txt",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Verification reports",
+   "detail": "16/20 live checks; registry identical across 4 live hosts",
+   "n": "6",
+   "path": "bundle VERIFICATION_RESULTS.json; artifacts/evidence-registry/CONSISTENCY.json",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Human-readable research reports",
+   "detail": "served on 3 domains + HF",
+   "n": "7",
+   "path": "evidence-registry.html; research-changelog.html; rsi-final-report.html; rsi-audit.html",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Reproduction packages",
+   "detail": "standalone verifiers shipped; engine source withheld by IP policy",
+   "n": "8",
+   "path": "bundle/verify_*.py in each sealed bundle",
+   "status": "PARTIALLY COMPLETED"
+  },
+  {
+   "deliverable": "CAIN Studio publication updates",
+   "detail": "HTTP 200",
+   "n": "9",
+   "path": "https://cainstudio.online/evidence-registry.html",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "MCPGate publication updates",
+   "detail": "HTTP 200",
+   "n": "10",
+   "path": "https://mcpgate.online/evidence-registry.html",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "ClawX publication updates",
+   "detail": "HTTP 200",
+   "n": "11",
+   "path": "https://clawx.click/evidence-registry.html",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Audit mirror synchronization",
+   "detail": "host does not resolve from this host (HTTP 000); local audit pages published instead",
+   "n": "12",
+   "path": "https://audit.cainstudio.online/",
+   "status": "BLOCKED"
+  },
+  {
+   "deliverable": "Hugging Face research updates",
+   "detail": "HTTP 200; JSON byte-identical; HTML body identical (HF injects a script/meta)",
+   "n": "13",
+   "path": "https://vicentenoriega-cain-42.static.hf.space/evidence-registry.html",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Public master evidence index",
+   "detail": "identical registry sha256 on all 4 live hosts",
+   "n": "14",
+   "path": "/evidence-registry.html + /evidence-registry.json",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Unified research changelog",
+   "detail": "8 entries: 7 sealed studies + 1 unsealed OEL-4 pilot",
+   "n": "15",
+   "path": "/research-changelog.html + .json",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Automated publication pipeline",
+   "detail": "idempotent build over all roots incl. HF staging; no automated HF/audit push",
+   "n": "16",
+   "path": "scripts/evidence/build_registry.py + cron 06:15 UTC",
+   "status": "PARTIALLY COMPLETED"
+  },
+  {
+   "deliverable": "Cross-platform consistency checker",
+   "detail": "5 destinations x 4 pages; 16/20 pass; audit mirror unreachable",
+   "n": "17",
+   "path": "artifacts/evidence-registry/CONSISTENCY.json",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Backup and recovery documentation",
+   "detail": "/root/cain-studio-platform/artifacts/evidence-registry/backup-20261201T033807Z.tar.gz; restore_ok=True; retention = local disk",
+   "n": "18",
+   "path": "artifacts/evidence-registry/BACKUP.json",
+   "status": "PARTIALLY COMPLETED"
+  },
+  {
+   "deliverable": "Public accessibility audit",
+   "detail": "4 destinations x 4 pages = 16 x 200; audit mirror failure reported",
+   "n": "19",
+   "path": "artifacts/evidence-registry/CONSISTENCY.json",
+   "status": "COMPLETED AND VERIFIED"
+  },
+  {
+   "deliverable": "Complete publication status report",
+   "detail": "this report",
+   "n": "20",
+   "path": "artifacts/evidence-registry/PUBLICATION_REPORT.json + .md",
+   "status": "COMPLETED AND VERIFIED"
+  }
+ ],
+ "generated_at": "2026-12-01T03:44:23Z",
+ "honesty": [
+  "0 external reproductions; 0 independent scientific reviews (classes E and F are NONE OBTAINED)",
+  "clean-copy reproduction by the same team is class D and is not external reproduction",
+  "audit.cainstudio.online was checked and does not resolve from this host; not claimed as synchronized",
+  "backup is local disk only; restore was tested but no off-host replica exists",
+  "a seal certifies re-verification at sealing time, not the truth of the claim",
+  "HF serves the same registry JSON byte-for-byte; its HTML has HF-injected script/meta tags"
+ ],
+ "registry_identical_live_hosts": true,
+ "registry_sha256": "18706b84049aa07797e0eced17831cc00be37ddf219aa24f37f3a39e5d074f7e",
+ "schema": "cain42.evidence.publication_report.v1",
+ "standing_scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "status": "PUBLISHED BUT NOT FULLY VERIFIED"
+}

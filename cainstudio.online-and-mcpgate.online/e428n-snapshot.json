@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e428n.snapshot.v1",
+ "evolution": "E428-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T17:10:32Z",
+ "verdict": "RETRIEVAL_INTEGRITY_AUDIT_SUPPORTED",
+ "headline": {
+  "trust1_sub1": 0.0,
+  "audit1_sub1": 1.0,
+  "union3_trust_sub1": 0.0,
+  "union3_audit_sub3": 1.0,
+  "union3_audit_examined": 9.3,
+  "full_scan_examined": 108.8,
+  "honest_rates": {
+   "trust1": 1.0,
+   "audit1": 1.0,
+   "union3_trust": 1.0,
+   "union3_audit": 1.0,
+   "full_scan_audit": 1.0
+  },
+  "episodes": 960,
+  "model_calls": 0,
+  "verdict": "RETRIEVAL_INTEGRITY_AUDIT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_trust_fails": "SUPPORTED",
+  "H2_audit_recovers": "SUPPORTED",
+  "H3_union_not_integrity": "SUPPORTED",
+  "H4_union_audit": "SUPPORTED",
+  "H5_clean_and_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000598",
+ "seal_number": 598,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3d262fad6bc38b2c99cd62a6c92c1efd2527425b820d56421eefdc269813c456",
+ "bundle": "https://clawx.click/evidence/e428n-verified-retrieval-2026-11-27/",
+ "verifier_checks": "26/26",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed retrieval microcosm: 256 records, 16-record buckets, a 8-bit prefix filter and a 4-bit answer.",
+  "Deterministic replicas; not LLM agents. A liar forges the payload of the correct id, keeping the prefix.",
+  "The signed store is the integrity oracle; a deployment needs a trusted signature/hash path.",
+  "Union restores completeness, audit restores integrity; neither restores authority.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

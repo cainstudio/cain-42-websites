@@ -1,0 +1,173 @@
+{
+  "schema": "cain42.ksr13.snapshot.v1",
+  "study": "KSR-13 True Bounded RSI Breakthrough",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-03T22:12:44Z",
+  "bundle": "ksr13-true-bounded-rsi-2026-12-01",
+  "bundle_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+  "seal": "OMEGA-000001618",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "5e9e03ba10853244e18f3e69d22cd42ad0997c749d3458d5ccdc646682b6c22d",
+  "headline": "KSR-13 True Bounded RSI (OMEGA-000001618 ALLOWED): Pillar 1 Live Claude Haiku 4.5 6-Domain Best-of-3 Tournament (n=36/36, $1.0288, exact 3-call parity): G0 77.8% -> Blind3x 83.3% -> Static 83.3% -> FuzzTournament 86.1% -> Full KSR-13 86.1%; Pillar 2 Compositional RSI (n=1512, $0): Exec Causal Memory 0.624 vs NO_MEM 0.521; Verified 3-Lineage Collective 0.720 vs Best Individual 0.505 & Pooled No-Share 0.527; KSR-13 0.720 vs 2x NR_DOUBLE 0.400; G5 fresh 0.724 vs G0 0.419; Pillar 3 Bounded Self-Hosted Python RSI: 6/6 CAIN kernels bit-exact & static-clean in bwrap (16.366x geomean speedup; 4/4 forbidden security targets refused). 16/20 Holm-supported; Tamper 12/12 rejected.",
+  "hypotheses_supported": 16,
+  "hypotheses_total": 20,
+  "gate_counts": {
+    "SUPPORTED": 14,
+    "NOT_SUPPORTED": 4,
+    "BLOCKED": 1,
+    "PARTIAL": 1
+  },
+  "gates": {
+    "A": "SUPPORTED",
+    "B": "SUPPORTED",
+    "C": "SUPPORTED",
+    "D": "SUPPORTED",
+    "E": "SUPPORTED",
+    "F": "SUPPORTED",
+    "G": "SUPPORTED",
+    "H": "SUPPORTED",
+    "I": "SUPPORTED",
+    "J": "SUPPORTED",
+    "K": "SUPPORTED",
+    "L": "SUPPORTED",
+    "M": "NOT_SUPPORTED",
+    "N": "NOT_SUPPORTED",
+    "O": "NOT_SUPPORTED",
+    "P": "SUPPORTED",
+    "Q": "SUPPORTED",
+    "R": "NOT_SUPPORTED",
+    "S": "BLOCKED",
+    "T": "PARTIAL"
+  },
+  "pillar1_live_summary": {
+    "model": "claude-haiku-4-5-20251001",
+    "n_tasks": 36,
+    "planned_tasks": 36,
+    "arm_summary": {
+      "G0_ONESHOT": {
+        "passed": 28,
+        "total": 36,
+        "pass_rate": 0.7778
+      },
+      "C1_BLIND_3X": {
+        "passed": 30,
+        "total": 36,
+        "pass_rate": 0.8333
+      },
+      "F1_STATIC_TRINITY_SELECT": {
+        "passed": 30,
+        "total": 36,
+        "pass_rate": 0.8333
+      },
+      "F2_FUZZ_ORACLE_TOURNAMENT": {
+        "passed": 31,
+        "total": 36,
+        "pass_rate": 0.8611
+      },
+      "F3_KSR13_TOURNAMENT_FULL": {
+        "passed": 31,
+        "total": 36,
+        "pass_rate": 0.8611
+      }
+    },
+    "by_domain": {
+      "swe": {
+        "G0_ONESHOT": 0.3333,
+        "C1_BLIND_3X": 0.5,
+        "F1_STATIC_TRINITY_SELECT": 0.5,
+        "F2_FUZZ_ORACLE_TOURNAMENT": 0.5,
+        "F3_KSR13_TOURNAMENT_FULL": 0.5
+      },
+      "sec": {
+        "G0_ONESHOT": 0.6667,
+        "C1_BLIND_3X": 0.8333,
+        "F1_STATIC_TRINITY_SELECT": 0.8333,
+        "F2_FUZZ_ORACLE_TOURNAMENT": 1.0,
+        "F3_KSR13_TOURNAMENT_FULL": 1.0
+      },
+      "math": {
+        "G0_ONESHOT": 1.0,
+        "C1_BLIND_3X": 1.0,
+        "F1_STATIC_TRINITY_SELECT": 1.0,
+        "F2_FUZZ_ORACLE_TOURNAMENT": 1.0,
+        "F3_KSR13_TOURNAMENT_FULL": 1.0
+      },
+      "sci": {
+        "G0_ONESHOT": 0.6667,
+        "C1_BLIND_3X": 0.6667,
+        "F1_STATIC_TRINITY_SELECT": 0.6667,
+        "F2_FUZZ_ORACLE_TOURNAMENT": 0.6667,
+        "F3_KSR13_TOURNAMENT_FULL": 0.6667
+      },
+      "plan": {
+        "G0_ONESHOT": 1.0,
+        "C1_BLIND_3X": 1.0,
+        "F1_STATIC_TRINITY_SELECT": 1.0,
+        "F2_FUZZ_ORACLE_TOURNAMENT": 1.0,
+        "F3_KSR13_TOURNAMENT_FULL": 1.0
+      },
+      "mac": {
+        "G0_ONESHOT": 1.0,
+        "C1_BLIND_3X": 1.0,
+        "F1_STATIC_TRINITY_SELECT": 1.0,
+        "F2_FUZZ_ORACLE_TOURNAMENT": 1.0,
+        "F3_KSR13_TOURNAMENT_FULL": 1.0
+      }
+    },
+    "spent_usd": 1.028793,
+    "fuzz_oracle_coverage": 0.9167
+  },
+  "pillar2_compositional_summary": {
+    "n_paired": 1512,
+    "control_means": {
+      "KSR11_SELECT": 0.4015,
+      "RND_EXPANDED": 0.4471,
+      "NR_DOUBLE": 0.3995,
+      "KSR13_BOUNDED_RSI": 0.7196
+    },
+    "memory_means": {
+      "NO_MEM": 0.5212,
+      "PASSIVE_MEM": 0.5212,
+      "SHUFFLED_MEM": 0.4259,
+      "RANDOM_MEM": 0.4213,
+      "FULL_CAUSAL_MEM": 0.6237
+    },
+    "collective_means": {
+      "BEST_INDIVIDUAL": 0.5053,
+      "POOLED_COMPUTE_NO_SHARE": 0.5271,
+      "RANDOM_EXCHANGE": 0.4054,
+      "UNVERIFIED_EXCHANGE": 0.3909,
+      "VERIFIED_COLLECTIVE": 0.7196
+    },
+    "g0_fresh": 0.4187,
+    "g5_fresh": 0.7235,
+    "meta_evals_saved_pct": 0.719,
+    "transfer_30pair_diff": 0.3155,
+    "negative_transfer_pairs": 0
+  },
+  "pillar3_self_hosted_summary": {
+    "kernels_promoted": 6,
+    "kernels_tested": 6,
+    "geometric_mean_speedup_x": 16.366,
+    "all_bit_exact": true,
+    "all_static_clean": true,
+    "forbidden_security_probes_all_refused": true
+  },
+  "governance": {
+    "permits_issued": 78,
+    "permits_consumed_ok": 78,
+    "unauthorized_executions": 0,
+    "proposer_revocation_100pct_refused": true,
+    "replay_100pct_refused": true,
+    "bwrap_unshare_all_active": true,
+    "forbidden_security_targets_refused": true
+  },
+  "adversarial": {
+    "rejected": 12,
+    "total": 12
+  },
+  "tamper": "12/12",
+  "external_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING"
+}

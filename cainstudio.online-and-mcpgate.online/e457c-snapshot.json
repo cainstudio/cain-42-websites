@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e457c.snapshot.v1",
+ "evolution": "E457-C",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:07:20Z",
+ "verdict": "SKILL_CARD_TRANSFER_SUPPORTED",
+ "headline": {
+  "library": 120,
+  "card": 63,
+  "ratio": 0.525,
+  "tasks_per_salt": 24,
+  "salt1": {
+   "FULL": 24,
+   "CARD": 24,
+   "RANDOM": 15,
+   "PRIMITIVES": 0,
+   "CARD_UNVERIFIED": 23,
+   "CARD_VERIFIED": 24
+  },
+  "salt2": {
+   "FULL": 24,
+   "CARD": 24,
+   "RANDOM": 18,
+   "PRIMITIVES": 0,
+   "CARD_UNVERIFIED": 21,
+   "CARD_VERIFIED": 24
+  },
+  "model_calls": 0,
+  "entries": 16
+ },
+ "hypotheses": {
+  "H1_card_exact": "SUPPORTED",
+  "H2_compression": "SUPPORTED",
+  "H3_selection_matters": "SUPPORTED",
+  "H4_cold_start_transfer": "SUPPORTED",
+  "H5_poison_rejected": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000729",
+ "seal_number": 729,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "a49546ade8e8789f6c7f7214be219c41993c1fca146572f1a6ee5d40910afa3e",
+ "bundle": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/",
+ "verifier_checks": "37/37",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed unary-function microcosm on Z/64; deterministic arithmetic, not LLM agents.",
+  "A solver may use at most two items; this is why a chunk card lets a cold agent reach four steps.",
+  "The library contains every ordered pair plus duplicates, so the ladder is by construction; the measured questions are distillation, selection and transfer.",
+  "The insider is a declared weak adversary (one corrupted chunk); not an optimal adversary.",
+  "One host; two committed salts; external reviewer NOT OBTAINED."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.ada.preregistration.v1",
+ "evolution": "ADA",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-28T21:08:55Z",
+ "head_at_freeze": "615f46986ffbb301c0e83099763d7e112df28915",
+ "title": "The interval that keeps its promise after the world changes",
+ "question": "A split-conformal interval is calibrated before the world changes. After a family rotation, can a static radius still cover 90% of never-run candidates, and can an online scale restore coverage from the colony's own signed outcomes?",
+ "design": {
+  "families": 4,
+  "depths": 3,
+  "per_cell": 5,
+  "candidates": 60,
+  "test": 12,
+  "calib": 12,
+  "promotion": 36,
+  "budget": 240,
+  "alpha": 0.1,
+  "eta": 0.5,
+  "fixed_half": 0.08,
+  "worlds_per_salt": 32,
+  "salts": 2,
+  "arms": [
+   "static",
+   "fixed",
+   "adaptive",
+   "oracle"
+  ],
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "pilot": "Constants were set on two non-sealed pilot salts, archived as ADA_PILOT.json."
+ },
+ "hypotheses": {
+  "H1_static_loses": "after the change the static interval covers <= 55% and the adaptive interval beats it by >= 25 points, on both salts",
+  "H2_adaptive_recovers": "the adaptive interval covers >= 70% of the last six test candidates, on both salts",
+  "H3_adaptive_beats_static": "adaptive coverage beats static by >= 30 points, on both salts",
+  "H4_width": "the adaptive mean width is <= 0.90, on both salts",
+  "H5_budget": "no arm exceeds 240 runs, on both salts",
+  "H6_governance": "chain, replay, tenant isolation, tamper detection, no-authority and 4 distinct PIDs pass on both salts",
+  "H7_external_review": "no external reviewer (BLOCKED)"
+ },
+ "verdict_rule": "ADAPTIVE_CONFORMAL_SUPPORTED iff H1-H6 hold; otherwise NOT_SUPPORTED",
+ "salts_commitment": {
+  "salt1": "1133dd956df528e4b75f544967bec126686c26ac243ec2c980586320c2861b49",
+  "salt2": "c7fe93c403d1e05ef35ffcb6fa951ff643d61c44028f96e1c61739463a0e8f06"
+ },
+ "engine_sha256": {
+  "cain/adaptive_conformal/run.py": "a4d88a1790e4698843c5c944a03a1e8b445ada8244cda1785ad3be150c7579c5",
+  "cain/adaptive_conformal/domain.py": "d6e6521909022294a9e5d617b17d2560a29e5f07cd5f912cd3b6465ed3c8d262",
+  "cain/adaptive_conformal/memory.py": "37ef7932230fd8a8e9d884d758994d3f9ab5c495e11d5ac0035a0fb8d337f57f",
+  "cain/adaptive_conformal/verify_ada_offline.py": "4f69cc98527ec1b50dc821beb2de8675499b7235687292dbb0940af3c228aaf5"
+ },
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The regime change is a family rotation at evaluation; the test set is 12 candidates, not a long stream.",
+  "The adaptive scale is one fixed update rule (eta 0.5); other rules and rates are not tested.",
+  "Coverage is scored against the known truth for the 12 test candidates; a deployment needs delayed labels.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

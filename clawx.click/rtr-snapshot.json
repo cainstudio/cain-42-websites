@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.rtr.snapshot.v1",
+ "study": "RTR-1",
+ "title": "Truth-free routing of a real capability: remove wasted work, but do not expect the oracle gap",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "WASTE_REMOVING_ROUTER_SUPPORTED",
+ "seal": "OMEGA-000001033",
+ "seal_number": 1033,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "f26ca9921da99ef4ec7f995febe6869ddfa92801506ba0aa635027ce6d43f336",
+ "bundle": "https://clawx.click/evidence/rtr-waste-router-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rtr-waste-router-2026-11-30/verify_rtr_offline.py",
+ "verifier_checks": "27/27",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T16:24:36Z",
+ "headline": {
+  "combo_a": {
+   "eval_questions": 5340,
+   "gap": {
+    "base": 0.58427,
+    "captured_full": 0.799371,
+    "captured_noop": 0.799371,
+    "captured_qtype_select": 0.799371,
+    "full": 0.870037,
+    "gap": 0.3574900000000001,
+    "oracle": 0.94176
+   },
+   "policies": {
+    "BASE": {
+     "accuracy": 0.58427,
+     "applications": 0.0
+    },
+    "FULL": {
+     "accuracy": 0.870037,
+     "applications": 1.0
+    },
+    "NOOP": {
+     "accuracy": 0.870037,
+     "applications": 0.831461
+    },
+    "ORACLE": {
+     "accuracy": 0.94176,
+     "applications": 0.0
+    },
+    "QTYPE_SELECT": {
+     "accuracy": 0.870037,
+     "applications": 1.0
+    }
+   },
+   "skip": [
+    "backadj",
+    "collider_bias"
+   ]
+  },
+  "unseen_b": {
+   "eval_questions": 5340,
+   "gap": {
+    "base": 0.577528,
+    "captured_full": 0.806338,
+    "captured_noop": 0.806338,
+    "captured_qtype_select": 0.806338,
+    "full": 0.873034,
+    "gap": 0.366479,
+    "oracle": 0.944007
+   },
+   "policies": {
+    "BASE": {
+     "accuracy": 0.577528,
+     "applications": 0.0
+    },
+    "FULL": {
+     "accuracy": 0.873034,
+     "applications": 1.0
+    },
+    "NOOP": {
+     "accuracy": 0.873034,
+     "applications": 0.844944
+    },
+    "ORACLE": {
+     "accuracy": 0.944007,
+     "applications": 0.0
+    },
+    "QTYPE_SELECT": {
+     "accuracy": 0.873034,
+     "applications": 1.0
+    }
+   },
+   "skip": [
+    "backadj"
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_noop_preserves_accuracy": true,
+  "H2_noop_cuts_work": true,
+  "H3_no_router_beats_full": true,
+  "H4_replicated_on_salt2": true,
+  "H5_skipped_types_are_inert_on_heldout": true
+ },
+ "finding": "On the full official CLADDER v1 release, skipping the ACX capability on the query types where it is provably inert (backadj, collider_bias) preserves accuracy exactly (0.8700) while removing 16.9% of capability applications. No truth-free router beats unconditional application: the 0.8717 -> 0.9418 oracle gap needs a correctness signal this benchmark does not expose. Self-consistency across surface variants is far worse (0.64-0.77).",
+ "lineage": "SIA-7 (the average hid a -0.127 conditional regression; oracle router ceiling 0.942) -> RTR-1 (routers on real data: waste removable, accuracy gap not reachable without the truth)",
+ "limits": [
+  "Real benchmark, one deterministic solver, one host, one team; no external reviewer.",
+  "The surface change is constructed on real content; the capability is ACX's, unchanged.",
+  "The no-op router's saving is measured on this benchmark's query-type mix; other mixes would differ.",
+  "The oracle arm uses the answer and is a ceiling, not a policy.",
+  "A router that could predict correctness would need a signal this benchmark does not expose; that is the reported negative, not a proof that no signal exists anywhere.",
+  "Not general RSI and not AGI."
+ ]
+}

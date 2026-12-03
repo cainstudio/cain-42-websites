@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.prsi.snapshot.v1",
+ "evolution": "PRSI",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T15:53:41Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "top1": [
+   0.75,
+   0.6666666666666666
+  ],
+  "top3_any": [
+   0.75,
+   0.75
+  ],
+  "top3_maj": [
+   0.75,
+   0.6666666666666666
+  ],
+  "oracle": [
+   0.75,
+   0.7083333333333334
+  ],
+  "false_accepts": {
+   "top1": [
+    0.0,
+    0.0
+   ],
+   "top3_any": [
+    0.041666666666666664,
+    0.0
+   ]
+  },
+  "recovered": [
+   false,
+   true
+  ],
+  "memory_entries": 21,
+  "probes": "6/6",
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_portfolio_primary": "NOT_SUPPORTED",
+  "H2_replication": "SUPPORTED",
+  "H3_no_extra_false_accepts": "NOT_SUPPORTED",
+  "H4_gap_guard": "SUPPORTED",
+  "H5_oracle_bound": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000587",
+ "seal_number": 587,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f71bd558fbe0bb6b09cb76347942eed6ecded11d627d9341857794bc40ad9d18",
+ "bundle": "https://clawx.click/evidence/prsi-portfolio-2026-11-27/",
+ "verifier_checks": "59/59",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-cover DNF substrate; deterministic agents, not LLM agents; 0 model calls.",
+  "Portfolio aggregation is a vote over the top-k procedures' accepted claims; it raises recall by construction, so the false-accept test is the guard.",
+  "Two salts on one host; one SQLite memory; tenant isolation is a query boundary.",
+  "The 12 procedures are the pinned E423-R set; the top-k is chosen only on the selection pool.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

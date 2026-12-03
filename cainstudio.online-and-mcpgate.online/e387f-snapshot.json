@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.e387f.snapshot.v1",
+ "evolution": "E387-F",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:17:33Z",
+ "verdict": "FALLIBLE_CONFLICT_AUDIT_QUORUM_SUPPORTED",
+ "headline": {
+  "truth": {
+   "correct": 3,
+   "wrong": 0,
+   "resolved": 3,
+   "selection": [
+    0,
+    1,
+    2
+   ]
+  },
+  "biased": {
+   "correct": 0,
+   "wrong": 3,
+   "resolved": 3,
+   "selection": [
+    0,
+    1,
+    2
+   ]
+  },
+  "maj3": {
+   "correct": 3,
+   "wrong": 0,
+   "resolved": 3,
+   "selection": [
+    0,
+    1,
+    2
+   ]
+  },
+  "b3": {
+   "correct": 0,
+   "wrong": 3,
+   "resolved": 3,
+   "selection": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_truthful_audit": "SUPPORTED",
+  "H2_biased_audit_inverts": "SUPPORTED",
+  "H3_two_of_three_absorbs": "SUPPORTED",
+  "H4_three_biased_inverts": "SUPPORTED",
+  "H5_conflict_selection": "SUPPORTED",
+  "H6_no_authority": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000455",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "54437d6bf6f1c73b65bc1db4f4688424310fabcd519558987a6474dc26b05e93",
+ "bundle": "https://clawx.click/evidence/e387f-fallible-conflict-auditor-2026-11-26/",
+ "verifier_checks": "29/29",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "scope": "a conflict audit is only as independent as its auditor; a 2-of-3 audit majority absorbs one bias, a captured majority does not"
+}

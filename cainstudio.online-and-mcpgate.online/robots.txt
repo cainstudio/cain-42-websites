@@ -1,0 +1,76 @@
+# CAIN Studio Robots.txt
+# Hosted deployment of CAIN Trust Fabric
+# AI Infrastructure Validated Trust Runtime for Autonomous Systems
+
+User-agent: *
+Allow: /
+
+# API endpoints - mostly internal
+Disallow: /api/
+Allow: /api/v1/proof/
+Allow: /api/v1/decision
+Allow: /api/v1/evidence
+Allow: /e140-
+Allow: /e138-
+Allow: /e139-
+Allow: /investors.html
+Allow: /agi-evidence-index.html
+Allow: /agi-rsi/
+Allow: /api/v1/unified/
+Allow: /api/v1/sandbox/
+Allow: /api/v1/compliance/
+Allow: /api/v1/insurance/
+Allow: /api/v1/quarantine/
+
+# Admin and internal paths
+Disallow: /admin/
+Disallow: /internal/
+
+# Well-known paths (include for transparency)
+Allow: /.well-known/
+
+# Documentation & Sandboxes
+Allow: /docs/
+Allow: /quickstart
+Allow: /sandbox
+
+# Security/Proof endpoints
+Allow: /proof/
+Allow: /proof/bundle/
+Allow: /mcpgate-proof/
+Allow: /trust
+
+# Sitemaps
+Sitemap: https://cainstudio.online/sitemap.xml
+Sitemap: https://cainstudio.online/explore/sitemap.xml
+
+# AI/ML Crawler directives
+User-agent: AIUI-Duty
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Crawler delay for respectful crawling
+Crawl-delay: 1

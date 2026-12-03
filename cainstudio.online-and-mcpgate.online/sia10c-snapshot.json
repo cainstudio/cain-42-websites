@@ -1,0 +1,194 @@
+{
+ "schema": "cain42.sia10c.snapshot.v1",
+ "study": "SIA-10C",
+ "title": "A shared-time direction change is absorbed by a higher factor count, not by segmentation",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS",
+ "seal": "OMEGA-000001070",
+ "seal_number": 1070,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "47670f221594707e2a00a5e34adb0f15840af1ae2703f489a030e90129e8ede2",
+ "bundle": "https://clawx.click/evidence/sia10c-segmented-factor-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia10c-segmented-factor-2026-11-30/verify_sia10c_offline.py",
+ "verifier_checks": "27/27",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T18:11:16Z",
+ "hypotheses": {
+  "H1_whole_trace_absorbs_a_shared_time_change": true,
+  "H2_the_mechanism_is_a_higher_factor_count": true,
+  "H3_segmentation_is_unnecessary": true,
+  "H4_no_harm_when_stationary": true,
+  "H5_null_safety": true,
+  "H6_replication": true,
+  "H7_budget_respected": true
+ },
+ "hypothesis_values": {
+  "H1_whole_trace_absorbs_a_shared_time_change": [
+   0.8450000000000001,
+   0.8316666666666667
+  ],
+  "H2_the_mechanism_is_a_higher_factor_count": [
+   2.0,
+   1.0
+  ],
+  "H3_segmentation_is_unnecessary": [
+   0.8550000000000001,
+   0.8316666666666667
+  ],
+  "H4_no_harm_when_stationary": [
+   0.8683333333333334,
+   0.8450000000000001
+  ],
+  "H5_null_safety": {
+   "null_shift|0.00|4800": 0.0,
+   "null_stat|0.00|4800": 0.0
+  },
+  "H6_replication": null,
+  "H7_budget_respected": null
+ },
+ "headline": {
+  "f1": {
+   "stationary|0.20|4800": {
+    "pair": 0.3937,
+    "mf4": 0.845,
+    "mfwin2": 0.8533,
+    "mfseg2": 0.8683,
+    "halving": 0.0
+   },
+   "shift_mid|0.20|4800": {
+    "pair": 0.3739,
+    "mf4": 0.8317,
+    "mfwin2": 0.8217,
+    "mfseg2": 0.855,
+    "halving": 0.0
+   },
+   "shift_quarter|0.20|4800": {
+    "pair": 0.3281,
+    "mf4": 0.765,
+    "mfwin2": 0.7933,
+    "mfseg2": 0.785,
+    "halving": 0.0
+   },
+   "null_shift|0.00|4800": {
+    "pair": 0.0,
+    "mf4": 0.0,
+    "mfwin2": 0.0,
+    "mfseg2": 0.0,
+    "halving": 0.0
+   },
+   "null_stat|0.00|4800": {
+    "pair": 0.0,
+    "mf4": 0.0,
+    "mfwin2": 0.0,
+    "mfseg2": 0.0,
+    "halving": 0.0
+   },
+   "noshock|0.20|4800": {
+    "pair": 0.8717,
+    "mf4": 0.86,
+    "mfwin2": 0.8567,
+    "mfseg2": 0.8717,
+    "halving": 0.0
+   }
+  },
+  "null_false": {
+   "null_shift|0.00|4800": {
+    "mf4": 0.0,
+    "mfseg2": 0.0
+   },
+   "null_stat|0.00|4800": {
+    "mf4": 0.0,
+    "mfseg2": 0.0
+   }
+  }
+ },
+ "descriptive": {
+  "D1_mismatched_boundary": {
+   "note": "the segment boundary is fixed at T/2; shift_quarter changes at T/4, so the first segment straddles it",
+   "salt1": {
+    "stationary|0.20|4800": {
+     "pair": 0.39373016666666666,
+     "mf4": 0.8450000000000001,
+     "mfwin2": 0.8533333333333334,
+     "mfseg2": 0.8683333333333334
+    },
+    "shift_mid|0.20|4800": {
+     "pair": 0.3738889,
+     "mf4": 0.8316666666666667,
+     "mfwin2": 0.8216666666666668,
+     "mfseg2": 0.8550000000000001
+    },
+    "shift_quarter|0.20|4800": {
+     "pair": 0.32814814999999997,
+     "mf4": 0.765,
+     "mfwin2": 0.7933333333333333,
+     "mfseg2": 0.785
+    }
+   },
+   "salt2": {
+    "stationary|0.20|4800": {
+     "pair": 0.4722619,
+     "mf4": 0.8233333333333334,
+     "mfwin2": 0.815,
+     "mfseg2": 0.8283333333333334
+    },
+    "shift_mid|0.20|4800": {
+     "pair": 0.385,
+     "mf4": 0.8033333333333333,
+     "mfwin2": 0.8,
+     "mfseg2": 0.8283333333333334
+    },
+    "shift_quarter|0.20|4800": {
+     "pair": 0.32444445,
+     "mf4": 0.8,
+     "mfwin2": 0.8066666666666666,
+     "mfseg2": 0.8316666666666667
+    }
+   }
+  }
+ },
+ "decidability": {
+  "mfseg2_vs_mf4_shift_mid (salt 1)": [
+   "INFORMATIVE_NULL",
+   0.023,
+   0.034
+  ],
+  "mfseg2_vs_mfwin2_shift_mid (salt 1)": [
+   "INFORMATIVE_NULL",
+   0.033,
+   0.036
+  ],
+  "mfseg2_vs_pair_shift_mid (salt 1)": [
+   "CONFIRMED",
+   0.481,
+   0.127
+  ],
+  "mfseg2_vs_mf4_shift_mid (salt 2)": [
+   "INFORMATIVE_NULL",
+   0.025,
+   0.04
+  ],
+  "mfseg2_vs_mfwin2_shift_mid (salt 2)": [
+   "INFORMATIVE_NULL",
+   0.028,
+   0.044
+  ],
+  "mfseg2_vs_pair_shift_mid (salt 2)": [
+   "CONFIRMED",
+   0.443,
+   0.133
+  ]
+ },
+ "finding": "A SHARED-TIME direction change (a different random contrast vector after t=60) does NOT cost the whole-trace factor control variate its F1: 0.845 stationary vs 0.832 after the change. The mechanism is measured: the model keeps BOTH directions, mean factor count 1.0 -> 2.0. Segmentation (separate slopes, one intercept over all rows) is therefore unnecessary: 0.855 vs 0.832, inside the 0.10 gate. This bounds SIA-9C's damage to DECORRELATING rotation, where the average loses rank; a shared-time change is absorbed by a higher factor count. 0 false discoveries on both null worlds.",
+ "lineage": "SIA-7C dense contrast -> SIA-8C sparsity boundary -> SIA-9C decorrelating rotation (negative) -> SIA-10C shared-time change is absorbed by more factors (segmentation unnecessary).",
+ "namespace_note": "SIA-10C. cain/sia10c is this study; the SIA-7/8/9 studies are separate packages.",
+ "limits": [
+  "simulated Gaussian factor model with one shared-time direction change",
+  "the segment boundary is FIXED at T/2; a change elsewhere is not matched (reported descriptively)",
+  "one gap (4.0); the cheaper gap from SIA-8C is not combined",
+  "one host; two salts; no external reviewer"
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "schema": "cain42.blind_grammar.snapshot.v1",
+ "study": "BLIND-GRAMMAR-1",
+ "verdict": "NOT_SUPPORTED",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "seal": "OMEGA-000001512",
+ "merkle_root": "5a849dd432087cd82503ed66bd54100dbb55d882cccbdd909f3926fb6355e5a3",
+ "bundle": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/",
+ "hypotheses_supported": 2,
+ "hypotheses_total": 5,
+ "hypotheses": {
+  "H1_biased_transfer[bg1-alpha]": {
+   "supported": true,
+   "value": 3.216667,
+   "paired": {
+    "n": 96,
+    "mean": 3.216667,
+    "sd": 0.724702,
+    "se": 0.073965,
+    "mde80": 0.207249,
+    "ci95": [
+     3.071696,
+     3.361637
+    ],
+    "wins": 96,
+    "losses": 0,
+    "sign_p": 0.0
+   }
+  },
+  "H2_no_false_gain[bg1-alpha]": {
+   "supported": false,
+   "value": 2.858333,
+   "paired": {
+    "n": 96,
+    "mean": 2.858333,
+    "sd": 0.882063,
+    "se": 0.090025,
+    "mde80": 0.252251,
+    "ci95": [
+     2.681884,
+     3.034783
+    ],
+    "wins": 96,
+    "losses": 0,
+    "sign_p": 0.0
+   }
+  },
+  "H4_budget_matched[bg1-alpha]": {
+   "supported": true,
+   "value": {
+    "BIASED": {
+     "FROZEN": 0,
+     "RANDOM": 0,
+     "GIVEN": 0,
+     "GREEDY1": 4320,
+     "GREEDY2": 8640,
+     "MEMORY": 0
+    },
+    "UNBIASED": {
+     "FROZEN": 0,
+     "RANDOM": 0,
+     "GIVEN": 0,
+     "GREEDY1": 4320,
+     "GREEDY2": 8640,
+     "MEMORY": 8640
+    }
+   }
+  },
+  "H1_biased_transfer[bg1-beta]": {
+   "supported": true,
+   "value": 3.125,
+   "paired": {
+    "n": 96,
+    "mean": 3.125,
+    "sd": 0.604022,
+    "se": 0.061648,
+    "mde80": 0.172737,
+    "ci95": [
+     3.004171,
+     3.245829
+    ],
+    "wins": 96,
+    "losses": 0,
+    "sign_p": 0.0
+   }
+  },
+  "H2_no_false_gain[bg1-beta]": {
+   "supported": false,
+   "value": 2.708333,
+   "paired": {
+    "n": 96,
+    "mean": 2.708333,
+    "sd": 0.790425,
+    "se": 0.080672,
+    "mde80": 0.226044,
+    "ci95": [
+     2.550215,
+     2.866451
+    ],
+    "wins": 96,
+    "losses": 0,
+    "sign_p": 0.0
+   }
+  },
+  "H4_budget_matched[bg1-beta]": {
+   "supported": true,
+   "value": {
+    "BIASED": {
+     "FROZEN": 0,
+     "RANDOM": 0,
+     "GIVEN": 0,
+     "GREEDY1": 4320,
+     "GREEDY2": 8640,
+     "MEMORY": 0
+    },
+    "UNBIASED": {
+     "FROZEN": 0,
+     "RANDOM": 0,
+     "GIVEN": 0,
+     "GREEDY1": 4320,
+     "GREEDY2": 8640,
+     "MEMORY": 8640
+    }
+   }
+  },
+  "H3_upper_bound": {
+   "supported": true,
+   "value": "GIVEN > RANDOM"
+  },
+  "H5_more_evidence_helps": {
+   "supported": false,
+   "value": {
+    "bg1-alpha": 0.0,
+    "bg1-beta": 0.0
+   }
+  },
+  "H6_replicated": {
+   "supported": false
+  }
+ },
+ "exploratory": {
+  "bg1-alpha": {
+   "memory_minus_frozen_biased": 0.0,
+   "memory_minus_frozen_unbiased": 2.316667,
+   "memory_minus_random_unbiased": 2.858334,
+   "selected_biased": "ASCENDING",
+   "selected_unbiased": "GREEDY2"
+  },
+  "bg1-beta": {
+   "memory_minus_frozen_biased": 0.0,
+   "memory_minus_frozen_unbiased": 2.208334,
+   "memory_minus_random_unbiased": 2.708334,
+   "selected_biased": "ASCENDING",
+   "selected_unbiased": "GREEDY2"
+  }
+ },
+ "model_calls": 0,
+ "external_review": "NOT_OBTAINED",
+ "limitations": [
+  "constructed microcosm: one chain prerequisite per mechanism, gain 1.0 or 0.2",
+  "the policy library is operator-declared; MEMORY selects, it does not synthesise a policy",
+  "two blinded generators from one family, not two scientific domains",
+  "probe responses are Bernoulli(realised gain); no cost beyond the probe count",
+  "one host; two salts; no external reviewer; no independent reproduction"
+ ]
+}

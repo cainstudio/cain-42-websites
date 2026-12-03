@@ -1,0 +1,1084 @@
+{
+  "schema": "cain42.rsi-record.v1",
+  "generated_at": "2026-12-03T22:13:21Z",
+  "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "rows": [
+    {
+      "study": "LEV-3",
+      "label": "LEV-3",
+      "verdict": "NOT_SUPPORTED",
+      "result": "at equal compute, three worlds per candidate cut regret 0.063 \u2192 0.023 and raised fidelity 0.608 \u2192 0.702, but missed the preregistered significance gates.",
+      "seal": "OMEGA-000001488",
+      "seal_number": 1488,
+      "url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/",
+      "page": "/lev3.html",
+      "bundle": "e486-lev3-selection-fidelity-2026-12-01"
+    },
+    {
+      "study": "PDI-1",
+      "label": "PDI-1",
+      "verdict": "PRIMITIVE_DISAMBIGUATION_SUPPORTED",
+      "result": "the missing primitive is always consistent; 32 rows leave 3.8 candidates, so the guess is wrong 27% of the time. Buying 11 fresh rows on average makes it unique.",
+      "seal": "OMEGA-000001486",
+      "seal_number": 1486,
+      "url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/",
+      "page": "/pdi1.html",
+      "bundle": "e485-pdi1-primitive-identification-2026-12-01"
+    },
+    {
+      "study": "RDX-2",
+      "label": "RDX-2",
+      "verdict": "PARTIAL",
+      "result": "frozen 0.583 vs every searching arm 0.771 (random ties); chain 0.000; Level E not supported",
+      "seal": "OMEGA-000001506",
+      "seal_number": 1506,
+      "url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/",
+      "page": "/rdx2.html",
+      "bundle": "e487-rdx2-hard-family-2026-12-01"
+    },
+    {
+      "study": "KSR-25M",
+      "label": "KSR-25M",
+      "verdict": "UTILITY_RETENTION_PARTIAL",
+      "result": "utility retention +0.0977 vs oldest, +0.1162 vs random, +0.0452 vs stopping",
+      "seal": "OMEGA-000001658",
+      "url": "https://clawx.click/evidence/ksr25m-long-horizon-memory-rsi-2026-12-02/",
+      "page": "/ksr25m.html",
+      "bundle": "ksr25m-long-horizon-memory-rsi-2026-12-02"
+    },
+    {
+      "study": "KSR-25L",
+      "label": "KSR-25L",
+      "verdict": "LONG_HORIZON_PERSISTENCE_PARTIAL",
+      "result": "six generations: SG6 0.3447 vs FROZEN6 0.0825; consolidation -0.0532",
+      "seal": "OMEGA-000001657",
+      "url": "https://clawx.click/evidence/ksr25l-long-horizon-memory-rsi-2026-12-02/",
+      "page": "/ksr25l.html",
+      "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02"
+    },
+    {
+      "study": "KSR-25",
+      "label": "KSR-25",
+      "verdict": "SUBGOAL_DEPTH3_DECISION_GRADE",
+      "result": "latent subgoals break the depth-3 cap at matched compute: 0.0969 \u2192 0.3357 at 1\u00d7; +0.1641 vs 2\u00d7 (MDE 0.0482)",
+      "seal": "OMEGA-000001653",
+      "seal_number": 1653,
+      "url": "https://clawx.click/evidence/ksr25-latent-subgoal-rsi-2026-12-02/",
+      "page": "/ksr25.html",
+      "bundle": "ksr25-latent-subgoal-rsi-2026-12-02"
+    },
+    {
+      "evolution": "E95",
+      "kind": "governed harness improvement",
+      "url": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/",
+      "verdict": "POSITIVE_BOUNDED",
+      "result": "on a frozen held-out set, composing procedures it had not seen went from 0/90 to 79/90 after one harness improvement (two candidates rejected).",
+      "checks": "bundle offline verifier",
+      "limit": "Constructed tasks; a configuration change, not a weight update."
+    },
+    {
+      "evolution": "E129",
+      "kind": "self-written program library",
+      "url": "https://clawx.click/evidence/e129-rsi-2026-11-21/",
+      "verdict": "POSITIVE_BOUNDED",
+      "result": "sealed tasks solved by generation 8 \u2192 28 \u2192 35 \u2192 35 of 48; library 21 \u2192 96, depth 1 \u2192 8; best control (flat) 28/48",
+      "checks": "1930/1930 offline \u00b7 gates 11/11",
+      "limit": "Constructed integer-rule domain, not professional work or an external benchmark."
+    },
+    {
+      "evolution": "E130",
+      "kind": "self-written program library",
+      "url": "https://clawx.click/evidence/e130-rsi-2026-11-21/",
+      "verdict": "NEGATIVE_OR_PARTIAL",
+      "result": "sealed tasks solved by generation 6 \u2192 25 \u2192 25 \u2192 25 \u2192 25 \u2192 26 \u2192 26 \u2192 26 of 48; library 21 \u2192 273, depth 1 \u2192 14; best control (fixed) 28/48",
+      "checks": "4619/4619 offline \u00b7 gates 9/14",
+      "limit": "Constructed integer-rule domain; not professional work or an external benchmark."
+    },
+    {
+      "evolution": "E131",
+      "kind": "self-written program library",
+      "url": "https://clawx.click/evidence/e131-rsi-2026-11-21/",
+      "verdict": "NEGATIVE_OR_PARTIAL",
+      "result": "sealed tasks solved by generation 8 \u2192 25 \u2192 25 \u2192 25 of 48; library 21 \u2192 69, depth 1 \u2192 3; best control (fixed) 27/48",
+      "checks": "1932/1932 offline \u00b7 gates 10/17",
+      "limit": "Constructed integer-rule domain; not professional work or an external benchmark."
+    },
+    {
+      "evolution": "E132",
+      "kind": "self-written program library",
+      "url": "https://clawx.click/evidence/e132-rsi-2026-11-21/",
+      "verdict": "NEGATIVE_OR_PARTIAL",
+      "result": "sealed tasks solved by generation 13 \u2192 30 \u2192 30 of 48; library 21 \u2192 117, depth 1 \u2192 8; best control (fixed_budget) 28/48",
+      "checks": "1740/1740 offline \u00b7 gates 14/18",
+      "limit": "Constructed integer-rule domain; not professional work or an external benchmark."
+    },
+    {
+      "evolution": "E135",
+      "kind": "self-written program library",
+      "url": "https://clawx.click/evidence/e135-rsi-2026-11-21/",
+      "verdict": "POSITIVE_BOUNDED",
+      "result": "sealed tasks solved by generation 11 \u2192 35 of 48; library 21 \u2192 70, depth 1 \u2192 3; best control (fixed) 22/48",
+      "checks": "1548/1548 offline \u00b7 gates 20/20",
+      "limit": "Constructed integer-rule domain; not professional work or an external benchmark."
+    },
+    {
+      "evolution": "E136",
+      "kind": "self-written program library",
+      "url": "https://clawx.click/evidence/e136-rsi-2026-11-21/",
+      "verdict": "NEGATIVE_OR_PARTIAL",
+      "result": "sealed tasks solved by generation 11 \u2192 35 of 48; library 21 \u2192 69, depth 1 \u2192 3; best control (fixed) 23/48",
+      "checks": "780/780 offline \u00b7 gates 14/20",
+      "limit": "Constructed integer-rule domain; not professional work or an external benchmark."
+    },
+    {
+      "evolution": "E145",
+      "kind": "self-modifying research agent",
+      "url": "https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/",
+      "verdict": "NEGATIVE",
+      "result": "2,188 units; 12 self-modifying lineages: final vs start mean -0.029 (CI below 0) \u2014 the sign-test promotion rule rewarded early stopping and made the agent worse",
+      "checks": "bundle offline verifier (see bundle)",
+      "limit": "Diagnosed failure of the acceptance rule; fixed in E146."
+    },
+    {
+      "evolution": "E146",
+      "kind": "self-modifying research agent",
+      "url": "https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/",
+      "verdict": "INCONCLUSIVE",
+      "result": "408 units; mean-based acceptance rule: 1/96 promoted (a false positive on audit); final vs start -0.0037 \u2014 harm stopped, no gain",
+      "checks": "bundle offline verifier (see bundle)",
+      "limit": "The rule now refuses harmful self-modification; the improver finds no real improvement."
+    },
+    {
+      "evolution": "E147",
+      "kind": "self-modifying research agent",
+      "url": "https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/",
+      "verdict": "INCONCLUSIVE",
+      "result": "144 units; diagnosing proposer + switchable mechanisms: diagnostic branches final vs start +0.0035 (one-sided p 0.175, 1/8 branches up, 0 down); param-only +0.000, random-genes +0.000",
+      "checks": "bundle offline verifier (see bundle)",
+      "limit": "Gain not distinguishable from zero; one promoted change in 8 diagnostic branches; constructed domain."
+    },
+    {
+      "evolution": "E148",
+      "kind": "self-modifying research agent (confirmatory)",
+      "url": "https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/",
+      "verdict": "INCONCLUSIVE",
+      "result": "confirmatory paired study (G147 \u2192 G148-AUTONOMOUS-01, equal compute 32\u00d7|H|): primary H1 SUPPORTED (+1.333/40 = +3.33 pp, 14W/5L/5T, sign p=0.03178, perm p=0.00718, beats 2\u00d7 compute +1.083/40); held-out 2D threshold NON_INFERIOR_PASS (+1.72 pp); fresh-seed replication (nobody) +3.75 pp (11W/4L, perm p=0.03261, exact sign p=0.05923 >= 0.05 \u2192 G11 FAIL, NOT_PROMOTED)",
+      "checks": "20/20 offline verifier (0 CAIN imports)",
+      "limit": "Constructed heterogeneous-noise + 2D threshold domains; strict pre-execution G11 sign-test threshold (0.05923 >= 0.05) prevented promotion; same-team verification on one host."
+    },
+    {
+      "evolution": "E149",
+      "kind": "independent replication of E148's self-generated improvement",
+      "url": "https://clawx.click/evidence/e149-replication-2026-11-22/",
+      "verdict": "REPLICATION_SUPPORTED",
+      "result": "10,240 new tasks on a separate host: +1.29 discoveries per 40-task block, 168W/57L/31T, sign p 3.4e-14; held-out NON_INFERIOR; costs more queries (98,472 \u2192 140,240, cost-aware reward -0.0430); mechanism STOPPING_AND_TEMPERING",
+      "checks": "bundle offline verifier + in-browser re-verification",
+      "limit": "separate host, process and OS user; same administrative domain; no external reviewer; promotion NOT_PROMOTED."
+    },
+    {
+      "evolution": "E150",
+      "kind": "self-modification of the research process (cost-aware chain)",
+      "url": "https://clawx.click/evidence/e150-recursive-research-2026-11-22/",
+      "verdict": "EFFICIENCY_SUPPORTED",
+      "result": "accepted self-changes G0 \u2192 D1 \u2192 D2 (D3 = D2): 43% less research budget (98,498 vs 171,520), discoveries 14 vs 19 (inside the preregistered point-estimate margin, H4 SUPPORTED; 95% CI \u22127.2 to +0.9 points, so non-inferiority is not shown; the budget saving is fixed by the smaller settings, not statistical evidence; E150_ERRATA.md), false promotions 18 vs 27; quality chain accepted nothing: H1 INCONCLUSIVE, replication NOT_SUPPORTED",
+      "checks": "24/24 offline verifier",
+      "limit": "Efficiency, not more discoveries; parameter-level changes to a human-designed mechanism library; promotion NOT_PROMOTED."
+    },
+    {
+      "evolution": "E152",
+      "kind": "compounding self-written code (operator library + evolving proposer strategy)",
+      "url": "https://clawx.click/evidence/e152-compounding-code-2026-11-23/",
+      "verdict": "CODE_CHANGES_ACCEPTED_NOT_CONFIRMED",
+      "result": "360 proposals + 155 repairs; accepted {'LF': [1], 'LV': [], 'N': []}; library {'LF': {'modules': 0, 'operators': 0, 'entries_calling_earlier_entries': 0}, 'LV': {'modules': 0, 'operators': 0, 'entries_calling_earlier_entries': 0}}; sealed P1 NOT_TESTABLE, P2 library NOT_SUPPORTED, P3 improver SUPPORTED; model spend $1.43",
+      "checks": "offline verifier + tamper fixtures",
+      "limit": "Constructed problems; same host; source published as hash commitments only; promotion NOT_PROMOTED. P3 is SUPPORTED only because LV never accepted a code change (LV_final is the unmodified baseline) and it beat LF's one accepted self-written change: that change hurt; this is not evidence that improving the improver helped."
+    },
+    {
+      "evolution": "E151",
+      "kind": "self-written research-procedure source code (claude-haiku-5-5 proposals)",
+      "url": "https://clawx.click/evidence/e151-self-writing-research-2026-11-23/",
+      "verdict": "NO_ACCEPTED_CODE_CHANGE",
+      "result": "255 model-written code proposals, classes {'INVALID': 26, 'ALGORITHM_CHANGE': 178, 'INVALID_RUNTIME': 34, 'REJECTED_SECURITY': 4, 'NON_BEHAVIOURAL': 13}; accepted generations D [], E []; sealed confirmation H1 NOT_TESTABLE, memory H2 NOT_TESTABLE, cost H8 NOT_TESTABLE, replication H5 NOT_TESTABLE; model spend $0.71",
+      "checks": "offline verifier + tamper fixtures",
+      "limit": "Constructed research problems; same host; source published as hash commitments only; promotion NOT_PROMOTED."
+    },
+    {
+      "evolution": "E156",
+      "kind": "atlas replication of E150's self-modified researcher (preregistered)",
+      "url": "https://clawx.click/evidence/e156-atlas-replication-2026-11-23/",
+      "verdict": "INCONCLUSIVE_EFFICIENCY_RULE",
+      "result": "E156 INCONCLUSIVE (preregistered rule): on 900 sealed training-family problems, verified discoveries were 10.8% for the self-modified researcher vs 15.8% for frozen G0 (difference -5.0 points, 95% CI -7.0 to -3.0), with 43.1% less research compute. Secondary: S1 SUPPORTED, S2 SUPPORTED, S3 NOT_SUPPORTED, S4 SUPPORTED; sealed-forecast Brier 0.239",
+      "checks": "offline verifier + tamper fixtures",
+      "limit": "Condition (a) of the primary rule (fewer research evaluations) is fixed by the researchers' settings and carries no evidence by itself (docs/E156_INTERPRETATION_NOTE.md, committed before any row existed). The evidence is condition (b): the discovery difference and its interval. A discovery loss smaller than 5 points is not excluded by the rule."
+    },
+    {
+      "evolution": "E155",
+      "kind": "the Superorganism Test: colonies + shared memory + mechanism exchange vs single lineages, two domains",
+      "url": "https://clawx.click/evidence/e155-superorganism-test-2026-11-23/",
+      "verdict": "NAME_RULE_NOT_MET",
+      "result": "NAME_RULE (amended, decisive): AGI-RSI research organism; original rule alone: AGI-RSI research organism; S1_bool_vs_GEN NOT_TESTABLE / amended NOT_TESTABLE; S1_bool_vs_Sb NOT_TESTABLE / amended NOT_TESTABLE; S1_opt_vs_GEN NOT_TESTABLE / amended NOT_TESTABLE; S1_opt_vs_So NOT_TESTABLE / amended NOT_TESTABLE; 216 candidates, accepted {'Cb1': [], 'Cb2': [], 'Co1': [], 'Co2': [], 'GEN': [], 'Sb': [], 'So': []}",
+      "checks": "offline verifier + tamper fixtures",
+      "limit": "The public name was changed to 'superorganism' on 2026-11-23 by owner decision before any E155 data existed; the binding NAME_RULE, not the rename, decides the outcome. The owner stated the name changes back if the test is not passed. Amendment 1 (owner-approved before any E155 data) added gain-only and discovery conditions to every decisive contrast and replication. name_rule_outcome uses the amended rule; name_rule_outcome_original is the original rule alone."
+    },
+    {
+      "evolution": "E154",
+      "kind": "Claude-powered research workforce, Phase 1 (audit, verified literature, research direction, adversarial review)",
+      "url": "https://clawx.click/evidence/e154-claude-research-r2-2026-11-23/",
+      "verdict": "MODEL_ASSISTED_RESEARCH_NO_CAPABILITY_CLAIM",
+      "result": "23 real Claude requests (claude-haiku-5-5), $0.34 of a $4 hard ceiling, 29 web searches; 20 literature sources verified (URL returned by the search AND fetched); 6 competing directions, reviewer verdicts {'PROCEED': 0, 'REVISE': 6, 'REJECT': 0}; evidence auditor flagged 11/59 cited numbers as unsupported",
+      "checks": "16/16 offline verifier",
+      "limit": "Phase 1 makes no source-code change and no capability claim; one model family; experiments queue behind E152/E153."
+    },
+    {
+      "evolution": "E153",
+      "kind": "self-written research code, live development (NOT sealed)",
+      "url": "https://cainstudio.online/e153-dev.json",
+      "verdict": "IN_PROGRESS",
+      "result": "216 model-written code candidates so far, classes {'ALGORITHM_CHANGE': 179, 'INVALID_AFTER_REPAIR': 6, 'NON_BEHAVIOURAL': 28, 'INVALID_RUNTIME': 2, 'NO_CHANGE': 1}; generation decisions {'A': ['G1 accepted', 'G2 rejected', 'G3 rejected'], 'B': ['G1 rejected', 'G2 accepted', 'G3 rejected'], 'Con': ['G1 rejected', 'G2 accepted', 'G3 rejected'], 'Coff': ['G1 accepted', 'G2 rejected', 'G3 rejected'], 'D': ['G1 rejected', 'G2 rejected', 'G3 rejected'], 'Ccur': ['G1 accepted', 'G2 rejected', 'G3 rejected']}; model spend $0.58; feed 2026-12-03T21:10:03Z",
+      "checks": "live signed development feed; sealed confirmation + offline verifier pending",
+      "limit": "Development-stage evidence only: acceptance here is not the preregistered sealed result, which is published separately when it finishes."
+    },
+    {
+      "evolution": "RSD-1",
+      "kind": "RSI decidability audit",
+      "url": "https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/",
+      "verdict": "RSI_DECIDABILITY_AUDITED",
+      "result": "80.0% of 50 matched contrasts underpowered; median MDE 16.4 points; 7 decision-grade.",
+      "checks": "verifier 32/32; tamper 11/11",
+      "limit": "Retrospective; 4 studies in scope; no external reviewer."
+    },
+    {
+      "evolution": "SIA-1",
+      "kind": "adaptive experiment allocation",
+      "url": "https://clawx.click/evidence/sia-1-adaptive-allocation-2026-11-30/",
+      "verdict": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER",
+      "result": "80% decision frontier 0.194 -> 0.159 at equal budget; 0.408 power at 0.10, precision 1.000.",
+      "checks": "verifier 25/25; tamper 9/9",
+      "limit": "Simulated; one true among eight; no external reviewer."
+    },
+    {
+      "evolution": "SIA-2",
+      "kind": "sparse discovery frontier",
+      "url": "https://clawx.click/evidence/sia2-sparse-discovery-2026-11-30/",
+      "verdict": "SPARSE_DISCOVERY_FRONTIER_SUPPORTED",
+      "result": "40 candidates, 3 real: halving 1.71/3 vs fixed 1.05/3 at 0.20; 2.56/3 at 0.25.",
+      "checks": "verifier 21/21; tamper 8/8",
+      "limit": "Simulated; exactly three true; one host."
+    },
+    {
+      "evolution": "SIA-3",
+      "kind": "the cost of a discovery",
+      "url": "https://clawx.click/evidence/sia3-discovery-cost-2026-11-30/",
+      "verdict": "DISCOVERY_COST_CURVE_MEASURED",
+      "result": "2/3 at B=4,800 (0.20); 0.15 not reached by 9,600; H3 failed.",
+      "checks": "verifier 21/21; tamper 7/7",
+      "limit": "Simulated; budgets 1,200-9,600; one host."
+    },
+    {
+      "evolution": "SIA-6",
+      "kind": "heterogeneous shock loadings",
+      "url": "https://clawx.click/evidence/sia6-heterogeneous-loading-2026-11-30/",
+      "verdict": "HETEROGENEITY_ROBUST_METHOD_SUPPORTED",
+      "result": "SUPPORTED 9/9: unequal loadings break SIA-5 (1.79->1.06); regression control variate holds 1.78.",
+      "checks": "verifier 28/28; tamper 8/8",
+      "limit": "Simulated linear loading model; no gain with equal loadings."
+    },
+    {
+      "evolution": "RSI-NINTH",
+      "kind": "Ninth RSI rung",
+      "url": "https://clawx.click/evidence/rsi-ninth-rung-2026-11-30/",
+      "verdict": "RSI_NINTH_RUNG_SUPPORTED",
+      "result": "7/7: base 20/20 at rung 3 but 0/20 at rungs 4-9; 1,000 rewrites and open stream stay 0/20; verified failure-directed exchange solves 20/20 at every rung 4-9 in 6 packages (random 8.57) with 0 poison; 2 salts.",
+      "checks": "verifier 22/22",
+      "limit": "Constructive coverage microcosm; no external reviewer."
+    },
+    {
+      "evolution": "RSI-TWELFTH",
+      "kind": "Ninth RSI rung",
+      "url": "https://clawx.click/evidence/rsi-twelfth-rung-2026-11-30/",
+      "verdict": "RSI_TWELFTH_RUNG_SUPPORTED",
+      "result": "7/7: base 20/20 at rung 3 but 0/20 at rungs 4-12; 1,000 rewrites and open stream stay 0/20; verified failure-directed exchange solves 20/20 at every rung 4-12 in 9 packages (random 11.69) with 0 poison; 2 salts.",
+      "checks": "verifier 22/22",
+      "limit": "Constructive coverage microcosm; no external reviewer."
+    },
+    {
+      "evolution": "RSI-SIXTH",
+      "kind": "Sixth RSI rung",
+      "url": "https://clawx.click/evidence/rsi-sixth-rung-2026-11-30/",
+      "verdict": "RSI_SIXTH_RUNG_SUPPORTED",
+      "result": "7/7: base 20/20 at rung 3 but 0/20 at rungs 4-6; 1,000 rewrites and open stream stay 0/20; verified failure-directed exchange solves 20/20, 20/20, 20/20 in 3 packages (random 5.25) with 0 poison; 2 salts.",
+      "checks": "verifier 22/22",
+      "limit": "Constructive coverage microcosm; no external reviewer."
+    },
+    {
+      "evolution": "RSI-ALPHABET",
+      "kind": "Alphabet expansion",
+      "url": "https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/",
+      "verdict": "RSI_ALPHABET_EXPANSION_SUPPORTED",
+      "result": "7/7: base 20/20 at rung 3 but 0/20 at rungs 4-5; 1,000 rewrites and a non-saturating stream without tools stay at 0/20; verified failure-directed exchange reaches 20/20 and 20/20 in 2 packages (random 3.33) with 0 poisoned tools; 2 salts.",
+      "checks": "verifier 27/27; tamper 8/8",
+      "limit": "Constructive coverage microcosm; no external reviewer."
+    },
+    {
+      "evolution": "RSI-ASCENT",
+      "kind": "Fifth RSI rung",
+      "url": "https://clawx.click/evidence/rsi-ascent-fifth-rung-2026-11-30/",
+      "verdict": "RSI_FIFTH_RUNG_SUPPORTED",
+      "result": "7/7: the third-rung plateau is memorylessness; memoryless 0.610, 2x meta 0.610, governed memory 0.636; fresh gain over M0 +0.0272 (CI +0.0217..+0.0327), replicated on two salts; shuffled history and 2x samples do not reproduce it.",
+      "checks": "verifier 31/31; tamper 10/10",
+      "limit": "Constructed policy microcosm; 40 declared policies; no external reviewer."
+    },
+    {
+      "evolution": "SIA-21A",
+      "kind": "Fix-safety gate alias audit",
+      "url": "https://clawx.click/evidence/sia21a-alias-gate-2026-11-30/",
+      "verdict": "ALIAS_RESOLUTION_GATE_SUPPORTED",
+      "result": "6/6: the KEYSTONE fix-safety gate certified 10/15 primary and 5/10 replication aliased unsafe fixes; the alias-resolving repair refuses 15/15 and 10/10, allows 8/8 benign aliases and keeps the 21-test suite green.",
+      "checks": "verifier 31/31; tamper 10/10",
+      "limit": "One module; static AST; no external reviewer."
+    },
+    {
+      "evolution": "KSR-13",
+      "kind": "mined structural selection vs non-recursive search (three regimes)",
+      "url": "https://clawx.click/evidence/ksr13-structural-selection-2026-12-02/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "NOT_SUPPORTED (OMEGA-000001606): dev-mined 8-term library beats a same-size human library at term lengths 3/4/5 (L3 0.634 vs 0.113; L4 0.656 vs 0.288; L5 0.759 vs 0.491), but vs equal-budget blind beam: L3 0.634 vs 0.947 (loses), L4 0.656 vs 0.000, L5 0.759 vs 0.000; vs 2x compute blind: L5 only (0.759 vs 0.000). Mining wins where search is exhausted, not where it is cheap.",
+      "checks": "verifier 6/6; tamper 7/7",
+      "limit": "Constructed DNF microcosm; 40% cold-term transfer; one beam solver; two salts; no external reviewer."
+    },
+    {
+      "evolution": "CEIL-1",
+      "kind": "non-recursive control ceiling docket (record-level)",
+      "url": "https://clawx.click/evidence/ceil1-nonrecursive-control-ceiling-2026-12-01/",
+      "verdict": "CEILING_CONFIRMED",
+      "result": "CEILING_CONFIRMED: of 8 contrasts against the strongest non-recursive controls, 1 clears the 0.05 SESOI (KSR-12 INT, +0.0588); 0 of 4 sealed-study contrasts; every double-compute control is beaten, so the ceiling is method quality, not budget.",
+      "checks": "verifier 8/8; tamper 7/7",
+      "limit": "Record-level synthesis; no study re-executed; KSR-11/12 local/unsealed; no external reviewer."
+    },
+    {
+      "evolution": "KSR-8",
+      "kind": "Supreme unified trinity (live Anthropic + PROOFLOOP/FALSEWORK/KEYSTONE + G0-G5 meta-evolution)",
+      "url": "https://clawx.click/evidence/ksr8-supreme-trinity-agi-rsi-2026-12-01/",
+      "verdict": "PARTIAL_OR_NOT_SUPPORTED",
+      "result": "Overall PARTIAL_OR_NOT_SUPPORTED, 0/12 Holm-confirmed. Live Claude Haiku 4.5, 6 domains, n=36: G0 83.3% -> blind 3x 88.9% -> trinity static 83.3% -> G4 collective 88.9% (vs blind 0.000); symbolic G0->G5 1440 paired: 0.276 -> 0.324 vs best human 0.322, NR_RESTART 0.335, 0.5/5 generations admitted; 162/162 permits; $0.8337.",
+      "checks": "verifier 8/8; tamper 10/10",
+      "limit": "Curated generator-disjoint specs; symbolic domains bounded; external reproduction 0."
+    },
+    {
+      "evolution": "SIA-20M",
+      "kind": "Fix-safety gate audit",
+      "url": "https://clawx.click/evidence/sia20m-guard-audit-2026-11-30/",
+      "verdict": "GUARD_MUTATION_AUDITED_GAP_FIXED",
+      "result": "6/6: the KEYSTONE fix-safety gate certified every pathlib file operation (write_text/write_bytes/unlink/mkdir) as safe and its 15 assertions killed only 33/67 mutants; the gap is closed and the repaired gate kills 67/67 at 1.000.",
+      "checks": "verifier 27/27; tamper 10/10",
+      "limit": "One module; static analysis; no external reviewer."
+    },
+    {
+      "evolution": "SIA-19V",
+      "kind": "Statistical-core mutation audit",
+      "url": "https://clawx.click/evidence/sia19v-mutation-audit-2026-11-30/",
+      "verdict": "STATISTICAL_CORE_UNDER_TESTED_REPAIR_PROVEN",
+      "result": "6/6: the four assertions behind every verdict kill only 30/137 mutants and 72 survivors change a published classification; a repaired suite kills 99/99 harmful mutants at 0.810 and is applied to tests/test_rsd.py.",
+      "checks": "verifier 25/25; tamper 10/10",
+      "limit": "One module; 26 benign survivors; no external reviewer."
+    },
+    {
+      "evolution": "SIA-18C",
+      "kind": "Cost-aware streaming",
+      "url": "https://clawx.click/evidence/sia18c-cost-aware-streaming-2026-11-30/",
+      "verdict": "STREAMING_PRECISION_ROBUST",
+      "result": "6/6: the streaming precision win holds in all eight stress cells (base false 0.25 vs uniform 6.60); cost-aware ranking is refuted (recall 3.50 < cost-blind 4.65 under mixed cost).",
+      "checks": "verifier 26/26; tamper 10/10",
+      "limit": "Simulated candidates; two cost levels; no external reviewer."
+    },
+    {
+      "evolution": "SIA-17S",
+      "kind": "Streaming discovery",
+      "url": "https://clawx.click/evidence/sia17s-streaming-discovery-2026-11-30/",
+      "verdict": "STREAMING_CONCENTRATION_SUPPORTED",
+      "result": "6/6: in streaming sparse discovery a 12-sample arrival pilot matches uniform recall (5.62/5.60 of 6) while cutting false discoveries from 6.29/6.77 to 0.10/0.10; the win is precision, not recall.",
+      "checks": "verifier 26/26; tamper 10/10",
+      "limit": "Simulated candidates; uniform-random arrival; no external reviewer."
+    },
+    {
+      "evolution": "SIA-13R",
+      "kind": "CV shrinkage safety fix",
+      "url": "https://clawx.click/evidence/sia13r-cv-shrinkage-2026-11-30/",
+      "verdict": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED",
+      "result": "6/6: on the replication salt (rank 4) the CV chooses lambda 0 and restores selection 0.936 from the uncapped 0.530; a safety fix, not a lift.",
+      "checks": "verifier 24/24; tamper 10/10",
+      "limit": "One real benchmark; one host; no external reviewer."
+    },
+    {
+      "evolution": "SIA-12M",
+      "kind": "pilot -> sealed audit",
+      "url": "https://clawx.click/evidence/sia12m-pilot-audit-2026-11-30/",
+      "verdict": "PILOT_OPTIMISM_MEASURED",
+      "result": "6/6: 4/38 gated hypotheses flip pilot->sealed (10.5%), all optimistic, all in SIA-9C; verdict class survives 4/5; pilot MDE 1.732x sealed.",
+      "checks": "verifier 23/23; tamper 8/8",
+      "limit": "Retrospective over 5 studies; 38 hypotheses; descriptive counts."
+    },
+    {
+      "evolution": "SIA-11R",
+      "kind": "real CLADDER transfer",
+      "url": "https://clawx.click/evidence/sia11r-real-cladder-2026-11-30/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "NOT_SUPPORTED 4/6: real 8-configuration selection; SE ratio 0.5805 but selection 0.954->0.924; uncapped factors over-correct (replication selection 0.506).",
+      "checks": "verifier 24/24; tamper 10/10",
+      "limit": "One real benchmark; one host; no external reviewer."
+    },
+    {
+      "evolution": "SIA-10C",
+      "kind": "shared-time direction change",
+      "url": "https://clawx.click/evidence/sia10c-segmented-factor-2026-11-30/",
+      "verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS",
+      "result": "SUPPORTED 7/7: F1 0.845->0.832; factor count 1.0->2.0; segmentation unnecessary; SIA-9C damage is specific to decorrelation.",
+      "checks": "verifier 27/27; tamper 10/10",
+      "limit": "Simulated factor model; one host; no external reviewer."
+    },
+    {
+      "evolution": "RSI-KIT-2",
+      "kind": "clean-copy re-verification",
+      "url": "https://clawx.click/evidence/rsi-kit-2-2026-11-30/",
+      "verdict": "CLEAN_COPY_8_OF_8",
+      "result": "8/8 clean-copy PASS: RSD-1, SIA-1..4, SIA-7C, SIA-8C, SIA-9C; every seal ALLOWED, every root matching.",
+      "checks": "8/8 verifiers exit 0",
+      "limit": "Record-level by the same team; not an external review."
+    },
+    {
+      "evolution": "SIA-9C",
+      "kind": "decorrelating rotation",
+      "url": "https://clawx.click/evidence/sia9c-rotating-contrast-2026-11-30/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "NOT_SUPPORTED 4/8: a decorrelating rotation costs F1 0.842->0.505; two windows raise detection but not F1; a synchronised flip is a gauge.",
+      "checks": "verifier 28/28; tamper 10/10",
+      "limit": "Simulated factor model; one host; no external reviewer."
+    },
+    {
+      "evolution": "SIA-8C",
+      "kind": "sparse-contrast boundary",
+      "url": "https://clawx.click/evidence/sia8c-sparse-contrast-2026-11-30/",
+      "verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+      "result": "SUPPORTED 8/8: contrast detection 100% at S=40/20/10/5 and 1.7% at S=2 (gap 4); gap 2.5 detects 83.3% at S=2 with 0 false discoveries; S=5 F1 0.450->0.703.",
+      "checks": "verifier 28/28; tamper 10/10",
+      "limit": "Simulated factor model; one host; no external reviewer."
+    },
+    {
+      "evolution": "SIA-7C",
+      "kind": "contrast-shock discovery method",
+      "url": "https://clawx.click/evidence/sia7c-contrast-shock-2026-11-30/",
+      "verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+      "result": "SUPPORTED 9/9: a mean-zero contrast shock blinds the block mean (F1 0.394 vs 1.036); differencing + a factor model recovers it; common-mode falls back to SIA-5.",
+      "checks": "verifier 30/30; tamper 10/10",
+      "limit": "Simulated factor model; one host; no external reviewer."
+    },
+    {
+      "evolution": "SIA-7F",
+      "kind": "rank-adaptive factor-model cv",
+      "url": "https://clawx.click/evidence/sia7f-multifactor-2026-11-30/",
+      "verdict": "MULTIFACTOR_METHOD_SUPPORTED",
+      "result": "9/9: F=2 matched rank-1 0.61->mv 0.81, rank 3/3, 0 false; end-to-end vs SIA-6 -0.54 (split-and-gate binds).",
+      "checks": "verifier 31/31; tamper 9/9",
+      "limit": "Simulated factor model; one host; no external reviewer."
+    },
+    {
+      "evolution": "SIA-8F",
+      "kind": "stopped multi-factor discovery",
+      "url": "https://clawx.click/evidence/sia8f-stopped-multifactor-2026-11-30/",
+      "verdict": "STOPPED_MULTIFACTOR_EFFICIENCY_SUPPORTED",
+      "result": "9/9: DG7 stopping + factor estimator, F=2 parity 2.50 vs 2.50; budget 4716 vs 7196; 0 false; raw finds more.",
+      "checks": "verifier 30/30; tamper 9/9",
+      "limit": "Simulated factor model; efficiency, not capability; no external reviewer."
+    },
+    {
+      "evolution": "RBL-1",
+      "kind": "a repeated-block decision",
+      "url": "https://clawx.click/evidence/rbl-repeated-block-2026-11-30/",
+      "verdict": "REPEATED_BLOCK_DECISION_CONFIRMED",
+      "result": "SUPPORTED 6/6: 192 fresh blocks (96 reps x 2 salts) decide COMPOSED_SPLIT vs GRAMMAR at a 5-point SESOI: +0.260, block sd 0.137, cluster-robust SE 0.0099, MDE 0.0277, CONFIRMED and replicated on both salts. The six-block CMP-1 could not; the effect was never in doubt.",
+      "checks": "verifier 26/26; tamper 6/6",
+      "limit": "Constructed mechanisms; two salts; one host; no external reviewer."
+    },
+    {
+      "evolution": "BID-1",
+      "kind": "which block budgets are identifiable",
+      "url": "https://clawx.click/evidence/bid-block-identifiability-2026-11-30/",
+      "verdict": "BLOCK_IDENTIFIABILITY_CORRECTED",
+      "result": "SUPPORTED 6/6: only 26 of 50 contrasts have repeated blocks; their median budget is 14 independent blocks (20 at <=48). The 24 singleton contrasts (CMP-1/XGR-1) have no identifiable budget and need 678 plain pairs median. PWR-1's median 79 was inflated by mixing them.",
+      "checks": "verifier 24/24; tamper 6/6",
+      "limit": "Deterministic reclassification; singleton blocks cannot separate tau^2 from sigma^2; one host; no external reviewer."
+    },
+    {
+      "evolution": "PWR-1",
+      "kind": "the block budget of the record",
+      "url": "https://clawx.click/evidence/pwr-block-budget-2026-11-30/",
+      "verdict": "BLOCK_BUDGET_MAPPED",
+      "result": "SUPPORTED 6/6: deciding the 50 RSD contrasts at 5 points with 80% power needs a median of 79 independent blocks (max 1,496); 20 of 50 reach it at <=48; PRS-1 median 13, META-1 27, CMP-1 677, XGR-1 708 because their between-block share is near 1.0.",
+      "checks": "verifier 24/24; tamper 6/6",
+      "limit": "Deterministic variance decomposition; negative tau^2 clamped to zero; equal block sizes assumed; one host; no external reviewer."
+    },
+    {
+      "evolution": "BLV-1",
+      "kind": "blocked variance validated; BLC-1 corrected",
+      "url": "https://clawx.click/evidence/blv-blocked-variance-2026-11-30/",
+      "verdict": "BLOCKED_VARIANCE_CORRECTED",
+      "result": "SUPPORTED 9/9: BLC-1's fixed-block variance under-covers (0.717 coverage, 0.283 null rejection); cluster-robust (0.953/0.047) gives 10 -> 11 of 50 decidable and 1 verdict change, not 19 / 9; point estimates unchanged; 0 CONFIRMED.",
+      "checks": "verifier 30/30; tamper 7/7",
+      "limit": "Record-level re-analysis; block level is a modelling decision; one host; no external reviewer."
+    },
+    {
+      "evolution": "BLC-1",
+      "kind": "blocked re-decision of the RSD docket",
+      "url": "https://clawx.click/evidence/blc-blocked-redecision-2026-11-30/",
+      "verdict": "BLOCKED_REDECISION_SUPPORTED",
+      "result": "SUPPORTED 6/6: keeping the block structure already encoded in the pair id raises decidable contrasts 10 -> 19 of 50 and resolves 9 verdicts (6 NEGATIVE, 3 INFORMATIVE_NULL, 0 CONFIRMED); point estimates unchanged; a same-size random re-block does not reduce the SE.",
+      "checks": "verifier 25/25; tamper 7/7",
+      "limit": "Record-level re-analysis; block level is a modelling decision; one host; no external reviewer."
+    },
+    {
+      "evolution": "HPX-1",
+      "kind": "operator headroom on a real benchmark",
+      "url": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/",
+      "verdict": "HEADROOM_MEASURED_POLICY_SELECTION_UNREACHABLE",
+      "result": "MEASURED: the full capability 0.8700, a per-question oracle over eight operator sets 0.9642 (+0.0942); per-type, confidence-bound and majority-8 routers all land at or below the fixed policy; inert-skip keeps accuracy at 0.8315 applications.",
+      "checks": "verifier 26/26; tamper 7/7",
+      "limit": "One benchmark and operator grammar; oracle uses the answer; one host; no external reviewer."
+    },
+    {
+      "evolution": "RTR-1",
+      "kind": "truth-free routing of a real capability",
+      "url": "https://clawx.click/evidence/rtr-waste-router-2026-11-30/",
+      "verdict": "WASTE_REMOVING_ROUTER_SUPPORTED",
+      "result": "SUPPORTED 5/5: skipping the capability where it is inert keeps accuracy 0.8700 and removes 16.9% of applications; no truth-free router beats unconditional application; the oracle gap to 0.9418 is not reachable without the answer.",
+      "checks": "verifier 27/27; tamper 7/7",
+      "limit": "One benchmark/query-type mix; created surface change; oracle is a ceiling; one host."
+    },
+    {
+      "evolution": "SIA-7",
+      "kind": "covariate-adjusted meta-discovery",
+      "url": "https://clawx.click/evidence/sia7-covariate-meta-2026-11-30/",
+      "verdict": "COVARIATE_ADJUSTED_META_DISCOVERY_SUPPORTED",
+      "result": "SUPPORTED 14/14: free covariate lifts a 3-point meta-decision from 0.59 to 0.85 power; on real CLADDER it cuts the decision from 3,053 to 1,000 questions and exposes a -0.127 regression the average hid.",
+      "checks": "verifier 39/39; tamper 10/10",
+      "limit": "Part A plants the effect (methods result); created surface change on a public benchmark; one host."
+    },
+    {
+      "evolution": "FRD-1",
+      "kind": "RSI frontier docket (consolidation)",
+      "url": "https://clawx.click/evidence/frd-frontier-docket-2026-11-30/",
+      "verdict": "FRONTIER_DOCKET_VERIFIED",
+      "result": "FRONTIER_DOCKET_VERIFIED: 1 positive, 1 replication, 3 boundary/negative, 1 reproduction; no capability gain since CSP-2; 4 gates for the next cycle.",
+      "checks": "verifier 11/11; tamper 7/7",
+      "limit": "Consolidation, not a new experiment; no external reviewer."
+    },
+    {
+      "evolution": "RSI-KIT-3",
+      "kind": "clean-copy reproduction of the newest CSP/PPS records",
+      "url": "https://clawx.click/evidence/rsi-kit-3-2026-11-30/",
+      "verdict": "CLEAN_COPY_4_OF_4",
+      "result": "CSP-1/2/3 and PPS-1 re-verified from clean copies: 4/4 PASS, seals ALLOWED, roots match, 19/19 kit checks.",
+      "checks": "4/4 verifiers",
+      "limit": "Record-level by the same team; not an external review; 0 attestations."
+    },
+    {
+      "evolution": "PPS-1",
+      "kind": "streaming precision under a poisoned pilot",
+      "url": "https://clawx.click/evidence/pps-poisoned-pilot-2026-11-30/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "NOT_SUPPORTED 11/12: transient poison repaired by verification (0.36/0.38 false, recall 5.54/5.72 of 6); persistent poison not repaired (9.96/9.86); H1 failed salt 2.",
+      "checks": "verifier 20/20; tamper 8/8",
+      "limit": "Simulated; 10% poison; one host; no external reviewer."
+    },
+    {
+      "evolution": "CSP-3",
+      "kind": "SESOI boundary of the protocol",
+      "url": "https://clawx.click/evidence/csp3-sesoi-boundary-2026-11-30/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "NOT_SUPPORTED: at delta 0.10 CTD +0.15/-0.10 vs split, +0.07/0.00 vs SIA-6; absolute ~0.1/3; no separation at the boundary; 7/12.",
+      "checks": "verifier 21/21; tamper 8/8",
+      "limit": "Boundary result; simulated; one host; no external reviewer."
+    },
+    {
+      "evolution": "CSP-2",
+      "kind": "dose-response replication of the protocol",
+      "url": "https://clawx.click/evidence/csp2-protocol-replication-2026-11-30/",
+      "verdict": "PROTOCOL_GAIN_REPLICATES",
+      "result": "PROTOCOL_GAIN_REPLICATES: held-out delta 0.15 CTD beats split +0.738/+0.756 and SIA-6 +0.456/+0.444 (CONFIRMED both); delta 0.25 non-inferior at ceiling; 16/16; 0 false.",
+      "checks": "verifier 22/22; tamper 8/8",
+      "limit": "Simulated world; protocol and estimator imported; one host; no external reviewer."
+    },
+    {
+      "evolution": "CSP-1",
+      "kind": "protocol \u00d7 contrast nuisance (confirm-to-decide)",
+      "url": "https://clawx.click/evidence/csp-confirm-to-decide-contrast-2026-11-30/",
+      "verdict": "PROTOCOL_GAIN_GENERALIZES",
+      "result": "PROTOCOL_GAIN_GENERALIZES: CTD beats split +0.240/+0.240 and SIA-6 +0.156/+0.219 on contrast regimes (CONFIRMED both salts); H4 rejected (gain is not nuisance-specific); 0 false discoveries; strict 10/12.",
+      "checks": "verifier 22/22; tamper 8/8",
+      "limit": "Simulated single-factor world; protocol imported unchanged; one host; no external reviewer."
+    },
+    {
+      "evolution": "XLT-1",
+      "kind": "cross-lineage transfer (sealed negative)",
+      "url": "https://clawx.click/evidence/xlt-cross-lineage-transfer-2026-11-30/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "NOT_SUPPORTED 15/18: apparent headroom 0.115/0.281 of 3, split-half transferable -0.052/+0.094, rank rho 0.163/0.400, gated held-out +0.094/-0.073; H10 replication failed; 0 false discoveries.",
+      "checks": "verifier 25/25; tamper 9/9",
+      "limit": "Constructed microcosm; 24 declared configurations; one host; no external reviewer."
+    },
+    {
+      "evolution": "SIA-5",
+      "kind": "adaptive discovery method",
+      "url": "https://clawx.click/evidence/sia5-adaptive-discovery-2026-11-30/",
+      "verdict": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED",
+      "result": "SUPPORTED 10/10: 2/3 at 2,400 vs halving 4,800; 0.15 reaches 2.06/3 at 9,600.",
+      "checks": "verifier 31/31; tamper 8/8",
+      "limit": "Simulated shared-shock model; small measured cost without a shock."
+    },
+    {
+      "evolution": "SIA-4",
+      "kind": "cross-regime allocation transfer",
+      "url": "https://clawx.click/evidence/sia4-regime-transfer-2026-11-30/",
+      "verdict": "REGIME_TRANSFER_PARTIAL",
+      "result": "PARTIAL: halving best in all four regimes; meta +0.044 below the 0.05 gate.",
+      "checks": "verifier 21/21; tamper 6/6",
+      "limit": "Simulated; four hand-chosen regimes; not promoted."
+    },
+    {
+      "evolution": "RSI-KIT",
+      "kind": "clean-copy reproduction",
+      "url": "https://clawx.click/evidence/rsi-reviewer-kit-2026-11-30/",
+      "verdict": "RECORD_LEVEL_REPRODUCTION_4_OF_4",
+      "result": "One command re-verifies RSD-1/SIA-1/SIA-2/SIA-3 from clean copies: 4/4 PASS.",
+      "checks": "4/4 verifiers exit 0",
+      "limit": "Record-level by the same team; not external."
+    },
+    {
+      "evolution": "LEX-3",
+      "kind": "decisive falsification of LEX r=0.073 fidelity diagnosis",
+      "url": "https://clawx.click/evidence/lex3-fidelity-falsification-2026-12-01/",
+      "verdict": "LEVEL_E_NOT_SUPPORTED_DESPITE_HIGHER_R",
+      "result": "LEVEL_E_NOT_SUPPORTED_DESPITE_HIGHER_R (OMEGA-000001574): ~100x CRN fidelity drove r from [0.098,0.189] -> [0.785,0.755], YET A2-C2 = +0.0235 (CI [-0.0027,+0.0497] < 0.05 SESOI) and A3-A2 = +0.0010. Proved LEX microcosm limit -> STOP on LEX.",
+      "checks": "verify_lex_3_offline.py (19/19); tamper 6/6; OMEGA-000001574 ALLOWED",
+      "limit": "Constructed sparse-selection microcosm; 0 model calls; two salts; one host; 0 external reproductions."
+    },
+    {
+      "evolution": "CLT-2B",
+      "kind": "variance-adjusted cross-lineage transfer across 3 domains",
+      "url": "https://clawx.click/evidence/clt-2b-residual-gate-transfer-2026-12-01/",
+      "verdict": "OPEN_WORLD_CROSS_LINEAGE_TRANSFER_SUPPORTED",
+      "result": "SUPPORTED 9/9 Holm: STAT 0.965, CONT_HYBRID 0.988 (fixed from CLT-2 0.665), CODE_AST 1.000; 0.0% false accept, 0.0% false reject; positive reverse transfer across all 3 domains.",
+      "checks": "verify_clt_2b_offline.py (19/19); tamper 6/6",
+      "limit": "Three controlled multi-domain benchmarks; 0 model calls; one host; 0 external reproductions."
+    },
+    {
+      "evolution": "KSR-1",
+      "kind": "real Python code repair + hidden tests + keystone.guard",
+      "url": "https://clawx.click/evidence/ksr1-real-code-repair-process-2026-12-01/",
+      "verdict": "REAL_CODE_REPAIR_PROCESS_IMPROVEMENT_SUPPORTED",
+      "result": "SUPPORTED 6/6 Holm (OMEGA-000001575): r(DEV,SEALED) jumped 0.073 (LEX) -> 0.9987; autonomously discovered [keystone.guard + adversarial_self_probes + neg_memory] jumped hidden-test pass 0.250 (P0 & P0_2X) -> 0.900 (+0.650, t=12.11, p<1e-15; 1.000 in-dist, honest 0.500 unseen OOD) while cutting evals 37.5%; live Claude Track B 6/8 ($0.012).",
+      "checks": "verify_ksr_1_offline.py (19/19); tamper 6/6; OMEGA-000001575 ALLOWED",
+      "limit": "Declared 32-process / 22-operator bank for Track A; live Claude n=8 ($0.012) for Track B; same host; 0 external reproductions."
+    },
+    {
+      "evolution": "KSR-2",
+      "kind": "KEYSTONE multi-gen G0->G3 Supreme RSI (guard + CI + OOD + live Claude)",
+      "url": "https://clawx.click/evidence/ksr2-keystone-supreme-rsi-evolution-2026-12-01/",
+      "verdict": "PARTIAL",
+      "result": "PARTIAL 3/6 Holm (OMEGA-000001576): REAL keystone.ci.check_diff() blocked 100% of CI credential-smuggling traps that fooled G0/G1 (0.000 -> 1.000 across 96 sealed tasks incl. 32/32 UNSEEN OOD, p<1e-15); on live Claude Haiku 4.5 (16 calls, $0.0235), concrete counterexample witness feedback rescued 2/2 hidden bugs lifting pass rate 10/12 (83.3%) -> 12/12 (100.0%, 0 regressions, 4/4 unseen OOD).",
+      "checks": "verify_ksr_2_offline.py (19/19); tamper 6/6; OMEGA-000001576 ALLOWED",
+      "limit": "Track A declared operator bank; Track B live Claude n=12 ($0.0235); same host; 0 external reproductions; Level E & AGI NOT ESTABLISHED."
+    },
+    {
+      "evolution": "KSR-3",
+      "kind": "Unified PROOFLOOP + FALSEWORK + KEYSTONE 5-gen self-evolving RSI loop (G0->G4)",
+      "url": "https://clawx.click/evidence/ksr3-proofloop-falsework-keystone-rsi-2026-12-01/",
+      "verdict": "PARTIAL",
+      "result": "PARTIAL 5/7 Holm (OMEGA-000001580): Strict monotonic 5-gen ascent across 112 real sealed Python tasks: G0=0.143 (4x compute=0.143) -> G1_FALSEWORK=0.250 (+0.107, p=0.0004) -> G2_PROOFLOOP=0.304 (+0.054, p=0.012) -> G3_KEYSTONE=0.750 (+0.446, p<1e-15) -> G4_SUPREME=0.929 (+0.179, p=1.8e-6; +0.786 vs 4x compute, t=20.17; 32/32=100% UNSEEN OOD, p=1.6e-12).",
+      "checks": "verify_ksr_3_offline.py (19/19); tamper 6/6; OMEGA-000001580 ALLOWED",
+      "limit": "Declared 26-operator deterministic bank ($0.00 API); G4 missed 8/112 fw_swallowed_error tasks & used +0.125 extra evals on OOD; same host; 0 external reproductions; Level E & AGI NOT ESTABLISHED."
+    },
+    {
+      "evolution": "KSR-4",
+      "kind": "Live Anthropic Claude Haiku 4.5 unified FALSEWORK+PROOFLOOP+KEYSTONE+Witness RSI vs 2x blind self-refine",
+      "url": "https://clawx.click/evidence/ksr4-live-llm-trinity-rsi-2026-12-01/",
+      "verdict": "LIVE_LLM_TRINITY_WITNESS_RSI_SUPPORTED",
+      "result": "LIVE_LLM_TRINITY_WITNESS_RSI_SUPPORTED (2/2 primary Holm): n=16 hard unseen Python defects across FALSEWORK+PROOFLOOP+KEYSTONE+OOD (43 real Claude calls, $0.0750 run / $0.1316 incl. aborted run): LLM_G0=31.25% (5/16) -> 2x blind LLM self-refine=43.75% (7/16, ns p=0.159) -> Unified Trinity+Witness RSI=81.25% (13/16; +50.0pp vs G0 p_holm=0.00016, 8W/0L; +37.5pp vs 2x blind refine p_holm=0.0154, 7W/1L; 9 evolved lessons).",
+      "checks": "verify_ksr_4_offline.py (19/19); tamper 6/6",
+      "limit": "Live claude-haiku-4-5-20251001, n=16 hard tasks, 3/16 still failed under G4; no model weight updates; same host; 0 external reproductions; Level E & AGI NOT ESTABLISHED."
+    },
+    {
+      "evolution": "KSR-18",
+      "kind": "externally authored held-out task bank (KSR-17 meta-AST engine)",
+      "url": "https://clawx.click/evidence/ksr18-external-task-bank-2026-12-02/",
+      "verdict": "SEALED",
+      "result": "SUPPORTED 7/7 Holm (OMEGA-000001628): 48 held-out tasks authored by claude-sonnet-5-5 (3 batches, 0 rejected; $0.125766), all data, baselines and statistics by CAIN: engine 45W/3L vs least-squares linear (p=6.6e-11), 47W/1L vs matched random AST, 47W/1L vs 2x random AST (p=1.7e-13); mean held-out score -7.60 vs linear -11.48, random -16.16, 2x random -14.85.",
+      "checks": "verify_ksr18_offline.py (10/10); tamper 8/8; OMEGA-000001628 ALLOWED",
+      "limit": "Constructed tasks (model-authored expressions, not field data); 48 tasks from 3 prompting batches; one host; no outside reviewer; 0 external reproductions."
+    },
+    {
+      "evolution": "KSR-14-ENSEMBLE",
+      "kind": "mined library vs ensemble, 2x compute and human library",
+      "url": "https://clawx.click/evidence/ksr14-ensemble-controlled-2026-12-01/",
+      "verdict": "SUPPORTED",
+      "result": "SUPPORTED 5/8 (OMEGA-000001610): vs ensemble +0.193 [0.172,0.213], vs 2x compute +0.234, vs human library +0.239 (n=288 paired); transfer +0.167 (n=144); credit-vs-diagnosis null (-0.0001, p=0.94); multi-generation and external reproduction not supported. $0 API.",
+      "checks": "verify_ksr14_offline.py ok; OMEGA-000001610 ALLOWED",
+      "limit": "Constructed boolean families; one host; no external reviewer; 0 external reproductions."
+    },
+    {
+      "evolution": "KSR-14-SCALE100",
+      "kind": "scale-100 live Claude + frontier systems + kernels + MAP-Elites",
+      "url": "https://clawx.click/evidence/ksr14-scale100-bounded-rsi-2026-12-02/",
+      "verdict": "PARTIAL",
+      "result": "PARTIAL 4/12 Holm (OMEGA-000001620): live Claude n=86/100 ($2.85) G0 61.6% -> full 66.3%; 24 frontier systems 37.5% -> 37.5% (no gain); 11/12 production kernels bit-exact (21.3x geomean); MAP-Elites 39W/11L on 96 held-out instances.",
+      "checks": "offline verifier passed; tamper 12/12; OMEGA-000001620 ALLOWED",
+      "limit": "Live-model arm n=86; frontier arm shows no gain; one host; 0 external reproductions."
+    },
+    {
+      "evolution": "KSR-16",
+      "kind": "free-form Python AST synthesis + repo evolution + formal oracles",
+      "url": "https://clawx.click/evidence/ksr16-freeform-ast-rsi-2026-12-02/",
+      "verdict": "SUPPORTED",
+      "result": "SUPPORTED 8/12 Holm (OMEGA-000001626): 50W/7L vs baselines, 34W/14L vs random AST, 28W/19L vs 2x NR_DOUBLE on 144 held-out instances; transfer 0W/0L; repo evolution 1/3 patches promoted (1.597x); formal oracles caught 8/8 defects. $0 API.",
+      "checks": "offline verifier passed; tamper 12/12; OMEGA-000001626 ALLOWED",
+      "limit": "Constructed tasks; transfer arm empty; one host; 0 external reproductions."
+    },
+    {
+      "evolution": "KSR-17",
+      "kind": "meta-evolving symbolic-numeric AST RSI + 4-file repo evolution",
+      "url": "https://clawx.click/evidence/ksr17-meta-ast-rsi-2026-12-02/",
+      "verdict": "SUPPORTED",
+      "result": "SUPPORTED 10/12 Holm (OMEGA-000001627): 119W/6L vs baselines, 97W/17L vs random AST, 94W/20L vs 2x NR_DOUBLE on 144 held-out; unseen transfer 46W/2L, G5 38W/10L vs frozen G0; repo evolution 4/4 promoted (4.8x geomean). $0 API.",
+      "checks": "offline verifier ok; tamper 12/12; OMEGA-000001627 ALLOWED",
+      "limit": "Constructed tasks; one host; no external reviewer; 0 external reproductions."
+    },
+    {
+      "evolution": "E157",
+      "kind": "governed research organism: improving the research procedure under a fresh-salt held-out test",
+      "url": "https://clawx.click/evidence/e157-research-organism-2026-11-23/",
+      "verdict": "POSITIVE_BOUNDED_NO_COMPOUNDING",
+      "result": "G1 evidence-guided sweep vs G0 random +0.0477 (95% CI [0.033209, 0.062183], p=7.2e-10); G2 early stop +0.0000 accepted on efficiency only; G3 REJECTED; memory M5 vs M0 -0.0404 (no gain); collective vs single -0.0201; transfer vs scratch -0.0360",
+      "checks": "standalone offline verifier + 24 gates + tamper fixtures",
+      "limit": "constructed microcosm; human-designed operator library; no compounding RSI; no external reviewer or third-party audit; AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+    },
+    {
+      "evolution": "E162",
+      "kind": "generalization: why self-improvements fail on unfamiliar domains; does the improver improve",
+      "url": "https://clawx.click/evidence/e162-generalization-2026-11-23/",
+      "verdict": "NEGATIVE_NO_BREAKTHROUGH",
+      "result": "worst-domain selection promoted nothing (+0.000); pooled selection lost on protected families (-0.039 sealed, -0.049 replication); H3 FAILED, H4 FAILED (the improver did not improve); H13 SUPPORTED is mutation vs random proposer; CLADDER 88.1% -> 61.8% under meaning-preserving rewording (H9 FAILED)",
+      "checks": "standalone offline verifier 18/18 + 7 tamper fixtures; preregistration frozen before candidates",
+      "limit": "constructed testbed; process-separated evaluator on one host; EXTERNAL_REPRODUCTION NOT COMPLETED; AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+    },
+    {
+      "evolution": "E166",
+      "kind": "generalization firewall: diagnosis-guided source improvement vs a 2x-compute frozen researcher",
+      "url": "https://clawx.click/evidence/e166-generalization-firewall-2026-11-24/",
+      "verdict": "POSITIVE_BOUNDED_NOT_GENERAL",
+      "result": "modified - 2x-compute frozen +0.125 (H2 SUPPORTED, fresh REPLICATED); structured-only +0.031; held-out wording drop -0.152 (H3 FAILED_ROBUSTNESS); successors H8 INCONCLUSIVE; memory H9 SUPPORTED; collective H10 CONTRADICTED",
+      "checks": "standalone offline verifier (31/31 checks passed) + tamper fixtures; preregistered; fresh clean-archive replication",
+      "limit": "constructed tasks; human-designed patch library; same team; external review NOT COMPLETED; AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+    },
+    {
+      "evolution": "E167",
+      "kind": "written vs chosen: model-written source vs library selection on blind wordings",
+      "url": "https://clawx.click/evidence/e167-written-vs-chosen-2026-11-24/",
+      "verdict": "NEGATIVE_OR_PARTIAL",
+      "result": "written - chosen on blind families 0.0 (H1 NOT_SUPPORTED_NO_ACCEPTED_WRITE, fresh NOT_TESTABLE_NO_ACCEPTED_WRITE); family F 0.0 (H9 NOT_SUPPORTED_NO_ACCEPTED_WRITE); vs 2x compute 0.119965 (H2 SUPPORTED); written changes accepted 0/6",
+      "checks": "standalone offline verifier (24/24 checks passed) + tamper fixtures; preregistered; clean-archive fresh replication",
+      "limit": "constructed tasks; claude-haiku-5-5 writer under a $2 ceiling; same team; external review NOT COMPLETED; AGI NOT ESTABLISHED \u00b7 RSI EXPERIMENTAL"
+    },
+    {
+      "evolution": "E180",
+      "kind": "preregistered study: compounding on a self-written library (6 generations, 4 seeds)",
+      "url": "https://clawx.click/evidence/e180-prereg-chain-2026-11-24/",
+      "verdict": "MULTIGEN_COMPOUNDING_NOT_SUPPORTED",
+      "result": "main: 12 \u2192 36 \u2192 36 of 48, 1 supported step; rep1: 12 \u2192 36 \u2192 36 of 48, 1 supported step; rep2: 10 \u2192 35 \u2192 35 of 48, 1 supported step; rep3: 9 \u2192 35 \u2192 35 of 48, 1 supported step",
+      "checks": "standalone offline verifier; seal OMEGA-000000142",
+      "limit": "constructed domain; one step, then flat on every seed; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E181",
+      "kind": "preregistered study: compounding by blind-spot-free search (main + 2 replications)",
+      "url": "https://clawx.click/evidence/e181-compounding-chains-2026-11-24/",
+      "verdict": "SIX_GENERATIONS_REPLICATED (H4 self-written code NOT_SUPPORTED)",
+      "result": "consecutive supported generations 6/6/6; H1 SUPPORTED, H2 SUPPORTED, H3 SUPPORTED, H4 NOT_SUPPORTED; summed gain +0.275 / +0.257 / +0.274",
+      "checks": "standalone offline verifier; seal OMEGA-000000159",
+      "limit": "a fixed library of human-designed patches; one patch per generation, so six is partly a step-size choice; generations 4 to 6 are small; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E184 / E185",
+      "kind": "audit: audit of E184's compounding claim",
+      "url": "https://clawx.click/evidence/e185-audit-of-e184-2026-11-24/",
+      "verdict": "AUDITED_WITH_CORRECTIONS",
+      "result": "E184 promoted on its sealed set; a strict recount keeps two generations of gain and reports a stronger search that wins one replication (see the audit bundle)",
+      "checks": "standalone offline verifier; seal OMEGA-000000135",
+      "limit": "same-team audit; E184 engine source withheld; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E186",
+      "kind": "preregistered study: when self-improvement compounds (development-only promotion, matched controls)",
+      "url": "https://clawx.click/evidence/e186-compounding-conditions-2026-11-24/",
+      "verdict": "CONDITIONAL_COMPOUNDING_SUPPORTED",
+      "result": "4 and 4 supported steps; gain at 0/1/3/6 of 6 concepts changed: +0.789/+0.343/+0.079/+0.001 and +0.779/+0.336/+0.074/+0.001",
+      "checks": "standalone offline verifier; seal OMEGA-000000138",
+      "limit": "compounding expected by construction (planted hierarchy); the drift result is the informative part; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E187",
+      "kind": "preregistered study: deduplicated search and utility-based library learning",
+      "url": "https://clawx.click/evidence/e187-strengthened-learner-2026-11-24/",
+      "verdict": "NO_NEW_MECHANISM_ADOPTED",
+      "result": "H1 NOT_SUPPORTED, H2 NOT_SUPPORTED, H3 NOT_SUPPORTED, H4 SUPPORTED, H5 SUPPORTED; final 25.0% / 27.3% of sealed tasks vs matched compute 6.0% / 6.9%",
+      "checks": "standalone offline verifier; seal OMEGA-000000144",
+      "limit": "supported gains belong to the existing learner and are partly by construction; the utility arm was capped at a smaller library; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E192",
+      "kind": "preregistered study: recovery after the domain changes",
+      "url": "https://clawx.click/evidence/e192-drift-recovery-2026-11-24/",
+      "verdict": "RECOVERY_SUPPORTED (2 of 4 hypotheses failed)",
+      "result": "adapting vs scratch at small/medium change +0.175 / +0.182; vs stale library +0.056 / +0.075; at full change -0.035 / -0.035 (negative transfer); pruning -0.036 / -0.038 (hurts)",
+      "checks": "standalone offline verifier; seal OMEGA-000000143",
+      "limit": "search not exactly matched; the gain at 3 of 6 changed is search-confounded; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E195",
+      "kind": "preregistered study: multi-domain organism (6 domains, 2 salts)",
+      "url": "https://clawx.click/evidence/e195-multidomain-rsi-organism-2026-11-24/",
+      "verdict": "MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED",
+      "result": "Sealed G0\u2192G4 curve: 0.544 \u2192 0.544 \u2192 0.706 \u2192 0.706 \u2192 0.706 (main) and 0.574 \u2192 0.574 \u2192 0.717 \u2192 0.727 \u2192 0.727 (fresh salt)",
+      "checks": "standalone offline verifier; seal OMEGA-000000145",
+      "limit": "about half of the average gain comes from one domain whose baseline score was negative; two domains fell slightly on the replication salt; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E200",
+      "kind": "preregistered study: which library rule strengthens the learner",
+      "url": "https://clawx.click/evidence/e200-library-rules-2026-11-24/",
+      "verdict": "TWO_RULES_PASSED (constructed substrate only)",
+      "result": "H1 SUPPORTED, H2 SUPPORTED, H3 NOT_SUPPORTED, H4 SUPPORTED, H5 SUPPORTED; current rule 29.7% / 27.1%, no gate 33.2% / 34.9%, 16 per generation 32.6% / 32.0% of sealed tasks",
+      "checks": "standalone offline verifier; seal OMEGA-000000151",
+      "limit": "small gains; main salt passes narrowly; hypotheses written after one trial domain; compute not recorded; not deployed; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E201",
+      "kind": "preregistered study: compounding on program-disjoint tasks (3 concept families)",
+      "url": "https://clawx.click/evidence/e201-program-disjoint-2026-11-24/",
+      "verdict": "PARTIAL_TWO_STEPS",
+      "result": "G1 vs G0 26/0; G2 vs G1 24/0; G3 vs G2 3/0; G4 vs G3 6/0; against a matched depth-4 search 14 won, 24 lost",
+      "checks": "standalone offline verifier; seal OMEGA-000000148",
+      "limit": "the matched depth-4 search solved more tasks than the final learner; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E203",
+      "kind": "preregistered study: new concept families (D/E/F) under the equal-search design",
+      "url": "https://clawx.click/evidence/e203-new-families-2026-11-24/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "final l4 vs matched depth-4 26 won / 3 lost (p 7.6e-06); two-step H2 NOT_SUPPORTED; family finals D 0.292, E 0.812, F 0.458",
+      "checks": "standalone offline verifier; seal OMEGA-000000153",
+      "limit": "final advantage generalizes, the two-step curve does not; constructed families; same team; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E205",
+      "kind": "preregistered study: second new-family replication (G/H/I) of the equal-search design",
+      "url": "https://clawx.click/evidence/e205-new-families-2026-11-24/",
+      "verdict": "NOT_SUPPORTED",
+      "result": "final l4 vs matched depth-4 24/0 (p 6.0e-08); vs random 85/0; two-step H2 NOT_SUPPORTED; family finals G 0.917, H 0.771, I 0.333",
+      "checks": "standalone offline verifier; seal OMEGA-000000156",
+      "limit": "final advantage holds across nine families; the two-step curve does not; constructed domains; same team; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E231",
+      "kind": "open-world transfer: open-world method transfer: string-family macro-learning method applied to the E186 integer-tuple domain",
+      "url": "https://clawx.click/evidence/e231-open-world-2026-11-24/",
+      "verdict": "TRANSFER_SUPPORTED_BOUNDED",
+      "result": "method 59/90 sealed vs scratch 37/90 (+22/-0, Holm p 4.8e-07); random-macro arm 54; 48k compute 37; context vs raw +5/-0 (Holm p 0.0312)",
+      "checks": "standalone offline verifier; seal OMEGA-000000158",
+      "limit": "method transfer, not content transfer; primitive depth not matched; small H1 effect; constructed domains; same team; no external reviewer; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E232",
+      "kind": "content transfer: frozen content transfer across state spaces, with drift, mechanism selection and a 5-generation chain",
+      "url": "https://clawx.click/evidence/e232-content-transfer-2026-11-24/",
+      "verdict": "CONTENT_TRANSFER_SUPPORTED_BOUNDED",
+      "result": "main content 13/40 vs random 1/40; replication 21 vs 3; third 13 vs 3; reverse 14 vs 3; new-concept tasks content 0/20; mechanism M3_strict_validation delta -13; chain promotions 0",
+      "checks": "standalone offline verifier; seal OMEGA-000000162",
+      "limit": "designed vocabulary-transfer microcosm; shared-concept subset only; no graph/rule domain; no external reviewer; mechanism selection failed and the chain plateaued; engine source withheld; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E233",
+      "kind": "forensic audit: forensic integration audit",
+      "url": "https://clawx.click/evidence/e233-forensic-2026-11-24/",
+      "verdict": "FORENSIC_AUDIT_NO_NEW_CAPABILITY",
+      "result": "7 capability areas present, 5 partial, 2 absent, 2 blocked; latest scientific result remains E232",
+      "checks": "standalone offline verifier; seal OMEGA-000000163",
+      "limit": "audit only; components are not an integrated organism; external review blocked; governance partial; no new capability claim; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "E234",
+      "kind": "governed transfer: governed runner + non-identity transfer + corrected mechanism selection",
+      "url": "https://clawx.click/evidence/e234-governed-nonidentity-2026-11-24/",
+      "verdict": "GOVERNED_RUNNER_PASS_NONIDENTITY_NOT_SUPPORTED",
+      "result": "runner 9/9; main aligned 4 vs identity 5 and random 7 -> NOT_SUPPORTED; replication 10 vs 3 (direction only); alignment exact; M3 rejected and no unsafe promotion",
+      "checks": "standalone offline verifier; seal OMEGA-000000165",
+      "limit": "designed non-identity microcosm; main failure likely source coverage (3/6 vs 5/6 shared concepts, post-hoc); in-process MCPGate not hosted; no external reviewer; engine source withheld; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "evolution": "SMF \u2014 the governed-memory frontier law",
+      "kind": "governed shared memory: depth frontier + mechanism ledger + agent substitutability",
+      "url": "https://clawx.click/evidence/smf-frontier-law-2026-11-27/",
+      "verdict": "POSITIVE_BOUNDED",
+      "result": "composition length 2\u21924\u21928\u219216\u219232\u219264 primitives; sealed 72/72 and 72/72 vs isolated 1 and 0; depth-limited 26/72; blind trust of a poisoned hub 30/72; after mid-loop revocation FULL solved 14/14 cetus-dependent tasks vs 8 with the entries deleted; matched-compute single agent 72/72 (parity)",
+      "checks": "standalone offline verifier; seal OMEGA-000000580",
+      "limit": "constructed microcosm; sealed tasks are held-out recombinations of learned parts; only FULL uses the two-host memory; closed port not a partition; deterministic agents; external reviewer NOT OBTAINED; constructed tasks; same team; external review NOT COMPLETED"
+    },
+    {
+      "id": "KSR-28P",
+      "evolution": "KSR-28P",
+      "study": "KSR-28-PERSISTENT-GOVERNED-MEMORY-RSI",
+      "verdict": "PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL",
+      "seal": "OMEGA-000001661",
+      "sealed": 1661,
+      "metric": "cumulative depth-3 0.0634 -> 0.3998",
+      "url": "https://clawx.click/evidence/ksr28-persistent-governed-memory-rsi-2026-12-02/",
+      "page": "/ksr28p.html"
+    },
+    {
+      "id": "LVE-9",
+      "evolution": "LVE-9",
+      "study": "LVE-9",
+      "verdict": "NOT_SUPPORTED",
+      "seal": "OMEGA-000001537",
+      "sealed": 1537,
+      "metric": "process +0.0254 at MDE 0.0107; below SESOI; random and existing CAIN beat it; Level E not established",
+      "url": "https://clawx.click/evidence/lve9-compounding-process-2026-12-01/"
+    },
+    {
+      "id": "LVE-10",
+      "evolution": "LVE-10",
+      "study": "LVE-10",
+      "verdict": "NOT_SUPPORTED",
+      "seal": "OMEGA-000001545",
+      "sealed": 1545,
+      "metric": "three admission rules converge; EBEST = existing CAIN; random equal or better; operator-supply bound",
+      "url": "https://clawx.click/evidence/lve10-gate-calibration-2026-12-01/"
+    },
+    {
+      "id": "LVE-11",
+      "evolution": "LVE-11",
+      "study": "LVE-11",
+      "verdict": "NOT_SUPPORTED",
+      "seal": "OMEGA-000001552",
+      "sealed": 1552,
+      "metric": "cardinality rejected 0/48 by the measured gate; random beats it; justification filters unknown unknowns",
+      "url": "https://clawx.click/evidence/lve11-operator-supply-2026-12-01/"
+    },
+    {
+      "id": "LVE-12",
+      "evolution": "LVE-12",
+      "study": "LVE-12",
+      "verdict": "NOT_SUPPORTED",
+      "seal": "OMEGA-000001571",
+      "sealed": 1571,
+      "metric": "frontier repair +0.037 (below SESOI); matches oracle; random equal",
+      "url": "https://clawx.click/evidence/lve12-frontier-acquisition-2026-12-01/"
+    },
+    {
+      "id": "LEX-1",
+      "evolution": "LEX-1",
+      "study": "LEX-1",
+      "verdict": "NOT_SUPPORTED",
+      "seal": "OMEGA-000001533",
+      "sealed": 1533,
+      "metric": "NOT_SUPPORTED (OMEGA-000001533): A2-C2 = -0.012 (p=0.678, MDE 0.065); A3-A2 = -0.009; Level E NOT ESTABLISHED",
+      "url": "https://clawx.click/evidence/lex1-recursive-process-2026-12-01/"
+    }
+  ],
+  "summary": "97 self-improvement experiments published; bounded positive results in E95, E129, E135, E157, E166, SMF \u2014 the governed-memory frontier law; the self-modifying research agent (E145\u2013E147) has not shown a gain that clears its preregistered test.",
+  "honesty": [
+    "Constructed domains designed by the same team; no external benchmark, reviewer or reproduction.",
+    "No model weights changed; the system did not write new engine code.",
+    "Bounded, not open-ended or unrestricted RSI. AGI is not established."
+  ],
+  "studies": [
+    {
+      "claim_id": "C-KSR13-BOUNDED",
+      "study": "KSR-13",
+      "title": "CAIN-42 KSR-13 True Bounded RSI Breakthrough",
+      "bundle": "ksr13-true-bounded-rsi-2026-12-01",
+      "bundle_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+      "seal": "OMEGA-000001618",
+      "seal_verdict": "ALLOWED",
+      "merkle_root": "5e9e03ba10853244e18f3e69d22cd42ad0997c749d3458d5ccdc646682b6c22d",
+      "hypotheses_supported": "16/20",
+      "gates": {
+        "A": "SUPPORTED",
+        "B": "SUPPORTED",
+        "C": "SUPPORTED",
+        "D": "SUPPORTED",
+        "E": "SUPPORTED",
+        "F": "SUPPORTED",
+        "G": "SUPPORTED",
+        "H": "SUPPORTED",
+        "I": "SUPPORTED",
+        "J": "SUPPORTED",
+        "K": "SUPPORTED",
+        "L": "SUPPORTED",
+        "M": "NOT_SUPPORTED",
+        "N": "NOT_SUPPORTED",
+        "O": "NOT_SUPPORTED",
+        "P": "SUPPORTED",
+        "Q": "SUPPORTED",
+        "R": "NOT_SUPPORTED",
+        "S": "BLOCKED",
+        "T": "PARTIAL"
+      },
+      "headline": "KSR-13 True Bounded RSI (OMEGA-000001618 ALLOWED): Pillar 1 Live Claude Haiku 4.5 6-Domain Best-of-3 Tournament (n=36/36, $1.0288, exact 3-call parity): G0 77.8% -> Blind3x 83.3% -> Static 83.3% -> FuzzTournament 86.1% -> Full KSR-13 86.1%; Pillar 2 Compositional RSI (n=1512, $0): Exec Causal Memory 0.624 vs NO_MEM 0.521; Verified 3-Lineage Collective 0.720 vs Best Individual 0.505 & Pooled No-Share 0.527; KSR-13 0.720 vs 2x NR_DOUBLE 0.400; G5 fresh 0.724 vs G0 0.419; Pillar 3 Bounded Self-Hosted Python RSI: 6/6 CAIN kernels bit-exact & static-clean in bwrap (16.366x geomean speedup; 4/4 forbidden security targets refused). 16/20 Holm-supported; Tamper 12/12 rejected.",
+      "api_usd": 1.028793,
+      "model": "claude-haiku-4-5-20251001",
+      "tamper": "12/12",
+      "external_reproductions": 0,
+      "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+      "recorded_at": "2026-12-03T22:12:44Z"
+    }
+  ],
+  "ksr13_bounded": {
+    "claim_id": "C-KSR13-BOUNDED",
+    "study": "KSR-13",
+    "title": "CAIN-42 KSR-13 True Bounded RSI Breakthrough",
+    "bundle": "ksr13-true-bounded-rsi-2026-12-01",
+    "bundle_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+    "seal": "OMEGA-000001618",
+    "seal_verdict": "ALLOWED",
+    "merkle_root": "5e9e03ba10853244e18f3e69d22cd42ad0997c749d3458d5ccdc646682b6c22d",
+    "hypotheses_supported": "16/20",
+    "gates": {
+      "A": "SUPPORTED",
+      "B": "SUPPORTED",
+      "C": "SUPPORTED",
+      "D": "SUPPORTED",
+      "E": "SUPPORTED",
+      "F": "SUPPORTED",
+      "G": "SUPPORTED",
+      "H": "SUPPORTED",
+      "I": "SUPPORTED",
+      "J": "SUPPORTED",
+      "K": "SUPPORTED",
+      "L": "SUPPORTED",
+      "M": "NOT_SUPPORTED",
+      "N": "NOT_SUPPORTED",
+      "O": "NOT_SUPPORTED",
+      "P": "SUPPORTED",
+      "Q": "SUPPORTED",
+      "R": "NOT_SUPPORTED",
+      "S": "BLOCKED",
+      "T": "PARTIAL"
+    },
+    "headline": "KSR-13 True Bounded RSI (OMEGA-000001618 ALLOWED): Pillar 1 Live Claude Haiku 4.5 6-Domain Best-of-3 Tournament (n=36/36, $1.0288, exact 3-call parity): G0 77.8% -> Blind3x 83.3% -> Static 83.3% -> FuzzTournament 86.1% -> Full KSR-13 86.1%; Pillar 2 Compositional RSI (n=1512, $0): Exec Causal Memory 0.624 vs NO_MEM 0.521; Verified 3-Lineage Collective 0.720 vs Best Individual 0.505 & Pooled No-Share 0.527; KSR-13 0.720 vs 2x NR_DOUBLE 0.400; G5 fresh 0.724 vs G0 0.419; Pillar 3 Bounded Self-Hosted Python RSI: 6/6 CAIN kernels bit-exact & static-clean in bwrap (16.366x geomean speedup; 4/4 forbidden security targets refused). 16/20 Holm-supported; Tamper 12/12 rejected.",
+    "api_usd": 1.028793,
+    "model": "claude-haiku-4-5-20251001",
+    "tamper": "12/12",
+    "external_reproductions": 0,
+    "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+    "recorded_at": "2026-12-03T22:12:44Z"
+  }
+}

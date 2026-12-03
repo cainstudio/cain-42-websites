@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.r6ev.snapshot.v1",
+ "study": "R6-EVIDENCE",
+ "title": "The rung-6 plateau is an evidence-quantity limit",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "R6_EVIDENCE_LIMITED",
+ "seal": "OMEGA-000001326",
+ "seal_number": 1326,
+ "sealed": true,
+ "merkle_root": "4fe14e97969d7cc609c37386dd2ede54d9b3b0bac3a4dde3e1fae47a67654998",
+ "bundle": "https://clawx.click/evidence/rsi-r6-evidence-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rsi-r6-evidence-2026-12-01/verify_r6ev_offline.py",
+ "verifier_checks": "record-level; phases and finding recomputed from rows",
+ "tamper": "n/a",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "phase0": {
+  "verdict": "PARTIAL",
+  "base": 0.7378125,
+  "comp": 0.87625,
+  "gain": 0.1384375,
+  "exact": "16/32",
+  "abstained": "9/32",
+  "partition_correct": "20/23",
+  "hypotheses": {
+   "H1": true,
+   "H2": false,
+   "H3": false,
+   "H4": true,
+   "H5": false
+  }
+ },
+ "phase1": {
+  "verdict": "PARTIAL",
+  "base": 0.7278125,
+  "sealed": {
+   "passive": 0.85625,
+   "random": 0.96234375,
+   "active": 0.9321875
+  },
+  "gain": {
+   "passive": 0.12843749999999998,
+   "random": 0.23453125000000008,
+   "active": 0.20437499999999997
+  },
+  "exact": {
+   "passive": 14,
+   "random": 25,
+   "active": 20
+  },
+  "correct": {
+   "passive": 20,
+   "random": 28,
+   "active": 28
+  },
+  "hypotheses": {
+   "H1": true,
+   "H2": false,
+   "H3": false,
+   "H4": true,
+   "H5": true
+  }
+ },
+ "finding": "The rung-6 plateau is an evidence-quantity/identifiability limit, not a selection-policy limit. A confirmatory partition rule gains +0.138 but abstains 9/32 and misses one salt. Active selection of informative rows gains +0.204, but 60 random extra labels gain +0.235 and reach 25/32 exact (active 20/32). Random extra evidence beats the smarter experiment design.",
+ "limits": [
+  "constructed 10-bit boolean families; two salts",
+  "active/random extra-label arms use 60 oracle labels; the label cost is not priced",
+  "no external reviewer; 0 model calls"
+ ]
+}

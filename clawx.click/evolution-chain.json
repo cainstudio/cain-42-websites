@@ -1,0 +1,541 @@
+{
+  "entity": "FIRME AI CORPORATION",
+  "evolutions": [
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": false,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "UNKNOWN",
+      "9_published_to_clawx": true,
+      "evolution": "E148",
+      "prereg_files": [
+        "preregistration.json"
+      ],
+      "published_bundle": "e148-confirmatory-rsi-2026-11-22",
+      "raw_sample": [],
+      "running_now": false,
+      "source_paths": [
+        "scripts/evolution148"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "",
+      "verifier_files": [
+        "offline_verifier/verify_e148_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "UNKNOWN",
+      "9_published_to_clawx": true,
+      "evolution": "E149",
+      "prereg_files": [
+        "prereg_commit.json",
+        "preregistration.json"
+      ],
+      "published_bundle": "e149-replication-2026-11-22",
+      "raw_sample": [
+        "raw/blocks.jsonl",
+        "raw/reproduction_blocks.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "scripts/evolution149"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "",
+      "verifier_files": [
+        "offline_verifier_verify_e149_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "UNKNOWN",
+      "9_published_to_clawx": true,
+      "evolution": "E150",
+      "prereg_files": [
+        "preregistration.json"
+      ],
+      "published_bundle": "e150-recursive-research-2026-11-22",
+      "raw_sample": [
+        "raw/rows.jsonl",
+        "raw_replication/rows.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "scripts/evolution150"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "",
+      "verifier_files": [
+        "verify_e150_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E158",
+      "prereg_files": [
+        "bundle/hypothesis_preregistration.json",
+        "hypothesis_preregistration.json"
+      ],
+      "published_bundle": "e158-unified-superorganism-2026-11-23",
+      "raw_sample": [
+        "agent_contributions.jsonl",
+        "anthropic_request_ledger.jsonl",
+        "bundle/agent_contributions.jsonl",
+        "bundle/anthropic_request_ledger.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e158",
+        "scripts/evolution158"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "PARTIAL",
+      "verifier_files": [
+        "bundle/verify_e158_offline.py",
+        "verify_e158_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E159",
+      "prereg_files": [
+        "bundle/hypothesis_preregistration.json",
+        "hypothesis_preregistration.json"
+      ],
+      "published_bundle": "e159-meta-rsi-superorganism-2026-11-23",
+      "raw_sample": [
+        "anthropic_request_ledger.jsonl",
+        "bundle/anthropic_request_ledger.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e159",
+        "scripts/evolution159"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "PARTIAL",
+      "verifier_files": [
+        "bundle/verify_e159_offline.py",
+        "verify_e159_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E160",
+      "prereg_files": [
+        "bundle/hypothesis_preregistration.json",
+        "hypothesis_preregistration.json"
+      ],
+      "published_bundle": "e160-wallbreaker-superorganism-2026-11-23",
+      "raw_sample": [
+        "anthropic_request_ledger.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e160",
+        "scripts/evolution160"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "PARTIAL",
+      "verifier_files": [
+        "bundle/verify_e160_offline.py",
+        "verify_e160_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": false,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E161",
+      "prereg_files": [
+        "bundle/hypothesis_preregistration.json",
+        "hypothesis_preregistration.json"
+      ],
+      "published_bundle": "e161-fullscale-superorganism-2026-11-23",
+      "raw_sample": [],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e161",
+        "scripts/evolution161"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "PARTIAL",
+      "verifier_files": [
+        "bundle/verify_e161_offline.py",
+        "verify_e161_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": false,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E162",
+      "prereg_files": [
+        "E162_HYPOTHESIS_PREREGISTRATION.json",
+        "PREREGISTRATION_FREEZE.json",
+        "bundle/E162_HYPOTHESIS_PREREGISTRATION.json",
+        "bundle/PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": "e162-generalization-2026-11-23",
+      "raw_sample": [
+        "bundle/proposer_raw.json",
+        "bundle/raw_scores_public.json",
+        "proposer_raw.json",
+        "raw_scores_public.json"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e162",
+        "scripts/evolution162"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "",
+      "verifier_files": [
+        "bundle/verify_e162_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "PUBLISHED_ARCHIVE_ONLY_LOCAL_ARTIFACTS_ABSENT",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": false,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E163",
+      "prereg_files": [
+        "E163_PREREGISTRATION.json",
+        "E163_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": "e163-recursive-generalization-2026-11-24",
+      "raw_sample": [
+        "raw/baseline_scores.jsonl",
+        "raw/campaigns.jsonl",
+        "raw/causal.jsonl",
+        "raw/collective.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e163",
+        "scripts/evolution163"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "INCONCLUSIVE",
+      "verifier_files": [
+        "verify_e163_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "PUBLISHED_ARCHIVE_ONLY_LOCAL_ARTIFACTS_ABSENT",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E164",
+      "prereg_files": [
+        "E164_PREREGISTRATION.json",
+        "E164_PREREGISTRATION_ERRATA.json",
+        "E164_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": "e164-preregistered-integration-2026-11-24",
+      "raw_sample": [
+        "raw/genomes.jsonl",
+        "raw/integration.jsonl",
+        "raw/transfer.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e164",
+        "scripts/evolution164"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "INCONCLUSIVE",
+      "verifier_files": [
+        "verify_e164_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "PUBLISHED_ARCHIVE_ONLY_LOCAL_ARTIFACTS_ABSENT",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E165",
+      "prereg_files": [
+        "E165_PREREGISTRATION.json",
+        "E165_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": "e165-self-improver-breakthrough-2026-11-24",
+      "raw_sample": [
+        "raw/sealed.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e165",
+        "scripts/evolution165"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "PARTIAL",
+      "verifier_files": [
+        "verify_e165_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E166",
+      "prereg_files": [
+        "E166_PREREGISTRATION.json",
+        "E166_PREREGISTRATION_FREEZE.json",
+        "bundle/E166_PREREGISTRATION.json",
+        "bundle/E166_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": "e166-generalization-firewall-2026-11-24",
+      "raw_sample": [
+        "bundle/raw/campaign_00/adversarial.jsonl",
+        "bundle/raw/campaign_00/diagnosis_train.jsonl",
+        "bundle/raw/campaign_00/retention.jsonl",
+        "bundle/raw/campaign_00/sealed.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e166",
+        "scripts/evolution166"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "PARTIAL",
+      "verifier_files": [
+        "bundle/verify_e166_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E167",
+      "prereg_files": [
+        "E167_PREREGISTRATION.json",
+        "E167_PREREGISTRATION_FREEZE.json",
+        "bundle/E167_PREREGISTRATION.json",
+        "bundle/E167_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": "e167-written-vs-chosen-2026-11-24",
+      "raw_sample": [
+        "E167_API_LEDGER.jsonl",
+        "bundle/E167_API_LEDGER.jsonl",
+        "bundle/raw/campaign_00/adversarial.jsonl",
+        "bundle/raw/campaign_00/diagnosis_train.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e167",
+        "scripts/evolution167"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "INCONCLUSIVE",
+      "verifier_files": [
+        "bundle/verify_e167_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "MATCH",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": true,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": true,
+      "7_replicated_artifact_exists": true,
+      "8_promotion_status": "NOT_PROMOTED_OR_PARTIAL",
+      "9_published_to_clawx": true,
+      "evolution": "E168",
+      "prereg_files": [
+        "E168_PREREGISTRATION.json",
+        "E168_PREREGISTRATION_FREEZE.json",
+        "bundle/E168_PREREGISTRATION.json",
+        "bundle/E168_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": "e168-generalization-firewall-2026-11-24",
+      "raw_sample": [
+        "E168_API_LEDGER.jsonl",
+        "bundle/raw/campaign_00/adversarial.jsonl",
+        "bundle/raw/campaign_00/sealed.jsonl",
+        "bundle/raw/mcpgate_log.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e168",
+        "scripts/evolution168"
+      ],
+      "studio_mirror_exists": true,
+      "verdict_note": "PARTIAL",
+      "verifier_files": [
+        "bundle/verify_e168_offline.py"
+      ]
+    },
+    {
+      "10_published_matches_repo": "UNPUBLISHED",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": false,
+      "4_evidence_complete": false,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": false,
+      "7_replicated_artifact_exists": false,
+      "8_promotion_status": "NOT_RUN",
+      "9_published_to_clawx": false,
+      "evolution": "E169",
+      "prereg_files": [
+        "E169_PREREGISTRATION.json",
+        "E169_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": null,
+      "raw_sample": [
+        "E169_API_LEDGER.jsonl",
+        "raw/mcpgate_log.jsonl"
+      ],
+      "running_now": false,
+      "source_paths": [
+        "cain/cain2027/e169",
+        "scripts/evolution169"
+      ],
+      "studio_mirror_exists": false,
+      "verdict_note": "PREREGISTERED_ONLY_INCOMPLETE",
+      "verifier_files": []
+    },
+    {
+      "10_published_matches_repo": "UNPUBLISHED",
+      "1_source_exists": true,
+      "2_preregistration_exists": true,
+      "3_executed": true,
+      "4_evidence_complete": false,
+      "5_raw_results_available": true,
+      "6_offline_verifier_exists": false,
+      "7_replicated_artifact_exists": false,
+      "8_promotion_status": "RUNNING_IN_PROGRESS",
+      "9_published_to_clawx": false,
+      "evolution": "E170",
+      "prereg_files": [
+        "E170_PREREGISTRATION.json",
+        "E170_PREREGISTRATION_FREEZE.json"
+      ],
+      "published_bundle": null,
+      "raw_sample": [
+        "raw/mcpgate_log.jsonl",
+        "raw/meta_test/episodes.jsonl",
+        "raw/meta_test/rows.jsonl"
+      ],
+      "running_now": true,
+      "source_paths": [
+        "cain/cain2027/e170",
+        "scripts/evolution170"
+      ],
+      "studio_mirror_exists": false,
+      "verdict_note": "ACTIVELY_RUNNING_DO_NOT_CITE",
+      "verifier_files": []
+    }
+  ],
+  "generated_at": "2026-11-24T11:34:12Z",
+  "git_branch": "evolution-79",
+  "git_head": "e5d7b193f80f8d8a16b9a8181738daf89c5ceb31",
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "latest_completed_evolution": "E168",
+  "latest_preregistered_incomplete": "E169",
+  "latest_running_experiment": "E170 (PID active, /root/.cain-e170/run.sh; undisturbed)",
+  "latest_sealed_bundle": "e168-generalization-firewall-2026-11-24",
+  "schema": "cain42.e171.evolution_chain.v1",
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  },
+  "working_tree_dirty_files": 6975
+}

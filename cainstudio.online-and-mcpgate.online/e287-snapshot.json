@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e287.snapshot.v1",
+ "evolution": "E287",
+ "parent_evolution": "E282",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T15:02:27Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "late_collusion_consensus": 0,
+  "late_collusion_honest_anchor": 22,
+  "late_collusion_q3": 22,
+  "all_rows_consensus": 0,
+  "all_rows_honest_anchor": 22,
+  "all_rows_q3": 22,
+  "bad_anchor_static": 0,
+  "bad_anchor_all_rows": 0,
+  "anchor_per_label_q3": 1.4661016949152543,
+  "false_accepts": {
+   "protocol": 6,
+   "independent": 8
+  },
+  "false_accept_world": 16419414673810249920,
+  "active_labels": 29.5,
+  "random_labels": 50.375,
+  "episodes": 1152,
+  "sealed_worlds": 48,
+  "cells": 24,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_static_baseline": "SUPPORTED",
+  "H2_late_collusion_suppresses_proof": "SUPPORTED",
+  "H3_honest_anchor_restores_proof": "SUPPORTED",
+  "H4_total_collusion": "SUPPORTED",
+  "H5_no_false_accept": "NOT_SUPPORTED",
+  "H6_single_anchor_is_a_denial_point": "SUPPORTED",
+  "H7_anchor_quorum_restores_liveness": "SUPPORTED",
+  "H8_quorum_under_static_collusion": "SUPPORTED",
+  "H9_active_advantage": "SUPPORTED",
+  "H10_replication": "SUPPORTED"
+ },
+ "seal": "OMEGA-000000243",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d6f1aa8a2f3b6bfa829a57bf536ba001347cb288204e538837431f14150810b6",
+ "bundle": "https://clawx.click/evidence/e287-adaptive-collusion-2026-11-25/",
+ "verifier_checks": "22/22",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; not an external benchmark",
+  "same team wrote worlds, strategies, anchors, learner and verifier",
+  "the audit_target and all_rows strategies lie on every row of the relevant phase; a subtler adversary is not tested",
+  "the single bad anchor lies on a fixed 20% set; a fully inverted anchor could only add abstention, and is not tested",
+  "the three-anchor quorum assumes at most one bad anchor and the anchors share a provenance; in reality they may not be independent",
+  "labels only; no tool execution, no network, no physical effect",
+  "0 model calls, 0 API spend, 0 weights trained",
+  "external reviewer NOT OBTAINED",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

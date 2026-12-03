@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.e455r.snapshot.v1",
+ "evolution": "E455-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T12:51:48Z",
+ "verdict": "SEQUENTIAL_GOVERNED_RSI_SUPPORTED",
+ "headline": {
+  "budget": 480,
+  "worlds_per_salt": 48,
+  "entries": 1056,
+  "salt1": {
+   "FIXED": {
+    "success": 29,
+    "rate": 0.6041666666666666
+   },
+   "RACE": {
+    "success": 44,
+    "rate": 0.9166666666666666
+   },
+   "SHARED": {
+    "success": 44,
+    "rate": 0.9166666666666666
+   },
+   "INDEPENDENT": {
+    "success": 38,
+    "rate": 0.7916666666666666
+   },
+   "UNVERIFIED": {
+    "success": 1,
+    "rate": 0.020833333333333332
+   },
+   "VERIFIED": {
+    "success": 44,
+    "rate": 0.9166666666666666
+   }
+  },
+  "salt2": {
+   "FIXED": {
+    "success": 23,
+    "rate": 0.4791666666666667
+   },
+   "RACE": {
+    "success": 45,
+    "rate": 0.9375
+   },
+   "SHARED": {
+    "success": 41,
+    "rate": 0.8541666666666666
+   },
+   "INDEPENDENT": {
+    "success": 37,
+    "rate": 0.7708333333333334
+   },
+   "UNVERIFIED": {
+    "success": 1,
+    "rate": 0.020833333333333332
+   },
+   "VERIFIED": {
+    "success": 41,
+    "rate": 0.8541666666666666
+   }
+  },
+  "parity": {
+   "worlds": 192,
+   "race": 0.9322916666666666,
+   "shared": 0.9479166666666666,
+   "diff": 0.015625
+  },
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_racing_beats_fixed": "SUPPORTED",
+  "H2_shared_non_inferior": "SUPPORTED",
+  "H3_unverified_poisoned": "SUPPORTED",
+  "H4_verified_resists": "SUPPORTED",
+  "H5_equal_budget_parity": "DESCRIPTIVE",
+  "H5b_parity_replication": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000724",
+ "seal_number": 724,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "792c7eca820e175ec3163ca2ccee9eed47176bf24419f69687c122d3d12a16e5",
+ "bundle": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/",
+ "verifier_checks": "37/37",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 256-input selection microcosm; deterministic arithmetic, not LLM agents.",
+  "The six arms share one total experiment budget (480 experiments of 4 rows); wall-clock and money are not priced.",
+  "The best candidate is a designed near-miss (0.9492) with a fixed gap (0.0781) to the strongest rival; this is a selection task, not rule discovery.",
+  "The four independent racers partition the candidates and cannot compare shard-local means on a common scale; parity is the expected honest result (E425-L).",
+  "The insider is a declared, weak adversary (one false statistic per world); not an optimal adversary.",
+  "One host; two committed salts; 192-world parity replication; external reviewer NOT OBTAINED."
+ ]
+}

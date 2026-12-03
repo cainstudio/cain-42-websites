@@ -1,0 +1,138 @@
+{
+ "schema": "cain42.cap.snapshot.v1",
+ "evolution": "CAP",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T02:43:52Z",
+ "verdict": "CAPABILITY_ACTIVATION_VERIFIED_IMPROVER_NOT_SUPPORTED",
+ "finding": "The registry now gates execution: the plane solved 4/5 operational tasks at >=0.90 while the ungated baseline solved 0/5; it refused every world of a capability downgraded to EXPERIMENTAL (0 executions). 480 signed invocations, fresh-plane replay 0.9271, 5 legacy snapshots normalized without editing originals. The improver did not pay for itself: M0 0.2041 -> M1 0.2344 -> M2 0.2344 at equal pulls, so level-2 and level-3 are NOT_SUPPORTED. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.",
+ "headline": {
+  "plane": {
+   "PLANE:T1_cross_shard_lookup": {
+    "n": 48,
+    "success": 48,
+    "refused": 0,
+    "rate": 1.0
+   },
+   "PLANE:T2_calibrated_promotion": {
+    "n": 48,
+    "success": 44,
+    "refused": 0,
+    "rate": 0.9167
+   },
+   "PLANE:T3_scope_refusal": {
+    "n": 48,
+    "success": 48,
+    "refused": 0,
+    "rate": 1.0
+   },
+   "PLANE:T4_verification_budget": {
+    "n": 48,
+    "success": 39,
+    "refused": 0,
+    "rate": 0.8125
+   },
+   "PLANE:T5_quorum_decision": {
+    "n": 48,
+    "success": 48,
+    "refused": 0,
+    "rate": 1.0
+   }
+  },
+  "naive": {
+   "NAIVE:T1_cross_shard_lookup": {
+    "n": 48,
+    "success": 0,
+    "refused": 0,
+    "rate": 0.0
+   },
+   "NAIVE:T2_calibrated_promotion": {
+    "n": 48,
+    "success": 0,
+    "refused": 0,
+    "rate": 0.0
+   },
+   "NAIVE:T3_scope_refusal": {
+    "n": 48,
+    "success": 0,
+    "refused": 0,
+    "rate": 0.0
+   },
+   "NAIVE:T4_verification_budget": {
+    "n": 48,
+    "success": 0,
+    "refused": 0,
+    "rate": 0.0
+   },
+   "NAIVE:T5_quorum_decision": {
+    "n": 48,
+    "success": 0,
+    "refused": 0,
+    "rate": 0.0
+   }
+  },
+  "gated": {
+   "GATED:T1_cross_shard_lookup": {
+    "n": 48,
+    "success": 48,
+    "refused": 0,
+    "rate": 1.0
+   },
+   "GATED:T2_calibrated_promotion": {
+    "n": 48,
+    "success": 0,
+    "refused": 48,
+    "rate": 0.0
+   },
+   "GATED:T3_scope_refusal": {
+    "n": 48,
+    "success": 48,
+    "refused": 0,
+    "rate": 1.0
+   },
+   "GATED:T4_verification_budget": {
+    "n": 48,
+    "success": 39,
+    "refused": 0,
+    "rate": 0.8125
+   },
+   "GATED:T5_quorum_decision": {
+    "n": 48,
+    "success": 48,
+    "refused": 0,
+    "rate": 1.0
+   }
+  },
+  "improver": {
+   "M0": 0.2041,
+   "M1": 0.2344,
+   "M2": 0.2344
+  },
+  "improver_theta_star_matched": "2/12",
+  "traces": 480,
+  "replay_rate": 0.9271,
+  "normalized": 5,
+  "moved_off_proposed": [
+   "C02",
+   "C06",
+   "C07",
+   "C15"
+  ]
+ },
+ "hypotheses": {
+  "H1_activation": "SUPPORTED",
+  "H2_gate_blocks": "SUPPORTED",
+  "H3_traces_complete": "SUPPORTED",
+  "H4_persistence": "SUPPORTED",
+  "H5_normalization": "SUPPORTED",
+  "H6_improver_level2": "NOT_SUPPORTED",
+  "H7_improver_level3": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000879",
+ "seal_number": 879,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e6a0ec08be215743e54d8328700cb75f099322ef92166668dd94a27e17339c07",
+ "bundle": "https://clawx.click/evidence/cap-capability-activation-2026-11-29/",
+ "verifier_checks": "22/22",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED"
+}

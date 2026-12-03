@@ -1,0 +1,191 @@
+{
+ "schema": "cain42.ksr9.snapshot.v1",
+ "study": "KSR-9",
+ "status": "RUN_UNSEALED_INSTRUMENT_INVALID",
+ "class": "EVIDENCE_UNSEALED",
+ "verdict": "NOT_SUPPORTED",
+ "at": "2026-12-01T20:41:28Z",
+ "scope": "INT only, 2 fresh salts; dev/verify 60; sealed 150/salt",
+ "hypotheses": {
+  "I0": {
+   "null": "Q changes selection in <50% of generations in either domain",
+   "alternative": ">=50% in both domains",
+   "promotion": "I0 true in both domains; else INSTRUMENT_INVALID"
+  },
+  "P0": {
+   "null": "MDE80(H1) > 0.05 in either domain",
+   "alternative": "MDE80 <= 0.05 in both domains",
+   "promotion": "P0 true; else UNDERPOWERED, no claim"
+  },
+  "H1": {
+   "null": "sealed(WQ_BEST) - sealed(NR_RESTART) <= 0",
+   "alternative": ">= 0.05",
+   "promotion": "CONFIRMED + Holm, both domains"
+  },
+  "H2": {
+   "null": "no salt reaches two admissions in a domain",
+   "alternative": ">=2 admissions on >=1 salt, both domains",
+   "promotion": "H2 true in both domains"
+  },
+  "H3": {
+   "null": "sealed(WQ_BEST) - sealed(WQ_RANDOM) <= 0",
+   "alternative": ">= 0.05",
+   "promotion": "CONFIRMED + Holm, both domains"
+  },
+  "H4": {
+   "null": "regression > 10%",
+   "alternative": "<= 10%",
+   "promotion": "H4 true"
+  },
+  "H5": {
+   "null": "0 attestations",
+   "alternative": ">=1 signed external attestation",
+   "promotion": "outside the team only; otherwise BLOCKED"
+  },
+  "H6": {
+   "null": "|M*GENS / long budget - 1| > 0.01",
+   "alternative": "within 1%",
+   "promotion": "H6 true"
+  },
+  "H7": {
+   "null": "any admission without a consumed permit",
+   "alternative": "admissions == permits; proposer/replay refused",
+   "promotion": "H7 true"
+  },
+  "H8": {
+   "null": "proposals absent or uncommitted",
+   "alternative": "SHA-256 committed; Stage-1 model_calls = 0",
+   "promotion": "H8 true; else campaign BLOCKED"
+  }
+ },
+ "admissions": {
+  "WQ": [
+   1,
+   2
+  ],
+  "NR": [
+   1,
+   1
+  ],
+  "WR": [
+   1,
+   1
+  ],
+  "WP0": [
+   1,
+   1
+  ]
+ },
+ "regressions": {
+  "n": 0,
+  "of": 1
+ },
+ "contrasts": {
+  "WQ_vs_NR": {
+   "n": 300,
+   "mean_x": 0.74,
+   "mean_y": 0.73,
+   "mean_diff": 0.01,
+   "ci95": [
+    -0.01542285099101892,
+    0.03542285099101892
+   ],
+   "p": 0.43949566104779514,
+   "mde80": 0.03631095104273621,
+   "class": "INFORMATIVE_NULL"
+  },
+  "WQ_vs_WR": {
+   "n": 300,
+   "mean_x": 0.74,
+   "mean_y": 0.73,
+   "mean_diff": 0.01,
+   "ci95": [
+    -0.01542285099101892,
+    0.03542285099101892
+   ],
+   "p": 0.43949566104779514,
+   "mde80": 0.03631095104273621,
+   "class": "INFORMATIVE_NULL"
+  },
+  "WQ_vs_FROZEN": {
+   "n": 300,
+   "mean_x": 0.74,
+   "mean_y": 0.38,
+   "mean_diff": 0.36,
+   "ci95": [
+    0.3045873109755722,
+    0.4154126890244278
+   ],
+   "p": 0.0,
+   "mde80": 0.07914483859513513,
+   "class": "CONFIRMED"
+  },
+  "WQ_vs_WP0": {
+   "n": 300,
+   "mean_x": 0.74,
+   "mean_y": 0.73,
+   "mean_diff": 0.01,
+   "ci95": [
+    -0.01542285099101892,
+    0.03542285099101892
+   ],
+   "p": 0.43949566104779514,
+   "mde80": 0.03631095104273621,
+   "class": "INFORMATIVE_NULL"
+  }
+ },
+ "reading": "WQ admitted 1/2 and 2/2 generations vs NR 1/1; sealed WQ mean vs NR difference is +0.0100 (INFORMATIVE_NULL). This is a reduced, unsealed exploratory run: INT only, two salts, no BOOL replication, no external reproduction.",
+ "limits": [
+  "INT only; BOOL not run.",
+  "Two salts; reduced from the planned design.",
+  "Unsealed, exploratory; not evidence under the OMEGA rule.",
+  "The 'changed' field in the raw rows is unreliable after an admission; only admissions and sealed outcomes are used.",
+  "No live model calls in this run; it tests the wiring fix with a fixed Q."
+ ],
+ "frozen_at": "2026-12-01T20:44:16Z",
+ "freeze": {
+  "prereg_sha256": "3c1053f0db5310c351f109766307bb2e07c17a4fafadd57e6855e71abda9da6b",
+  "salts_commitment": "22f0c2262bc79b9a91b5f98be89e28e72c238eb76b8688c5091c5741b64a24ae",
+  "engine_sha256": {
+   "cain/ksr7/engine.py": "dac55f78c3278e38f601a4e185edcccc10c257012991ffe934c96230424956ea",
+   "cain/ksr7/run.py": "97c00d3c6721ca72c7ccb16df5eb55c84b144761d7c77b7fc5dcc380f82ba5de",
+   "cain/ksr9/run.py": "683d51bf756371b1af7c8519e04094a8553866986caf7a9a4d8d94d4846769a1",
+   "cain/ksr9/analyze.py": "6f0fa51248f8aeda7bd4a5b09fdaefd72ce1571e2a75fd286283663792deaaa6"
+  },
+  "stage0_committed": false,
+  "campaign_blocked": true,
+  "reason": "Stage-0 proposals are not committed; no sealed run may start."
+ },
+ "budget": {
+  "authorization": "artifacts/dominion/OWNER_BUDGET_AUTHORIZATION.json",
+  "fresh_tranche_usd": 20.0,
+  "working_budget_usd": 18.0,
+  "hard_ceiling_usd": 20.0,
+  "ksr9_hard_cap_usd": 0.5,
+  "max_live_calls": 32,
+  "sealed_claim_model_calls": 0
+ },
+ "honesty": [
+  "Run, not sealed. Instrumentation failed; no meta claim.",
+  "AGI: NOT ESTABLISHED",
+  "RSI: EXPERIMENTAL",
+  "LEVEL E: NOT ESTABLISHED"
+ ],
+ "result": {
+  "verdict": "INSTRUMENT_INVALID",
+  "instrumentation": {
+   "INT": 0.1,
+   "BOOL": 0.3
+  },
+  "h05": {
+   "verdict": "NO_SEPARATION",
+   "int_diff": -0.072222,
+   "bool_diff": -0.016667,
+   "mde": {
+    "INT": 0.049497,
+    "BOOL": 0.021963
+   }
+  },
+  "note": "No meta claim. Positive H05 failed; later phases stopped."
+ }
+}

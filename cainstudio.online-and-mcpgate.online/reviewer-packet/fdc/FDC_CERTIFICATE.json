@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.fdc.certificate.v1",
+ "evolution": "FDC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "created_at": "2026-11-28T22:17:20Z",
+ "scope_root": "8b6fcb3f47cf168ae4dc65994249ffc28d16f8e7c0a4d42dd13c744aa9d76f34",
+ "counts": {
+  "members": 5,
+  "supported": 4,
+  "negatives": 1,
+  "all_valid": true
+ },
+ "negatives": [
+  "NFC"
+ ],
+ "members": [
+  {
+   "short": "CFS",
+   "name": "e465-cfs-calibrated-forecast-2026-11-28",
+   "verdict": "CALIBRATED_FORECAST_SUPPORTED",
+   "seal_label": "OMEGA-000000803",
+   "seal_number": 803,
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "94de42eea2ac3a9e56373d5b7650d15b9315a7424a1a8ff08c80daf2d25fb768",
+   "auditor_exit": 0,
+   "auditor_output_sha256": "79142f47272e9ca8028d65c768bf9ac0058c58a56c40097ce6272e1cf386bce1"
+  },
+  {
+   "short": "NFC",
+   "name": "e466-nfc-nonstationary-forecast-2026-11-28",
+   "verdict": "NOT_SUPPORTED",
+   "seal_label": "OMEGA-000000811",
+   "seal_number": 811,
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "57bb4a084da09cf86da6a6d8fc1a9bbd3ff4be788bd0533597070de5602be20d",
+   "auditor_exit": 0,
+   "auditor_output_sha256": "2f771e5251625e4b5b1bb4882ed74409eba0b88db11d3092ff0694f79e4683e1"
+  },
+  {
+   "short": "CFI",
+   "name": "cfi-conformal-forecast-2026-11-29",
+   "verdict": "CONFORMAL_FORECAST_SUPPORTED",
+   "seal_label": "OMEGA-000000818",
+   "seal_number": 818,
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "145c4a86a78300266c8c406ec639d1a4d79181be2567a5f6b6200d8f05bc8c5a",
+   "auditor_exit": 0,
+   "auditor_output_sha256": "92aa9574cd7a7467872835ac57870aef447e0289e1a8ebb63c2f11b4882a1072"
+  },
+  {
+   "short": "ADA",
+   "name": "ada-adaptive-conformal-2026-11-29",
+   "verdict": "ADAPTIVE_CONFORMAL_SUPPORTED",
+   "seal_label": "OMEGA-000000820",
+   "seal_number": 820,
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "43c28d36eeb024fd43ddacb5b8d5f2813c1923be70e55944b80dcae472406009",
+   "auditor_exit": 0,
+   "auditor_output_sha256": "23374dc40e430c9fcfd6aaa4a9990cd3787ed4ffe1805e22c4f71befdccf6a05"
+  },
+  {
+   "short": "RBC",
+   "name": "rbc-robust-conformal-2026-11-29",
+   "verdict": "ROBUST_CONFORMAL_SUPPORTED",
+   "seal_label": "OMEGA-000000829",
+   "seal_number": 829,
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "885e1560a7124c2e35055f5135a7e696c9c4a88f9db975c80ab1eecb47982b5a",
+   "auditor_exit": 0,
+   "auditor_output_sha256": "ce870d32f7898a9147bb494254e76aab221b26f5a53ea69ba73a7630b20b33bc"
+  }
+ ],
+ "external_review": "NOT_OBTAINED",
+ "pubkey_ed25519": "30b8db4155ea165e5b4dd315ab5ecc66727f3253979ed9adcf28e25fdbed6f24",
+ "signature": "a03a183f333e260a8d23cd61950f4e3e288853c594cf87a72bc52d82a529435818939afa84018926742d255d51898b403ee245a71e5beae22d04a6e8e6cbaf02"
+}

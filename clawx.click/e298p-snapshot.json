@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e298p.snapshot.v1",
+ "evolution": "E298-P",
+ "parent_evolution": "E296",
+ "parallel_to": "E298 (canonical index)",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T16:51:11Z",
+ "verdict": "HYPOTHESIS_SPACE_PINNING_SUPPORTED",
+ "headline": {
+  "pin_accepted_correct": 210,
+  "full_accepted_correct": 180,
+  "fail_closed": 6,
+  "pin_false": 0,
+  "pin_labels": 39.611111111111114,
+  "full_labels": 420.94444444444446,
+  "replication_pin": 204,
+  "replication_full": 183,
+  "truth_in": 432,
+  "claims": 432,
+  "decisions": 1728,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_pin_no_false": "SUPPORTED",
+  "H2_pin_ge_full": "SUPPORTED",
+  "H3_pin_cheaper": "SUPPORTED",
+  "H4_replication": "SUPPORTED",
+  "H5_checkpoint_resume": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000259",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1ff16cbf9fe857dcef3ea34170faba0410d6eed2a64b5116aa01dbbc573742a8",
+ "bundle": "https://clawx.click/evidence/e298-pinning-depth-2026-11-25/",
+ "verifier_checks": "48/48",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed worlds; three grammar classes including a five-term grammar; one random liar and one boundary-targeted liar",
+  "24 worlds per grammar per salt; 432 claims; 1,728 arm decisions",
+  "sound enumeration can cap; every cap or budget stop fails closed (no accepted rule)",
+  "truth is used only for scoring and for the reported truth-in-surviving-set check",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, enumerator and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

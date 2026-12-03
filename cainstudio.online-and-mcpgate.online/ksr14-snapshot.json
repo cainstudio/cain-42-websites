@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.ksr14.snapshot.v1",
+ "study": "KSR-14",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "sealed": false,
+ "class": "UNSEALED_EVIDENCE",
+ "verdict": "NOT_SUPPORTED",
+ "powered": true,
+ "generated_at": "2026-12-01T22:26:48Z",
+ "results": {
+  "INT": {
+   "BASE": 0.41875,
+   "MINED_SHALLOW": 0.5575,
+   "RANDOM_SHALLOW": 0.4775,
+   "HUMAN_SHALLOW": 0.535,
+   "COMPUTE": 0.41875
+  },
+  "BOOL": {
+   "BASE": 0.3375,
+   "MINED_SHALLOW": 0.53375,
+   "RANDOM_SHALLOW": 0.565,
+   "HUMAN_SHALLOW": 0.47,
+   "COMPUTE": 0.3375
+  }
+ },
+ "contrasts": {
+  "INT": {
+   "MINED_vs_BASE": 0.13875,
+   "MINED_vs_RANDOM_SHALLOW": 0.08,
+   "MINED_vs_HUMAN_SHALLOW": 0.0225,
+   "MINED_vs_COMPUTE": 0.13875
+  },
+  "BOOL": {
+   "MINED_vs_BASE": 0.19625,
+   "MINED_vs_RANDOM_SHALLOW": -0.03125,
+   "MINED_vs_HUMAN_SHALLOW": 0.06375,
+   "MINED_vs_COMPUTE": 0.19625
+  }
+ },
+ "mde": {
+  "INT": 0.042809,
+  "BOOL": 0.043286
+ },
+ "headline": "KSR-14 (unsealed, powered): at fixed 2-step operator depth, mined content beats baseline and 2x compute in both domains (+0.139 INT / +0.196 BOOL) but the content effect is domain-specific: +0.080 vs random on INT, -0.031 on BOOL. No stable general advantage. MDE 0.043.",
+ "external_reproduction": 0,
+ "limits": [
+  "constructed DSL",
+  "4 salts",
+  "mined from development solve paths",
+  "no external reviewer"
+ ]
+}

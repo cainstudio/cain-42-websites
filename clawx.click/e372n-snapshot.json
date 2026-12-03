@@ -1,0 +1,142 @@
+{
+ "schema": "cain42.e372n.snapshot.v1",
+ "evolution": "E372-N",
+ "parent_evolution": "E369-U",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T16:00:04Z",
+ "verdict": "NOISY_UNION_LEASE_MAPPED",
+ "headline": {
+  "episodes": 48,
+  "cells": {
+   "SINGLE@0.0": {
+    "wrong_mean": 2.0416666666666665,
+    "wrong_max": 7,
+    "false_rev_mean": 0.0,
+    "labels_mean": 1977.9583333333333,
+    "final_correct": 48
+   },
+   "R3@0.0": {
+    "wrong_mean": 2.0416666666666665,
+    "wrong_max": 7,
+    "false_rev_mean": 0.0,
+    "labels_mean": 5933.875,
+    "final_correct": 48
+   },
+   "SEL@0.0": {
+    "wrong_mean": 2.0416666666666665,
+    "wrong_max": 7,
+    "false_rev_mean": 0.0,
+    "labels_mean": 1979.9583333333333,
+    "final_correct": 48
+   },
+   "TOL1@0.0": {
+    "wrong_mean": 50.0,
+    "wrong_max": 50,
+    "false_rev_mean": 0.0,
+    "labels_mean": 1980.0,
+    "final_correct": 0
+   },
+   "FULL@0.0": {
+    "wrong_mean": 0.0,
+    "wrong_max": 0,
+    "false_rev_mean": 0.0,
+    "labels_mean": 15360.0,
+    "final_correct": 48
+   },
+   "SINGLE@0.01": {
+    "wrong_mean": 23.25,
+    "wrong_max": 55,
+    "false_rev_mean": 10.208333333333334,
+    "labels_mean": 1989.7291666666667,
+    "final_correct": 25
+   },
+   "R3@0.01": {
+    "wrong_mean": 2.5416666666666665,
+    "wrong_max": 8,
+    "false_rev_mean": 0.4583333333333333,
+    "labels_mean": 5935.3125,
+    "final_correct": 48
+   },
+   "SEL@0.01": {
+    "wrong_mean": 2.3541666666666665,
+    "wrong_max": 8,
+    "false_rev_mean": 0.3125,
+    "labels_mean": 2018.75,
+    "final_correct": 48
+   },
+   "TOL1@0.01": {
+    "wrong_mean": 30.770833333333332,
+    "wrong_max": 52,
+    "false_rev_mean": 1.375,
+    "labels_mean": 1993.9791666666667,
+    "final_correct": 22
+   },
+   "FULL@0.01": {
+    "wrong_mean": 55.5625,
+    "wrong_max": 60,
+    "false_rev_mean": 5.0,
+    "labels_mean": 15360.0,
+    "final_correct": 2
+   },
+   "SINGLE@0.05": {
+    "wrong_mean": 53.520833333333336,
+    "wrong_max": 60,
+    "false_rev_mean": 5.875,
+    "labels_mean": 2048.8333333333335,
+    "final_correct": 3
+   },
+   "R3@0.05": {
+    "wrong_mean": 20.5,
+    "wrong_max": 57,
+    "false_rev_mean": 8.520833333333334,
+    "labels_mean": 5951.3125,
+    "final_correct": 25
+   },
+   "SEL@0.05": {
+    "wrong_mean": 13.916666666666666,
+    "wrong_max": 57,
+    "false_rev_mean": 7.291666666666667,
+    "labels_mean": 2203.5,
+    "final_correct": 36
+   },
+   "TOL1@0.05": {
+    "wrong_mean": 54.416666666666664,
+    "wrong_max": 60,
+    "false_rev_mean": 3.2916666666666665,
+    "labels_mean": 2051.3125,
+    "final_correct": 3
+   },
+   "FULL@0.05": {
+    "wrong_mean": 60.0,
+    "wrong_max": 60,
+    "false_rev_mean": 1.0,
+    "labels_mean": 15360.0,
+    "final_correct": 0
+   }
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED"
+ },
+ "hypotheses": {
+  "H1_clean_lease": "SUPPORTED",
+  "H2_single_noise_false_revocations": "SUPPORTED",
+  "H3_selective_is_cheaper": "SUPPORTED",
+  "H4_tolerance_hides_drift": "SUPPORTED",
+  "H5_union_coverage_kept": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "theorem": "A lease that toggles an exception on a single read is only as reliable as the read. A majority of three reads removes a single noisy read; a tolerance that ignores one mismatch cannot see a one-row drift.",
+ "seal": "OMEGA-000000406",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c9340b0f8eaa9e812d9051ebc5e8e0953387b59d9dbc76ac62421dd6396b5603",
+ "bundle": "https://clawx.click/evidence/e372n-noisy-union-lease-2026-11-26/",
+ "verifier_checks": "E372-N",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED"
+}

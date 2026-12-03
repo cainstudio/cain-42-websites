@@ -1,0 +1,410 @@
+{
+ "schema": "cain42.sia18c.snapshot.v1",
+ "study": "SIA-18C",
+ "title": "Streaming precision is robust; cost-aware ranking is not the lever",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "STREAMING_PRECISION_ROBUST",
+ "seal": "OMEGA-000001250",
+ "seal_number": 1250,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "96e0179058cc8fdec79967beb8870edf793d3de40e247caccd93048f44fbef33",
+ "bundle": "https://clawx.click/evidence/sia18c-cost-aware-streaming-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/sia18c-cost-aware-streaming-2026-11-30/verify_sia18c_offline.py",
+ "verifier_checks": "26/26",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T19:24:50Z",
+ "hypotheses": {
+  "H1_base_precision_win_replicates": true,
+  "H2_cost_aware_ranking_does_not_help": true,
+  "H3_no_difference_under_uniform_cost": true,
+  "H4_adversarial_order_barely_matters": true,
+  "H5_bursty_rate_barely_matters": true,
+  "H6_pilot_never_worse_on_false_discoveries": true
+ },
+ "summary": {
+  "primary": {
+   "random|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.925,
+     "false": 6.6,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.525,
+     "false": 0.25,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.525,
+     "false": 0.25,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.875,
+     "false": 6.7,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.875,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.875,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.825,
+     "false": 11.575,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.65,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.5,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 394.8
+    }
+   },
+   "random|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.75,
+     "false": 11.025,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.75,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.6,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 391.2
+    }
+   },
+   "adversarial|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 6.475,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.5,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.5,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 7.375,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.225,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.225,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.875,
+     "false": 10.725,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.075,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.175,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 398.4
+    }
+   },
+   "adversarial|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.925,
+     "false": 11.125,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.075,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.5,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 381.6
+    }
+   }
+  },
+  "replication": {
+   "random|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.875,
+     "false": 6.1,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.675,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.675,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.925,
+     "false": 6.25,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.925,
+     "false": 0.15,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.925,
+     "false": 0.15,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.75,
+     "false": 11.0,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.275,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.575,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 376.8
+    }
+   },
+   "random|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.825,
+     "false": 11.0,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.075,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.9,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 378.0
+    }
+   },
+   "adversarial|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 6.425,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.55,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.55,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.8,
+     "false": 6.7,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.325,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.325,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.725,
+     "false": 10.625,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.075,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.725,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 363.6
+    }
+   },
+   "adversarial|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 10.8,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.275,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.725,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 369.6
+    }
+   }
+  }
+ },
+ "finding": "SIA-17S's precision win replicates in the base cell (false 0.25 vs uniform 6.60 primary; 0.12 vs 6.10 replication) and holds in all eight stress cells, including adversarial arrival order and a bursty real-rate. The assumed lever is refuted: ranking by precision per unit cost LOSES recall under mixed cost (3.50 vs cost-blind 4.65 primary; 3.58 vs 4.28 replication) because cost is uncorrelated with truth here, so dividing by cost is pure bias. Precision, not cost-awareness, carries the result.",
+ "lineage": "SIA-17S streaming precision win -> SIA-18C robust under order/cost/rate; cost-aware ranking refuted.",
+ "namespace_note": "SIA-18C is its own package. Eight cells: order x cost x rate; 40 worlds per cell, two salts.",
+ "limits": [
+  "simulated Bernoulli candidates; exactly 6 real among 120",
+  "two cost levels (1x and 2x) and one budget (2,400 units)",
+  "the adversarial order places the real candidates last; other adversarial shapes untested",
+  "0 model calls; one host; no external reviewer"
+ ]
+}

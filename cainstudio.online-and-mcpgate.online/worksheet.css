@@ -1,0 +1,37 @@
+
+body.ws{ background:#eef2f7; color:#111827; }
+.ws-sheet{ max-width:900px; margin:24px auto; background:#fff; padding:44px 52px;
+  box-shadow:0 10px 40px rgba(0,0,0,.12); border-radius:8px; line-height:1.55; }
+.ws-head h1{ font-size:2.4rem; margin:.1em 0 .1em; color:#111827; }
+.ws-kicker{ font-size:.72rem; letter-spacing:.16em; font-weight:900; color:#be123c; margin:0 0 .4em; }
+.ws-sub{ color:#374151; margin:.2em 0 .8em; }
+.ws-status{ display:inline-block; font-size:.72rem; font-weight:900; color:#7f1d1d;
+  border:1px solid #fecaca; background:#fef2f2; padding:5px 10px; border-radius:999px; }
+.ws-block{ margin:26px 0; break-inside:avoid; }
+.ws-block h2{ font-size:1.05rem; text-transform:uppercase; letter-spacing:.06em;
+  color:#111827; border-bottom:2px solid #e5e7eb; padding-bottom:6px; margin:0 0 12px; }
+.ws-block p, .ws-block li, .ws-block dd{ color:#1f2937; }
+.ws-table, .ws-form{ width:100%; border-collapse:collapse; font-size:.95rem; }
+.ws-table th, .ws-table td, .ws-form th, .ws-form td{ border:1px solid #cbd5e1; padding:9px 10px; text-align:left; vertical-align:top; }
+.ws-table th, .ws-form th{ background:#f1f5f9; font-weight:800; width:auto; }
+.ws-form th{ width:32%; }
+.ws-form td{ height:34px; }
+.ws-flow{ display:grid; grid-template-columns:auto 1fr; gap:8px 14px; font-size:.95rem; }
+.ws-flow b{ color:#be123c; }
+.ws-claims p{ margin:.4em 0; }
+.ws-lines{ border-bottom:1px solid #94a3b8; padding-bottom:2px; }
+.ws-gloss{ display:grid; grid-template-columns:auto 1fr; gap:4px 16px; font-size:.92rem; }
+.ws-gloss dt{ font-weight:800; }
+.ws-teacher{ background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:16px 18px; }
+.ws-foot{ margin-top:30px; border-top:1px solid #e5e7eb; padding-top:14px; font-size:.82rem; color:#475569; }
+.ws-foot a{ color:#be123c; }
+.ws-print{ background:#be123c; color:#fff; border:0; border-radius:999px; padding:10px 18px; font-weight:900; cursor:pointer; }
+@media (max-width:720px){ .ws-sheet{ padding:24px 18px; margin:0; border-radius:0; } .ws-head h1{ font-size:1.8rem; } }
+@media print{
+  body.ws{ background:#fff; }
+  .ws-sheet{ box-shadow:none; margin:0; max-width:none; padding:0; border-radius:0; }
+  .ws-print{ display:none; }
+  .ws-block{ break-inside:avoid; }
+  a{ color:#111827; text-decoration:none; }
+  @page{ margin:16mm; }
+}

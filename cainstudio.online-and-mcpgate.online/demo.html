@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAIN Live Demo | Decision-Enforcement-Evidence Loop · CAIN-42 is an AGI–RSI superorganism</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    :root {
+      --bg: #090c12;
+      --surface: #111827;
+      --border: #1f2937;
+      --text: #d1d5db;
+      --text-muted: #9ca3af;
+      --accent: #38d39f;
+      --danger: #ef4444;
+      --warning: #f59e0b;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 0 20px 40px;
+    }
+    .cs-top { margin-bottom: 40px !important; }
+    
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    
+    header:not(.cs-top) {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+    
+    header p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    .loop-diagram {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+      padding: 32px;
+      background: var(--surface);
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+    
+    .loop-step {
+      padding: 16px 24px;
+      background: var(--bg);
+      border-radius: 12px;
+      text-align: center;
+      min-width: 120px;
+    }
+    
+    .loop-step .icon {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+    
+    .loop-step .label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    
+    .loop-arrow {
+      color: var(--accent);
+      font-size: 24px;
+    }
+    
+    .demo-panel {
+      background: var(--surface);
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+    
+    .demo-panel h2 {
+      font-size: 1.25rem;
+      margin-bottom: 24px;
+      color: #fff;
+    }
+    
+    .action-form {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    
+    .form-group {
+      flex: 1;
+      min-width: 200px;
+    }
+    
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    
+    .form-group select,
+    .form-group input {
+      width: 100%;
+      padding: 12px 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 1rem;
+    }
+    
+    .form-group select:focus,
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    
+    .execute-btn {
+      padding: 14px 32px;
+      background: var(--accent);
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    
+    .execute-btn:hover {
+      opacity: 0.9;
+    }
+    
+    .execute-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    
+    .result-panel {
+      padding: 24px;
+      background: var(--bg);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    
+    .result-panel.hidden {
+      display: none;
+    }
+    
+    .decision-result {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    
+    .decision-badge {
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+    
+    .decision-badge.ALLOW {
+      background: rgba(56, 211, 159, 0.15);
+      color: var(--accent);
+      border: 2px solid var(--accent);
+    }
+    
+    .decision-badge.DENY {
+      background: rgba(239, 68, 68, 0.15);
+      color: var(--danger);
+      border: 2px solid var(--danger);
+    }
+    
+    .enforcement-badge {
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .enforcement-badge.PERMIT {
+      background: rgba(56, 211, 159, 0.1);
+      color: var(--accent);
+    }
+    
+    .enforcement-badge.BLOCK {
+      background: rgba(239, 68, 68, 0.1);
+      color: var(--danger);
+    }
+    
+    .decision-details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    
+    .detail-item {
+      padding: 12px;
+      background: var(--surface);
+      border-radius: 8px;
+    }
+    
+    .detail-item .label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    
+    .detail-item .value {
+      font-family: monospace;
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+    
+    .evidence-section {
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    
+    .evidence-section h3 {
+      font-size: 1rem;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+    
+    .evidence-item {
+      padding: 12px;
+      background: var(--surface);
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-family: monospace;
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .evidence-item .label {
+      color: var(--text-muted);
+    }
+    
+    .evidence-item .value {
+      color: var(--accent);
+    }
+    
+    .loading {
+      text-align: center;
+      padding: 40px;
+      color: var(--text-muted);
+    }
+    
+    .loading::after {
+      content: '';
+      animation: dots 1.5s infinite;
+    }
+    
+    @keyframes dots {
+      0%, 20% { content: '.'; }
+      40% { content: '..'; }
+      60%, 100% { content: '...'; }
+    }
+    
+    .architecture-note {
+      margin-top: 48px;
+      padding: 24px;
+      background: var(--surface);
+      border-radius: 12px;
+      border-left: 4px solid var(--accent);
+    }
+    
+    .architecture-note h3 {
+      font-size: 1rem;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+    
+    .architecture-note p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    
+    .architecture-note code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.85rem;
+    }
+  </style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Live Demo | Decision-Enforcement-Evidence Loop · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Live Demo | Decision-Enforcement-Evidence Loop · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+  <div class="container">
+    <header>
+      <h1>CAIN Decision Loop Demo</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+      <p>Experience the CAIN enforcement and evidence layer in real-time. Propose an action, receive a decision, and inspect the verifiable evidence.</p>
+    </header>
+    
+    <div class="loop-diagram">
+      <div class="loop-step">
+        <div class="icon">🤖</div>
+        <div class="label">AGENT</div>
+      </div>
+      <div class="loop-arrow">→</div>
+      <div class="loop-step">
+        <div class="icon">📋</div>
+        <div class="label">PROPOSES</div>
+      </div>
+      <div class="loop-arrow">→</div>
+      <div class="loop-step">
+        <div class="icon">⚖️</div>
+        <div class="label">CAIN</div>
+      </div>
+      <div class="loop-arrow">→</div>
+      <div class="loop-step">
+        <div class="icon">🔒</div>
+        <div class="label">ENFORCES</div>
+      </div>
+      <div class="loop-arrow">→</div>
+      <div class="loop-step">
+        <div class="icon">📝</div>
+        <div class="label">EVIDENCE</div>
+      </div>
+    </div>
+    
+    <div class="demo-panel">
+      <h2>Propose an Action</h2>
+      <div class="action-form">
+        <div class="form-group">
+          <label for="action">Action</label>
+          <select id="action">
+            <option value="read">Read</option>
+            <option value="deploy">Deploy</option>
+            <option value="delete">Delete</option>
+            <option value="modify">Modify</option>
+            <option value="invoke">Invoke</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="resource">Resource</label>
+          <input type="text" id="resource" value="/data/public" placeholder="/data/resource">
+        </div>
+        <div class="form-group" style="flex: 0; align-self: flex-end;">
+          <button class="execute-btn" id="executeBtn" data-cain-h="h1">Execute →</button>
+        </div>
+      </div>
+      
+      <div class="result-panel hidden" id="resultPanel">
+        <div class="decision-result">
+          <div class="decision-badge" id="decisionBadge">ALLOW</div>
+          <div class="enforcement-badge" id="enforcementBadge">PERMIT</div>
+        </div>
+        
+        <div class="decision-details">
+          <div class="detail-item">
+            <div class="label">Decision ID</div>
+            <div class="value" id="decisionId">—</div>
+          </div>
+          <div class="detail-item">
+            <div class="label">Timestamp</div>
+            <div class="value" id="timestamp">—</div>
+          </div>
+          <div class="detail-item">
+            <div class="label">Policy</div>
+            <div class="value" id="policy">—</div>
+          </div>
+          <div class="detail-item">
+            <div class="label">Outcome</div>
+            <div class="value" id="outcome">—</div>
+          </div>
+        </div>
+        
+        <div class="evidence-section">
+          <h3>📋 Verifiable Evidence</h3>
+          <div class="evidence-item">
+            <span class="label">Evidence ID</span>
+            <span class="value" id="evidenceId">—</span>
+          </div>
+          <div class="evidence-item">
+            <span class="label">Evidence Hash</span>
+            <span class="value" id="evidenceHash">—</span>
+          </div>
+          <div class="evidence-item">
+            <span class="label">Auth Result</span>
+            <span class="value" id="authResult">—</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="loading hidden" id="loading">Evaluating request</div>
+    </div>
+    
+    <div class="architecture-note">
+      <h3>How This Works</h3>
+      <p>
+        When you click "Execute", a request is sent to the CAIN Decision API at 
+        <code>POST /api/v1/decision</code>. The decision engine evaluates the action 
+        against OPA policy rules, determines ALLOW or DENY, and returns the enforcement 
+        action (PERMIT or BLOCK). The complete decision record is then stored as 
+        tamper-evident evidence in the WORM-protected evidence store, including a 
+        cryptographic hash for integrity verification.
+      </p>
+    </div>
+  </div>
+  
+  <script>
+    async function executeDecision() {
+      const btn = document.getElementById('executeBtn');
+      const resultPanel = document.getElementById('resultPanel');
+      const loading = document.getElementById('loading');
+      
+      btn.disabled = true;
+      resultPanel.classList.add('hidden');
+      loading.classList.remove('hidden');
+      
+      const action = document.getElementById('action').value;
+      const resource = document.getElementById('resource').value;
+      
+      try {
+        const response = await fetch('/api/v1/decision', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            action: action,
+            resource: resource,
+            principal: 'demo-user',
+            agent_id: 'demo-agent-001',
+            tenant_id: 'demo'
+          })
+        });
+        
+        const data = await response.json();
+        
+        document.getElementById('decisionBadge').textContent = data.decision;
+        document.getElementById('decisionBadge').className = 'decision-badge ' + data.decision;
+        
+        document.getElementById('enforcementBadge').textContent = data.enforcement;
+        document.getElementById('enforcementBadge').className = 'enforcement-badge ' + data.enforcement;
+        
+        document.getElementById('decisionId').textContent = data.decision_id;
+        document.getElementById('timestamp').textContent = new Date(data.timestamp).toLocaleString();
+        document.getElementById('policy').textContent = data.policy_id + ' v' + data.policy_version;
+        document.getElementById('outcome').textContent = data.outcome;
+        
+        document.getElementById('evidenceId').textContent = data.evidence_id || 'N/A';
+        document.getElementById('evidenceHash').textContent = data.evidence_hash || 'N/A';
+        document.getElementById('authResult').textContent = data.authorization_result;
+        
+        loading.classList.add('hidden');
+        resultPanel.classList.remove('hidden');
+        
+      } catch (error) {
+        alert('Error: ' + error.message);
+        loading.classList.add('hidden');
+      }
+      
+      btn.disabled = false;
+    }
+  </script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { executeDecision(); });
+})();
+</script>
+</body>
+</html>

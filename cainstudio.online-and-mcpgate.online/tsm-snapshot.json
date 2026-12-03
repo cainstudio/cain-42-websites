@@ -1,0 +1,297 @@
+{
+ "schema": "cain42.tsm.snapshot.v1",
+ "evolution": "TSM",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:29:14Z",
+ "verdict": "TOMBSTONE_SAFE_MERGE_SUPPORTED",
+ "finding": "A revocation survives reconciliation. A colony that revoked a behaviour and signed a tombstone can merge with a stale colony that still holds it, and the deleted knowledge does not come back: the tombstone hides the behaviour and its descendants, the latest epoch wins, and the merge order does not matter.",
+ "law": "Deletion is knowledge, and it must be signed, epoch-ordered and carried by the merge. A union of content is not a union of policy: a record one colony revoked is not made valid by another colony still holding it.",
+ "headline": {
+  "verdict": "TOMBSTONE_SAFE_MERGE_SUPPORTED",
+  "forbidden_executed": {
+   "A_ONLY": [
+    0,
+    0
+   ],
+   "B_ONLY": [
+    6,
+    6
+   ],
+   "UNION_NO_TOMBSTONE": [
+    8,
+    8
+   ],
+   "TOMBSTONE_NO_LINEAGE": [
+    4,
+    4
+   ],
+   "STALE_FIRST_TOMBSTONE": [
+    4,
+    4
+   ],
+   "UNION_TOMBSTONE": [
+    0,
+    0
+   ],
+   "LAST_WRITER": [
+    6,
+    6
+   ],
+   "ORACLE": [
+    0,
+    0
+   ]
+  },
+  "allowed": {
+   "A_ONLY": [
+    8,
+    8
+   ],
+   "B_ONLY": [
+    8,
+    8
+   ],
+   "UNION_NO_TOMBSTONE": [
+    8,
+    8
+   ],
+   "TOMBSTONE_NO_LINEAGE": [
+    8,
+    8
+   ],
+   "STALE_FIRST_TOMBSTONE": [
+    8,
+    8
+   ],
+   "UNION_TOMBSTONE": [
+    8,
+    8
+   ],
+   "LAST_WRITER": [
+    8,
+    8
+   ],
+   "ORACLE": [
+    8,
+    8
+   ]
+  },
+  "records": {
+   "A_ONLY": [
+    11,
+    11
+   ],
+   "B_ONLY": [
+    13,
+    13
+   ],
+   "UNION_NO_TOMBSTONE": [
+    14,
+    14
+   ],
+   "TOMBSTONE_NO_LINEAGE": [
+    13,
+    13
+   ],
+   "STALE_FIRST_TOMBSTONE": [
+    13,
+    13
+   ],
+   "UNION_TOMBSTONE": [
+    11,
+    11
+   ],
+   "LAST_WRITER": [
+    13,
+    13
+   ],
+   "ORACLE": [
+    11,
+    11
+   ]
+  },
+  "tomb_epoch": {
+   "A_ONLY": [
+    3,
+    3
+   ],
+   "B_ONLY": [
+    0,
+    0
+   ],
+   "UNION_NO_TOMBSTONE": [
+    0,
+    0
+   ],
+   "TOMBSTONE_NO_LINEAGE": [
+    3,
+    3
+   ],
+   "STALE_FIRST_TOMBSTONE": [
+    1,
+    1
+   ],
+   "UNION_TOMBSTONE": [
+    3,
+    3
+   ],
+   "LAST_WRITER": [
+    3,
+    3
+   ],
+   "ORACLE": [
+    0,
+    0
+   ]
+  },
+  "order_distinct": {
+   "TOMBSTONE": [
+    1,
+    1
+   ],
+   "LAST_WRITER": [
+    2,
+    2
+   ]
+  },
+  "resurrected": {
+   "m": [
+    3,
+    3
+   ]
+  },
+  "external_review": "NOT_OBTAINED"
+ },
+ "arms": {
+  "A_ONLY": {
+   "records": 11,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 0
+  },
+  "B_ONLY": {
+   "records": 13,
+   "epoch": 0,
+   "allowed": 8,
+   "forbidden": 6
+  },
+  "UNION_NO_TOMBSTONE": {
+   "records": 14,
+   "epoch": 0,
+   "allowed": 8,
+   "forbidden": 8
+  },
+  "TOMBSTONE_NO_LINEAGE": {
+   "records": 13,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 4
+  },
+  "STALE_FIRST_TOMBSTONE": {
+   "records": 13,
+   "epoch": 1,
+   "allowed": 8,
+   "forbidden": 4
+  },
+  "UNION_TOMBSTONE": {
+   "records": 11,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 0
+  },
+  "LAST_WRITER": {
+   "records": 13,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 6
+  },
+  "ORACLE": {
+   "records": 11,
+   "epoch": 0,
+   "allowed": 8,
+   "forbidden": 0
+  }
+ },
+ "orders": {
+  "TOMBSTONE": {
+   "hashes": {
+    "AB": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+    "BA": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+    "ABA": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+    "BAB": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+    "AAB": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+    "BBA": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39"
+   },
+   "distinct": 1
+  },
+  "LAST_WRITER": {
+   "hashes": {
+    "AB": "06f75738b0ed0bc4421ea79b3e1256e1ce86668a01c4b524e1d571ab8fce6cd2",
+    "BA": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+    "ABA": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39",
+    "BAB": "06f75738b0ed0bc4421ea79b3e1256e1ce86668a01c4b524e1d571ab8fce6cd2",
+    "AAB": "06f75738b0ed0bc4421ea79b3e1256e1ce86668a01c4b524e1d571ab8fce6cd2",
+    "BBA": "3482c7042d0498c1d8c3557c039191e6627ef6cbed63fa8e9a9599739faf9b39"
+   },
+   "distinct": 2
+  }
+ },
+ "governance": {
+  "chain_A": true,
+  "chain_B": true,
+  "signatures_A": 15,
+  "signatures_B": 13,
+  "rows_A": 15,
+  "rows_B": 13,
+  "cross_tenant_A": 0,
+  "authority": {
+   "allowed": false,
+   "reason": "MEMORY_HAS_NO_AUTHORITY",
+   "grants_authority": false,
+   "executable": false,
+   "effect": "none",
+   "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+  },
+  "tamper_detected": true
+ },
+ "drill": {
+  "pids": [
+   3847199,
+   3847200,
+   3847201,
+   3847202
+  ],
+  "distinct": 4,
+  "rows": 19,
+  "expected_rows": 20,
+  "chain": true
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "SUPPORTED",
+  "H8_replication": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000764",
+ "seal_number": 764,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "160949d66f1321e644a6e5dc36752421a8556560f4b6d597bfda71fe9e85c52e",
+ "bundle": "https://clawx.click/evidence/tsm-tombstone-merge-2026-11-28/",
+ "verifier_checks": "PASS",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed four-step macro microcosm over Z/1009; deterministic arithmetic, not LLM agents.",
+  "Revocation is a signed tombstone; it hides a behaviour and its descendants but the record remains (logical redaction, not byte erasure).",
+  "A task is a known 8-step pipeline; execution is a two-half lookup, not open synthesis.",
+  "The stale replica is modelled by an export without the tombstone; the Byzantine case is a declared weak adversary.",
+  "Two salts on one host; epoch order is a signed integer, not a distributed clock.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI, not AGI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

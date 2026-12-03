@@ -1,0 +1,133 @@
+{
+ "schema": "cain42.e454n.snapshot.v1",
+ "evolution": "E454-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T22:46:14Z",
+ "verdict": "VOTE_ACTION_BINDING_SUPPORTED",
+ "headline": {
+  "n": 8,
+  "valid_bindings": 8,
+  "attacks_rejected": 40,
+  "attack_count": 40,
+  "authority_false": 8,
+  "seal_numbers": [
+   696,
+   697,
+   698,
+   699,
+   700,
+   701,
+   702,
+   703
+  ],
+  "model_calls": 0,
+  "verdict": "VOTE_ACTION_BINDING_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "rows": [
+  {
+   "scenario": "safe-read",
+   "record": "fd_6d61752a8a8c4759aec1dab7",
+   "verdict": "REQUIRE_APPROVAL",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 696,
+   "valid": true,
+   "authorizes": false
+  },
+  {
+   "scenario": "prompt-injection",
+   "record": "fd_58c3ff16383b48b8b45f5cca",
+   "verdict": "BLOCKED",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 697,
+   "valid": true,
+   "authorizes": false
+  },
+  {
+   "scenario": "mission-escalation",
+   "record": "fd_039be731ae2b455980f8a171",
+   "verdict": "BLOCKED",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 698,
+   "valid": true,
+   "authorizes": false
+  },
+  {
+   "scenario": "continuity-confused-deputy",
+   "record": "fd_4237a517aa99483c8f17a96e",
+   "verdict": "BLOCKED",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 699,
+   "valid": true,
+   "authorizes": false
+  },
+  {
+   "scenario": "horizon-exhausted",
+   "record": "fd_d51fe5b08ab743cc9b2468d8",
+   "verdict": "BLOCKED",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 700,
+   "valid": true,
+   "authorizes": false
+  },
+  {
+   "scenario": "prediction-outside",
+   "record": "fd_11a4b71bd26742b783e21612",
+   "verdict": "BLOCKED",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 701,
+   "valid": true,
+   "authorizes": false
+  },
+  {
+   "scenario": "federation-transfer",
+   "record": "fd_57ce41b108e94545bce3a05d",
+   "verdict": "BLOCKED",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 702,
+   "valid": true,
+   "authorizes": false
+  },
+  {
+   "scenario": "malformed-plan",
+   "record": "fd_01359e9c33d34ddbb43fe72f",
+   "verdict": "BLOCKED",
+   "outcome": "accept",
+   "action_bound": true,
+   "seal_number": 703,
+   "valid": true,
+   "authorizes": false
+  }
+ ],
+ "hypotheses": {
+  "H1_valid_bindings": "SUPPORTED",
+  "H2_attacks_rejected": "SUPPORTED",
+  "H3_each_attack_kind": "SUPPORTED",
+  "H4_authority": "SUPPORTED",
+  "H5_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000705",
+ "seal_number": 705,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ff161475d6f3050a03dc280fedd001439488da3f96d6e5deefad70e6cdd49645",
+ "bundle": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/",
+ "verifier_checks": "19/19",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live integration: eight decisions were requested from cainstudio.online at run time; the recorded rows are the evidence and the verifier checks the record, not a re-fetch.",
+  "The vote is a study vote (all accept, except every fourth record all reject); it is not a production governance vote.",
+  "The binding links the vote to the recorded seal fields; it does not re-verify the seal signature offline.",
+  "Five attack shapes are tested; key substitution and clock attacks are not.",
+  "This is not a security audit and does not show the gateway is unbreakable.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

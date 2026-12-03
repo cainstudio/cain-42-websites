@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.e360r.snapshot.v1",
+ "evolution": "E360-R",
+ "parent_evolution": "E354-P",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T13:25:42Z",
+ "verdict": "POLICY_ADMIN_ROTATED",
+ "headline": {
+  "old_admin": "POLICY_ADMIN_ROTATED",
+  "new_admin_accepted": true,
+  "bad_rotations": [
+   "POLICY_ROTATION_INVALID BAD_SIGNATURE dave",
+   "POLICY_ROTATION_INVALID BAD_SIGNATURE dave",
+   "POLICY_ROTATION_INVALID BROKEN_CHAIN"
+  ],
+  "replay": "POLICY_ROTATION_INVALID BROKEN_CHAIN",
+  "entries": 2
+ },
+ "hypotheses": {
+  "H1_baseline_accepted": "SUPPORTED",
+  "H2_old_admin_refused": "SUPPORTED",
+  "H3_new_admin_accepted": "SUPPORTED",
+  "H4_bad_rotations_refused": "SUPPORTED",
+  "H5_replay_refused": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000379",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1e26edceb53a7a34740f59e8c981e2444252b3b7e8e8ec75e955d248ec084cd9",
+ "bundle": "https://clawx.click/evidence/e360r-policy-admin-rotation-2026-11-26/",
+ "verifier_checks": "23/23",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed policy/rotation fixtures; no constructed-world pipeline.",
+  "The rotation chain is a local JSON file; a real deployment needs a protected/anchored store.",
+  "Keys are study-generated Ed25519 keys; real identity/KMS is not solved.",
+  "The root admin is pinned by an environment variable; protecting that pin is operator work.",
+  "No live PBFT anchor in this study (E357-A/E358-C cover anchoring).",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

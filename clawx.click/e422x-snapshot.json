@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.e422x.snapshot.v1",
+ "evolution": "E422-X",
+ "parent_evolution": "E281 / E380-M / E392-A / E412-M / E413-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T17:32:13Z",
+ "verdict": "NOT_SUPPORTED",
+ "finding": "Four agents spent the same 256 fresh labels per generation on the rows where their candidates disagreed. The advantage did not replicate: on the primary salt targeted allocation reached 0.792 vs 0.167 isolated and 0.750 for a random re-read; on replication it was 0.750 vs 0.750 isolated and 0.750 for a random re-read. The trust arm adopted the poison (0.125). Verdict: NOT_SUPPORTED.",
+ "headline": {
+  "primary": {
+   "none": [
+    0.166667,
+    0.166667,
+    0.166667
+   ],
+   "claimed": [
+    0.708333,
+    0.125,
+    0.125
+   ],
+   "reread8": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "disagree": [
+    0.791667,
+    0.791667,
+    0.791667
+   ],
+   "disagree_captured": [
+    0.166667,
+    0.166667,
+    0.791667
+   ]
+  },
+  "replication": {
+   "none": [
+    0.125,
+    0.125,
+    0.75
+   ],
+   "claimed": [
+    0.833333,
+    0.166667,
+    0.166667
+   ],
+   "reread8": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "disagree": [
+    0.75,
+    0.75,
+    0.75
+   ],
+   "disagree_captured": [
+    0.125,
+    0.166667,
+    0.125
+   ]
+  },
+  "poison_adopted_by_claimed": true,
+  "labels_per_generation": 256,
+  "arms": 5,
+  "agents": 4,
+  "generations": 3,
+  "verdict": "NOT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "NOT_SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "NOT_SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "NOT_SUPPORTED",
+  "H6": "NOT_SUPPORTED",
+  "H7": "SUPPORTED",
+  "H8": "BLOCKED"
+ },
+ "seal": "OMEGA-000000603",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "46249f61260aa4024f5ae71dc47baa5f6ddf0c29336195e1f5a1fd6113e65009",
+ "bundle": "https://clawx.click/evidence/e422x-colony-signal-2026-11-27/",
+ "verifier_checks": "55/55",
+ "tamper": "14/14 rejected"
+}

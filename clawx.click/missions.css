@@ -1,0 +1,50 @@
+/* ClawX Mission Command Center — external stylesheet (strict CSP). */
+:root { --bg:#070a12; --panel:#0d1526; --line:#1c2740; --text:#e9eef7; --muted:#93a2ba; --accent:#7ef0b0; --warn:#ffb020; --err:#ff6b75; --info:#8fd3ff; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+a { color:var(--info); }
+.mx-head { padding:30px 20px 10px; max-width:1240px; margin:0 auto; }
+.mx-head h1 { margin:0 0 8px; font-size:clamp(1.55rem,3.4vw,2.25rem); letter-spacing:-.02em; }
+.mx-sub { margin:0; color:var(--muted); max-width:940px; }
+.mx-demo { max-width:1240px; margin:10px auto 0; padding:10px 16px; border:1px solid rgba(255,176,32,.55); background:rgba(255,176,32,.1); color:#ffcf70; border-radius:10px; font-weight:700; letter-spacing:.04em; }
+.mx-auth { display:flex; flex-wrap:wrap; gap:12px; align-items:end; padding:14px 20px; max-width:1240px; margin:10px auto 0; background:var(--panel); border:1px solid var(--line); border-radius:12px; }
+.mx-auth label { display:flex; flex-direction:column; gap:4px; font-size:12px; color:var(--muted); }
+.mx-auth input { min-width:220px; padding:8px 10px; background:#0a111e; color:var(--text); border:1px solid var(--line); border-radius:8px; }
+.mx-auth button, .mx-filters button, #mx-more { padding:8px 14px; background:#1e8f5c; color:#fff; border:1px solid #1e8f5c; border-radius:8px; cursor:pointer; font-weight:600; }
+.mx-status { color:var(--muted); font-size:13px; }
+.mx-main { max-width:1240px; margin:16px auto 40px; padding:0 20px; }
+.mx-title-row { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+.mx-live { color:var(--muted); font-size:12px; }
+.mx-objective { color:#c9d4e5; max-width:960px; margin:0 0 12px; }
+.mx-missions { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px; }
+.mx-card { text-align:left; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; color:var(--text); cursor:pointer; }
+.mx-card:hover { border-color:#2f4166; }
+.mx-card h3 { margin:0 0 6px; font-size:15px; }
+.mx-card p { margin:4px 0; color:var(--muted); font-size:13px; }
+.mx-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; margin:10px 0 18px; }
+.mx-metric { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+.mx-metric b { display:block; font-size:18px; }
+.mx-metric span { color:var(--muted); font-size:12px; }
+.mx-pre { white-space:pre-wrap; background:#0a111e; border:1px solid var(--line); border-radius:10px; padding:12px; font-size:12.5px; color:#c9d4e5; overflow:auto; max-height:320px; }
+.mx-milestones { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:10px; }
+.mx-mile { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+.mx-mile h4 { margin:0 0 6px; font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; }
+.mx-mile ul { margin:0; padding-left:18px; }
+.mx-list { list-style:none; margin:0 0 18px; padding:0; display:grid; gap:6px; }
+.mx-list li { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:13px; }
+.mx-filters { display:flex; flex-wrap:wrap; gap:10px; align-items:end; margin:10px 0 12px; }
+.mx-filters label { display:flex; flex-direction:column; gap:3px; font-size:12px; color:var(--muted); }
+.mx-filters input, .mx-filters select { padding:7px 9px; background:#0a111e; color:var(--text); border:1px solid var(--line); border-radius:8px; }
+.mx-table { width:100%; border-collapse:collapse; font-size:13px; margin-bottom:18px; }
+.mx-table th, .mx-table td { text-align:left; padding:8px 9px; border-bottom:1px solid var(--line); vertical-align:top; }
+.mx-table th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+.badge { display:inline-block; padding:2px 7px; border-radius:999px; font-size:11px; font-weight:700; letter-spacing:.03em; }
+.b-MODEL_PROPOSAL { background:rgba(143,211,255,.14); color:#8fd3ff; }
+.b-AGENT_REPORTED { background:rgba(255,176,32,.14); color:#ffb020; }
+.b-CAIN_DECISION { background:rgba(126,240,176,.14); color:#7ef0b0; }
+.b-OBSERVED { background:rgba(201,212,229,.12); color:#c9d4e5; }
+.b-VERIFIED { background:rgba(30,143,92,.22); color:#9ef0c0; }
+.sev-warning { color:#ffb020; } .sev-error, .sev-critical { color:#ff6b75; }
+.mx-muted { color:var(--muted); }
+.mx-foot { max-width:1240px; margin:0 auto 40px; padding:18px 20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+@media (max-width:640px) { .mx-auth input { min-width:150px; } .mx-table { display:block; overflow-x:auto; } }

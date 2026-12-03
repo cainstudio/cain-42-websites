@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.meta_e135.snapshot.v1",
+ "study": "META-E135-ORDER",
+ "title": "A matched policy-order improvement",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "META_VIEW_ORDER_SUPPORTED",
+ "seal": "OMEGA-000001363",
+ "seal_number": 1363,
+ "sealed": true,
+ "bundle": "https://clawx.click/evidence/meta-e135-order-2026-12-01/",
+ "merkle_root": "48aefaaeedb3ec1cd3a8709aa589ed76d3afdbc3672863813fb38f1a2d6c60bf",
+ "verifier": "verify_meta_e135_offline.py",
+ "verifier_checks": "20/20",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:39:41Z",
+ "summary": {
+  "base_s": 195.515,
+  "candidate_s": 174.461,
+  "saving_s": 21.054,
+  "saving_pct": 10.77,
+  "base_solved": 6,
+  "candidate_solved": 6
+ },
+ "hypotheses": {
+  "H1_candidate_exact": true,
+  "H2_candidate_faster": true,
+  "H3_no_answer_change": true,
+  "H4_views_are_not_interchangeable": true,
+  "H5_matched_tasks": true
+ },
+ "finding": "Both view orders solve 6/6 official tier-12 tasks with identical predictions. Algebraic-first saves 21.05s (10.77%). This is a policy-order improvement, not Level E.",
+ "limits": [
+  "same six official tasks; this is a policy-order comparison, not an independent task replication",
+  "base times are from the sealed E135-REAL-12 run; candidate times were measured now",
+  "no external reviewer; constructed concept algebra"
+ ]
+}

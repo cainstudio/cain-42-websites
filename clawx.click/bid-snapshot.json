@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.bid.snapshot.v1",
+ "study": "BID-1",
+ "title": "Which block budgets are identifiable",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "BLOCK_IDENTIFIABILITY_CORRECTED",
+ "seal": "OMEGA-000001071",
+ "seal_number": 1071,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "d174ea5f1fe831407b0f33ba203f49e425edeec77a0a1696ff80d089c1611c7c",
+ "bundle": "https://clawx.click/evidence/bid-block-identifiability-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/bid-block-identifiability-2026-11-30/verify_bid_offline.py",
+ "verifier_checks": "24/24",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T18:25:02Z",
+ "summary": {
+  "by_source": {
+   "CMP-1": {
+    "identifiable": 0,
+    "n": 12,
+    "pairs_per_block": [
+     1.0
+    ]
+   },
+   "META-1": {
+    "identifiable": 16,
+    "n": 16,
+    "pairs_per_block": [
+     3.0,
+     18.0
+    ]
+   },
+   "PRS-1": {
+    "identifiable": 10,
+    "n": 10,
+    "pairs_per_block": [
+     20.0
+    ]
+   },
+   "XGR-1": {
+    "identifiable": 0,
+    "n": 12,
+    "pairs_per_block": [
+     1.0
+    ]
+   }
+  },
+  "contrasts": 50,
+  "identifiable": 26,
+  "identifiable_at_most_48": 20,
+  "identifiable_median_J": 14,
+  "non_identifiable": 24,
+  "non_identifiable_median_plain_n": 678,
+  "non_identifiable_over_500": 17
+ },
+ "hypotheses": {
+  "H1_cmp_xgr_are_singleton_blocks": true,
+  "H2_prs_meta_repeat_blocks": true,
+  "H3_identifiable_median_at_most_48": true,
+  "H4_identifiable_mostly_reachable": true,
+  "H5_singleton_contrasts_need_more_than_500": true,
+  "H6_pwr1_mixed_median_was_inflated": true
+ },
+ "finding": "Only 26 of 50 contrasts have repeated blocks. Their median budget is 14 independent blocks for 80% power at 5 points (20 reach it at <=48). The other 24 have one pair per block: no block budget is identifiable, their between-block share of 1.0 is an artifact, and they need a median of 678 plain pairs (17 of 24 above 500).",
+ "lineage": "RSD-1 -> BLC-1 -> BLV-1 (correct variance) -> PWR-1 (block budget) -> BID-1 (which budgets are identifiable)",
+ "limits": [
+  "A deterministic re-classification of PWR-1's shipped block statistics; no new experiment.",
+  "Singleton blocks cannot separate tau^2 from sigma^2; PWR-1's between-share of 1.0 for CMP/XGR is an artifact, not a measured heterogeneity.",
+  "The plain required n assumes iid pairs; a repeated-block design would change it.",
+  "No external reviewer; not general RSI and not AGI."
+ ]
+}

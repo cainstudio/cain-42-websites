@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.e155.amendment.v1",
+ "evolution": "E155",
+ "amendment": 1,
+ "made_at": "2026-11-23T13:53:34Z",
+ "amends_preregistration_hash": "a03a853c520bab489515a50b9a762fdf85c2b284cb54fbd481f1912abb780b21",
+ "data_status": "artifacts/e155/development did not exist when this was written; no E155 development or sealed run had started",
+ "approved_by": "owner, 2026-11-23, 'do what you recommend'",
+ "reason": "U subtracts 0.02 x budget share and G0 spends 1072 of 1200 on every problem, so an arm can gain U by spending less while finding less (E151 sealed data: 39 vs 69 discoveries at U 0.0049 vs 0.0057). Found after E151/E152 data, before E155 data.",
+ "added_conditions": {
+  "applies_to": [
+   "S1_bool_vs_GEN",
+   "S1_bool_vs_Sb",
+   "S1_opt_vs_GEN",
+   "S1_opt_vs_So"
+  ],
+  "gain_part": "G = h1_gain if submitted else 0 (no budget term); colony minus comparator mean G > 0 with one-sided paired Student t p <= 0.0125 on the same 240 sealed problems",
+  "discoveries": "colony discoveries >= comparator discoveries on the same problems",
+  "replication": "on the 120 fresh problems: mean G difference > 0 with one-sided paired t p < 0.05, and discoveries >= comparator"
+ },
+ "unchanged": "every original condition still applies; populations, seeds, arms, code, alphas and acceptance in development are unchanged",
+ "NAME_RULE_amended": "'superorganism (candidate)' only if all four decisive contrasts and all four replications meet the original conditions AND the added conditions; otherwise organism (and the owner has said the name changes back)",
+ "not_fixed": [
+  "development acceptance still uses U, so lineages may still evolve towards spending less",
+  "the colony-system choice still uses U",
+  "power for the gain part was not computed; the added conditions lower power and make a pass less likely",
+  "E152 and E153 keep their original endpoint"
+ ],
+ "also_report": "outcome under the original rule alone, labelled as such",
+ "amendment_hash": "bbae01a317ca6a299ad0f7c8e092c8ad927a634f016ed23d8762ae1ca1d96f04"
+}

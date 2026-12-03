@@ -1,0 +1,56 @@
+{
+  "active_databases": 9,
+  "byzantine_quorum": {
+    "N": 4,
+    "Q": 3,
+    "f": 1
+  },
+  "cluster_nodes": [
+    {
+      "host": "127.0.0.1",
+      "id": "node-1",
+      "port": 18421,
+      "role": "PBFT_VALIDATOR_1",
+      "status": "ONLINE"
+    },
+    {
+      "host": "127.0.0.1",
+      "id": "node-2",
+      "port": 18422,
+      "role": "PBFT_VALIDATOR_2",
+      "status": "ONLINE"
+    },
+    {
+      "host": "127.0.0.1",
+      "id": "node-3",
+      "port": 18423,
+      "role": "PBFT_VALIDATOR_3",
+      "status": "ONLINE"
+    },
+    {
+      "host": "127.0.0.1",
+      "id": "node-4",
+      "port": 18424,
+      "role": "PBFT_VALIDATOR_4",
+      "status": "ONLINE"
+    },
+    {
+      "host": "127.0.0.1",
+      "id": "node-gateway",
+      "port": 8088,
+      "role": "PLATFORM_GATEWAY",
+      "status": "ONLINE"
+    },
+    {
+      "host": "127.0.0.1",
+      "id": "node-clawx",
+      "port": 8480,
+      "role": "CLAWX_PROOF_ENGINE",
+      "status": "ONLINE"
+    }
+  ],
+  "epoch": 14,
+  "git_commit": "5a6230f0e0820599ca7ed4058f9aa15b52e31dfa",
+  "timestamp": 1789985806.9547024,
+  "wal_mode_active": true
+}

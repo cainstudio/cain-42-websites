@@ -1,0 +1,723 @@
+{
+  "schema": "cain42.ksr27.results.v1",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 236,
+    "output_tokens": 1265,
+    "cost_usd_estimate": 0.019683
+  },
+  "cap_usd": 0.3,
+  "n_targets": 48,
+  "worlds": 8,
+  "results": {
+    "lex": {
+      "1120": {
+        "mean": 0.421875,
+        "wilson95": [
+          0.3735,
+          0.4718
+        ]
+      },
+      "2240": {
+        "mean": 0.783854,
+        "wilson95": [
+          0.74,
+          0.8221
+        ]
+      },
+      "4480": {
+        "mean": 1.0,
+        "wilson95": [
+          0.9901,
+          1.0
+        ]
+      }
+    },
+    "prior": {
+      "1120": {
+        "mean": 0.395833
+      },
+      "2240": {
+        "mean": 0.734375
+      },
+      "4480": {
+        "mean": 1.0
+      }
+    },
+    "rand": {
+      "1120": {
+        "mean": 0.411458
+      },
+      "2240": {
+        "mean": 0.731771
+      },
+      "4480": {
+        "mean": 1.0
+      }
+    }
+  },
+  "hypotheses": {
+    "H1_replication_1120": true,
+    "H2_ceiling_4480": true,
+    "H3_monotone": true,
+    "H4_prior_lift_1120": false
+  },
+  "verdict": "BUDGET_CURVE_REPLICATED_PRIOR_NULL",
+  "rows": [
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 12,
+      "tasks": 48,
+      "rate": 0.25
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 25,
+      "tasks": 48,
+      "rate": 0.520833
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 17,
+      "tasks": 48,
+      "rate": 0.354167
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 23,
+      "tasks": 48,
+      "rate": 0.479167
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 21,
+      "tasks": 48,
+      "rate": 0.4375
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 37,
+      "tasks": 48,
+      "rate": 0.770833
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 0,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 22,
+      "tasks": 48,
+      "rate": 0.458333
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 37,
+      "tasks": 48,
+      "rate": 0.770833
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 17,
+      "tasks": 48,
+      "rate": 0.354167
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 39,
+      "tasks": 48,
+      "rate": 0.8125
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 22,
+      "tasks": 48,
+      "rate": 0.458333
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 40,
+      "tasks": 48,
+      "rate": 0.833333
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 1,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 37,
+      "tasks": 48,
+      "rate": 0.770833
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 40,
+      "tasks": 48,
+      "rate": 0.833333
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 14,
+      "tasks": 48,
+      "rate": 0.291667
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 41,
+      "tasks": 48,
+      "rate": 0.854167
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 18,
+      "tasks": 48,
+      "rate": 0.375
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 33,
+      "tasks": 48,
+      "rate": 0.6875
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 2,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 8,
+      "tasks": 48,
+      "rate": 0.166667
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 35,
+      "tasks": 48,
+      "rate": 0.729167
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 27,
+      "tasks": 48,
+      "rate": 0.5625
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 38,
+      "tasks": 48,
+      "rate": 0.791667
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 19,
+      "tasks": 48,
+      "rate": 0.395833
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 31,
+      "tasks": 48,
+      "rate": 0.645833
+    },
+    {
+      "salt": "ksr27-salt-alpha-2026-12-02",
+      "world": 3,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 29,
+      "tasks": 48,
+      "rate": 0.604167
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 47,
+      "tasks": 48,
+      "rate": 0.979167
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 27,
+      "tasks": 48,
+      "rate": 0.5625
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 43,
+      "tasks": 48,
+      "rate": 0.895833
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 14,
+      "tasks": 48,
+      "rate": 0.291667
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 30,
+      "tasks": 48,
+      "rate": 0.625
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 0,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 19,
+      "tasks": 48,
+      "rate": 0.395833
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 37,
+      "tasks": 48,
+      "rate": 0.770833
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 13,
+      "tasks": 48,
+      "rate": 0.270833
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 28,
+      "tasks": 48,
+      "rate": 0.583333
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 20,
+      "tasks": 48,
+      "rate": 0.416667
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 35,
+      "tasks": 48,
+      "rate": 0.729167
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 1,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 17,
+      "tasks": 48,
+      "rate": 0.354167
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 45,
+      "tasks": 48,
+      "rate": 0.9375
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 37,
+      "tasks": 48,
+      "rate": 0.770833
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 45,
+      "tasks": 48,
+      "rate": 0.9375
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 21,
+      "tasks": 48,
+      "rate": 0.4375
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 31,
+      "tasks": 48,
+      "rate": 0.645833
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 2,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "lex",
+      "budget": 1120,
+      "solved": 18,
+      "tasks": 48,
+      "rate": 0.375
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "lex",
+      "budget": 2240,
+      "solved": 35,
+      "tasks": 48,
+      "rate": 0.729167
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "lex",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "prior",
+      "budget": 1120,
+      "solved": 0,
+      "tasks": 48,
+      "rate": 0.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "prior",
+      "budget": 2240,
+      "solved": 25,
+      "tasks": 48,
+      "rate": 0.520833
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "prior",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "rand",
+      "budget": 1120,
+      "solved": 23,
+      "tasks": 48,
+      "rate": 0.479167
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "rand",
+      "budget": 2240,
+      "solved": 44,
+      "tasks": 48,
+      "rate": 0.916667
+    },
+    {
+      "salt": "ksr27-salt-beta-2026-12-02",
+      "world": 3,
+      "order": "rand",
+      "budget": 4480,
+      "solved": 48,
+      "tasks": 48,
+      "rate": 1.0
+    }
+  ],
+  "note": "unsealed development result; 48 model-authored targets; no external reviewer",
+  "limits": [
+    "one model call for targets and prior",
+    "8 worlds",
+    "constructed substrate",
+    "unsealed"
+  ]
+}

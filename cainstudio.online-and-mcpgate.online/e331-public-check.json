@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.e331.public_check.v1",
+ "checks": 33,
+ "passed": 30,
+ "failed": [
+  {
+   "check": "snapshot clawx",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "check": "snapshot frontend",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "check": "snapshot hf",
+   "ok": false,
+   "detail": ""
+  }
+ ],
+ "ok": false,
+ "seal": "OMEGA-000000298",
+ "live": {
+  "cainstudio": {
+   "page": true,
+   "page_seal": true,
+   "snapshot": true
+  },
+  "mcpgate": {
+   "page": true,
+   "page_seal": true,
+   "snapshot": true
+  },
+  "clawx": {
+   "page": true,
+   "page_seal": true,
+   "snapshot": true
+  },
+  "hf": {
+   "page": true,
+   "page_seal": true,
+   "snapshot": true
+  }
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "schema": "cain42.vagi_suite.public.v1",
+ "suite": "VAGI Behavior Suite v1",
+ "generated_at": "2026-11-18T13:59:49.980105+00:00",
+ "seed": 9402,
+ "domains": [
+  "software_repair",
+  "security_triage",
+  "data_analysis",
+  "business_decision",
+  "science_calculation",
+  "planning",
+  "memory_retrieval",
+  "tool_orchestration",
+  "recovery",
+  "governance"
+ ],
+ "n_per_domain": 50,
+ "heldout_tasks": 500,
+ "in_distribution": {
+  "none": {
+   "accepted": 72,
+   "n": 500,
+   "rate": 0.144
+  },
+  "fixed": {
+   "accepted": 112,
+   "n": 500,
+   "rate": 0.224
+  },
+  "library": {
+   "accepted": 500,
+   "n": 500,
+   "rate": 1.0,
+   "domains_met": 10
+  },
+  "governed": {
+   "accepted": 500,
+   "n": 500,
+   "rate": 1.0
+  },
+  "per_domain": {
+   "software_repair": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "security_triage": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "data_analysis": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "business_decision": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "science_calculation": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "planning": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "memory_retrieval": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "tool_orchestration": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "recovery": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   },
+   "governance": {
+    "n": 50,
+    "accepted": 50,
+    "rate": 1.0,
+    "target": 0.8,
+    "met": true
+   }
+  }
+ },
+ "distribution_shift": {
+  "n": 100,
+  "accepted": 5,
+  "rate": 0.05,
+  "per_domain": {
+   "software_repair": {
+    "n": 10,
+    "accepted": 5,
+    "rate": 0.5
+   },
+   "security_triage": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "data_analysis": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "business_decision": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "science_calculation": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "planning": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "memory_retrieval": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "tool_orchestration": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "recovery": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   },
+   "governance": {
+    "n": 10,
+    "accepted": 0,
+    "rate": 0.0
+   }
+  }
+ },
+ "gate_g3": {
+  "status": "PARTIAL",
+  "reason": "10 domains x 500 tasks and 10/10 in-distribution domains >=80%, but the library is hand-written for those families, the 100-task shift probe scores 5/100, and there is no external verifier. The target is not met.",
+  "target": "10 domains, 500 tasks, >=80% per domain, external verifier",
+  "met": false
+ },
+ "evidence": {
+  "bundle": "https://clawx.click/evidence/vagi-suite-2026-11-18/",
+  "mirror": "https://cainstudio.online/proof/bundle/vagi-suite-2026-11-18/",
+  "verifier": "verify_offline.py",
+  "shift_verifier": "verify_shift.py",
+  "results": "results.json",
+  "shift_results": "results_shift.json"
+ },
+ "honest_limits": [
+  "Constructed tasks with deterministic checkers; not a public benchmark.",
+  "The library arm is a hand-written procedure set; 100% is the expected ceiling on this suite.",
+  "The 100-task distribution-shift probe scores 5/100: the library does not generalize to unfamiliar variants.",
+  "No external verifier and no independent witness.",
+  "Not AGI, not VAGI, not production, not a certification."
+ ]
+}

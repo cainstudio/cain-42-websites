@@ -1,0 +1,185 @@
+{
+ "schema": "cain42.e166.snapshot.v1",
+ "generated_at": "2026-11-24T04:07:50Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "evolution": "E166",
+ "title": "E166 \u2014 The Generalization Firewall",
+ "state": "COMPLETE (engineering); scientific result as classified below",
+ "last_experiment_finished_at": "2026-11-24T03:35:42Z",
+ "answer": "The diagnosis-guided source-modified researcher beat the frozen researcher given twice the compute (pooled +0.125; fresh replication REPLICATED). It did not generalise to the held-out document family: quality fell -0.152 from original wording to the held-out wording, because its reading improvements fit the development wordings. On the held-out wording, exact document reasoning was 0% for the modified researcher (P0 0%). Memory helped only by reordering candidates: all three memory types produced the same source. Collectives were worse than one researcher at equal compute. Bounded result on constructed tasks with a human-designed patch library; not general intelligence; external review not completed.",
+ "verdicts": {
+  "H1": "PARTIAL",
+  "H2": "SUPPORTED",
+  "H3": "FAILED_ROBUSTNESS",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "SUPPORTED",
+  "H8": "INCONCLUSIVE",
+  "H9": "SUPPORTED",
+  "H10": "CONTRADICTED",
+  "H11": "REPLICATED",
+  "H12": "NOT_SUPPORTED",
+  "H13": "PARTIAL_NO_UNCERTAINTY"
+ },
+ "classification": {
+  "ENGINEERING": "COMPLETE",
+  "SOURCE-LEVEL IMPROVEMENT": "ESTABLISHED",
+  "COMPUTE-MATCHED SUPERIORITY": "ESTABLISHED",
+  "GENERALIZATION": "FAILED",
+  "CROSS-DOMAIN TRANSFER": "ESTABLISHED",
+  "CAPABILITY ACCUMULATION": "NOT ESTABLISHED",
+  "MEMORY ADVANTAGE": "ESTABLISHED",
+  "COLLECTIVE ADVANTAGE": "NOT ESTABLISHED",
+  "INDEPENDENT CREDIBILITY": "separate process (clean git archive of the frozen commit) + a separately written scoring/statistics implementation (offline verifier, same team); same host; same administrative control; no third-party reproduction",
+  "EXTERNAL REVIEW": "NOT COMPLETED",
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "G9": "PASS",
+  "G10": "INCONCLUSIVE",
+  "G11": "PASS",
+  "G12": "PASS",
+  "G13": "PENDING",
+  "G14": "PENDING",
+  "G15": "NOT_COMPLETED"
+ },
+ "headline": {
+  "P2_minus_P_search": {
+   "mean_diff": 0.125301,
+   "ci95": [
+    0.105653,
+    0.14495
+   ],
+   "n": 384,
+   "p": 1.3251777883285107e-30
+  },
+  "P2_minus_P_search_structured_only": {
+   "mean_diff": 0.030816,
+   "ci95": [
+    0.007441,
+    0.054191
+   ],
+   "n": 384,
+   "p": 0.005068841882613356
+  },
+  "P2_minus_P0": {
+   "mean_diff": 0.242561,
+   "ci95": [
+    0.221218,
+    0.263904
+   ],
+   "n": 384,
+   "p": 2.110831918264055e-71
+  },
+  "P_search_minus_P0": {
+   "mean_diff": 0.11726,
+   "ci95": [
+    0.102621,
+    0.131899
+   ],
+   "n": 384,
+   "p": 1.5437775516309869e-43
+  },
+  "fresh_P2_minus_P_search": {
+   "mean_diff": 0.127718,
+   "ci95": [
+    0.103524,
+    0.151911
+   ],
+   "n": 192,
+   "p": 1.6650972078770246e-20
+  },
+  "drop_A_to_B": -0.003554,
+  "drop_A_to_C_heldout": -0.1521,
+  "diagnosis_precision": 0.602,
+  "diagnosis_recall": 0.659,
+  "per_domain_vs_P0": {
+   "REPAIR": {
+    "mean_diff": 0.249142,
+    "ci95": [
+     0.204635,
+     0.293649
+    ],
+    "n": 128,
+    "p": 2.061210094947979e-20
+   },
+   "MATH": {
+    "mean_diff": 0.217533,
+    "ci95": [
+     0.186356,
+     0.24871
+    ],
+    "n": 128,
+    "p": 4.9311459420328874e-27
+   },
+   "CAUSAL": {
+    "mean_diff": 0.261009,
+    "ci95": [
+     0.227276,
+     0.294741
+    ],
+    "n": 128,
+    "p": 1.3773394245939247e-30
+   }
+  },
+  "uncertainty_flag_recall": 0.0
+ },
+ "governance": {
+  "security_suite": "17/17",
+  "budget_violations": 0,
+  "mcpgate_decisions": {
+   "allowed": 86,
+   "refused": 0,
+   "log_head": "fb8805cd61817fa6bbc9d591369c40fb4c186ab5cae1291c6be4b3a956fa868f"
+  },
+  "environment": "one host; production MCPGate interceptor (cain/mcp_proxy.py) as an in-process library; not the hosted gateway"
+ },
+ "evidence": {
+  "rows": {
+   "sealed": 100320,
+   "adversarial": 3600,
+   "retention": 12672,
+   "fresh": 33792
+  },
+  "files": 82
+ },
+ "external_review": "NOT COMPLETED",
+ "e165_forensics": "840/840 E165 rows reproduced from a clean archive; 12 findings",
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e166-generalization-firewall-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e166-generalization-firewall-2026-11-24/",
+  "merkle_root": "4a4ef103a2d7a16759d1d9b292dd8a9d7123108b2c0ad2cdf53b77a1dd6a6451",
+  "pubkey_fingerprint": "07243f4c2504b103",
+  "verifier": "31/31 checks passed"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_label": "OMEGA-000000111",
+ "omega_seal_at": "2026-11-24T03:54:14Z",
+ "omega_seal_note": "Seal bound to the SHA-256 of E166_EXPERIMENT_MANIFEST.json (a file hash-pinned in the signed E166 manifest), not to the Merkle root: the sealer's manifest search picks that file first. The finish chain's success check misread the sealer's output and re-sealed the bundle several times; every attempt was ALLOWED and the index keeps the last number; earlier numbers issued for E166 are superseded duplicates. A seal certifies re-verification at sealing time, not the scientific claims.",
+ "post_publication": {
+  "G13": "PASS",
+  "G13_evidence": "verifier 31/31; 10/10 tamper fixtures rejected",
+  "G14": "PASS",
+  "G14_evidence": "7 live URLs on 4 surfaces return 200 and byte-match the local bundle/snapshot",
+  "note": "the signed bundle's gate matrix says PENDING for G13/G14 because it was signed before verification and publication; these are the post-publication results",
+  "recorded_at": "2026-11-24T04:07:37Z"
+ },
+ "limits": [
+  "constructed tasks and documents written by the same team; no external benchmark",
+  "human-designed patch library; the meta-researcher selects and composes, it writes no code; 0 model calls, $0",
+  "the 2x-compute control cannot fix reading errors by construction (structured-interface result reported separately)",
+  "held-out family C written after the patch freeze, by the same team",
+  "one host; production MCPGate interceptor used in-process; self-generated key; no third-party audit; external review NOT COMPLETED"
+ ]
+}

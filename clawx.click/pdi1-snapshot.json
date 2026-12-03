@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.pdi1.snapshot.v1",
+ "study": "PDI1",
+ "title": "PDI-1 — ambiguity-aware primitive identification",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "PRIMITIVE_DISAMBIGUATION_SUPPORTED",
+ "seal": "OMEGA-000001486",
+ "seal_number": 1486,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "2a5610ad90d74e50d2bdb1148254b8f8425534907a54b929722307df1e548a33",
+ "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/",
+ "verifier": "verify_pdi1_offline.py",
+ "verifier_checks": "26/26",
+ "model_calls": 0,
+ "result": {
+  "F1_joint32": 0.7292,
+  "F1_disamb96": 1.0,
+  "F1_joint64": 0.9896,
+  "F3_joint32": 0.3594,
+  "F3_disamb96": 0.9635,
+  "F2_disamb96": 1.0,
+  "rand": 0.0312,
+  "mean_rows": 43.0,
+  "consistent32": 3.78,
+  "consistent96": 1.0
+ },
+ "finding": "On the original load-bearing family, the 32-row first-index rule solved 0.729 and identified the true primitive 0.729. An average of 43 rows of adaptive disambiguation solved and identified it 1.000; the unseen three-literal family went 0.359 → 0.964. The mechanism is measured, not assumed: 3.78 primitives are exactly consistent at 32 rows, 1.05 at 64, 1.00 at 96.",
+ "limits": [
+  "Constructed Boolean microcosm (8 features, 256 rows, one pair-XOR).",
+  "The 16-literal + 28-pair alphabet is operator-declared.",
+  "The exact-consistency test is exact for this disjunctive class only.",
+  "Row reads are the budget; wall-clock, energy and money are not priced.",
+  "0 model calls; two cold salts; no external reviewer; no third-party audit."
+ ],
+ "replication": "2 fresh cold salts × 96 worlds × 3 families; independent verifier re-derives all 576 rows; 7/7 gates.",
+ "lineage": "RL-2D (UNDERPOWERED) → RL-2D powered replication (OMEGA-000001483, joint > agreement) → PDI-1 (the residual 0.21 is ambiguity; repair removes it).",
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T02:14:47Z"
+}

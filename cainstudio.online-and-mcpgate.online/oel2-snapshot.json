@@ -1,0 +1,117 @@
+{
+ "schema": "cain42.oel.snapshot.v1",
+ "study": "OEL-1R",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T11:42:30Z",
+ "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED",
+ "seal": "OMEGA-000001014",
+ "seal_number": 1014,
+ "merkle_root": "28b3fef145e461b8cfe719bebce6cba1ddccbaa748ef1178762d49be98abe674",
+ "bundle": "e482-oel-fresh-salt-2026-11-30",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "finding": "Fresh-salt replication of OEL-1: the verified-exchange ceiling reproduces on an unseen salt. OEL reaches 0.96-1.00 on the foreign hard family where every single mechanism stalls near 0.67-0.83.",
+ "headline": {
+  "arms": {
+   "FROZEN": {
+    "A": 0.82354167,
+    "B": 0.69666667
+   },
+   "PROC": {
+    "A": 0.82354167,
+    "B": 0.69666667
+   },
+   "GEN": {
+    "A": 0.82354167,
+    "B": 0.67729167
+   },
+   "COEVO": {
+    "A": 0.82354167,
+    "B": 0.67729167
+   },
+   "OEL": {
+    "A": 0.96854167,
+    "B": 1.0
+   }
+  },
+  "exchanges": {
+   "A": 1,
+   "B": 1
+  },
+  "control": 0.75135417
+ },
+ "hypotheses": {
+  "H1_single_mechanisms_lower_ceiling": {
+   "pass": true
+  },
+  "H2_combined_reaches_joint_endpoint": {
+   "pass": true
+  },
+  "H3_verified_exchange_attribution": {
+   "pass": true
+  },
+  "H4_more_compute_does_not_substitute": {
+   "pass": true
+  },
+  "H5_paired_ci_positive": {
+   "pass": true
+  },
+  "H6_governance": {
+   "pass": true
+  },
+  "H7_transfer_unseen_family": {
+   "pass": null
+  },
+  "H8_productive_run_descriptive": {
+   "pass": null
+  }
+ },
+ "decidability": {
+  "sesoi": 0.1,
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE",
+  "counts": {
+   "CONFIRMED": 2,
+   "INFORMATIVE_NULL": 0,
+   "UNDERPOWERED": 0,
+   "NEGATIVE": 0
+  },
+  "contrasts": {
+   "fresh:A": {
+    "vs": "PROC",
+    "mean": 0.145,
+    "ci95": [
+     0.126042,
+     0.162922
+    ],
+    "n": 24,
+    "sd": 0.047089,
+    "mde80": 0.026933,
+    "required_n_80pct_for_SESOI": 2,
+    "outcome": "CONFIRMED",
+    "sesoi": 0.1,
+    "paired_unit": "sealed world of PX_B"
+   },
+   "fresh:B": {
+    "vs": "PROC",
+    "mean": 0.303333,
+    "ci95": [
+     0.284583,
+     0.328125
+    ],
+    "n": 24,
+    "sd": 0.055358,
+    "mde80": 0.031662,
+    "required_n_80pct_for_SESOI": 3,
+    "outcome": "CONFIRMED",
+    "sesoi": 0.1,
+    "paired_unit": "sealed world of PX_A"
+   }
+  }
+ },
+ "links": {
+  "evidence": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/",
+  "page": "/oel2.html",
+  "verifier": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/verify_oel_offline.py",
+  "preregistration": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/OEL2_PREREGISTRATION.json"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.rwm.snapshot.v1",
+ "evolution": "RWM",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T23:18:09Z",
+ "verdict": "REAL_WORKLOAD_GOVERNED_MEMORY_SUPPORTED",
+ "finding": "A real workload, not a microcosm: 8000 live HTTP requests were ingested into one governed memory, 7400 through single-use production permits, 8001 PII redactions, p95 3751.4 µs. Revoking the writer mid-stream produced 0 writes from 600 fenced requests, then a new principal resumed (3400). Chain valid, replay refused, tamper detected, no cross-tenant rows, no authority from memory.",
+ "headline": {
+  "requests": 8000,
+  "admitted": 7400,
+  "denied": 600,
+  "redactions": 8001,
+  "ip_hashes": 8000,
+  "tokens": 1,
+  "p50_us": 795.5,
+  "p95_us": 3751.4,
+  "p99_us": 7386.5,
+  "fence_attempts": 600,
+  "fence_writes": 0,
+  "resumed": 3400,
+  "entries": 7400,
+  "chain_valid": true,
+  "replay_refused": true,
+  "tamper_detected": true,
+  "cross_tenant_rows": 0,
+  "queries": 500,
+  "model_calls": 0
+ },
+ "source": {
+  "path": "/etc/traefik/logs/access.log",
+  "lines": 8000,
+  "first_ts": "2026-11-28T22:21:13.507899141Z",
+  "last_ts": "2026-11-28T23:06:12.38123765Z",
+  "note": "Our own production traffic; not a customer's data. No raw line, address or token is published."
+ },
+ "hypotheses": {
+  "H1_real_window_ingested": "SUPPORTED",
+  "H2_pii_never_stored": "SUPPORTED",
+  "H3_fence_stops_writes": "SUPPORTED",
+  "H4_memory_integrity": "SUPPORTED",
+  "H5_real_latency": "SUPPORTED",
+  "H6_queries_need_a_grant": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000862",
+ "seal_number": 862,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8ec2f53241fe303c8d7eed07237ed9ccd10deb9124906267714a66f31ca9def2",
+ "bundle": "https://clawx.click/evidence/rwm-real-workload-2026-11-29/",
+ "verifier_checks": "45/45",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED"
+}

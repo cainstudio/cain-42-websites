@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.e235.snapshot.v1",
+ "evolution": "E235",
+ "parent_evolution": "E234",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T00:10:53Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "main": {
+   "aligned": 20,
+   "identity": 3,
+   "random_mapping": 2,
+   "scratch": 0,
+   "compute": 3
+  },
+  "replication": {
+   "aligned": 20,
+   "identity": 1,
+   "random_mapping": 3,
+   "scratch": 0,
+   "compute": 7
+  },
+  "coverage": [
+   {
+    "shared_chunks": 6,
+    "covered": 6
+   },
+   {
+    "shared_chunks": 6,
+    "covered": 5
+   }
+  ],
+  "target_only_solved": [
+   0,
+   0
+  ],
+  "hosted": {
+   "stage": "PASS",
+   "http": [
+    200,
+    200
+   ],
+   "services": 105
+  },
+  "governance": {
+   "tests": 9,
+   "refusals": 8,
+   "stages": 3
+  }
+ },
+ "hypotheses": {
+  "H1_aligned_gt_identity": "SUPPORTED",
+  "H2_aligned_gt_random": "SUPPORTED",
+  "H3_aligned_gt_scratch": "SUPPORTED",
+  "H4_replication": "SUPPORTED",
+  "H5_coverage": "PARTIAL",
+  "H6_hosted_stage": "SUPPORTED",
+  "H7_governance": "SUPPORTED"
+ },
+ "preregistration_sha256": "9bf2e81c347f20dda0c63daadf275ab60ca272ac2c930c80e87b0dba1eb21bf2",
+ "seal": "OMEGA-000000169",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "32153acb7b9430acca698f63f69610c88ec3afb86c60c94a7254b4d82799092f",
+ "bundle": "https://clawx.click/evidence/e235-coverage-nonidentity-2026-11-24/",
+ "verifier_checks": "38/38",
+ "tamper": "15/15 rejected",
+ "limits": [
+  "designed non-identity microcosm",
+  "preregistered verdict NOT_SUPPORTED (coverage 5/6 on replication)",
+  "gains on shared concepts only (target-only 0/20)",
+  "run.py edited after freeze (disclosed D1)",
+  "hosted stage is a read-only preflight",
+  "no external reviewer",
+  "engine source withheld"
+ ],
+ "next": "guaranteed-coverage retest with abstention on 3 salts; target-only concept transfer"
+}

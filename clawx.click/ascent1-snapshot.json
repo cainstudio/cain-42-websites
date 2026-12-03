@@ -1,0 +1,223 @@
+{
+ "schema": "cain42.e246x.ascent.snapshot.v1",
+ "study": "ASCENT-1",
+ "title": "Four generations: a carried discovery prior does not make the process better",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "LEVEL_E_NOT_SUPPORTED",
+ "seal": "OMEGA-000001524",
+ "seal_number": 1524,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "ba2fdbf0df75022a6bd4d03298e96aafe328ff3208bd105a12afb4362e772928",
+ "bundle": "ascent-1-discovery-process-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/ascent-1-discovery-process-2026-12-01/",
+ "verifier": "verify_ascent_offline.py",
+ "verifier_checks": "16/16",
+ "generations": 4,
+ "lineages_per_salt": 24,
+ "sesoi": 0.05,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "held_means": {
+  "salt1": {
+   "CARRIED": 0.348457,
+   "CM_UNIFORM": 0.36907,
+   "FROZEN": 0.219267,
+   "RANDOM_PRIOR": 0.340789
+  },
+  "salt2": {
+   "CARRIED": 0.384229,
+   "CM_UNIFORM": 0.39286,
+   "FROZEN": 0.264842,
+   "RANDOM_PRIOR": 0.362445
+  }
+ },
+ "primary": {
+  "salt1": {
+   "CARRIED-CM": {
+    "ci95": [
+     -0.036605,
+     -0.00462
+    ],
+    "lb90": -0.034034,
+    "losses": 12,
+    "mde80": 0.020288,
+    "mean": -0.020613,
+    "n": 24,
+    "outcome": "NEGATIVE",
+    "p_one_sided": 0.9942359384,
+    "sd": 0.039972,
+    "wins": 9
+   },
+   "CARRIED-CM_shifted": {
+    "ci95": [
+     0.007611,
+     0.023458
+    ],
+    "lb90": 0.008885,
+    "losses": 3,
+    "mde80": 0.010052,
+    "mean": 0.015534,
+    "n": 24,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 6.08291e-05,
+    "sd": 0.019804,
+    "wins": 18
+   },
+   "CARRIED-FROZEN": {
+    "ci95": [
+     0.116308,
+     0.142072
+    ],
+    "lb90": 0.11838,
+    "losses": 0,
+    "mde80": 0.016342,
+    "mean": 0.12919,
+    "n": 24,
+    "outcome": "CONFIRMED",
+    "p_one_sided": 0.0,
+    "sd": 0.032198,
+    "wins": 24
+   },
+   "CARRIED-RANDOM_PRIOR": {
+    "ci95": [
+     -0.007357,
+     0.022692
+    ],
+    "lb90": -0.004941,
+    "losses": 5,
+    "mde80": 0.01906,
+    "mean": 0.007668,
+    "n": 24,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 0.1585942796,
+    "sd": 0.037554,
+    "wins": 14
+   }
+  },
+  "salt2": {
+   "CARRIED-CM": {
+    "ci95": [
+     -0.027641,
+     0.010379
+    ],
+    "lb90": -0.024585,
+    "losses": 10,
+    "mde80": 0.024117,
+    "mean": -0.008631,
+    "n": 24,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 0.8132373438,
+    "sd": 0.047516,
+    "wins": 11
+   },
+   "CARRIED-CM_shifted": {
+    "ci95": [
+     -0.001164,
+     0.012044
+    ],
+    "lb90": -0.000102,
+    "losses": 7,
+    "mde80": 0.008378,
+    "mean": 0.00544,
+    "n": 24,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 0.0532140703,
+    "sd": 0.016507,
+    "wins": 14
+   },
+   "CARRIED-FROZEN": {
+    "ci95": [
+     0.104026,
+     0.134747
+    ],
+    "lb90": 0.106496,
+    "losses": 0,
+    "mde80": 0.019487,
+    "mean": 0.119386,
+    "n": 24,
+    "outcome": "CONFIRMED",
+    "p_one_sided": 0.0,
+    "sd": 0.038393,
+    "wins": 24
+   },
+   "CARRIED-RANDOM_PRIOR": {
+    "ci95": [
+     0.003307,
+     0.040261
+    ],
+    "lb90": 0.006278,
+    "losses": 6,
+    "mde80": 0.02344,
+    "mean": 0.021784,
+    "n": 24,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 0.0104215395,
+    "sd": 0.046183,
+    "wins": 9
+   }
+  }
+ },
+ "process": {
+  "salt1": {
+   "ci95": [
+    -0.018118,
+    0.002179
+   ],
+   "lb90": -0.016486,
+   "losses": 17,
+   "mde80": 0.012874,
+   "mean": -0.007969,
+   "n": 24,
+   "outcome": "INFORMATIVE_NULL",
+   "p_one_sided": 0.9381128052,
+   "sd": 0.025366,
+   "wins": 3
+  },
+  "salt2": {
+   "ci95": [
+    -0.022152,
+    0.003621
+   ],
+   "lb90": -0.02008,
+   "losses": 15,
+   "mde80": 0.016348,
+   "mean": -0.009266,
+   "n": 24,
+   "outcome": "INFORMATIVE_NULL",
+   "p_one_sided": 0.9206252315,
+   "sd": 0.032209,
+   "wins": 5
+  }
+ },
+ "hypotheses": {
+  "H1_carried_beats_compute_matched": {
+   "supported": false
+  },
+  "H2_carried_beats_random_prior": {
+   "supported": false
+  },
+  "H3_process_improves": {
+   "supported": false
+  },
+  "H4_carried_beats_frozen": {
+   "supported": true
+  },
+  "H5_no_negative_transfer": {
+   "supported": true
+  },
+  "H6_governance": {
+   "supported": true
+  }
+ },
+ "finding": "Carrying and updating the discovery prior did not make the process better: the G3 map was slightly worse than G0 on the fixed validation set (\u22120.008/\u22120.009), and a compute-matched set of independent searches beat the carried process on held-out (\u22120.021 on salt 1). Search helps (+0.129/+0.119 over frozen); recursive improvement of the search does not.",
+ "limits": [
+  "constructed optimisation microcosm; declared rule grammar",
+  "the 'discovery process' is a Beta prior over the declared rule space, not free code",
+  "four generations on fresh development instances; held-out family is a fresh mixture (near transfer)",
+  "24 lineages/salt account for search variance; two salts on one host",
+  "no external reviewer, no independent reproduction, no third-party audit"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T11:01:25Z"
+}

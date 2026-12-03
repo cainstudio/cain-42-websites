@@ -1,0 +1,123 @@
+{
+ "schema": "cain42.e357.snapshot.v1",
+ "evolution": "E357",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T13:03:23Z",
+ "verdict": "DOCKET_VERIFIED",
+ "claim": "CAIN-42 is an AGI–RSI superorganism",
+ "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+ "headline": {
+  "support_count": 4,
+  "support_verified": 4,
+  "seal_match": 4,
+  "negative_count": 3,
+  "negatives_sealed": 2,
+  "negatives_pre_omega": 1
+ },
+ "hypotheses": {
+  "H1_all_supporting_bundles_verify": "SUPPORTED",
+  "H2_seal_bindings_match": "SUPPORTED",
+  "H3_negatives_kept": "SUPPORTED",
+  "H4_scope_present": "SUPPORTED",
+  "H5_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000373",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7ade9e387cc35ef934e5bc7daea68278a0f55bebf21bc999eadf029e37515fa2",
+ "bundle": "https://clawx.click/evidence/e357-superorganism-docket-2026-11-26/",
+ "verifier_checks": "21/21",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "rows": [
+  {
+   "kind": "support",
+   "evidence": "E356",
+   "bundle": "e356-superorganism-name-2026-11-26",
+   "what": "governed 2-of-3 colony vs cost-matched single under one liar",
+   "verifier": "verify_e356_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "36/36 checks passed",
+   "merkle_root": "15b8a1797ffdc6a2dbbeb3fc7c59f910dbfa47b200f6f191d567f6d8bd450911",
+   "seal": "OMEGA-000000370",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "15b8a1797ffdc6a2dbbeb3fc7c59f910dbfa47b200f6f191d567f6d8bd450911",
+   "merkle_match": true
+  },
+  {
+   "kind": "support",
+   "evidence": "E281",
+   "bundle": "e281-byzantine-oracle-2026-11-25",
+   "what": "single oracle vs 2-of-3 majority under one liar",
+   "verifier": "verify_e281_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "{\"schema\": \"cain42.e281.verification.v1\", \"evolution\": \"E281\", \"status\": \"AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL\", \"checks\": 21, \"passed\": 21, \"failed\": [], \"verdict\": \"BYZANTINE_ORACLE_IDENTIFICATI",
+   "merkle_root": "1cc449c66473944263fccad6732e0e5d0984cb2a8011d4605f3e53226b4f05ad",
+   "seal": "OMEGA-000000235",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "1cc449c66473944263fccad6732e0e5d0984cb2a8011d4605f3e53226b4f05ad",
+   "merkle_match": true
+  },
+  {
+   "kind": "support",
+   "evidence": "E302",
+   "bundle": "e302-cross-panel-2026-11-25",
+   "what": "two independent panels: exact under one outvoted liar",
+   "verifier": "verify_e302_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "{\"schema\": \"cain42.e302.verify.v1\", \"checks\": 128, \"passed\": 128, \"failed\": [], \"verdict\": \"CROSS_PANEL_EXACTNESS_SUPPORTED\"}",
+   "merkle_root": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+   "seal": "OMEGA-000000263",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+   "merkle_match": true
+  },
+  {
+   "kind": "support",
+   "evidence": "E305",
+   "bundle": "e305-rule-consensus-2026-11-25",
+   "what": "rule-level consensus across three identifications",
+   "verifier": "verify_e305_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "{\"schema\": \"cain42.e305.verify.v1\", \"checks\": 91, \"passed\": 91, \"failed\": [], \"verdict\": \"RULE_LEVEL_CONSENSUS_SUPPORTED\"}",
+   "merkle_root": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+   "seal": "OMEGA-000000266",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+   "merkle_match": true
+  },
+  {
+   "kind": "negative",
+   "evidence": "E155",
+   "bundle": "e155-superorganism-test-2026-11-23",
+   "what": "colonies vs single researchers: NOT supported (general claim)",
+   "seal": "OMEGA-000000099",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "c5fee9a64716f8297e89e43a7230c54a62157f80590ecf730c6154d7045ed515",
+   "pre_omega_sealed": false,
+   "status": "OMEGA_ALLOWED"
+  },
+  {
+   "kind": "negative",
+   "evidence": "E79",
+   "bundle": "e79-collective-intelligence-2026-11-15",
+   "what": "model-backed agents: collaboration gave no significant gain",
+   "seal": null,
+   "seal_verdict": null,
+   "merkle_root": null,
+   "pre_omega_sealed": true,
+   "status": "PRE_OMEGA_MANIFESTED"
+  },
+  {
+   "kind": "negative",
+   "evidence": "E157",
+   "bundle": "e157-research-organism-2026-11-23",
+   "what": "failure-aware memory: no collective/compounding advantage",
+   "seal": "OMEGA-000000088",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+   "pre_omega_sealed": false,
+   "status": "OMEGA_ALLOWED"
+  }
+ ]
+}

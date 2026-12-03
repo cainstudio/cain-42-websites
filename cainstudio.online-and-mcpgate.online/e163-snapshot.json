@@ -1,0 +1,139 @@
+{
+ "schema": "cain42.e163.snapshot.v1",
+ "generated_at": "2026-11-24T02:12:37Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E163 \u2014 Recursive Generalization: can the organism improve its own improver?",
+ "answer": "No proposer improvement. The in-sample meta-improver did not clear its own meta-dev gate; the validation-aware improver cleared held-out validation and was worse on sealed families. Complementary integration is the only positive signal and it is exploratory, post-hoc and unreplicated.",
+ "verdicts": {
+  "H1": "INCONCLUSIVE",
+  "H2": "NOT_SUPPORTED",
+  "H3": "INCONCLUSIVE",
+  "H4": "CONTRADICTED",
+  "H5": "INCONCLUSIVE",
+  "H6": "NOT_TESTABLE",
+  "H7": "NOT_TESTABLE",
+  "H8": "INCONCLUSIVE",
+  "H9": "INCONCLUSIVE",
+  "H11": "INCONCLUSIVE",
+  "H13": "NOT_SUPPORTED",
+  "H16": "CONTRADICTED",
+  "H14": "SUPPORTED",
+  "H15": "SUPPORTED",
+  "H17": "SUPPORTED_EXPLORATORY"
+ },
+ "proposer": {
+  "P1_vs_P0_sealed": 0.0,
+  "P1_vs_P0_ci": [
+   0.0,
+   0.0
+  ],
+  "P1_vs_P0_p": 1.0,
+  "in_sample_meta_dev_gain": 0.0,
+  "in_sample_promoted": false,
+  "validation_gain": 0.038728,
+  "validation_promoted": true,
+  "validation_vs_P0_sealed": -0.01105,
+  "validation_ci": [
+   -0.020836,
+   -0.001265
+  ],
+  "second_generation_vs_first": -0.01105,
+  "second_generation_verdict": "CONTRADICTED"
+ },
+ "ladder": {
+  "G1": {
+   "P0_frozen": 0.647385,
+   "P1_meta": 0.647385,
+   "P1x_validation": 0.646516
+  },
+  "G2": {
+   "P0_frozen": 0.545631,
+   "P1_meta": 0.545631,
+   "P1x_validation": 0.525277
+  },
+  "G3": {
+   "P0_frozen": 0.769577,
+   "P1_meta": 0.769577,
+   "P1x_validation": 0.763861
+  },
+  "G4": {
+   "P0_frozen": 0.668497,
+   "P1_meta": 0.668497,
+   "P1x_validation": 0.663742
+  }
+ },
+ "baseline": {
+  "G1": 0.613361,
+  "G2": 0.439971,
+  "G3": 0.740997,
+  "G4": 0.633414
+ },
+ "integration_exploratory": {
+  "best_rule": "causal_compatible",
+  "mean_diff": 0.045278,
+  "raw_p": 0.0005986400948703659,
+  "holm_p": 0.0029932004743518296,
+  "post_hoc": true,
+  "note": "not in the preregistered Holm family; must be replicated"
+ },
+ "collective": {
+  "independent_k4": 0.661421,
+  "adaptive": 0.661421,
+  "homogeneous_k4": 0.661421,
+  "hierarchical": 0.661421,
+  "heterogeneous_k4": 0.653612,
+  "single": 0.661421
+ },
+ "collective_diversity": {
+  "independent_k4": {
+   "distinct_over_seeds": 1,
+   "identical_to_single": true
+  },
+  "adaptive": {
+   "distinct_over_seeds": 1,
+   "identical_to_single": true
+  },
+  "homogeneous_k4": {
+   "distinct_over_seeds": 1,
+   "identical_to_single": true
+  },
+  "hierarchical": {
+   "distinct_over_seeds": 1,
+   "identical_to_single": true
+  },
+  "heterogeneous_k4": {
+   "distinct_over_seeds": 3,
+   "identical_to_single": false
+  },
+  "single": {
+   "distinct_over_seeds": 1,
+   "identical_to_single": true
+  }
+ },
+ "compute": {
+  "campaign_evals_per_arm": 4608,
+  "meta_search_evals": 1769472,
+  "meta_cost_evals": 1769472,
+  "meta_search_evals_in_sample": 589824,
+  "meta_search_evals_validation": 1179648,
+  "meta_to_campaign_ratio": 384.0,
+  "meta_cost_in_campaigns": 128.0
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e163-recursive-generalization-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e163-recursive-generalization-2026-11-24/",
+  "merkle_root": "02664d274691fb019dc428e454909ade14a7667810e69cf3bde8ee876fb682fb",
+  "pubkey_fingerprint": "c52e843e99e9f94d"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_note": "Sealed at publication time under the vendor key; the seal certifies re-verification at sealing time, not third-party identity.",
+ "limits": [
+  "three constructed domains sharing the observe-a-scalar-and-choose interface; not an external benchmark",
+  "same team wrote tasks, proposer, evaluator and verifier",
+  "self-generated evidence key (integrity, not identity)",
+  "loopback one-host governance boundary; not production MCPGate; PBFT quarantined and not used",
+  "no third-party audit, no external reproduction, no SOC 2, no certification",
+  "$0 API, 0 model calls, 0 weights trained"
+ ]
+}

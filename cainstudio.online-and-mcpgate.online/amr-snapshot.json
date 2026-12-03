@@ -1,0 +1,281 @@
+{
+ "schema": "cain42.amr.snapshot.v1",
+ "evolution": "AMR",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:09:21Z",
+ "verdict": "ANCHORED_SCOPED_RECEIPT_SUPPORTED",
+ "finding": "A mission receipt is anchored in the live PBFT quorum and re-verified on a second host. Its scoped verifier rejects 11/11 tampering classes; a signature+chain verifier still accepts a truncated tail, an altered plan, a delegate signing outside its step range and a delegate signing after its epoch.",
+ "law": "Authority is a lease, not a permission. A valid signature proves who signed, never that the signer was allowed to sign that step: bind role, range and epoch to the key, and refuse the key outside them.",
+ "headline": {
+  "attacks": 11,
+  "scoped_rejected": {
+   "salt1": 11,
+   "salt2": 11
+  },
+  "naive_missed": {
+   "salt1": [
+    "truncate_tail",
+    "alter_plan_length",
+    "delegate_out_of_scope",
+    "delegate_after_epoch"
+   ],
+   "salt2": [
+    "truncate_tail",
+    "alter_plan_length",
+    "delegate_out_of_scope",
+    "delegate_after_epoch"
+   ]
+  },
+  "anchors": {
+   "salt1": {
+    "sequence": 966444,
+    "merkle": "20458a53c197dfb9b23cc0427beceda24b65676465f35d4072a13a39ae6563db",
+    "verdict": "NOTARIZED"
+   },
+   "salt2": {
+    "sequence": 966452,
+    "merkle": "bc90d06708c3b21ba673ca12398675ea761a6754cc429e3b26f690d35eca0378",
+    "verdict": "NOTARIZED"
+   }
+  },
+  "ladder": {
+   "salt1": {
+    "0": {
+     "L4": 24,
+     "L8": 0,
+     "L12": 0
+    },
+    "1": {
+     "L4": 24,
+     "L8": 24,
+     "L12": 0
+    }
+   },
+   "salt2": {
+    "0": {
+     "L4": 24,
+     "L8": 0,
+     "L12": 0
+    },
+    "1": {
+     "L4": 24,
+     "L8": 24,
+     "L12": 0
+    }
+   }
+  },
+  "cross_host": {
+   "machine_id": "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+   "ok": true,
+   "heads": {
+    "salt1": "9607a50f95d8cd14deef8e1434a69b8d24c2849cb58104de0f453e97ebcc4da2",
+    "salt2": "c6e67a19cb9235e42e3be50c3c9548ff6b739d2d88fccc6286db0a23723ba6a9"
+   }
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0,
+  "verdict": "ANCHORED_SCOPED_RECEIPT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "ladder": {
+  "salt1": {
+   "0": {
+    "L4": 24,
+    "L8": 0,
+    "L12": 0
+   },
+   "1": {
+    "L4": 24,
+    "L8": 24,
+    "L12": 0
+   }
+  },
+  "salt2": {
+   "0": {
+    "L4": 24,
+    "L8": 0,
+    "L12": 0
+   },
+   "1": {
+    "L4": 24,
+    "L8": 24,
+    "L12": 0
+   }
+  }
+ },
+ "naive_missed": {
+  "salt1": [
+   "truncate_tail",
+   "alter_plan_length",
+   "delegate_out_of_scope",
+   "delegate_after_epoch"
+  ],
+  "salt2": [
+   "truncate_tail",
+   "alter_plan_length",
+   "delegate_out_of_scope",
+   "delegate_after_epoch"
+  ]
+ },
+ "anchors": {
+  "salt1": {
+   "sequence": 966444,
+   "merkle": "20458a53c197dfb9b23cc0427beceda24b65676465f35d4072a13a39ae6563db",
+   "verdict": "NOTARIZED"
+  },
+  "salt2": {
+   "sequence": 966452,
+   "merkle": "bc90d06708c3b21ba673ca12398675ea761a6754cc429e3b26f690d35eca0378",
+   "verdict": "NOTARIZED"
+  }
+ },
+ "receipt_attacks": {
+  "salt1": [
+   {
+    "attack": "truncate_tail",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "drop_middle",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "reorder_steps",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "substitute_step_detail",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "flip_vote_outcome",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "change_action_commit",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "replay_step_from_other_mission",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "forge_step_signature",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "alter_plan_length",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_out_of_scope",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_after_epoch",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   }
+  ],
+  "salt2": [
+   {
+    "attack": "truncate_tail",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "drop_middle",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "reorder_steps",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "substitute_step_detail",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "flip_vote_outcome",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "change_action_commit",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "replay_step_from_other_mission",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "forge_step_signature",
+    "scoped_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "alter_plan_length",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_out_of_scope",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_after_epoch",
+    "scoped_rejected": true,
+    "naive_rejected": false
+   }
+  ]
+ },
+ "cross_host": {
+  "machine_id": "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+  "ok": true,
+  "heads": {
+   "salt1": "9607a50f95d8cd14deef8e1434a69b8d24c2849cb58104de0f453e97ebcc4da2",
+   "salt2": "c6e67a19cb9235e42e3be50c3c9548ff6b739d2d88fccc6286db0a23723ba6a9"
+  }
+ },
+ "hypotheses": {
+  "H1_live_anchor": "SUPPORTED",
+  "H2_scoped_authority": "SUPPORTED",
+  "H3_cross_host": "SUPPORTED",
+  "H4_campaign_bound": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000730",
+ "seal_number": 730,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9b34e87130958c58f3b749ddd21390b3e9f0430529e39dc29d11f5e8e7e8c55b",
+ "bundle": "https://clawx.click/evidence/amr-anchored-mission-receipt-2026-11-28/",
+ "verifier_checks": "45/45",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed permutation algebra; deterministic, not LLM agents.",
+  "The anchor is the live Quorum-QaaS on cain-mr-03 (vendor-operated, one admin domain); it orders and commits the digest, it does not prove the receipt's contents.",
+  "The cross-host check is a second machine in the same administrative domain, not an independent witness.",
+  "The eleven attack classes are designed; the delegated-key attacker holds exactly one scoped key and no root key.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

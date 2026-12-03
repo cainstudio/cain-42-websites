@@ -1,0 +1,122 @@
+{
+ "schema": "cain42.samp1.snapshot.v1",
+ "study": "SAMP-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T13:05:15Z",
+ "verdict": "SAMPLE_FRONTIER_MAPPED",
+ "seal": "OMEGA-000000920",
+ "seal_number": 920,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1b368b184b4b6da0fe0156c15a26f331a19e748b5991bfe4b74186cdd25cb042",
+ "bundle": "samp1-sample-frontier-2026-11-29",
+ "verifier": "verify_samp1_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "S1_saturates_at_320": true,
+  "S2_table_fails_at_20": true,
+  "S3_selection_tracks_best": true,
+  "S4_monotone_gain_for_tt3": true,
+  "S5_deterministic": true,
+  "S6_external_review": "BLOCKED"
+ },
+ "means": {
+  "51410fcdeb1d023831febae7d83c70fb": {
+   "20": {
+    "SRM": 0.9872,
+    "LINEAR": 0.7958,
+    "PARITY3": 0.7033,
+    "TREE2": 0.7342,
+    "TT3": 0.9214,
+    "ORACLE": 0.9328
+   },
+   "40": {
+    "SRM": 0.9992,
+    "LINEAR": 0.8106,
+    "PARITY3": 0.7053,
+    "TREE2": 0.7658,
+    "TT3": 0.9936,
+    "ORACLE": 0.9811
+   },
+   "80": {
+    "SRM": 1.0,
+    "LINEAR": 0.8297,
+    "PARITY3": 0.7111,
+    "TREE2": 0.7675,
+    "TT3": 1.0,
+    "ORACLE": 0.9842
+   },
+   "160": {
+    "SRM": 1.0,
+    "LINEAR": 0.8419,
+    "PARITY3": 0.7047,
+    "TREE2": 0.7636,
+    "TT3": 1.0,
+    "ORACLE": 0.9861
+   },
+   "320": {
+    "SRM": 1.0,
+    "LINEAR": 0.8347,
+    "PARITY3": 0.7144,
+    "TREE2": 0.7664,
+    "TT3": 1.0,
+    "ORACLE": 0.9842
+   }
+  },
+  "c68662bac2e3c61940ec178135a7a6d2": {
+   "20": {
+    "SRM": 0.9758,
+    "LINEAR": 0.7639,
+    "PARITY3": 0.6578,
+    "TREE2": 0.6997,
+    "TT3": 0.9364,
+    "ORACLE": 0.9125
+   },
+   "40": {
+    "SRM": 0.9925,
+    "LINEAR": 0.7731,
+    "PARITY3": 0.6764,
+    "TREE2": 0.7664,
+    "TT3": 0.9833,
+    "ORACLE": 0.9806
+   },
+   "80": {
+    "SRM": 1.0,
+    "LINEAR": 0.7911,
+    "PARITY3": 0.6692,
+    "TREE2": 0.7856,
+    "TT3": 1.0,
+    "ORACLE": 0.9844
+   },
+   "160": {
+    "SRM": 1.0,
+    "LINEAR": 0.7928,
+    "PARITY3": 0.6736,
+    "TREE2": 0.7786,
+    "TT3": 1.0,
+    "ORACLE": 0.9839
+   },
+   "320": {
+    "SRM": 1.0,
+    "LINEAR": 0.7756,
+    "PARITY3": 0.6808,
+    "TREE2": 0.7583,
+    "TT3": 1.0,
+    "ORACLE": 0.9644
+   }
+  }
+ },
+ "budgets": [
+  20,
+  40,
+  80,
+  160,
+  320
+ ],
+ "deterministic": {
+  "51410fcdeb1d023831febae7d83c70fb": true,
+  "c68662bac2e3c61940ec178135a7a6d2": true
+ },
+ "evidence_url": "https://clawx.click/evidence/samp1-sample-frontier-2026-11-29/",
+ "finding": "Selection tracks the best class at every budget (20-320 labels); at 20 labels it beats always-table by 0.0658/0.0394. The frontier is a label-budget phenomenon."
+}

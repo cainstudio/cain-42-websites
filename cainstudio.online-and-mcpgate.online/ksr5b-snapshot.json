@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.ksr5b.snapshot.v1",
+ "study": "KSR-5B (self-written witnesses)",
+ "seal": "OMEGA-000001585",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f5789a372220824a2f3de349447412e0cc96958076d1ab51e28cf3995a62a66d",
+ "bundle_url": "https://clawx.click/evidence/ksr5b-self-written-witnesses-2026-12-01/",
+ "verdict": "NOT_SUPPORTED",
+ "budget_stop": true,
+ "headline": "Claude Haiku 4.5 writing its own witnesses rescued 0 of 17 unseen-family repairs: one-shot 9/17, two blind reviews 11/17, self-written witnesses 8/17. NOT_SUPPORTED, $0.285.",
+ "pass": {
+  "G0": 9,
+  "BLIND2": 11,
+  "SELF": 8,
+  "LIB": 9
+ },
+ "n": 17,
+ "H1": {
+  "n": 17,
+  "mean_diff": -0.1765,
+  "ci95": [
+   -0.4277,
+   0.0748
+  ],
+  "p_one_sided": 0.9156656905560925,
+  "mde80": 0.3188,
+  "wins": 1,
+  "losses": 4,
+  "ties": 12,
+  "p_holm": 1.0,
+  "supported": false,
+  "decision": "INFORMATIVE_NULL"
+ },
+ "H2": {
+  "n": 17,
+  "mean_diff": -0.0588,
+  "ci95": [
+   -0.1741,
+   0.0565
+  ],
+  "p_one_sided": 0.8413447460685429,
+  "mde80": 0.1463,
+  "wins": 0,
+  "losses": 1,
+  "ties": 16,
+  "p_holm": 1.0,
+  "supported": false,
+  "decision": "INFORMATIVE_NULL"
+ },
+ "exploratory_parsed_subset": {
+  "note": "EXPLORATORY, post hoc. Not a preregistered hypothesis.",
+  "truncated_witness_tasks": [
+   "bdaaa8e1_ksr5b_2",
+   "bdaaa8e1_ksr5b_3",
+   "ba78881a_ksr5b_1",
+   "ba78881a_ksr5b_2",
+   "aed5ad1b_ksr5b_1",
+   "aed5ad1b_ksr5b_2"
+  ],
+  "parsed_subset_n": 11,
+  "parsed_subset_pass": {
+   "G0": 8,
+   "BLIND2": 7,
+   "SELF": 7,
+   "LIB": 8
+  },
+  "self_rescues_vs_g0_on_parsed": 0,
+  "self_regressions_vs_g0_on_parsed": 1,
+  "self_rescues_vs_g0_all": 0
+ },
+ "api_usd": 0.28504600000000013,
+ "calls": 83,
+ "tamper": "9/9",
+ "external_reproductions": 0,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-01T19:13:23Z"
+}

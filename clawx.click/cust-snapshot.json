@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.cust.snapshot.v1",
+ "evolution": "CUST",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CUSTOMER_HARNESS_VERIFIED",
+ "finding": "The customer runs the harness on their own machine: every read passes the production MCPGate interceptor with a single-use JIT capability, and only aggregates, decisions and hashes leave. Dry run on this host's real database: 3,399,405 rows, 4 aggregates, 50 raw values sampled and 0 leaked, chain valid.",
+ "headline": {
+  "rows_in_source": 3399405,
+  "aggregates": 4,
+  "leak_sampled": 50,
+  "leaked": 0,
+  "chain_ok": true,
+  "model_calls": 0
+ },
+ "seal": "OMEGA-000000859",
+ "seal_number": 859,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3c220cf90639e397c20353c964b6278dedc8d46b9683d8fb58df266dba4703d8",
+ "bundle": "https://clawx.click/evidence/cust-customer-harness-2026-11-29/",
+ "verifier_checks": "10/10",
+ "external_review": "NOT_OBTAINED"
+}

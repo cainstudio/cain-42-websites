@@ -1,0 +1,111 @@
+{
+  "schema": "cain42.transcendence.limitation_register.v1",
+  "mission": "TRANSCENDENCE-1 (phase 2 only: architectural self-criticism + capability inventory)",
+  "generated_at": "2026-11-29T18:40:00Z",
+  "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "rule": "A limitation is listed only if a sealed experiment in this session produced evidence for it. Each row names the evidence, the seal and the next executable test. Nothing here is a claim of progress.",
+  "assumptions": [
+    {
+      "id": "A1",
+      "assumption": "exact-match accuracy on a finite boolean family is a useful proxy for cognitive capability",
+      "status": "INHERITED_DESIGN_DECISION",
+      "evidence_for": "every CAIN RSI study since E179 uses it; it is cheap and exactly verifiable",
+      "evidence_against": "GENESIS-2 held-out 8.00/10.33 vs frozen 9.33/11.67: the proxy did not separate a better procedure from a worse one",
+      "next_test": "repeat the paired design on a second family class (sequence or arithmetic) and report whether the same selection rule wins"
+    },
+    {
+      "id": "A2",
+      "assumption": "a policy chosen on development tasks transfers to held-out tasks",
+      "status": "CONTRADICTED",
+      "evidence_for": "P-4: within-type mean rose 0.000 -> +0.222 with paired selection",
+      "evidence_against": "P-3: 13 of 54 cells regress; P-4 still 12 of 54; GENESIS-2 H7 transfer failed",
+      "next_test": "raise the candidate space (P-6) before any further selection tuning; measure on the same 54 cells"
+    },
+    {
+      "id": "A3",
+      "assumption": "more generations produce compounding",
+      "status": "CONTRADICTED",
+      "evidence_for": "none at this endpoint",
+      "evidence_against": "GENESIS-2 H6 productivity not monotone; IOP-2, ORG-1, META-1, IFI-1, COE-1 all report a plateau",
+      "next_test": "multi-generation campaign only after the candidate space changes; otherwise it will reproduce the plateau"
+    }
+  ],
+  "limitations": [
+    {
+      "id": "L1",
+      "limitation": "the candidate space, not the loop, is the binding constraint",
+      "evidence": "P-3 (12-13 of 54 cells regress), P-4 (same space, 12 regress), P-5 (rule fix moved L1 but did not raise capability)",
+      "seal": ["OMEGA-000000953", "OMEGA-000000955", "OMEGA-000000957"],
+      "status": "OPEN",
+      "next_experiment": "P-6: add a primitive the declared library cannot express (lookup/peeling) and test on the identical 54 cells"
+    },
+    {
+      "id": "L2",
+      "limitation": "measurement noise was being charged to the improver",
+      "evidence": "P-5: -1.00 -> +1.00 on six paired cells from the seed policy alone",
+      "seal": ["OMEGA-000000957"],
+      "status": "FIXED_MEASURED",
+      "next_experiment": "adopt common random numbers as the default in every selection rule; re-audit earlier verdicts for the same artefact"
+    },
+    {
+      "id": "L3",
+      "limitation": "a capability is registered but not portable",
+      "evidence": "GENESIS-2 rule-library ablation (+1.67/+3.00 sealed) with no capability object that another lineage can import and re-verify",
+      "seal": ["OMEGA-000000943"],
+      "status": "OPEN",
+      "next_experiment": "define a signed capability record (inputs, behaviour digest, envelope) and reproduce it in a second process"
+    },
+    {
+      "id": "L4",
+      "limitation": "governed refusal is indistinguishable from failure in the metrics",
+      "evidence": "ACT-1: F1 0.1913 < 0.20 floor, refused and not applied; forced score 0.1943",
+      "seal": ["OMEGA-000000951"],
+      "status": "INSTRUMENTED",
+      "next_experiment": "report refused/admitted/applied as three separate counts in every activation study"
+    },
+    {
+      "id": "L5",
+      "limitation": "no independent reproduction and no external reviewer",
+      "evidence": "RVP packet AWAITING_EXTERNAL_REVIEWER; every bundle states reproduced_here=false",
+      "seal": ["OMEGA-000000846"],
+      "status": "BLOCKED",
+      "next_experiment": "one outside signature on the RVP packet; until then no claim may say independently verified"
+    },
+    {
+      "id": "L6",
+      "limitation": "paradigm diversity is absent: every study uses the same boolean/DNF substrate",
+      "evidence": "GENESIS-2, P-3, P-4, P-5 all use exact DNF over 7 bits; ACT-1 is the only non-constructed endpoint",
+      "seal": ["OMEGA-000000943", "OMEGA-000000953", "OMEGA-000000955", "OMEGA-000000957", "OMEGA-000000951"],
+      "status": "OPEN",
+      "next_experiment": "one non-boolean substrate (integer composition or sequence repair) run through the same paired protocol"
+    }
+  ],
+  "capability_inventory": [
+    {"name": "policy-space RSI loop", "path": "cain/rsi_genesis", "state": "EXECUTABLE", "verified": "record-level 14/14", "seal": "OMEGA-000000943"},
+    {"name": "activation on real workload", "path": "cain/activation_real", "state": "EXECUTABLE", "verified": "record-level 11/11", "seal": "OMEGA-000000951"},
+    {"name": "transfer matrix", "path": "cain/transfer_matrix", "state": "EXECUTABLE", "verified": "record-level 9/9", "seal": "OMEGA-000000953"},
+    {"name": "paired selection", "path": "cain/p4", "state": "EXECUTABLE", "verified": "record-level 10/10", "seal": "OMEGA-000000955"},
+    {"name": "paired meta-selection", "path": "cain/p5", "state": "EXECUTABLE", "verified": "record-level 9/9", "seal": "OMEGA-000000957"},
+    {"name": "portable capability object", "path": null, "state": "NOT IMPLEMENTED", "verified": null, "seal": null},
+    {"name": "cross-paradigm transfer", "path": null, "state": "NOT IMPLEMENTED", "verified": null, "seal": null},
+    {"name": "open-ended task generation", "path": null, "state": "NOT IMPLEMENTED", "verified": null, "seal": null},
+    {"name": "independent external reviewer", "path": "reviewer_kit/", "state": "BLOCKED", "verified": "AWAITING_EXTERNAL_REVIEWER", "seal": "OMEGA-000000846"}
+  ],
+  "gates": {
+    "1_architectural_self_criticism": "PASS (this register, each row tied to a sealed experiment)",
+    "2_paradigm_discovery": "NOT IMPLEMENTED",
+    "3_novel_mechanism": "PARTIAL (paired selection is a measurement mechanism, not a cognitive one)",
+    "4_experimental_advantage": "PARTIAL (P-4/P-5 advantages are measured inside one substrate)",
+    "5_generalization": "FAIL (12/54 transfer cells regress)",
+    "6_cross_paradigm_transfer": "NOT IMPLEMENTED",
+    "7_research_direction_improvement": "PARTIAL (selection rule improved; direction choice operator-set)",
+    "8_recursive_paradigm_discovery": "NOT ESTABLISHED",
+    "9_open_ended_discovery": "NOT IMPLEMENTED",
+    "10_independent_reproduction": "FAIL (0)"
+  },
+  "honesty": [
+    "This is a register, not a result. It contains no new experiment.",
+    "Every limitation cites a sealed study with its OMEGA number.",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL."
+  ]
+}

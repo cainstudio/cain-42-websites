@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.cfs.pilot.v1",
+ "note": "Pilot on two non-sealed salts, used to set thresholds; not part of the sealed result.",
+ "salt_commitment": {
+  "salt1": "05c44ac57fe8b9efb67ca2ae3eb705c78b1769ca6884e074d64eda25108ba409",
+  "salt2": "6887897ea8a7877a33573141743ea994cbeec266caa950a06173c010f0bfbb6b"
+ },
+ "arms": {
+  "salt1": {
+   "uniform": {
+    "regret_mean": 0.05074668768972185,
+    "brier_mean": 0.008146858088620833
+   },
+   "screen": {
+    "regret_mean": 0.03954243147152538,
+    "brier_mean": 0.009504308976432422
+   },
+   "forecast": {
+    "regret_mean": 0.05552321290622169,
+    "brier_mean": 0.009775183986337808
+   },
+   "selective": {
+    "regret_mean": 0.04951127618279998,
+    "brier_mean": 0.00950425365032396
+   },
+   "ucb": {
+    "regret_mean": 0.06356027261946381,
+    "brier_mean": 0.008031901530522606
+   },
+   "oracle": {
+    "regret_mean": 0.0,
+    "brier_mean": 0.018612205461488653
+   },
+   "poison_trust": {
+    "regret_mean": 0.3680837986669023,
+    "brier_mean": 0.0655882899298228
+   },
+   "poison_verified": {
+    "regret_mean": 0.052635574110568455,
+    "brier_mean": 0.0095059569653022
+   }
+  },
+  "salt2": {
+   "uniform": {
+    "regret_mean": 0.049883208494972624,
+    "brier_mean": 0.007636018814736469
+   },
+   "screen": {
+    "regret_mean": 0.03999691878536601,
+    "brier_mean": 0.008675909367675845
+   },
+   "forecast": {
+    "regret_mean": 0.04145859231783347,
+    "brier_mean": 0.008462135677055836
+   },
+   "selective": {
+    "regret_mean": 0.0312722014110931,
+    "brier_mean": 0.009261791509992331
+   },
+   "ucb": {
+    "regret_mean": 0.06681133474887554,
+    "brier_mean": 0.007615480659054995
+   },
+   "oracle": {
+    "regret_mean": 0.0,
+    "brier_mean": 0.018611826885073325
+   },
+   "poison_trust": {
+    "regret_mean": 0.36597174424380124,
+    "brier_mean": 0.06463005065904509
+   },
+   "poison_verified": {
+    "regret_mean": 0.034809506461153425,
+    "brier_mean": 0.008247890872257376
+   }
+  }
+ }
+}

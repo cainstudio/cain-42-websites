@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.ksr5a.snapshot.v1",
+ "study": "KSR-5 (witness-provenance audit of KSR-4)",
+ "seal": "OMEGA-000001584",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d31c40a4501de18ad9d3ef364c4c8276a5ed070acfb92a034b9518ea9a573274",
+ "bundle_url": "https://clawx.click/evidence/ksr5-witness-provenance-audit-2026-12-01/",
+ "verdict": "WITNESS_CHANNEL_IS_FAMILY_KEYED",
+ "headline": "KSR-4's witness channel detects bugs in 48/48 known-family tasks and 3/18 in six new families; it shares hidden-test inputs in 36/48. Operator-authored and family-keyed, not autonomous or OOD.",
+ "H1": {
+  "rule": "known-new witness detection >= 0.40 and CI lower > 0",
+  "known": 1.0,
+  "new": 0.1667,
+  "diff": 0.8333,
+  "ci95": [
+   0.6612,
+   1.0055
+  ],
+  "n_known": 48,
+  "n_new": 18,
+  "supported": true
+ },
+ "H2": {
+  "rule": "known overlap >= 0.50 and new overlap <= 0.20",
+  "known": 0.75,
+  "new": 0.1667,
+  "diff": 0.5833,
+  "ci95": [
+   0.372,
+   0.7946
+  ],
+  "n_known": 48,
+  "n_new": 18,
+  "supported": true
+ },
+ "H3": {
+  "rule": "descriptive (not gated)",
+  "new_static_detect": 0.1667,
+  "known_static_detect": 0.25
+ },
+ "tamper": "9/9",
+ "verifier": "16/16",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "ksr4_status": "KSR-4 bundle and OMEGA-000001581 unchanged; its contrast stands on its own tasks, but is not evidence of autonomous discovery or OOD transfer.",
+ "external_reproductions": 0,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-01T18:53:24Z"
+}

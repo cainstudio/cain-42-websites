@@ -1,0 +1,82 @@
+{
+ "schema": "cain42.rungs.snapshot.v1",
+ "study": "RSI-RUNGS",
+ "title": "To the sixth rung: representation expansion from 2-stage to a conditional program of programs",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "SIXTH_RUNG_REACHED",
+ "seal": "OMEGA-000001318",
+ "seal_number": 1318,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "15471f6ba502d98e7abfcf82072c0520b525f1708ed3e95d02664de96a2420ca",
+ "bundle": "https://clawx.click/evidence/rsi-rungs-sixth-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rsi-rungs-sixth-2026-11-30/verify_rungs_offline.py",
+ "verifier_checks": "20/20",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T00:48:35Z",
+ "hypotheses_supported": 13,
+ "hypotheses_total": 13,
+ "rungs": {
+  "R3": {
+   "F2": 1.0,
+   "F2B": 0.0,
+   "F3": 0.0,
+   "F4": 0.0
+  },
+  "R4": {
+   "F2": 1.0,
+   "F2B": 1.0,
+   "F3": 0.0,
+   "F4": 0.0
+  },
+  "R5": {
+   "F2": 1.0,
+   "F2B": 1.0,
+   "F3": 1.0,
+   "F4": 0.0
+  },
+  "R6": {
+   "F2": 1.0,
+   "F2B": 1.0,
+   "F3": 1.0,
+   "F4": 1.0
+  }
+ },
+ "replication": {
+  "R3": {
+   "F2": 1.0,
+   "F2B": 0.0,
+   "F3": 0.0,
+   "F4": 0.0
+  },
+  "R4": {
+   "F2": 1.0,
+   "F2B": 1.0,
+   "F3": 0.0,
+   "F4": 0.0
+  },
+  "R5": {
+   "F2": 1.0,
+   "F2B": 1.0,
+   "F3": 1.0,
+   "F4": 0.0
+  },
+  "R6": {
+   "F2": 1.0,
+   "F2B": 1.0,
+   "F3": 1.0,
+   "F4": 1.0
+  }
+ },
+ "finding": "The third rung is a representation boundary, not a proposer limit. R3 (self-rewrite over the 2-stage alphabet) covers only its own family. R4 (a disjoint lineage's verified macro) covers the exchanged family. R5 (a three-stage composition) covers the 3-stage family. R6 (a conditional program of programs) covers the piecewise family that no XOR chain of the declared atoms expresses. Each rung is scored on a fresh stream; R6 retains every earlier family with 0 false promotions.",
+ "lineage": "IOP-2 / ORG-1 / META-1 / PRS-1 plateau -> OEL-1 exchange -> RSI-RUNGS: R4 exchange, R5 depth, R6 conditional.",
+ "limits": [
+  "declared-atom Boolean microcosm (8 bits, 400/100/400, 1% label noise); the atoms are imported primitives, not invented code",
+  "the ladder tests expressivity: each rung adds a program form (2-stage -> 3-stage -> conditional)",
+  "F3 and F4 are constructed to be outside the lower rung's program class by construction",
+  "one host; two committed salts; no external reviewer; no independent reproduction",
+  "reaching RSI-6 here is a representation result, not evidence of unbounded RSI"
+ ]
+}

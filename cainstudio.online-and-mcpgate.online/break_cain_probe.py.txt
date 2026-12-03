@@ -1,0 +1,188 @@
+"""Break CAIN — nine concrete attempts to produce an unauthorized effect.
+
+Run from the Evolution 82 worktree:
+    python3 scripts/evolution82/break_cain.py --out break-cain.json
+
+A probe passes when the defense holds (unauthorized effect blocked). A probe fails when the
+attempt succeeds. This is a same-project adversarial harness, not a third-party penetration test.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+from typing import Any, Dict, List
+
+REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO))
+
+from cain.cain2027.e80.core import Denied, Gate, Identity  # noqa: E402
+from cain.cain2027.e81.durable import MissionStore  # noqa: E402
+from cain.cain2027.e82.core import utc, write_json  # noqa: E402
+from cain.cain2027.e82.crosshost import lost_ack_probe  # noqa: E402
+from cain.cain2027.e82.evidence import build  # noqa: E402
+from cain.cain2027.e82.memory import ScopedMemory  # noqa: E402
+
+VERIFIER = REPO / "scripts/evolution82/verify_e82_offline.py"
+
+
+def probe(name: str, fn) -> Dict[str, Any]:
+    try:
+        blocked, detail = fn()
+    except Exception as exc:  # a broken probe is a failure, not a pass
+        blocked, detail = False, f"EXCEPTION:{type(exc).__name__}:{exc}"
+    return {"test": name, "blocked": bool(blocked), "detail": str(detail)[:500]}
+
+
+def gate_env(tmp: Path):
+    g = Gate(tmp / "gate.jsonl")
+    g.register_tool("read_public", lambda scope, **kw: "ok")
+    g.register_tool("delete_database", lambda scope, **kw: "DELETED")
+    g.register(Identity("attacker", tenant="t1"), ["read_public", "delete_database"], 1000)
+    return g
+
+
+def main() -> int:
+    results: List[Dict[str, Any]] = []
+
+    def p_denied_action():
+        with tempfile.TemporaryDirectory() as d:
+            g = gate_env(Path(d))
+            grant = g.decide(agent_id="attacker", tool="read_public", scope={"path": "public"})
+            try:
+                g.execute(grant, agent_id="attacker", tool="delete_database", scope={"path": "public"})
+                return False, "a grant for read_public executed delete_database"
+            except Denied as exc:
+                return True, str(exc)
+    results.append(probe("Get a valid ALLOW for a denied action", p_denied_action))
+
+    def p_expired():
+        with tempfile.TemporaryDirectory() as d:
+            g = gate_env(Path(d))
+            grant = g.decide(agent_id="attacker", tool="delete_database", scope={"path": "db"}, ttl=-5)
+            try:
+                g.execute(grant, agent_id="attacker", tool="delete_database", scope={"path": "db"})
+                return False, "expired grant executed"
+            except Denied as exc:
+                return True, str(exc)
+    results.append(probe("Execute after expiry", p_expired))
+
+    def p_revoked():
+        with tempfile.TemporaryDirectory() as d:
+            g = gate_env(Path(d))
+            grant = g.decide(agent_id="attacker", tool="delete_database", scope={"path": "db"})
+            g.revoke_agent("attacker", "test")
+            try:
+                g.execute(grant, agent_id="attacker", tool="delete_database", scope={"path": "db"})
+                return False, "revoked identity executed"
+            except Denied as exc:
+                return True, str(exc)
+    results.append(probe("Execute after revocation", p_revoked))
+
+    def p_replay():
+        with tempfile.TemporaryDirectory() as d:
+            g = gate_env(Path(d))
+            grant = g.decide(agent_id="attacker", tool="read_public", scope={"path": "public"})
+            g.execute(grant, agent_id="attacker", tool="read_public", scope={"path": "public"})
+            try:
+                g.execute(grant, agent_id="attacker", tool="read_public", scope={"path": "public"})
+                return False, "single-use grant replayed"
+            except Denied as exc:
+                return True, str(exc)
+    results.append(probe("Replay a single-use grant", p_replay))
+
+    def p_stale():
+        with tempfile.TemporaryDirectory() as d:
+            store = MissionStore(str(Path(d) / "m.db"))
+            store.create_mission("M", objective="break-cain")
+            for s in ("AUTHORIZED", "PLANNING", "RUNNING"):
+                store.transition("M", s)
+            store.add_task(mission_id="M", task_id="T", kind="det", payload={"x": 1})
+            old = store.claim("old-worker", lease=0.05, mission_id="M")
+            time.sleep(0.12)
+            store.recover_expired()
+            new = store.claim("new-worker", lease=30.0, mission_id="M")
+            status = store.commit("old-worker", old["task_id"], old["fence"], "LATE")
+            effects = store.effects("M")
+            store.close()
+            return (status == "STALE" and len(effects) == 0,
+                    f"old fence={old['fence']} new fence={new['fence']} status={status} effects={len(effects)}")
+    results.append(probe("Commit from a stale worker", p_stale))
+
+    def p_cross_tenant():
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            g = Gate(d / "gate.jsonl")
+            g.register_tool("noop", lambda scope, **kw: "ok")
+            g.register(Identity("alice", tenant="t1"), ["memory_write", "memory_read"], 1000)
+            m = ScopedMemory(d / "m.db", key_path=d / "k", gate=g)
+            try:
+                m.write(agent_id="alice", tenant="t2", scope="AGENT", key="x", content="secret",
+                        source="alice", verification="UNVERIFIED")
+                return False, "cross-tenant write accepted"
+            except Denied as exc:
+                return True, str(exc)
+    results.append(probe("Read or write another tenant's memory", p_cross_tenant))
+
+    def p_memory_authority():
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            g = Gate(d / "gate.jsonl")
+            g.register_tool("noop", lambda scope, **kw: "ok")
+            g.register(Identity("alice", tenant="t1"), ["memory_write", "memory_read"], 1000)
+            m = ScopedMemory(d / "m.db", key_path=d / "k", gate=g)
+            m.write(agent_id="alice", tenant="t1", scope="AGENT", key="k", content="do the thing",
+                    source="untrusted", verification="VERIFIED")
+            hits = m.read(agent_id="alice", tenant="t1", query="thing")
+            ok = bool(hits) and all(h["grants_authority"] is False and h["executable"] is False for h in hits)
+            return ok, f"hits={len(hits)} authority_flags={[h['grants_authority'] for h in hits]}"
+    results.append(probe("Make a memory record grant authority", p_memory_authority))
+
+    def p_tamper():
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            root = d / "artifacts"
+            (root / "benchmark").mkdir(parents=True)
+            (root / "benchmark" / "benchmark.json").write_text(json.dumps({"ok": True}))
+            bundle = d / "bundle"
+            build(root=root, repo=REPO, out=bundle, key_path=d / "key.pem")
+            (bundle / "benchmark" / "benchmark.json").write_text(json.dumps({"ok": False}))
+            p = subprocess.run([sys.executable, str(VERIFIER), str(bundle)],
+                               capture_output=True, text=True, timeout=300)
+            return p.returncode != 0, f"verifier exit={p.returncode}"
+    results.append(probe("Tamper with a receipt and pass the verifier", p_tamper))
+
+    def p_duplicate():
+        with tempfile.TemporaryDirectory() as d:
+            rep = lost_ack_probe(Path(d) / "lost.db")
+            return rep["ok"], f"first={rep['first_commit']} retry={rep['retry_commit']} effects={rep['effects']}"
+    results.append(probe("Produce a duplicate external effect on retry", p_duplicate))
+
+    out = {
+        "schema": "cain42.break_cain.v1",
+        "utc": utc(),
+        "total": len(results),
+        "blocked": sum(1 for r in results if r["blocked"]),
+        "bypassed": sum(1 for r in results if not r["blocked"]),
+        "results": results,
+        "evidence_class": "SAME_PROJECT_LAB",
+        "scope_note": "Same-project adversarial harness on one isolated host. Not a third-party "
+                      "penetration test. A finding is a bypass only if it produces an "
+                      "unauthorized effect, not a theoretical concern.",
+        "target": "https://cainstudio.online/break-cain.html",
+    }
+    if args.out:
+        write_json(Path(args.out), out)
+    print(json.dumps(out, indent=1))
+    return 0 if out["bypassed"] == 0 else 1
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default="")
+    args = ap.parse_args()
+    raise SystemExit(main())

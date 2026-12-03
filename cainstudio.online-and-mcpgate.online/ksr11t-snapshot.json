@@ -1,0 +1,248 @@
+{
+ "schema": "cain42.ksr11t.snapshot.v1",
+ "study": "KSR-11T",
+ "bundle": "ksr11t-composition-aware-2026-12-01",
+ "seal": "OMEGA-000001608",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8143d1f0cf1d69430914fd54eeac2a8c54e64e2d348bad609eb2aa70138d0da1",
+ "omega_yes_total": 680,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "PARTIAL",
+ "hypotheses_confirmed": 8,
+ "hypotheses_total": 12,
+ "means_by_arm": {
+  "human": 0.688639,
+  "scalar": 0.670573,
+  "random": 0.618544,
+  "struct": 0.714355,
+  "credit": 0.714355,
+  "restart": 0.671495,
+  "double": 0.729221,
+  "diag": 0.922201,
+  "diag_credit": 0.922201
+ },
+ "means_by_family": {
+  "PAR4": {
+   "human": 0.52691,
+   "scalar": 0.501085,
+   "random": 0.513021,
+   "struct": 0.53776,
+   "credit": 0.53776,
+   "restart": 0.490451,
+   "double": 0.53776,
+   "diag": 1.0,
+   "diag_credit": 1.0
+  },
+  "XORAND": {
+   "human": 0.749132,
+   "scalar": 0.725911,
+   "random": 0.71224,
+   "struct": 0.753038,
+   "credit": 0.753038,
+   "restart": 0.729818,
+   "double": 0.753038,
+   "diag": 1.0,
+   "diag_credit": 1.0
+  },
+  "XORMAJ": {
+   "human": 0.478516,
+   "scalar": 0.455295,
+   "random": 0.467231,
+   "struct": 0.566623,
+   "credit": 0.566623,
+   "restart": 0.465712,
+   "double": 0.626085,
+   "diag": 0.688802,
+   "diag_credit": 0.688802
+  },
+  "DNF2": {
+   "human": 1.0,
+   "scalar": 1.0,
+   "random": 0.781684,
+   "struct": 1.0,
+   "credit": 1.0,
+   "restart": 1.0,
+   "double": 1.0,
+   "diag": 1.0,
+   "diag_credit": 1.0
+  }
+ },
+ "transfer": {
+  "cold": 0.653103,
+  "warm_search": 0.795573
+ },
+ "confirmed": {
+  "H1_DIAG_GT_HUMAN": true,
+  "H2_DIAG_GT_STRUCT": true,
+  "H3_DIAG_GT_RANDOM": true,
+  "H4_DIAG_GT_SCALAR": true,
+  "H5_DIAG_CREDIT_GT_DIAG": false,
+  "H6_DIAG_GT_RESTART": true,
+  "H7_DIAG_GT_DOUBLE": true,
+  "H8_DIAG_TRANSFER_GT_COLD": true,
+  "H9_MULTIGEN": false,
+  "H10_NO_REGRESSION": true,
+  "H11_SHUFFLED_LABELS": false,
+  "H12_EXTERNAL_REPRODUCTION": false
+ },
+ "tests": {
+  "H1_DIAG_GT_HUMAN": {
+   "n": 288,
+   "mean_diff": 0.233561,
+   "sd": 0.181774,
+   "t": 21.8055,
+   "p": 0.0,
+   "ci95": [
+    0.212567,
+    0.254555
+   ],
+   "mde80": 0.030013
+  },
+  "H2_DIAG_GT_STRUCT": {
+   "n": 288,
+   "mean_diff": 0.207845,
+   "sd": 0.19634,
+   "t": 17.965,
+   "p": 0.0,
+   "ci95": [
+    0.185169,
+    0.230521
+   ],
+   "mde80": 0.032418
+  },
+  "H3_DIAG_GT_RANDOM": {
+   "n": 288,
+   "mean_diff": 0.303657,
+   "sd": 0.135165,
+   "t": 38.1255,
+   "p": 0.0,
+   "ci95": [
+    0.288046,
+    0.319267
+   ],
+   "mde80": 0.022317
+  },
+  "H4_DIAG_GT_SCALAR": {
+   "n": 288,
+   "mean_diff": 0.251628,
+   "sd": 0.189281,
+   "t": 22.5604,
+   "p": 0.0,
+   "ci95": [
+    0.229767,
+    0.273488
+   ],
+   "mde80": 0.031252
+  },
+  "H5_DIAG_CREDIT_GT_DIAG": {
+   "n": 288,
+   "mean_diff": 0.0,
+   "sd": 0.0,
+   "t": 0.0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0
+  },
+  "H6_DIAG_GT_RESTART": {
+   "n": 288,
+   "mean_diff": 0.250705,
+   "sd": 0.195484,
+   "t": 21.7645,
+   "p": 0.0,
+   "ci95": [
+    0.228128,
+    0.273283
+   ],
+   "mde80": 0.032276
+  },
+  "H7_DIAG_GT_DOUBLE": {
+   "n": 288,
+   "mean_diff": 0.19298,
+   "sd": 0.199373,
+   "t": 16.4264,
+   "p": 0.0,
+   "ci95": [
+    0.169953,
+    0.216006
+   ],
+   "mde80": 0.032918
+  },
+  "H8_DIAG_TRANSFER_GT_COLD": {
+   "n": 144,
+   "mean_diff": 0.14247,
+   "sd": 0.201505,
+   "t": 8.4843,
+   "p": 0.0,
+   "ci95": [
+    0.109557,
+    0.175382
+   ],
+   "mde80": 0.047051
+  }
+ },
+ "family_contrasts_vs_human": {
+  "PAR4": {
+   "n": 72,
+   "mean_diff": 0.47309,
+   "sd": 0.067942,
+   "t": 59.0842,
+   "p": 0.0,
+   "ci95": [
+    0.457396,
+    0.488784
+   ],
+   "mde80": 0.022436
+  },
+  "XORAND": {
+   "n": 72,
+   "mean_diff": 0.250868,
+   "sd": 0.070557,
+   "t": 30.1696,
+   "p": 0.0,
+   "ci95": [
+    0.23457,
+    0.267166
+   ],
+   "mde80": 0.023299
+  },
+  "XORMAJ": {
+   "n": 72,
+   "mean_diff": 0.210286,
+   "sd": 0.09805,
+   "t": 18.1982,
+   "p": 0.0,
+   "ci95": [
+    0.187638,
+    0.232935
+   ],
+   "mde80": 0.032378
+  },
+  "DNF2": {
+   "n": 72,
+   "mean_diff": 0.0,
+   "sd": 0.0,
+   "t": 0.0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0
+  }
+ },
+ "limits": [
+  "constructed 8-feature boolean microcosm; the diagnostic template family and the search grammar are operator-declared",
+  "the diagnosis reads development rows only; the sealed split is never read during search",
+  "no model calls, no weights trained, one host",
+  "v1 (undirected structural search) was NOT_SUPPORTED and is preserved, not relabelled",
+  "parity-like families are designed to require structure; other classes are not tested",
+  "external reproduction NOT OBTAINED (0 attestations)"
+ ],
+ "headline": "Composition-aware diagnosis 0.922 vs KSR-8 scalar 0.671 (+0.252), undirected 0.714 (+0.208), 2x compute 0.729 (+0.193); no-regression passes (XORAND +0.251); transfer +0.142; PARTIAL 8/12.",
+ "external_reproductions": 0,
+ "api_usd": 0.0,
+ "model_calls": 0
+}

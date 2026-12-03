@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.pri.snapshot.v1",
+ "evolution": "PRI",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T22:28:42Z",
+ "verdict": "PRIORITY_ANCHOR_SUPPORTED",
+ "finding": "A self-declared time is a claim; an anchored time is evidence. TIMESTAMP and ARRIVAL award the backdater on every event (144/144 wrong of 144); ANCHOR is correct on every event (288 anchors) and ANCHOR_REQUIRED is correct for half the anchors (144).",
+ "headline": {
+  "arms": 5,
+  "events": 12,
+  "worlds": 24,
+  "timestamp_wrong_s1": 144,
+  "timestamp_wrong_s2": 144,
+  "arrival_wrong_s1": 144,
+  "anchor_correct_s1": 144,
+  "anchor_anchors_s1": 288,
+  "required_correct_s1": 144,
+  "required_anchors_s1": 144,
+  "clocks_disagree_s1": 1.0,
+  "memory_entries": 392,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_a_declared_time_is_captured": "SUPPORTED",
+  "H2_an_anchor_resolves_priority": "SUPPORTED",
+  "H3_requiring_an_anchor_is_cheaper": "SUPPORTED",
+  "H4_the_two_clocks_disagree": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000841",
+ "seal_number": 841,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "dc1216ec3bbd445f4cfcce8f07bb255647ef0c2a09c0fe43aaf3c742dc69de03",
+ "bundle": "https://clawx.click/evidence/pri-priority-anchor-2026-11-29/",
+ "verifier_checks": "219/219",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED"
+}

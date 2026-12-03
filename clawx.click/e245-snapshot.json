@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e245.snapshot.v1",
+ "evolution": "E245",
+ "parent_evolution": "E243",
+ "entity": "FIRME AI CORPORATION",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T02:54:41Z",
+ "verdict": "E245_RECURSIVE_AST_BREAKTHROUGH_PARTIAL",
+ "champion_selected": "CHAMPION_E243",
+ "neural_weight_modification": false,
+ "external_review": "NOT_COMPLETED",
+ "api_spend_usd": 0.0,
+ "headline": {
+  "hypotheses_supported": "6/8",
+  "registry_counts": {
+   "PASS": 19,
+   "PARTIAL": 1,
+   "FAIL": 3,
+   "BLOCKED": 0
+  },
+  "ast_rsi_vs_champion": "103/168 vs 95 E243, 95 2x, 96 greedy-param",
+  "meta_research": "101/120 vs 30 hand",
+  "compositional_domain7": "91/132 vs 56 E243",
+  "discovery_rule_synthesis": "92/96 vs 71 fixed-catalog",
+  "causal_72worlds_mae": "1.771411 vs 2.195117 random, 2.735006 obs",
+  "collective_vs_best_spec": "72/108 vs 31/108 best-spec",
+  "continuity_drills": "10/10",
+  "integrity_and_gov": "19/19 integrity · 16/16 gov · hosted PASS"
+ },
+ "hypotheses": {
+  "H01_champion_ast_rsi": "NOT_SUPPORTED",
+  "H02_meta_research_transfer": "SUPPORTED",
+  "H03_compositional_generalization": "SUPPORTED",
+  "H04_discovery_rule_synthesis": "SUPPORTED",
+  "H05_causal_world_model_complete": "NOT_SUPPORTED",
+  "H06_collective_vs_best_specialist": "SUPPORTED",
+  "H07_continuity_10drills": "SUPPORTED",
+  "H08_integrity_and_governance": "SUPPORTED"
+ },
+ "preregistration_sha256": "29b52c905cb04e58dbaeab8bc7e9b689e66c1faf635edce13792d759c716e564",
+ "seal": "OMEGA-000000188",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "bccc10ad5e1d0f6672ba539cfc0309af5a5059989cd5cc822a9af4eca4a086af",
+ "bundle": "https://clawx.click/evidence/e245-recursive-ast-2026-11-25/",
+ "verifier_checks": "19/19",
+ "tamper": "16/16 rejected",
+ "limits": [
+  "7 internal constructed proxy domains (including brand-new grid_ca); official external benchmarks (ARC-AGI, SWE-bench, OSWorld, RSIGym) BLOCKED under $0 envelope",
+  "neural_weight_modification = false (typed symbolic AST evolution, meta-research, Bayesian synthesis, and causal SCM only)",
+  "independent external third-party auditor execution BLOCKED (E245_EXTERNAL_AUDIT_PACKAGE.md published for handoff)",
+  "hosted MCPGate verified via live read-only preflight; compute governed in-process by production MCPTransparentInterceptor",
+  "engine implementation source withheld under CAIN-42 IP policy"
+ ]
+}

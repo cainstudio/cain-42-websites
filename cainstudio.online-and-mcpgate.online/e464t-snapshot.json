@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.e464t.snapshot.v1",
+ "evolution": "E464-T",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T16:29:27Z",
+ "verdict": "TRUTH_MAINTENANCE_VERIFICATION_SUPPORTED",
+ "headline": {
+  "stale_policy": [
+   6.45,
+   6.175
+  ],
+  "deps_stale": [
+   0.0,
+   0.0
+  ],
+  "deps_refused": [
+   6.45,
+   6.175
+  ],
+  "deps_verified_correct": [
+   20.0,
+   20.0
+  ],
+  "deps_verified_cost": [
+   6.45,
+   6.175
+  ],
+  "full_cost": 20.0,
+  "forged_deps_stale": [
+   1.0,
+   1.0
+  ],
+  "forged_deps_verified_stale": [
+   1.0,
+   1.0
+  ],
+  "forged_sample4_stale_worlds": [
+   22,
+   27
+  ],
+  "forged_sample8_stale_worlds": [
+   10,
+   17
+  ],
+  "forged_recompute_stale": [
+   0.0,
+   0.0
+  ],
+  "worlds": 40,
+  "queries": 20,
+  "entries": 321,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_retraction_breaks_untracked_belief": "SUPPORTED",
+  "H2_verify_is_cheaper_than_recompute": "SUPPORTED",
+  "H3_support_is_a_claim": "SUPPORTED",
+  "H4_sampling_is_not_a_guarantee": "SUPPORTED",
+  "H5_ledger_replays_and_grants_nothing": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000791",
+ "seal_number": 791,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/",
+ "limits": [
+  "Constructed fact/derivation microcosm over deterministic booleans, not LLM agents.",
+  "The rules are opaque by design; the colony sees only the reported support, which is what makes support a claim.",
+  "The retraction, the forged support and the sample sizes are designed, not discovered.",
+  "One retraction and one forgery per world; correlated retractions and multiple forgeries are not tested.",
+  "Two salts on one host; one SQLite file per salt; external reviewer NOT OBTAINED.",
+  "Not general RSI and not AGI."
+ ]
+}

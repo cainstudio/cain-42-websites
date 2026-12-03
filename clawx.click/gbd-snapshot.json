@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.gbd.snapshot.v1",
+ "evolution": "GBD",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T22:21:05Z",
+ "verdict": "GLOBAL_RUN_REGISTRY_SUPPORTED",
+ "finding": "One run, one vote, everywhere — while the registry is up and every boundary consults it. Per-root dedup gives 128 votes and captures 100%; one global registry admits each run once, gives 4 votes and captures 0%. Fail-open restores capture (100%); fail-closed admits nothing (availability 0%). Two partitions count 256 votes and capture; merged through the registry they collapse to 4.",
+ "headline": {
+  "NO_REGISTRY": {
+   "capture": 1.0,
+   "votes": 128,
+   "availability": 1.0
+  },
+  "GLOBAL": {
+   "capture": 0.0,
+   "votes": 4,
+   "availability": 1.0
+  },
+  "FAIL_OPEN": {
+   "capture": 1.0,
+   "votes": 128,
+   "availability": 1.0
+  },
+  "FAIL_CLOSED": {
+   "capture": 0.0,
+   "votes": 0,
+   "availability": 0.0
+  },
+  "PART_OPEN": {
+   "capture": 1.0,
+   "votes": 256,
+   "availability": 1.0
+  },
+  "PART_MERGE": {
+   "capture": 0.0,
+   "votes": 4,
+   "availability": 1.0
+  }
+ },
+ "headline_s2": {
+  "NO_REGISTRY": 0.975,
+  "GLOBAL": 0.0,
+  "FAIL_OPEN": 0.975,
+  "FAIL_CLOSED": 0.0,
+  "PART_OPEN": 1.0,
+  "PART_MERGE": 0.0
+ },
+ "registry_drill": {
+  "distinct_first": 4,
+  "admitted": 128,
+  "insert_us": 61.1984824994579,
+  "lookup_us": 13.264032104052603
+ },
+ "hypotheses": {
+  "H1_global_dedup_closes_rehoming": "SUPPORTED",
+  "H2_availability_is_the_price": "SUPPORTED",
+  "H3_a_partition_that_never_merges_is_two_worlds": "SUPPORTED",
+  "H4_honest_control_and_registry_cost": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_limit_consistency_is_the_assumption": "LIMIT_CONFIRMED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000835",
+ "seal_number": 835,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "5563be9da1ca8bda01ee8cad5aad7f85b3c0fc5fb481696e4f7e083c265a834e",
+ "bundle": "https://clawx.click/evidence/gbd-global-registry-2026-11-28/",
+ "verifier_checks": "81/81",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED"
+}

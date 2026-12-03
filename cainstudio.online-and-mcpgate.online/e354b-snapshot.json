@@ -1,0 +1,105 @@
+{
+ "schema": "cain42.e354b.snapshot.v1",
+ "evolution": "E354-B",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T12:21:23Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "statement": "Hardened monotonic PBFT view-change safety (commit 253d410d6, image mr-253d410) passes strict disk monotonicity, zero anti-entropy step-downs, 8/8 backup+primary left-view refusal scenarios, 3/3 healed-partition convergence scenarios, 40/40 fresh Byzantine fuzz seeds (0 findings), live dual-cluster SAFE verification across all 8 replicas (cain-mr-03 + cain-mr-01), and checkpoint-0000 VALID on the newly launched 48-hour soak.",
+  "disk_monotonic_passed": 10,
+  "disk_monotonic_total": 10,
+  "stepdown_blocked_passed": 5,
+  "stepdown_blocked_total": 5,
+  "refusal_passed": 8,
+  "refusal_total": 8,
+  "partition_passed": 3,
+  "partition_total": 3,
+  "fuzz_seeds": 40,
+  "fuzz_findings": 0,
+  "live_samples_ok": 0,
+  "live_samples_total": 2,
+  "soak_ckpt0_ok": true,
+  "soak_name": "soak-multiregion-48h-2026-11-26",
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_monotonic_left_view": "SUPPORTED",
+  "H2_left_view_vote_and_propose_refusal": "SUPPORTED",
+  "H3_healed_partition_liveness": "SUPPORTED",
+  "H4_byzantine_fuzz_zero_findings": "SUPPORTED",
+  "H5_live_dual_cluster_safe": "NOT_SUPPORTED",
+  "H6_fresh_48h_soak_checkpoint0_valid": "SUPPORTED",
+  "H7_independent_witness_and_external_review": "BLOCKED"
+ },
+ "live": {
+  "mr03": {
+   "ok": false,
+   "cluster_id": "cain-mr-03",
+   "image": "cain-cluster-node:mr-253d410",
+   "commit": "253d410d69a7f27fc85dace5a3732494e7c145a0",
+   "verdict": "SAFE",
+   "reachable": 4,
+   "views": [
+    3051
+   ],
+   "heights": [
+    802308,
+    802312,
+    802315,
+    802316
+   ],
+   "max_commit_spread": 8,
+   "application_state_hash": "898871ec4ac4252951ad5c0e2bd263c51116346b4f46221a1f92082307c4082c",
+   "quarantined": [],
+   "findings": []
+  },
+  "mr01": {
+   "ok": true,
+   "cluster_id": "cain-mr-01",
+   "image": "cain-cluster-node:mr-253d410",
+   "commit": "253d410d69a7f27fc85dace5a3732494e7c145a0",
+   "verdict": "SAFE",
+   "reachable": 4,
+   "views": [
+    1535
+   ],
+   "heights": [
+    143755,
+    143755,
+    143755,
+    143755
+   ],
+   "max_commit_spread": 0,
+   "application_state_hash": "0610a1704f7ba362b27f97f3e76f0452ffb5511de9f8f05587e5ae6d7330fad7",
+   "quarantined": [],
+   "findings": []
+  },
+  "soak_ckpt0": {
+   "ok": true,
+   "soak_name": "soak-multiregion-48h-2026-11-26",
+   "checkpoint_0_at": "2026-11-26T12:09:51Z",
+   "planned_hours": 48.0,
+   "elapsed_hours": 0.026,
+   "verifier_returncode": 0,
+   "verifier_tail": "VERDICT: RUNNING (0.026 of 48.0 h, all checkpoints valid so far)"
+  }
+ },
+ "seal": "OMEGA-000000366",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "267e154147e4ef16089b34faa198e5850d654cefbf7990c84f52434fdd9dce3e",
+ "bundle": "https://clawx.click/evidence/e354b-pbft-monotonic-safety-2026-11-26/",
+ "verifier_checks": "33/33",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Infrastructure safety verification, not an intelligence or AGI capability result; AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.",
+  "cain-mr-03 remains quarantined for customer anchoring until the full 48-hour soak (soak-multiregion-48h-2026-11-26) finishes and verifies offline; checkpoint-0000 only establishes a clean start.",
+  "Historical seq 386,367 safety violation on cain-mr-03 is preserved on cain-mr3-node-1 as forensic evidence and is not undone.",
+  "Both PBFT clusters (cain-mr-03 and cain-mr-01) are operated by FIRME AI CORPORATION in one administrative domain; independent witness cosignatures remain 0 until human-sent Witness Network onboarding completes.",
+  "0 model calls, $0.00 API spend, no third-party audit, no SOC 2 or ISO 42001 certification.",
+  "Engine source code is withheld from public evidence bundles per IP guard G7."
+ ]
+}

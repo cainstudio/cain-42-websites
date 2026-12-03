@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>CAIN-42 invention verification evidence bundle (2026-10-06)</title>
+<meta name="description" content="Per-invention verification of the CAIN-42 register: 1364 of 1680 inventions verified by mapped tests, 62 failing, 231 with no mapped test.">
+<style>body{font-family:system-ui,sans-serif;max-width:1000px;margin:2rem auto;padding:0 1rem;line-height:1.55}table{border-collapse:collapse;width:100%;font-size:.86rem}th,td{border:1px solid #ccc;padding:.35rem .5rem;text-align:left}th{background:#f4f4f4}</style>
+</head><body>
+<h1>CAIN-42 invention verification evidence bundle</h1>
+<p><b>Real test results, not a claim of perfection.</b> Generated 2026-10-06T19:15:35Z at git <code>fa7f2039</code>.</p>
+<table><thead><tr><th>Status</th><th>Count</th></tr></thead><tbody>
+<tr><td>VERIFIED (mapped tests ran and passed)</td><td><b>1364</b></td></tr>
+<tr><td>FAILING (a mapped test failed or errored)</td><td><b>62</b></td></tr>
+<tr><td>UNTESTED (no mapped test in the register)</td><td><b>231</b></td></tr>
+<tr><td><b>Total inventions</b></td><td><b>1680</b></td></tr>
+<tr><td>Verified in this run</td><td><b>81.2%</b></td></tr>
+</tbody></table>
+<h2>Browse every invention</h2>
+<p>The full per-invention table, one page per invention, and per-domain/per-tier indexes are at
+<a href="../../inventions/index.html">the invention verification index</a>.</p>
+<h2>Sample rows</h2>
+<table><thead><tr><th>ID</th><th>Invention</th><th>Status</th></tr></thead><tbody><tr><td><a href='../../inventions/inv/CAIN-INV-0018.html'>CAIN-INV-0018</a></td><td>governance data plane: quorum-committed authorization snapshots</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0035.html'>CAIN-INV-0035</a></td><td>/fabric/contracts/* -- tenant-scoped API for the Governance Contract Fabric (IP Evolution </td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0040.html'>CAIN-INV-0040</a></td><td>E20 canonical governed autonomous state (STAGE 1)</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0096.html'>CAIN-INV-0096</a></td><td>Distributed Byzantine Fault Tolerance (BFT) Quorum Consensus Protocol</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0142.html'>CAIN-INV-0142</a></td><td>Planner - Governed Planning Layer CAIN Planner transforms an agent's goal, context, availa</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0148.html'>CAIN-INV-0148</a></td><td>35.0 — Proof-Carrying Byzantine Trust Fabric Engine Canonical Implementation of: - Machine</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0150.html'>CAIN-INV-0150</a></td><td>IP Evolutions 14 + 15: the Frontier-20 fabric -- one product ABI, a product graph, deny-on</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0182.html'>CAIN-INV-0182</a></td><td>Enterprise Sovereign Layered Authorization & Least-Agency Engine Phase 4: Layered Authoriz</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0188.html'>CAIN-INV-0188</a></td><td>enclave attestation -- SOFTWARE SIMULATION ONLY (honest as of 2026-09-23)</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0199.html'>CAIN-INV-0199</a></td><td>Skills - Governed Capability Layer for Autonomous Agents</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0231.html'>CAIN-INV-0231</a></td><td>14.0 STANDALONE CLEAN-ROOM VERIFIER (ENGINE B) ===========================================</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0253.html'>CAIN-INV-0253</a></td><td>Governance contracts (CAIN IP Evolution 2): one signed contract per permitted agent action</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0290.html'>CAIN-INV-0290</a></td><td>Governed Tool Creation and Dynamic Discovery (Evolution #9, Parts V.8 and V.9)</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0293.html'>CAIN-INV-0293</a></td><td>14.0 AGENT IDENTITY & ATTESTATION FABRIC ============================================== Tr</td><td>FAILING</td></tr><tr><td><a href='../../inventions/inv/CAIN-INV-0346.html'>CAIN-INV-0346</a></td><td>Cluster REST API Router ============================ Phase 2 - 15 Distributed Trust Endpoi</td><td>FAILING</td></tr></tbody></table>
+<h2>Method</h2>
+<p>Every invention's mapped test files (from <code>artifacts/ip/CAIN42_INVENTION_ATLAS.json</code>) are executed in isolated project groups by
+<code>scripts/ip/stress_inventions.py</code> so that sub-projects which each define a top-level <code>main</code> module cannot collide, then the JUnit results are mapped to
+each invention by <code>scripts/ip/verify_inventions.py</code>. Reproduce: <code>python3 -m pytest &lt;mapped files&gt; --junitxml=junit.xml</code>.</p>
+<p class="small"><b>Same-project verification only.</b> The tests are authored in this repository; no third party has reviewed or reproduced them. VERIFIED means the mapped tests passed in this run, not that the mechanism is independently correct.</p>
+</body></html>

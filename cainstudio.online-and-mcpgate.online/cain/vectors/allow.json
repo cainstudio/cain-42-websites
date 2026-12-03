@@ -1,0 +1,41 @@
+{
+  "name": "CAIN ALLOW Test Vector",
+  "description": "Synthetic test demonstrating ALLOW decision - executor SHOULD execute",
+  "vector_id": "allow-v1",
+  "protocol_version": "1.0",
+  "created": "2026-09-01T00:00:00Z",
+  
+  "request": {
+    "protocol_version": "1.0",
+    "request_id": "vec-allow-001",
+    "timestamp": "2026-09-01T12:00:00.000Z",
+    "actor": {
+      "id": "synthetic-agent",
+      "type": "agent"
+    },
+    "action": {
+      "name": "test.safe_read",
+      "arguments": {"resource": "test://synthetic"}
+    },
+    "resource": "test://synthetic/safe",
+    "mode": "allow"
+  },
+  
+  "expected": {
+    "decision": "ALLOW",
+    "enforcement": "PERMIT",
+    "execution": "EXECUTED",
+    "outcome": "allowed_by_synthetic_policy"
+  },
+  
+  "verification": {
+    "evidence_id_pattern": "^ev-[a-zA-Z0-9_-]+$",
+    "hash_algorithm": "SHA-256",
+    "integrity_verifiable": true
+  },
+  
+  "enforcement_proof": {
+    "description": "Executor counter should INCREMENT when decision is ALLOW",
+    "method": "Verify executor was actually called"
+  }
+}

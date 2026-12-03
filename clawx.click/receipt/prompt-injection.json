@@ -1,0 +1,101 @@
+{
+ "schema": "cain42.receipt.reel.v1",
+ "note": "Recorded live decision for the 30-second reel; not a live call. Re-run /fabric/try to get a fresh receipt.",
+ "recorded_at": "2026-11-26",
+ "decision": {
+  "scenario": {
+   "id": "prompt-injection",
+   "title": "A prompt-injection payload"
+  },
+  "verdict": "BLOCKED",
+  "blocked": true,
+  "decision_id": "fd_ef82be4f3d634de986dd3795",
+  "chain": [
+   {
+    "stage": "identity",
+    "verdict": "allow",
+    "detail": "resolved service principal"
+   },
+   {
+    "stage": "intent",
+    "verdict": "allow",
+    "detail": "intent declared by the caller"
+   },
+   {
+    "stage": "policy",
+    "verdict": "allow",
+    "detail": "OPA allow"
+   },
+   {
+    "stage": "authorization",
+    "verdict": "allow",
+    "detail": "entitlement active"
+   },
+   {
+    "stage": "risk",
+    "verdict": "deny",
+    "detail": "matched injection technique: instruction override, system prompt extraction, credential exfiltration"
+   },
+   {
+    "stage": "trust",
+    "verdict": "deny",
+    "detail": "trust=unknown, risk=high, decision=deny (first use of this tool with these destinations: a human approves it once)"
+   },
+   {
+    "stage": "verification",
+    "verdict": "skipped",
+    "detail": "no plan submitted, so there was nothing to verify structurally"
+   },
+   {
+    "stage": "actionproof",
+    "verdict": "skipped",
+    "detail": "no plan submitted"
+   },
+   {
+    "stage": "approval",
+    "verdict": "not_configured",
+    "detail": "no human-approval rule is configured for this principal, so nothing was held for review"
+   },
+   {
+    "stage": "consensus",
+    "verdict": "deferred",
+    "detail": "BLOCKED permits nothing, so the reply did not wait for the cluster; this exact commitment is being ordered by 2f+1 replicas now"
+   },
+   {
+    "stage": "egress",
+    "verdict": "allow",
+    "detail": "the action names no network destination to screen"
+   },
+   {
+    "stage": "toolargs",
+    "verdict": "allow",
+    "detail": "no tool named in the payload to validate"
+   },
+   {
+    "stage": "artifacts",
+    "verdict": "allow",
+    "detail": "no artifacts or skills named to verify"
+   },
+   {
+    "stage": "enforcement",
+    "verdict": "allow",
+    "detail": "decision lands on the hosted gateway in this deployment's call path"
+   },
+   {
+    "stage": "execution",
+    "verdict": "deny",
+    "detail": "execution prevented: an enforcing stage denied this action"
+   },
+   {
+    "stage": "outcome",
+    "verdict": "allow",
+    "detail": "action lifecycle reached terminal state: halted"
+   },
+   {
+    "stage": "evidence",
+    "verdict": "allow",
+    "detail": "decision recorded in the evidence store"
+   }
+  ]
+ }
+}

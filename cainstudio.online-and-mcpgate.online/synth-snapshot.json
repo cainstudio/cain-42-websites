@@ -1,0 +1,89 @@
+{
+ "arms_d3": {
+  "EQUAL": 0.8602,
+  "PEEL": 0.8494,
+  "RANDOM_T": 0.8364,
+  "SCAN2": 0.7296,
+  "SYNTH": 0.9596
+ },
+ "arms_dnf2": {
+  "SCAN2": 0.9996,
+  "SYNTH": 0.9019
+ },
+ "arms_xfer": {
+  "SCAN2": 0.7201,
+  "SYNTH": 0.9062
+ },
+ "costs": {
+  "D3": 89.8,
+  "D4": 79.2,
+  "D5": 98.9,
+  "DNF2": 36.9,
+  "MTEST": 90.7,
+  "P5": 10.0,
+  "PARITY3": 10.0,
+  "XFER": 98.5
+ },
+ "evidence": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/",
+ "external_review": "NOT_OBTAINED",
+ "finding": "The synthesised operator solved D3 at 0.960 against the declared improver's 0.730 (+0.230), untargeted search at the same fit budget 0.860 (+0.099), a random-table control 0.836 and no-table ablation 0.849; it transferred to XFER (0.906 vs 0.720) and the synthesis-capable meta-improver beat the declared selector 0.980 vs 0.861 at 12=12 evaluations. Inheritance added +0.0495 over a fresh search (gate +0.05, MISSED) and DNF2 regressed -0.098. Verdict PARTIAL, 7/8 gates.",
+ "gates": "7/8",
+ "governance": {
+  "chain_valid": true,
+  "cross_tenant_isolated": true,
+  "duplicate_refused": true,
+  "read_no_authority": true,
+  "replay_refused": true,
+  "tamper_detected": true
+ },
+ "hypotheses": {
+  "H10_governance": true,
+  "H11_null_collapses": true,
+  "H12_no_regression_dnf2": false,
+  "H1_synth_beats_scan2_D3": true,
+  "H2_synth_beats_equal_D3": true,
+  "H3_synth_beats_random_D3": true,
+  "H4_primitive_load_bearing": true,
+  "H4b_synth_beats_scan2_D4": true,
+  "H5_meta_synth_beats_select": true,
+  "H6_inheritance_compounds": false,
+  "H7_no_regression_core": true,
+  "H8_transfer": true,
+  "H9_continuity": true
+ },
+ "inheritance": {
+  "fresh": 0.8724,
+  "gate": 0.05,
+  "inherit": 0.9219,
+  "passed": false
+ },
+ "limits": [
+  "constructed boolean families",
+  "operator-declared genome library",
+  "two committed salts, one host, 0 model calls",
+  "inheritance is a warm start, not open-ended compounding",
+  "DNF2 is a measured regression",
+  "external review NOT OBTAINED",
+  "the evidence key is self-generated"
+ ],
+ "merkle_root": "7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+ "meta": {
+  "budget": "12 = 12",
+  "select": 0.8611,
+  "synth": 0.9796
+ },
+ "model_calls": 0,
+ "null_shuffled_labels": 0.5156,
+ "published_at": "2026-11-29T16:59:45Z",
+ "restart_identical": true,
+ "schema": "cain42.synth.publication.v1",
+ "seal": "OMEGA-000000949",
+ "seal_number": 949,
+ "seal_verdict": "ALLOWED",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SYNTH-1",
+ "tamper": "10/10 rejected",
+ "verdict": "PARTIAL",
+ "verifier": "verify_synth_offline.py",
+ "verifier_failures": 0
+}

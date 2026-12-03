@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.e392m.snapshot.v1",
+ "evolution": "E392-M",
+ "parent_evolution": "E391-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T18:48:47Z",
+ "verdict": "TWO_HOST_ENCRYPTED_MEMORY_SUPPORTED",
+ "headline": {
+  "hosts": 2,
+  "lines": 11,
+  "identical": true,
+  "seal": {
+   "status": 200,
+   "head": "a1f796384f3bb2ecfbbc8e8a704ea96839d88be855122c57b89149e20afd5048",
+   "sequence": 1,
+   "verify": "NOTARIZED"
+  },
+  "audit": [
+   0,
+   [
+    "10/10 checks passed"
+   ]
+  ],
+  "divergence": {
+   "detected": true,
+   "audit": [
+    1,
+    [
+     "9/10 checks passed"
+    ]
+   ],
+   "restored": true
+  },
+  "erasure": {
+   "target": "deb133e5ad477306179574a16bf839760caec1bf3c9c7181e8c590d012c9b449",
+   "tombstone": "a1f796384f3bb2ecfbbc8e8a704ea96839d88be855122c57b89149e20afd5048",
+   "decrypt_after": "KEY_DESTROYED",
+   "marker_absent_local": true,
+   "marker_absent_keys": true,
+   "marker_absent_remote": true,
+   "tombstone_targets": true,
+   "decrypt_retained": true
+  },
+  "export": {
+   "has_plaintext": false,
+   "has_ciphertext": true,
+   "has_keys": false
+  }
+ },
+ "hypotheses": {
+  "H1_two_host_replication": "SUPPORTED",
+  "H2_quorum_seal": "SUPPORTED",
+  "H3_independent_replica_audit": "SUPPORTED",
+  "H4_divergence_detected": "SUPPORTED",
+  "H5_encrypted_at_rest": "SUPPORTED",
+  "H6_true_erasure": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000443",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8b59b481051325725a1527c662e5ee968aad5469aca2494ad80d531ed1a728d0",
+ "bundle": "https://clawx.click/evidence/e392m-two-host-memory-2026-11-26/",
+ "verifier_checks": "10/10",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Two hosts in the same administrative domain (local + 45.76.169.191); the quorum is four real in-process PBFT engines, not the WAN cluster.",
+  "The log is a JSONL file appended over SSH; a write is accepted only if both appends succeed, but there is no distributed transaction across the two files.",
+  "Erasure is at the key level: the per-record data key is destroyed and the ciphertext is not scrubbed from the log. True byte-level erasure needs key rotation and compaction and is not claimed.",
+  "The key store is a JSON file on both hosts; a host that kept a copy of the key could still decrypt. Key custody is not solved.",
+  "The auditor proves integrity and quorum binding, not the truth of a record.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "schema": "cain42.sia7f.snapshot.v1",
+ "study": "SIA-7F",
+ "title": "Rank-adaptive factor-model control variate: the mechanism works, the split-and-gate cost is the binding constraint",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "MULTIFACTOR_METHOD_SUPPORTED",
+ "seal": "OMEGA-000001030",
+ "seal_number": 1030,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "2c23b82a3262456be546bb765f194da4c84f31b948d1459e01c987abdc0dfca9",
+ "bundle": "sia7f-multifactor-2026-11-30",
+ "verifier": "https://clawx.click/evidence/sia7f-multifactor-2026-11-30/verify_sia7f_offline.py",
+ "verifier_checks": "31/31",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T16:10:13Z",
+ "headline": {
+  "avg": {
+   "F0": {
+    "fixed2": 1.1875,
+    "halving": 1.7458333333333333,
+    "mv": 1.2791666666666666,
+    "oracle": 3.0,
+    "rank1": 1.1833333333333333,
+    "rank1_sia6": 2.2291666666666665
+   },
+   "F1": {
+    "fixed2": 0.9916666666666667,
+    "halving": 0.32916666666666666,
+    "mv": 0.8833333333333333,
+    "oracle": 3.0,
+    "rank1": 0.9708333333333333,
+    "rank1_sia6": 1.8
+   },
+   "F2": {
+    "fixed2": 0.9375,
+    "halving": 0.18333333333333332,
+    "mv": 0.8291666666666666,
+    "oracle": 3.0,
+    "rank1": 0.6166666666666667,
+    "rank1_sia6": 1.2208333333333332
+   },
+   "F3": {
+    "fixed2": 0.5125,
+    "halving": 0.14583333333333334,
+    "mv": 0.6083333333333333,
+    "oracle": 3.0,
+    "rank1": 0.3541666666666667,
+    "rank1_sia6": 0.7958333333333334
+   }
+  },
+  "avg_salt2": {
+   "F0": {
+    "fixed2": 1.1041666666666667,
+    "halving": 1.7958333333333332,
+    "mv": 1.175,
+    "oracle": 3.0,
+    "rank1": 1.1041666666666667,
+    "rank1_sia6": 2.2625
+   },
+   "F1": {
+    "fixed2": 1.0125,
+    "halving": 0.3958333333333333,
+    "mv": 0.9458333333333333,
+    "oracle": 3.0,
+    "rank1": 1.0250000000000001,
+    "rank1_sia6": 1.8125
+   },
+   "F2": {
+    "fixed2": 0.8666666666666667,
+    "halving": 0.14166666666666666,
+    "mv": 0.7666666666666666,
+    "oracle": 3.0,
+    "rank1": 0.5625,
+    "rank1_sia6": 1.1958333333333333
+   },
+   "F3": {
+    "fixed2": 0.4875,
+    "halving": 0.1125,
+    "mv": 0.6416666666666667,
+    "oracle": 3.0,
+    "rank1": 0.3333333333333333,
+    "rank1_sia6": 0.725
+   }
+  },
+  "key_cells": {
+   "sparse|F2|0.15|2400": {
+    "fixed2": 0.26666666666666666,
+    "halving": 0.16666666666666666,
+    "mv": 0.13333333333333333,
+    "rank1": 0.16666666666666666
+   },
+   "sparse|F2|0.15|4800": {
+    "fixed2": 0.45,
+    "halving": 0.03333333333333333,
+    "mv": 0.43333333333333335,
+    "rank1": 0.2833333333333333
+   },
+   "sparse|F2|0.20|2400": {
+    "fixed2": 1.0,
+    "halving": 0.23333333333333334,
+    "mv": 0.7833333333333333,
+    "rank1": 0.55
+   },
+   "sparse|F2|0.20|4800": {
+    "fixed2": 2.033333333333333,
+    "halving": 0.3,
+    "mv": 1.9666666666666666,
+    "rank1": 1.4666666666666666
+   },
+   "sparse|F3|0.15|2400": {
+    "fixed2": 0.13333333333333333,
+    "halving": 0.11666666666666667,
+    "mv": 0.11666666666666667,
+    "rank1": 0.1
+   },
+   "sparse|F3|0.15|4800": {
+    "fixed2": 0.18333333333333332,
+    "halving": 0.11666666666666667,
+    "mv": 0.3,
+    "rank1": 0.18333333333333332
+   },
+   "sparse|F3|0.20|2400": {
+    "fixed2": 0.5666666666666667,
+    "halving": 0.15,
+    "mv": 0.6166666666666667,
+    "rank1": 0.36666666666666664
+   },
+   "sparse|F3|0.20|4800": {
+    "fixed2": 1.1666666666666667,
+    "halving": 0.2,
+    "mv": 1.4,
+    "rank1": 0.7666666666666667
+   }
+  },
+  "null_false": {
+   "F0": 0.0,
+   "F1": 0.0,
+   "F2": 0.0,
+   "F3": 0.0
+  },
+  "rank_mean": {
+   "0": 0.0,
+   "1": 1.0,
+   "2": 2.0,
+   "3": 2.966666666666667
+  },
+  "rank_recovered": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 0.9666666666666667
+  }
+ },
+ "hypotheses": {
+  "H1_retain_F1": true,
+  "H2_F2_beats_rank1": true,
+  "H3_F3_beats_rank1": true,
+  "H4_rank_recovered": true,
+  "H5_no_false": true,
+  "H6_replication": true,
+  "H7_no_shock_no_harm": true,
+  "H8_budget_respected": true,
+  "H9_beats_halving": true
+ },
+ "diagnostic": {
+  "vs_sia6_F2": [
+   "NEGATIVE",
+   -0.392
+  ],
+  "vs_sia6_F3": [
+   "NEGATIVE",
+   -0.188
+  ],
+  "gated": false,
+  "note": "descriptive end-to-end comparison to the unchanged SIA-6 engine"
+ },
+ "decidability": {
+  "mv_vs_fixed2_F1 (salt 1)": [
+   "NEGATIVE",
+   -0.108,
+   0.071
+  ],
+  "mv_vs_fixed2_F2 (salt 1)": [
+   "NEGATIVE",
+   -0.108,
+   0.079
+  ],
+  "mv_vs_fixed2_F3 (salt 1)": [
+   "INFORMATIVE_NULL",
+   0.096,
+   0.121
+  ],
+  "mv_vs_halving_F1 (salt 1)": [
+   "CONFIRMED",
+   0.554,
+   0.181
+  ],
+  "mv_vs_halving_F2 (salt 1)": [
+   "CONFIRMED",
+   0.646,
+   0.187
+  ],
+  "mv_vs_halving_F3 (salt 1)": [
+   "CONFIRMED",
+   0.463,
+   0.164
+  ],
+  "mv_vs_rank1_F1 (salt 1)": [
+   "NEGATIVE",
+   -0.087,
+   0.061
+  ],
+  "mv_vs_rank1_F2 (salt 1)": [
+   "CONFIRMED",
+   0.212,
+   0.116
+  ],
+  "mv_vs_rank1_F3 (salt 1)": [
+   "CONFIRMED",
+   0.254,
+   0.128
+  ],
+  "mv_vs_rank1_sia6_F2 (salt 1)": [
+   "NEGATIVE",
+   -0.392,
+   0.176
+  ],
+  "mv_vs_rank1_sia6_F3 (salt 1)": [
+   "NEGATIVE",
+   -0.188,
+   0.189
+  ],
+  "mv_vs_fixed2_F1 (salt 2)": [
+   "NEGATIVE",
+   -0.067,
+   0.071
+  ],
+  "mv_vs_fixed2_F2 (salt 2)": [
+   "NEGATIVE",
+   -0.1,
+   0.068
+  ],
+  "mv_vs_fixed2_F3 (salt 2)": [
+   "SIGNIFICANT_BELOW_SESOI",
+   0.154,
+   0.114
+  ],
+  "mv_vs_halving_F1 (salt 2)": [
+   "CONFIRMED",
+   0.55,
+   0.21
+  ],
+  "mv_vs_halving_F2 (salt 2)": [
+   "CONFIRMED",
+   0.625,
+   0.176
+  ],
+  "mv_vs_halving_F3 (salt 2)": [
+   "CONFIRMED",
+   0.529,
+   0.155
+  ],
+  "mv_vs_rank1_F1 (salt 2)": [
+   "NEGATIVE",
+   -0.079,
+   0.061
+  ],
+  "mv_vs_rank1_F2 (salt 2)": [
+   "CONFIRMED",
+   0.204,
+   0.124
+  ],
+  "mv_vs_rank1_F3 (salt 2)": [
+   "CONFIRMED",
+   0.308,
+   0.12
+  ],
+  "mv_vs_rank1_sia6_F2 (salt 2)": [
+   "NEGATIVE",
+   -0.429,
+   0.199
+  ],
+  "mv_vs_rank1_sia6_F3 (salt 2)": [
+   "INFORMATIVE_NULL",
+   -0.083,
+   0.166
+  ]
+ },
+ "finding": "A rank-adaptive factor-model control variate recovers the nuisance rank 3/3 (MP edge), yields 0 false discoveries at every F, and beats a matched rank-1 control at F=2 (0.83 vs 0.62) and F=3 (0.61 vs 0.35). End to end it does NOT beat SIA-6's unchanged engine (F=2 -0.392, F=3 -0.188): the selection/confirmation split plus a family-wise gate costs more power than the sharper estimator recovers. That is the plateau diagnosis, not a hidden regression.",
+ "lineage": "SIA-5 (paired method halves cost) -> SIA-6 (regression cv survives unequal loadings) -> SIA-7F (rank-adaptive cv: mechanism works; split-and-gate is the binding constraint)",
+ "limits": [
+  "simulated additive factor model with iid Gaussian factors; F is declared per regime",
+  "candidate loadings uniform in a declared range; the reference panel is null-majority (disjoint panel-only candidates)",
+  "rank is estimated from the panel spectrum by the Marchenko-Pastur edge at every round (pilot-calibrated margin 1.60)",
+  "the panel is 8 disjoint null candidates and costs R=8 evaluations per block, paid only by the panel arms",
+  "the gate is Bonferroni over the 8 finalists at a 0.10 family error budget, applied to confirmation-only data",
+  "SIA-6 and SIA-5 engines imported unchanged as baselines; one host; no external reviewer"
+ ]
+}

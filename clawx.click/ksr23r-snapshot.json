@@ -1,0 +1,118 @@
+{
+  "schema": "cain42.ksr23r.snapshot.v1",
+  "study": "KSR-23R",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T15:56:57Z",
+  "bundle": "ksr23r-correction-2026-12-02",
+  "bundle_url": "https://clawx.click/evidence/ksr23r-correction-2026-12-02/",
+  "merkle_root": "273614dada6f11ee1d82633d7099af7c7ee0a6349adf966fc7926d8663d91aef",
+  "sealed_ksr23_root": "6e348f928af269fe42a27dbeb80317de06fd22bd3b20dce66f944dd6c4c52265",
+  "parity": {
+    "all_exact": true,
+    "full_exact_rows": 64,
+    "nr_matched_exact_rows": 64,
+    "nr_2x_exact_rows": 64,
+    "static_exact_rows": 64
+  },
+  "contrasts": {
+    "H01R": {
+      "delta": 0.327148,
+      "mde80": 0.04654,
+      "decision": "CONFIRMED",
+      "power_for_sesoi": "UNDERPOWERED"
+    },
+    "H02R": {
+      "delta": 0.229004,
+      "mde80": 0.056258,
+      "decision": "CONFIRMED",
+      "power_for_sesoi": "UNDERPOWERED"
+    },
+    "H03R": {
+      "delta": 0.251221,
+      "mde80": 0.048257,
+      "decision": "CONFIRMED",
+      "power_for_sesoi": "UNDERPOWERED"
+    },
+    "H04R": {
+      "delta": 0.31958,
+      "mde80": 0.047849,
+      "decision": "CONFIRMED",
+      "power_for_sesoi": "UNDERPOWERED"
+    },
+    "H06R": {
+      "delta": 0.22583,
+      "mde80": 0.051293,
+      "decision": "CONFIRMED",
+      "power_for_sesoi": "UNDERPOWERED"
+    },
+    "H07R": {
+      "delta": 0.194092,
+      "mde80": 0.052696,
+      "decision": "CONFIRMED",
+      "power_for_sesoi": "UNDERPOWERED"
+    },
+    "H13R": {
+      "delta": 0.072021,
+      "mde80": 0.058351,
+      "decision": "UNDERPOWERED",
+      "power_for_sesoi": "UNDERPOWERED"
+    },
+    "H11R": {
+      "delta": 0.092529,
+      "mde80": 0.035416,
+      "decision": "CONFIRMED",
+      "power_for_sesoi": "ADEQUATE"
+    }
+  },
+  "h13r_decision": "UNDERPOWERED",
+  "matched_noncomposition_spend": {
+    "min": 168,
+    "median": 542,
+    "max": 4866
+  },
+  "h19r": {
+    "id": "H19R",
+    "name": "LIVE_CLAUDE_FREE_FORM_INVENTION",
+    "sesoi": 0.04,
+    "arm_status": "SCORED",
+    "n_worlds": 16,
+    "pooled_mean_diff": 0.106445,
+    "sd": 0.092916,
+    "p_one_sided_t": 0.00017964792898085216,
+    "mde80": 0.057758,
+    "p_vs_sesoi": 0.005956164303483775,
+    "power_for_sesoi": "UNDERPOWERED",
+    "status": "SUPPORTED",
+    "decision": "CONFIRMED"
+  },
+  "adversarial": {
+    "passed": 13,
+    "total": 13
+  },
+  "depth3": {
+    "KSR23_FULL": {
+      "mean": 0.050293,
+      "n": 64
+    },
+    "FROZEN_KSR21": {
+      "mean": 0.015625,
+      "n": 64
+    },
+    "NR_2X": {
+      "mean": 0.022461,
+      "n": 64
+    }
+  },
+  "trinity": {
+    "falsework_real": "8/8",
+    "keystone_all_ok": true,
+    "proofloop_isolated": true,
+    "passed": true
+  },
+  "verifier": "17/17",
+  "tamper": "10/10",
+  "api_spend_usd": 0.959318,
+  "external_reproductions": 0,
+  "headline": "KSR-23R corrects the sealed KSR-23 record. Exact compute parity on all 64 worlds (FULL 64/64 at 1,120 evals; NR_MATCHED 64/64 at 1,120). FULL beats frozen +0.3271, strong fixed +0.2290, random invention +0.2512, non-recursive matched +0.2258, non-recursive 2x +0.1941 (all CONFIRMED). The corrected composition contrast is +0.0720 and is UNDERPOWERED against the 0.04 SESOI. The regime-map ablation still gives +0.0925 (CONFIRMED). Live Claude Track 2A now executes: 16 worlds, +0.1064 vs frozen (CONFIRMED, design underpowered). Adversarial 13/13. Offline verifier 17/17, tamper 10/10. 0 external reproductions."
+}

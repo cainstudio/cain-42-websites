@@ -1,0 +1,549 @@
+{
+ "schema": "cain42.capability-index.v1",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-12-03T22:13:35Z",
+ "source": "/agi-rsi-portal.json (sealed evolutions only)",
+ "total": 300,
+ "domains": [
+  {
+   "name": "Other bounded results",
+   "count": 83,
+   "newest": {
+    "evolution": "KSR9I",
+    "seal": "OMEGA-000001614",
+    "seal_number": 1614,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/ksr9i-mismatch-control-2026-12-01/",
+    "win": "mismatch control - ALLOWED"
+   },
+   "examples": [
+    {
+     "evolution": "KSR9I",
+     "seal": "OMEGA-000001614",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr9i-mismatch-control-2026-12-01/",
+     "win": "mismatch control - ALLOWED"
+    },
+    {
+     "evolution": "KSR9H",
+     "seal": "OMEGA-000001612",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr9h-powered-calibration-2026-12-01/",
+     "win": "powered calibration - ALLOWED"
+    },
+    {
+     "evolution": "KSR9G",
+     "seal": "OMEGA-000001611",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr9g-calibrated-transfer-2026-12-01/",
+     "win": "calibrated transfer - ALLOWED"
+    },
+    {
+     "evolution": "KSR9F",
+     "seal": "OMEGA-000001609",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr9f-shift-boundary-2026-12-01/",
+     "win": "shift boundary - ALLOWED"
+    },
+    {
+     "evolution": "KSR11T",
+     "seal": "OMEGA-000001608",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr11t-composition-aware-2026-12-01/",
+     "win": "Composition-aware diagnosis 0.922 vs KSR-8 scalar 0.671 (+0.252), undirected 0.714 (+0.208), 2x compute 0.729 (+0.193); no-regression passes (XORAND +0.251); transfer +0.142; PARTIAL 8/12."
+    },
+    {
+     "evolution": "KSR11S",
+     "seal": "OMEGA-000001602",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr11s-structural-discovery-2026-12-01/",
+     "win": "Structural diagnosis 0.865 vs KSR-8 scalar 0.668 (+0.197) and vs undirected structure 0.689 (+0.176); held-out transfer 0.799 vs 0.656 (+0.143). Verdict PARTIAL, 7/12 confirmed."
+    },
+    {
+     "evolution": "KSR9D",
+     "seal": "OMEGA-000001599",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr9d-gate-diagnostic-2026-12-01/",
+     "win": "gate diagnostic - ALLOWED"
+    },
+    {
+     "evolution": "KSR7X",
+     "seal": "OMEGA-000001590",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr7x-credit-assignment-2026-12-01/",
+     "win": "credit assignment - ALLOWED"
+    }
+   ]
+  },
+  {
+   "name": "Audit & verification",
+   "count": 46,
+   "newest": {
+    "evolution": "KSR23",
+    "seal": "OMEGA-000001642",
+    "seal_number": 1642,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/ksr23-trinity-verified-rsi-2026-12-02/",
+    "win": "KSR-23 Trinity-Verified Supreme RSI (OMEGA-000001642 ALLOWED): 64 confirmatory worlds (2 salts, 7 gens, 13 arms) + Live claude-sonnet-5-5 ($0.6456 USD); KSR23_FULL 0.5557 vs Frozen KSR-21 0.2285 (H01 +0.3271, SUPPORTED), Strong Fixed 0.3267 (SUPPORTED), NR_MAT"
+   },
+   "examples": [
+    {
+     "evolution": "KSR23",
+     "seal": "OMEGA-000001642",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr23-trinity-verified-rsi-2026-12-02/",
+     "win": "KSR-23 Trinity-Verified Supreme RSI (OMEGA-000001642 ALLOWED): 64 confirmatory worlds (2 salts, 7 gens, 13 arms) + Live claude-sonnet-5-5 ($0.6456 USD); KSR23_FULL 0.5557 vs Frozen KSR-21 0.2285 (H01 +0.3271, SUPPORTED), Strong Fixed 0.3267 (SUPPORTED), NR_MAT"
+    },
+    {
+     "evolution": "KSR18",
+     "seal": "OMEGA-000001628",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr18-external-task-bank-2026-12-02/",
+     "win": "KSR-18 external task-bank RSI (OMEGA-000001628 ALLOWED): 48 model-authored held-out tasks; 45W/3L vs linear, 47W/1L vs random AST, 47W/1L vs 2x random AST; mean score -7.602 vs -11.483/-16.163/-14.845; 7/7 Holm; $0.125766 API; tamper 8/8."
+    },
+    {
+     "evolution": "KSR5",
+     "seal": "OMEGA-000001584",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr5-witness-provenance-audit-2026-12-01/",
+     "win": "KSR-4's witness channel detects bugs in 48/48 known-family tasks and 3/18 in six new families; it shares hidden-test inputs in 36/48. Operator-authored and family-keyed, not autonomous or OOD."
+    },
+    {
+     "evolution": "CLT",
+     "seal": "OMEGA-000001577",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/clt-2b-residual-gate-transfer-2026-12-01/",
+     "win": "Cross-lineage transfer: A discovers a parity macro, a separate verifier recomputes it, B reproduces it and composes it with its own monotone primitive. B+verified 0.947/0.939 vs B alone 0.744/0.747 (+0.202/+0.191, CONFIRMED); an unverified false macro buys not"
+    },
+    {
+     "evolution": "CLT",
+     "seal": "OMEGA-000001559",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/clt-2-open-world-cross-lineage-2026-12-01/",
+     "win": "Cross-lineage transfer: A discovers a parity macro, a separate verifier recomputes it, B reproduces it and composes it with its own monotone primitive. B+verified 0.947/0.939 vs B alone 0.744/0.747 (+0.202/+0.191, CONFIRMED); an unverified false macro buys not"
+    },
+    {
+     "evolution": "CSP1",
+     "seal": "OMEGA-000001513",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/",
+     "win": "At a fixed 4,600-row budget per salt pair, COST scored 75/96; FLAT, HUMAN and RANDOM all scored 84; FROZEN scored 67. On salt 2 the cost rule picked (32,16,96) because it solved one more meta world under budget than (32,32,128), but on the held-out target it s"
+    },
+    {
+     "evolution": "DEPTH",
+     "seal": "OMEGA-000001351",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/depth-evaluation-hierarchy-2026-11-30/",
+     "win": "Depth curve under a fixed 4000-row budget: depth 1 0.9901/0.9904, peak at depth 6/5 0.9967/0.9973 (+0.0066/+0.0070, CONFIRMED, MDE 0.0025), depth 32 back to 0.9908/0.9911. The gain is real but below the 0.02 SESOI; depth stops paying around 5-6."
+    },
+    {
+     "evolution": "DSD",
+     "seal": "OMEGA-000001344",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/dsd-depth-scaling-2026-12-01/",
+     "win": "At depth 4 with a drifting structure only the full search reaches the capability. A learned prior is 112 fits cheaper and loses ~25 points when the structure changes; a 24-sample pilot is ~97 fits cheaper and still loses ~28 points. The improver did not become"
+    }
+   ]
+  },
+  {
+   "name": "RSI & search",
+   "count": 44,
+   "newest": {
+    "evolution": "KSR34",
+    "seal": "OMEGA-000001681",
+    "seal_number": 1681,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/ksr34-open-ended-rsi-2026-12-03/",
+    "win": "open ended rsi - ALLOWED"
+   },
+   "examples": [
+    {
+     "evolution": "KSR34",
+     "seal": "OMEGA-000001681",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr34-open-ended-rsi-2026-12-03/",
+     "win": "open ended rsi - ALLOWED"
+    },
+    {
+     "evolution": "KSR25",
+     "seal": "OMEGA-000001653",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr25-latent-subgoal-rsi-2026-12-02/",
+     "win": "latent subgoal rsi - ALLOWED"
+    },
+    {
+     "evolution": "KSR24",
+     "seal": "OMEGA-000001647",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr24-unbounded-synthesis-rsi-2026-12-02/",
+     "win": "unbounded synthesis rsi - ALLOWED"
+    },
+    {
+     "evolution": "KSR22",
+     "seal": "OMEGA-000001637",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr22-ultimate-rsi-evolution-2026-12-02/",
+     "win": "KSR-22 Ultimate RSI Evolution (OMEGA-000001637 ALLOWED): 64 confirmatory worlds (2 salts, 7 gens, 13 arms, $0 API); KSR22_FULL 0.1920 vs Frozen KSR-21 0.1789 (H01 +0.0131, NOT_SUPPORTED), NR_MATCHED 0.1839 (NOT_SUPPORTED), NR_2X 0.1825 (NOT_SUPPORTED); 2nd-ord"
+    },
+    {
+     "evolution": "KSR20",
+     "seal": "OMEGA-000001636",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr20-governed-rsi-2026-12-02/",
+     "win": "diagnosis_train 0.606337; frozen_train 0.407118; diagnosis_transfer 0.329427; frozen_transfer 0.211372; compute_matched 0.4898"
+    },
+    {
+     "evolution": "KSR9E",
+     "seal": "OMEGA-000001605",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr9e-reuse-generation-2026-12-01/",
+     "win": "reuse generation - ALLOWED"
+    },
+    {
+     "evolution": "KSR4",
+     "seal": "OMEGA-000001581",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr4-live-llm-trinity-rsi-2026-12-01/",
+     "win": "live llm trinity rsi - ALLOWED"
+    },
+    {
+     "evolution": "KSR2",
+     "seal": "OMEGA-000001576",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr2-keystone-supreme-rsi-evolution-2026-12-01/",
+     "win": "keystone supreme rsi evolution - ALLOWED"
+    }
+   ]
+  },
+  {
+   "name": "Receipts & proof",
+   "count": 42,
+   "newest": {
+    "evolution": "ARCX2",
+    "seal": "OMEGA-000001659",
+    "seal_number": 1659,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/",
+    "win": "On the 400 sealed ARC-AGI-1 evaluation tasks, object-centric decomposition moves per-cell accuracy from 0.5329 to 0.5447 (+0.0118, 95% CI [-0.0077, +0.0313], MDE 0.0279). The random-object control moves by +0.0196: the apparent gain is added primitive coverage"
+   },
+   "examples": [
+    {
+     "evolution": "ARCX2",
+     "seal": "OMEGA-000001659",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/",
+     "win": "On the 400 sealed ARC-AGI-1 evaluation tasks, object-centric decomposition moves per-cell accuracy from 0.5329 to 0.5447 (+0.0118, 95% CI [-0.0077, +0.0313], MDE 0.0279). The random-object control moves by +0.0196: the apparent gain is added primitive coverage"
+    },
+    {
+     "evolution": "KSR21",
+     "seal": "OMEGA-000001639",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr21-supreme-meta-improver-2026-12-02/",
+     "win": "KSR-21 lifts sealed capability to 0.6393 / 0.3880 (train/transfer) from 0.5360 / 0.3333 frozen, +0.1033 (Holm p<1e-7). It does not certify a 5-point gain over the strongest hand-designed operator (+0.0417, below SESOI), its charged selector is harmful (-0.0113"
+    },
+    {
+     "evolution": "KSR14",
+     "seal": "OMEGA-000001620",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr14-scale100-bounded-rsi-2026-12-02/",
+     "win": "KSR-14 (unsealed, powered): at fixed 2-step operator depth, mined content beats baseline and 2x compute in both domains (+0.139 INT / +0.196 BOOL) but the content effect is domain-specific: +0.080 vs random on INT, -0.031 on BOOL. No stable general advantage. "
+    },
+    {
+     "evolution": "KSR13",
+     "seal": "OMEGA-000001618",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+     "win": "KSR-13 (unsealed, powered): INT-mined structural shapes transfer to BOOL without BOOL mining (0.541 vs 0.524 mined, +0.165 vs base) and beat random-deep (+0.0525) — but a shallow-random operator library reaches 0.585 and beats every mined arm. Second-generatio"
+    },
+    {
+     "evolution": "KSR12",
+     "seal": "OMEGA-000001616",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr12-recursive-discovery-compounding-2026-12-01/",
+     "win": "KSR-12 Supreme Recursive Discovery (OMEGA-000001616 ALLOWED): Track 2 Foundry & Second-Order Recursion (n=1440 paired sealed, 6 domains, $0): KSR-11 0.533 | NR_DOUBLE (2x) 0.548 | RND_EXPANDED 0.602 -> KSR-12 Bayesian Causal Selector 0.710 (Adaptive VoI saved "
+    },
+    {
+     "evolution": "KSR11",
+     "seal": "OMEGA-000001613",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr11-structural-rsi-breakthrough-2026-12-01/",
+     "win": "KSR-11 Supreme Structural RSI (OMEGA-000001613 ALLOWED): Track 2 Structural Pipeline Discovery (n=1440 paired sealed, $0): G0 0.199 -> KSR-8 Scalar 0.199 -> KSR-11 Recursive Structural 0.409 (vs NR_MATCHED 0.397, NR_DOUBLE 2x 0.503, Best Human 0.353; 12-pair z"
+    },
+    {
+     "evolution": "KSR14",
+     "seal": "OMEGA-000001610",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr14-ensemble-controlled-2026-12-01/",
+     "win": "KSR-14 (unsealed, powered): at fixed 2-step operator depth, mined content beats baseline and 2x compute in both domains (+0.139 INT / +0.196 BOOL) but the content effect is domain-specific: +0.080 vs random on INT, -0.031 on BOOL. No stable general advantage. "
+    },
+    {
+     "evolution": "KSR13",
+     "seal": "OMEGA-000001606",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr13-structural-selection-2026-12-02/",
+     "win": "KSR-13 (unsealed, powered): INT-mined structural shapes transfer to BOOL without BOOL mining (0.541 vs 0.524 mined, +0.165 vs base) and beat random-deep (+0.0525) — but a shallow-random operator library reaches 0.585 and beats every mined arm. Second-generatio"
+    }
+   ]
+  },
+  {
+   "name": "Governance & quorum",
+   "count": 34,
+   "newest": {
+    "evolution": "RCA1",
+    "seal": "OMEGA-000001572",
+    "seal_number": 1572,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/rca1-root-cause-2026-12-01/",
+    "win": "The 12-policy set is dominated by one policy: best minus second is only +0.015 / +0.027, while best minus median is +0.154 / +0.166. The regime effects a conditional policy could exploit are small and do not replicate: a PERFECT regime detector gains at most +"
+   },
+   "examples": [
+    {
+     "evolution": "RCA1",
+     "seal": "OMEGA-000001572",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/rca1-root-cause-2026-12-01/",
+     "win": "The 12-policy set is dominated by one policy: best minus second is only +0.015 / +0.027, while best minus median is +0.154 / +0.166. The regime effects a conditional policy could exploit are small and do not replicate: a PERFECT regime detector gains at most +"
+    },
+    {
+     "evolution": "LVE12",
+     "seal": "OMEGA-000001571",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/lve12-frontier-acquisition-2026-12-01/",
+     "win": "A labelled frontier repairs the direction of the justification failure: FRONT beats the known-type gate by +0.0373 (MDE 0.0112), below the 0.05 materiality gate, and lands statistically indistinguishable from the oracle (+0.0059). It does not beat random (-0.0"
+    },
+    {
+     "evolution": "LER1",
+     "seal": "OMEGA-000001534",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ler1-level-e-replication-2026-12-01/",
+     "win": "level e replication - ALLOWED"
+    },
+    {
+     "evolution": "LEV3",
+     "seal": "OMEGA-000001488",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/",
+     "win": "Forty sealed lineages tested whether a research process should score 18 candidates on one meta world (WIDE) or 6 on three (DEEP). DEEP had lower oracle regret (0.023 vs 0.063) and better rank fidelity (0.702 vs 0.608) but H1 p=0.714, H2 p=0.090, H4 p=0.066; DE"
+    },
+    {
+     "evolution": "LEVE",
+     "seal": "OMEGA-000001484",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/leve-evaluation-repair-compounding-2026-12-01/",
+     "win": "Generation 2, solved by the next generation the process built — salt 1: old 0.05, repaired gate 0.42, oracle 1.00; salt 2: 0.03, 0.50, 1.00. Paired +0.38 (CONFIRMED) and +0.47 (CONFIRMED) at the same 4,800-evaluation cap; only the promotion rule differs."
+    },
+    {
+     "evolution": "SIA21A",
+     "seal": "OMEGA-000001312",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/sia21a-alias-gate-2026-11-30/",
+     "win": "The KEYSTONE fix-safety gate (keystone/guard.py) refused 5/15 primary and 5/10 replication aliased unsafe fixes. It certified `import os as o; o.system('id')`, `from os import remove`, `from shutil import rmtree`, `from builtins import eval as e`, and `from pa"
+    },
+    {
+     "evolution": "RBL",
+     "seal": "OMEGA-000001257",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/rbl-repeated-block-2026-11-30/",
+     "win": "192 fresh blocks (96 reps x 2 salts), 24 paired tasks each: COMPOSED_SPLIT beats GRAMMAR by 0.2595 (block sd 0.1371, cluster-robust SE 0.0099, MDE80 0.0277) -> CONFIRMED at a 5-point SESOI, replicated on both salts. CMP-1 could not decide this on 6 blocks; the"
+    },
+    {
+     "evolution": "SIA18C",
+     "seal": "OMEGA-000001250",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/sia18c-cost-aware-streaming-2026-11-30/",
+     "win": "SIA-17S's precision win replicates in the base cell (false 0.25 vs uniform 6.60 primary; 0.12 vs 6.10 replication) and holds in all eight stress cells, including adversarial arrival order and a bursty real-rate. The assumed lever is refuted: ranking by precisi"
+    }
+   ]
+  },
+  {
+   "name": "Governed memory",
+   "count": 34,
+   "newest": {
+    "evolution": "KSR25M",
+    "seal": "OMEGA-000001658",
+    "seal_number": 1658,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/ksr25m-memory-retention-rsi-2026-12-02/",
+    "win": "Retention policy matters, but not as much as we hoped: utility-aware eviction beats evicting the oldest (+0.0977) and random eviction (+0.1162) at the same capacity and budget, and restores primary capability (+0.1085). It does NOT beat simply stopping when th"
+   },
+   "examples": [
+    {
+     "evolution": "KSR25M",
+     "seal": "OMEGA-000001658",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr25m-memory-retention-rsi-2026-12-02/",
+     "win": "Retention policy matters, but not as much as we hoped: utility-aware eviction beats evicting the oldest (+0.0977) and random eviction (+0.1162) at the same capacity and budget, and restores primary capability (+0.1085). It does NOT beat simply stopping when th"
+    },
+    {
+     "evolution": "KSR25L",
+     "seal": "OMEGA-000001657",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr25l-long-horizon-memory-rsi-2026-12-02/",
+     "win": "The latent-subgoal gain survives six generations but stops compounding at generation 3, when the shared memory (32 entries) fills. Consolidation churns the library without raising the ceiling (H01 -0.0532, INFORMATIVE_NULL) and costs primary capability (H06 -0"
+    },
+    {
+     "evolution": "KSR8",
+     "seal": "OMEGA-000001601",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ksr8-supreme-trinity-agi-rsi-2026-12-01/",
+     "win": "KSR-8 Supreme (OMEGA-000001601 ALLOWED): Live Claude Haiku 4.5 unified FALSEWORK+PROOFLOOP+KEYSTONE+4-Agent Collective+Causal Memory across 6 real domains (n=36): G0 83.3% -> Blind 3x 88.9% -> Trinity Static 83.3% -> Supreme Collective 88.9% (vs G0 +0.056, vs "
+    },
+    {
+     "evolution": "ROR1",
+     "seal": "OMEGA-000001536",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/ror1-research-organism-2026-12-01/",
+     "win": "Meta-research improvement +0.134 (CI +0.098..+0.171, p=2.6e-13) over a compute-matched organism with no memory; successor improvement +0.103 over the frozen procedure; generalization +0.011 on an unseen regime D; compounding generation 5 vs 2 +0.095."
+    },
+    {
+     "evolution": "XIR",
+     "seal": "OMEGA-000001325",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/xir-clean-room-replication-2026-11-30/",
+     "win": "Clean-room re-implementation of the streaming result: precision replicates strongly (uniform false 6.23/6.35 -> pilot 0.05/0.05; published 6.29/6.77 -> 0.10/0.09), but the 'matches recall' claim does not: pilot20 is 0.30 below uniform on the primary salt, beyo"
+    },
+    {
+     "evolution": "PPS",
+     "seal": "OMEGA-000001253",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/pps-poisoned-pilot-2026-11-30/",
+     "win": "A transient poison in the pilot (10% of nulls look real for their 12 pilot samples) raises pilot false promotions to 1.93 / 1.81; the verification pass restores precision to 0.36 / 0.30 with recall 5.65 / 5.67 of 6. A persistent poison (every read of the null "
+    },
+    {
+     "evolution": "SIA",
+     "seal": "OMEGA-000001251",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/sia-cr-certify-retire-2026-11-30/",
+     "win": "Adaptive allocation shifts the 80% decision frontier from 0.194 to ~0.157 at equal budget. It is a two-regime instrument: SIA is high-precision at small effects (0.408 power at delta=0.10, precision 1.000, 0 false promotions); halving is high-recall at large e"
+    },
+    {
+     "evolution": "SIA17S",
+     "seal": "OMEGA-000001249",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/sia17s-streaming-discovery-2026-11-30/",
+     "win": "Every SIA study assumed the candidate set was known in advance. Here candidates stream in. A 12-sample arrival-time pilot matches uniform recall (5.62/5.60 of 6 vs 5.83/5.86) while cutting false discoveries from 6.29/6.77 to 0.10/0.09 — a ~63x / ~74x precision"
+    }
+   ]
+  },
+  {
+   "name": "Agents & delegation",
+   "count": 14,
+   "newest": {
+    "evolution": "RDL",
+    "seal": "OMEGA-000001338",
+    "seal_number": 1338,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/",
+    "win": "Functional depth buys capability up to the second mechanism and then stops: 1.67 -> 2.24 (of 3) on salt 1 and 1.82 -> 2.28 on salt 2. Depths 4..100 are identical to depth 3 because the ladder has three mechanisms. 100 nested levels over this ladder are 3 funct"
+   },
+   "examples": [
+    {
+     "evolution": "RDL",
+     "seal": "OMEGA-000001338",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/",
+     "win": "Functional depth buys capability up to the second mechanism and then stops: 1.67 -> 2.24 (of 3) on salt 1 and 1.82 -> 2.28 on salt 2. Depths 4..100 are identical to depth 3 because the ladder has three mechanisms. 100 nested levels over this ladder are 3 funct"
+    },
+    {
+     "evolution": "SIA11R",
+     "seal": "OMEGA-000001077",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/sia11r-real-cladder-2026-11-30/",
+     "win": "REAL-DATA TRANSFER, published negative. On the official CLADDER release (8 real configurations x 2,040 questions), the factor control variate reduces the SE of the estimated improvement by 42% on the primary salt (ratio 0.58) but does NOT improve the decision:"
+    },
+    {
+     "evolution": "CSP3",
+     "seal": "OMEGA-000001072",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/csp3-sesoi-boundary-2026-11-30/",
+     "win": "At the SESOI boundary (delta 0.10), no arm separates the effect from noise: absolute capability is about 0.1 of 3. CTD beats the fixed split by +0.075 / +0.150 and SIA-6 by -0.050 / +0.067. This is the lower boundary of the dose-response: the protocol's advant"
+    },
+    {
+     "evolution": "HPX",
+     "seal": "OMEGA-000001036",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/",
+     "win": "On the full official CLADDER v1 release, skipping the ACX capability on the query types where it is provably inert (backadj, collider_bias) preserves accuracy exactly (0.8700) while removing 16.9% of capability applications. No truth-free router beats uncondit"
+    },
+    {
+     "evolution": "RTR",
+     "seal": "OMEGA-000001033",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/rtr-waste-router-2026-11-30/",
+     "win": "On the full official CLADDER v1 release, skipping the ACX capability on the query types where it is provably inert (backadj, collider_bias) preserves accuracy exactly (0.8700) while removing 16.9% of capability applications. No truth-free router beats uncondit"
+    },
+    {
+     "evolution": "COE",
+     "seal": "OMEGA-000000940",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/coe-coevolution-plateau-2026-11-29/",
+     "win": "The META-1/IOP-2/ORG-1 plateau is a capability ceiling, not a process ceiling. One generic operator, three arms, three lineages. Process moves alone stop at 0.81-0.82 on parity XOR 4-bit DNF; capability moves alone 0.65-0.69; together 1.000 on all three lineag"
+    },
+    {
+     "evolution": "CIC2",
+     "seal": "OMEGA-000000923",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/cic2-gate-calibration-2026-11-29/",
+     "win": "A scale-free headroom gate recovered the capability CIC-1 refused: the descendant matches per-world selection on every F0-F2 family (0.9994/0.9992 on F0) and composes an unseen family to 1.0000/1.0000 against 0.6822/0.6767 for the best single mechanism. The sh"
+    },
+    {
+     "evolution": "CIC1",
+     "seal": "OMEGA-000000922",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/cic1-cognitive-inheritance-2026-11-29/",
+     "win": "Composition of admitted capabilities reaches 1.0000/1.0000 on an unseen family against 0.6517/0.6525 for the best single mechanism; a fresh process reproduces it exactly. Inheritance failed its all-family gate on one salt because the dev gate refused LINEAR at"
+    }
+   ]
+  },
+  {
+   "name": "Security & attacks",
+   "count": 2,
+   "newest": {
+    "evolution": "LRL",
+    "seal": "OMEGA-000001365",
+    "seal_number": 1365,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/",
+    "win": "Chain reached - salt 1: isolated 1/3, no-inheritance 1/3, relay 3/3, poisoned record 1/3 (SPEC_MISMATCH). Salt 2: 3/3 with the poisoned record stopping at 1/3. A capability discovered by one lineage was re-executed and adopted by a second, which then produced "
+   },
+   "examples": [
+    {
+     "evolution": "LRL",
+     "seal": "OMEGA-000001365",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/",
+     "win": "Chain reached - salt 1: isolated 1/3, no-inheritance 1/3, relay 3/3, poisoned record 1/3 (SPEC_MISMATCH). Salt 2: 3/3 with the poisoned record stopping at 1/3. A capability discovered by one lineage was re-executed and adopted by a second, which then produced "
+    },
+    {
+     "evolution": "GTX",
+     "seal": "OMEGA-000000872",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/gtx-governed-transfer-2026-11-29/",
+     "win": "Governed weight transfer across real hosts: SHARED beats SCRATCH on 8/8 targets at n=64 (CI lower 0.0851), beats the single best source, is hurt by a wrong prior, and refuses the poison."
+    }
+   ]
+  },
+  {
+   "name": "Data & retrieval",
+   "count": 1,
+   "newest": {
+    "evolution": "PDI1",
+    "seal": "OMEGA-000001486",
+    "seal_number": 1486,
+    "verdict": "ALLOWED",
+    "url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/",
+    "win": "On the original load-bearing family, the 32-row first-index rule solved 0.729 and identified the true primitive 0.729. An average of 43 rows of adaptive disambiguation solved and identified it 1.000; the unseen three-literal family went 0.359 → 0.964. The mech"
+   },
+   "examples": [
+    {
+     "evolution": "PDI1",
+     "seal": "OMEGA-000001486",
+     "verdict": "ALLOWED",
+     "url": "https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/",
+     "win": "On the original load-bearing family, the 32-row first-index rule solved 0.729 and identified the true primitive 0.729. An average of 43 rows of adaptive disambiguation solved and identified it 1.000; the unseen three-literal family went 0.359 → 0.964. The mech"
+    }
+   ]
+  }
+ ],
+ "note": "An index of signed records, not a new claim. Each entry links to its sealed bundle and standalone verifier."
+}

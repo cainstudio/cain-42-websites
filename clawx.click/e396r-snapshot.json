@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.e396r.snapshot.v1",
+ "evolution": "E396-R",
+ "parent_evolution": "E393-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:16:17Z",
+ "verdict": "REPLICATED_APPLY_CUSTODIAN_SUPPORTED",
+ "headline": {
+  "replication": {
+   "heads": {
+    "r0": "f98e734e103df034337d6767d04b753b4994e030e930b19c7a9fb45881c79f29",
+    "r1": "f98e734e103df034337d6767d04b753b4994e030e930b19c7a9fb45881c79f29",
+    "r2": "f98e734e103df034337d6767d04b753b4994e030e930b19c7a9fb45881c79f29",
+    "r3": "f98e734e103df034337d6767d04b753b4994e030e930b19c7a9fb45881c79f29"
+   },
+   "identical": true,
+   "counts": {
+    "r0": 4,
+    "r1": 4,
+    "r2": 4,
+    "r3": 4
+   },
+   "sequences": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "apply_failure": {
+   "refused": "REPLICA_APPLY_FAILED r2",
+   "heads_unchanged": true,
+   "counts": {
+    "r0": 4,
+    "r1": 4,
+    "r2": 4,
+    "r3": 4
+   }
+  },
+  "destruction": {
+   "unwrap_after": "CUSTODIAN_KEY_DESTROYED",
+   "attestation_sig_ok": true,
+   "counter": 1,
+   "log_chain": true,
+   "key_removed": true,
+   "retained_unwraps": true
+  },
+  "bad_request": "CUSTODIAN_REFUSED_BAD_REQUEST",
+  "audit": {
+   "clean": [
+    0,
+    [
+     "11/11 checks passed"
+    ]
+   ],
+   "tampered": [
+    1,
+    [
+     "8/11 checks passed"
+    ]
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_replicated_apply": "SUPPORTED",
+  "H2_apply_failure_aborts": "SUPPORTED",
+  "H3_custodian_destruction": "SUPPORTED",
+  "H4_retained_key": "SUPPORTED",
+  "H5_bad_request_refused": "SUPPORTED",
+  "H6_auditor": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000454",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8a9e81cf7954043e7e58653e9b17b9fec24d8e7f92faadd175fc3664af55e959",
+ "bundle": "https://clawx.click/evidence/e396r-replicated-apply-2026-11-26/",
+ "verifier_checks": "11/11",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Four real in-process PBFT engines; four replica apply logs in one process, not a distributed state machine across hosts.",
+  "The custodian is a software Ed25519/AES key service, not an HSM; its key is in process memory.",
+  "Destruction removes the wrapped key; the ciphertext remains in the replica logs (key-level erasure).",
+  "The auditor verifies signatures, chains, quorum receipts and the custodian log, not the truth of a record.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

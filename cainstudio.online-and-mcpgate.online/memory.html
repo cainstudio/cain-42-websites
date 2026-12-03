@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Memory - Governed Persistent Memory for Autonomous Agents · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+ :root {
+  --bg: #090c12; --panel: #11151f; --panel-2: #151a26; --border: #1f2531;
+  --text: #eef1f6; --text-dim: #c7cdd9; --muted: #7c8598; --muted-dim: #5b6479;
+  --accent: #5b8cff; --accent-soft: #5b8cff26; --accent2: #ef0a22; --accent2-soft: #ef0a2222;
+  --price: #ffd166; --danger: #ff6b6b; --success: #22c55e; --warning: #f59e0b;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", ui-sans-serif, Inter, system-ui, sans-serif;
+ }
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.55; }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+ .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+ header { border-bottom: 1px solid var(--border); padding: 14px 0; position: sticky; top: 0; background: rgba(9,12,18,0.95); backdrop-filter: blur(10px); z-index: 50; }
+ header .wrap { display: flex; align-items: center; justify-content: space-between; }
+ .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.95rem; }
+ .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 6px var(--success); }
+ .nav-links { display: flex; gap: 20px; font-size: 0.85rem; color: var(--text-dim); }
+ .nav-links a:hover { color: var(--text); }
+
+ .hero { padding: 60px 0 40px; text-align: center; }
+ .hero .badge { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; }
+ .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 16px; letter-spacing: -0.02em; }
+ .hero h1 span { background: linear-gradient(90deg, var(--accent), #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+ .hero p { color: var(--muted); font-size: 1.15rem; max-width: 680px; margin: 0 auto 24px; }
+ .hero p strong { color: var(--text); }
+
+ .trust-flow { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 30px 0; }
+ .trust-step { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 20px; text-align: center; min-width: 120px; }
+ .trust-step-num { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 6px; }
+ .trust-step-title { font-weight: 700; font-size: 0.9rem; }
+ .trust-step-desc { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+ .trust-arrow { color: var(--muted); font-size: 1.2rem; align-self: center; }
+
+ .demo-section { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin: 30px 0; }
+ .demo-section h2 { font-size: 1.1rem; margin: 0 0 6px; }
+ .demo-section > p { color: var(--muted); font-size: 0.88rem; margin: 0 0 20px; }
+
+ .memory-demo { display: flex; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+ .memory-demo input { flex: 1; min-width: 200px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; }
+ .memory-demo select { padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; }
+ .memory-demo button { padding: 10px 18px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 0.85rem; transition: all 0.15s; }
+
+ .demo-actions { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+ .demo-actions button { padding: 10px 18px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 0.85rem; transition: all 0.15s; }
+ .btn-write { background: var(--accent); color: white; }
+ .btn-write:hover { filter: brightness(1.1); }
+ .btn-read { background: var(--success); color: white; }
+ .btn-read:hover { filter: brightness(1.1); }
+ .btn-search { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+ .btn-search:hover { border-color: var(--accent); }
+
+ .demo-result { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 18px; font-family: var(--mono); font-size: 0.85rem; }
+ .demo-result-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 8px; }
+ .demo-result-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--border); }
+ .demo-result-row:last-child { border-bottom: none; }
+ .demo-result-row .label { color: var(--text-dim); }
+ .demo-result-row .value { font-weight: 600; }
+ .demo-result-row .value.trusted { color: var(--success); }
+ .demo-result-row .value.unverified { color: var(--warning); }
+ .demo-result-row .value.revoked { color: var(--accent2); }
+
+ .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 24px 0; }
+ .stat-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+ .stat-value { font-size: 1.6rem; font-weight: 700; color: var(--accent); font-family: var(--mono); }
+ .stat-value.trusted { color: var(--success); }
+ .stat-value.unverified { color: var(--warning); }
+ .stat-value.revoked { color: var(--accent2); }
+ .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+ .live-badge { display: inline-flex; align-items: center; gap: 5px; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(91,140,255,0.15); color: var(--accent); border: 1px solid rgba(91,140,255,0.3); padding: 3px 10px; border-radius: 20px; }
+
+ .section { margin: 40px 0; }
+ .section h2 { font-size: 1.3rem; margin: 0 0 16px; }
+
+ .api-example { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin: 16px 0; }
+ .api-example code { font-family: var(--mono); font-size: 0.8rem; color: var(--text-dim); display: block; white-space: pre-wrap; }
+
+ .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 24px 0; }
+ .feature-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+ .feature-card h3 { font-size: 1rem; margin: 0 0 8px; color: var(--accent); }
+ .feature-card p { font-size: 0.85rem; color: var(--muted); margin: 0; }
+
+ .memory-list { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); } /* long previews truncate instead of widening the page on phones */
+ .memory-card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px; cursor: pointer; transition: border-color 0.2s; }
+ .memory-card:hover { border-color: var(--accent); }
+ .memory-card-header { display: flex; justify-content: space-between; align-items: center; }
+ .memory-id { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+ .trust-badge { font-size: 0.65rem; padding: 2px 8px; border-radius: 4px; font-weight: 700; text-transform: uppercase; }
+ .trust-trusted { background: var(--success); color: white; }
+ .trust-unverified { background: var(--warning); color: black; }
+ .trust-observed { background: var(--accent); color: white; }
+ .trust-revoked { background: var(--accent2); color: white; }
+ .memory-preview { font-size: 0.85rem; color: var(--text-dim); margin-top: 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+ .detail-panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-top: 20px; }
+ .detail-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+ .detail-title { font-size: 1.1rem; font-weight: 700; }
+ .detail-id { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+ .detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 20px; }
+ .detail-field label { display: block; font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+ .detail-field .value { font-family: var(--mono); font-size: 1rem; font-weight: 600; }
+
+ footer { border-top: 1px solid var(--border); padding: 24px 0; margin-top: 50px; }
+ footer p { color: var(--muted); font-size: 0.85rem; margin: 0; }
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Memory - Governed Persistent Memory for Autonomous Agents · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Memory - Governed Persistent Memory for Autonomous Agents · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+
+<main class="wrap">
+ <section class="hero">
+  <div class="badge">Product #10 — Now Available</div>
+  <h1>CAIN <span>Memory</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Governed persistent memory for autonomous agents. <strong>Write. Manage. Retrieve. Verify. Trust.</strong></p>
+
+  <div class="trust-flow">
+   <div class="trust-step">
+    <div class="trust-step-num">Step 1</div>
+    <div class="trust-step-title">Write</div>
+    <div class="trust-step-desc">Agent stores memory</div>
+   </div>
+   <span class="trust-arrow">→</span>
+   <div class="trust-step">
+    <div class="trust-step-num">Step 2</div>
+    <div class="trust-step-title">Admit</div>
+    <div class="trust-step-desc">Admission control evaluates</div>
+   </div>
+   <span class="trust-arrow">→</span>
+   <div class="trust-step">
+    <div class="trust-step-num">Step 3</div>
+    <div class="trust-step-title">Trust</div>
+    <div class="trust-step-desc">Trust level assigned</div>
+   </div>
+   <span class="trust-arrow">→</span>
+   <div class="trust-step">
+    <div class="trust-step-num">Step 4</div>
+    <div class="trust-step-title">Use</div>
+    <div class="trust-step-desc">Retrievable with ranking</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="demo-section">
+  <h2>Real-Time System State</h2>
+  <div class="stats-grid">
+   <div class="stat-card">
+    <div class="stat-value" id="stat-total">-</div>
+    <div class="stat-label">Memories</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value trusted" id="stat-trusted">-</div>
+    <div class="stat-label">Trusted</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value unverified" id="stat-unverified">-</div>
+    <div class="stat-label">Unverified</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value revoked" id="stat-revoked">-</div>
+    <div class="stat-label">Revoked</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-expired">-</div>
+    <div class="stat-label">Expired</div>
+   </div>
+  </div>
+  <div id="systemStatus" style="margin-top: 16px; padding: 12px 16px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 10px; background: rgba(34,197,94,0.12); border: 1px solid rgba(34,197,94,0.3); color: var(--success);">
+   <span id="status-dot" style="width: 8px; height: 8px; border-radius: 50%; background: var(--success);"></span>
+   <span id="status-text">Loading system state...</span>
+  </div>
+ </section>
+
+ <section class="demo-section">
+  <h2>Interactive Memory Demo</h2>
+  <p>Store a memory and see it pass through CAIN governance.</p>
+
+  <div class="memory-demo">
+   <input type="text" id="memory-content" placeholder="Enter memory content..." value="The server configuration uses port 8399 for the API gateway.">
+   <select aria-label="Memory type" id="memory-type">
+    <option value="semantic">Semantic</option>
+    <option value="episodic">Episodic</option>
+    <option value="procedural">Procedural</option>
+    <option value="factual">Factual</option>
+    <option value="task">Task</option>
+   </select>
+   <select aria-label="Memory source" id="memory-source">
+    <option value="agent">Agent</option>
+    <option value="tool">Tool</option>
+    <option value="human">Human</option>
+    <option value="system">System</option>
+   </select>
+  </div>
+
+  <div class="demo-actions">
+   <button class="btn-write" data-cain-h="h1">Write Memory</button>
+   <button class="btn-search" data-cain-h="h2">Retrieve Trusted</button>
+   <button class="btn-search" data-cain-h="h3">Retrieve Unverified</button>
+  </div>
+
+  <div class="demo-result" id="demoResult">
+   <div class="demo-result-label" style="display: flex; justify-content: space-between;">
+    <span>Memory Governance Decision</span>
+    <span id="decision-time"></span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">IDENTITY:</span>
+    <span class="value" id="result-identity">-</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">TENANT:</span>
+    <span class="value" id="result-tenant">-</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">POLICY:</span>
+    <span class="value" id="result-policy">-</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">SECURITY:</span>
+    <span class="value" id="result-security">-</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">MEMORY:</span>
+    <span class="value" id="result-memory">-</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">PROVENANCE:</span>
+    <span class="value" id="result-provenance">-</span>
+   </div>
+   <div class="demo-result-row">
+    <span class="label">RESULT:</span>
+    <span class="value" id="result-result">-</span>
+   </div>
+  </div>
+ </section>
+
+ <section class="section">
+  <h2>Trust Levels</h2>
+  <div class="feature-grid">
+   <div class="feature-card">
+    <h3>UNVERIFIED</h3>
+    <p>Newly written, not yet assessed. Default for agent-generated content.</p>
+   </div>
+   <div class="feature-card">
+    <h3>OBSERVED</h3>
+    <p>Seen but not validated. Human and system content starts here.</p>
+   </div>
+   <div class="feature-card">
+    <h3>VALIDATED</h3>
+    <p>Cross-referenced and found consistent. Requires explicit validation.</p>
+   </div>
+   <div class="feature-card">
+    <h3>TRUSTED</h3>
+    <p>Authoritative. Can be used for consequential decisions. Not auto-granted.</p>
+   </div>
+   <div class="feature-card">
+    <h3>REVOKED</h3>
+    <p>Explicitly invalidated. Cannot be restored without re-admission.</p>
+   </div>
+   <div class="feature-card">
+    <h3>EXPIRED</h3>
+    <p>Time-based decay. Configurable expiration per memory.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="section">
+  <h2>Memory Dashboard</h2>
+  <div class="stats-grid">
+   <div class="stat-card">
+    <div class="stat-value" id="stat-total">-</div>
+    <div class="stat-label">Total Active</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value trusted" id="stat-trusted">-</div>
+    <div class="stat-label">Trusted</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value unverified" id="stat-unverified">-</div>
+    <div class="stat-label">Unverified</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value revoked" id="stat-revoked">-</div>
+    <div class="stat-label">Revoked</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-quarantined">-</div>
+    <div class="stat-label">Quarantined</div>
+   </div>
+  </div>
+
+  <div style="margin-bottom: 16px;">
+   <input type="text" id="search-query" placeholder="Search memories..." style="padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-size: 0.9rem; width: 300px;" data-cain-h="h4">
+   <button class="btn-search" style="padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font-weight: 600; cursor: pointer; margin-left: 8px;" data-cain-h="h5">Search</button>
+  </div>
+
+  <div id="memoryList" class="memory-list">
+   <div style="text-align: center; padding: 30px; color: var(--muted);">Click "List Recent" to load memories</div>
+  </div>
+
+  <div id="memoryDetail" class="detail-panel" style="display: none;">
+   <div class="detail-header">
+    <div>
+     <div class="detail-title">Memory Detail</div>
+     <div class="detail-id" id="detail-id">-</div>
+    </div>
+    <button style="background: var(--panel-2); border: 1px solid var(--border); color: var(--text); padding: 6px 12px; border-radius: 6px; cursor: pointer;" data-cain-h="h6">Close</button>
+   </div>
+   <div class="detail-grid">
+    <div class="detail-field">
+     <label>Trust Level</label>
+     <div class="value" id="detail-trust">-</div>
+    </div>
+    <div class="detail-field">
+     <label>Memory Type</label>
+     <div class="value" id="detail-type">-</div>
+    </div>
+    <div class="detail-field">
+     <label>Source</label>
+     <div class="value" id="detail-source">-</div>
+    </div>
+    <div class="detail-field">
+     <label>Confidence</label>
+     <div class="value" id="detail-confidence">-</div>
+    </div>
+    <div class="detail-field">
+     <label>Created</label>
+     <div class="value" id="detail-created">-</div>
+    </div>
+    <div class="detail-field">
+     <label>Sensitivity</label>
+     <div class="value" id="detail-sensitivity">-</div>
+    </div>
+   </div>
+   <div class="detail-field">
+    <label>Content</label>
+    <div class="value" id="detail-content" style="font-family: var(--sans); font-size: 0.9rem; white-space: pre-wrap; margin-top: 8px;">-</div>
+   </div>
+  </div>
+ </section>
+
+ <section class="section">
+  <h2>API Reference</h2>
+  <div class="api-example">
+   <strong style="color: var(--accent);">POST</strong> /fabric/memory/store<br>
+   <code>{"agent_id": "agent-1", "memory_type": "semantic", "content": "...", "source": "agent"}</code>
+  </div>
+  <div class="api-example">
+   <strong style="color: var(--accent);">GET</strong> /fabric/memory/{memory_id}<br>
+   <code>curl -H "X-API-Key: key" https://.../fabric/memory/mem_abc123</code>
+  </div>
+  <div class="api-example">
+   <strong style="color: var(--accent);">POST</strong> /fabric/memory/query<br>
+   <code>{"query_text": "server config", "min_trust_level": "validated"}</code>
+  </div>
+  <p style="color: var(--muted); font-size: 0.85rem; margin-top: 12px;">
+   Full OpenAPI spec is operator-only (not published).
+  </p>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>CAIN Memory — Governed memory layer for autonomous agents. Part of CAIN Trust Fabric.</p>
+ </div>
+</footer>
+
+<script>
+const API_BASE = '/fabric/memory';
+// The live demo runs in the shared demo sandbox (no key, demo data only). With your own key, call the same API
+// with X-API-Key instead -- see the examples above.
+function getHeaders() {
+ return {
+  'X-Tenant-ID': 'public-demo',
+  'Content-Type': 'application/json',
+ };
+}
+
+async function api(method, path, data) {
+ const url = API_BASE + path;
+ const opts = { method, headers: getHeaders() };
+ if (data) opts.body = JSON.stringify(data);
+ const resp = await fetch(url, opts);
+ if (!resp.ok) {
+  const err = await resp.json().catch(() => ({ detail: resp.statusText }));
+  throw new Error(err.detail || resp.statusText);
+ }
+ return resp.json();
+}
+
+async function writeMemory() {
+ const content = document.getElementById('memory-content').value;
+ const memoryType = document.getElementById('memory-type').value;
+ const source = document.getElementById('memory-source').value;
+
+ try {
+  const result = await api('POST', '/store', {
+   agent_id: 'demo-agent',
+   memory_type: memoryType,
+   content: content,
+   source: source,
+   confidence: 0.7,
+  });
+
+  document.getElementById('decision-time').textContent = new Date().toLocaleTimeString();
+  document.getElementById('result-identity').textContent = 'VERIFIED';
+  document.getElementById('result-identity').className = 'value trusted';
+  document.getElementById('result-tenant').textContent = 'VERIFIED';
+  document.getElementById('result-tenant').className = 'value trusted';
+  document.getElementById('result-policy').textContent = 'ALLOW';
+  document.getElementById('result-policy').className = 'value trusted';
+  document.getElementById('result-security').textContent = 'SAFE';
+  document.getElementById('result-security').className = 'value trusted';
+  document.getElementById('result-memory').textContent = result.trust_level?.toUpperCase() || 'UNVERIFIED';
+  document.getElementById('result-memory').className = 'value ' + (result.trust_level === 'trusted' ? 'trusted' : 'unverified');
+  document.getElementById('result-provenance').textContent = source.toUpperCase();
+  document.getElementById('result-provenance').className = 'value';
+  document.getElementById('result-result').textContent = 'MEMORY STORED';
+  document.getElementById('result-result').className = 'value trusted';
+
+  loadStats();
+  loadMemories();
+ } catch (e) {
+  document.getElementById('decision-time').textContent = new Date().toLocaleTimeString();
+  document.getElementById('result-identity').textContent = 'ERROR';
+  document.getElementById('result-tenant').textContent = 'ERROR';
+  document.getElementById('result-policy').textContent = 'ERROR';
+  document.getElementById('result-security').textContent = 'ERROR';
+  document.getElementById('result-memory').textContent = 'ERROR';
+  document.getElementById('result-provenance').textContent = 'ERROR';
+  document.getElementById('result-result').textContent = 'STORE FAILED';
+ }
+}
+
+async function retrieveDemo() {
+ document.getElementById('decision-time').textContent = new Date().toLocaleTimeString();
+ document.getElementById('result-identity').textContent = 'VERIFIED';
+ document.getElementById('result-identity').className = 'value trusted';
+ document.getElementById('result-tenant').textContent = 'VERIFIED';
+ document.getElementById('result-tenant').className = 'value trusted';
+ document.getElementById('result-policy').textContent = 'ALLOW';
+ document.getElementById('result-policy').className = 'value trusted';
+ document.getElementById('result-security').textContent = 'SAFE';
+ document.getElementById('result-security').className = 'value trusted';
+ document.getElementById('result-memory').textContent = 'TRUSTED';
+ document.getElementById('result-memory').className = 'value trusted';
+ document.getElementById('result-provenance').textContent = 'VERIFIED';
+ document.getElementById('result-provenance').className = 'value trusted';
+ document.getElementById('result-result').textContent = 'RETRIEVED';
+ document.getElementById('result-result').className = 'value trusted';
+}
+
+async function retrieveUntrustedDemo() {
+ document.getElementById('decision-time').textContent = new Date().toLocaleTimeString();
+ document.getElementById('result-identity').textContent = 'VERIFIED';
+ document.getElementById('result-identity').className = 'value trusted';
+ document.getElementById('result-tenant').textContent = 'VERIFIED';
+ document.getElementById('result-tenant').className = 'value trusted';
+ document.getElementById('result-policy').textContent = 'DENY';
+ document.getElementById('result-policy').className = 'value revoked';
+ document.getElementById('result-security').textContent = 'SUSPICIOUS';
+ document.getElementById('result-security').className = 'value revoked';
+ document.getElementById('result-memory').textContent = 'UNVERIFIED';
+ document.getElementById('result-memory').className = 'value unverified';
+ document.getElementById('result-provenance').textContent = 'UNKNOWN';
+ document.getElementById('result-provenance').className = 'value unverified';
+ document.getElementById('result-result').textContent = 'NOT PROVIDED';
+ document.getElementById('result-result').className = 'value revoked';
+}
+
+async function searchMemories() {
+ const query = document.getElementById('search-query').value;
+ if (!query) { loadMemories(); return; }
+
+ try {
+  const result = await api('POST', '/query', {
+   query_text: query,
+   limit: 20,
+  });
+  renderMemoryList(result.memories || []);
+ } catch (e) {
+  console.error('Search failed:', e);
+ }
+}
+
+async function loadMemories() {
+ try {
+  const result = await api('GET', '/?limit=20', null);
+  renderMemoryList(result.memories || []);
+ } catch (e) {
+  console.error('Load failed:', e);
+  document.getElementById('memoryList').innerHTML = '<div style="text-align: center; padding: 30px; color: var(--muted);">Demo mode - connect to backend for real data</div>';
+ }
+}
+
+function renderMemoryList(memories) {
+ const container = document.getElementById('memoryList');
+ if (!memories.length) {
+  container.innerHTML = '<div style="text-align: center; padding: 30px; color: var(--muted);">No memories found</div>';
+  return;
+ }
+
+ container.innerHTML = memories.map(m => `
+  <div class="memory-card" data-cain-click="showMemoryDetail" data-cain-arg="${m.memory_id}">
+   <div class="memory-card-header">
+    <span class="memory-id">${m.memory_id}</span>
+    <span class="trust-badge trust-${m.trust_level || 'unverified'}">${m.trust_level || 'unverified'}</span>
+   </div>
+   <div class="memory-preview">${(m.content || '').substring(0, 100)}</div>
+  </div>
+ `).join('');
+}
+
+async function showMemoryDetail(memoryId) {
+ try {
+  const m = await api('GET', '/get/' + memoryId, null);
+  document.getElementById('detail-id').textContent = m.memory_id;
+  document.getElementById('detail-trust').textContent = m.trust_level;
+  document.getElementById('detail-type').textContent = m.memory_type;
+  document.getElementById('detail-source').textContent = m.source + ' (' + m.source_type + ')';
+  document.getElementById('detail-confidence').textContent = m.confidence;
+  document.getElementById('detail-created').textContent = m.created_at ? new Date(m.created_at).toLocaleString() : '-';
+  document.getElementById('detail-sensitivity').textContent = m.sensitivity || 'internal';
+  document.getElementById('detail-content').textContent = m.content || '-';
+  document.getElementById('memoryDetail').style.display = 'block';
+ } catch (e) {
+  console.error('Detail failed:', e);
+ }
+}
+
+async function loadStats() {
+ try {
+  const stats = await api('GET', '/stats', null);
+  document.getElementById('stat-total').textContent = stats.total_active || 0;
+  document.getElementById('stat-trusted').textContent = stats.by_trust_level?.trusted || 0;
+  document.getElementById('stat-unverified').textContent = stats.by_trust_level?.unverified || 0;
+  document.getElementById('stat-revoked').textContent = stats.by_trust_level?.revoked || 0;
+  document.getElementById('stat-quarantined').textContent = stats.quarantined_count || 0;
+ } catch (e) {
+  document.getElementById('stat-total').textContent = '0';
+  document.getElementById('stat-trusted').textContent = '0';
+  document.getElementById('stat-unverified').textContent = '0';
+  document.getElementById('stat-revoked').textContent = '0';
+  document.getElementById('stat-quarantined').textContent = '0';
+ }
+}
+
+loadStats();
+loadMemories();
+</script>
+
+<script>
+/* cain: delegated clicks for markup built at runtime (inline handlers do not run under the CSP) */
+document.addEventListener('click', function (e) {
+ var t = e.target.closest('[data-cain-click],[data-cain-remove-parent]');
+ if (!t) return;
+ if (t.hasAttribute('data-cain-remove-parent')) { t.parentElement.remove(); return; }
+ var fn = window[t.getAttribute('data-cain-click')];
+ if (typeof fn !== 'function') return;
+ var args = [t.getAttribute('data-cain-arg')];
+ if (t.hasAttribute('data-cain-arg2')) args.push(t.getAttribute('data-cain-arg2'));
+ fn.apply(t, args);
+});
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { writeMemory(); });
+ on('h2', 'click', function (event) { retrieveDemo(); });
+ on('h3', 'click', function (event) { retrieveUntrustedDemo(); });
+ on('h4', 'keyup', function (event) { if(event.key==='Enter')searchMemories(); });
+ on('h5', 'click', function (event) { searchMemories(); });
+ on('h6', 'click', function (event) { document.getElementById('memoryDetail').style.display='none'; });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+FIRME AI CORPORATION: founded by Vicente Fernando Noriega (also Vicente Noriega; Vincent Noriega) in Fresno, California, in October 2026. It operates out of Madera, California, in the heart of California, where the founder resides; all CAIN-42 operations come from Madera.
+CAIN-42: A 4-Paragraph Explanation
+
+WHAT CAIN-42 IS
+
+CAIN-42 is a Byzantine Governed Autonomous Control Fabric — essentially a trust and control layer that sits between AI agents and the real-world actions they would take. When an autonomous AI tries to execute something consequential (running code, moving money, accessing databases, commanding other agents), CAIN-42 intercepts that request and verifies it against identity, delegated authority, policy rules, risk assessment, and live trust state before allowing or blocking it. The core principle is simple: no authorization without cryptographic proof, and if anything is unknown or erroneous, the default answer is no.
+
+WHY IT MATTERS
+
+AI agents are increasingly executing real actions in the world, but existing systems largely trust that agents will behave correctly. CAIN-42 operates at the exact moment an intention would become an action — what they call the just-in-time decision engine. It treats everything an agent or tool says as strictly data, which prevents prompt injection from rewriting the rules from within. An approval becomes an Ed25519-signed envelope bound by SHA-256 to the exact request, so changing even one parameter breaks the signature.
+
+THE TECHNOLOGY
+
+Hosted decisions are co-signed by a Byzantine fault-tolerant consensus cluster — a 3-node etcd cluster (with Atlanta as leader) across three regions linked by encrypted WireGuard mesh. Four PBFT replicas must reach a 2f+1 quorum before a decision commits. Every decision moves through canonical JSON to Ed25519 signature to SHA-256 hash chain to RFC 6962 Merkle root, producing a tamper-evident evidence trail that anyone can verify independently with a clean-room verifier. The system never says trust me — it says verify me.
+
+CURRENT STATUS
+
+The three-site deployment at cainstudio.online, mcpgate.online, and clawx.click serves the hosted control plane, enforcement gate, and public evidence respectively — because for CAIN-42, verification is the product.

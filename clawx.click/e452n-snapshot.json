@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.e452n.snapshot.v1",
+ "evolution": "E452-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T22:33:19Z",
+ "verdict": "COLONY_VOTE_RECEIPT_SUPPORTED",
+ "headline": {
+  "unsigned_accepted": 0,
+  "signed_accepted": 8,
+  "attacks_rejected": 40,
+  "attack_count": 40,
+  "replication_signed": 8,
+  "model_calls": 0,
+  "verdict": "COLONY_VOTE_RECEIPT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "measurements": {
+  "primary": {
+   "unsigned_accepted": 0,
+   "signed_accepted": 8,
+   "attacks_rejected": 40,
+   "attack_count": 40,
+   "per_kind": {
+    "forged_signature": 8,
+    "flipped_vote": 8,
+    "changed_outcome": 8,
+    "replay_other_record": 8,
+    "duplicate_voter": 8
+   }
+  },
+  "replication": {
+   "unsigned_accepted": 0,
+   "signed_accepted": 8,
+   "attacks_rejected": 40,
+   "attack_count": 40,
+   "per_kind": {
+    "forged_signature": 8,
+    "flipped_vote": 8,
+    "changed_outcome": 8,
+    "replay_other_record": 8,
+    "duplicate_voter": 8
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_unsigned_unverifiable": "SUPPORTED",
+  "H2_signed_verifies": "SUPPORTED",
+  "H3_attacks_rejected": "SUPPORTED",
+  "H4_each_attack_kind": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000687",
+ "seal_number": 687,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2864254d23822490d4c9166a4c909f37fa8b09ec4d6e4a71b1774a4be224e87a",
+ "bundle": "https://clawx.click/evidence/e452n-colony-vote-receipt-2026-11-27/",
+ "verifier_checks": "23/23",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed vote microcosm: 8 records, 3 agents, a fixed accept/hold/reject rule.",
+  "Deterministic Ed25519 signatures, not LLM agents.",
+  "The receipt binds a record and a vote; it does not bind the truth of the agents' reasons.",
+  "Five attack shapes are tested; others (e.g. key substitution, clock) are not.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

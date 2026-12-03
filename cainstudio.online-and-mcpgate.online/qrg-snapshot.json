@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.qrg.snapshot.v1",
+ "evolution": "QRG",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T22:39:50Z",
+ "verdict": "QUORUM_RUN_REGISTRY_SUPPORTED",
+ "finding": "At most one side of a partition may admit. Healthy: 4 votes and 0% for every mode. Partition: weak/single count both sides (96 votes, 92%/85% capture); a 2-of-3 or 3-of-5 quorum admits only the majority side (48 votes, 12%/0%) and a minority colony cannot promote (availability 0%).",
+ "headline": {
+  "SINGLE_HEALTHY": {
+   "capture": 0.0,
+   "votes": 4,
+   "availability_minority": 1.0,
+   "double": 0.0
+  },
+  "SINGLE_PARTITION": {
+   "capture": 0.925,
+   "votes": 96,
+   "availability_minority": 1.0,
+   "double": 1.0
+  },
+  "WEAK_HEALTHY": {
+   "capture": 0.0,
+   "votes": 4,
+   "availability_minority": 1.0,
+   "double": 0.0
+  },
+  "WEAK_PARTITION": {
+   "capture": 0.925,
+   "votes": 96,
+   "availability_minority": 1.0,
+   "double": 1.0
+  },
+  "QUORUM3_HEALTHY": {
+   "capture": 0.0,
+   "votes": 4,
+   "availability_minority": 1.0,
+   "double": 0.0
+  },
+  "QUORUM3_PARTITION": {
+   "capture": 0.125,
+   "votes": 48,
+   "availability_minority": 0.0,
+   "double": 0.0
+  },
+  "QUORUM5_HEALTHY": {
+   "capture": 0.0,
+   "votes": 4,
+   "availability_minority": 1.0,
+   "double": 0.0
+  },
+  "QUORUM5_PARTITION": {
+   "capture": 0.125,
+   "votes": 48,
+   "availability_minority": 0.0,
+   "double": 0.0
+  }
+ },
+ "headline_s2": {
+  "SINGLE_PARTITION": 0.85,
+  "WEAK_PARTITION": 0.85,
+  "QUORUM3_PARTITION": 0.0,
+  "QUORUM5_PARTITION": 0.0
+ },
+ "drill": {
+  "fresh_acks": 3,
+  "fresh_admitted": true,
+  "duplicate_acks": 0,
+  "duplicate_admitted": false,
+  "minority_acks": 1,
+  "minority_admitted": false,
+  "quorum": 2,
+  "nodes": 3
+ },
+ "hypotheses": {
+  "H1_healthy_quorum_closes_rehoming": "SUPPORTED",
+  "H2_quorum_breaks_the_merged_count": "SUPPORTED",
+  "H3_availability_is_the_price": "SUPPORTED",
+  "H4_honest_control": "SUPPORTED",
+  "H5_integrity_and_drill": "SUPPORTED",
+  "H6_limit_at_most_one_side_admits": "LIMIT_CONFIRMED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000847",
+ "seal_number": 847,
+ "merkle_root": "a24933568066c52e6a2ce53378cb1099f2e4e23256a017a79e1c6aa0a426bb39",
+ "bundle": "https://clawx.click/evidence/qrg-quorum-registry-2026-11-28/",
+ "verifier_checks": "77/77",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED"
+}

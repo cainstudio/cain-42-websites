@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.mgt1.snapshot.v1",
+ "study": "MGT-1",
+ "title": "The materiality gate: was the SESOI boundary a wall, or a question?",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "MATERIALITY_GATE_REPAIRED",
+ "primary_claim_supported": true,
+ "hypotheses": {
+  "supported": 20,
+  "total": 20
+ },
+ "seal": "OMEGA-000001333",
+ "seal_number": 1333,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "1857583a4e063630efeb50f79c1f0372c0123c0941bc7fdb1d250dcd0219f7b6",
+ "bundle": "https://clawx.click/evidence/mgt-materiality-gate-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/mgt-materiality-gate-2026-12-01/verify_mgt_offline.py",
+ "verifier_checks": "21/21",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T00:50:55Z",
+ "headline": {
+  "sesoi_old": {
+   "b79f5f5b6e7446d1af40c568491a41e7": [
+    0.1,
+    0.1
+   ],
+   "f018eaff875be4a01131bb5112506ff6": [
+    0.125,
+    0.2
+   ]
+  },
+  "sesoi_guard": {
+   "b79f5f5b6e7446d1af40c568491a41e7": [
+    1.25,
+    1.05
+   ],
+   "f018eaff875be4a01131bb5112506ff6": [
+    1.225,
+    1.3
+   ]
+  },
+  "paired_guard_vs_old": {
+   "b79f5f5b6e7446d1af40c568491a41e7": [
+    "CONFIRMED",
+    1.05,
+    0.2679
+   ],
+   "f018eaff875be4a01131bb5112506ff6": [
+    "CONFIRMED",
+    1.1,
+    0.2757
+   ]
+  },
+  "false_at_sesoi": {
+   "b79f5f5b6e7446d1af40c568491a41e7": {
+    "old": 0.0,
+    "material_guard": 0.1,
+    "material_naive": 0.95
+   },
+   "f018eaff875be4a01131bb5112506ff6": {
+    "old": 0.0,
+    "material_guard": 0.05,
+    "material_naive": 0.575
+   }
+  }
+ },
+ "finding": "At delta=0.10 (the declared SESOI) the old gate finds 0.10 / 0.12 of 3 true candidates on a contrast nuisance and 0.10 / 0.20 in common mode. A guarded materiality gate (point estimate >= SESOI and a family-wise lower bound above zero, with the SE floored at the raw sample SE) finds 1.25 / 1.23 and 1.05 / 1.30. Paired gain +1.05 (CONFIRMED) and +1.10 (CONFIRMED), with 0.10 / 0.05 false promotions per world at the boundary and 0.05 / 0.00 on nulls. The same corrected gate on the raw mean also beats the old gate, so the lever is the test, not the estimator. The naive repeated-look version is anti-conservative on the contrast null, which is why the repaired gate is evaluated once at the cap.",
+ "lineage": "CSP-2 (gain) -> CSP-3 (boundary at delta 0.10) -> MGT-1 (the boundary was the gate's question; evaluator repair)",
+ "limits": [
+  "constructed single-factor world (SIA-6); the gate is the only thing that changes",
+  "the corrected gate tests H0: delta <= 0 at family-wise alpha and additionally requires the point estimate to meet the SESOI; it does NOT certify delta >= SESOI",
+  "effects at exactly the SESOI pass about half the time by construction (the screen is on a point estimate)",
+  "the gate is evaluated once at the cap, which gives up CTD's early stopping; the cost is measured",
+  "one host; no external reviewer; no third-party audit; engine source withheld from the public bundle"
+ ],
+ "deviations": "Pilot disclosure: two non-sealed pilot salts, 6 worlds/cell, set the paired SESOI at 0.75 and motivated the variance guard and the contrast-null calibration of H9. No sealed world existed."
+}

@@ -1,0 +1,275 @@
+{
+ "schema": "cain42.leve9.snapshot.v1",
+ "study": "LEVEL-E-9",
+ "title": "Autonomous discovery of the research system under matched compute, six generations",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "primary_gate_passed": false,
+ "seal": "OMEGA-000001525",
+ "seal_number": 1525,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "43986fb734cf718a225f8b1c5086ba00e37635e355cfe87aff6171a9212c2fbf",
+ "bundle": "https://clawx.click/evidence/leve9-research-system-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/leve9-research-system-2026-12-01/verify_leve9_offline.py",
+ "verifier_checks": "29/29",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T11:05:27Z",
+ "headline": "The research process learns once (+0.463 from its cold start) and beats a frozen baseline (+0.633), and the learned ranker adds +0.171 over depth-random. But at exactly equal meta-compute it does not beat exhaustive search (+0.0417, p=0.086, below SESOI 0.10) or a random policy (-0.055), it does not compound (generation 5 is -0.151 below generation 2), and it transfers negatively (-0.213). Level E is NOT SUPPORTED by this experiment.",
+ "hypotheses": {
+  "H1_E_gt_A_frozen": {
+   "mean": 0.633333,
+   "ci95": [
+    0.548701,
+    0.717965
+   ],
+   "mde80": 0.120989,
+   "p": 5.209981069223139e-49,
+   "supported": true
+  },
+  "H2_E_gt_C_compute_matched": {
+   "mean": 0.041667,
+   "ci95": [
+    -0.018062,
+    0.101396
+   ],
+   "mde80": 0.085388,
+   "p": 0.08576762292049252,
+   "supported": false
+  },
+  "H3_E_gt_B_random": {
+   "mean": -0.054861,
+   "ci95": [
+    -0.110528,
+    0.000806
+   ],
+   "mde80": 0.079581,
+   "p": 0.9732973919569613,
+   "supported": false
+  },
+  "H4_E_gen6_gt_gen2_recursive": {
+   "mean": -0.151389,
+   "ci95": [
+    -0.199967,
+    -0.102811
+   ],
+   "mde80": 0.069446,
+   "p": 0.999999999496143,
+   "supported": false
+  },
+  "H5_E_no_negative_transfer": {
+   "mean": -0.213194,
+   "ci95": [
+    -0.302926,
+    -0.123463
+   ],
+   "mde80": 0.128279,
+   "p": 0.9999983941212751,
+   "supported": false
+  },
+  "H6_E_gen6_gt_gen0_total": {
+   "mean": 0.4625,
+   "ci95": [
+    0.395358,
+    0.529642
+   ],
+   "mde80": 0.095986,
+   "p": 7.687980824841019e-42,
+   "supported": true
+  },
+  "H7_E_gt_F_depth_random": {
+   "mean": 0.170833,
+   "ci95": [
+    0.121914,
+    0.219753
+   ],
+   "mde80": 0.069935,
+   "p": 3.835002211429654e-12,
+   "supported": true
+  }
+ },
+ "generation_table": {
+  "A_FROZEN": [
+   0.0792,
+   0.091,
+   0.0965,
+   0.1729,
+   0.0931,
+   0.1549
+  ],
+  "B_RANDOM": [
+   0.9208,
+   0.6194,
+   0.7507,
+   0.8236,
+   0.7188,
+   0.8431
+  ],
+  "C_MATCHED": [
+   0.8167,
+   0.7826,
+   0.4139,
+   0.8611,
+   0.6299,
+   0.7465
+  ],
+  "D_GUIDED": [
+   0.3382,
+   0.8417,
+   0.9271,
+   0.8319,
+   0.8201,
+   0.7875
+  ],
+  "E_RECURSIVE": [
+   0.3382,
+   0.8417,
+   0.9271,
+   0.7889,
+   0.7979,
+   0.7882
+  ],
+  "F_DEPTH_RANDOM": [
+   0.6687,
+   0.8049,
+   0.7632,
+   0.7271,
+   0.6507,
+   0.6174
+  ]
+ },
+ "attribution": {
+  "E_minus_C": {
+   "mean": 0.041667,
+   "sd": 0.817702,
+   "n": 720
+  },
+  "F_depth_random_minus_C": {
+   "mean": -0.129167,
+   "sd": 0.888411,
+   "n": 720
+  },
+  "F_depth_random_minus_A": {
+   "mean": 0.4625,
+   "sd": 1.101578,
+   "n": 720
+  },
+  "B_random_minus_A": {
+   "mean": 0.688194,
+   "sd": 1.180362,
+   "n": 720
+  }
+ },
+ "audit": {
+  "all_ok": true,
+  "compute": {
+   "campaign_evals_seen": [
+    480
+   ],
+   "meta_budget": 256,
+   "meta_offenders": [],
+   "ok": true
+  },
+  "null": {
+   "E_RECURSIVE": {
+    "mean_utility": -0.117188,
+    "false_promotions_per_world": 0.2344
+   },
+   "C_MATCHED": {
+    "mean_utility": -0.221354,
+    "false_promotions_per_world": 0.4427
+   },
+   "A_FROZEN": {
+    "mean_utility": -1.494792,
+    "false_promotions_per_world": 2.9896
+   },
+   "ok": true
+  },
+  "permutation": {
+   "E_RECURSIVE": {
+    "observed_mean": 0.772917,
+    "permuted_mean": -0.383333,
+    "observed_minus_permuted": 1.15625
+   },
+   "C_MATCHED": {
+    "observed_mean": 0.7125,
+    "permuted_mean": -0.4375,
+    "observed_minus_permuted": 1.15
+   },
+   "A_FROZEN": {
+    "observed_mean": 0.0875,
+    "permuted_mean": -1.15,
+    "observed_minus_permuted": 1.2375
+   },
+   "observed_E_minus_C": 0.060417,
+   "permuted_E_minus_C": 0.054167,
+   "ok": true
+  },
+  "saturation": {
+   "by_salt": {
+    "3d7969da0c8c25ba899a91e9e9d0bff600cb62fdc9f92bbbcfb95b7193586214": {
+     "oracle_mean": 0.833333,
+     "oracle_cfg": [
+      "halving",
+      "fresh",
+      "mean",
+      3,
+      0.55
+     ],
+     "runner_up_mean": 0.822917
+    },
+    "ebbe506fa090830953808dc00bbd44b63df70c01e68cda21d7cdf9b0b9807b0e": {
+     "oracle_mean": 0.963542,
+     "oracle_cfg": [
+      "halving",
+      "fresh",
+      "lcb",
+      3,
+      0.55
+     ],
+     "runner_up_mean": 0.9375
+    }
+   },
+   "baseline_mean": 0.154861,
+   "E_mean": 0.788195,
+   "max_possible": 3.0,
+   "headroom": 2.845139
+  },
+  "determinism": {
+   "checked": 144,
+   "mismatches": [],
+   "ok": true
+  }
+ },
+ "statistics": {
+  "sesoi": 0.1,
+  "n_per_salt": 360,
+  "pairs": 720,
+  "alpha_one_sided": 0.05,
+  "planned_mde80": 0.087571,
+  "pilot_sd": 0.838607,
+  "pilot_mde": 0.239823,
+  "power": 0.8,
+  "multiplicity": "Holm across 7 hypotheses"
+ },
+ "limits": [
+  "constructed research microcosm; not a customer or real-world workload",
+  "the 64-system space and the cold-start design are operator-declared; the winning system is not supplied, but the space is",
+  "deterministic agents, not LLM agents; 0 model calls, $0 API",
+  "record-level verification; the engine source is withheld and not re-executed by the public verifier",
+  "two salts on one host; not an independent reviewer or organisation",
+  "the shifted family is a designed distribution shift, not a new domain",
+  "equal meta-budget and equal per-campaign spend are audited, but wall-clock and energy are not equalised",
+  "H4 and H5 are decisive negatives in this design; do not generalise them to all meta-learning"
+ ],
+ "next_hypothesis": "Recursive meta-selection regresses after generation 2 because each generation re-selects from a noisy dev estimate and the learner's model drifts; a frozen meta-policy (no further updates after validation) should retain generation-2 performance and beat an unconstrained recursive updater at equal compute.",
+ "deviations": [
+  "D1",
+  "D2"
+ ],
+ "level_e": "NOT ESTABLISHED",
+ "agreement": "PARTIAL \u2014 one-shot meta-discovery only; no recursive compounding"
+}

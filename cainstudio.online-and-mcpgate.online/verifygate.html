@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vericoding Gate | Formal Z3 SMT Verification for AI-Generated Code · CAIN-42 is an AGI–RSI superorganism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Formal Z3 SMT solver verification gate. Mathematically proves function equivalence and precondition/postcondition contracts before autonomous code merges.">
+<link rel="stylesheet" href="/cain_shared.css">
+<style>
+:root {
+ --bg: #07090e;
+ --panel: #0d1119;
+ --panel-elevated: #131926;
+ --border: #1e293b;
+ --text: #f1f5f9;
+ --text-muted: #94a3b8;
+ --accent: #10b981;
+ --accent-glow: rgba(16, 185, 129, 0.2);
+ --blue: #38bdf8;
+ --danger: #ef4444;
+ --code-bg: #05070a;
+ --mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;
+ --sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif;
+ --radius: 12px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+ background: var(--bg);
+ color: var(--text);
+ font-family: var(--sans);
+ line-height: 1.55;
+}
+header:not(.cs-top) {
+ border-bottom: 1px solid var(--border);
+ background: rgba(13, 17, 25, 0.85);
+ backdrop-filter: blur(12px);
+ position: sticky;
+ top: 0;
+ z-index: 100;
+ padding: 16px 28px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+.brand {
+ display: flex;
+ align-items: center;
+ gap: 12px;
+ text-decoration: none;
+ color: var(--text);
+}
+.brand-badge {
+ background: linear-gradient(135deg, #059669, #10b981);
+ color: #fff;
+ font-weight: 800;
+ font-size: 13px;
+ padding: 4px 8px;
+ border-radius: 6px;
+}
+.brand-title { font-size: 17px; font-weight: 700; }
+.nav-links { display: flex; gap: 18px; align-items: center; }
+.nav-links a { color: var(--text-muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+.nav-links a:hover { color: var(--accent); }
+.container {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 40px 24px 80px 24px;
+}
+.hero { text-align: center; margin-bottom: 40px; }
+.hero-tag {
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ background: rgba(16, 185, 129, 0.1);
+ border: 1px solid rgba(16, 185, 129, 0.3);
+ color: var(--accent);
+ padding: 6px 16px;
+ border-radius: 9999px;
+ font-size: 13px;
+ font-weight: 600;
+ margin-bottom: 16px;
+}
+h1 {
+ font-size: 38px;
+ font-weight: 800;
+ letter-spacing: -0.5px;
+ margin-bottom: 12px;
+}
+.hero p {
+ color: var(--text-muted);
+ font-size: 16px;
+ max-width: 760px;
+ margin: 0 auto;
+}
+.tabs {
+ display: flex;
+ gap: 8px;
+ margin-bottom: 24px;
+ border-bottom: 1px solid var(--border);
+ padding-bottom: 12px;
+}
+.tab-btn {
+ background: transparent;
+ border: 1px solid var(--border);
+ color: var(--text-muted);
+ padding: 8px 18px;
+ border-radius: 8px;
+ font-size: 14px;
+ font-weight: 600;
+ cursor: pointer;
+ transition: all 0.2s;
+}
+.tab-btn.active {
+ background: rgba(16, 185, 129, 0.15);
+ border-color: var(--accent);
+ color: #fff;
+}
+.prover-grid {
+ display: grid;
+ grid-template-columns: 1.1fr 0.9fr;
+ gap: 24px;
+ margin-bottom: 48px;
+}
+@media (max-width: 900px) {
+ .prover-grid { grid-template-columns: 1fr; }
+}
+.panel {
+ background: var(--panel);
+ border: 1px solid var(--border);
+ border-radius: var(--radius);
+ padding: 24px;
+ display: flex;
+ flex-direction: column;
+}
+.preset-row {
+ display: flex;
+ gap: 8px;
+ flex-wrap: wrap;
+ margin-bottom: 14px;
+}
+.btn-preset {
+ background: var(--panel-elevated);
+ border: 1px solid var(--border);
+ color: var(--text);
+ font-size: 12px;
+ padding: 5px 12px;
+ border-radius: 6px;
+ cursor: pointer;
+}
+.btn-preset:hover, .btn-preset.active {
+ border-color: var(--accent);
+ color: var(--accent);
+}
+label {
+ font-size: 12px;
+ font-weight: 600;
+ text-transform: uppercase;
+ color: var(--text-muted);
+ margin-bottom: 6px;
+ display: block;
+}
+textarea.code-input {
+ width: 100%;
+ height: 140px;
+ background: var(--code-bg);
+ border: 1px solid var(--border);
+ border-radius: 8px;
+ color: #34d399;
+ font-family: var(--mono);
+ font-size: 13px;
+ padding: 12px;
+ resize: vertical;
+ margin-bottom: 14px;
+ outline: none;
+}
+textarea.code-input:focus {
+ border-color: var(--accent);
+}
+input.cond-input {
+ width: 100%;
+ background: var(--code-bg);
+ border: 1px solid var(--border);
+ border-radius: 8px;
+ color: #38bdf8;
+ font-family: var(--mono);
+ font-size: 13px;
+ padding: 10px 12px;
+ margin-bottom: 14px;
+ outline: none;
+}
+input.cond-input:focus { border-color: var(--blue); }
+.btn-prove {
+ background: linear-gradient(135deg, #059669, #10b981);
+ color: #fff;
+ border: none;
+ font-size: 15px;
+ font-weight: 700;
+ padding: 12px 20px;
+ border-radius: 8px;
+ cursor: pointer;
+ transition: all 0.2s;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 8px;
+}
+.btn-prove:hover {
+ box-shadow: 0 4px 16px var(--accent-glow);
+}
+.btn-prove:disabled {
+ opacity: 0.5;
+ cursor: not-allowed;
+}
+.res-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 12px;
+}
+.res-badge {
+ font-family: var(--mono);
+ font-size: 12px;
+ font-weight: 700;
+ padding: 4px 10px;
+ border-radius: 6px;
+}
+.res-badge.unsat {
+ background: rgba(16, 185, 129, 0.2);
+ color: #34d399;
+ border: 1px solid rgba(16, 185, 129, 0.4);
+}
+.res-badge.sat {
+ background: rgba(239, 68, 68, 0.2);
+ color: #f87171;
+ border: 1px solid rgba(239, 68, 68, 0.4);
+}
+pre.res-out {
+ flex-grow: 1;
+ background: var(--code-bg);
+ border: 1px solid var(--border);
+ border-radius: 8px;
+ padding: 16px;
+ font-family: var(--mono);
+ font-size: 13px;
+ color: #f1f5f9;
+ overflow: auto;
+ min-height: 280px;
+ max-height: 480px;
+ line-height: 1.6;
+}
+footer {
+ border-top: 1px solid var(--border);
+ padding: 32px 24px;
+ text-align: center;
+ color: var(--text-muted);
+ font-size: 13px;
+}
+footer a { color: var(--accent); text-decoration: none; }
+</style>
+
+<meta property="og:title" content="Vericoding Gate | Formal Z3 SMT Verification for AI-Generated Code · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Formal Z3 SMT solver verification gate. Mathematically proves function equivalence and precondition/postcondition contracts before autonomous code merges.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Vericoding Gate | Formal Z3 SMT Verification for AI-Generated Code · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Formal Z3 SMT solver verification gate. Mathematically proves function equivalence and precondition/postcondition contracts before autonomous code merges.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+
+<div class="container">
+ <div class="hero">
+  <div class="hero-tag">
+   <span>● REAL Z3 SMT SOLVER ACTIVE</span>
+  </div>
+  <h1>Vericoding Gate SMT Verification</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Mathematically proves function equivalence and contract compliance across infinite input spaces. Built on the Z3 theorem prover -- zero heuristic guesses, zero random sampling.</p>
+ </div>
+
+ <div class="tabs">
+  <button id="tabEquiv" class="tab-btn active" data-cain-h="h1">Function Equivalence Mode</button>
+  <button id="tabContract" class="tab-btn" data-cain-h="h2">Contract Compliance Mode</button>
+ </div>
+
+ <!-- EQUIVALENCE MODE -->
+ <div id="sectionEquiv" class="prover-grid">
+  <div class="panel">
+   <div style="font-size:14px; font-weight:600; margin-bottom:8px;">Presets:</div>
+   <div class="preset-row">
+    <button class="btn-preset active" data-cain-h="h3">Off-by-One Bug (Counterexample)</button>
+    <button class="btn-preset" data-cain-h="h4">Max() Refactor (Proved Identical)</button>
+    <button class="btn-preset" data-cain-h="h5">Double vs Add (Proved Identical)</button>
+   </div>
+
+   <label for="oldSource">Original Source (Pure Python Function)</label>
+   <textarea id="oldSource" class="code-input" spellcheck="false"></textarea>
+
+   <label for="newSource">New Refactored Source</label>
+   <textarea id="newSource" class="code-input" spellcheck="false"></textarea>
+
+   <button id="btnProveEquiv" class="btn-prove" data-cain-h="h6">
+    <span>Prove Equivalence with Z3</span>
+   </button>
+  </div>
+
+  <div class="panel">
+   <div class="res-header">
+    <span style="font-size:14px; font-weight:600;">Mathematical Proof Verdict</span>
+    <span id="equivBadge" class="res-badge unsat">SOLVER READY</span>
+   </div>
+   <pre tabindex="0" role="region" aria-label="Equivalence check result" id="equivResult" class="res-out">// Click "Prove Equivalence with Z3" to invoke SMT solver...</pre>
+  </div>
+ </div>
+
+ <!-- CONTRACT MODE -->
+ <div id="sectionContract" class="prover-grid" style="display:none;">
+  <div class="panel">
+   <div style="font-size:14px; font-weight:600; margin-bottom:8px;">Presets:</div>
+   <div class="preset-row">
+    <button class="btn-preset active" data-cain-h="h7">Safe Integer Division (Holds)</button>
+    <button class="btn-preset" data-cain-h="h8">Invalid Postcondition (Violation)</button>
+   </div>
+
+   <label for="contractSource">Function Source</label>
+   <textarea id="contractSource" class="code-input" spellcheck="false"></textarea>
+
+   <label for="contractPre">Precondition (Boolean Expr over Parameters)</label>
+   <input id="contractPre" class="cond-input" type="text" spellcheck="false">
+
+   <label for="contractPost">Postcondition (Boolean Expr over Parameters + 'result')</label>
+   <input id="contractPost" class="cond-input" type="text" spellcheck="false">
+
+   <button id="btnProveContract" class="btn-prove" data-cain-h="h9">
+    <span>Verify Contract with Z3</span>
+   </button>
+  </div>
+
+  <div class="panel">
+   <div class="res-header">
+    <span style="font-size:14px; font-weight:600;">Contract Proof Verdict</span>
+    <span id="contractBadge" class="res-badge unsat">SOLVER READY</span>
+   </div>
+   <pre id="contractResult" class="res-out">// Click "Verify Contract with Z3" to invoke SMT solver...</pre>
+  </div>
+ </div>
+</div>
+
+<footer>
+ <p>© 2026 FIRME AI CORPORATION • CAIN Trust Fabric • Vericoding Gate Formal Verification Appliance</p>
+ <p style="margin-top:6px;"><a href="https://mcpgate.online/">mcpgate.online</a> • <a href="https://cainstudio.online/">cainstudio.online</a></p>
+</footer>
+
+<script>
+const EQUIV_PRESETS = {
+ off_by_one: {
+  old: `def f(x: int) -> int:\n  if x > 0:\n    return x + 1\n  else:\n    return 0`,
+  new: `def f(x: int) -> int:\n  if x >= 0:\n    return x + 1\n  else:\n    return 0`
+ },
+ refactor_max: {
+  old: `def f(x: int, y: int) -> int:\n  if x > y:\n    return x\n  else:\n    return y`,
+  new: `def f(x: int, y: int) -> int:\n  return max(x, y)`
+ },
+ arithmetic: {
+  old: `def double(x: int) -> int:\n  return x * 2`,
+  new: `def double(x: int) -> int:\n  return x + x`
+ }
+};
+
+const CONTRACT_PRESETS = {
+ div_floor: {
+  src: `def divide_floor(x: int, y: int) -> int:\n  return x // y`,
+  pre: `x >= 0 and y > 0`,
+  post: `result >= 0`
+ },
+ div_violation: {
+  src: `def divide_floor(x: int, y: int) -> int:\n  return x // y`,
+  pre: `x >= 0 and y > 0`,
+  post: `result > x`
+ }
+};
+
+function switchMode(mode) {
+ document.getElementById('tabEquiv').classList.toggle('active', mode === 'equiv');
+ document.getElementById('tabContract').classList.toggle('active', mode === 'contract');
+ document.getElementById('sectionEquiv').style.display = mode === 'equiv' ? 'grid' : 'none';
+ document.getElementById('sectionContract').style.display = mode === 'contract' ? 'grid' : 'none';
+}
+
+function setEquivPreset(k) {
+ const p = EQUIV_PRESETS[k];
+ document.getElementById('oldSource').value = p.old;
+ document.getElementById('newSource').value = p.new;
+}
+
+function setContractPreset(k) {
+ const p = CONTRACT_PRESETS[k];
+ document.getElementById('contractSource').value = p.src;
+ document.getElementById('contractPre').value = p.pre;
+ document.getElementById('contractPost').value = p.post;
+}
+
+async function proveEquivalence() {
+ const btn = document.getElementById('btnProveEquiv');
+ const badge = document.getElementById('equivBadge');
+ const out = document.getElementById('equivResult');
+ btn.disabled = true;
+ badge.textContent = 'SOLVING IN Z3...';
+ out.textContent = '// Dispatching AST compilation & SMT negation query to Z3 solver...';
+
+ const t0 = performance.now();
+ try {
+  const res = await fetch('/v1/verify/equivalence', {
+   method: 'POST',
+   headers: { 'Content-Type': 'application/json' },
+   body: JSON.stringify({
+    old_source: document.getElementById('oldSource').value,
+    new_source: document.getElementById('newSource').value
+   })
+  });
+  const ms = Math.round(performance.now() - t0);
+  const data = await res.json();
+  if (!res.ok) {
+   badge.className = 'res-badge sat';
+   badge.textContent = 'COMPILATION ERROR';
+   out.textContent = JSON.stringify(data, null, 2);
+   return;
+  }
+  if (data.equivalent) {
+   badge.className = 'res-badge unsat';
+   badge.textContent = `UNSAT: PROVED EQUIVALENT (${ms}ms)`;
+  } else {
+   badge.className = 'res-badge sat';
+   badge.textContent = `SAT: COUNTEREXAMPLE FOUND (${ms}ms)`;
+  }
+  out.textContent = JSON.stringify(data, null, 2);
+ } catch (err) {
+  badge.className = 'res-badge sat';
+  badge.textContent = 'NETWORK ERROR';
+  out.textContent = String(err);
+ } finally {
+  btn.disabled = false;
+ }
+}
+
+async function proveContract() {
+ const btn = document.getElementById('btnProveContract');
+ const badge = document.getElementById('contractBadge');
+ const out = document.getElementById('contractResult');
+ btn.disabled = true;
+ badge.textContent = 'SOLVING IN Z3...';
+ out.textContent = '// Dispatching contract verification query to Z3 solver...';
+
+ const t0 = performance.now();
+ try {
+  const res = await fetch('/v1/verify/contract', {
+   method: 'POST',
+   headers: { 'Content-Type': 'application/json' },
+   body: JSON.stringify({
+    source: document.getElementById('contractSource').value,
+    precondition: document.getElementById('contractPre').value,
+    postcondition: document.getElementById('contractPost').value
+   })
+  });
+  const ms = Math.round(performance.now() - t0);
+  const data = await res.json();
+  if (!res.ok) {
+   badge.className = 'res-badge sat';
+   badge.textContent = 'COMPILATION ERROR';
+   out.textContent = JSON.stringify(data, null, 2);
+   return;
+  }
+  if (data.contract_holds) {
+   badge.className = 'res-badge unsat';
+   badge.textContent = `UNSAT: CONTRACT HOLDS (${ms}ms)`;
+  } else {
+   badge.className = 'res-badge sat';
+   badge.textContent = `SAT: VIOLATION FOUND (${ms}ms)`;
+  }
+  out.textContent = JSON.stringify(data, null, 2);
+ } catch (err) {
+  badge.className = 'res-badge sat';
+  badge.textContent = 'NETWORK ERROR';
+  out.textContent = String(err);
+ } finally {
+  btn.disabled = false;
+ }
+}
+
+setEquivPreset('off_by_one');
+setContractPreset('div_floor');
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { switchMode('equiv'); });
+ on('h2', 'click', function (event) { switchMode('contract'); });
+ on('h3', 'click', function (event) { setEquivPreset('off_by_one'); });
+ on('h4', 'click', function (event) { setEquivPreset('refactor_max'); });
+ on('h5', 'click', function (event) { setEquivPreset('arithmetic'); });
+ on('h6', 'click', function (event) { proveEquivalence(); });
+ on('h7', 'click', function (event) { setContractPreset('div_floor'); });
+ on('h8', 'click', function (event) { setContractPreset('div_violation'); });
+ on('h9', 'click', function (event) { proveContract(); });
+})();
+</script>
+</body>
+</html>

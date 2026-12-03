@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.pgl.snapshot.v1",
+ "evolution": "E464-G / PGL",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T16:35:25Z",
+ "verdict": "PROMOTION_GATE_SUPPORTED",
+ "headline": {
+  "promotions_mean": [
+   6.615,
+   6.6075
+  ],
+  "transient_promoted": [
+   3.0,
+   3.0
+  ],
+  "transient_refused": [
+   3.0,
+   3.0
+  ],
+  "material_certified": [
+   3.3725,
+   3.365
+  ],
+  "null_promoted": [
+   13,
+   7
+  ],
+  "null_refused": [
+   13,
+   7
+  ],
+  "phantom_share": [
+   0.45351473922902497,
+   0.4540295119182747
+  ],
+  "heldout_certified": [
+   0.09945586369926199,
+   0.09914013635945548
+  ],
+  "boundary_alpha": 0.0012484562646452775,
+  "campaigns": 400,
+  "entries": [
+   128,
+   99
+  ],
+  "conditions": 10,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_transients_are_attractive": "SUPPORTED",
+  "H2_gate_refuses_transients": "SUPPORTED",
+  "H3_gate_refuses_null_luck": "SUPPORTED",
+  "H4_gate_keeps_real_discoveries": "SUPPORTED",
+  "H5_certified_effect": "SUPPORTED",
+  "H6_enforcement": "SUPPORTED",
+  "H7_governance": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000794",
+ "seal_number": 794,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/",
+ "limits": [
+  "Constructed 40-candidate world: 4 material (0.10), 3 transient (0.35 for four blocks then 0), 6 weak (0.03), 27 nulls.",
+  "The colony is simulated; the gate uses the production cain.jit_capability issuer but not the full MCPGate network hop.",
+  "The certificate issuer key is a study key; key custody and rotation are not solved here.",
+  "Fresh audits use 1,024 trials; a transient can still pass by chance (about 0.07%).",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

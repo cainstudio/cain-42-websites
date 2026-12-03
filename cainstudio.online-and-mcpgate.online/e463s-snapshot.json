@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.e463s.snapshot.v1",
+ "evolution": "E463-S",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T15:26:23Z",
+ "verdict": "SELECTIVE_GOVERNED_ACTION_SUPPORTED",
+ "headline": {
+  "calibrated": [
+   273.6037500000007,
+   273.60125000000073
+  ],
+  "point_estimate": [
+   272.7087500000006,
+   270.0325000000006
+  ],
+  "always_act": [
+   181.9875,
+   181.7625
+  ],
+  "timid": [
+   251.1812500000014,
+   251.82125000000138
+  ],
+  "ucb": [
+   138.225,
+   143.25
+  ],
+  "never_act": [
+   220.00000000000145,
+   220.00000000000145
+  ],
+  "oracle": [
+   291.0500000000005,
+   290.95000000000056
+  ],
+  "catastrophes": [
+   0.425,
+   0.2
+  ],
+  "catastrophes_point": [
+   4.2,
+   5.5
+  ],
+  "catastrophes_always": [
+   58.575,
+   58.825
+  ],
+  "worst_world": [
+   256.6500000000004,
+   256.1500000000011
+  ],
+  "worst_world_point": [
+   222.35000000000008,
+   231.7500000000002
+  ],
+  "worlds": 40,
+  "tasks_per_world": 500,
+  "fallback": 0.55,
+  "entries": 1121,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_always_act_is_unsafe": "SUPPORTED",
+  "H2_no_expected_cost": "SUPPORTED",
+  "H3_tail_control": "SUPPORTED",
+  "H4_catastrophes_cut": "SUPPORTED",
+  "H5_ledger_replays_and_grants_nothing": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000787",
+ "seal_number": 787,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e463-selective-action-2026-11-28/",
+ "limits": [
+  "Constructed four-family competence microcosm over deterministic draws, not LLM agents.",
+  "The competence matrix and the catastrophic penalty are declared, so the tail is designed, not discovered.",
+  "The colony acts through the designated specialist per family; the UCB arm is the only router tested.",
+  "One fixed bound (one-sided 90% Wilson) and one fallback (0.55); other bounds, rates and costs are not tested.",
+  "Two salts on one host; one SQLite file per salt; external reviewer NOT OBTAINED.",
+  "Not general RSI and not AGI."
+ ]
+}

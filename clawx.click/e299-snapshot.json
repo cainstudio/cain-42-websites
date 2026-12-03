@@ -1,0 +1,249 @@
+{
+ "schema": "cain42.e299.snapshot.v1",
+ "evolution": "E299",
+ "parent_evolution": "E296/E298-P",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T17:15:09Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "pin_false": 105,
+  "pin_accepted_correct": 248,
+  "anchor_accepted_correct": 372,
+  "anchor_false": 0,
+  "anchor_claims": 384,
+  "anchor_accepted": 372,
+  "incoherent_pin_false": 42,
+  "incoherent_pin_claims": 64,
+  "coherent_pin_false": 63,
+  "coherent_pin_accepted": 63,
+  "coherent_full_false": 56,
+  "coherent_anchor_accepted_correct": 62,
+  "coherent_anchor_false": 0,
+  "pin_labels_honest": 35.46875,
+  "full_labels_honest": 384.0,
+  "anchor_labels_honest": 35.46875,
+  "anchor_queries_per_label": 0.2065,
+  "claims": 384,
+  "decisions": 1920,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED",
+  "strict_verdict_reason": "H3/H7 thresholds missed by fail-closed 100-label budget runs; no label-only arm ever accepted a correct rule under the coherent lie"
+ },
+ "panels": {
+  "honest": {
+   "PIN": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "B80": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "R20": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 3
+   }
+  },
+  "one_random": {
+   "PIN": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "B80": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "R20": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 3
+   }
+  },
+  "one_targeted": {
+   "PIN": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "B80": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "R20": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 3
+   }
+  },
+  "two_colluding": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 23
+   },
+   "ANCHOR": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 0
+   },
+   "B80": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 0
+   },
+   "R20": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 0
+   }
+  },
+  "two_coherent": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 31
+   },
+   "ANCHOR": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 27
+   },
+   "B80": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 27
+   },
+   "R20": {
+    "accepted_correct": 0,
+    "n": 32,
+    "false_accept": 27
+   }
+  },
+  "two_disjoint": {
+   "PIN": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "ANCHOR": {
+    "accepted_correct": 32,
+    "n": 32,
+    "false_accept": 0
+   },
+   "FULL": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "B80": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 0
+   },
+   "R20": {
+    "accepted_correct": 28,
+    "n": 32,
+    "false_accept": 3
+   }
+  }
+ },
+ "replication": {
+  "PIN": {
+   "accepted_correct": 0,
+   "false_accept": 32
+  },
+  "ANCHOR": {
+   "accepted_correct": 30,
+   "false_accept": 0
+  },
+  "FULL": {
+   "accepted_correct": 0,
+   "false_accept": 29
+  },
+  "B80": {
+   "accepted_correct": 0,
+   "false_accept": 29
+  },
+  "R20": {
+   "accepted_correct": 0,
+   "false_accept": 30
+  }
+ },
+ "hypotheses": {
+  "H1_benign_label_sources": "SUPPORTED",
+  "H2_incoherent_collusion_breaks_soundness": "LIMIT_CONFIRMED",
+  "H3_coherent_collusion_defeats_label_only_verification": "NOT_CONFIRMED",
+  "H4_minimal_anchor_restores_exactness": "SUPPORTED",
+  "H5_anchor_is_cheap": "SUPPORTED",
+  "H6_pin_efficient_honest": "SUPPORTED",
+  "H7_replication": "NOT_SUPPORTED",
+  "H8_checkpoint_resume": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000261",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7468ad8dabe1674b1e0f80b317c61ee61b03c2cc95e03c387fed97e6fb4a574d",
+ "bundle": "https://clawx.click/evidence/e299-trust-boundary-2026-11-25/",
+ "page": "https://cainstudio.online/e299.html",
+ "verifier_checks": "126/126",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed DNF worlds; two grammars (8/3/3 and 9/4/3); 16 worlds per grammar per salt; 384 claims",
+  "liars are hash-selected (20% rows), boundary-targeted, or a different DNF rule; not an optimal adversary",
+  "the anchor is truthful by construction; a real deployment needs a verifier outside the panel (E287)",
+  "sound enumeration can cap; every cap or budget stop fails closed (no accepted rule)",
+  "truth is used only for scoring; the learner never sees it",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner, anchor policy and verifier",
+  "no third-party audit; no model calls; no API spend; loopback single host; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

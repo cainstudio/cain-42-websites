@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.gmx.snapshot.v1",
+ "evolution": "GMX",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CERTIFICATE_SUCCESSION_VERIFIED",
+ "generated_at": "2026-11-28T22:03:06Z",
+ "all_valid": true,
+ "finding": "A certificate may grow; it may not quietly forget. The successor carries 12 predecessor members unchanged and adds 6 newly verified ones: 18/18 record-valid, 987/987 checks among members that report one, 3 negatives preserved. A dropped member, a swapped Merkle root or an upgraded NOT_SUPPORTED verdict is rejected by the monotone rule.",
+ "headline": {
+  "bundles": 18,
+  "carried": 12,
+  "added": 6,
+  "record_valid": 18,
+  "supported": 15,
+  "negative": 3,
+  "checks_passed": 987,
+  "checks_total": 987,
+  "checks_unknown": 8,
+  "scope_root": "bbb29f45d07ef1d98a2453a8df5867b8059586328996627d3178159a7cace99b",
+  "predecessor": "e470-gma-assurance-certificate-2026-11-29",
+  "predecessor_root": "edb6cd98b8f2a1e85e1ab33ae72a49349d7e1500ead81df9b75c519e4117f90d"
+ },
+ "seal": "OMEGA-000000832",
+ "seal_number": 832,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c77198bf9fa5414a24ea36e41fc938a1d494f6c0b17cc324678aaf41b7f1575e",
+ "verifier": "verify_gmx_offline.py",
+ "verifier_checks": "26/26",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "evidence": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/",
+ "model_calls": 0
+}

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAIN Studio | Actuarial Cyber Insurance Underwriting Protocol · CAIN-42 is an AGI–RSI superorganism</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #07090e;
+      --surface: #0f172a;
+      --surface-elevated: #1e293b;
+      --border: #334155;
+      --border-accent: #38bdf8;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.25);
+      --gold: #f59e0b;
+      --gold-glow: rgba(245, 158, 11, 0.25);
+      --green: #10b981;
+      --green-glow: rgba(16, 185, 129, 0.25);
+      --danger: #ef4444;
+      --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 28px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .badge-runtime {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--accent-glow);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.85rem;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      flex: 1;
+    }
+
+    /* Header / Banner */
+    .portal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      gap: 24px;
+    }
+    .header-info h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .header-info p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      max-width: 860px;
+      line-height: 1.5;
+    }
+    .consortium-badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+
+    /* KPI Cards */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+    .kpi-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 3px;
+      background: var(--accent);
+    }
+    .kpi-card.gold::before { background: var(--gold); }
+    .kpi-card.green::before { background: var(--green); }
+    .kpi-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+    }
+    .kpi-value {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .kpi-sub {
+      font-size: 0.8rem;
+      color: var(--accent);
+    }
+
+    /* Main 2-column Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    @media (max-width: 1024px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+    .panel-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Interactive Form */
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .form-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .form-input {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      outline: none;
+      font-family: var(--font-mono);
+    }
+    .form-input:focus {
+      border-color: var(--accent);
+    }
+    .slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .slider-wrap input[type=range] {
+      flex: 1;
+      accent-color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn-toolbar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background: var(--accent);
+      color: #07090e;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+    .btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .btn-secondary {
+      background: var(--surface-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { background: #334155; }
+    .btn-gold {
+      background: var(--gold);
+      color: #07090e;
+    }
+
+    /* Output Box */
+    .viewer-box {
+      background: #000;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: #38bdf8;
+      white-space: pre-wrap;
+      height: 480px;
+      overflow-y: auto;
+      line-height: 1.4;
+    }
+
+    /* Syndicates Bar */
+    .syndicates-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .syndicate-pill {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      color: #cbd5e1;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+  </style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Studio | Actuarial Cyber Insurance Underwriting Protocol · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Studio | Actuarial Cyber Insurance Underwriting Protocol · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+  
+
+  <div class="container">
+    <!-- Banner -->
+    <div class="portal-header">
+      <div class="header-info">
+        <h1>🏦 Actuarial Cyber Insurance Underwriting Protocol</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+        <p>
+          Demo risk-scoring model for autonomous AI agent fleets (not an insurance product). Backed by 
+          <strong>Moat #5 (Predictive Trust)</strong> and <strong>Moat #7 (Autonomous Control Loop)</strong>,
+          CAIN continuously assesses Agent Volatility (AVI) and Maximum Probable Loss (MPL) to issue
+          signed, <b>self-assessed</b> risk reports. They are not accepted by, or submitted to, any insurer, and no premium effect is claimed.
+        </p>
+        <div class="consortium-badge">Self-assessed actuarial model. Not affiliated with, authorized by, or certified by Lloyd's, Munich Re, or any insurer.</div>
+      </div>
+      <div class="btn-toolbar">
+        <button class="btn btn-gold" data-cain-h="h1">⚡ Run Underwriting Rating</button>
+        <button class="btn btn-secondary" data-cain-h="h2">📜 Issue Signed Certificate</button>
+      </div>
+    </div>
+
+    <!-- Participating Consortium Syndicates -->
+    <div class="syndicates-strip">
+      <span style="font-weight: 700; color: var(--text);">Illustrative placement targets (no agreement in place):</span>
+      <span class="syndicate-pill">🏛️ Lloyd's Syndicate 1984</span>
+      <span class="syndicate-pill">🌐 Munich Re AI Syndicate</span>
+      <span class="syndicate-pill">🛡️ Beazley Digital AI</span>
+      <span class="syndicate-pill">📊 Marsh McLennan Placement</span>
+    </div>
+
+    <!-- KPI Grid -->
+    <div class="kpi-grid">
+      <div class="kpi-card gold">
+        <div class="kpi-label">Underwriting Credit Score</div>
+        <div class="kpi-value" id="kpi-score" style="color: var(--gold);">— / 1000</div>
+        <div class="kpi-sub" id="kpi-tier">demo model: press Run to compute</div>
+      </div>
+      <div class="kpi-card green">
+        <div class="kpi-label">Illustrative Discount (model output, not an insurer offer)</div>
+        <div class="kpi-value" id="kpi-discount-pct" style="color: var(--green);">—</div>
+        <div class="kpi-sub" id="kpi-discount-usd">illustrative only: no insurer has offered this</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Agent Volatility Index (AVI)</div>
+        <div class="kpi-value" id="kpi-avi" style="color: var(--accent);">—</div>
+        <div class="kpi-sub">computed by the demo model on Run</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Maximum Probable Loss (MPL)</div>
+        <div class="kpi-value" id="kpi-mpl" style="color: var(--text);">—</div>
+        <div class="kpi-sub">demo model output, not a loss estimate</div>
+      </div>
+    </div>
+
+    <!-- Main Layout -->
+    <div class="main-grid">
+      <!-- Left Panel: Fleet Configuration & Assessment -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">⚙️ Fleet Underwriting Parameters</div>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">Real-Time Evaluation</span>
+        </div>
+
+        <div class="form-group">
+          <label for="tenant-id" class="form-label">Enterprise Tenant Scope:</label>
+          <input type="text" id="tenant-id" class="form-input" value="enterprise-default" />
+        </div>
+
+        <div class="form-group">
+          <label for="fleet-id" class="form-label">Insured Agent Fleet Identifier:</label>
+          <input type="text" id="fleet-id" class="form-input" value="demo-fleet" />
+        </div>
+
+        <div class="form-group">
+          <label for="premium-slider" class="form-label">Baseline Cyber Liability Premium ($ / year):</label>
+          <div class="slider-wrap">
+            <input type="range" id="premium-slider" min="50000" max="1000000" step="10000" value="250000" data-cain-h="h3" />
+            <span id="premium-val" style="font-family: var(--font-mono); font-weight: 700; width: 110px;">$250,000</span>
+          </div>
+        </div>
+
+        <div style="background: var(--surface-elevated); padding: 14px; border-radius: 8px; border: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px;">
+          <div style="display:flex; justify-content:space-between; font-size:0.85rem;">
+            <span style="color:var(--text-muted);">Net Insured Premium After Discount:</span>
+            <span id="net-premium" style="color:var(--green); font-weight:700; font-family:var(--font-mono);">— (press Recalculate)</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.85rem;">
+            <span style="color:var(--text-muted);">WORM Evidence Audit Status:</span>
+            <span style="color:var(--green); font-weight:700;">not assessed (demo)</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.85rem;">
+            <span style="color:var(--text-muted);">Statutory Standards:</span>
+            <span style="color:var(--accent);">none: no compliance assessment by any body</span>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:8px;">
+          <button class="btn" style="flex:1;" data-cain-h="h4">Recalculate Rating</button>
+          <button class="btn btn-secondary" data-cain-h="h5">Verify Any Certificate</button>
+        </div>
+      </div>
+
+      <!-- Right Panel: Court Affidavit / Certificate Viewer -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">📜 Signed Self-Assessed Risk Report</div>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="padding: 4px 10px; font-size: 0.75rem;" data-cain-h="h6">📋 Copy</button>
+            <button class="btn btn-secondary" style="padding: 4px 10px; font-size: 0.75rem;" data-cain-h="h7">💾 Download JSON</button>
+          </div>
+        </div>
+        <div tabindex="0" role="region" aria-label="Certificate" class="viewer-box" id="cert-viewer">Click "Run Underwriting Rating" or "Issue Signed Certificate" to generate a signed self-assessed risk report...</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    CAIN Trust Fabric — Actuarial Cyber Insurance Underwriting Protocol •
+    Self-assessed risk model — not authorized or certified by Lloyd's, Munich Re, or any insurer •
+    Permanent Memory Mandate
+  </footer>
+
+  <script>
+    let currentCertData = null;
+    let currentAffidavit = "";
+
+    function updatePremiumSlider(val) {
+      document.getElementById("premium-val").innerText = "$" + parseInt(val).toLocaleString();
+      calculateNet();
+    }
+
+    function calculateNet() {
+      const prem = parseFloat(document.getElementById("premium-slider").value);
+      const discountPct = 0.40;
+      const savings = prem * discountPct;
+      const net = prem - savings;
+      document.getElementById("kpi-discount-usd").innerText = "$" + Math.round(savings).toLocaleString() + " / year (illustrative model output, not an insurer offer)";
+      document.getElementById("net-premium").innerText = "$" + Math.round(net).toLocaleString() + " / yr";
+    }
+
+    async function runAssessment() {
+      const tenant = document.getElementById("tenant-id").value || "enterprise-default";
+      const fleet = document.getElementById("fleet-id").value || "fleet-autonomous-production";
+      const prem = parseFloat(document.getElementById("premium-slider").value) || 250000;
+
+      document.getElementById("cert-viewer").innerText = "Executing real-time actuarial risk evaluation across WORM evidence fabric...";
+
+      try {
+        const res = await fetch("/api/v1/insurance/assess", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            tenant_id: tenant,
+            fleet_id: fleet,
+            baseline_annual_premium_usd: prem
+          })
+        });
+        const data = await res.json();
+        
+        document.getElementById("kpi-score").innerText = data.underwriting_score + " / 1000";
+        document.getElementById("kpi-avi").innerText = data.agent_volatility_index.toFixed(3);
+        document.getElementById("kpi-mpl").innerText = "$" + data.max_probable_loss_usd.toLocaleString();
+        
+        const savings = data.recommended_annual_discount_usd || (prem * 0.40);
+        document.getElementById("kpi-discount-usd").innerText = "$" + Math.round(savings).toLocaleString() + " / year (illustrative model output, not an insurer offer)";
+        document.getElementById("net-premium").innerText = "$" + Math.round(prem - savings).toLocaleString() + " / yr";
+
+        issueCertificate();
+      } catch (err) {
+        document.getElementById("cert-viewer").innerText = "Error running assessment: " + err.message;
+      }
+    }
+
+    async function issueCertificate() {
+      const tenant = document.getElementById("tenant-id").value || "enterprise-default";
+      const fleet = document.getElementById("fleet-id").value || "fleet-autonomous-production";
+      const prem = parseFloat(document.getElementById("premium-slider").value) || 250000;
+
+      try {
+        const res = await fetch("/api/v1/insurance/certificate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            tenant_id: tenant,
+            fleet_id: fleet,
+            baseline_annual_premium_usd: prem
+          })
+        });
+        const data = await res.json();
+        currentCertData = data.certificate;
+        currentAffidavit = data.court_affidavit;
+        document.getElementById("cert-viewer").innerText = currentAffidavit;
+      } catch (err) {
+        document.getElementById("cert-viewer").innerText = "Error issuing certificate: " + err.message;
+      }
+    }
+
+    function copyAffidavit() {
+      if (!currentAffidavit) return;
+      navigator.clipboard.writeText(currentAffidavit);
+      alert("Affidavit copied to clipboard!");
+    }
+
+    function downloadCertJson() {
+      if (!currentCertData) return;
+      const blob = new Blob([JSON.stringify(currentCertData, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `CAIN-ACTUARIAL-CERTIFICATE-${currentCertData.certificate_id || "v1"}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    async function verifyCertificatePrompt() {
+      const raw = prompt("Paste Actuarial Certificate JSON to cryptographically verify:");
+      if (!raw) return;
+      try {
+        const certObj = JSON.parse(raw);
+        const res = await fetch("/api/v1/insurance/verify", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ certificate: certObj })
+        });
+        const result = await res.json();
+        if (result.is_valid) {
+          alert(`✓ CERTIFICATE AUTHENTIC!\nID: ${result.certificate_id}\nVerdict: Valid Ed25519 signature & WORM root.`);
+        } else {
+          alert(`✗ VERIFICATION FAILED!\nReason: ${result.message}`);
+        }
+      } catch (e) {
+        alert("Invalid JSON: " + e.message);
+      }
+    }
+
+    // Auto load on init
+    calculateNet();
+    issueCertificate();
+  </script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { runAssessment(); });
+ on('h2', 'click', function (event) { issueCertificate(); });
+ on('h3', 'input', function (event) { updatePremiumSlider(this.value); });
+ on('h4', 'click', function (event) { runAssessment(); });
+ on('h5', 'click', function (event) { verifyCertificatePrompt(); });
+ on('h6', 'click', function (event) { copyAffidavit(); });
+ on('h7', 'click', function (event) { downloadCertJson(); });
+})();
+</script>
+</body>
+</html>

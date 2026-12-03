@@ -1,0 +1,135 @@
+{
+ "schema": "cain42.e202.snapshot.v1",
+ "generated_at": "2026-11-24T18:27:42Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "EQUAL_SEARCH_LIBRARY_SUPPORTED",
+ "pooled_l4": [
+  {
+   "step": "G1 vs G0",
+   "child_only": 36,
+   "parent_only": 0,
+   "n": 36,
+   "p_one_sided": 1.4551915228366852e-11
+  },
+  {
+   "step": "G2 vs G1",
+   "child_only": 11,
+   "parent_only": 1,
+   "n": 12,
+   "p_one_sided": 0.003173828125
+  },
+  {
+   "step": "G3 vs G2",
+   "child_only": 0,
+   "parent_only": 0,
+   "n": 0,
+   "p_one_sided": 1.0
+  },
+  {
+   "step": "G4 vs G3",
+   "child_only": 1,
+   "parent_only": 3,
+   "n": 4,
+   "p_one_sided": 0.9375
+  }
+ ],
+ "pooled_l2": [
+  {
+   "step": "G1 vs G0",
+   "child_only": 20,
+   "parent_only": 0,
+   "n": 20,
+   "p_one_sided": 9.5367431640625e-07
+  },
+  {
+   "step": "G2 vs G1",
+   "child_only": 21,
+   "parent_only": 0,
+   "n": 21,
+   "p_one_sided": 4.76837158203125e-07
+  },
+  {
+   "step": "G3 vs G2",
+   "child_only": 1,
+   "parent_only": 0,
+   "n": 1,
+   "p_one_sided": 0.5
+  },
+  {
+   "step": "G4 vs G3",
+   "child_only": 9,
+   "parent_only": 0,
+   "n": 9,
+   "p_one_sided": 0.001953125
+  }
+ ],
+ "controls": {
+  "final_l4_vs_depth4": {
+   "child_only": 44,
+   "parent_only": 0,
+   "n": 44,
+   "p_one_sided": 5.684341886080802e-14
+  },
+  "final_l4_vs_random": {
+   "child_only": 91,
+   "parent_only": 0,
+   "n": 91,
+   "p_one_sided": 4.0389678347315804e-28
+  },
+  "final_l4_vs_frozen": {
+   "child_only": 97,
+   "parent_only": 0,
+   "n": 97,
+   "p_one_sided": 6.310887241768095e-30
+  },
+  "final_l4_vs_twox": {
+   "child_only": 97,
+   "parent_only": 0,
+   "n": 97,
+   "p_one_sided": 6.310887241768095e-30
+  },
+  "final_l2_vs_depth4": {
+   "child_only": 16,
+   "parent_only": 18,
+   "n": 34,
+   "p_one_sided": 0.69620431936346
+  }
+ },
+ "families": {
+  "A": [
+   0.479167,
+   0.729167,
+   0.791667,
+   0.791667,
+   0.791667
+  ],
+  "B": [
+   0.3125,
+   0.604167,
+   0.625,
+   0.625,
+   0.625
+  ],
+  "C": [
+   0.479167,
+   0.6875,
+   0.8125,
+   0.8125,
+   0.770833
+  ]
+ },
+ "seal": "OMEGA-000000150",
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e202-equal-search-2026-11-24/",
+ "limits": [
+  "constructed string domain",
+  "3 designed families",
+  "same team",
+  "no external reviewer",
+  "no model calls",
+  "one host",
+  "equal candidate budget is not equal wall-clock or energy"
+ ],
+ "interpretation": "E201 H3 is budget-conditional; at equal 24,000/4 entries the library wins 105 vs 61; the E201 2,000/2 baseline loses 16/18."
+}

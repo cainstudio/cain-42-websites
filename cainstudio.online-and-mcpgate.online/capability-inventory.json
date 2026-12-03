@@ -1,0 +1,334 @@
+{
+ "external_review": "NOT_OBTAINED",
+ "gate_counts": {
+  "BLOCKED": 0,
+  "FAIL": 2,
+  "NOT_IMPLEMENTED": 0,
+  "PARTIAL": 3,
+  "PASS": 5
+ },
+ "gates": [
+  {
+   "evidence": "SYNTH-1/2 execute discover\u2192construct\u2192evaluate\u2192inherit\u2192improve-research as one loop; no single CLI orchestrates every stage.",
+   "gate": "A_foundry_functionality",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "Research objectives are generated from measured weaknesses (D3/D4/DNF2), but the objective set is operator-declared.",
+   "gate": "B_autonomous_discovery",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "D3 0.730\u21920.960, XFER 0.720\u21920.906 sealed, two salts (SYNTH-1).",
+   "gate": "C_cognitive_improvement",
+   "status": "PASS"
+  },
+  {
+   "evidence": "The improver itself improved: synthesis beats selection 0.980 vs 0.861 at 12=12 evaluations (SYNTH-1 L2).",
+   "gate": "D_research_method_improvement",
+   "status": "PASS"
+  },
+  {
+   "evidence": "Inheritance missed +0.05 by 0.0005 (SYNTH-1); SYNTH-2 shows the warm start is worth only two evaluations.",
+   "gate": "E_true_recursive_improvement",
+   "status": "FAIL"
+  },
+  {
+   "evidence": "No generation improved the mechanism that improves the improvement mechanism under matched compute.",
+   "gate": "F_meta_improvement",
+   "status": "FAIL"
+  },
+  {
+   "evidence": "XFER 0.906 vs 0.720 (SYNTH-1); guard keeps D3 and removes DNF2 regression (SYNTH-2).",
+   "gate": "G_transfer",
+   "status": "PASS"
+  },
+  {
+   "evidence": "Operators reproduce in a fresh lineage (SYNTH-1/2) but inheritance pays only at B=2.",
+   "gate": "H_inheritance",
+   "status": "PARTIAL"
+  },
+  {
+   "evidence": "OMEGA SEAL ALLOWED for both bundles; duplicate/replay refused; cross-tenant isolated; tamper detected.",
+   "gate": "I_governed_execution",
+   "status": "PASS"
+  },
+  {
+   "evidence": "Standalone verifiers import no CAIN code; 0 failures on 1,920 + 10 rows; 10/10 + 6/6 tamper cases; published on 4 surfaces.",
+   "gate": "J_public_reproducibility",
+   "status": "PASS"
+  }
+ ],
+ "generated_at": "2026-11-29T19:46:31Z",
+ "honesty": [
+  "sealed_verified is record-level and same-team; no third party has reviewed it",
+  "no external reviewer; no third-party audit",
+  "constructed tasks",
+  "AGI NOT ESTABLISHED; RSI EXPERIMENTAL"
+ ],
+ "schema": "cain42.capability-inventory.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "subsystems": [
+  {
+   "executable": true,
+   "id": "synth",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "SYNTH-1 operator synthesis",
+   "note": "The synthesised k-bit table primitive beats the declared improver and untargeted search at equal cost; inheritance missed its gate by 0.0005.",
+   "paths": [
+    "cain/synth_organism/run.py",
+    "cain/synth_organism/engine.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000949",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "synth-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": true,
+   "tests": [
+    "tests/test_synth.py"
+   ]
+  },
+  {
+   "executable": true,
+   "id": "synth2",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "SYNTH-2 inheritance budget curve",
+   "note": "Warm start pays only at B=2; parity from B=4. Guarded operator removes the DNF2 regression.",
+   "paths": [
+    "cain/synth_organism/budget.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000968",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "synth2-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": true,
+   "tests": [
+    "tests/test_synth2.py"
+   ]
+  },
+  {
+   "executable": true,
+   "id": "prs",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "PRS-1 pure RSI genesis",
+   "note": "One level of recursive improvement replicates; abstraction and meta-selection add nothing; the control is the finding.",
+   "paths": [
+    "cain/pure_rsi/run.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000947",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "prs-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": true,
+   "tests": [
+    "tests/test_prs.py"
+   ]
+  },
+  {
+   "executable": false,
+   "id": "coe",
+   "implemented": false,
+   "independently_reviewed": false,
+   "name": "COE-1 coevolution",
+   "note": "Co-evolving capability with the process breaks the plateau on PXD.",
+   "paths": [
+    "cain/cain2027/e128co/run.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000940",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "coe-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": false,
+   "id": "ifi",
+   "implemented": false,
+   "independently_reviewed": false,
+   "name": "IFI-1 intelligence feeds intelligence",
+   "note": "Inheritance is causal; repeated process improvement did not hold on sealed data; L3 was compute-confounded.",
+   "paths": [
+    "cain/cain2027/ifi/run.py"
+   ],
+   "public": false,
+   "seal": "OMEGA-000000941",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "ifi-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": false,
+   "id": "cic",
+   "implemented": false,
+   "independently_reviewed": false,
+   "name": "CIC line inheritance organisms",
+   "note": "Inheritance, gate calibration, process discovery; learned research policy.",
+   "paths": [
+    "cain/cain2027/e128cic/run.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000935",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "cic6-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": true,
+   "id": "meta",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "META-1 meta-recursive improvement",
+   "note": "L1/L2 hold; one L3 step replicates 3/3 at 0.86x cost; compounding plateaus.",
+   "paths": [
+    "cain/meta_organism/run.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000937",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "meta-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": true,
+   "id": "iop",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "IOP-1/2 inheritance organism",
+   "note": "Five OS processes; constructed WALSH_PARITY; RSI-3 plateau.",
+   "paths": [
+    "cain/organism_iop/run.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000931",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "iop2-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": true,
+   "id": "org",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "ORG-1/2 domain organisms",
+   "note": "CLADDER surface gap + unit-conversion cross-domain inheritance.",
+   "paths": [
+    "cain/organism/run.py"
+   ],
+   "public": true,
+   "seal": "OMEGA-000000936",
+   "sealed": true,
+   "sealed_verified": true,
+   "snapshot": "org2-snapshot.json",
+   "status": "SEALED_VERIFIED",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": true,
+   "id": "omega",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "OMEGA SEAL",
+   "note": "Numbered single-use receipt bound to each gateway decision.",
+   "paths": [
+    "platform-gateway/cain_omega_seal.py"
+   ],
+   "public": false,
+   "seal": null,
+   "sealed": false,
+   "sealed_verified": false,
+   "snapshot": null,
+   "status": "EXECUTABLE",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": true,
+   "id": "jit",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "MCPGate JIT capability boundary",
+   "note": "Default-deny interceptor; single-use permits; shared nonce store; revocation epoch.",
+   "paths": [
+    "cain/jit_capability.py",
+    "cain/mcp_proxy.py"
+   ],
+   "public": false,
+   "seal": null,
+   "sealed": false,
+   "sealed_verified": false,
+   "snapshot": null,
+   "status": "EXECUTABLE",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": true,
+   "id": "verifier",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "Standalone offline verifiers",
+   "note": "Import no CAIN code; re-derive from revealed salts.",
+   "paths": [
+    "cain/synth_organism/verify_synth_offline.py"
+   ],
+   "public": false,
+   "seal": null,
+   "sealed": false,
+   "sealed_verified": false,
+   "snapshot": null,
+   "status": "EXECUTABLE",
+   "tested": false,
+   "tests": []
+  },
+  {
+   "executable": true,
+   "id": "portal",
+   "implemented": true,
+   "independently_reviewed": false,
+   "name": "Live AGI-RSI portal + newest-result feed",
+   "note": "Portal first on every homepage; newest sealed result rendered, not just the seal verdict.",
+   "paths": [
+    "scripts/cain42_site/build_agi_rsi_portal.py",
+    "scripts/site/portal_newest.py"
+   ],
+   "public": false,
+   "seal": null,
+   "sealed": false,
+   "sealed_verified": false,
+   "snapshot": null,
+   "status": "EXECUTABLE",
+   "tested": false,
+   "tests": []
+  }
+ ],
+ "summary": {
+  "sealed_verified": 9,
+  "subsystems": 13,
+  "tests_present": 3
+ }
+}

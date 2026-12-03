@@ -1,0 +1,44 @@
+{
+ "schema": "cain42.e417m.snapshot.v1",
+ "evolution": "E417-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T13:05:48Z",
+ "verdict": "CROSS_HOST_GOVERNED_MEMORY_RSI_SUPPORTED",
+ "headline": {
+  "shared_salt1": 24,
+  "shared_salt2": 24,
+  "best_host_salt1": 6,
+  "best_host_salt2": 6,
+  "baseline_salt1": 3,
+  "baseline_salt2": 3,
+  "entries": 70,
+  "logs_identical": true,
+  "poison_admitted": 0,
+  "failclosed": true,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_log_identity": "SUPPORTED",
+  "H2_cross_host_coverage": "SUPPORTED",
+  "H3_compounding": "SUPPORTED",
+  "H4_poison_refused": "SUPPORTED",
+  "H5_fail_closed": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000559",
+ "seal_number": 559,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "5ad97bf6436b32cd54797e7bf48ee1c3a47b58a11e37234747e8e0b963b71605",
+ "bundle": "https://clawx.click/evidence/e417m-cross-host-memory-rsi-2026-11-27/",
+ "verifier_checks": "26/26",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Two hosts in one administrative domain; SSH append with no distributed transaction.",
+  "The remote append must succeed before the local commit; a failed write is refused.",
+  "Solves are computed in one process from each verified view; the memory boundary is real, the CPU location is not measured.",
+  "Constructed microcosm (1009 values, six unary primitives, six examples per task); deterministic agents, not LLM agents.",
+  "0 model calls; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

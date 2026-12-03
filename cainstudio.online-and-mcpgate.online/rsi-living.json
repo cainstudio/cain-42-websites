@@ -1,0 +1,591 @@
+{
+ "schema": "cain42.rsi.living.v1",
+ "generated_at": "2026-12-01T15:26:24Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "squares": [
+  {
+   "id": "SQ01",
+   "capability": "OEL-1 \u2014 open-ended lineage",
+   "baseline": 0.6685,
+   "latest": 1.0,
+   "delta": 0.3315,
+   "history": [
+    {
+     "label": "FROZEN s1",
+     "value": 0.6685
+    },
+    {
+     "label": "OEL s1",
+     "value": 0.9973
+    },
+    {
+     "label": "FROZEN s2",
+     "value": 0.6706
+    },
+    {
+     "label": "OEL s2",
+     "value": 1.0
+    }
+   ],
+   "replication": "Replicated on both salts; OEL \u2265 0.96 in every cell. External review packet covers CLADDER-FULL-1 and LEV-2, not this study yet.",
+   "lineages": "2 salts \u00d7 2 lineages",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "OEL reaches 0.96\u20131.00 vs 0.67\u20130.83",
+   "experiment_id": "org1-cognitive-organism-2026-11-29",
+   "seal": "OMEGA-000000930",
+   "evidence": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T14:02:21Z",
+   "metric": "0.665\u21920.826",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ02",
+   "capability": "OEL-1R \u2014 fresh-salt replication",
+   "baseline": 0.8235,
+   "latest": 1.0,
+   "delta": 0.1765,
+   "history": [
+    {
+     "label": "FROZEN A",
+     "value": 0.8235
+    },
+    {
+     "label": "OEL A",
+     "value": 0.9685
+    },
+    {
+     "label": "FROZEN B",
+     "value": 0.6967
+    },
+    {
+     "label": "OEL B",
+     "value": 1.0
+    }
+   ],
+   "replication": "One unseen committed salt; 136/136 offline verifier checks.",
+   "lineages": "fresh salt",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "fresh-salt replication of OEL",
+   "experiment_id": "iop2-meta-research-2026-11-29",
+   "seal": "OMEGA-000000931",
+   "evidence": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T14:22:36Z",
+   "metric": "0.36\u21921.00",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ03",
+   "capability": "SIA-7 covariate-adjusted meta-discovery",
+   "baseline": 0.5875,
+   "latest": 0.855,
+   "delta": 0.26749999999999996,
+   "history": [
+    {
+     "label": "plain",
+     "value": 0.5875
+    },
+    {
+     "label": "ANCOVA",
+     "value": 0.855
+    }
+   ],
+   "replication": "2 fresh committed salts \u00d7 400 repetitions; 14/14 both; verifier 39/39; tamper 10/10; OMEGA-000001028. Previous tile: META-1 (OMEGA-000000937).",
+   "lineages": "2 salts",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "covariate-adjusted meta-discovery",
+   "experiment_id": "levx-powered-level-e-2026-12-01",
+   "seal": "OMEGA-000001538",
+   "evidence": "https://clawx.click/evidence/levx-powered-level-e-2026-12-01/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-12-01T14:56:59Z",
+   "metric": "+0.058 vs 0.10 (n 2,100)",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ04",
+   "capability": "DG7 decision-grade discovery",
+   "baseline": 1.0625,
+   "latest": 2.267,
+   "delta": 1.2045,
+   "history": [
+    {
+     "label": "halving",
+     "value": 1.0625
+    },
+    {
+     "label": "CV4800",
+     "value": 2.0896
+    },
+    {
+     "label": "CV9600",
+     "value": 2.5542
+    },
+    {
+     "label": "DECIDE",
+     "value": 2.6208
+    },
+    {
+     "label": "DG7 F=3",
+     "value": 1.967
+    },
+    {
+     "label": "SIA-8F F=3",
+     "value": 2.267
+    }
+   ],
+   "replication": "2 fresh committed salts; 8/8; verifier 31/31; tamper 9/9; OMEGA-000001029. SIA-8F: verifier 31/31; tamper 8/8; 9/9; OMEGA-000001038.",
+   "lineages": "2 salts \u00d7 80 worlds",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "precision-targeted stopping 1.06 \u2192 2.62",
+   "experiment_id": "org1-cognitive-organism-2026-11-29",
+   "seal": "OMEGA-000000930",
+   "evidence": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T14:02:21Z",
+   "metric": "1 vs 6",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ05",
+   "capability": "SIA-7F rank-adaptive control variate \u00b7 SIA-7C contrast shock",
+   "baseline": 0.617,
+   "latest": 0.703,
+   "delta": 0.08599999999999997,
+   "history": [
+    {
+     "label": "rank-1 F=2",
+     "value": 0.617
+    },
+    {
+     "label": "mv F=2",
+     "value": 0.829
+    },
+    {
+     "label": "rank-1 F=3",
+     "value": 0.354
+    },
+    {
+     "label": "mv F=3",
+     "value": 0.608
+    },
+    {
+     "label": "SIA-7C block mean",
+     "value": 0.394
+    },
+    {
+     "label": "SIA-7C factor",
+     "value": 1.036
+    },
+    {
+     "label": "SIA-8C S=5 block mean",
+     "value": 0.45
+    },
+    {
+     "label": "SIA-8C S=5 factor",
+     "value": 0.703
+    }
+   ],
+   "replication": "2 fresh committed salts; 9/9; verifier 31/31; tamper 9/9; OMEGA-000001030. End to end vs SIA-6: NEGATIVE. Previous tile: SYNTH-2 (OMEGA-000000968). CTD (OMEGA-000001035): 7 of 7 reproduced; 0 false promotions. SIA-8C: 2 fresh salts \u00d7 60 wor",
+   "lineages": "2 salts \u00d7 60 worlds",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "estimator axis; end-to-end vs SIA-6 negative",
+   "experiment_id": "synth2-inheritance-budget-2026-11-29",
+   "seal": "OMEGA-000000968",
+   "evidence": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T19:37:16Z",
+   "metric": "+0.103",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ06",
+   "capability": "SIA-1 adaptive allocation",
+   "baseline": 0.194,
+   "latest": 0.159,
+   "delta": -0.035,
+   "history": [
+    {
+     "label": "fixed",
+     "value": 0.194
+    },
+    {
+     "label": "halving",
+     "value": 0.157
+    },
+    {
+     "label": "SIA",
+     "value": 0.159
+    }
+   ],
+   "replication": "2 salts; 6/6 hypotheses; clean-copy kit 4/4; verifier 25/25.",
+   "lineages": "2 salts \u00d7 240 worlds",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "allocation frontier 0.194 \u2192 0.159",
+   "experiment_id": "synth-synthesized-operator-2026-11-29",
+   "seal": "OMEGA-000000949",
+   "evidence": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T16:57:33Z",
+   "metric": "+0.099",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ07",
+   "capability": "RSD-1 decidability docket",
+   "baseline": 0.8,
+   "latest": 0.14,
+   "delta": -0.66,
+   "history": [
+    {
+     "label": "underpowered",
+     "value": 0.8
+    },
+    {
+     "label": "confirmed",
+     "value": 0.26
+    },
+    {
+     "label": "decision-grade",
+     "value": 0.14
+    }
+   ],
+   "replication": "Recomputed from the sealed rows by an independent verifier; tamper 11/11. Clean-copy record-level 4/4 PASS (kit OMEGA-000001013; same team, not external). A 2026-11-30 transfer test (XLT-1, OMEGA-000001031) is NOT_SUPPORTED: apparent headro",
+   "lineages": "4 studies, 1,952 units",
+   "plateau": false,
+   "improvement_class": "MEASUREMENT",
+   "note": "80.0% underpowered; median MDE 16.4",
+   "experiment_id": "e93-vagi-evidence-2026-11-18",
+   "seal": null,
+   "evidence": "https://clawx.click/evidence/e93-vagi-evidence-2026-11-18/",
+   "verification": "VERIFIED_UNSEALED",
+   "last_verified": null,
+   "metric": "369 / 510",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ08",
+   "capability": "E95 composition of unseen procedures",
+   "baseline": 0,
+   "latest": 79,
+   "delta": 79,
+   "history": [
+    {
+     "label": "before",
+     "value": 0
+    },
+    {
+     "label": "after",
+     "value": 79
+    }
+   ],
+   "replication": "Not replicated: one frozen held-out set.",
+   "lineages": "1 frozen held-out set",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "0 \u2192 79/90 after one harness change",
+   "experiment_id": "e95-recursive-intelligence-2026-11-18",
+   "seal": "OMEGA-000000070",
+   "evidence": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-23T21:11:24Z",
+   "metric": "0 \u2192 79/90",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ09",
+   "capability": "E135 tier-8 governed RSI",
+   "baseline": 6,
+   "latest": 35,
+   "delta": 29,
+   "history": [
+    {
+     "label": "frozen",
+     "value": 6
+    },
+    {
+     "label": "random",
+     "value": 15
+    },
+    {
+     "label": "fixed",
+     "value": 22
+    },
+    {
+     "label": "main",
+     "value": 35
+    }
+   ],
+   "replication": "Internal: second seed (131) gave 35 / 48 again.",
+   "lineages": "2 seeds",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "tier-8 5/6; tiers 12/16 0/6",
+   "experiment_id": "e135-rsi-2026-11-21",
+   "seal": "OMEGA-000000075",
+   "evidence": "https://clawx.click/evidence/e135-rsi-2026-11-21/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-23T21:11:26Z",
+   "metric": "35 / 48",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ10",
+   "capability": "E129 compounding library",
+   "baseline": 8,
+   "latest": 35,
+   "delta": 27,
+   "history": [
+    {
+     "label": "gen 0",
+     "value": 8
+    },
+    {
+     "label": "gen 1",
+     "value": 28
+    },
+    {
+     "label": "gen 2",
+     "value": 35
+    },
+    {
+     "label": "gen 3",
+     "value": 35
+    }
+   ],
+   "replication": "Not replicated: one seed (128); a 2-epoch continuous check did not reach generation 2.",
+   "lineages": "1 seed",
+   "plateau": true,
+   "improvement_class": "PRODUCT",
+   "note": "library compounds to the 96-entry cap",
+   "experiment_id": "e129-rsi-2026-11-21",
+   "seal": "OMEGA-000000071",
+   "evidence": "https://clawx.click/evidence/e129-rsi-2026-11-21/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-23T21:11:24Z",
+   "metric": "8 \u2192 35",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ11",
+   "capability": "B1-R \u2014 the powered second-order null replicates",
+   "baseline": 0.5447,
+   "latest": 0.8657,
+   "delta": 0.32100000000000006,
+   "history": [
+    {
+     "label": "R",
+     "value": 0.5447
+    },
+    {
+     "label": "X2",
+     "value": 0.8606
+    },
+    {
+     "label": "P0",
+     "value": 0.8641
+    },
+    {
+     "label": "P1",
+     "value": 0.8657
+    }
+   ],
+   "replication": "Fresh salts frozen before the run; same class, sign within MDE; sealed OMEGA-000001015. Independent implementation B1-R2 (OMEGA-000001018): +0.0050 at MDE 0.0144, same class; P1-X2 -0.0079. Three implementations/seeds now land inside SESOI.",
+   "lineages": "3 implementations",
+   "plateau": true,
+   "improvement_class": "PROCESS",
+   "note": "second-order null replicates; no gain",
+   "experiment_id": "cgo-curriculum-organism-2026-11-28",
+   "seal": "OMEGA-000000782",
+   "evidence": "https://clawx.click/evidence/cgo-curriculum-organism-2026-11-28/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-28T15:06:43Z",
+   "metric": "5 \u2192 24",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ12",
+   "capability": "HPX-1 operator headroom",
+   "baseline": 0.58427,
+   "latest": 0.964232,
+   "delta": 0.379962,
+   "history": [
+    {
+     "label": "control",
+     "value": 0.58427
+    },
+    {
+     "label": "capability",
+     "value": 0.870037
+    },
+    {
+     "label": "majority-8",
+     "value": 0.718165
+    },
+    {
+     "label": "oracle ceiling",
+     "value": 0.964232
+    }
+   ],
+   "replication": "2 fresh committed salts; 4/4 both; verifier 26/26; tamper 7/7; OMEGA-000001036. Previous tile: RTR-1 (OMEGA-000001033).",
+   "lineages": "2 salts",
+   "plateau": false,
+   "improvement_class": "MEASUREMENT",
+   "note": "headroom measured; no deployable policy reaches it",
+   "experiment_id": "acx-surface-invariant-2026-11-29",
+   "seal": "OMEGA-000000880",
+   "evidence": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T02:43:53Z",
+   "metric": "0.588 \u2192 0.874",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ13",
+   "capability": "CPA capability acquisition",
+   "baseline": 11,
+   "latest": 24,
+   "delta": 13,
+   "history": [
+    {
+     "label": "incumbent",
+     "value": 11
+    },
+    {
+     "label": "acquired",
+     "value": 24
+    }
+   ],
+   "replication": "Internal: 2 committed salts; independent re-execution in a second OS process.",
+   "lineages": "2 salts, second OS process",
+   "plateau": false,
+   "improvement_class": "PRODUCT",
+   "note": "acquired rule 24/24 vs 11/24",
+   "experiment_id": "capa-capability-acquisition-2026-11-29",
+   "seal": "OMEGA-000000877",
+   "evidence": "https://clawx.click/evidence/capa-capability-acquisition-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T02:23:47Z",
+   "metric": "24/24 vs 11/24",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ14",
+   "capability": "LEV-2 \u2014 can the improver improve itself?",
+   "baseline": 0.3541,
+   "latest": 0.3905,
+   "delta": 0.03639999999999999,
+   "history": [
+    {
+     "label": "LS",
+     "value": 0.3541
+    },
+    {
+     "label": "P1",
+     "value": 0.3745
+    },
+    {
+     "label": "P2",
+     "value": 0.3843
+    },
+    {
+     "label": "P0",
+     "value": 0.3905
+    }
+   ],
+   "replication": "Independent substrate: PRS-1 (OMEGA-000000947) found structure did not beat a random-generalisation control. External review packet (OMEGA-000001005) is AWAITING_EXTERNAL_REVIEWER. Powered second-order test RSI-B1 (OMEGA-000001008): INFORMA",
+   "lineages": "2 salts",
+   "plateau": true,
+   "improvement_class": "PROCESS",
+   "note": "self-rewrite fails; rungs 4\u20136 require representation growth",
+   "experiment_id": "prs-pure-rsi-genesis-2026-11-29",
+   "seal": "OMEGA-000000947",
+   "evidence": "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/",
+   "verification": "VERIFIED",
+   "last_verified": "2026-11-29T16:52:14Z",
+   "metric": "24\u219249 / 28\u219252",
+   "page": "/rsi-squares.json"
+  },
+  {
+   "id": "SQ15",
+   "capability": "CAIN-42 study index",
+   "baseline": null,
+   "latest": null,
+   "delta": null,
+   "history": [],
+   "replication": "Not applicable: a count, not an experiment.",
+   "lineages": "live index",
+   "plateau": false,
+   "improvement_class": "MEASUREMENT",
+   "note": "555 studies, 112 negative",
+   "experiment_id": null,
+   "seal": null,
+   "evidence": null,
+   "verification": "STALE_COUNT",
+   "last_verified": null,
+   "metric": "482",
+   "page": "/rsi-squares.json"
+  }
+ ],
+ "level_e": {
+  "summary": "Of five sealed Level-E tests, one is SUPPORTED (LEV-E1, repaired promotion gate); LEV-E2 is NOT_SUPPORTED (six-generation order discovery reaches the oracle, but the self-improved arms F/G were not run); LEVEL-E-1 is NOT_PROVEN; LEVEL-E3/E4 are NOT_SUPPORTED. LEV-E2's pilot and LEVEL-E5's internal report are unsealed negatives.",
+  "records": [
+   {
+    "id": "LEV-E1",
+    "status": "SUPPORTED",
+    "seal": "OMEGA-000001484",
+    "result": "gen-2 held-out 0.025/0.050 \u2192 0.500/0.425; inherited 0.092/0.100 \u2192 1.217/1.075; CI 0.288\u20130.462; MDE 0.124",
+    "bundle": "leve-evaluation-repair-compounding-2026-12-01"
+   },
+   {
+    "id": "LEV-E2",
+    "status": "NOT_SUPPORTED",
+    "seal": "OMEGA-000001508",
+    "result": "six generations: E_GUIDED reaches the oracle (2.6806 vs 2.6944), but F (self-improved) and G (repeatedly self-improved) were not run; 11/12",
+    "bundle": "leve2-six-generations-2026-12-01"
+   },
+   {
+    "id": "LEVEL-E-1",
+    "status": "NOT_PROVEN",
+    "seal": "OMEGA-000001444",
+    "result": "LEVEL_E_NOT_PROVEN",
+    "bundle": "level-e1-improver-fixed-point-2026-12-01"
+   },
+   {
+    "id": "LEVEL-E3",
+    "status": "NOT_SUPPORTED",
+    "seal": "OMEGA-000001487",
+    "result": "LEVEL_E_NOT_SUPPORTED",
+    "bundle": "level-e3-meta-improvement-2026-12-01"
+   },
+   {
+    "id": "LEVEL-E4",
+    "status": "NOT_SUPPORTED",
+    "seal": "OMEGA-000001496",
+    "result": "LEVEL_E_NOT_SUPPORTED",
+    "bundle": "level-e4-heterogeneous-2026-12-01"
+   },
+   {
+    "id": "LEV-E2-PILOT",
+    "status": "PILOT_NOT_SUPPORTED",
+    "seal": null,
+    "result": "pilot 11/12; unsealed",
+    "bundle": null
+   },
+   {
+    "id": "LEVEL-E5",
+    "status": "INTERNAL_NOT_SUPPORTED",
+    "seal": null,
+    "result": "internal 3/6; unsealed",
+    "bundle": null
+   }
+  ]
+ }
+}

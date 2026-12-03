@@ -1,0 +1,197 @@
+{
+ "schema": "cain42.ler3.snapshot.v1",
+ "study": "LER-3",
+ "title": "The Level-E docket: what is established, what is blocked, and the cost of the next decisive test",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "LEVEL_E_BLOCKED",
+ "level_e": "NOT ESTABLISHED",
+ "seal": "OMEGA-000001548",
+ "seal_number": 1548,
+ "merkle_root": "6d5071b814ec44ef7fd33248bd466ce72251099507b3a12b24c549848876be9f",
+ "bundle": "https://clawx.click/evidence/ler3-level-e-docket-2026-12-01/",
+ "chain": {
+  "LER-1": {
+   "H1": {
+    "ci95": [
+     6.124635510336965,
+     8.875364489663035
+    ],
+    "mde80": 1.9659547439507126,
+    "mean": 7.5,
+    "n": 12,
+    "outcome": "CONFIRMED",
+    "sd": 2.4308621740219887,
+    "sesoi": 1.0
+   },
+   "H5_compounding": [
+    1.25,
+    1.5,
+    1.2916666666666667,
+    0.875,
+    1.0,
+    1.3333333333333333
+   ],
+   "seal": "OMEGA-000001534",
+   "supplied": {
+    "912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa": {
+     "discovered": 5.25,
+     "frozen": 0.16666666666666666,
+     "oracle": 7.25,
+     "paired": 0.8333333333333334,
+     "random": 6.25,
+     "supplied": 7.666666666666667
+    },
+    "b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134": {
+     "discovered": 3.8333333333333335,
+     "frozen": 0.0,
+     "oracle": 7.083333333333333,
+     "paired": 1.5,
+     "random": 5.833333333333333,
+     "supplied": 6.833333333333333
+    }
+   },
+   "verdict": "REPAIR_SUSTAINS_DISCOVERY_FAILS"
+  },
+  "LER-2": {
+   "best_selection_accuracy": 0.875,
+   "efficiency": {
+    "frozen": 0.04,
+    "oracle": 2.73,
+    "screen_1200x1": 2.07,
+    "screen_1200x2": 1.57,
+    "screen_1200x4": 1.17,
+    "screen_1200x8": 0.81,
+    "supplied": 2.73
+   },
+   "seal": "OMEGA-000001539",
+   "verdict": "DISCOVERY_NOT_IDENTIFIABLE"
+  },
+  "LEVX-1": {
+   "H1_E_minus_C": {
+    "ci95": null,
+    "mean": null,
+    "outcome": null,
+    "p_holm": null
+   },
+   "H2_E_minus_random": {
+    "ci95": [
+     -0.048207,
+     0.008683
+    ],
+    "mean": -0.019762,
+    "outcome": "INFORMATIVE_NULL",
+    "p_holm": 1.0
+   },
+   "H4_compounding": {
+    "ci95": null,
+    "mean": null,
+    "outcome": null,
+    "p_holm": null
+   },
+   "H5_retention": {
+    "ci95": [
+     -0.382493,
+     -0.276554
+    ],
+    "mean": -0.329524,
+    "outcome": "NEGATIVE",
+    "p_holm": 1.0
+   },
+   "n_units": 175,
+   "seal": "OMEGA-000001538",
+   "verdict": "LEVEL_E_NOT_SUPPORTED_AT_MATERIALITY"
+  }
+ },
+ "measurements": {
+  "conditioning_headroom_per_world": 0.0781,
+  "conditioning_headroom_table": {
+   "common|d0.05": {
+    "best": "m100",
+    "best_true": 0.125,
+    "gain": 0.0,
+    "m100_true": 0.125
+   },
+   "common|d0.10": {
+    "best": "n24",
+    "best_true": 1.625,
+    "gain": 0.25,
+    "m100_true": 1.375
+   },
+   "common|d0.15": {
+    "best": "m100",
+    "best_true": 2.75,
+    "gain": 0.0,
+    "m100_true": 2.75
+   },
+   "common|d0.20": {
+    "best": "m100",
+    "best_true": 3.0,
+    "gain": 0.0,
+    "m100_true": 3.0
+   },
+   "contrast|d0.05": {
+    "best": "m100",
+    "best_true": 0.125,
+    "gain": 0.0,
+    "m100_true": 0.125
+   },
+   "contrast|d0.10": {
+    "best": "m100",
+    "best_true": 1.625,
+    "gain": 0.0,
+    "m100_true": 1.625
+   },
+   "contrast|d0.15": {
+    "best": "n24",
+    "best_true": 2.875,
+    "gain": 0.25,
+    "m100_true": 2.625
+   },
+   "contrast|d0.20": {
+    "best": "m125",
+    "best_true": 3.0,
+    "gain": 0.125,
+    "m100_true": 2.875
+   }
+  },
+  "diagnostic_pilot_evaluations": 26240,
+  "diagnostic_pilot_fraction_of_campaign": 5.467,
+  "diagnostic_rows_per_candidate": 656,
+  "n_worlds_observed": 864,
+  "net_expected_gain_at_1200": -0.1042,
+  "net_expected_gain_at_required_pilot": -3.908,
+  "per_world_true_mean": 0.7292,
+  "per_world_true_sd": 0.9246,
+  "pilot_cost_in_true_per_generation": {
+   "1200": 0.1823,
+   "2400": 0.3646,
+   "4800": 0.7292,
+   "required_26000": 3.9861
+  },
+  "required_n_for_0.10_effect": 671
+ },
+ "findings": [
+  "The powered test already exists and does not reach the materiality bar. LEVX-1, 2,100 paired units, puts E_RECURSIVE \u2212 C_MATCHED at +0.0581 (CI +0.0300..+0.0862), below the preregistered SESOI 0.10; it does not beat random (\u22120.0198), does not compound (\u22120.0152) and loses retention (\u22120.3295).",
+  "The only Level-E-shaped positive is a supplied repair. LER-1 replicates it across six generations and 12 lineages (+7.50/+6.83 true components) but both autonomous discovery procedures lose to it (\u22122.42/\u22123.00) and the repair sits at the oracle ceiling.",
+  "Discovery is not identifiable and not economic. LER-2's best meta-screen reaches 0.88 selection accuracy (never 0.90) and returns 2.07 true components per 10k evaluations against 2.73 for supplying the repair.",
+  "The one remaining mechanism is structurally uneconomic. The best gate varies by regime, but the mean headroom is 0.078 true components per world. Measuring the regime well enough to condition (SE 0.025 on a 0.05 spacing) needs 26,240 evaluations, 5.5\u00d7 the 4,800-evaluation campaign, costing about 3.99 true components per generation \u2014 more than the 0.078 it could recover."
+ ],
+ "blockers": [
+  "REAL SURFACE: no non-saturated real surface with a credible baseline is available in the current authorized resources. The ARC-AGI-1 representation study was started and abandoned because the baseline solver solved 2/60 development tasks; publishing it would be a fabricated result.",
+  "INDEPENDENCE: 0 external attestations. Every result is same-team, record-level reproduction. Level G is not reachable without an outside reviewer.",
+  "MECHANISM: the only untested Level-E route (regime-conditioned gate selection) has headroom 0.078 against a diagnostic cost \u22653.99 at the required resolution. It is not a microcosm problem; it is an information-cost problem."
+ ],
+ "next_decisive_experiment": {
+  "cost_if_run": {
+   "api_usd": 0.0,
+   "campaigns": 3355,
+   "host_minutes_est": 16.8,
+   "model_calls": 0
+  },
+  "if_authorized": "A real, non-saturated task with an existing credible solver \u2014 a code-repair benchmark with a working baseline, or one external reviewer running the existing packet \u2014 and a preregistered test of whether the supplied evaluation repair transfers to it. Budget: one benchmark run plus one reviewer, no model calls.",
+  "why_not_now": "Neither is available inside the present authorization without a new budget decision or an outside party. The honest output is this BLOCKED record, not a third constructed microcosm."
+ },
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-03T22:13:32Z"
+}

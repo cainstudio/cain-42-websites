@@ -1,0 +1,96 @@
+{
+ "schema": "cain42.e354p.snapshot.v1",
+ "evolution": "E354-P",
+ "parent_evolution": "E353-P",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T12:28:22Z",
+ "verdict": "POLICY_BOUND_LEDGER",
+ "headline": {
+  "parity": {
+   "matched": 8,
+   "cells": 8
+  },
+  "ok": {
+   "cells": 8,
+   "first_three": 8,
+   "fourth_refused": 8,
+   "policy_hash": 8
+  },
+  "no_admin": {
+   "refused": 8,
+   "cells": 8
+  },
+  "admin_only": {
+   "refused": 8,
+   "cells": 8
+  },
+  "tampered": {
+   "refused": 8,
+   "cells": 8
+  },
+  "chainbind": {
+   "cells": 8,
+   "both_ok": 8,
+   "distinct_hashes": 8
+  },
+  "no_policy": {
+   "accepted": 8,
+   "cells": 8
+  },
+  "ledger": {
+   "chain_ok": true,
+   "v2": 40,
+   "v1": 8,
+   "entries": 48
+  }
+ },
+ "replication": {
+  "ok": {
+   "cells": 4,
+   "first_three": 4,
+   "fourth_refused": 4,
+   "policy_hash": 4
+  },
+  "no_admin": {
+   "refused": 4,
+   "cells": 4
+  },
+  "chainbind": {
+   "cells": 4,
+   "both_ok": 4,
+   "distinct_hashes": 4
+  },
+  "no_policy": {
+   "accepted": 4,
+   "cells": 4
+  }
+ },
+ "hypotheses": {
+  "H1_admin_signed_policy_enforces": "SUPPORTED",
+  "H2_no_admin_refused": "SUPPORTED",
+  "H3_admin_only_refused": "SUPPORTED",
+  "H4_tampered_refused": "SUPPORTED",
+  "H5_ledger_binds_policy_hash": "SUPPORTED",
+  "H6_two_policies_bound": "SUPPORTED",
+  "H7_no_policy_v1": "SUPPORTED",
+  "H8_parity": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "production_change": "opt-in policy-admin + v2 ledger binding; default unchanged",
+ "seal": "OMEGA-000000368",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4d6962e99c36c05c43ea9f3312dfb407441ddec0bd8bcb62550db2a2162a891a",
+ "bundle": "https://clawx.click/evidence/e354p-policy-bound-ledger-2026-11-26/",
+ "verifier_checks": "44/44",
+ "tamper": "21/21 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; E306/E334 and production paths are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "The three keys (two approvers + policy admin) are study-generated Ed25519 keys; real identity/KMS is not solved.",
+  "The policy admin separates roles in code; it does not stop a human who controls all three keys.",
+  "The v2 entry formula binds policy_hash for new entries; the v1 formula is preserved for entries without a policy.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

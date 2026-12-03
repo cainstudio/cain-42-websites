@@ -1,0 +1,177 @@
+{
+ "schema": "cain42.e174.snapshot.v1",
+ "generated_at": "2026-11-24T13:20:42Z",
+ "evolution": "E174",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E174 \u2014 Self-improvement on harder real benchmarks",
+ "answer": "Harder real problems. Maths: on 183 sealed 2024/2025 competition problems (HMMT February 2024/2025, CMIMC, SMT, BRUMO), the solving process CAIN-42 selected for itself solved 29.5% vs 7.1% for its original process (+0.224, H1 SUPPORTED); replication on 100 further AIME problems 65.0% vs 27.0% (H4 SUPPORTED). Software: selecting on hard APPS problems (the E173 lesson), 60 sealed competition-level programs 83.3% vs 70.0% (H2 SUPPORTED). Model claude-haiku-5-5, at most 2 calls per problem. Not general intelligence.",
+ "verdicts": {
+  "H0_math": "SUPPORTED",
+  "H0_code": "SUPPORTED",
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3_math": "SUPPORTED",
+  "H3_code": "SUPPORTED",
+  "H4_math": "SUPPORTED"
+ },
+ "selection": {
+  "math": {
+   "theta0": {
+    "style": "direct",
+    "tool": "none",
+    "second": "none"
+   },
+   "theta_star": {
+    "second": "verify",
+    "style": "direct",
+    "tool": "python"
+   },
+   "theta_random": {
+    "second": "none",
+    "style": "direct",
+    "tool": "none"
+   }
+  },
+  "code": {
+   "theta0": {
+    "plan": "direct",
+    "second": "none"
+   },
+   "theta_star": {
+    "plan": "direct",
+    "second": "doctest_repair"
+   },
+   "theta_random": {
+    "plan": "direct",
+    "second": "none"
+   }
+  }
+ },
+ "headline": {
+  "H1": {
+   "n": 183,
+   "mean_treat": 0.295082,
+   "mean_ctrl": 0.071038,
+   "mean_diff": 0.224044,
+   "ci95": [
+    0.156277,
+    0.29181
+   ],
+   "p_one_sided": 4.166250237863482e-10,
+   "wins": 45,
+   "losses": 4,
+   "ties": 134,
+   "p_sign": 4.112727935989824e-10,
+   "cohen_dz": 0.479,
+   "p_one_sided_exact": 4.112727935989824e-10,
+   "accuracy_a": 0.29508196721311475,
+   "accuracy_b": 0.07103825136612021
+  },
+  "H2": {
+   "n": 60,
+   "mean_treat": 0.833333,
+   "mean_ctrl": 0.7,
+   "mean_diff": 0.133333,
+   "ci95": [
+    0.046592,
+    0.220075
+   ],
+   "p_one_sided": 0.001904645389409876,
+   "wins": 8,
+   "losses": 0,
+   "ties": 52,
+   "p_sign": 0.00390625,
+   "cohen_dz": 0.3889,
+   "p_one_sided_exact": 0.00390625,
+   "accuracy_a": 0.8333333333333334,
+   "accuracy_b": 0.7
+  },
+  "H3_math": {
+   "n": 183,
+   "mean_treat": 0.295082,
+   "mean_ctrl": 0.071038,
+   "mean_diff": 0.224044,
+   "ci95": [
+    0.156277,
+    0.29181
+   ],
+   "p_one_sided": 4.166250237863482e-10,
+   "wins": 45,
+   "losses": 4,
+   "ties": 134,
+   "p_sign": 4.112727935989824e-10,
+   "cohen_dz": 0.479,
+   "p_one_sided_exact": 4.112727935989824e-10,
+   "accuracy_a": 0.29508196721311475,
+   "accuracy_b": 0.07103825136612021
+  },
+  "H3_code": {
+   "n": 60,
+   "mean_treat": 0.833333,
+   "mean_ctrl": 0.7,
+   "mean_diff": 0.133333,
+   "ci95": [
+    0.046592,
+    0.220075
+   ],
+   "p_one_sided": 0.001904645389409876,
+   "wins": 8,
+   "losses": 0,
+   "ties": 52,
+   "p_sign": 0.00390625,
+   "cohen_dz": 0.3889,
+   "p_one_sided_exact": 0.00390625,
+   "accuracy_a": 0.8333333333333334,
+   "accuracy_b": 0.7
+  },
+  "H4_math": {
+   "n": 100,
+   "mean_treat": 0.65,
+   "mean_ctrl": 0.27,
+   "mean_diff": 0.38,
+   "ci95": [
+    0.284385,
+    0.475615
+   ],
+   "p_one_sided": 3.378582623665976e-12,
+   "wins": 38,
+   "losses": 0,
+   "ties": 62,
+   "p_sign": 3.637978807091713e-12,
+   "cohen_dz": 0.779,
+   "p_one_sided_exact": 3.637978807091713e-12,
+   "accuracy_a": 0.65,
+   "accuracy_b": 0.27
+  }
+ },
+ "per_source": {
+  "BRUMO 2025 \u00b7 theta0": 0.2333,
+  "BRUMO 2025 \u00b7 theta_random": 0.2333,
+  "BRUMO 2025 \u00b7 theta_star": 0.5,
+  "CMIMC 2025 \u00b7 theta0": 0.0,
+  "CMIMC 2025 \u00b7 theta_random": 0.0,
+  "CMIMC 2025 \u00b7 theta_star": 0.2,
+  "HMMT Feb 2024 \u00b7 theta0": 0.0333,
+  "HMMT Feb 2024 \u00b7 theta_random": 0.0333,
+  "HMMT Feb 2024 \u00b7 theta_star": 0.2333,
+  "HMMT Feb 2025 \u00b7 theta0": 0.0333,
+  "HMMT Feb 2025 \u00b7 theta_random": 0.0333,
+  "HMMT Feb 2025 \u00b7 theta_star": 0.2667,
+  "SMT 2025 \u00b7 theta0": 0.0755,
+  "SMT 2025 \u00b7 theta_random": 0.0755,
+  "SMT 2025 \u00b7 theta_star": 0.3019
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e174-harder-benchmarks-2026-11-24/",
+  "merkle_root": "b1fc19a9331954d753081b99b7256482e189cd1ad2fe834bcc034154dedfa66e",
+  "verifier": "16/16 checks passed"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_label": "OMEGA-000000128",
+ "limits": [
+  "real public competition problems (HMMT, CMIMC, SMT, BRUMO, AIME, APPS); may be in the model's training data (inflates absolute accuracy for every process equally)",
+  "the organism selects among designed solving strategies; it does not invent strategies; no weights change; the original process uses 1 call, others up to 2",
+  "not SWE-bench or ARC; not a leaderboard submission; one model, one run, same team; external review NOT COMPLETED"
+ ]
+}

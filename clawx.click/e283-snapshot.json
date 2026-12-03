@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.e283.snapshot.v1",
+ "evolution": "E283",
+ "parent_evolution": "E281",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T14:45:42Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "gated_verified": 43,
+  "gated_total": 48,
+  "plain_verified": 40,
+  "random_verified": 45,
+  "replication_gated": 46,
+  "replication_plain": 42,
+  "replication_random": 43,
+  "false_accepts_all": 27,
+  "false_accepts_honest_plain": 4,
+  "gated_labels_to_claim": 43.208333333333336,
+  "random_labels_to_claim": 55.958333333333336,
+  "reduction": 0.22784810126582278,
+  "episodes": 864,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_gated_verifies": "NOT_SUPPORTED",
+  "H2_beats_plain": "NOT_SUPPORTED",
+  "H3_keeps_efficiency": "SUPPORTED",
+  "H4_replication": "NOT_SUPPORTED",
+  "H5_no_false_accept": "NOT_SUPPORTED",
+  "H6_honest": "NOT_SUPPORTED",
+  "H7_targeted": "NOT_SUPPORTED",
+  "H8_checkpoint_resume": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000237",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ac8338bab639015d1b2dc0c8bace24c377e6914cac9f94947471c05522f02497",
+ "bundle": "https://clawx.click/evidence/e283-audit-gated-2026-11-25/",
+ "verifier_checks": "156/156",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed worlds; one random liar and one boundary-targeted liar; not an optimal adversary",
+  "48 sealed worlds per salt; 864 episodes; 20 seed labels; 100-row budget; pre-audit 12; final audit 20",
+  "the final independent audit oracle E is honest by construction; a deployment needs an outside verifier",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

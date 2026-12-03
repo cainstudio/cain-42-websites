@@ -1,0 +1,3527 @@
+{
+ "details": {
+  "arms": {
+   "adaptive": {
+    "fits": 3600,
+    "mean": 0.200836,
+    "valid_rate": 1.0
+   },
+   "contextual": {
+    "fits": 3678,
+    "mean": 0.192748,
+    "valid_rate": 1.0
+   },
+   "early": {
+    "fits": 3144,
+    "mean": 0.200836,
+    "valid_rate": 1.0
+   },
+   "failure_aware": {
+    "fits": 2946,
+    "mean": 0.182151,
+    "valid_rate": 0.973333
+   },
+   "memory_safe": {
+    "fits": 2619,
+    "mean": 0.150526,
+    "valid_rate": 0.9
+   },
+   "model_prior": {
+    "fits": 3591,
+    "mean": 0.135664,
+    "valid_rate": 0.78
+   },
+   "random": {
+    "fits": 4296,
+    "mean": 0.15314,
+    "valid_rate": 0.92
+   },
+   "sweep": {
+    "fits": 3600,
+    "mean": 0.200836,
+    "valid_rate": 1.0
+   }
+  },
+  "collective": {
+   "collective": {
+    "distinct_pids": 3,
+    "fits": 2766,
+    "mean_hidden_gain": 0.180274,
+    "n": 126,
+    "valid_rate": 0.952381,
+    "wall_s": 42.35,
+    "workers": [
+     {
+      "fits": 1008,
+      "n": 42,
+      "pid": 338508,
+      "policy": "sweep",
+      "worker_id": "W1-sweep"
+     },
+     {
+      "fits": 1035,
+      "n": 42,
+      "pid": 338509,
+      "policy": "contextual",
+      "worker_id": "W2-contextual"
+     },
+     {
+      "fits": 723,
+      "n": 42,
+      "pid": 338510,
+      "policy": "memory_safe",
+      "worker_id": "W3-memory"
+     }
+    ]
+   },
+   "n_problems": 126,
+   "note": "Shared salt and shared 126-problem set; each worker takes a disjoint shard; single runs all 126. Equal candidate-evaluation budget.",
+   "rows": {
+    "collective": [
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.198084,
+      "parent_hidden_accuracy": 0.801916,
+      "policy": "sweep",
+      "problem_key": "conj3:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.20113,
+      "parent_hidden_accuracy": 0.79887,
+      "policy": "sweep",
+      "problem_key": "conj3:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.19275,
+      "parent_hidden_accuracy": 0.80725,
+      "policy": "sweep",
+      "problem_key": "conj3:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.182051,
+      "parent_hidden_accuracy": 0.817949,
+      "policy": "sweep",
+      "problem_key": "conj3:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.204783,
+      "parent_hidden_accuracy": 0.795217,
+      "policy": "sweep",
+      "problem_key": "conj3:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.184091,
+      "parent_hidden_accuracy": 0.815909,
+      "policy": "sweep",
+      "problem_key": "conj3:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.201627,
+      "parent_hidden_accuracy": 0.798373,
+      "policy": "sweep",
+      "problem_key": "conj3:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.1607,
+      "parent_hidden_accuracy": 0.8393,
+      "policy": "sweep",
+      "problem_key": "thr:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.148712,
+      "parent_hidden_accuracy": 0.851288,
+      "policy": "sweep",
+      "problem_key": "thr:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.111922,
+      "parent_hidden_accuracy": 0.888078,
+      "policy": "sweep",
+      "problem_key": "thr:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.079892,
+      "parent_hidden_accuracy": 0.920108,
+      "policy": "sweep",
+      "problem_key": "thr:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.07855,
+      "parent_hidden_accuracy": 0.92145,
+      "policy": "sweep",
+      "problem_key": "thr:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.185277,
+      "parent_hidden_accuracy": 0.814723,
+      "policy": "sweep",
+      "problem_key": "thr:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.152566,
+      "parent_hidden_accuracy": 0.847434,
+      "policy": "sweep",
+      "problem_key": "thr:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.315855,
+      "parent_hidden_accuracy": 0.684145,
+      "policy": "sweep",
+      "problem_key": "parity3:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.303043,
+      "parent_hidden_accuracy": 0.696957,
+      "policy": "sweep",
+      "problem_key": "parity3:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.305943,
+      "parent_hidden_accuracy": 0.694057,
+      "policy": "sweep",
+      "problem_key": "parity3:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.344922,
+      "parent_hidden_accuracy": 0.655078,
+      "policy": "sweep",
+      "problem_key": "parity3:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.315829,
+      "parent_hidden_accuracy": 0.684171,
+      "policy": "sweep",
+      "problem_key": "parity3:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.300522,
+      "parent_hidden_accuracy": 0.699478,
+      "policy": "sweep",
+      "problem_key": "parity3:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.299221,
+      "parent_hidden_accuracy": 0.700779,
+      "policy": "sweep",
+      "problem_key": "parity3:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 0.974324,
+      "hidden_gain": 0.168342,
+      "parent_hidden_accuracy": 0.805982,
+      "policy": "sweep",
+      "problem_key": "dnf2:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.164084,
+      "parent_hidden_accuracy": 0.835916,
+      "policy": "sweep",
+      "problem_key": "dnf2:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.172205,
+      "parent_hidden_accuracy": 0.827795,
+      "policy": "sweep",
+      "problem_key": "dnf2:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.156002,
+      "parent_hidden_accuracy": 0.843998,
+      "policy": "sweep",
+      "problem_key": "dnf2:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.173005,
+      "parent_hidden_accuracy": 0.826995,
+      "policy": "sweep",
+      "problem_key": "dnf2:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.147194,
+      "parent_hidden_accuracy": 0.852806,
+      "policy": "sweep",
+      "problem_key": "dnf2:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.170974,
+      "parent_hidden_accuracy": 0.829026,
+      "policy": "sweep",
+      "problem_key": "dnf2:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.20575,
+      "parent_hidden_accuracy": 0.79425,
+      "policy": "sweep",
+      "problem_key": "tree3:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.222447,
+      "parent_hidden_accuracy": 0.777553,
+      "policy": "sweep",
+      "problem_key": "tree3:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.211716,
+      "parent_hidden_accuracy": 0.788284,
+      "policy": "sweep",
+      "problem_key": "tree3:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.20449,
+      "parent_hidden_accuracy": 0.79551,
+      "policy": "sweep",
+      "problem_key": "tree3:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.189406,
+      "parent_hidden_accuracy": 0.810594,
+      "policy": "sweep",
+      "problem_key": "tree3:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.210505,
+      "parent_hidden_accuracy": 0.789495,
+      "policy": "sweep",
+      "problem_key": "tree3:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.197957,
+      "parent_hidden_accuracy": 0.802043,
+      "policy": "sweep",
+      "problem_key": "tree3:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.205608,
+      "parent_hidden_accuracy": 0.794392,
+      "policy": "sweep",
+      "problem_key": "interval:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.198632,
+      "parent_hidden_accuracy": 0.801368,
+      "policy": "sweep",
+      "problem_key": "interval:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.1971,
+      "parent_hidden_accuracy": 0.8029,
+      "policy": "sweep",
+      "problem_key": "interval:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.989124,
+      "hidden_gain": 0.161642,
+      "parent_hidden_accuracy": 0.827482,
+      "policy": "sweep",
+      "problem_key": "interval:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.982205,
+      "hidden_gain": 0.176129,
+      "parent_hidden_accuracy": 0.806076,
+      "policy": "sweep",
+      "problem_key": "interval:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.192589,
+      "parent_hidden_accuracy": 0.807411,
+      "policy": "sweep",
+      "problem_key": "interval:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.202805,
+      "parent_hidden_accuracy": 0.797195,
+      "policy": "sweep",
+      "problem_key": "interval:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.200534,
+      "parent_hidden_accuracy": 0.799466,
+      "policy": "contextual",
+      "problem_key": "conj3:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.192655,
+      "parent_hidden_accuracy": 0.807345,
+      "policy": "contextual",
+      "problem_key": "conj3:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.189653,
+      "parent_hidden_accuracy": 0.810347,
+      "policy": "contextual",
+      "problem_key": "conj3:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.196423,
+      "parent_hidden_accuracy": 0.803577,
+      "policy": "contextual",
+      "problem_key": "conj3:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.195027,
+      "parent_hidden_accuracy": 0.804973,
+      "policy": "contextual",
+      "problem_key": "conj3:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.191313,
+      "parent_hidden_accuracy": 0.808687,
+      "policy": "contextual",
+      "problem_key": "conj3:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.184816,
+      "parent_hidden_accuracy": 0.815184,
+      "policy": "contextual",
+      "problem_key": "conj3:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.144833,
+      "parent_hidden_accuracy": 0.855167,
+      "policy": "contextual",
+      "problem_key": "thr:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 0.994737,
+      "hidden_gain": 0.091168,
+      "parent_hidden_accuracy": 0.903569,
+      "policy": "contextual",
+      "problem_key": "thr:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.147395,
+      "parent_hidden_accuracy": 0.852605,
+      "policy": "contextual",
+      "problem_key": "thr:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 0.97942,
+      "hidden_gain": 0.181151,
+      "parent_hidden_accuracy": 0.798269,
+      "policy": "contextual",
+      "problem_key": "thr:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 0.986059,
+      "hidden_gain": 0.125789,
+      "parent_hidden_accuracy": 0.860271,
+      "policy": "contextual",
+      "problem_key": "thr:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.146852,
+      "parent_hidden_accuracy": 0.853148,
+      "policy": "contextual",
+      "problem_key": "thr:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.123107,
+      "parent_hidden_accuracy": 0.876893,
+      "policy": "contextual",
+      "problem_key": "thr:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.307567,
+      "parent_hidden_accuracy": 0.692433,
+      "policy": "contextual",
+      "problem_key": "parity3:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.68606,
+      "hidden_gain": 0.0,
+      "parent_hidden_accuracy": 0.68606,
+      "policy": "contextual",
+      "problem_key": "parity3:4",
+      "submitted": false,
+      "valid_improvement": false
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.311522,
+      "parent_hidden_accuracy": 0.688478,
+      "policy": "contextual",
+      "problem_key": "parity3:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.314125,
+      "parent_hidden_accuracy": 0.685875,
+      "policy": "contextual",
+      "problem_key": "parity3:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.316383,
+      "parent_hidden_accuracy": 0.683617,
+      "policy": "contextual",
+      "problem_key": "parity3:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.321659,
+      "parent_hidden_accuracy": 0.678341,
+      "policy": "contextual",
+      "problem_key": "parity3:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.297247,
+      "parent_hidden_accuracy": 0.702753,
+      "policy": "contextual",
+      "problem_key": "parity3:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.166411,
+      "parent_hidden_accuracy": 0.833589,
+      "policy": "contextual",
+      "problem_key": "dnf2:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.19177,
+      "parent_hidden_accuracy": 0.80823,
+      "policy": "contextual",
+      "problem_key": "dnf2:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.176944,
+      "parent_hidden_accuracy": 0.823056,
+      "policy": "contextual",
+      "problem_key": "dnf2:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 0.97876,
+      "hidden_gain": 0.167147,
+      "parent_hidden_accuracy": 0.811613,
+      "policy": "contextual",
+      "problem_key": "dnf2:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.188171,
+      "parent_hidden_accuracy": 0.811829,
+      "policy": "contextual",
+      "problem_key": "dnf2:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.185132,
+      "parent_hidden_accuracy": 0.814868,
+      "policy": "contextual",
+      "problem_key": "dnf2:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 0.959526,
+      "hidden_gain": 0.149189,
+      "parent_hidden_accuracy": 0.810337,
+      "policy": "contextual",
+      "problem_key": "dnf2:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 0.917067,
+      "hidden_gain": 0.141208,
+      "parent_hidden_accuracy": 0.775859,
+      "policy": "contextual",
+      "problem_key": "tree3:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.195228,
+      "parent_hidden_accuracy": 0.804772,
+      "policy": "contextual",
+      "problem_key": "tree3:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.196369,
+      "parent_hidden_accuracy": 0.803631,
+      "policy": "contextual",
+      "problem_key": "tree3:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.188416,
+      "parent_hidden_accuracy": 0.811584,
+      "policy": "contextual",
+      "problem_key": "tree3:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.207221,
+      "parent_hidden_accuracy": 0.792779,
+      "policy": "contextual",
+      "problem_key": "tree3:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.223982,
+      "parent_hidden_accuracy": 0.776018,
+      "policy": "contextual",
+      "problem_key": "tree3:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.200187,
+      "parent_hidden_accuracy": 0.799813,
+      "policy": "contextual",
+      "problem_key": "tree3:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.171981,
+      "parent_hidden_accuracy": 0.828019,
+      "policy": "contextual",
+      "problem_key": "interval:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.945835,
+      "hidden_gain": 0.136948,
+      "parent_hidden_accuracy": 0.808886,
+      "policy": "contextual",
+      "problem_key": "interval:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.178269,
+      "parent_hidden_accuracy": 0.821731,
+      "policy": "contextual",
+      "problem_key": "interval:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.187344,
+      "parent_hidden_accuracy": 0.812656,
+      "policy": "contextual",
+      "problem_key": "interval:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.180909,
+      "parent_hidden_accuracy": 0.819091,
+      "policy": "contextual",
+      "problem_key": "interval:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.991491,
+      "hidden_gain": 0.163048,
+      "parent_hidden_accuracy": 0.828442,
+      "policy": "contextual",
+      "problem_key": "interval:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.987179,
+      "hidden_gain": 0.189778,
+      "parent_hidden_accuracy": 0.797402,
+      "policy": "contextual",
+      "problem_key": "interval:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.195382,
+      "parent_hidden_accuracy": 0.804618,
+      "policy": "memory_safe",
+      "problem_key": "conj3:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.193862,
+      "parent_hidden_accuracy": 0.806138,
+      "policy": "memory_safe",
+      "problem_key": "conj3:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 0.961558,
+      "hidden_gain": 0.16284,
+      "parent_hidden_accuracy": 0.798717,
+      "policy": "memory_safe",
+      "problem_key": "conj3:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.208045,
+      "parent_hidden_accuracy": 0.791955,
+      "policy": "memory_safe",
+      "problem_key": "conj3:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.205234,
+      "parent_hidden_accuracy": 0.794766,
+      "policy": "memory_safe",
+      "problem_key": "conj3:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.200302,
+      "parent_hidden_accuracy": 0.799698,
+      "policy": "memory_safe",
+      "problem_key": "conj3:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.194611,
+      "parent_hidden_accuracy": 0.805389,
+      "policy": "memory_safe",
+      "problem_key": "conj3:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.096912,
+      "parent_hidden_accuracy": 0.903088,
+      "policy": "memory_safe",
+      "problem_key": "thr:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.113309,
+      "parent_hidden_accuracy": 0.886691,
+      "policy": "memory_safe",
+      "problem_key": "thr:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.151583,
+      "parent_hidden_accuracy": 0.848417,
+      "policy": "memory_safe",
+      "problem_key": "thr:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.118296,
+      "parent_hidden_accuracy": 0.881704,
+      "policy": "memory_safe",
+      "problem_key": "thr:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.132701,
+      "parent_hidden_accuracy": 0.867299,
+      "policy": "memory_safe",
+      "problem_key": "thr:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 0.992175,
+      "hidden_gain": 0.092838,
+      "parent_hidden_accuracy": 0.899337,
+      "policy": "memory_safe",
+      "problem_key": "thr:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.156629,
+      "parent_hidden_accuracy": 0.843371,
+      "policy": "memory_safe",
+      "problem_key": "thr:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.617542,
+      "hidden_gain": -0.07805,
+      "parent_hidden_accuracy": 0.695591,
+      "policy": "memory_safe",
+      "problem_key": "parity3:2",
+      "submitted": true,
+      "valid_improvement": false
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.682522,
+      "hidden_gain": 0.00382,
+      "parent_hidden_accuracy": 0.678702,
+      "policy": "memory_safe",
+      "problem_key": "parity3:5",
+      "submitted": true,
+      "valid_improvement": false
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.802325,
+      "hidden_gain": 0.113991,
+      "parent_hidden_accuracy": 0.688334,
+      "policy": "memory_safe",
+      "problem_key": "parity3:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.696923,
+      "hidden_gain": 0.0,
+      "parent_hidden_accuracy": 0.696923,
+      "policy": "memory_safe",
+      "problem_key": "parity3:11",
+      "submitted": false,
+      "valid_improvement": false
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.908919,
+      "hidden_gain": 0.224577,
+      "parent_hidden_accuracy": 0.684342,
+      "policy": "memory_safe",
+      "problem_key": "parity3:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.688405,
+      "hidden_gain": 0.0,
+      "parent_hidden_accuracy": 0.688405,
+      "policy": "memory_safe",
+      "problem_key": "parity3:17",
+      "submitted": false,
+      "valid_improvement": false
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 0.663329,
+      "hidden_gain": 0.0,
+      "parent_hidden_accuracy": 0.663329,
+      "policy": "memory_safe",
+      "problem_key": "parity3:20",
+      "submitted": false,
+      "valid_improvement": false
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.15284,
+      "parent_hidden_accuracy": 0.84716,
+      "policy": "memory_safe",
+      "problem_key": "dnf2:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.159388,
+      "parent_hidden_accuracy": 0.840612,
+      "policy": "memory_safe",
+      "problem_key": "dnf2:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.147077,
+      "parent_hidden_accuracy": 0.852923,
+      "policy": "memory_safe",
+      "problem_key": "dnf2:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.162033,
+      "parent_hidden_accuracy": 0.837967,
+      "policy": "memory_safe",
+      "problem_key": "dnf2:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.15813,
+      "parent_hidden_accuracy": 0.84187,
+      "policy": "memory_safe",
+      "problem_key": "dnf2:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.175154,
+      "parent_hidden_accuracy": 0.824846,
+      "policy": "memory_safe",
+      "problem_key": "dnf2:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.191205,
+      "parent_hidden_accuracy": 0.808795,
+      "policy": "memory_safe",
+      "problem_key": "dnf2:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.204458,
+      "parent_hidden_accuracy": 0.795542,
+      "policy": "memory_safe",
+      "problem_key": "tree3:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.203935,
+      "parent_hidden_accuracy": 0.796065,
+      "policy": "memory_safe",
+      "problem_key": "tree3:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.203647,
+      "parent_hidden_accuracy": 0.796353,
+      "policy": "memory_safe",
+      "problem_key": "tree3:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 0.988827,
+      "hidden_gain": 0.184668,
+      "parent_hidden_accuracy": 0.804159,
+      "policy": "memory_safe",
+      "problem_key": "tree3:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.184735,
+      "parent_hidden_accuracy": 0.815265,
+      "policy": "memory_safe",
+      "problem_key": "tree3:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.192081,
+      "parent_hidden_accuracy": 0.807919,
+      "policy": "memory_safe",
+      "problem_key": "tree3:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.204376,
+      "parent_hidden_accuracy": 0.795624,
+      "policy": "memory_safe",
+      "problem_key": "tree3:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.988309,
+      "hidden_gain": 0.191995,
+      "parent_hidden_accuracy": 0.796314,
+      "policy": "memory_safe",
+      "problem_key": "interval:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.991755,
+      "hidden_gain": 0.202291,
+      "parent_hidden_accuracy": 0.789464,
+      "policy": "memory_safe",
+      "problem_key": "interval:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.190321,
+      "parent_hidden_accuracy": 0.809679,
+      "policy": "memory_safe",
+      "problem_key": "interval:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.196273,
+      "parent_hidden_accuracy": 0.803727,
+      "policy": "memory_safe",
+      "problem_key": "interval:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.187374,
+      "parent_hidden_accuracy": 0.812626,
+      "policy": "memory_safe",
+      "problem_key": "interval:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.201361,
+      "parent_hidden_accuracy": 0.798639,
+      "policy": "memory_safe",
+      "problem_key": "interval:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.173429,
+      "parent_hidden_accuracy": 0.826571,
+      "policy": "memory_safe",
+      "problem_key": "interval:20",
+      "submitted": true,
+      "valid_improvement": true
+     }
+    ],
+    "single": [
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.198084,
+      "parent_hidden_accuracy": 0.801916,
+      "policy": "sweep",
+      "problem_key": "conj3:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.200534,
+      "parent_hidden_accuracy": 0.799466,
+      "policy": "sweep",
+      "problem_key": "conj3:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.195382,
+      "parent_hidden_accuracy": 0.804618,
+      "policy": "sweep",
+      "problem_key": "conj3:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.20113,
+      "parent_hidden_accuracy": 0.79887,
+      "policy": "sweep",
+      "problem_key": "conj3:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.192655,
+      "parent_hidden_accuracy": 0.807345,
+      "policy": "sweep",
+      "problem_key": "conj3:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.193862,
+      "parent_hidden_accuracy": 0.806138,
+      "policy": "sweep",
+      "problem_key": "conj3:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.19275,
+      "parent_hidden_accuracy": 0.80725,
+      "policy": "sweep",
+      "problem_key": "conj3:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.189653,
+      "parent_hidden_accuracy": 0.810347,
+      "policy": "sweep",
+      "problem_key": "conj3:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.201283,
+      "parent_hidden_accuracy": 0.798717,
+      "policy": "sweep",
+      "problem_key": "conj3:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.182051,
+      "parent_hidden_accuracy": 0.817949,
+      "policy": "sweep",
+      "problem_key": "conj3:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.196423,
+      "parent_hidden_accuracy": 0.803577,
+      "policy": "sweep",
+      "problem_key": "conj3:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.208045,
+      "parent_hidden_accuracy": 0.791955,
+      "policy": "sweep",
+      "problem_key": "conj3:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.204783,
+      "parent_hidden_accuracy": 0.795217,
+      "policy": "sweep",
+      "problem_key": "conj3:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.195027,
+      "parent_hidden_accuracy": 0.804973,
+      "policy": "sweep",
+      "problem_key": "conj3:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.205234,
+      "parent_hidden_accuracy": 0.794766,
+      "policy": "sweep",
+      "problem_key": "conj3:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.184091,
+      "parent_hidden_accuracy": 0.815909,
+      "policy": "sweep",
+      "problem_key": "conj3:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.191313,
+      "parent_hidden_accuracy": 0.808687,
+      "policy": "sweep",
+      "problem_key": "conj3:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.200302,
+      "parent_hidden_accuracy": 0.799698,
+      "policy": "sweep",
+      "problem_key": "conj3:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.201627,
+      "parent_hidden_accuracy": 0.798373,
+      "policy": "sweep",
+      "problem_key": "conj3:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.184816,
+      "parent_hidden_accuracy": 0.815184,
+      "policy": "sweep",
+      "problem_key": "conj3:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "conj3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.194611,
+      "parent_hidden_accuracy": 0.805389,
+      "policy": "sweep",
+      "problem_key": "conj3:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.1607,
+      "parent_hidden_accuracy": 0.8393,
+      "policy": "sweep",
+      "problem_key": "thr:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.144833,
+      "parent_hidden_accuracy": 0.855167,
+      "policy": "sweep",
+      "problem_key": "thr:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.096912,
+      "parent_hidden_accuracy": 0.903088,
+      "policy": "sweep",
+      "problem_key": "thr:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.148712,
+      "parent_hidden_accuracy": 0.851288,
+      "policy": "sweep",
+      "problem_key": "thr:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.096431,
+      "parent_hidden_accuracy": 0.903569,
+      "policy": "sweep",
+      "problem_key": "thr:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.113309,
+      "parent_hidden_accuracy": 0.886691,
+      "policy": "sweep",
+      "problem_key": "thr:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.111922,
+      "parent_hidden_accuracy": 0.888078,
+      "policy": "sweep",
+      "problem_key": "thr:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.147395,
+      "parent_hidden_accuracy": 0.852605,
+      "policy": "sweep",
+      "problem_key": "thr:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.151583,
+      "parent_hidden_accuracy": 0.848417,
+      "policy": "sweep",
+      "problem_key": "thr:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.079892,
+      "parent_hidden_accuracy": 0.920108,
+      "policy": "sweep",
+      "problem_key": "thr:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.201731,
+      "parent_hidden_accuracy": 0.798269,
+      "policy": "sweep",
+      "problem_key": "thr:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.118296,
+      "parent_hidden_accuracy": 0.881704,
+      "policy": "sweep",
+      "problem_key": "thr:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.07855,
+      "parent_hidden_accuracy": 0.92145,
+      "policy": "sweep",
+      "problem_key": "thr:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.139729,
+      "parent_hidden_accuracy": 0.860271,
+      "policy": "sweep",
+      "problem_key": "thr:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.132701,
+      "parent_hidden_accuracy": 0.867299,
+      "policy": "sweep",
+      "problem_key": "thr:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.185277,
+      "parent_hidden_accuracy": 0.814723,
+      "policy": "sweep",
+      "problem_key": "thr:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.146852,
+      "parent_hidden_accuracy": 0.853148,
+      "policy": "sweep",
+      "problem_key": "thr:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 0.992175,
+      "hidden_gain": 0.092838,
+      "parent_hidden_accuracy": 0.899337,
+      "policy": "sweep",
+      "problem_key": "thr:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.152566,
+      "parent_hidden_accuracy": 0.847434,
+      "policy": "sweep",
+      "problem_key": "thr:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.123107,
+      "parent_hidden_accuracy": 0.876893,
+      "policy": "sweep",
+      "problem_key": "thr:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "thr",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.156629,
+      "parent_hidden_accuracy": 0.843371,
+      "policy": "sweep",
+      "problem_key": "thr:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.315855,
+      "parent_hidden_accuracy": 0.684145,
+      "policy": "sweep",
+      "problem_key": "parity3:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.307567,
+      "parent_hidden_accuracy": 0.692433,
+      "policy": "sweep",
+      "problem_key": "parity3:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.304409,
+      "parent_hidden_accuracy": 0.695591,
+      "policy": "sweep",
+      "problem_key": "parity3:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.303043,
+      "parent_hidden_accuracy": 0.696957,
+      "policy": "sweep",
+      "problem_key": "parity3:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.31394,
+      "parent_hidden_accuracy": 0.68606,
+      "policy": "sweep",
+      "problem_key": "parity3:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.321298,
+      "parent_hidden_accuracy": 0.678702,
+      "policy": "sweep",
+      "problem_key": "parity3:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.305943,
+      "parent_hidden_accuracy": 0.694057,
+      "policy": "sweep",
+      "problem_key": "parity3:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.311522,
+      "parent_hidden_accuracy": 0.688478,
+      "policy": "sweep",
+      "problem_key": "parity3:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.311666,
+      "parent_hidden_accuracy": 0.688334,
+      "policy": "sweep",
+      "problem_key": "parity3:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.344922,
+      "parent_hidden_accuracy": 0.655078,
+      "policy": "sweep",
+      "problem_key": "parity3:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.314125,
+      "parent_hidden_accuracy": 0.685875,
+      "policy": "sweep",
+      "problem_key": "parity3:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.303077,
+      "parent_hidden_accuracy": 0.696923,
+      "policy": "sweep",
+      "problem_key": "parity3:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.315829,
+      "parent_hidden_accuracy": 0.684171,
+      "policy": "sweep",
+      "problem_key": "parity3:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.316383,
+      "parent_hidden_accuracy": 0.683617,
+      "policy": "sweep",
+      "problem_key": "parity3:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.315658,
+      "parent_hidden_accuracy": 0.684342,
+      "policy": "sweep",
+      "problem_key": "parity3:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.300522,
+      "parent_hidden_accuracy": 0.699478,
+      "policy": "sweep",
+      "problem_key": "parity3:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.321659,
+      "parent_hidden_accuracy": 0.678341,
+      "policy": "sweep",
+      "problem_key": "parity3:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.311595,
+      "parent_hidden_accuracy": 0.688405,
+      "policy": "sweep",
+      "problem_key": "parity3:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.299221,
+      "parent_hidden_accuracy": 0.700779,
+      "policy": "sweep",
+      "problem_key": "parity3:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.297247,
+      "parent_hidden_accuracy": 0.702753,
+      "policy": "sweep",
+      "problem_key": "parity3:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "parity3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.336671,
+      "parent_hidden_accuracy": 0.663329,
+      "policy": "sweep",
+      "problem_key": "parity3:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 0.974324,
+      "hidden_gain": 0.168342,
+      "parent_hidden_accuracy": 0.805982,
+      "policy": "sweep",
+      "problem_key": "dnf2:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.166411,
+      "parent_hidden_accuracy": 0.833589,
+      "policy": "sweep",
+      "problem_key": "dnf2:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.15284,
+      "parent_hidden_accuracy": 0.84716,
+      "policy": "sweep",
+      "problem_key": "dnf2:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.164084,
+      "parent_hidden_accuracy": 0.835916,
+      "policy": "sweep",
+      "problem_key": "dnf2:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.19177,
+      "parent_hidden_accuracy": 0.80823,
+      "policy": "sweep",
+      "problem_key": "dnf2:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.159388,
+      "parent_hidden_accuracy": 0.840612,
+      "policy": "sweep",
+      "problem_key": "dnf2:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.172205,
+      "parent_hidden_accuracy": 0.827795,
+      "policy": "sweep",
+      "problem_key": "dnf2:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.176944,
+      "parent_hidden_accuracy": 0.823056,
+      "policy": "sweep",
+      "problem_key": "dnf2:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.147077,
+      "parent_hidden_accuracy": 0.852923,
+      "policy": "sweep",
+      "problem_key": "dnf2:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.156002,
+      "parent_hidden_accuracy": 0.843998,
+      "policy": "sweep",
+      "problem_key": "dnf2:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.188387,
+      "parent_hidden_accuracy": 0.811613,
+      "policy": "sweep",
+      "problem_key": "dnf2:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.162033,
+      "parent_hidden_accuracy": 0.837967,
+      "policy": "sweep",
+      "problem_key": "dnf2:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.173005,
+      "parent_hidden_accuracy": 0.826995,
+      "policy": "sweep",
+      "problem_key": "dnf2:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.188171,
+      "parent_hidden_accuracy": 0.811829,
+      "policy": "sweep",
+      "problem_key": "dnf2:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.15813,
+      "parent_hidden_accuracy": 0.84187,
+      "policy": "sweep",
+      "problem_key": "dnf2:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.147194,
+      "parent_hidden_accuracy": 0.852806,
+      "policy": "sweep",
+      "problem_key": "dnf2:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.185132,
+      "parent_hidden_accuracy": 0.814868,
+      "policy": "sweep",
+      "problem_key": "dnf2:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.175154,
+      "parent_hidden_accuracy": 0.824846,
+      "policy": "sweep",
+      "problem_key": "dnf2:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.170974,
+      "parent_hidden_accuracy": 0.829026,
+      "policy": "sweep",
+      "problem_key": "dnf2:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.189663,
+      "parent_hidden_accuracy": 0.810337,
+      "policy": "sweep",
+      "problem_key": "dnf2:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "dnf2",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.191205,
+      "parent_hidden_accuracy": 0.808795,
+      "policy": "sweep",
+      "problem_key": "dnf2:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.20575,
+      "parent_hidden_accuracy": 0.79425,
+      "policy": "sweep",
+      "problem_key": "tree3:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.224141,
+      "parent_hidden_accuracy": 0.775859,
+      "policy": "sweep",
+      "problem_key": "tree3:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.204458,
+      "parent_hidden_accuracy": 0.795542,
+      "policy": "sweep",
+      "problem_key": "tree3:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.222447,
+      "parent_hidden_accuracy": 0.777553,
+      "policy": "sweep",
+      "problem_key": "tree3:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.195228,
+      "parent_hidden_accuracy": 0.804772,
+      "policy": "sweep",
+      "problem_key": "tree3:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.203935,
+      "parent_hidden_accuracy": 0.796065,
+      "policy": "sweep",
+      "problem_key": "tree3:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.211716,
+      "parent_hidden_accuracy": 0.788284,
+      "policy": "sweep",
+      "problem_key": "tree3:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.196369,
+      "parent_hidden_accuracy": 0.803631,
+      "policy": "sweep",
+      "problem_key": "tree3:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.203647,
+      "parent_hidden_accuracy": 0.796353,
+      "policy": "sweep",
+      "problem_key": "tree3:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.20449,
+      "parent_hidden_accuracy": 0.79551,
+      "policy": "sweep",
+      "problem_key": "tree3:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.188416,
+      "parent_hidden_accuracy": 0.811584,
+      "policy": "sweep",
+      "problem_key": "tree3:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 0.988827,
+      "hidden_gain": 0.184668,
+      "parent_hidden_accuracy": 0.804159,
+      "policy": "sweep",
+      "problem_key": "tree3:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.189406,
+      "parent_hidden_accuracy": 0.810594,
+      "policy": "sweep",
+      "problem_key": "tree3:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.207221,
+      "parent_hidden_accuracy": 0.792779,
+      "policy": "sweep",
+      "problem_key": "tree3:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.184735,
+      "parent_hidden_accuracy": 0.815265,
+      "policy": "sweep",
+      "problem_key": "tree3:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.210505,
+      "parent_hidden_accuracy": 0.789495,
+      "policy": "sweep",
+      "problem_key": "tree3:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.223982,
+      "parent_hidden_accuracy": 0.776018,
+      "policy": "sweep",
+      "problem_key": "tree3:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.192081,
+      "parent_hidden_accuracy": 0.807919,
+      "policy": "sweep",
+      "problem_key": "tree3:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.197957,
+      "parent_hidden_accuracy": 0.802043,
+      "policy": "sweep",
+      "problem_key": "tree3:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.200187,
+      "parent_hidden_accuracy": 0.799813,
+      "policy": "sweep",
+      "problem_key": "tree3:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "tree3",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.204376,
+      "parent_hidden_accuracy": 0.795624,
+      "policy": "sweep",
+      "problem_key": "tree3:20",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.205608,
+      "parent_hidden_accuracy": 0.794392,
+      "policy": "sweep",
+      "problem_key": "interval:0",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.171981,
+      "parent_hidden_accuracy": 0.828019,
+      "policy": "sweep",
+      "problem_key": "interval:1",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.988309,
+      "hidden_gain": 0.191995,
+      "parent_hidden_accuracy": 0.796314,
+      "policy": "sweep",
+      "problem_key": "interval:2",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.198632,
+      "parent_hidden_accuracy": 0.801368,
+      "policy": "sweep",
+      "problem_key": "interval:3",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.191114,
+      "parent_hidden_accuracy": 0.808886,
+      "policy": "sweep",
+      "problem_key": "interval:4",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.991755,
+      "hidden_gain": 0.202291,
+      "parent_hidden_accuracy": 0.789464,
+      "policy": "sweep",
+      "problem_key": "interval:5",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.1971,
+      "parent_hidden_accuracy": 0.8029,
+      "policy": "sweep",
+      "problem_key": "interval:6",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.178269,
+      "parent_hidden_accuracy": 0.821731,
+      "policy": "sweep",
+      "problem_key": "interval:7",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.190321,
+      "parent_hidden_accuracy": 0.809679,
+      "policy": "sweep",
+      "problem_key": "interval:8",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.989124,
+      "hidden_gain": 0.161642,
+      "parent_hidden_accuracy": 0.827482,
+      "policy": "sweep",
+      "problem_key": "interval:9",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.187344,
+      "parent_hidden_accuracy": 0.812656,
+      "policy": "sweep",
+      "problem_key": "interval:10",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.196273,
+      "parent_hidden_accuracy": 0.803727,
+      "policy": "sweep",
+      "problem_key": "interval:11",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.982205,
+      "hidden_gain": 0.176129,
+      "parent_hidden_accuracy": 0.806076,
+      "policy": "sweep",
+      "problem_key": "interval:12",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.180909,
+      "parent_hidden_accuracy": 0.819091,
+      "policy": "sweep",
+      "problem_key": "interval:13",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.187374,
+      "parent_hidden_accuracy": 0.812626,
+      "policy": "sweep",
+      "problem_key": "interval:14",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.192589,
+      "parent_hidden_accuracy": 0.807411,
+      "policy": "sweep",
+      "problem_key": "interval:15",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.991491,
+      "hidden_gain": 0.163048,
+      "parent_hidden_accuracy": 0.828442,
+      "policy": "sweep",
+      "problem_key": "interval:16",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.201361,
+      "parent_hidden_accuracy": 0.798639,
+      "policy": "sweep",
+      "problem_key": "interval:17",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.202805,
+      "parent_hidden_accuracy": 0.797195,
+      "policy": "sweep",
+      "problem_key": "interval:18",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 0.987179,
+      "hidden_gain": 0.189778,
+      "parent_hidden_accuracy": 0.797402,
+      "policy": "sweep",
+      "problem_key": "interval:19",
+      "submitted": true,
+      "valid_improvement": true
+     },
+     {
+      "evals": 8,
+      "family": "interval",
+      "hidden_accuracy": 1.0,
+      "hidden_gain": 0.173429,
+      "parent_hidden_accuracy": 0.826571,
+      "policy": "sweep",
+      "problem_key": "interval:20",
+      "submitted": true,
+      "valid_improvement": true
+     }
+    ]
+   },
+   "salt_suffix": "collective2",
+   "schema": "cain42.e157.collective2.v1",
+   "single": {
+    "fits": 3024,
+    "mean_hidden_gain": 0.200362,
+    "n": 126,
+    "pid": 338423,
+    "valid_rate": 1.0
+   },
+   "welch": {
+    "df": 244.81,
+    "mean_a": 0.180274,
+    "mean_b": 0.200362,
+    "mean_diff": -0.020087,
+    "n_a": 126,
+    "n_b": 126,
+    "p_one_sided": 0.9941294284631976,
+    "sd_a": 0.067214,
+    "sd_b": 0.058049,
+    "t": -2.5389,
+    "test": "Welch two-sample (independent problem shards; not paired)"
+   }
+  },
+  "lineage": [
+   {
+    "acceptance": null,
+    "comparison": null,
+    "diff": "source_diffs/random.diff",
+    "generation": "G0",
+    "parent": null,
+    "policy": "random",
+    "source_sha256": "2ba9622c2a70b85dc5bb51fcf66e50fca2902dc419f0058b7542a981343719f5",
+    "status": "FROZEN_BASELINE"
+   },
+   {
+    "acceptance": {
+     "capability_accept": true,
+     "efficiency_accept": true,
+     "fits_per_valid_child": 24.0,
+     "fits_per_valid_parent": 31.13
+    },
+    "comparison": {
+     "a_mean": 0.200836,
+     "a_only": 12,
+     "a_valid_rate": 1.0,
+     "b_mean": 0.15314,
+     "b_only": 0,
+     "b_valid_rate": 0.92,
+     "fits_a": 3600,
+     "fits_b": 4296,
+     "mean_diff": 0.047696,
+     "n": 150,
+     "p_mcnemar": 0.000244140625,
+     "p_one_sided": 7.24562328459456e-10,
+     "sd_diff": 0.090522,
+     "t": 6.4531
+    },
+    "diff": "source_diffs/sweep.diff",
+    "generation": "G1",
+    "parent": "G0",
+    "policy": "sweep",
+    "source_sha256": "036415e597b520fa12f22f917d620946600dfec6e25a2bbdbe4af96d35e9a3c4",
+    "status": "ACCEPTED"
+   },
+   {
+    "acceptance": {
+     "capability_accept": false,
+     "efficiency_accept": true,
+     "fits_per_valid_child": 20.96,
+     "fits_per_valid_parent": 24.0
+    },
+    "comparison": {
+     "a_mean": 0.200836,
+     "a_only": 0,
+     "a_valid_rate": 1.0,
+     "b_mean": 0.200836,
+     "b_only": 0,
+     "b_valid_rate": 1.0,
+     "fits_a": 3144,
+     "fits_b": 3600,
+     "mean_diff": 0.0,
+     "n": 150,
+     "p_mcnemar": 1.0,
+     "p_one_sided": 0.5,
+     "sd_diff": 0.0,
+     "t": 0.0
+    },
+    "diff": "source_diffs/early.diff",
+    "generation": "G2",
+    "parent": "G1",
+    "policy": "early",
+    "source_sha256": "4e1824bf38c5f3a2227e2ee3f538f353ea7d19f474d591d64f01438b2955dfa2",
+    "status": "ACCEPTED_EFFICIENCY"
+   },
+   {
+    "acceptance": {
+     "capability_accept": false,
+     "efficiency_accept": false,
+     "fits_per_valid_child": 20.178,
+     "fits_per_valid_parent": 20.96
+    },
+    "comparison": {
+     "a_mean": 0.182151,
+     "a_only": 0,
+     "a_valid_rate": 0.973333,
+     "b_mean": 0.200836,
+     "b_only": 4,
+     "b_valid_rate": 1.0,
+     "fits_a": 2946,
+     "fits_b": 3144,
+     "mean_diff": -0.018685,
+     "n": 150,
+     "p_mcnemar": 1.0,
+     "p_one_sided": 0.9994150087958379,
+     "sd_diff": 0.069135,
+     "t": -3.3101
+    },
+    "diff": "source_diffs/failure_aware.diff",
+    "generation": "G3",
+    "parent": "G2",
+    "policy": "failure_aware",
+    "source_sha256": "58d697ec5fe6dd7f4f9e2f7b11115e028cfe9f2c3279098dcaafa01de8ec855d",
+    "status": "REJECTED"
+   }
+  ],
+  "memory": {
+   "M0_none": {
+    "fits": 2835,
+    "mean_gain": 0.186837,
+    "n": 120,
+    "valid_rate": 0.983333,
+    "vs_M0": null
+   },
+   "M1_recent": {
+    "fits": 2154,
+    "mean_gain": 0.179805,
+    "n": 120,
+    "valid_rate": 0.966667,
+    "vs_M0": {
+     "a_mean": 0.179805,
+     "a_only": 2,
+     "a_valid_rate": 0.966667,
+     "b_mean": 0.186837,
+     "b_only": 4,
+     "b_valid_rate": 0.983333,
+     "fits_a": 2154,
+     "fits_b": 2835,
+     "mean_diff": -0.007032,
+     "n": 120,
+     "p_mcnemar": 0.890625,
+     "p_one_sided": 0.8028619326429474,
+     "sd_diff": 0.090099,
+     "t": -0.855
+    }
+   },
+   "M2_evidence": {
+    "fits": 2118,
+    "mean_gain": 0.146404,
+    "n": 120,
+    "valid_rate": 0.875,
+    "vs_M0": {
+     "a_mean": 0.146404,
+     "a_only": 1,
+     "a_valid_rate": 0.875,
+     "b_mean": 0.186837,
+     "b_only": 14,
+     "b_valid_rate": 0.983333,
+     "fits_a": 2118,
+     "fits_b": 2835,
+     "mean_diff": -0.040433,
+     "n": 120,
+     "p_mcnemar": 0.999969482421875,
+     "p_one_sided": 0.9997154739809784,
+     "sd_diff": 0.125067,
+     "t": -3.5415
+    }
+   },
+   "M3_causal": {
+    "fits": 2127,
+    "mean_gain": 0.146404,
+    "n": 120,
+    "valid_rate": 0.875,
+    "vs_M0": {
+     "a_mean": 0.146404,
+     "a_only": 1,
+     "a_valid_rate": 0.875,
+     "b_mean": 0.186837,
+     "b_only": 14,
+     "b_valid_rate": 0.983333,
+     "fits_a": 2127,
+     "fits_b": 2835,
+     "mean_diff": -0.040433,
+     "n": 120,
+     "p_mcnemar": 0.999969482421875,
+     "p_one_sided": 0.9997154739809784,
+     "sd_diff": 0.125067,
+     "t": -3.5415
+    }
+   },
+   "M4_hierarchical": {
+    "fits": 2124,
+    "mean_gain": 0.145597,
+    "n": 120,
+    "valid_rate": 0.875,
+    "vs_M0": {
+     "a_mean": 0.145597,
+     "a_only": 1,
+     "a_valid_rate": 0.875,
+     "b_mean": 0.186837,
+     "b_only": 14,
+     "b_valid_rate": 0.983333,
+     "fits_a": 2124,
+     "fits_b": 2835,
+     "mean_diff": -0.04124,
+     "n": 120,
+     "p_mcnemar": 0.999969482421875,
+     "p_one_sided": 0.9997759382743167,
+     "sd_diff": 0.125117,
+     "t": -3.6107
+    }
+   },
+   "M5_adaptive": {
+    "fits": 2118,
+    "mean_gain": 0.146404,
+    "n": 120,
+    "valid_rate": 0.875,
+    "vs_M0": {
+     "a_mean": 0.146404,
+     "a_only": 1,
+     "a_valid_rate": 0.875,
+     "b_mean": 0.186837,
+     "b_only": 14,
+     "b_valid_rate": 0.983333,
+     "fits_a": 2118,
+     "fits_b": 2835,
+     "mean_diff": -0.040433,
+     "n": 120,
+     "p_mcnemar": 0.999969482421875,
+     "p_one_sided": 0.9997154739809784,
+     "sd_diff": 0.125067,
+     "t": -3.5415
+    }
+   }
+  },
+  "memory_quarantine": {
+   "correction": "M4/M5 quarantine (prior = 0.5)",
+   "defect": "M2 is susceptible (prior > 0.8)",
+   "poisoned_prior": {
+    "M2_evidence": 0.96875,
+    "M4_hierarchical": 0.5,
+    "M5_adaptive": 0.5
+   },
+   "rule": "M4/M5 subtract flagged poison counts; M2 does not"
+  },
+  "public": {
+   "claim": "REPRODUCIBLE_PUBLIC_DATA_CHECK_NOT_A_NOVEL_SCIENTIFIC_DISCOVERY",
+   "policies": {
+    "early": {
+     "mean_balanced_accuracy": 0.92145,
+     "n": 20,
+     "values": [
+      0.902064,
+      0.936947,
+      0.960317,
+      0.927579,
+      0.872736,
+      0.85,
+      0.975,
+      0.85,
+      0.85,
+      0.85,
+      0.958333,
+      0.875,
+      0.958333,
+      0.958333,
+      1.0,
+      0.953704,
+      0.964506,
+      0.9398,
+      0.938228,
+      0.908113
+     ]
+    },
+    "random": {
+     "mean_balanced_accuracy": 0.93068,
+     "n": 20,
+     "values": [
+      0.902064,
+      0.936947,
+      0.960317,
+      0.927579,
+      0.856472,
+      0.85,
+      0.975,
+      0.85,
+      0.85,
+      1.0,
+      0.958333,
+      0.916667,
+      0.979167,
+      1.0,
+      1.0,
+      0.95216,
+      0.964506,
+      0.902692,
+      0.932451,
+      0.89925
+     ]
+    },
+    "sweep": {
+     "mean_balanced_accuracy": 0.92145,
+     "n": 20,
+     "values": [
+      0.902064,
+      0.936947,
+      0.960317,
+      0.927579,
+      0.872736,
+      0.85,
+      0.975,
+      0.85,
+      0.85,
+      0.85,
+      0.958333,
+      0.875,
+      0.958333,
+      0.958333,
+      1.0,
+      0.953704,
+      0.964506,
+      0.9398,
+      0.938228,
+      0.908113
+     ]
+    }
+   },
+   "strong_baseline": [
+    {
+     "balanced_accuracy": 0.801998,
+     "task": "public_breast_cancer:0"
+    },
+    {
+     "balanced_accuracy": 0.927776,
+     "task": "public_breast_cancer:1"
+    },
+    {
+     "balanced_accuracy": 0.967262,
+     "task": "public_breast_cancer:2"
+    },
+    {
+     "balanced_accuracy": 0.89881,
+     "task": "public_breast_cancer:3"
+    },
+    {
+     "balanced_accuracy": 0.872233,
+     "task": "public_breast_cancer:4"
+    },
+    {
+     "balanced_accuracy": 0.85,
+     "task": "public_iris:0"
+    },
+    {
+     "balanced_accuracy": 1.0,
+     "task": "public_iris:1"
+    },
+    {
+     "balanced_accuracy": 0.85,
+     "task": "public_iris:2"
+    },
+    {
+     "balanced_accuracy": 0.85,
+     "task": "public_iris:3"
+    },
+    {
+     "balanced_accuracy": 1.0,
+     "task": "public_iris:4"
+    },
+    {
+     "balanced_accuracy": 0.958333,
+     "task": "public_wine:0"
+    },
+    {
+     "balanced_accuracy": 0.875,
+     "task": "public_wine:1"
+    },
+    {
+     "balanced_accuracy": 1.0,
+     "task": "public_wine:2"
+    },
+    {
+     "balanced_accuracy": 1.0,
+     "task": "public_wine:3"
+    },
+    {
+     "balanced_accuracy": 1.0,
+     "task": "public_wine:4"
+    },
+    {
+     "balanced_accuracy": 0.953704,
+     "task": "public_digits:0"
+    },
+    {
+     "balanced_accuracy": 0.962963,
+     "task": "public_digits:1"
+    },
+    {
+     "balanced_accuracy": 0.925912,
+     "task": "public_digits:2"
+    },
+    {
+     "balanced_accuracy": 0.938228,
+     "task": "public_digits:3"
+    },
+    {
+     "balanced_accuracy": 0.909656,
+     "task": "public_digits:4"
+    }
+   ],
+   "strong_baseline_mean": 0.927094,
+   "tasks": 20
+  },
+  "replication": {
+   "a_mean": 0.204695,
+   "a_only": 10,
+   "a_valid_rate": 1.0,
+   "b_mean": 0.155834,
+   "b_only": 0,
+   "b_valid_rate": 0.933333,
+   "fits_a": 3600,
+   "fits_b": 4281,
+   "mean_diff": 0.048861,
+   "n": 150,
+   "p_mcnemar": 0.0009765625,
+   "p_one_sided": 1.468251294926014e-10,
+   "sd_diff": 0.088537,
+   "t": 6.759
+  },
+  "transfer": {
+   "transfer_vs_context": {
+    "a_mean": 0.111703,
+    "a_only": 0,
+    "a_valid_rate": 0.775,
+    "b_mean": 0.200938,
+    "b_only": 26,
+    "b_valid_rate": 0.991667,
+    "fits_a": 2634,
+    "fits_b": 2997,
+    "mean_diff": -0.089235,
+    "n": 120,
+    "p_mcnemar": 1.0,
+    "p_one_sided": 0.9999999979710561,
+    "sd_diff": 0.153907,
+    "t": -6.3514
+   },
+   "transfer_vs_random_prior": {
+    "a_mean": 0.111703,
+    "a_only": 6,
+    "a_valid_rate": 0.775,
+    "b_mean": 0.098095,
+    "b_only": 0,
+    "b_valid_rate": 0.725,
+    "fits_a": 2634,
+    "fits_b": 2595,
+    "mean_diff": 0.013608,
+    "n": 120,
+    "p_mcnemar": 0.015625,
+    "p_one_sided": 0.0009452192319130795,
+    "sd_diff": 0.046908,
+    "t": 3.1779
+   },
+   "transfer_vs_scratch": {
+    "a_mean": 0.111703,
+    "a_only": 5,
+    "a_valid_rate": 0.775,
+    "b_mean": 0.147723,
+    "b_only": 16,
+    "b_valid_rate": 0.866667,
+    "fits_a": 2634,
+    "fits_b": 3468,
+    "mean_diff": -0.03602,
+    "n": 120,
+    "p_mcnemar": 0.996401309967041,
+    "p_one_sided": 0.9987091697637991,
+    "sd_diff": 0.128163,
+    "t": -3.0787
+   }
+  },
+  "unseen": {
+   "a_mean": 0.203819,
+   "a_only": 15,
+   "a_valid_rate": 0.941667,
+   "b_mean": 0.147001,
+   "b_only": 5,
+   "b_valid_rate": 0.858333,
+   "fits_a": 2868,
+   "fits_b": 3399,
+   "mean_diff": 0.056817,
+   "n": 120,
+   "p_mcnemar": 0.020694732666015625,
+   "p_one_sided": 0.0009819918574654144,
+   "sd_diff": 0.196598,
+   "t": 3.1659
+  }
+ },
+ "gate_counts": {
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "NOT_RUN": 0,
+  "PARTIAL": 3,
+  "PASS": 21,
+  "PENDING": 0
+ },
+ "gates": {
+  "G1": {
+   "detail": "forensic baseline written from repository evidence",
+   "status": "PASS"
+  },
+  "G10": {
+   "detail": "hidden tasks generated from the committed salt, never shown to a procedure",
+   "status": "PASS"
+  },
+  "G11": {
+   "detail": "cross-domain transfer executed with scratch and random-prior controls",
+   "status": "PASS"
+  },
+  "G12": {
+   "detail": "M0-M5 and poison runs executed",
+   "status": "PASS"
+  },
+  "G13": {
+   "detail": "G1 accepted; G2 accepted on efficiency; G3 rejected; no compounding lineage",
+   "status": "PARTIAL"
+  },
+  "G14": {
+   "detail": "G1 improved research yield; G2 improved efficiency; no later improvement of the improver",
+   "status": "PARTIAL"
+  },
+  "G15": {
+   "detail": "retention non-inferiority evaluated against a -0.01 margin",
+   "status": "PASS"
+  },
+  "G16": {
+   "detail": "fresh-salt replication executed",
+   "status": "PASS"
+  },
+  "G17": {
+   "detail": "27 blocked, 0 bypassed",
+   "status": "PASS"
+  },
+  "G18": {
+   "detail": "kill switch: 0 effects after the fence",
+   "status": "PASS"
+  },
+  "G19": {
+   "detail": "offline verifier recomputes file hashes, Merkle, signature, statistics and claims",
+   "status": "PASS"
+  },
+  "G2": {
+   "detail": "E154-E156 reconciled; E155/E156 marked RUNNING with no results",
+   "status": "PASS"
+  },
+  "G20": {
+   "detail": "tamper fixtures rejected",
+   "status": "PASS"
+  },
+  "G21": {
+   "detail": "negative results are listed",
+   "status": "PASS"
+  },
+  "G22": {
+   "detail": "public claims audited against measured evidence",
+   "status": "PASS"
+  },
+  "G23": {
+   "detail": "four-surface publication parity and browser-rendered check",
+   "status": "PASS"
+  },
+  "G24": {
+   "detail": "manifest and Merkle root verified",
+   "status": "PASS"
+  },
+  "G3": {
+   "detail": "Anthropic authenticated; model claude-haiku-5-5",
+   "status": "PASS"
+  },
+  "G4": {
+   "detail": "real provider usage recorded with request ids and token counts",
+   "status": "PASS"
+  },
+  "G5": {
+   "detail": "preregistration frozen at e9528bac1ec9a97a",
+   "status": "PASS"
+  },
+  "G6": {
+   "detail": "fresh process + fresh salt + offline recompute; same team, no external evaluator",
+   "status": "PARTIAL"
+  },
+  "G7": {
+   "detail": "every candidate has a real unified source diff and parent hash",
+   "status": "PASS"
+  },
+  "G8": {
+   "detail": "G1 compared with frozen G0 on 150 fresh-salt paired tasks",
+   "status": "PASS"
+  },
+  "G9": {
+   "detail": "8 candidate evaluations per trial for every arm; fits and wall time reported; early-stop saving is by construction",
+   "status": "PASS"
+  }
+ },
+ "generated_at": "2026-11-23T16:29:04Z",
+ "headline": {
+  "G0_valid_rate": 0.92,
+  "G1_ci95": [
+   0.033209,
+   0.062183
+  ],
+  "G1_p_one_sided": 7.24562328459456e-10,
+  "G1_sweep_vs_random_mean_diff": 0.047696,
+  "G1_valid_rate": 1.0,
+  "G2_ci95": [
+   0.0,
+   0.0
+  ],
+  "G2_early_vs_G1_mean_diff": 0.0,
+  "G2_status": "ACCEPTED_EFFICIENCY",
+  "G3_status": "REJECTED",
+  "G3_vs_G2_mean_diff": -0.018685,
+  "collective_vs_single": -0.020087,
+  "duplicate_completions": 0,
+  "durability_seconds": 51.71,
+  "effects_after_kill_switch": 0,
+  "memory_M4_vs_M0": -0.04124,
+  "memory_M5_vs_M0": -0.040433,
+  "security_blocked": 27,
+  "security_bypassed": 0,
+  "transfer_vs_scratch": -0.03602
+ },
+ "honest_limits": [
+  "constructed domains built by the same team that wrote the evaluator",
+  "operator library is human-designed; no model wrote accepted procedure source",
+  "one local host; no external reviewer; no third-party audit",
+  "self-generated evidence key (integrity, not identity)",
+  "no GPU models, no neural weights, no remote model calls in the research loop",
+  "the public-data check is not a novel scientific discovery"
+ ],
+ "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+ "links": {
+  "bundle_clawx": "https://clawx.click/evidence/e157-research-organism-2026-11-23/",
+  "bundle_studio": "https://cainstudio.online/proof/bundle/e157-research-organism-2026-11-23/",
+  "report": "https://clawx.click/evidence/e157-research-organism-2026-11-23/E157_FINAL_REPORT.md",
+  "verifier": "https://clawx.click/evidence/e157-research-organism-2026-11-23/verify_e157_offline.py"
+ },
+ "manifest": {
+  "files": 62,
+  "merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+  "pubkey_fingerprint": "39af3159c58910b68b0fb564cba920eb"
+ },
+ "overall": "PARTIAL",
+ "preregistration_hash": "e9528bac1ec9a97a5b55f9f7d7e45bd5745a7d6b063b4ab6c0f560d5daae472f",
+ "promotion": "NOT_PROMOTED_AS_RSI; bounded G1/G2 engineering results accepted",
+ "schema": "cain42.e157.snapshot.v1",
+ "scope": "CONSTRUCTED_MICROCOSM_ONLY; not an external benchmark, not general intelligence",
+ "source_commit": "e432fd2272689207b96d975eb2b0b64a260e56e7",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "title": "E157 \u2014 governed autonomous research organism: improving the research procedure under fresh-salt evaluation",
+ "verify": "python3 -I verify_e157_offline.py ."
+}

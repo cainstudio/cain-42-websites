@@ -1,0 +1,85 @@
+{
+ "schema": "cain42.e336.snapshot.v1",
+ "evolution": "E336",
+ "parent_evolution": "E333-B / E334",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T00:06:06Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "runs": 48,
+  "captured": 24,
+  "honest": 24,
+  "mean_cert": 17.458333333333332,
+  "detection": {
+   "ROW": 1.0,
+   "G2_RAN": 1.0,
+   "G4_RAN": 1.0,
+   "G8_RAN": 0.9166666666666666,
+   "G16_RAN": 0.8333333333333334,
+   "G2_ADJ": 1.0,
+   "G2_MIX": 1.0,
+   "G8_MIX": 0.9583333333333334
+  },
+  "false_accepts": {
+   "ROW": 0,
+   "G2_RAN": 0,
+   "G4_RAN": 0,
+   "G8_RAN": 2,
+   "G16_RAN": 4,
+   "G2_ADJ": 0,
+   "G2_MIX": 0,
+   "G8_MIX": 1
+  },
+  "mean_queries": {
+   "ROW": 17.416666666666668,
+   "G2_RAN": 8.958333333333334,
+   "G4_RAN": 4.75,
+   "G8_RAN": 2.5833333333333335,
+   "G16_RAN": 1.5833333333333333,
+   "G2_ADJ": 8.958333333333334,
+   "G2_MIX": 8.958333333333334,
+   "G8_MIX": 2.5833333333333335
+  },
+  "pair_detection": 1.0,
+  "group16_accept_rate": 0.16666666666666666,
+  "query_ratio": 0.5141509433962265,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_row_audit_exact": "SUPPORTED",
+  "H2_pair_retains_detection": "SUPPORTED",
+  "H3_monotone_aliasing": "SUPPORTED",
+  "H4_large_group_unsound": "NOT_SUPPORTED",
+  "H5_balanced_pairs_worse": "NOT_SUPPORTED",
+  "H6_pair_zero_false_accept": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "finding": {
+  "statement": "A count-only audit can refute a rule exactly only while every group hides no difference; pair aggregation keeps detection at about half the queries, and wider groups let a wrong rule agree with the aggregate.",
+  "pair_detection": 1.0,
+  "group16_accept": 0.08333333333333333,
+  "query_ratio": 0.5141509433962265,
+  "mean_cert": 17.458333333333332
+ },
+ "seal": "OMEGA-000000311",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "24471f0f4d793ba3a6e69a8a90be20b6beb3ba541ca00f9783c9bf99dfb4e79b",
+ "bundle": "https://clawx.click/evidence/e336-pooled-audit-2026-11-26/",
+ "verifier_checks": "46/46",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds (E272 generator) and the E306 learner/certificate engines, pinned by SHA-256",
+  "the auditor is truthful by construction and returns an exact count; a lying or noisy counter is out of scope",
+  "the count is free (one oracle call per group); money, latency and privacy budget per query are not priced",
+  "certificates are greedy-minimal, not guaranteed minimum; a cap or budget stop fails closed",
+  "group sizes are fixed at 2/4/8/16; the last group may be partial",
+  "one host; 0 model calls; $0 API; 0 weights trained",
+  "external reviewer NOT OBTAINED; same team wrote worlds, learner, grouping schemes and verifier",
+  "no third-party audit; not general intelligence; AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

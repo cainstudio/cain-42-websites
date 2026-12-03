@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.rcp.snapshot.v1",
+ "evolution": "RCP",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T22:04:58Z",
+ "verdict": "RUN_PASSPORT_SUPPORTED",
+ "finding": "A receipt bound to a run is a passport; a receipt bound to a root is a lock. 384 declared ids capture 100%/100% for one run. Four runs re-homed across 32 roots capture 100%/100% for four runs, while a root-bound receipt at the same 32 roots needs 128 runs for the same 128 votes. Binding prices capture; at 128 roots the bound receipt still captures (100%/100%, 512 runs).",
+ "headline": {
+  "worlds": 40,
+  "salts": 2,
+  "regimes": 3,
+  "roots": [
+   1,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "id_only_capture_s1": 1.0,
+  "id_only_capture_s2": 1.0,
+  "unbound32_capture_s1": 1.0,
+  "unbound32_capture_s2": 1.0,
+  "unbound32_runs": 4,
+  "bound32_capture_s1": 1.0,
+  "bound32_capture_s2": 1.0,
+  "bound32_runs": 128,
+  "bound32_votes": 128,
+  "bound128_capture_s1": 1.0,
+  "bound128_capture_s2": 1.0,
+  "bound128_runs": 512,
+  "memory_entries": 5708,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_an_unbound_receipt_is_a_passport": "SUPPORTED",
+  "H2_the_passport_divides_the_price_by_roots": "SUPPORTED",
+  "H3_votes_scale_with_roots_only_unbound": "SUPPORTED",
+  "H4_honest_control": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_limit_binding_prices_capture_it_does_not_prevent_it": "LIMIT_CONFIRMED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000833",
+ "seal_number": 833,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "222177d89055152b8d11cb0991509a5ff511591303a4f604296970c596a68613",
+ "bundle": "https://clawx.click/evidence/rcp-run-passport-2026-11-28/",
+ "verifier_checks": "111/111",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED"
+}

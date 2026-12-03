@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.e324.snapshot.v1",
+ "evolution": "E324",
+ "parent_evolution": "E317",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T21:04:26Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "runs": 48,
+  "uniform4": 0.5543,
+  "optimal4": 0.4855,
+  "improvement": 0.0688,
+  "tau_star4": 2.087,
+  "overlapping": 38,
+  "strict_improvement": 7,
+  "uniform_optimal": 31,
+  "nonuniform_fraction": 0.7826,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_optimal_audit_beats_uniform": "NOT_SUPPORTED",
+  "H2_primal_dual_equal": "SUPPORTED",
+  "H3_cannot_beat_disjoint": "SUPPORTED",
+  "H4_improvement_k4": "SUPPORTED",
+  "H5_nonuniform_policy": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "finding": {
+  "statement": "The verifier chooses the audit distribution. The minimax one-lie denial is t* = 1/tau*, the fractional hitting number, and it is strictly below the uniform max_cover/k whenever the certificates overlap; it can never beat 1/k.",
+  "mean_uniform_k4": 0.5543,
+  "mean_optimal_k4": 0.4855,
+  "mean_tau_star_k4": 2.087,
+  "mean_improvement_k4": 0.0688
+ },
+ "seal": "OMEGA-000000286",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7e4c5807be508a2560bd85631547dc89ac6a4ae698fff2c7db9ef41bb6803a18",
+ "bundle": "https://clawx.click/evidence/e324-fractional-hitting-2026-11-25/",
+ "verifier_checks": "39/39",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; E306 identification/certificate engines and the E317 certificate generator pinned by SHA-256",
+  "the LP is solved on the stored certificate row sets; optimality is conditional on those sets and on the modelled one-lie denial",
+  "the audit distribution is over certificates, not over rows; a real deployment must be able to randomise accordingly",
+  "the minimax assumes the attacker knows the audit distribution; a hidden or changing distribution is not tested",
+  "the fractional solution may be non-integral; integral audit schedules are not priced here",
+  "6 worlds per grammar per salt; 48 runs; k = 2/4; one host; 0 model calls",
+  "truth is used only for scoring and to compute the per-certificate contamination",
+  "external reviewer NOT OBTAINED; same team wrote worlds, certificates, LP and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence"
+ ]
+}

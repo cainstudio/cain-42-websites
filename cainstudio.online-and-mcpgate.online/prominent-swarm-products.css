@@ -1,0 +1,203 @@
+/* CAIN-42 Prominent Hero Swarm Products Section Styles */
+.c42-swarm-showcase {
+  margin: 36px 0 24px;
+  padding: 36px 32px;
+  background: radial-gradient(110% 160% at 50% 0%, rgba(255, 59, 74, 0.16), rgba(11, 16, 28, 0.98) 60%), #080c18;
+  border: 1px solid rgba(255, 59, 74, 0.55);
+  border-radius: 18px;
+  box-shadow: 0 20px 60px -20px rgba(255, 59, 74, 0.35), 0 0 0 1px rgba(255, 59, 74, 0.2);
+  color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace;
+}
+.c42-showcase-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 59, 74, 0.22);
+  border: 1px solid rgba(255, 59, 74, 0.7);
+  color: #ff9da7;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.c42-showcase-title {
+  font-size: 2.1rem;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+  line-height: 1.25;
+  text-shadow: 0 0 30px rgba(255, 59, 74, 0.6);
+}
+.c42-showcase-sub {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  line-height: 1.6;
+  max-width: 1040px;
+  margin: 0 0 28px;
+}
+.c42-part-header {
+  margin: 32px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.c42-part-header h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #38bdf8;
+  margin: 0;
+}
+.c42-part-sub {
+  font-size: 0.84rem;
+  color: #94a3b8;
+  font-family: monospace;
+}
+
+/* Products Table */
+.c42-prod-table-wrap {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(13, 20, 36, 0.8);
+  margin-bottom: 24px;
+}
+.c42-prod-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  text-align: left;
+}
+.c42-prod-table th {
+  background: rgba(18, 28, 52, 0.95);
+  color: #f1f5f9;
+  font-weight: 700;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  white-space: nowrap;
+}
+.c42-prod-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.c42-prod-table tr:hover td {
+  background: rgba(56, 189, 248, 0.06);
+}
+.c42-td-name {
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+}
+.c42-td-cap { color: #cbd5e1; }
+.c42-td-buyer { color: #94a3b8; font-size: 0.84rem; }
+.c42-td-price {
+  font-family: ui-monospace, monospace;
+  font-weight: 700;
+  color: #4ade80;
+  white-space: nowrap;
+}
+
+/* Grid for 15 Value Agents & 22 Tickers */
+.c42-agent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.c42-agent-item {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+.c42-agent-item:hover {
+  border-color: rgba(56, 189, 248, 0.4);
+  background: rgba(15, 23, 42, 0.9);
+  transform: translateY(-1px);
+}
+.c42-agent-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.86rem;
+}
+.c42-agent-item-name {
+  font-weight: 700;
+  color: #f1f5f9;
+}
+.c42-agent-pill {
+  font-size: 0.70rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(56, 189, 248, 0.18);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+.c42-agent-item-desc {
+  font-size: 0.80rem;
+  color: #94a3b8;
+  line-height: 1.45;
+}
+
+/* Verification Action Links */
+.c42-verif-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 18px 0 24px;
+}
+.c42-verif-card {
+  background: rgba(20, 30, 55, 0.8);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 8px;
+  padding: 14px 16px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: all 0.2s ease;
+}
+.c42-verif-card:hover {
+  background: rgba(30, 48, 88, 0.95);
+  border-color: #38bdf8;
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.35);
+  transform: translateY(-2px);
+}
+.c42-verif-card-title {
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 0.92rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.c42-verif-card-sub {
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+.c42-cli-snippet {
+  background: #050811;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  padding: 14px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.82rem;
+  color: #4ade80;
+  margin-top: 12px;
+  overflow-x: auto;
+}

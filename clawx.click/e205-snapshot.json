@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.e205.snapshot.v1",
+ "generated_at": "2026-11-24T19:05:09Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "controls": {
+  "final_l4_vs_depth4": {
+   "child_only": 24,
+   "parent_only": 0,
+   "n": 24,
+   "p_one_sided": 5.960464477539063e-08
+  },
+  "final_l4_vs_random": {
+   "child_only": 85,
+   "parent_only": 0,
+   "n": 85,
+   "p_one_sided": 2.5849394142282115e-26
+  },
+  "final_l4_vs_frozen": {
+   "child_only": 87,
+   "parent_only": 0,
+   "n": 87,
+   "p_one_sided": 6.462348535570529e-27
+  },
+  "final_l4_vs_twox": {
+   "child_only": 87,
+   "parent_only": 0,
+   "n": 87,
+   "p_one_sided": 6.462348535570529e-27
+  },
+  "final_l2_vs_depth4": {
+   "child_only": 13,
+   "parent_only": 38,
+   "n": 51,
+   "p_one_sided": 0.9999009802743313
+  }
+ },
+ "families": {
+  "G": [
+   0.604167,
+   0.895833,
+   0.916667,
+   0.916667,
+   0.916667
+  ],
+  "H": [
+   0.583333,
+   0.770833,
+   0.770833,
+   0.770833,
+   0.770833
+  ],
+  "I": [
+   0.333333,
+   0.333333,
+   0.333333,
+   0.333333,
+   0.333333
+  ]
+ },
+ "seal": "OMEGA-000000156",
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e205-new-families-2026-11-24/",
+ "limits": [
+  "3 fresh constructed families",
+  "same team",
+  "no external reviewer",
+  "no model calls",
+  "equal candidate budget, not wall-clock/energy",
+  "E201 l2 under-budget"
+ ],
+ "interpretation": "final equal-search advantage holds across 9 families; two-step NOT_SUPPORTED"
+}

@@ -1,0 +1,127 @@
+{
+ "bundle": "https://clawx.click/evidence/level-e3-meta-improvement-2026-12-01/",
+ "delta": {
+  "leve3-alpha": {
+   "B": 0.0,
+   "C": 0.0
+  },
+  "leve3-beta": {
+   "B": 0.0,
+   "C": 0.0
+  }
+ },
+ "design": {
+  "P0": "single-stage: 6 operators x 10 worlds, take the best",
+  "P1": "screen 6 x 5, confirm top 3 x 10, adopt only if it beats BASE by SESOI/2 else fall back",
+  "budget_per_process": 60,
+  "dev_worlds": 10,
+  "families": {
+   "A": "meta-dev (XOR OR c OR d)",
+   "B": "held-out (XOR OR c OR d, fresh worlds)",
+   "C": "held-out (XOR OR c OR d, fresh worlds)"
+  },
+  "heldout_worlds_per_family": 48,
+  "operators": [
+   "overlap",
+   "joint",
+   "joint_pen",
+   "likelihood",
+   "bootstrap",
+   "residual"
+  ],
+  "paired_unit": "held-out world",
+  "salts": [
+   "leve3-alpha",
+   "leve3-beta"
+  ],
+  "sesoi": 0.1
+ },
+ "external_review": "NOT_OBTAINED",
+ "finding": "The improved process (screen + held-out confirmation + regression gate) produced exactly the same improvement as the single-stage process: both selected `joint` on both salts, \u0394 = 0.0000 on both held-out families. The diagnosis is a product ceiling \u2014 `joint` already dominates the six-operator library. Improving selection cannot improve the product when the product space has a dominant element. This independently corroborates LEV-2. Level E is NOT established.",
+ "generated_at": "2026-12-01T02:10:32Z",
+ "hypotheses": {
+  "H1_heldout_B": false,
+  "H2_heldout_C": false,
+  "H3_product_changed": false,
+  "H4_budget_matched": true,
+  "H5_no_regression": true,
+  "H6_replicated": false
+ },
+ "hypotheses_supported": 2,
+ "hypotheses_total": 6,
+ "improvement": {
+  "leve3-alpha": {
+   "P0": {
+    "B": 0.7708333333333334,
+    "C": 0.8333333333333334,
+    "op": "joint",
+    "rate": {
+     "B": 0.8125,
+     "C": 0.8333333333333334
+    }
+   },
+   "P1": {
+    "B": 0.7708333333333334,
+    "C": 0.8333333333333334,
+    "op": "joint",
+    "rate": {
+     "B": 0.8125,
+     "C": 0.8333333333333334
+    }
+   }
+  },
+  "leve3-beta": {
+   "P0": {
+    "B": 0.7083333333333334,
+    "C": 0.75,
+    "op": "joint",
+    "rate": {
+     "B": 0.75,
+     "C": 0.8125
+    }
+   },
+   "P1": {
+    "B": 0.7083333333333334,
+    "C": 0.75,
+    "op": "joint",
+    "rate": {
+     "B": 0.75,
+     "C": 0.8125
+    }
+   }
+  }
+ },
+ "independent_reproductions": 0,
+ "limits": [
+  "constructed Boolean family; not a benchmark",
+  "the operator library is operator-declared (six scoring rules over 28 pair-XORs)",
+  "the 'improvement produced' is a solved-rate delta on fresh worlds of the same generator family (near transfer)",
+  "one host; two salts; no external reviewer; no independent reproduction",
+  "P1's gate may fall back to BASE; a fallback is a measured outcome, not a failure to run"
+ ],
+ "merkle_root": "335a2beefdd79610263f30f0f1e47a2d5cc373b1c3fa932449ee5f9e394c3505",
+ "model_calls": 0,
+ "operators": {
+  "leve3-alpha": {
+   "P0": "joint",
+   "P1": "joint"
+  },
+  "leve3-beta": {
+   "P0": "joint",
+   "P1": "joint"
+  }
+ },
+ "prior_art": "LEV-1 (NOT_SUPPORTED) and LEV-2 (IMPROVER_NOT_IMPROVED) are separate records; this is a matched-budget, held-out operationalisation, not a re-run of either.",
+ "schema": "cain42.level_e3.snapshot.v1",
+ "seal": "OMEGA-000001487",
+ "seal_number": 1487,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "LEVEL-E3",
+ "tamper": "7/7 rejected (re-signed semantic mutations)",
+ "title": "Does an improved research process produce better subsequent improvements?",
+ "verdict": "LEVEL_E_NOT_SUPPORTED",
+ "verifier": "https://clawx.click/evidence/level-e3-meta-improvement-2026-12-01/verify_leve3_offline.py",
+ "verifier_checks": "requirements recomputed from rows"
+}

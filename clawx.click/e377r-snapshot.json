@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e377r.snapshot.v1",
+ "evolution": "E377-R",
+ "parent_evolution": "E374-L",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T17:09:28Z",
+ "verdict": "RECEIPT_STORE_DUPLICATE_AUDIT_SUPPORTED",
+ "headline": {
+  "crash": [
+   8,
+   2,
+   3
+  ],
+  "duplicate_attempts": 2,
+  "duplicate_sequences": [
+   813684,
+   813691
+  ],
+  "healthy": [
+   8,
+   2,
+   2,
+   {
+    "4489323df963c6aa0270fd8313e7e9b4ed6ce04d9313f22f72fc538e4b9a7453": 1,
+    "3413064d4f94db6030073d976a5b03fd7fc67cf062e61c50cb25200c02b6a9fd": 1
+   }
+  ],
+  "proofs": 8,
+  "live_notarizations": 5
+ },
+ "hypotheses": {
+  "H1_duplicate_submission": "SUPPORTED",
+  "H2_duplicate_receipts_agree": "SUPPORTED",
+  "H3_store_retrieval": "SUPPORTED",
+  "H4_no_second_commitment": "SUPPORTED",
+  "H5_healthy_single_attempt": "SUPPORTED",
+  "H6_receipts_offline": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000422",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e18caff0a5f05ee45dfb18243ebc8bc03bb63d0439915c6598d6e54f24f45d0a",
+ "bundle": "https://clawx.click/evidence/e377r-receipt-store-2026-11-26/",
+ "verifier_checks": "34/34",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live study: the QaaS cluster was reachable at run time; receipts verify offline.",
+  "Two OS processes plus leader harnesses on one host share one SQLite file (WAL); not a multi-host or network lease.",
+  "The receipt store records what this host sent and received; a receipt is evidence of the quorum's answer for that digest, not of the submitter's identity.",
+  "A duplicate submission of the same digest may return the same or a new sequence; the study reports which and proves no second commitment.",
+  "The anchor is a study anchor on cain-mr-03 (quarantined for customer anchoring), not a customer safety claim.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "chain": [
+  "GROW-1 PARTIAL",
+  "EVAL-1 INFORMATIVE_NULL",
+  "COND-0 BELOW_SESOI"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "finding": "The 12-policy set is dominated by one policy: best minus second is only +0.015 / +0.027, while best minus median is +0.154 / +0.166. The regime effects a conditional policy could exploit are small and do not replicate: a PERFECT regime detector gains at most +0.061 / +0.006, below the 0.10 SESOI. Therefore no improvement mechanism over this policy set can be decision-grade: the ceiling is the task substrate, not the improver.",
+ "generated_at": "2026-12-01T16:05:28Z",
+ "level_e": "NOT ESTABLISHED",
+ "limits": [
+  "constructed sparse-discovery microcosm; one policy family",
+  "measurement, not a selection experiment: it bounds what any improver could gain",
+  "deterministic agents, not LLM agents; 0 model calls",
+  "two salts on one host; no external reviewer; NOT OMEGA-sealed"
+ ],
+ "max_ceiling": 0.061106,
+ "model_calls": 0,
+ "n_sealed": 1031,
+ "per_salt": {
+  "51d2bc6278c08955bf36a720d7d998e2": {
+   "perfect_detector_ceiling": 0.061106,
+   "policy_rank": [
+    [
+     "b06_lowthresh",
+     1.206596
+    ],
+    [
+     "b05_wide16",
+     1.192047
+    ],
+    [
+     "b03_screen6",
+     1.180892
+    ],
+    [
+     "b02_screen4",
+     1.160524
+    ]
+   ],
+   "regime": {
+    "hetero": {
+     "best": "cv_auto",
+     "gain_over_base": 0.0407,
+     "means": {
+      "base": 0.7282,
+      "cv_auto": 0.7689,
+      "pair_auto": 0.7035
+     },
+     "n": 344
+    },
+    "plain": {
+     "best": "base",
+     "gain_over_base": 0.0,
+     "means": {
+      "base": 2.0802,
+      "cv_auto": 2.0437,
+      "pair_auto": 2.0423
+     },
+     "n": 343
+    },
+    "shock": {
+     "best": "pair_auto",
+     "gain_over_base": 0.1424,
+     "means": {
+      "base": 0.7703,
+      "cv_auto": 0.8634,
+      "pair_auto": 0.9128
+     },
+     "n": 344
+    }
+   },
+   "top_minus_median": 0.154219,
+   "top_minus_second": 0.014549
+  },
+  "fd1ec55c35250ab4f32cb7002547b0f1": {
+   "perfect_detector_ceiling": 0.006305,
+   "policy_rank": [
+    [
+     "b05_wide16",
+     1.241513
+    ],
+    [
+     "b06_lowthresh",
+     1.21484
+    ],
+    [
+     "b02_screen4",
+     1.152279
+    ],
+    [
+     "b08_lcb",
+     1.152279
+    ]
+   ],
+   "regime": {
+    "hetero": {
+     "best": "cv_auto",
+     "gain_over_base": 0.0045,
+     "means": {
+      "base": 0.7425,
+      "cv_auto": 0.747,
+      "pair_auto": 0.744
+     },
+     "n": 332
+    },
+    "plain": {
+     "best": "base",
+     "gain_over_base": 0.0,
+     "means": {
+      "base": 2.0906,
+      "cv_auto": 2.0804,
+      "pair_auto": 2.0804
+     },
+     "n": 342
+    },
+    "shock": {
+     "best": "pair_auto",
+     "gain_over_base": 0.014,
+     "means": {
+      "base": 0.8922,
+      "cv_auto": 0.8501,
+      "pair_auto": 0.9062
+     },
+     "n": 357
+    }
+   },
+   "top_minus_median": 0.165858,
+   "top_minus_second": 0.026673
+  }
+ },
+ "ranked_bottlenecks": [
+  "1. Substrate degeneracy: one policy dominates the declared set, so selection and composition have almost nothing to gain.",
+  "2. Weak regime structure: the effects a conditional policy could exploit are ~0.14 on one salt and ~0.01 on the other.",
+  "3. Operator-declared policy space: the space is finite and already nearly saturated at 288 campaigns.",
+  "4. Evidence volume: 8.3x compute buys ~3 points (EVAL-1), so it is not the lever either.",
+  "5. Statistical: earlier Level E runs were underpowered; GROW-1/EVAL-1 were powered and still null."
+ ],
+ "schema": "cain42.rca1.snapshot.v1",
+ "seal": "NOT_SEALED",
+ "sealed": false,
+ "sesoi": 0.1,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "RCA-1",
+ "tamper": "not run (measurement record)",
+ "title": "Root cause of the RSI plateau on the constructed substrate",
+ "verdict": "SUBSTRATE_LIMITED",
+ "verifier": "https://clawx.click/evidence/rca1-root-cause-2026-12-01/RCA1_VERIFY.py",
+ "verifier_checks": "24/24"
+}

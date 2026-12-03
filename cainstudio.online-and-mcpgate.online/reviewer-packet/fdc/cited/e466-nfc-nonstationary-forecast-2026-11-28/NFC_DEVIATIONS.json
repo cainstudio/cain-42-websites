@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.nfc.deviations.v1",
+ "deviations": [
+  {
+   "id": "D1",
+   "stage": "post-seal, verifier-only",
+   "what": "The sealed result is NOT_SUPPORTED (H1 and H2 narrowly missed their preregistered gates). The auditor as frozen exited non-zero for a negative study; it now recomputes the hypotheses and the verdict and requires the report to match.",
+   "effect": "No measurement, arm, threshold, salt, world or verdict changed. Engine hash amended; the original freeze is preserved as NFC_PREREGISTRATION_FREEZE.v1.json."
+  }
+ ]
+}

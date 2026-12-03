@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.e196.snapshot.v1",
+ "generated_at": "2026-11-24T18:00:58Z",
+ "evolution": "E196",
+ "organization": "FIRME AI CORPORATION",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E196 \u2014 Adaptive LML-GP & Multi-Regime AGI\u2013RSI Organism Maturation",
+ "verdict": "ADAPTIVE_MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED",
+ "answer": "Verdict: ADAPTIVE_MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED. Across 6 heterogeneous domains (inventory, scheduling, control, filtering, packing, and real sklearn breast_cancer/wine/digits; 2\u00d7120=240 sealed tasks, dev-only promotion, $0 API), E196 upgrades CAIN-42 with exact closed-form GP Log-Marginal-Likelihood (LML) online hyperparameter tuning, online noise-regime adaptation, and modular co-evolutionary RSI under single-use OMEGA SEALs. Sealed G0\u2192G4 curve: 0.633 \u2192 0.647 \u2192 0.664 \u2192 0.659 \u2192 0.659 (main, 3/4 promoted) and 0.611 \u2192 0.719 \u2192 0.707 \u2192 0.700 \u2192 0.700 (fresh salt, 3/4 promoted). G4 vs G0: +0.0254 / +0.0886; vs 5\u00d7-compute frozen G0: +0.0491 / +0.0951; head-to-head vs E195 evolved G4: -0.1204 / -0.0338; vs E180 Track B G4: +0.2512 / +0.2762. LODO zero-shot transfer to completely unseen realdata: +0.0526 (main) / +0.3891 (fresh). OMEGA governance drills: 4/4 blocked on both salts.",
+ "curves": {
+  "main": [
+   0.6335,
+   0.64715,
+   0.66384,
+   0.65889,
+   0.65889
+  ],
+  "rep": [
+   0.61105,
+   0.71888,
+   0.70704,
+   0.69966,
+   0.69966
+  ]
+ },
+ "comparisons": {
+  "main": {
+   "H1_G4_vs_G0": 0.02539,
+   "H2_G4_vs_G0_5x_compute": 0.0491,
+   "H2b_G4_vs_E180_G4": 0.25124,
+   "H3_G4_vs_E195_G4": -0.12038,
+   "H3b_G4_vs_random_unselected": -0.09332,
+   "H3c_G4_vs_E160_strong_baseline": 0.1036,
+   "H4_LODO_zeroshot_realdata_vs_G0": 0.0526
+  },
+  "rep": {
+   "H1_G4_vs_G0": 0.08861,
+   "H2_G4_vs_G0_5x_compute": 0.09507,
+   "H2b_G4_vs_E180_G4": 0.27619,
+   "H3_G4_vs_E195_G4": -0.03378,
+   "H3b_G4_vs_random_unselected": -0.02613,
+   "H3c_G4_vs_E160_strong_baseline": 0.13803,
+   "H4_LODO_zeroshot_realdata_vs_G0": 0.38908
+  }
+ },
+ "hypotheses": {
+  "main": {
+   "H1_multigen_compounding": false,
+   "H2_beats_5x_and_fixes_e180": false,
+   "H3_maturation_beats_e195_and_random": false,
+   "H4_lodo_zeroshot_realdata": false,
+   "H6_omega_governance_and_containment": true
+  },
+  "rep": {
+   "H1_multigen_compounding": false,
+   "H2_beats_5x_and_fixes_e180": false,
+   "H3_maturation_beats_e195_and_random": false,
+   "H4_lodo_zeroshot_realdata": true,
+   "H6_omega_governance_and_containment": true
+  },
+  "H5_fresh_salt_replication": false,
+  "H6_omega_governance_and_containment": true
+ },
+ "bundle": {
+  "name": "e196-adaptive-lml-gp-organism-2026-11-24",
+  "clawx": "https://clawx.click/evidence/e196-adaptive-lml-gp-organism-2026-11-24/",
+  "cainstudio": "https://cainstudio.online/proof/bundle/e196-adaptive-lml-gp-organism-2026-11-24/",
+  "merkle_root": "2aaed5342bd7244e533a25c3f15254e565ce6f4566ca107fc75353aeb21d4d66",
+  "verifier": "E196 OFFLINE VERIFIER: 25/25 checks PASS"
+ },
+ "omega_seal": "ALLOWED",
+ "omega_seal_label": "OMEGA-000000147",
+ "limits": [
+  "bounded 16D solver space with disclosed 4-stage modular curriculum designed by FIRME AI CORPORATION; not general RSI or AGI",
+  "5 simulation domains + real sklearn breast_cancer/wine/digits; single host; $0 API spend; no model weights changed",
+  "public verification is record-level (engine source private under IP rule, committed by SHA-256 in frozen preregistration)",
+  "external review NOT COMPLETED"
+ ]
+}

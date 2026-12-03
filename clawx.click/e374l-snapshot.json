@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.e374l.snapshot.v1",
+ "evolution": "E374-L",
+ "parent_evolution": "E373-D",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T16:54:48Z",
+ "verdict": "LEASED_QUEUE_CRASH_RECOVERY_SUPPORTED",
+ "headline": {
+  "reclaim": [
+   8,
+   2,
+   4,
+   2
+  ],
+  "anchor_crash": [
+   8,
+   2,
+   4,
+   2
+  ],
+  "lease_hold": [
+   8,
+   2,
+   0,
+   1
+  ],
+  "proofs": "SUPPORTED",
+  "receipts": {
+   "verified": 8,
+   "carried": 8
+  },
+  "live_notarizations": 6
+ },
+ "hypotheses": {
+  "H1_claim_reclaim": "SUPPORTED",
+  "H2_anchor_crash_reclaim": "SUPPORTED",
+  "H3_lease_hold": "SUPPORTED",
+  "H4_no_second_commitment": "SUPPORTED",
+  "H5_attempts_bounded": "SUPPORTED",
+  "H6_receipts_offline": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000418",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "43f078230b4222dc33345a3ba8383e160c63d857ebcc10de31ba03ad74b778f3",
+ "bundle": "https://clawx.click/evidence/e374l-leased-queue-2026-11-26/",
+ "verifier_checks": "28/28",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live study: the QaaS cluster was reachable at run time; receipts and proofs verify offline.",
+  "Two OS processes (plus a leader harness) on one host share one SQLite file (WAL); not a multi-host or network boundary.",
+  "Reclaim is bounded by CAIN_JIT_BATCH_MAX_ATTEMPTS; an expired lease is reclaimed with the same batch_id and commitments, so the root is identical. A re-anchor of the same digest may still reach the quorum twice; no second commitment is created.",
+  "Study-only fault injection (CAIN_JIT_BATCH_FAULT) kills the leader after the claim or after the anchor; it is off by default.",
+  "The anchor is a study anchor on cain-mr-03 (quarantined for customer anchoring), not a customer safety claim.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

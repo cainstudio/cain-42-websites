@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.e443m.snapshot.v1",
+ "evolution": "E443-M",
+ "parent_evolution": "E424-M / E436-D / E423-R",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:39:43Z",
+ "verdict": "NOT_SUPPORTED",
+ "finding": "Buying a stronger estimate of the same observable did not fix the MDD gate: strong+MDD reached 0.500 against weak+MDD 0.625 and the ungated weak portfolio 0.958 (primary; replication 0.375/0.667/0.917). The strong ungated arm fell to 0.500: more measurement of a misaligned quantity made selection worse. Verdict: NOT_SUPPORTED.",
+ "headline": {
+  "primary": {
+   "portfolio": [
+    0.625,
+    0.791667,
+    0.958333
+   ],
+   "portfolio_mdd": [
+    0.625,
+    0.625,
+    0.625
+   ],
+   "portfolio_strong": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "portfolio_mdd_strong": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "replication": {
+   "portfolio": [
+    0.625,
+    0.75,
+    0.916667
+   ],
+   "portfolio_mdd": [
+    0.666667,
+    0.666667,
+    0.666667
+   ],
+   "portfolio_strong": [
+    0.375,
+    0.291667,
+    0.291667
+   ],
+   "portfolio_mdd_strong": [
+    0.375,
+    0.375,
+    0.375
+   ]
+  },
+  "dev_worlds": {
+   "weak": 8,
+   "strong": 24
+  },
+  "mdd": 0.1,
+  "verdict": "NOT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "NOT_SUPPORTED",
+  "H2": "NOT_SUPPORTED",
+  "H3": "NOT_SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "BLOCKED"
+ },
+ "seal": "OMEGA-000000631",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e3db95ff40494e5df27a734b5c9c183c98a609c44234dd46fde5f58ad481f562",
+ "bundle": "https://clawx.click/evidence/e443m-measurement-gate-2026-11-27/",
+ "verifier_checks": "20/20",
+ "tamper": "8/8 rejected"
+}

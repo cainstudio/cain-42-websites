@@ -1,0 +1,213 @@
+{
+ "schema": "cain42.xir.snapshot.v1",
+ "study": "XIR-1",
+ "title": "A clean-room cross-implementation replication of the streaming precision result",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CLEAN_ROOM_REPLICATION_PARTIAL",
+ "sealed": true,
+ "seal": "OMEGA-000001325",
+ "seal_number": 1325,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2822c1dba89b8b98b87cd17286ef2d8c569f064c30bf6c7721bfcf4aa7d4d656",
+ "bundle": "https://clawx.click/evidence/xir-clean-room-replication-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/xir-clean-room-replication-2026-11-30/verify_xir_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:20:45Z",
+ "hypotheses": {
+  "H1_recall_non_inferior": false,
+  "H2_precision_gain": true,
+  "H3_spec_top28_also_holds": true,
+  "H4_order_robust": true,
+  "H5_rate_robust": true,
+  "H6_oracle_ceiling": true,
+  "H7_description_sufficient": true
+ },
+ "supported": null,
+ "total": null,
+ "summary": {
+  "primary": {
+   "base": {
+    "uniform": {
+     "true": 5.95,
+     "false": 6.233333,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot20": {
+     "true": 5.65,
+     "false": 0.05,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot28": {
+     "true": 5.708333,
+     "false": 0.266667,
+     "spent": 2392.0,
+     "n": 120
+    },
+    "oracle": {
+     "true": 5.991667,
+     "false": 0.0,
+     "spent": 288.0,
+     "n": 120
+    }
+   },
+   "adversarial": {
+    "uniform": {
+     "true": 5.883333,
+     "false": 6.591667,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot20": {
+     "true": 5.666667,
+     "false": 0.033333,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot28": {
+     "true": 5.791667,
+     "false": 0.333333,
+     "spent": 2392.0,
+     "n": 120
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 288.0,
+     "n": 120
+    }
+   },
+   "bursty": {
+    "uniform": {
+     "true": 5.866667,
+     "false": 6.608333,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot20": {
+     "true": 5.683333,
+     "false": 0.033333,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot28": {
+     "true": 5.8,
+     "false": 0.266667,
+     "spent": 2392.0,
+     "n": 120
+    },
+    "oracle": {
+     "true": 5.983333,
+     "false": 0.0,
+     "spent": 288.0,
+     "n": 120
+    }
+   }
+  },
+  "replication": {
+   "base": {
+    "uniform": {
+     "true": 5.883333,
+     "false": 6.35,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot20": {
+     "true": 5.616667,
+     "false": 0.05,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot28": {
+     "true": 5.766667,
+     "false": 0.3,
+     "spent": 2392.0,
+     "n": 120
+    },
+    "oracle": {
+     "true": 5.991667,
+     "false": 0.0,
+     "spent": 288.0,
+     "n": 120
+    }
+   },
+   "adversarial": {
+    "uniform": {
+     "true": 5.925,
+     "false": 6.433333,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot20": {
+     "true": 5.716667,
+     "false": 0.05,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot28": {
+     "true": 5.816667,
+     "false": 0.2,
+     "spent": 2392.0,
+     "n": 120
+    },
+    "oracle": {
+     "true": 5.991667,
+     "false": 0.0,
+     "spent": 288.0,
+     "n": 120
+    }
+   },
+   "bursty": {
+    "uniform": {
+     "true": 5.833333,
+     "false": 6.4,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot20": {
+     "true": 5.675,
+     "false": 0.041667,
+     "spent": 2400.0,
+     "n": 120
+    },
+    "pilot28": {
+     "true": 5.733333,
+     "false": 0.25,
+     "spent": 2392.0,
+     "n": 120
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 288.0,
+     "n": 120
+    }
+   }
+  }
+ },
+ "finding": "Clean-room re-implementation of the streaming result: precision replicates strongly (uniform false 6.23/6.35 -> pilot 0.05/0.05; published 6.29/6.77 -> 0.10/0.09), but the 'matches recall' claim does not: pilot20 is 0.30 below uniform on the primary salt, beyond the pre-registered 0.25 non-inferiority margin. PARTIAL.",
+ "extra": {
+  "description_sufficiency": 0.0555,
+  "paired_recall": {
+   "mean": -0.3,
+   "95ci": [
+    -0.415045,
+    -0.184955
+   ],
+   "mde80": 0.164446,
+   "n_for_80pct": 13,
+   "sesoi": 0.5,
+   "outcome": "NEGATIVE"
+  }
+ },
+ "limits": [
+  "constructed Bernoulli candidates; exactly 6 real among 120; one delta (+0.35) and one budget (2400); the arrival order and the bursty cluster are designed",
+  "a CLEAN-ROOM re-implementation by the SAME team, not an external review: it shares no code with the original engines but it does share the authors",
+  "the promotion bar and the top-k allocation are not fixed by the published description; both readings are tested and the bar is swept, but a third reading could differ",
+  "no cost heterogeneity and no poisoned samples: SIA-18C's cost-aware refutation and PPS-1's poison repair are out of scope for this replication",
+  "12,000 Monte-Carlo worlds per salt-cell group; two salts on one host"
+ ]
+}

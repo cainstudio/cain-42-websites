@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$500 AI Agent / MCP Security Assessment — CAIN-42</title>
+<meta name="description" content="A fixed-price, 3-day assessment of one AI agent or MCP server: tool-surface findings, a default-deny policy, and a signed evidence bundle you verify offline.">
+<link rel="stylesheet" href="../assets/site.css">
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="../index.html"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></a>
+ <nav class="top"><a href="../index.html#offers">All offers</a><a href="../trust.html">Verify</a><a href="../intake.html">Start</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<section style="padding-top:48px">
+ <p class="eyebrow">Fixed-price assessment · 3 business days</p>
+ <h1 style="max-width:22ch">Focused AI Agent / MCP Security Assessment</h1>
+ <p class="lede">One agent or one MCP server, up to 20 tools. We find what an unauthorized call could do, write the default-deny policy that stops it, and give you a signed bundle your buyer can verify without trusting us.</p>
+ <div class="cta-row">
+  <a class="btn primary" href="https://buy.stripe.com/28E4gAcfBcWTbwYe0p9AB0d" rel="noopener">Pay $500 securely</a>
+  <a class="btn ghost" href="../intake.html?offer=agent-mcp-security-assessment">Send intake first</a>
+  <a class="btn ghost" href="../sample.html">See a sample report</a>
+  <span class="small">Stripe hosted checkout. Full refund before work starts if the scope does not fit.</span>
+ </div>
+ <p class="small" style="margin-top:12px">Prefer to talk first? <a href="mailto:firmeai2026@gmail.com?subject=%24500%20MCP%20assessment">Email firmeai2026@gmail.com</a>. Payment is not a waiver of the scope: we confirm the scope in writing within one business day, and if it does not fit we refund in full before any work starts.</p>
+</section>
+
+<section>
+ <h2>Who this is for</h2>
+ <p>A small team about to give an agent tools that touch files, shells, APIs or customer data — and who cannot currently show a buyer, insurer or security reviewer what stops a bad call.</p>
+ <p class="small">Typical trigger: “Our pilot customer asked how we prevent the agent from deleting data, and we have no answer that is not a paragraph in a doc.”</p>
+</section>
+
+<section>
+ <h2>What you get</h2>
+ <div class="grid g2">
+  <div class="card"><h3>1. Findings report</h3><p>Every finding ranked by severity, with the tool, the argument pattern and the evidence. Heuristic candidates are labeled as candidates, not facts.</p></div>
+  <div class="card"><h3>2. Default-deny policy</h3><p>A <code>policy.json</code> you can load into MCPGate: allow, approval, deny, with wildcards only where you ask for them.</p></div>
+  <div class="card"><h3>3. Signed evidence bundle</h3><p>Ed25519-signed, SHA-256-chained, with <code>verify_keystone.py</code> that imports no CAIN code and reports every problem it finds.</p></div>
+  <div class="card"><h3>4. Walkthrough</h3><p>A 30-minute call (recorded on request) covering the findings, the policy and exactly how to re-run verification.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2>Scope</h2>
+ <div class="grid g2">
+  <div>
+   <h3>Included</h3>
+   <ul class="clean">
+    <li>One agent or one MCP server, up to 20 tool definitions.</li>
+    <li>Tool-surface review: injection phrases, secret exposure, unconstrained exec/SQL/path, over-broad permissions, destructive verbs.</li>
+    <li>One policy recommendation with per-tool verdicts.</li>
+    <li>One evidence bundle and one verification walkthrough.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Not included</h3>
+   <ul class="clean">
+    <li>Live exploitation, penetration testing, or scanning your production network.</li>
+    <li>Code changes (available as an add-on at $500–$2,500 depending on scope).</li>
+    <li>Compliance certification, legal advice, or an audit opinion.</li>
+    <li>More than one revision of the report.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section>
+ <h2>What we need from you</h2>
+ <ul class="clean">
+  <li>A JSON export of the tool definitions (name, description, input schema), or a read-only staging endpoint.</li>
+  <li>The policy you think you have, if one exists.</li>
+  <li>One named technical contact for questions.</li>
+  <li>Written confirmation that you are authorized to share the material.</li>
+ </ul>
+ <p class="small">If the export contains secrets, redact values and keep the shape. We do not need live credentials.</p>
+</section>
+
+<section>
+ <h2>Timeline</h2>
+ <table>
+  <tr><th>When</th><th>What</th></tr>
+  <tr><td>Day 0</td><td>Scope confirmed; payment received; intake returned.</td></tr>
+  <tr><td>Day 1</td><td>Tool surface scanned; candidates reviewed by a person.</td></tr>
+  <tr><td>Day 2</td><td>Policy written; bundle generated; self-verification run.</td></tr>
+  <tr><td>Day 3</td><td>Delivered with walkthrough. You verify independently.</td></tr>
+ </table>
+ <p class="small" style="margin-top:10px">If we cannot produce a bundle that passes its own verifier, we do not send it and you do not pay the balance. For this offer payment is in full, so the remedy is a refund of the fee.</p>
+</section>
+
+<section>
+ <h2>Questions a careful engineer asks</h2>
+ <div class="grid g2">
+  <div class="card"><h3>Why buy this?</h3><p>You want a written, per-tool answer to "what can an agent do through this server?" before a customer or reviewer asks. If you already have that, you probably do not need us.</p></div>
+  <div class="card"><h3>What does the signature prove?</h3><p>That the report, findings and policy are the ones we issued and have not changed since. It does not prove your system is secure, that we found everything, or that a third party checked our work.</p></div>
+  <div class="card"><h3>Who reviews the findings?</h3><p>A FIRME AI CORPORATION engineer, named in the signed report, confirms or drops every engine finding. The engine is deterministic and heuristic. This is not an independent audit.</p></div>
+  <div class="card"><h3>How is my source code protected?</h3><p>We do not need it. The review reads tool names, descriptions and input schemas. Do not send source, credentials or production data unless we agree that in writing first.</p></div>
+  <div class="card"><h3>What happens to my data?</h3><p>Used only for this engagement, kept in an access-controlled directory, deleted 90 days after delivery unless you ask otherwise in writing. Not used to train a model. Email is not encrypted by us, so agree on a channel first if your policy needs it. <a href="../intake/SAFE_INTAKE.md">Intake guide</a>.</p></div>
+  <div class="card"><h3>What if you find something serious?</h3><p>We tell your named technical contact privately within one business day of confirming it, without waiting for the report. We do not publish it, tell anyone else, or test it live. Fixing it is your call.</p></div>
+  <div class="card"><h3>What happens after I pay?</h3><p>Stripe emails a receipt. You send the intake. We confirm scope in writing within one business day, or refund you in full. The 3-business-day clock starts when your inputs are accepted.</p></div>
+  <div class="card"><h3>What can it miss?</h3><p>Anything outside the tool definitions: authentication, transport, token storage and server logic. Those need a code review or a penetration test, and we will say so rather than imply we covered them.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2>What this is not</h2>
+ <div class="callout warn">
+  <p class="small" style="margin:0">It is not a certification. It is not a guarantee that the agent cannot be abused. The scanner is heuristic and reviews definitions and inputs you provide, not a running production system. A signed bundle proves the record is intact and bound to the report — not that the system is secure or that a third party reviewed it. Findings may be incomplete. We will say so in the report rather than padding it.</p>
+ </div>
+</section>
+
+<section style="border-bottom:0">
+ <h2>Request it</h2>
+ <p class="lede" style="font-size:16px">Two ways to start. Pay now and send the intake within one business day, or send the intake first and we reply with the scope and the link. Either way, work starts only after the scope is confirmed and the payment has cleared.</p>
+ <div class="cta-row">
+  <a class="btn primary" href="https://buy.stripe.com/28E4gAcfBcWTbwYe0p9AB0d" rel="noopener">Pay $500 securely</a>
+  <a class="btn ghost" href="../intake.html?offer=agent-mcp-security-assessment">Send the intake first</a>
+ </div>
+ <p class="small" style="margin-top:12px">Prefer email? <a href="mailto:firmeai2026@gmail.com?subject=%24500%20MCP%20assessment">firmeai2026@gmail.com</a>. Payment is handled by Stripe; we never see or store your card number.</p>
+</section>
+
+</div></main>
+<footer class="site"><div class="wrap"><p>FIRME AI CORPORATION · <a href="../index.html">CAIN-42</a> · <a href="../trust.html">Verification &amp; limitations</a></p></div></footer>
+</body>
+</html>

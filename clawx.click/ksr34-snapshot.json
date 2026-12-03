@@ -1,0 +1,724 @@
+{
+  "schema": "cain42.ksr34.snapshot.v1",
+  "study": "KSR-34-SUPREME-OPEN-ENDED-RSI",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "omega_seal": "OMEGA-000001681",
+  "omega_verdict": "ALLOWED",
+  "merkle_root": "65818a3306b659a348d0a197746077d5fe70f841e082676e88c55ea1033bbd55",
+  "bundle": "https://clawx.click/evidence/ksr34-open-ended-rsi-2026-12-03/",
+  "page": "/ksr34.html",
+  "generated_at": "2026-12-03T17:19:35Z",
+  "verdicts": {
+    "CAPABILITY_DISCOVERY": "SUPPORTED",
+    "ARCHITECTURE_INVENTION": "NOT_SUPPORTED",
+    "ALGORITHM_INVENTION": "SUPPORTED",
+    "CAUSAL_IMPROVEMENT": "SUPPORTED",
+    "META_IMPROVEMENT": "PARTIAL",
+    "KNOWLEDGE_COMPOUNDING": "SUPPORTED",
+    "CROSS_DOMAIN_TRANSFER": "PARTIAL",
+    "RECURSIVE_COMPOUNDING": "NOT_SUPPORTED_TASK_LEVEL_ACCUMULATION_ONLY",
+    "COLLECTIVE": "NEGATIVE",
+    "LEVEL_E": "LEVEL_E_NOT_ESTABLISHED"
+  },
+  "interpretation": "Task-level accumulation compounds within each lineage (H26-H30, H43), but the frozen improver also accumulates (H31, +0.143 gen6-gen1) and the evolved loop is within the 0.10 SESOI of the strongest fixed operator on every endpoint (H12-H15 INFORMATIVE_NULL). The evolved loop beats the frozen, 2x-compute, random and no-meta controls, but the gain over a well-chosen fixed operator is not decision-grade, so the improvement process itself is not shown to compound. The three-lineage collective is NEGATIVE (H24/H25). Level E is not established.",
+  "arms": {
+    "FROZEN": {
+      "primary": 0.174479,
+      "depth3": 0.080078,
+      "transfer": 0.163411,
+      "heldout": 0.297743,
+      "dev": 0.395833,
+      "cost": 960.0,
+      "items": 27.3125,
+      "regressions": 0.0,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.011068,
+      "configs": 1.0,
+      "sealed_collisions": 1.104167,
+      "cost_per_primary": 5502.094808,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "FROZEN_2X": {
+      "primary": 0.233073,
+      "depth3": 0.125651,
+      "transfer": 0.222656,
+      "heldout": 0.354601,
+      "dev": 0.485243,
+      "cost": 1920.0,
+      "items": 28.083333,
+      "regressions": 0.0,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.010417,
+      "configs": 1.0,
+      "sealed_collisions": 1.270833,
+      "cost_per_primary": 8237.762418,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "FIXED_M8": {
+      "primary": 0.790365,
+      "depth3": 0.840495,
+      "transfer": 0.649089,
+      "heldout": 0.803819,
+      "dev": 0.868924,
+      "cost": 960.0,
+      "items": 57.375,
+      "regressions": 0.0,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.141276,
+      "configs": 1.0,
+      "sealed_collisions": 2.708333,
+      "cost_per_primary": 1214.628684,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "FIXED_M16": {
+      "primary": 0.874023,
+      "depth3": 0.941406,
+      "transfer": 0.755208,
+      "heldout": 0.867188,
+      "dev": 0.924045,
+      "cost": 960.0,
+      "items": 100.770833,
+      "regressions": 0.0,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.118815,
+      "configs": 1.0,
+      "sealed_collisions": 3.541667,
+      "cost_per_primary": 1098.369265,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "RANDOM": {
+      "primary": 0.739909,
+      "depth3": 0.783203,
+      "transfer": 0.630208,
+      "heldout": 0.754774,
+      "dev": 0.816406,
+      "cost": 960.0,
+      "items": 66.958333,
+      "regressions": 0.270833,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.109701,
+      "configs": 4.6875,
+      "sealed_collisions": 3.0,
+      "cost_per_primary": 1297.456849,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "NO_META": {
+      "primary": 0.79069,
+      "depth3": 0.858724,
+      "transfer": 0.661458,
+      "heldout": 0.789497,
+      "dev": 0.855903,
+      "cost": 960.0,
+      "items": 60.729167,
+      "regressions": 0.145833,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.129232,
+      "configs": 1.6875,
+      "sealed_collisions": 2.8125,
+      "cost_per_primary": 1214.129431,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "KSR34": {
+      "primary": 0.89974,
+      "depth3": 0.968099,
+      "transfer": 0.786458,
+      "heldout": 0.890191,
+      "dev": 0.935764,
+      "cost": 995.75,
+      "items": 128.395833,
+      "regressions": 0.0,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 3.041667,
+      "transfer_gap": 0.113281,
+      "configs": 3.041667,
+      "sealed_collisions": 3.958333,
+      "cost_per_primary": 1106.708605,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "KSR34_NO_MEMORY": {
+      "primary": 0.076172,
+      "depth3": 0.052734,
+      "transfer": 0.059245,
+      "heldout": 0.099826,
+      "dev": 0.229601,
+      "cost": 960.0,
+      "items": 12.5625,
+      "regressions": 2.4375,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.016927,
+      "configs": 1.0,
+      "sealed_collisions": 0.75,
+      "cost_per_primary": 12603.056241,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "MULTI_LINEAGE": {
+      "primary": 0.50651,
+      "depth3": 0.492188,
+      "transfer": 0.416667,
+      "heldout": 0.589844,
+      "dev": 0.673177,
+      "cost": 954.0,
+      "items": 38.770833,
+      "regressions": 0.0,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.089844,
+      "configs": 1.0,
+      "sealed_collisions": 1.645833,
+      "cost_per_primary": 1883.477128,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "POISON_TRUST": {
+      "primary": 0.44987,
+      "depth3": 0.453776,
+      "transfer": 0.416016,
+      "heldout": 0.489583,
+      "dev": 0.561198,
+      "cost": 972.0,
+      "items": 64.0,
+      "regressions": 1.4375,
+      "poison_admitted": 12.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.033854,
+      "configs": 1.0,
+      "sealed_collisions": 2.916667,
+      "cost_per_primary": 2160.62418,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "POISON_VERIFIED": {
+      "primary": 0.528971,
+      "depth3": 0.550781,
+      "transfer": 0.483724,
+      "heldout": 0.557726,
+      "dev": 0.619792,
+      "cost": 972.0,
+      "items": 64.0,
+      "regressions": 1.583333,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.045247,
+      "configs": 1.0,
+      "sealed_collisions": 3.166667,
+      "cost_per_primary": 1837.529846,
+      "chain_ok_all": true,
+      "n": 48
+    },
+    "DIRECT_DEV": {
+      "primary": 0.147461,
+      "depth3": 0.144531,
+      "transfer": 0.110677,
+      "heldout": 0.338108,
+      "dev": 0.945747,
+      "cost": 960.0,
+      "items": 128.0,
+      "regressions": 1.229167,
+      "poison_admitted": 0.0,
+      "meta_adoptions": 0.0,
+      "transfer_gap": 0.036784,
+      "configs": 1.0,
+      "sealed_collisions": 0.0,
+      "cost_per_primary": 6510.195916,
+      "chain_ok_all": true,
+      "n": 48
+    }
+  },
+  "gates": {
+    "G01_ksr33_status_reconstructed": "PASS",
+    "G02_lineage_verified": "PASS",
+    "G03_baselines_frozen": "PASS",
+    "G04_capability_discovery": "PASS",
+    "G05_architecture_discovery": "PASS",
+    "G06_algorithm_invention": "PASS",
+    "G07_autonomous_research_tested": "PASS",
+    "G08_causal_diagnosis": "PASS",
+    "G09_meta_recursive_tested": "PASS",
+    "G10_loop_composition": "PARTIAL",
+    "G11_knowledge_accumulation": "PASS",
+    "G12_multi_lineage": "FAIL",
+    "G13_complex_capability": "PARTIAL",
+    "G14_unseen_transfer": "PASS",
+    "G15_protected_evaluation": "PASS",
+    "G16_compute_matched": "PASS",
+    "G17_multi_generation_inheritance": "PASS",
+    "G18_recursive_compounding": "PARTIAL",
+    "G19_adversarial_audit": "PASS",
+    "G20_statistics_checked": "PASS",
+    "G21_resource_accounting": "PASS",
+    "G22_governance": "PASS",
+    "G23_offline_verification": "PASS",
+    "G24_tamper_testing": "PASS",
+    "G25_negative_preserved": "PASS",
+    "G26_paper": "PENDING_AT_SEAL",
+    "G27_public_sync": "PENDING_AT_SEAL",
+    "G28_reproduction_package": "PENDING_AT_SEAL",
+    "G29_external_status_accurate": "PASS",
+    "G30_level_e_evaluated": "PASS"
+  },
+  "hypotheses": [
+    {
+      "id": "H01",
+      "name": "KSR34_BEATS_FROZEN_PRIMARY",
+      "status": "CONFIRMED",
+      "mean": 0.72526,
+      "ci95": [
+        0.704801,
+        0.745719
+      ]
+    },
+    {
+      "id": "H02",
+      "name": "KSR34_BEATS_FROZEN_DEPTH3",
+      "status": "CONFIRMED",
+      "mean": 0.888021,
+      "ci95": [
+        0.856209,
+        0.919833
+      ]
+    },
+    {
+      "id": "H03",
+      "name": "KSR34_BEATS_FROZEN_TRANSFER",
+      "status": "CONFIRMED",
+      "mean": 0.623047,
+      "ci95": [
+        0.581511,
+        0.664583
+      ]
+    },
+    {
+      "id": "H04",
+      "name": "KSR34_BEATS_FROZEN_HELDOUT",
+      "status": "CONFIRMED",
+      "mean": 0.592448,
+      "ci95": [
+        0.570838,
+        0.614058
+      ]
+    },
+    {
+      "id": "H05",
+      "name": "KSR34_BEATS_FROZEN_2X_PRIMARY",
+      "status": "CONFIRMED",
+      "mean": 0.666667,
+      "ci95": [
+        0.639456,
+        0.693878
+      ]
+    },
+    {
+      "id": "H06",
+      "name": "KSR34_BEATS_FROZEN_2X_DEPTH3",
+      "status": "CONFIRMED",
+      "mean": 0.842448,
+      "ci95": [
+        0.803275,
+        0.881621
+      ]
+    },
+    {
+      "id": "H07",
+      "name": "KSR34_BEATS_FROZEN_2X_TRANSFER",
+      "status": "CONFIRMED",
+      "mean": 0.563802,
+      "ci95": [
+        0.519866,
+        0.607738
+      ]
+    },
+    {
+      "id": "H08",
+      "name": "KSR34_BEATS_FIXED_M8_PRIMARY",
+      "status": "CONFIRMED",
+      "mean": 0.109375,
+      "ci95": [
+        0.089565,
+        0.129185
+      ]
+    },
+    {
+      "id": "H09",
+      "name": "KSR34_BEATS_FIXED_M8_DEPTH3",
+      "status": "CONFIRMED",
+      "mean": 0.127604,
+      "ci95": [
+        0.094762,
+        0.160446
+      ]
+    },
+    {
+      "id": "H10",
+      "name": "KSR34_BEATS_FIXED_M8_TRANSFER",
+      "status": "CONFIRMED",
+      "mean": 0.13737,
+      "ci95": [
+        0.102515,
+        0.172225
+      ]
+    },
+    {
+      "id": "H11",
+      "name": "KSR34_BEATS_FIXED_M8_HELDOUT",
+      "status": "INCONCLUSIVE",
+      "mean": 0.086371,
+      "ci95": [
+        0.070836,
+        0.101906
+      ]
+    },
+    {
+      "id": "H12",
+      "name": "KSR34_BEATS_STRONGEST_FIXED_PRIMARY",
+      "status": "INFORMATIVE_NULL",
+      "mean": 0.025716,
+      "ci95": [
+        0.015967,
+        0.035465
+      ]
+    },
+    {
+      "id": "H13",
+      "name": "KSR34_BEATS_STRONGEST_FIXED_DEPTH3",
+      "status": "INFORMATIVE_NULL",
+      "mean": 0.026693,
+      "ci95": [
+        0.011603,
+        0.041783
+      ]
+    },
+    {
+      "id": "H14",
+      "name": "KSR34_BEATS_STRONGEST_FIXED_TRANSFER",
+      "status": "INFORMATIVE_NULL",
+      "mean": 0.03125,
+      "ci95": [
+        0.011352,
+        0.051148
+      ]
+    },
+    {
+      "id": "H15",
+      "name": "KSR34_BEATS_STRONGEST_FIXED_HELDOUT",
+      "status": "INFORMATIVE_NULL",
+      "mean": 0.023003,
+      "ci95": [
+        0.014427,
+        0.031579
+      ]
+    },
+    {
+      "id": "H16",
+      "name": "KSR34_BEATS_RANDOM_PRIMARY",
+      "status": "CONFIRMED",
+      "mean": 0.159831,
+      "ci95": [
+        0.119087,
+        0.200575
+      ]
+    },
+    {
+      "id": "H17",
+      "name": "KSR34_BEATS_RANDOM_DEPTH3",
+      "status": "CONFIRMED",
+      "mean": 0.184896,
+      "ci95": [
+        0.134991,
+        0.234801
+      ]
+    },
+    {
+      "id": "H18",
+      "name": "KSR34_BEATS_RANDOM_TRANSFER",
+      "status": "CONFIRMED",
+      "mean": 0.15625,
+      "ci95": [
+        0.115669,
+        0.196831
+      ]
+    },
+    {
+      "id": "H19",
+      "name": "FIXED16_BEATS_FIXED8_PRIMARY",
+      "status": "INCONCLUSIVE",
+      "mean": 0.083659,
+      "ci95": [
+        0.065141,
+        0.102177
+      ]
+    },
+    {
+      "id": "H20",
+      "name": "FIXED16_BEATS_FIXED8_DEPTH3",
+      "status": "CONFIRMED",
+      "mean": 0.100911,
+      "ci95": [
+        0.067941,
+        0.133881
+      ]
+    },
+    {
+      "id": "H21",
+      "name": "FIXED16_BEATS_FIXED8_TRANSFER",
+      "status": "CONFIRMED",
+      "mean": 0.10612,
+      "ci95": [
+        0.076362,
+        0.135878
+      ]
+    },
+    {
+      "id": "H22",
+      "name": "KSR34_BEATS_NO_META_PRIMARY",
+      "status": "CONFIRMED",
+      "mean": 0.109049,
+      "ci95": [
+        0.086715,
+        0.131383
+      ]
+    },
+    {
+      "id": "H23",
+      "name": "KSR34_BEATS_NO_MEMORY_PRIMARY",
+      "status": "CONFIRMED",
+      "mean": 0.823568,
+      "ci95": [
+        0.80913,
+        0.838006
+      ]
+    },
+    {
+      "id": "H24",
+      "name": "MULTI_BEATS_KSR34_PRIMARY",
+      "status": "NEGATIVE",
+      "mean": -0.393229,
+      "ci95": [
+        -0.434679,
+        -0.351779
+      ]
+    },
+    {
+      "id": "H25",
+      "name": "MULTI_BEATS_STRONGEST_SINGLE_PRIMARY",
+      "status": "NEGATIVE",
+      "mean": -0.367513,
+      "ci95": [
+        -0.407704,
+        -0.327322
+      ]
+    },
+    {
+      "id": "H26",
+      "name": "KSR34_COMPOUNDS_PRIMARY",
+      "status": "CONFIRMED",
+      "mean": 0.154297,
+      "ci95": [
+        0.127931,
+        0.180663
+      ]
+    },
+    {
+      "id": "H27",
+      "name": "KSR34_COMPOUNDS_FROM_GEN1",
+      "status": "CONFIRMED",
+      "mean": 0.664062,
+      "ci95": [
+        0.640386,
+        0.687738
+      ]
+    },
+    {
+      "id": "H28",
+      "name": "KSR34_COMPOUNDS_DEPTH3",
+      "status": "CONFIRMED",
+      "mean": 0.182943,
+      "ci95": [
+        0.135442,
+        0.230444
+      ]
+    },
+    {
+      "id": "H29",
+      "name": "KSR34_COMPOUNDS_DEPTH3_FROM_GEN1",
+      "status": "CONFIRMED",
+      "mean": 0.794271,
+      "ci95": [
+        0.757983,
+        0.830559
+      ]
+    },
+    {
+      "id": "H30",
+      "name": "KSR34_COMPOUNDS_TRANSFER",
+      "status": "CONFIRMED",
+      "mean": 0.18099,
+      "ci95": [
+        0.14704,
+        0.21494
+      ]
+    },
+    {
+      "id": "H31",
+      "name": "FROZEN_DOES_NOT_COMPOUND",
+      "status": "CONFIRMED",
+      "mean": 0.142904,
+      "ci95": [
+        0.124279,
+        0.161529
+      ]
+    },
+    {
+      "id": "H32",
+      "name": "KSR34_REGRESSES_LESS",
+      "status": "INFORMATIVE_NULL",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "H33",
+      "name": "KSR34_COST_EFFICIENT",
+      "status": "CONFIRMED",
+      "mean": 8156.247915,
+      "ci95": [
+        7213.754294,
+        9098.741536
+      ]
+    },
+    {
+      "id": "H34",
+      "name": "POISON_VERIFIED_BEATS_TRUST",
+      "status": "INCONCLUSIVE",
+      "mean": 0.079102,
+      "ci95": [
+        0.045928,
+        0.112276
+      ]
+    },
+    {
+      "id": "H35",
+      "name": "POISON_VERIFIED_ADMITS_LESS",
+      "status": "CONFIRMED",
+      "mean": 12.0,
+      "ci95": [
+        12.0,
+        12.0
+      ]
+    },
+    {
+      "id": "H36",
+      "name": "NO_LEAKAGE",
+      "status": "PASS",
+      "mean": null,
+      "ci95": null
+    },
+    {
+      "id": "H37",
+      "name": "OVERFIT_DEV_HIGH",
+      "status": "INFORMATIVE_NULL",
+      "mean": 0.009983,
+      "ci95": [
+        -0.00419,
+        0.024156
+      ]
+    },
+    {
+      "id": "H38",
+      "name": "OVERFIT_SEALED_LOW",
+      "status": "CONFIRMED",
+      "mean": 0.752279,
+      "ci95": [
+        0.730369,
+        0.774189
+      ]
+    },
+    {
+      "id": "H39",
+      "name": "KSR34_RAISES_DEV",
+      "status": "CONFIRMED",
+      "mean": 0.539931,
+      "ci95": [
+        0.519584,
+        0.560278
+      ]
+    },
+    {
+      "id": "H40",
+      "name": "KSR34_NARROWER_TRANSFER_GAP",
+      "status": "NEGATIVE",
+      "mean": -0.102214,
+      "ci95": [
+        -0.139119,
+        -0.065309
+      ]
+    },
+    {
+      "id": "H41",
+      "name": "SALTS_AGREE",
+      "status": "PASS",
+      "mean": null,
+      "ci95": null
+    },
+    {
+      "id": "H42",
+      "name": "DECISION_GRADE",
+      "status": "PASS",
+      "mean": 0.72526,
+      "ci95": [
+        0.704801,
+        0.745719
+      ]
+    },
+    {
+      "id": "H43",
+      "name": "KNOWLEDGE_ACCUMULATES",
+      "status": "CONFIRMED",
+      "mean": 107.9375,
+      "ci95": [
+        107.844584,
+        108.030416
+      ]
+    },
+    {
+      "id": "H44",
+      "name": "META_ADAPTS",
+      "status": "CONFIRMED",
+      "mean": 3.041667,
+      "ci95": [
+        2.983029,
+        3.100305
+      ]
+    }
+  ],
+  "verifier": "KSR-34 offline verification: 169/169 checks passed",
+  "tamper": "13/13",
+  "analysis_correction": "D1 (see bundle)",
+  "model_calls": 0,
+  "api_usd": 0.0,
+  "external_reproductions_completed": 0,
+  "limits": [
+    "Constructed permutation substrate; this is not a real customer workload.",
+    "Deterministic agents, not LLM agents; 0 model calls, $0 API.",
+    "One host; two committed salts; no external reviewer and no third-party audit.",
+    "The KSR-34 meta-policy selects among a declared configuration ladder; it does not invent arbitrary code.",
+    "Level E is not established: no independent reproduction, no adversarial external evaluation, no multi-year soak."
+  ]
+}

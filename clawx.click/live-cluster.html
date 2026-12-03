@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 is an AGI–RSI superorganism · Live Cluster</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The live CAIN-42 PBFT cluster: 4 replicas in 3 regions (Atlanta, Los Angeles, Miami). Your browser verifies every Ed25519 quorum signature itself.">
+<link rel="stylesheet" href="/live-cluster.css">
+<meta property="og:title" content="CAIN-42 is an AGI–RSI superorganism · Live Cluster">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The live CAIN-42 PBFT cluster: 4 replicas in 3 regions (Atlanta, Los Angeles, Miami). Your browser verifies every Ed25519 quorum signature itself.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN-42 is an AGI–RSI superorganism · Live Cluster">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The live CAIN-42 PBFT cluster: 4 replicas in 3 regions (Atlanta, Los Angeles, Miami). Your browser verifies every Ed25519 quorum signature itself.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head><body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END --><main>
+<nav><a href="/">home</a><a href="/changelog">changelog</a><a href="#verify">verify</a><a href="#audit">audit</a><a href="#chain">chain</a><a href="#tamper">tamper lab</a><a href="#evidence">fault-test evidence</a></nav>
+<h1>CAIN-42 live multi-region cluster</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p>This is the running <code>cain-mr-01</code> PBFT cluster: <b>4 replicas on 3 hosts in 3 regions</b> (Atlanta, Los Angeles&nbsp;×2, Miami), n=4, f=1, quorum 3. The replicas talk over an encrypted WireGuard mesh. Every number and certificate below comes from the live replicas <b>right now</b>. Your browser checks each Ed25519 signature against the members' public keys, so you don't have to trust this server or its operator.</p>
+<div class="card banner"><b>Scope.</b> Three operators run all three hosts, on one provider (Vultr). Region placement is stated by the operator, not proven cryptographically. Losing the Los Angeles host (2 replicas) stops progress, but nothing unsafe gets committed. Losing Atlanta or Miami does not stop it. There is no hardware attestation. The source code is not published; the build is identified by its git commit hash. This page is read-only: visitors can inspect and verify, not write.</div>
+
+<div class="card"><h2>Live status <span class="mut">(refreshes every 5 s)</span></h2><div id="stat">loading…</div></div>
+
+<div class="card" id="verifycard"><h2 id="verify">Verify a decision on all four replicas</h2>
+<p class="mut">Fetches the COMMIT and PREPARE quorum certificates for one sequence from every replica, verifies every vote signature, and checks that all four replicas hold the same decision.</p>
+<button id="latest">Verify the latest decision</button> or sequence <input aria-label="Decision sequence number" id="seq" class="lc-seq" type="number" min="1"> <button id="pick">Verify</button>
+<p id="vsum" class="big"></p><div id="vout"></div></div>
+
+<div class="card"><h2 id="audit">Continuous audit</h2>
+<p class="mut">Keeps picking random decisions from the cluster's history and re-verifying them on all four replicas until you stop it. You can leave it running.</p>
+<button id="aud">Start continuous audit</button><p id="asum"></p></div>
+
+<div class="card"><h2 id="chain">Walk the whole decision chain</h2>
+<p class="mut">Folds <code>decision_hash(seq) = H(cluster, epoch, seq, digest, parent)</code> from genesis to the head on one replica. Each COMMIT certificate must verify and continue the previous link.</p>
+replica <select aria-label="Replica to walk from genesis" id="walknode"></select> <button id="walk">Walk from genesis</button><p id="wsum"></p></div>
+
+<div class="card"><h2 id="tamper">Tamper lab</h2>
+<p class="mut">The box holds the last real certificate you verified. Pick an attack, or edit the JSON yourself, and see whether verification catches it. A verifier that accepted everything would be worthless. Try to get a modified certificate accepted.</p>
+<div id="tbtns"></div>
+<textarea id="tamperbox" class="lc-tamper" rows="12" placeholder="verify a decision first"></textarea>
+<button id="tedit">Verify my edited certificate</button><p id="tsum" class="big"></p></div>
+
+<div class="card"><h2>What this placement survives</h2>
+<p class="mut">Computed from the actual replica placement, not asserted. It shows how many losses of each fault domain progress survives in the worst case, and which single losses stop it. Crashes never break safety: below a quorum, the cluster refuses to commit.</p>
+<div id="res">loading…</div></div>
+
+<div class="card"><h2>Membership</h2><div id="mem">loading…</div></div>
+
+<div class="card"><h2 id="evidence">Recorded fault-injection run on this cluster</h2>
+<p>We stopped real replicas on their real hosts: Miami down, one Los Angeles replica down, the whole Los Angeles host down (must refuse to commit), and Atlanta plus the primary down (view change). Every resulting certificate is in a signed-vote bundle that you can verify offline with ~400 lines of Python that import nothing from CAIN:</p>
+<p><a id="evlink" href="/evidence/multi-region-cluster-2026-09-26/index.html">multi-region fault-injection evidence</a> · <a href="/evidence/multi-region-cluster-2026-09-26/REPRODUCE.txt">REPRODUCE.txt</a></p></div>
+<script src="/cain-verify-lib.js"></script><script src="/live-cluster.js"></script>
+</main></body></html>

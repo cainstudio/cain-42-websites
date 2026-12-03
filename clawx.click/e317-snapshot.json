@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e317.snapshot.v1",
+ "evolution": "E317",
+ "parent_evolution": "E316",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:20:01Z",
+ "verdict": "OVERLAP_GOVERNED_DENIAL_SUPPORTED",
+ "headline": {
+  "runs": 48,
+  "sets": 24,
+  "k2": {
+   "max_cover": 1.75,
+   "tau": 1.25,
+   "denial_b1": 0.875
+  },
+  "k4": {
+   "max_cover": 2.13,
+   "tau": 2.26,
+   "denial_b1": 0.5326,
+   "jaccard": 0.0335
+  },
+  "forgery_at_min_k4": 0.25,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_overlap_exists": "SUPPORTED",
+  "H2_one_lie_beats_one_over_k": "SUPPORTED",
+  "H3_hitting_number_below_k": "SUPPORTED",
+  "H4_denial_equals_max_cover_over_k": "SUPPORTED",
+  "H5_forgery_price_unchanged": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "finding": {
+  "statement": "E316's 1/k denial law assumes a lie hits at most one certificate. The certificates are not independent: a single lie denies every certificate containing its row, so the true one-lie denial is max_cover/k and the guaranteed-denial cost is the family's hitting number tau <= k, not k.",
+  "mean_max_cover_k4": 2.13,
+  "mean_tau_k4": 2.261,
+  "mean_denial_b1_k4": 0.5326,
+  "mean_jaccard_k4": 0.0335,
+  "overlap_fraction": 1.0
+ },
+ "seal": "OMEGA-000000280",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "a4d96243fe8838ca7c80c5b025040837ddeda030fe21ad0da9512e8a7f15dd2b",
+ "bundle": "https://clawx.click/evidence/e317-hitting-number-2026-11-25/",
+ "verifier_checks": "41/41",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; E306 identification and certificate engines pinned by SHA-256",
+  "the certificates come from the same learner and are deliberately not disjoint; E317 measures that overlap rather than removing it",
+  "the denial price is combinatorial given the published row sets; it assumes the verifier audits one certificate uniformly and the attacker may place a lie at any row",
+  "the attacker knows the certificate row sets (they are the public certificates); it does not need to know which certificate will be audited",
+  "forgery is priced per certificate and is not reduced by overlap in this design",
+  "6 worlds per grammar per salt; 48 runs; up to 4 certificates per run; one host; 0 model calls",
+  "truth is used only for scoring and to compute the per-certificate contamination",
+  "external reviewer NOT OBTAINED; same team wrote worlds, certificates, attacker model and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence"
+ ]
+}

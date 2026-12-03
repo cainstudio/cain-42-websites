@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.man.snapshot.v1",
+ "evolution": "MAN",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T21:22:12Z",
+ "verdict": "NOT_SUPPORTED",
+ "finding": "A manifest fixes the denominator; only admission fixes the race. A full manifest gives 2.0% / 3.5% false promotion and error 0.076. Half coverage with every candidate still competing gives 19.0% / 20.0% — worse than no manifest — while gating to manifested candidates gives 5.5% / 4.0% and costs 19.0 points of correct promotion. A forged manifest declares on 62.0% / 67.0% and is flagged in every campaign. H3 missed by 0.5 points; the verdict is NOT_SUPPORTED.",
+ "headline": {
+  "arms": 7,
+  "campaigns": 200,
+  "salts": 2,
+  "declared_fp_s1": 0.135,
+  "declared_fp_s2": 0.15,
+  "manifest_fp_s1": 0.02,
+  "manifest_fp_s2": 0.035,
+  "mixed_fp_s1": 0.19,
+  "mixed_fp_s2": 0.2,
+  "gated_fp_s1": 0.055,
+  "gated_fp_s2": 0.04,
+  "manifest_error_s1": 0.075528,
+  "memory_entries": 2600,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_manifest_restores_the_denominator": "SUPPORTED",
+  "H2_partial_compliance_does_not_degrade_gracefully": "SUPPORTED",
+  "H3_gating_helps_but_is_not_coverage": "NOT_SUPPORTED",
+  "H4_gating_costs_capability": "SUPPORTED",
+  "H5_a_forged_manifest_is_flagged": "SUPPORTED",
+  "H6_integrity_and_no_authority": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000823",
+ "seal_number": 823,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "cd004503a3d1306106e140bee07d6b764b5c209af23187ccd84849f38732ce92",
+ "bundle": "https://clawx.click/evidence/man-trial-manifest-2026-11-29/",
+ "verifier_checks": "78/78",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED"
+}

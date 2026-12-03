@@ -1,0 +1,245 @@
+{
+ "schema": "cain42.rsi.final_snapshot.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-12-01T03:19:18Z",
+ "studies": [
+  {
+   "id": "MGT-1",
+   "bundle": "mgt-materiality-gate-2026-12-01",
+   "claim": "the SESOI boundary was the gate's null hypothesis; a guarded materiality test restores capability",
+   "seal": "OMEGA-000001333",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "1857583a4e063630efeb50f79c1f0372c0123c0941bc7fdb1d250dcd0219f7b6",
+   "bundle_url": "https://clawx.click/evidence/mgt-materiality-gate-2026-12-01/",
+   "verdict": "MATERIALITY_GATE_REPAIRED",
+   "hypotheses": "20/20",
+   "model_calls": 0,
+   "external_review": "NOT_OBTAINED"
+  },
+  {
+   "id": "RDL-1",
+   "bundle": "rdl-depth-ladder-2026-12-01",
+   "claim": "functional recursion depth saturates at the mechanism-ladder size",
+   "seal": "OMEGA-000001338",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "522fc857174db516aab6ce8fe8df380b340e34de4b6f107a184f57ee15c12f04",
+   "bundle_url": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/",
+   "verdict": "DEPTH_SATURATES_AT_LADDER_SIZE",
+   "hypotheses": "9/9",
+   "model_calls": 0,
+   "external_review": "NOT_OBTAINED"
+  },
+  {
+   "id": "MAL-1",
+   "bundle": "mal-mechanism-library-2026-12-01",
+   "claim": "growing the library raises functional depth, and dev admission produces measured redundancy",
+   "seal": "OMEGA-000001345",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "d265026b2252b11a1e7c6e24e01de5efde8bfc60c13393920e5701ea93622e0e",
+   "bundle_url": "https://clawx.click/evidence/mal-mechanism-library-2026-12-01/",
+   "verdict": "MECHANISM_LIBRARY_RAISES_FUNCTIONAL_DEPTH",
+   "hypotheses": "11/11",
+   "model_calls": 0,
+   "external_review": "NOT_OBTAINED"
+  },
+  {
+   "id": "LRL-1",
+   "bundle": "lrl-lineage-relay-2026-12-01",
+   "claim": "a capability crosses lineages through a governed record and enables a further capability",
+   "seal": "OMEGA-000001365",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "fbd56a2e7035e17be74cc834e3c0261f454b1f89c2bf0fe4e72c590b5a1f9df7",
+   "bundle_url": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/",
+   "verdict": "CROSS_LINEAGE_RELAY_SUPPORTED",
+   "hypotheses": "12/12",
+   "model_calls": 0,
+   "external_review": "NOT_OBTAINED"
+  },
+  {
+   "id": "LEV-E1",
+   "bundle": "leve-evaluation-repair-compounding-2026-12-01",
+   "claim": "the evaluation repair produces a better next generation at a matched budget",
+   "seal": "OMEGA-000001484",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "25f66a9598743dd393fd17d88eeb7b2c182dd6bf60a23d87b14c8259b8936f69",
+   "bundle_url": "https://clawx.click/evidence/leve-evaluation-repair-compounding-2026-12-01/",
+   "verdict": "LEVEL_E_COMPOUNDING_SUPPORTED",
+   "hypotheses": "12/12",
+   "model_calls": 0,
+   "external_review": "NOT_OBTAINED"
+  },
+  {
+   "id": "LEV-E2",
+   "bundle": "leve2-six-generations-2026-12-01",
+   "claim": "six generations compound in the first two steps and then plateau; guidance did not replicate",
+   "seal": "OMEGA-000001508",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "b757c0858b7bd54b9f728fdb53f04f087be8f20d808ae980eca828b2264905c0",
+   "bundle_url": "https://clawx.click/evidence/leve2-six-generations-2026-12-01/",
+   "verdict": "NOT_SUPPORTED",
+   "hypotheses": "11/12",
+   "model_calls": 0,
+   "external_review": "NOT_OBTAINED"
+  },
+  {
+   "id": "RSI-AUDIT-1",
+   "bundle": "rsi-evidence-audit-2026-12-01",
+   "claim": "the RSI record was audited, deduplicated and reconciled across the three sites",
+   "seal": "OMEGA-000001495",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "e51f9784332f60860ef77f4523fae8c6cda76d337c12562a3b45f2d5ea41b35d",
+   "bundle_url": "https://clawx.click/evidence/rsi-evidence-audit-2026-12-01/",
+   "verdict": "AUDIT_COMPLETE",
+   "hypotheses": "14/15 squares reconciled",
+   "model_calls": 0,
+   "external_review": "NOT_OBTAINED"
+  }
+ ],
+ "strongest_capability": {
+  "id": "LEV-E1",
+  "claim": "a repaired evaluation rule produces a better next generation at a matched budget: 0.05/0.025 -> 0.425/0.500, paired +0.375/+0.475 CONFIRMED, oracle 1.0",
+  "limit": "one mechanism, one constructed world, no external replication; the oracle gap is large"
+ },
+ "most_important_limitation": "zero external reproductions: every result is a same-team clean-copy verification, so no independent confirmation is claimed",
+ "acceptance_criteria": [
+  {
+   "criterion": "A. reconciled RSI evidence inventory",
+   "status": "PASS",
+   "evidence": "102 records deduplicated; 73 experiments, 24 replications, 5 verification records; three-site record divergence found and repaired"
+  },
+  {
+   "criterion": "B. recursive discovery architecture",
+   "status": "PARTIAL",
+   "evidence": "a multi-generation campaign engine, lineage record and standalone verifiers exist; the 12-role organism of the directive is not built"
+  },
+  {
+   "criterion": "C. working multi-generational framework",
+   "status": "PASS",
+   "evidence": "LEV-E2 runs six generations with per-generation states and marginals"
+  },
+  {
+   "criterion": "D. preregistered Level E campaign",
+   "status": "PASS",
+   "evidence": "LEV-E1 and LEV-E2 are preregistered and sealed; LEV-E1 supports the step, LEV-E2 adds the trajectory"
+  },
+  {
+   "criterion": "E. compute-matched comparatives",
+   "status": "PARTIAL",
+   "evidence": "same cap and worlds for every arm; oracle and random controls; the seven-arm A-G design is not run"
+  },
+  {
+   "criterion": "F. fresh held-out evaluations",
+   "status": "PARTIAL",
+   "evidence": "fresh salts and held-out worlds; no independent implementation"
+  },
+  {
+   "criterion": "G. cross-lineage / cross-domain",
+   "status": "PARTIAL",
+   "evidence": "LRL-1 demonstrates a relay with a computed closure; no cross-domain transfer"
+  },
+  {
+   "criterion": "H. adversarial verification",
+   "status": "PARTIAL",
+   "evidence": "tamper suites (8/8, 9/9, 16/16, 23/23) and redundancy controls; not the full 17-attack suite"
+  },
+  {
+   "criterion": "I. standalone reproduction packages",
+   "status": "PASS for tooling, BLOCKED for independence",
+   "evidence": "every bundle ships a verifier that imports no CAIN code; 0 external reproductions"
+  },
+  {
+   "criterion": "J. synchronized public evidence",
+   "status": "PASS",
+   "evidence": "15 squares and rsi-record identical across the three sites at publication time"
+  },
+  {
+   "criterion": "K. machine-readable final report",
+   "status": "PASS",
+   "evidence": "FINAL_REPORT.json (this document)"
+  },
+  {
+   "criterion": "L. next-generation roadmap",
+   "status": "PASS",
+   "evidence": "see roadmap"
+  }
+ ],
+ "bottlenecks": [
+  {
+   "rank": 1,
+   "bottleneck": "mechanism supply",
+   "evidence": "MAL-1: 3 of 6 declared mechanisms were redundant on held-out; LEV-E2 plateaus once the library is exhausted"
+  },
+  {
+   "rank": 2,
+   "bottleneck": "no external reproduction",
+   "evidence": "0 attestations; all verification is same-team clean-copy"
+  },
+  {
+   "rank": 3,
+   "bottleneck": "construction dependence",
+   "evidence": "every experiment is a constructed microcosm with a designed generator"
+  },
+  {
+   "rank": 4,
+   "bottleneck": "weak admission rule",
+   "evidence": "MAL-1: dev-only admission admitted mechanisms that add nothing; no acceptance-gated admission study yet"
+  },
+  {
+   "rank": 5,
+   "bottleneck": "statistical power of contrasts",
+   "evidence": "RSD-1: 80% of the earlier row-level record was underpowered at a 5-point SESOI"
+  }
+ ],
+ "roadmap": [
+  {
+   "order": 1,
+   "experiment": "LIB-1 mechanism admission with an independent acceptance split",
+   "question": "does holdout-gated admission admit fewer redundant mechanisms than dev-gated admission, at equal or better held-out value?",
+   "why": "MAL-1 and LEV-E2 both locate the constraint in the library, not the ordering",
+   "status": "PROPOSED (preregistration not yet frozen)"
+  },
+  {
+   "order": 2,
+   "experiment": "XDOM-1 cross-domain transfer of a verified capability",
+   "question": "does a capability admitted in one constructed domain survive a structurally different domain?",
+   "why": "LRL-1 is within one substrate; XLT-1 failed on near transfer",
+   "status": "PROPOSED"
+  },
+  {
+   "order": 3,
+   "experiment": "EXT-1 external reproduction of LEV-E1 by an independent investigator",
+   "question": "does the LEV-E1 result reproduce outside the team?",
+   "why": "the only remaining path to an independent claim",
+   "status": "BLOCKED on an external reviewer"
+  }
+ ],
+ "audit": {
+  "counts": {
+   "bundles_found_in_seal_index": 101,
+   "bundles_missing_from_seal_index": 0,
+   "distinct_evidence_urls": 102,
+   "distinct_experiments": 73,
+   "distinct_families": 11,
+   "distinct_square_bundles": 14,
+   "negative_or_partial": 15,
+   "records": 102,
+   "records_with_seal_field": 6,
+   "replications": 24,
+   "sealed_records": 6,
+   "shared_evidence_urls": 0,
+   "square_root_mismatch": 0,
+   "square_root_not_recorded": 3,
+   "squares": 15,
+   "squares_reconciled": 14,
+   "supported_or_confirmed": 43,
+   "unsealed_records": 96,
+   "verdict_unstated": 2,
+   "verification_records": 5
+  },
+  "record_surfaces_identical": true,
+  "served_squares_identical": true,
+  "squares_reconciled": 14
+ },
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0
+}

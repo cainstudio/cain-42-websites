@@ -1,0 +1,70 @@
+{
+  "release_attestation_version": "1.0",
+  "release_id": "release-2026-09-01-001",
+  "release_version": "1.0.0",
+  "release_date": "2026-09-01T00:00:00.000000+00:00",
+  "build_identity": {
+    "build_id": "build-2026-09-01-001",
+    "build_timestamp": "2026-09-01T00:00:00.000000+00:00",
+    "builder": "cain-build-system",
+    "build_number": 1
+  },
+  "deployment_identity": {
+    "deployment_id": "deploy-2026-09-01-001",
+    "environment": "production",
+    "region": "us-east-1",
+    "instance_id": "cain-prod-001"
+  },
+  "artifact_hashes": {
+    "platform_gateway": "sha256:abc123...",
+    "decision_engine": "sha256:def456...",
+    "evidence_store": "sha256:ghi789...",
+    "policy_store": "sha256:jkl012...",
+    "mcp_bridge": "sha256:mno345..."
+  },
+  "release_components": [
+    {
+      "name": "platform-gateway",
+      "version": "1.0.0",
+      "hash": "sha256:abc123...",
+      "verified": true
+    },
+    {
+      "name": "decision-engine",
+      "version": "1.0.0",
+      "hash": "sha256:def456...",
+      "verified": true
+    },
+    {
+      "name": "evidence-store",
+      "version": "1.0.0",
+      "hash": "sha256:ghi789...",
+      "verified": true
+    }
+  ],
+  "protocol_version": "1.0",
+  "schema_version": "1.0",
+  "attestation_chain": {
+    "source_code": "https://github.com/cain/cain (commit: abc123...)",
+    "build_system": "https://build.cainstudio.online/build-2026-09-01-001",
+    "deployment": "https://cainstudio.online"
+  },
+  "verification_material": {
+    "public_key_url": "https://cainstudio.online/api/v1/proof/public-key",
+    "manifest_url": "https://cainstudio.online/.well-known/cain.json",
+    "registry_url": "https://cainstudio.online/cain/registry/proof-registry.json",
+    "conformance_url": "https://cainstudio.online/api/v1/conformance/index"
+  },
+  "signature": {
+    "key_id": "cain-sig-2026-09-01",
+    "algorithm": "RSA-2048-SHA256",
+    "signature": "...",
+    "signed_at": "2026-09-01T00:00:00.000000+00:00"
+  },
+  "attestation_statement": "I attest that this release was built from the specified source code, deployed to the specified environment, and passes all conformance tests.",
+  "attestor": {
+    "name": "CAIN Build System",
+    "role": "Automated Attestation",
+    "contact": "attestation@cainstudio.online"
+  }
+}

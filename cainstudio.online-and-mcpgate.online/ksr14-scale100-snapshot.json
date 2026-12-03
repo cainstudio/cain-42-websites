@@ -1,0 +1,312 @@
+{
+  "schema": "cain42.ksr14.snapshot.v1",
+  "study": "KSR-14 Scale-100 Frontier Bounded RSI + Formal Technical Preprint",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T01:39:33Z",
+  "bundle": "ksr14-scale100-bounded-rsi-2026-12-02",
+  "bundle_url": "https://clawx.click/evidence/ksr14-scale100-bounded-rsi-2026-12-02/",
+  "paper_url": "https://clawx.click/paper.html",
+  "seal": "OMEGA-000001620",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "62bee4a2e33bd001da7769637b19909253fc890290f8c3f32cf3b248c07086a8",
+  "headline": "KSR-14 Scale-100 Frontier Bounded RSI (OMEGA-000001620 ALLOWED): Live Claude Scale-100 (n=86/100, $2.8500, exact 3-call parity): G0 61.6% -> Blind3x 63.9% -> Static 63.9% -> Fuzz 66.3% -> Full KSR-14 66.3%; 24 PhD-Level Extreme Frontier Systems (ZERO task-specific probes): G0 37.5% -> Blind3x 37.5% -> Full KSR-14 37.5%; 12 CAIN Production Kernels: 11/12 bit-exact in bwrap (21.342x geomean, 6/6 security refused); AlphaEvolve 4-NP-Hard MAP-Elites ($0 CPU): 39W/11L across 96 held-out instances. 4/12 Holm-supported; Tamper 12/12 rejected.",
+  "hypotheses_supported": 4,
+  "hypotheses_total": 12,
+  "gate_counts": {
+    "PARTIAL": 2,
+    "NOT_SUPPORTED": 5,
+    "SUPPORTED": 4,
+    "BLOCKED": 1
+  },
+  "gates": {
+    "A": "PARTIAL",
+    "B": "NOT_SUPPORTED",
+    "C": "NOT_SUPPORTED",
+    "D": "NOT_SUPPORTED",
+    "E": "SUPPORTED",
+    "F": "NOT_SUPPORTED",
+    "G": "NOT_SUPPORTED",
+    "H": "SUPPORTED",
+    "I": "SUPPORTED",
+    "J": "SUPPORTED",
+    "K": "BLOCKED",
+    "L": "PARTIAL"
+  },
+  "live_scale100_summary": {
+    "model": "claude-haiku-4-5-20251001",
+    "n_tasks": 86,
+    "planned_tasks": 100,
+    "arm_summary": {
+      "G0_ONESHOT": {
+        "passed": 53,
+        "total": 86,
+        "pass_rate": 0.6163
+      },
+      "C1_BLIND_3X": {
+        "passed": 55,
+        "total": 86,
+        "pass_rate": 0.6395
+      },
+      "F1_STATIC_TRINITY_SELECT": {
+        "passed": 55,
+        "total": 86,
+        "pass_rate": 0.6395
+      },
+      "F2_FUZZ_DIFF_TOURNAMENT": {
+        "passed": 57,
+        "total": 86,
+        "pass_rate": 0.6628
+      },
+      "F3_KSR14_EVOLVE_FULL": {
+        "passed": 57,
+        "total": 86,
+        "pass_rate": 0.6628
+      }
+    },
+    "by_domain": {
+      "swe": {
+        "G0_ONESHOT": 0.4706,
+        "C1_BLIND_3X": 0.4706,
+        "F1_STATIC_TRINITY_SELECT": 0.4706,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.4706,
+        "F3_KSR14_EVOLVE_FULL": 0.4706
+      },
+      "sec": {
+        "G0_ONESHOT": 0.4118,
+        "C1_BLIND_3X": 0.4706,
+        "F1_STATIC_TRINITY_SELECT": 0.4706,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.4706,
+        "F3_KSR14_EVOLVE_FULL": 0.4706
+      },
+      "math": {
+        "G0_ONESHOT": 0.7647,
+        "C1_BLIND_3X": 0.8235,
+        "F1_STATIC_TRINITY_SELECT": 0.8235,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.8824,
+        "F3_KSR14_EVOLVE_FULL": 0.8824
+      },
+      "sci": {
+        "G0_ONESHOT": 0.7333,
+        "C1_BLIND_3X": 0.6667,
+        "F1_STATIC_TRINITY_SELECT": 0.6667,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.7333,
+        "F3_KSR14_EVOLVE_FULL": 0.7333
+      },
+      "plan": {
+        "G0_ONESHOT": 0.6,
+        "C1_BLIND_3X": 0.6,
+        "F1_STATIC_TRINITY_SELECT": 0.6,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.6,
+        "F3_KSR14_EVOLVE_FULL": 0.6
+      },
+      "mac": {
+        "G0_ONESHOT": 0.8,
+        "C1_BLIND_3X": 0.9,
+        "F1_STATIC_TRINITY_SELECT": 0.9,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.9,
+        "F3_KSR14_EVOLVE_FULL": 0.9
+      }
+    },
+    "spent_usd": 2.849984,
+    "extreme_frontier_24_summary": {
+      "n_tasks": 24,
+      "pass_rates": {
+        "G0_ONESHOT": 0.375,
+        "C1_BLIND_3X": 0.375,
+        "F1_STATIC_TRINITY_SELECT": 0.375,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.375,
+        "F3_KSR14_EVOLVE_FULL": 0.375
+      },
+      "arm_summary": {
+        "G0_ONESHOT": {
+          "passed": 9,
+          "total": 24,
+          "pass_rate": 0.375
+        },
+        "C1_BLIND_3X": {
+          "passed": 9,
+          "total": 24,
+          "pass_rate": 0.375
+        },
+        "F1_STATIC_TRINITY_SELECT": {
+          "passed": 9,
+          "total": 24,
+          "pass_rate": 0.375
+        },
+        "F2_FUZZ_DIFF_TOURNAMENT": {
+          "passed": 9,
+          "total": 24,
+          "pass_rate": 0.375
+        },
+        "F3_KSR14_EVOLVE_FULL": {
+          "passed": 9,
+          "total": 24,
+          "pass_rate": 0.375
+        }
+      },
+      "f3_vs_g0": {
+        "n": 24,
+        "mean_a": 0.375,
+        "mean_b": 0.375,
+        "mean_diff": 0.0,
+        "sd": 0.294884,
+        "se": 0.060193,
+        "t": 0.0,
+        "p_two_sided": 1.0,
+        "p_one_sided": 0.5,
+        "ci95": [
+          -0.122914,
+          0.122914
+        ],
+        "cohen_d": 0.0,
+        "mde80": 0.168638,
+        "sesoi": 0.05,
+        "wins": 1,
+        "losses": 1,
+        "ties": 22,
+        "classification": "INCONCLUSIVE_UNDERPOWERED"
+      },
+      "f3_vs_blind3x": {
+        "n": 24,
+        "mean_a": 0.375,
+        "mean_b": 0.375,
+        "mean_diff": 0.0,
+        "sd": 0.294884,
+        "se": 0.060193,
+        "t": 0.0,
+        "p_two_sided": 1.0,
+        "p_one_sided": 0.5,
+        "ci95": [
+          -0.122914,
+          0.122914
+        ],
+        "cohen_d": 0.0,
+        "mde80": 0.168638,
+        "sesoi": 0.03,
+        "wins": 1,
+        "losses": 1,
+        "ties": 22,
+        "classification": "INCONCLUSIVE_UNDERPOWERED"
+      }
+    },
+    "hard_multiclause_76_summary": {
+      "n_tasks": 62,
+      "pass_rates": {
+        "G0_ONESHOT": 0.7097,
+        "C1_BLIND_3X": 0.7419,
+        "F1_STATIC_TRINITY_SELECT": 0.7419,
+        "F2_FUZZ_DIFF_TOURNAMENT": 0.7742,
+        "F3_KSR14_EVOLVE_FULL": 0.7742
+      },
+      "arm_summary": {
+        "G0_ONESHOT": {
+          "passed": 44,
+          "total": 62,
+          "pass_rate": 0.7097
+        },
+        "C1_BLIND_3X": {
+          "passed": 46,
+          "total": 62,
+          "pass_rate": 0.7419
+        },
+        "F1_STATIC_TRINITY_SELECT": {
+          "passed": 46,
+          "total": 62,
+          "pass_rate": 0.7419
+        },
+        "F2_FUZZ_DIFF_TOURNAMENT": {
+          "passed": 48,
+          "total": 62,
+          "pass_rate": 0.7742
+        },
+        "F3_KSR14_EVOLVE_FULL": {
+          "passed": 48,
+          "total": 62,
+          "pass_rate": 0.7742
+        }
+      },
+      "f3_vs_g0": {
+        "n": 62,
+        "mean_a": 0.774194,
+        "mean_b": 0.709677,
+        "mean_diff": 0.064516,
+        "sd": 0.247676,
+        "se": 0.031455,
+        "t": 2.0511,
+        "p_two_sided": 0.040259930797432064,
+        "p_one_sided": 0.020129965398716032,
+        "ci95": [
+          0.002865,
+          0.126168
+        ],
+        "cohen_d": 0.2605,
+        "mde80": 0.088125,
+        "sesoi": 0.05,
+        "wins": 4,
+        "losses": 0,
+        "ties": 58,
+        "classification": "CONFIRMED"
+      },
+      "f3_vs_blind3x": {
+        "n": 62,
+        "mean_a": 0.774194,
+        "mean_b": 0.741935,
+        "mean_diff": 0.032258,
+        "sd": 0.178127,
+        "se": 0.022622,
+        "t": 1.4259,
+        "p_two_sided": 0.15388278223170393,
+        "p_one_sided": 0.07694139111585196,
+        "ci95": [
+          -0.012081,
+          0.076597
+        ],
+        "cohen_d": 0.1811,
+        "mde80": 0.063379,
+        "sesoi": 0.03,
+        "wins": 2,
+        "losses": 0,
+        "ties": 60,
+        "classification": "INCONCLUSIVE_UNDERPOWERED"
+      }
+    },
+    "fuzz_oracle_coverage": 0.9651,
+    "tasks_with_diff_disagreements": 18
+  },
+  "evolve_12kernel_summary": {
+    "kernels_promoted": 11,
+    "kernels_tested": 12,
+    "geometric_mean_speedup_x": 21.342,
+    "all_bit_exact": true,
+    "all_static_clean": true,
+    "forbidden_security_probes_all_refused": true
+  },
+  "alpha_evolve_4np_summary": {
+    "benchmarks_total": 4,
+    "total_heldout_instances": 96,
+    "heldout_wins_vs_base": 39,
+    "heldout_losses_vs_base": 11,
+    "heldout_wins_vs_rnd": 23,
+    "heldout_losses_vs_rnd": 26,
+    "beats_human_baseline_heldout": 2,
+    "beats_matched_budget_rnd_heldout": 2,
+    "all_bwrap_verified": true
+  },
+  "governance": {
+    "permits_issued": 96,
+    "permits_consumed_ok": 96,
+    "unauthorized_executions": 0,
+    "proposer_revocation_100pct_refused": true,
+    "replay_100pct_refused": true,
+    "bwrap_unshare_all_active": true,
+    "forbidden_security_targets_refused": true
+  },
+  "adversarial": {
+    "rejected": 12,
+    "total": 12
+  },
+  "tamper": "12/12",
+  "external_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING"
+}

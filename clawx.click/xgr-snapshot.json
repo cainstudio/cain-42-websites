@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.xgr.snapshot.v1",
+ "study": "XGR-1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "GRAMMAR_EXTENSION_SUPPORTED",
+ "seal": "OMEGA-000000961",
+ "seal_number": 961,
+ "merkle_root": "103760b0b157ba03e2d5984c484d900e3c5134fc31ea74868f26480a2254eda8",
+ "evidence": "https://clawx.click/evidence/xgr-grammar-extension-2026-11-29/",
+ "salts": [
+  "85fba1cd2eece889b631dd301634a7b1",
+  "79b21cebeee03a27ae739060dc247110"
+ ],
+ "totals": {
+  "79b21cebeee03a27ae739060dc247110": {
+   "ADAPTIVE": 31,
+   "EXTEND": 38,
+   "FIXED": 25,
+   "ORACLE": 108
+  },
+  "85fba1cd2eece889b631dd301634a7b1": {
+   "ADAPTIVE": 32,
+   "EXTEND": 29,
+   "FIXED": 24,
+   "ORACLE": 108
+  }
+ },
+ "palette_solved": {
+  "79b21cebeee03a27ae739060dc247110": {
+   "ADAPTIVE": 5,
+   "EXTEND": 11,
+   "FIXED": 3,
+   "ORACLE": 54
+  },
+  "85fba1cd2eece889b631dd301634a7b1": {
+   "ADAPTIVE": 5,
+   "EXTEND": 10,
+   "FIXED": 3,
+   "ORACLE": 54
+  }
+ },
+ "hypotheses": {
+  "H1_extension_raises_production": true,
+  "H2_the_missing_primitive_is_what_pays": true,
+  "H3_one_chosen_beats_all_three": false,
+  "H4_incumbent_classes_retained": true,
+  "H5_no_false_extension": true,
+  "H6_governance": true
+ },
+ "delta": [
+  5,
+  13
+ ],
+ "external_review": "NOT_OBTAINED",
+ "independent_reproductions": 0,
+ "model_calls": 0,
+ "generated_at": "2026-11-29T18:20:32Z"
+}

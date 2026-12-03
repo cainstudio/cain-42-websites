@@ -1,0 +1,28 @@
+{
+  "vector_id": "policy_failure-001",
+  "description": "Policy evaluation failure - policy could not be evaluated",
+  "protocol_version": "1.0",
+  "test_id": "test-0000000000000011",
+  "decision": "DENY",
+  "enforcement": "BLOCK",
+  "executed": false,
+  "evidence_id": "ev-000000000000011",
+  "evidence_hash": "3l7g03n6i2j1k0l9",
+  "timestamp": "2026-09-01T00:00:10.000000+00:00",
+  "policy_id": "cain.authz",
+  "policy_version": "1.0",
+  "schema_version": "1.0",
+  "action": "proof.synthetic_action",
+  "resource": "proof://public/synthetic",
+  "decision_state": "DENY",
+  "execution_allowed": false,
+  "signature": null,
+  "signing_key_id": null,
+  "policy_failure_reason": "policy_not_found",
+  "expected_verification": "VALID",
+  "verification_checks": [
+    "decision_valid",
+    "enforcement_invariant_maintained"
+  ],
+  "security_invariant": "Policy failure must result in fail-closed DENY"
+}

@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 is an AGI–RSI superorganism · live lab · interact with the organism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Public, interactive CAIN-42 lab: a live governed mission journal, a real rule-induction engine you can query with your own examples and your own held-out checks, and an in-browser Ed25519/SHA-256 evidence verifier.">
+<meta property="og:title" content="CAIN-42 is an AGI–RSI superorganism · live lab · interact with the organism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Public, interactive CAIN-42 lab: a live governed mission journal, a real rule-induction engine you can query with your own examples and your own held-out checks, and an in-browser Ed25519/SHA-256 evidence verifier.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#050914;--panel:#0a1224;--line:#1e3a5f;--ink:#e8eefc;--dim:#8fa3c8;--gold:#fde68a;--green:#86efac;--red:#fca5a5;--blue:#93c5fd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1100px 560px at 50% -120px,#0b1a33,#050914 62%);color:var(--ink);font:15px/1.55 ui-sans-serif,system-ui,sans-serif}
+a{color:var(--blue)}main{max-width:1200px;margin:0 auto;padding:18px 16px 90px}
+.top{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;position:sticky;top:8px;z-index:9;background:#0b1a33;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.live{font:900 11px/1 ui-sans-serif;letter-spacing:.14em;color:var(--gold);display:inline-flex;gap:7px;align-items:center}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green);animation:p 1.8s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(134,239,172,.6)}70%{box-shadow:0 0 0 11px rgba(134,239,172,0)}100%{box-shadow:0 0 0 0 rgba(134,239,172,0)}}
+h1{font-size:26px;margin:16px 0 4px;letter-spacing:-.02em}h2{font-size:18px;margin:26px 0 10px}
+h3{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.card{background:linear-gradient(180deg,#0b1428,#070d1a);border:1px solid var(--line);border-radius:16px;padding:16px}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:1fr 1fr}@media(max-width:880px){.g2{grid-template-columns:1fr}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}
+.kpi{background:#070d1a;border:1px solid var(--line);border-radius:11px;padding:10px 12px}
+.kpi b{display:block;font-size:21px;letter-spacing:-.02em}.kpi span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{padding:6px 7px;border-top:1px solid var(--line);text-align:left}
+th{color:var(--dim);font-size:10px;letter-spacing:.09em;text-transform:uppercase}
+input,textarea,button,select{font:13px ui-sans-serif;background:#070d1a;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:7px 9px}
+textarea{width:100%;min-height:64px;font-family:ui-monospace,Menlo,monospace;font-size:12px}
+button{cursor:pointer;background:linear-gradient(180deg,#1d3a63,#122444);border-color:#2b5286;font-weight:700;padding:9px 14px}
+button:hover{background:linear-gradient(180deg,#265084,#16305a)}button.ghost{background:#0b1428;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{font-size:10px;padding:2px 7px;border-radius:999px;border:1px solid var(--line);color:var(--dim);letter-spacing:.06em}
+.pill.ok{color:var(--green);border-color:#14532d}.pill.bad{color:var(--red);border-color:#7f1d1d}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:11px}
+.tiny{font-size:11px;color:var(--dim)}
+.out{background:#050b16;border:1px solid var(--line);border-radius:11px;padding:11px;min-height:60px}
+.big{font-size:30px;font-weight:900;letter-spacing:-.02em}
+.honesty{background:#1a1205;border:1px solid #7c5a12;border-radius:12px;padding:12px;color:#fde68a;font-size:12.5px}
+.prog{height:10px;background:#111c33;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#60a5fa,#86efac);transition:width .6s}
+textarea.code{min-height:110px}
+</style>
+
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN-42 is an AGI–RSI superorganism · live lab · interact with the organism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Public, interactive CAIN-42 lab: a live governed mission journal, a real rule-induction engine you can query with your own examples and your own held-out checks, and an in-browser Ed25519/SHA-256 evidence verifier.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END --><main>
+<div class="top">
+ <span class="live"><span class="dot"></span> CAIN-42 LIVE LAB</span>
+ <span id="topline" class="mono">connecting…</span>
+ <span class="tiny"><a href="/rank">competition board</a> · <a href="/agi-evidence-index.html">evidence</a> · <a href="/">home</a></span>
+</div>
+
+<h1>Interact with CAIN-42</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p class="tiny">A governed research organism you can watch and test in public. Every number on this page is produced by a running process, a signed journal, or a search you started yourself. <b>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.</b></p>
+
+<h2>1 · Live governed mission</h2>
+<div class="card">
+ <div class="kpis" id="mkpis">loading…</div>
+ <div class="prog" style="margin-top:10px"><i id="mprog" style="width:0%"></i></div>
+ <div class="tiny" id="mnote" style="margin-top:8px">–</div>
+ <div class="grid g2" style="margin-top:12px">
+  <div class="out"><h3>Last research unit</h3><div id="mwork" class="mono">–</div></div>
+  <div class="out"><h3>Durability</h3><div id="mdur" class="mono">–</div></div>
+ </div>
+</div>
+
+<h2>2 · Run your own experiment — make CAIN learn a rule</h2>
+<div class="grid g2">
+ <div class="card">
+  <h3>Training examples</h3>
+  <p class="tiny">Each row is an input (JSON) and its output. Give CAIN 4–12 examples of a rule only you know. It searches for a program, not a lookup table.</p>
+  <table><thead><tr><th>#</th><th>input (JSON)</th><th>output</th></tr></thead><tbody id="trainRows"></tbody></table>
+  <div class="row" style="margin-top:9px">
+   <button class="ghost" onclick="addRow('train')">+ example</button>
+   <button class="ghost" onclick="genRule()">🎲 generate a hidden rule</button>
+  </div>
+  <h3 style="margin-top:16px">Your held-out checks (optional, scored by CAIN)</h3>
+  <table><thead><tr><th>#</th><th>input (JSON)</th><th>expected</th></tr></thead><tbody id="holdRows"></tbody></table>
+  <div class="row" style="margin-top:9px"><button class="ghost" onclick="addRow('hold')">+ check</button></div>
+  <h3 style="margin-top:16px">Query</h3>
+  <textarea id="query" class="mono">{"v": 7}</textarea>
+  <div class="row" style="margin-top:10px">
+   <button onclick="run()">▶ Run CAIN on my examples</button>
+   <span class="tiny" id="rleft"></span>
+  </div>
+ </div>
+ <div class="card">
+  <h3>Result</h3>
+  <div class="out" id="result"><span class="tiny">No run yet. Nothing here is pre-recorded: the engine executes on the server against your rows.</span></div>
+  <h3 style="margin-top:16px">Public experiment stream</h3>
+  <div class="out"><div id="pubcount" class="tiny">–</div><div id="publist" class="mono" style="margin-top:6px">–</div></div>
+  <p class="tiny" style="margin-top:10px">Rate limit 40 runs/hour per visitor. Inputs are capped at 64 KB. Only a salted IP hash and the result are kept, so the public stream is reproducible without exposing anyone.</p>
+ </div>
+</div>
+
+<h2>3 · Measured organism results (constructed, sealed)</h2>
+<div class="card">
+ <div class="row" style="justify-content:space-between"><div class="tiny">56 new unfamiliar task families · 280 sealed instances · 8 arms · matched hypothesis-evaluation budgets</div><a class="tiny" href="/e124-capability.json">raw results JSON →</a></div>
+ <div class="kpis" id="capkpis" style="margin-top:10px">loading…</div>
+ <div class="grid g2" style="margin-top:12px">
+  <div><h3>Arms on sealed instances</h3><div class="scroll" style="max-height:280px"><table><thead><tr><th>arm</th><th>accuracy</th><th>bar</th></tr></thead><tbody id="caparms"></tbody></table></div></div>
+  <div><h3>By structural paradigm</h3><div class="scroll" style="max-height:280px"><table><thead><tr><th>paradigm</th><th>accuracy</th></tr></thead><tbody id="cappar"></tbody></table></div></div>
+ </div>
+ <div class="tiny" id="capnote" style="margin-top:10px">–</div>
+</div>
+
+<h2>3b · Governed localization fleet (real agent runs)</h2>
+<div class="card">
+ <div class="tiny">Each instance × strategy is an independent agent run with an Ed25519 receipt in a hash-chained ledger. This is the prerequisite the patching agent uses to read the right files.</div>
+ <div class="kpis" id="lockpis" style="margin-top:10px">–</div>
+ <div class="scroll" style="max-height:220px;margin-top:10px"><table><thead><tr><th>strategy</th><th>recall@1</th><th>recall@5</th><th>recall@10</th><th>MRR</th></tr></thead><tbody id="locrows"></tbody></table></div>
+ <div class="tiny" id="locnote" style="margin-top:8px">–</div>
+</div>
+
+<h2>4 · Verify the evidence yourself, in your browser</h2>
+<div class="card">
+ <p class="tiny">This fetches a published manifest, downloads each listed file, and recomputes SHA-256 with your browser's WebCrypto. A mismatch is shown as FAIL. CAIN's servers are not trusted for this check.</p>
+ <div class="row">
+  <input id="murl" value="/rank-manifest.json" size="46">
+  <button onclick="verifyManifest()">Verify manifest</button>
+  <span id="vsum" class="pill">idle</span>
+ </div>
+ <div class="out" id="vout" style="margin-top:10px"><span class="tiny">Manifest format: {"files":[{"path":"…","sha256":"…"}]} — paths are resolved relative to the manifest.</span></div>
+</div>
+
+<h2>5 · Share the live board</h2>
+<div class="card row">
+ <a class="pill" style="padding:8px 12px" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcainstudio.online%2F%23e124-live" target="_blank" rel="noopener">Share on LinkedIn</a>
+ <a class="pill" style="padding:8px 12px" href="/rank">Open the competition board</a>
+ <a class="pill" style="padding:8px 12px" href="/rank-live.json">Raw live feed (JSON)</a>
+ <a class="pill" style="padding:8px 12px" href="/e124/api/status">API status (JSON)</a>
+ <span class="tiny">Every figure links to its raw file. No claim without evidence.</span>
+</div>
+
+<div class="honesty" style="margin-top:22px">
+ <b>What this page is.</b> A public window into a governed research run: a real hash-chained mission journal doing capability-induction work every cycle, a real rule-induction engine that runs on your inputs, and a client-side verifier.
+ <br><b>What it is not.</b> It is not AGI, not a frontier-model chat product, and not a promise of benchmark position. The competition board reports CAIN's measured SWE-bench Verified result even when it is last.
+</div>
+<div class="tiny" id="foot" style="margin-top:14px">–</div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function addRow(kind, x, y){
+ const tb = kind==='train' ? $('#trainRows') : $('#holdRows');
+ const tr=document.createElement('tr');
+ tr.innerHTML=`<td>${tb.children.length+1}</td>
+  <td><input class="xin mono" style="width:100%" value='${esc(JSON.stringify(x??{v:1}))}'></td>
+  <td><input class="yin" type="number" style="width:90px" value="${y??0}"></td>`;
+ tb.appendChild(tr);
+}
+function readRows(kind){
+ const tb = kind==='train' ? $('#trainRows') : $('#holdRows');
+ const out=[];
+ for(const tr of tb.children){
+  const x=JSON.parse(tr.querySelector('.xin').value);
+  const y=Number(tr.querySelector('.yin').value);
+  out.push({x,y});
+ }
+ return out;
+}
+function genRule(){
+ const forms=[
+  {n:'y = (v*2)+1', f:v=>2*v+1},
+  {n:'y = v mod 5', f:v=>((v%5)+5)%5},
+  {n:'y = |v| * 3', f:v=>Math.abs(v)*3},
+  {n:'y = digitsum(v)', f:v=>String(Math.abs(v)).split('').reduce((a,c)=>a+ +c,0)},
+  {n:'y = v*v', f:v=>v*v},
+  {n:'y = floor(v/3)', f:v=>Math.floor(v/3)},
+ ];
+ const r=forms[Math.floor(Math.random()*forms.length)];
+ $('#trainRows').innerHTML=''; $('#holdRows').innerHTML='';
+ const vals=[]; while(vals.length<12){const v=Math.floor(Math.random()*61)-30; if(!vals.includes(v))vals.push(v);}
+ for(let i=0;i<8;i++) addRow('train',{v:vals[i]},r.f(vals[i]));
+ for(let i=8;i<11;i++) addRow('hold',{v:vals[i]},r.f(vals[i]));
+ $('#query').value=JSON.stringify({v:vals[11]});
+ $('#result').innerHTML=`<span class="tiny">Hidden rule chosen locally: <b>${esc(r.n)}</b>. It was never sent to the server — only the examples were. Query answer: <b>${r.f(vals[11])}</b>. Press Run.</span>`;
+}
+async function run(){
+ const btn=event.target; btn.disabled=true;
+ let body;
+ try{ body={train:readRows('train'),holdout:readRows('hold'),query:JSON.parse($('#query').value)}; }
+ catch(e){ $('#result').innerHTML='<span style="color:#fca5a5">Invalid JSON in an input.</span>'; btn.disabled=false; return; }
+ $('#result').textContent='running…';
+ try{
+  const r=await fetch('/e124/api/induce',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
+  const d=await r.json();
+  if(!r.ok){ $('#result').innerHTML='<span style="color:#fca5a5">'+esc(d.error||r.status)+' '+esc(d.detail||'')+'</span>'; }
+  else{
+   const hold=(d.holdout||[]).map(h=>`<tr><td>${h.expected}</td><td>${h.predicted===null?'—':h.predicted}</td><td><span class="pill ${h.correct?'ok':'bad'}">${h.correct?'PASS':'FAIL'}</span></td></tr>`).join('');
+   $('#result').innerHTML=`
+    <div class="tiny">induced program</div><div class="big mono" style="font-size:17px">${esc(d.program_spec||'none found')}</div>
+    <div class="kpis" style="margin-top:9px">
+     <div class="kpi"><span>train accuracy</span><b>${(d.train_accuracy*100).toFixed(0)}%</b></div>
+     <div class="kpi"><span>hypotheses tried</span><b>${d.hypotheses_evaluated}</b></div>
+     <div class="kpi"><span>your query</span><b>${d.prediction===null?'—':d.prediction}</b></div>
+     <div class="kpi"><span>your held-out</span><b>${d.holdout_accuracy===null?'–':(d.holdout_accuracy*100).toFixed(0)+'%'}</b></div>
+    </div>
+    ${hold?`<table style="margin-top:8px"><thead><tr><th>expected</th><th>predicted</th><th>check</th></tr></thead><tbody>${hold}</tbody></table>`:''}
+    <div class="tiny" style="margin-top:8px">${esc(d.honesty)} · ${d.elapsed_ms} ms · engine ${esc(d.engine)}</div>`;
+   $('#rleft').textContent=d.requests_left_this_hour+' runs left this hour';
+  }
+ }catch(e){ $('#result').innerHTML='<span style="color:#fca5a5">'+esc(e.message)+'</span>'; }
+ btn.disabled=false; loadPublic();
+}
+async function loadPublic(){
+ try{const r=await fetch('/e124/api/history',{cache:'no-store'});const d=await r.json();
+  $('#pubcount').textContent=d.count+' public inductions recorded';
+  $('#publist').innerHTML=d.rows.slice(0,6).map(x=>`${esc((x.at||'').slice(11,19))} · ${esc(x.program_spec||'none')} · train ${(100*(x.train_acc||0)).toFixed(0)}% · held-out ${x.holdout_accuracy===null?'–':(100*x.holdout_accuracy).toFixed(0)+'%'} · ${x.ms} ms`).join('<br>')||'none yet — be the first';
+ }catch(e){}
+}
+async function loadMission(){
+ try{
+  const r=await fetch('/e124/api/status',{cache:'no-store'});const d=await r.json();const m=d.mission||{};
+  const el=Math.max(0,m.elapsed_s||0), target=m.target_seconds||43200;
+  $('#topline').innerHTML=`rank <b style="color:#fde68a">${d.rank.rank??'–'}/${d.rank.of??'–'}</b> · mission <b>${esc(m.state||'–')}</b> · ${(el/3600).toFixed(2)} h · ${m.useful_cycles??0} useful cycles`;
+  $('#mkpis').innerHTML=[
+   ['state',esc(m.state||'–')],['elapsed',(el/3600).toFixed(2)+' h'],['cycles',m.cycles??0],
+   ['useful units',m.useful_cycles??0],['failed',m.failed_cycles??0],['restarts',m.restarts??0],
+   ['memory facts',m.memory_facts??0],['checkpoints',m.checkpoints??0],
+   ['recovery',m.recovery_s==null?'–':m.recovery_s+' s'],['journal',m.journal_records_observed??0]
+  ].map(([k,v])=>`<div class="kpi"><span>${k}</span><b>${v}</b></div>`).join('');
+  $('#mprog').style.width=Math.min(100,100*el/target)+'%';
+  $('#mnote').innerHTML=`started ${esc(m.started_at_utc||'–')} · target ${(target/3600).toFixed(0)} h · remaining ${((m.remaining_s||0)/3600).toFixed(2)} h · <span class="pill ${m.state==='COMPLETED'?'ok':''}">${esc(m.state||'')}</span> · a running daemon is not a completed mission; only real elapsed time completes it`;
+  $('#mwork').textContent=JSON.stringify(m.last_work||{},null,1);
+  $('#mdur').innerHTML=`journal records: ${m.journal_records_observed??0}<br>head: <span class="mono">${(m.journal_head_observed||'').slice(0,24)}…</span><br>memory digest: <span class="mono">${(m.memory_digest||'').slice(0,24)}…</span><br>journal verified: <span class="pill ${m.journal_verified?'ok':'bad'}">${m.journal_verified}</span><br>public inductions: ${d.public_inductions_served}`;
+  $('#foot').innerHTML=`service time ${esc(d.at)} · entity ${esc(d.entity)} · AGI status <b>${esc(d.agi_status)}</b> · feed <a href="/rank-live.json">/rank-live.json</a>`;
+ }catch(e){ $('#topline').textContent='status unavailable: '+e.message; }
+}
+async function loadCapability(){
+ try{
+  const d=await (await fetch('/e124-capability.json',{cache:'no-store'})).json();
+  const a=d.arm_accuracy||{}, st=d.stats||{};
+  const order=['full','compute_matched','no_abstraction','no_causal_memory','retrieval_only','frozen_e123','no_learning','random_policy'];
+  const p=(st.full_vs_compute_matched||{}).p_value;
+  $('#capkpis').innerHTML=[
+   ['families',d.n_task_families],['sealed instances',d.n_sealed_instances],
+   ['full organism',(100*a.full).toFixed(1)+'%'],['compute-matched',(100*a.compute_matched).toFixed(1)+'%'],
+   ['frozen E123',(100*a.frozen_e123).toFixed(1)+'%'],['0.5B base model',(100*(d.base_model_arm||{}).accuracy||0).toFixed(1)+'%'],
+   ['verified families',d.verified_families],['McNemar p',p===0?'< 1e-12':p]
+  ].map(([k,v])=>`<div class="kpi"><span>${k}</span><b>${v}</b></div>`).join('');
+  $('#caparms').innerHTML=order.filter(k=>a[k]!=null).map(k=>`<tr><td>${k.replace(/_/g,' ')}${k==='full'?' <span class="pill ok">ORGANISM</span>':''}</td><td>${(100*a[k]).toFixed(1)}%</td><td><div class="prog" style="height:8px"><i style="width:${100*a[k]}%"></i></div></td></tr>`).join('');
+  const par=d.paradigm_accuracy_full||{};
+  $('#cappar').innerHTML=Object.entries(par).map(([k,v])=>`<tr><td>${k.replace(/_/g,' ')}</td><td>${(100*v).toFixed(1)}%</td></tr>`).join('');
+  $('#capnote').innerHTML=`Each capability is only counted when a learned program scores perfectly on sealed instances it never saw (${d.verified_families}/${d.n_task_families}). The base-model arm is a real 0.5B CPU model on a fixed 20-instance slice — it scored ${(100*(d.base_model_arm||{}).accuracy||0).toFixed(0)}%, which is reported, not hidden. Constructed task families, not SWE-bench; this does not change the external rank.`;
+ }catch(e){ $('#capnote').textContent='capability results unavailable: '+e.message; }
+}
+async function loadLocalization(){
+ try{
+  const d=await (await fetch('/e124-localization.json',{cache:'no-store'})).json();
+  const st=d.strategies||{};
+  $('#lockpis').innerHTML=[['instances',d.instances],['agent runs',d.agent_runs],['receipt head',((d.receipts||{}).head||'').slice(0,10)+'…'],['best R@10',((st.identifiers||{})['recall@10']*100).toFixed(1)+'%']]
+   .map(([k,v])=>`<div class="kpi"><span>${k}</span><b>${v}</b></div>`).join('');
+  $('#locrows').innerHTML=Object.entries(st).map(([k,v])=>`<tr><td>${k}</td><td>${(v['recall@1']*100).toFixed(1)}%</td><td>${(v['recall@5']*100).toFixed(1)}%</td><td>${(v['recall@10']*100).toFixed(1)}%</td><td>${v.mrr.toFixed(3)}</td></tr>`).join('');
+  $('#locnote').textContent='File-level retrieval over real repositories at the base commit. Gold files are used only for scoring and never shown to the agent. Python files only.';
+ }catch(e){ $('#locnote').textContent='localization results unavailable: '+e.message; }
+}
+const bufHex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+async function verifyManifest(){
+ const url=$('#murl').value.trim(); $('#vsum').className='pill'; $('#vsum').textContent='verifying…';
+ try{
+  const base=new URL(url,location.href);
+  const man=await (await fetch(url,{cache:'no-store'})).json();
+  let files=man.files||[];
+  if(!Array.isArray(files)) files=Object.entries(files).map(([path,sha256])=>({path,sha256}));
+  let ok=0,bad=0; const rows=[];
+  for(const f of files){
+   const fu=new URL(f.path,base);
+   try{
+    const b=await (await fetch(fu,{cache:'no-store'})).arrayBuffer();
+    const h=bufHex(await crypto.subtle.digest('SHA-256',b));
+    const good=h===f.sha256; good?ok++:bad++;
+    rows.push(`<div><span class="pill ${good?'ok':'bad'}">${good?'OK':'FAIL'}</span> <span class="mono">${esc(f.path)}</span> <span class="tiny">${h.slice(0,16)}…</span></div>`);
+   }catch(e){ bad++; rows.push(`<div><span class="pill bad">FETCH</span> <span class="mono">${esc(f.path)}</span></div>`); }
+  }
+  $('#vout').innerHTML=rows.join('')||'<span class="tiny">manifest had no files</span>';
+  $('#vsum').className='pill '+(bad===0?'ok':'bad'); $('#vsum').textContent=`${ok} ok · ${bad} failed`;
+ }catch(e){ $('#vsum').className='pill bad'; $('#vsum').textContent='error'; $('#vout').textContent=e.message; }
+}
+for(let i=0;i<5;i++) addRow('train',{v:i+1},2*(i+1)+1);
+addRow('hold',{v:9},19);
+$('#query').value=JSON.stringify({v:21});
+loadMission(); loadPublic(); loadCapability(); loadLocalization();
+setInterval(loadMission,30000); setInterval(loadPublic,60000);
+</script></body></html>

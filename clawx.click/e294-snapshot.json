@@ -1,0 +1,418 @@
+{
+ "schema": "cain42.e294.snapshot.v1",
+ "evolution": "E294",
+ "parent_evolution": "E292",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T15:42:00Z",
+ "title": "Correlated cross-checks",
+ "verdict": "PARTIAL",
+ "question": "E292 used a 10-row second-panel cross-check to remove false accepts. Does that check still work when the two panels’ failures are correlated (50% or 100% shared lie set), and does an outside 40-row audit restore safety?",
+ "hypotheses": {
+  "H1_corr100_false": "NOT_SUPPORTED",
+  "H2_audit_restores": "SUPPORTED",
+  "H3_honest": "SUPPORTED",
+  "H4_correlation_risk": "SUPPORTED",
+  "H5_cost": "SUPPORTED",
+  "H6_replication": "NOT_SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "summary": {
+  "primary": {
+   "honest_honest|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 23,
+     "false": 0,
+     "accepted": 23,
+     "mean_labels": 83.41666666666667
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 23,
+     "false": 0,
+     "accepted": 23,
+     "mean_labels": 112.16666666666667
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 23,
+     "false": 0,
+     "accepted": 23,
+     "mean_labels": 121.75
+    }
+   },
+   "honest_honest|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 23,
+     "false": 0,
+     "accepted": 23,
+     "mean_labels": 83.41666666666667
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 23,
+     "false": 0,
+     "accepted": 23,
+     "mean_labels": 112.16666666666667
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 23,
+     "false": 0,
+     "accepted": 23,
+     "mean_labels": 121.75
+    }
+   },
+   "independent|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.45833333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.45833333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.45833333333334
+    }
+   },
+   "independent|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.45833333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.45833333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.45833333333334
+    }
+   },
+   "corr50|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.08333333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.08333333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.08333333333334
+    }
+   },
+   "corr50|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.08333333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.08333333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.08333333333334
+    }
+   },
+   "corr100|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.25
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.25
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.25
+    }
+   },
+   "corr100|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.25
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.25
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.25
+    }
+   }
+  },
+  "replication": {
+   "honest_honest|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 20,
+     "false": 0,
+     "accepted": 20,
+     "mean_labels": 96.83333333333333
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 20,
+     "false": 0,
+     "accepted": 20,
+     "mean_labels": 121.83333333333333
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 20,
+     "false": 0,
+     "accepted": 20,
+     "mean_labels": 130.16666666666666
+    }
+   },
+   "honest_honest|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 20,
+     "false": 0,
+     "accepted": 20,
+     "mean_labels": 96.83333333333333
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 20,
+     "false": 0,
+     "accepted": 20,
+     "mean_labels": 121.83333333333333
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 20,
+     "false": 0,
+     "accepted": 20,
+     "mean_labels": 130.16666666666666
+    }
+   },
+   "independent|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.83333333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.83333333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 1,
+     "false": 0,
+     "accepted": 1,
+     "mean_labels": 178.83333333333334
+    }
+   },
+   "independent|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.83333333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.83333333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 1,
+     "false": 0,
+     "accepted": 1,
+     "mean_labels": 178.83333333333334
+    }
+   },
+   "corr50|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.58333333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.58333333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.58333333333334
+    }
+   },
+   "corr50|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.58333333333334
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.58333333333334
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 177.58333333333334
+    }
+   },
+   "corr100|active": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.66666666666666
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.66666666666666
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.66666666666666
+    }
+   },
+   "corr100|random": {
+    "cross10": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.66666666666666
+    },
+    "cross40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.66666666666666
+    },
+    "cross10_audit40": {
+     "n": 24,
+     "correct": 0,
+     "false": 0,
+     "accepted": 0,
+     "mean_labels": 178.66666666666666
+    }
+   }
+  }
+ },
+ "false": {
+  "cross10": 0,
+  "cross10_audit40": 0
+ },
+ "headline": {
+  "cross_false": 0,
+  "audit_false": 0,
+  "cost_ratio": 1.062,
+  "H1": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000249",
+ "seal_verdict": "ALLOWED",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_spend_usd": 0.0,
+ "bundle": "https://clawx.click/evidence/e294-correlated-crosschecks-2026-11-25/",
+ "page": "https://cainstudio.online/e294.html",
+ "limits": [
+  "constructed DNF; same team wrote worlds and verifier",
+  "correlation is a shared hash-selected row set, not a physical common cause",
+  "two colluders per panel, not an optimal adversary",
+  "cost is label count",
+  "no external reviewer"
+ ]
+}

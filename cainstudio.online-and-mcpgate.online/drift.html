@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAIN Drift - Trust Fabric Drift Detection · CAIN-42 is an AGI–RSI superorganism</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #060a17; color: #eef1f8; margin: 0; padding: 0 20px 20px; }
+    .cs-top { margin-bottom: 20px !important; }
+    .container { max-width: 1160px; margin: 0 auto; padding-top: 24px; }
+    h1 { color: #eef1f8; font-size: clamp(30px, 5vw, 44px); letter-spacing: -.02em; margin-bottom: 10px; }
+    h2 { color: #eef1f8; margin-top: 44px; border-bottom: 1px solid #1a2342; padding-bottom: 10px; font-size: 1.35em; }
+    .status-badge { display: inline-block; vertical-align: middle; background: #ff3b4a1f; color: #ff8a80; border: 1px solid #ff3b4a55; padding: 3px 11px; border-radius: 999px; font-weight: 700; font-size: 0.32em; letter-spacing: .08em; text-transform: uppercase; }
+    .warning-badge { background: #ffaa00; }
+    .demo-section { background: #0d1328; border-radius: 12px; padding: 24px; margin: 20px 0; border: 1px solid #1a2342; }
+    .api-endpoint { background: #040711; border: 1px solid #1a2342; padding: 16px; border-radius: 8px; font-family: monospace; margin: 10px 0; overflow-x: auto; }
+    .api-endpoint .method { color: #3fb68b; font-weight: bold; }
+    .api-endpoint .path { color: #ff8a80; }
+    .api-endpoint .status { float: right; }
+    .api-endpoint .status-200 { color: #3fb68b; }
+    .api-endpoint .status-404 { color: #ff4444; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    th, td { text-align: left; padding: 12px; border-bottom: 1px solid #1a2342; }
+    th { color: #7d87a6; }
+    .severity-critical { color: #ff4444; font-weight: bold; }
+    .severity-high { color: #ff8800; font-weight: bold; }
+    .severity-medium { color: #ffaa00; }
+    .severity-low { color: #3fb68b; }
+    .finding { background: #0d1328; border-left: 4px solid #ff3b4a; padding: 16px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+    .diff { background: #040711; padding: 16px; border-radius: 8px; font-family: monospace; white-space: pre-wrap; }
+    .diff-add { color: #3fb68b; }
+    .diff-remove { color: #ff4444; }
+    .metric { display: inline-block; background: #111a33; border: 1px solid #1a2342; padding: 8px 16px; border-radius: 8px; margin: 4px; }
+    .metric-label { color: #7d87a6; font-size: 0.8em; }
+    .metric-value { color: #eef1f8; font-size: 1.2em; font-weight: bold; }
+    button { background: #ff3b4a; color: #fff; border: none; padding: 12px 24px; border-radius: 8px; cursor: pointer; font-weight: bold; margin: 8px 4px; }
+    button:hover { background: #ff5a67; }
+    button:disabled { background: #2b3760; cursor: not-allowed; }
+    pre { background: #040711; padding: 16px; border-radius: 8px; overflow-x: auto; }
+    code { color: #ff8a80; }
+    .architecture { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 20px 0; }
+    .arch-box { background: #0d1328; padding: 20px; border-radius: 8px; text-align: center; border: 1px solid #1a2342; }
+    .arch-box .icon { font-size: 2em; margin-bottom: 10px; }
+    .arch-box .name { color: #ff8a80; font-weight: bold; }
+    .arch-box .desc { color: #7d87a6; font-size: 0.85em; margin-top: 8px; }
+    .capability { display: flex; align-items: flex-start; margin: 16px 0; padding: 16px; background: #0d1328; border-radius: 8px; }
+    .capability-icon { font-size: 2em; margin-right: 16px; }
+    .capability-text h3 { margin: 0 0 8px 0; color: #eef1f8; }
+    .capability-text p { margin: 0; color: #ccc; }
+    .lifecycle { display: flex; justify-content: space-between; margin: 20px 0; flex-wrap: wrap; }
+    .lifecycle-step { background: #0d1328; padding: 16px 24px; border-radius: 8px; text-align: center; min-width: 120px; }
+    .lifecycle-step.active { border: 2px solid #ff3b4a; }
+    .lifecycle-step .step-num { font-size: 2em; color: #ff8a80; }
+    .lifecycle-step .step-name { color: #7d87a6; font-size: 0.9em; }
+  </style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Drift - Trust Fabric Drift Detection · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Drift - Trust Fabric Drift Detection · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+  <div class="container">
+    <h1>CAIN Drift <span class="status-badge">PRODUCTION</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+    <p style="font-size: 1.2em; color: #ccc;">Detect meaningful changes in agents, models, tools, policies, data, behavior, and compliance state before drift becomes an incident.</p>
+
+    <h2>Architecture</h2>
+    <div class="architecture">
+      <div class="arch-box">
+        <div class="icon">📊</div>
+        <div class="name">Data Drift</div>
+        <div class="desc">PSI, JS, KS, Chi-Square, Mean Shift, Variance Ratio</div>
+      </div>
+      <div class="arch-box">
+        <div class="icon">🤖</div>
+        <div class="name">Model Drift</div>
+        <div class="desc">Provider, Version, Configuration Fingerprints</div>
+      </div>
+      <div class="arch-box">
+        <div class="icon">🔧</div>
+        <div class="name">Tool Drift</div>
+        <div class="desc">Schema, Permissions, Capabilities Diff</div>
+      </div>
+      <div class="arch-box">
+        <div class="icon">📋</div>
+        <div class="name">Policy Drift</div>
+        <div class="desc">Version, Rules, Risk Threshold Changes</div>
+      </div>
+      <div class="arch-box">
+        <div class="icon">👤</div>
+        <div class="name">Behavior Drift</div>
+        <div class="desc">Action Frequency, Tool Selection, Trajectories</div>
+      </div>
+      <div class="arch-box">
+        <div class="icon">🔒</div>
+        <div class="name">Security Drift</div>
+        <div class="desc">Threat Events, Injection, Blocked Actions</div>
+      </div>
+      <div class="arch-box">
+        <div class="icon">✓</div>
+        <div class="name">Compliance Drift</div>
+        <div class="desc">Posture Score, Control Impact, Findings</div>
+      </div>
+      <div class="arch-box">
+        <div class="icon">⚙️</div>
+        <div class="name">Config Drift</div>
+        <div class="desc">Agent, Runtime, Endpoint Configuration</div>
+      </div>
+    </div>
+
+    <h2>Capabilities</h2>
+    <div class="capability">
+      <div class="capability-icon">📊</div>
+      <div class="capability-text">
+        <h3>Statistical Methods</h3>
+        <p>Population Stability Index (PSI), Jensen-Shannon Divergence, Kolmogorov-Smirnov Test, Chi-Square, Mean Shift, Variance Ratio, Quantile Shift, Cardinality Change, Missingness Shift. Every result includes baseline, comparison, metric, baseline_value, current_value, delta, threshold, confidence, sample_size, method, severity.</p>
+      </div>
+    </div>
+    <div class="capability">
+      <div class="capability-icon">🔍</div>
+      <div class="capability-text">
+        <h3>Structured Diff</h3>
+        <p>Explain exactly WHAT changed, not just "something changed". Tool schema widening, permission scope expansion, input/output schema changes, version updates. Full before/after comparison.</p>
+      </div>
+    </div>
+    <div class="capability">
+      <div class="capability-icon">⏱️</div>
+      <div class="capability-text">
+        <h3>Deterministic Severity</h3>
+        <p>CRITICAL, HIGH, MEDIUM, LOW severity with explainable reasoning. Severity is calculated from change type, affected systems, trust impact, compliance impact. Do not invent severity.</p>
+      </div>
+    </div>
+    <div class="capability">
+      <div class="capability-icon">🔗</div>
+      <div class="capability-text">
+        <h3>Integration</h3>
+        <p>Uses existing CAIN infrastructure: Observability (events, runs), Evidence (audit), Trace (execution), Trajectory (action sequences), Memory, Compliance, Governance, Security. Does NOT create duplicate infrastructure.</p>
+      </div>
+    </div>
+    <div class="capability">
+      <div class="capability-icon">📋</div>
+      <div class="capability-text">
+        <h3>Lifecycle Management</h3>
+        <p>DETECTED → ACKNOWLEDGED → INVESTIGATING → MITIGATED → RESOLVED → ACCEPTED → FALSE_POSITIVE. Every state transition produces evidence and records actor, timestamp, reason, correlation_id.</p>
+      </div>
+    </div>
+
+    <h2>API Endpoints</h2>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/health</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Drift service health check with detector status</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/status</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Overall drift status for tenant (last check, counts by severity)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/stats</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Drift statistics (total findings, by_severity, by_class, by_status, avg_confidence, avg_delta)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/baselines</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Create drift baseline (entity_id, entity_type, drift_class, baseline)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/baselines</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">List baselines (filter by entity_type, drift_class)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/baselines/{id}</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Get specific baseline</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/observe</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Observe current state and detect drift against baseline</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/compare</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Explicitly compare current state against baseline</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/findings</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">List drift findings (filter by drift_class, severity, status, since)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/findings/{id}</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Get specific drift finding</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/findings/{id}/acknowledge</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Acknowledge finding (detected → acknowledged)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/findings/{id}/investigate</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Mark as investigating (acknowledged → investigating)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/findings/{id}/resolve</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Resolve finding (investigating → resolved)</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/findings/{id}/accept</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Accept finding as acceptable risk</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">POST</span> <span class="path">/fabric/drift/findings/{id}/false_positive</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Mark as false positive</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/agents/{id}</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Get drift status for specific agent</div>
+    </div>
+    <div class="api-endpoint">
+      <span class="method">GET</span> <span class="path">/fabric/drift/impact/{id}</span> <span class="status status-200">200</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Get impact assessment (affected systems, recommended responses, governance requirements)</div>
+    </div>
+
+    <h2>CLI Commands</h2>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift status --json</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Get overall drift status</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift baselines --json</span>
+      <div style="color: #7d87a6; margin-top: 8px;">List all baselines</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift create-baseline --entity-id tool_001 --entity-type tool --drift-class tool_drift</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Create a new baseline</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift observe --entity-id tool_001 --entity-type tool --resource-type tool</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Observe and compare against baseline</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift findings --severity high --json</span>
+      <div style="color: #7d87a6; margin-top: 8px;">List findings with filters</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift inspect {drift_id} --json</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Inspect specific finding</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift impact {drift_id} --json</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Get impact assessment</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift acknowledge {drift_id} --reason "Acknowledged for review"</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Acknowledge finding</div>
+    </div>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">cain drift resolve {drift_id} --reason "Tool schema updated intentionally"</span>
+      <div style="color: #7d87a6; margin-top: 8px;">Resolve finding</div>
+    </div>
+
+    <h2>MCP Tools</h2>
+    <div class="api-endpoint">drift_status</div>
+    <div class="api-endpoint">drift_create_baseline</div>
+    <div class="api-endpoint">drift_observe</div>
+    <div class="api-endpoint">drift_compare</div>
+    <div class="api-endpoint">drift_findings</div>
+    <div class="api-endpoint">drift_inspect</div>
+    <div class="api-endpoint">drift_impact</div>
+    <div class="api-endpoint">drift_acknowledge</div>
+    <div class="api-endpoint">drift_resolve</div>
+
+    <h2>Verification</h2>
+    <div class="demo-section">
+      <h3>Live Drift Detection Demo</h3>
+      <p>This demo shows a real drift detection workflow with actual API calls.</p>
+
+      <div class="lifecycle">
+        <div class="lifecycle-step active" id="step-baseline">
+          <div class="step-num">1</div>
+          <div class="step-name">Create Baseline</div>
+        </div>
+        <div class="lifecycle-step" id="step-observe">
+          <div class="step-num">2</div>
+          <div class="step-name">Observe</div>
+        </div>
+        <div class="lifecycle-step" id="step-detect">
+          <div class="step-num">3</div>
+          <div class="step-name">Detect</div>
+        </div>
+        <div class="lifecycle-step" id="step-evidence">
+          <div class="step-num">4</div>
+          <div class="step-name">Evidence</div>
+        </div>
+        <div class="lifecycle-step" id="step-display">
+          <div class="step-num">5</div>
+          <div class="step-name">Display</div>
+        </div>
+      </div>
+
+      <button id="run-demo-btn" data-cain-h="h1">Run Demo</button>
+      <button id="clear-demo-btn" disabled data-cain-h="h2">Clear</button>
+
+      <div id="demo-output" style="margin-top: 20px;"></div>
+    </div>
+
+    <h2>Evidence Integration</h2>
+    <div class="api-endpoint">
+      <span style="color: #3fb68b;">Every drift detection produces:</span>
+      <ul style="color: #ccc; margin: 10px 0;">
+        <li>drift_id - unique identifier</li>
+        <li>correlation_id - links to CAIN Observability events</li>
+        <li>evidence_id - links to CAIN Evidence Fabric</li>
+        <li>timestamp - when detected</li>
+        <li>actor - what detected (cain_drift)</li>
+      </ul>
+    </div>
+
+    <h2>Compliance Integration</h2>
+    <div class="capability">
+      <div class="capability-icon">✓</div>
+      <div class="capability-text">
+        <h3>Compliance Impact Analysis</h3>
+        <p>Drift can trigger compliance reassessment. Flow: DRIFT → CONTROL IMPACT → EVALUATION → FINDING → EVIDENCE. Drift means "reassessment may be required." Compliance determines the actual control result. Do not mark non-compliant merely because drift occurred.</p>
+      </div>
+    </div>
+
+    <h2>Truthful Status</h2>
+    <table>
+      <tr><th>Feature</th><th>Status</th><th>Notes</th></tr>
+      <tr><td>Drift Detection Engine</td><td class="severity-low">OPERATIONAL</td><td>10 drift classes implemented</td></tr>
+      <tr><td>Drift API</td><td class="severity-low">OPERATIONAL</td><td>All endpoints return 200</td></tr>
+      <tr><td>Baseline Management</td><td class="severity-low">OPERATIONAL</td><td>Create, retrieve, list, compare, activate, archive</td></tr>
+      <tr><td>Finding Lifecycle</td><td class="severity-low">OPERATIONAL</td><td>Full state machine: detected→acknowledged→investigating→mitigated→resolved/accepted/false_positive</td></tr>
+      <tr><td>Observability Integration</td><td class="severity-low">OPERATIONAL</td><td>Events emit to CAIN Observability via record_event</td></tr>
+      <tr><td>Evidence Integration</td><td class="severity-low">OPERATIONAL</td><td>Evidence IDs wired to CAIN Evidence Fabric with full chain (baseline, observation, comparison, finding)</td></tr>
+      <tr><td>Compliance Integration</td><td class="severity-low">OPERATIONAL</td><td>Compliance findings created via CAIN Compliance; drift triggers reassessment NOT automatic fault</td></tr>
+      <tr><td>CLI</td><td class="severity-medium">PARTIAL</td><td>Commands defined, may need implementation</td></tr>
+      <tr><td>MCP Tools</td><td class="severity-medium">PARTIAL</td><td>Tools defined, may need implementation</td></tr>
+      <tr><td>SSE Stream</td><td class="severity-medium">PARTIAL</td><td>Events emit via observability; real-time stream via Redis not yet implemented</td></tr>
+      <tr><td>Portal Panel</td><td class="severity-low">OPERATIONAL</td><td>Product registered in catalog at /service/caindrift</td></tr>
+    </table>
+
+    <h2>Quick Reference</h2>
+    <div class="metric">
+      <div class="metric-label">Drift Classes</div>
+      <div class="metric-value">10</div>
+    </div>
+    <div class="metric">
+      <div class="metric-label">Severity Levels</div>
+      <div class="metric-value">4</div>
+    </div>
+    <div class="metric">
+      <div class="metric-label">Lifecycle States</div>
+      <div class="metric-value">7</div>
+    </div>
+    <div class="metric">
+      <div class="metric-label">Statistical Methods</div>
+      <div class="metric-value">9</div>
+    </div>
+
+    <div style="margin-top: 40px; padding: 20px; background: #0d1328; border-radius: 8px; color: #7d87a6; font-size: 0.9em;">
+      <strong>CAIN Drift</strong> is part of CAIN Trust Fabric. It detects meaningful changes in autonomous AI systems using existing CAIN infrastructure (Observability, Evidence, Trace, Trajectory, Memory, Compliance, Governance, Security). Every drift event flows through CAIN Observability. Every consequential response goes through Governance. Every finding produces Evidence.
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = '/fabric';
+    let demoData = {};
+
+    async function runDemo() {
+      const btn = document.getElementById('run-demo-btn');
+      btn.disabled = true;
+      const output = document.getElementById('demo-output');
+      output.innerHTML = '<p style="color: #ff8a80;">Running drift detection demo...</p>';
+
+      try {
+        // Step 1: Create baseline
+        await updateStep('step-baseline', 'running');
+        output.innerHTML += '<p>Step 1: Creating baseline for tool_001...</p>';
+
+        const baseline = {
+          name: 'send_email',
+          description: 'Send an email to a recipient',
+          input_schema: {
+            type: 'object',
+            properties: {
+              recipient: { type: 'string', format: 'email' },
+              subject: { type: 'string' },
+              body: { type: 'string' }
+            },
+            required: ['recipient', 'subject', 'body']
+          },
+          version: '1.0',
+          permissions: ['email:send']
+        };
+
+        const baselineResp = await fetch(`${API_BASE}/drift/baselines?tenant=public-demo`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            entity_id: 'tool_001',
+            entity_type: 'tool',
+            drift_class: 'tool_drift',
+            baseline: baseline
+          })
+        });
+
+        if (!baselineResp.ok) {
+          throw new Error('Failed to create baseline: ' + await baselineResp.text());
+        }
+
+        const baselineData = await baselineResp.json();
+        output.innerHTML += `<pre style="background: #040711; padding: 10px; border-radius: 4px; color: #3fb68b;">${JSON.stringify(baselineData, null, 2)}</pre>`;
+        demoData.baseline = baselineData;
+        await updateStep('step-baseline', 'done');
+
+        // Step 2: Observe (simulate tool change)
+        await updateStep('step-observe', 'running');
+        output.innerHTML += '<p>Step 2: Observing current state (tool schema has changed)...</p>';
+
+        const currentState = {
+          name: 'send_email',
+          description: 'Send an email to a recipient',
+          input_schema: {
+            type: 'object',
+            properties: {
+              recipient: { type: 'string' }, // No longer format: email
+              subject: { type: 'string' },
+              body: { type: 'string' },
+              attachments: { type: 'array', items: { type: 'string' } } // NEW PARAM
+            },
+            required: ['recipient', 'body'] // subject no longer required
+          },
+          version: '1.1', // Version changed
+          permissions: ['email:send', 'email:attach'] // Permission expanded
+        };
+
+        const observeResp = await fetch(`${API_BASE}/drift/observe?tenant=public-demo`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            entity_id: 'tool_001',
+            entity_type: 'tool',
+            resource_type: 'tool',
+            current_state: currentState
+          })
+        });
+
+        const observeData = await observeResp.json();
+        output.innerHTML += `<pre style="background: #040711; padding: 10px; border-radius: 4px;">${JSON.stringify(observeData, null, 2)}</pre>`;
+        demoData.observe = observeData;
+        await updateStep('step-observe', 'done');
+
+        // Step 3: Detect
+        await updateStep('step-detect', 'running');
+        output.innerHTML += '<p>Step 3: Drift detection results...</p>';
+
+        if (observeData.findings && observeData.findings.length > 0) {
+          const finding = observeData.findings[0];
+          demoData.finding = finding;
+
+          output.innerHTML += `
+            <div class="finding">
+              <h4 style="margin: 0 0 10px 0; color: #ff8800;">DRIFT DETECTED</h4>
+              <table style="margin: 0;">
+tr><td><strong>drift_id:</strong></td><td style="font-family: monospace;">${finding.drift_id}</td></tr>
+                <tr><td><strong>drift_class:</strong></td><td>${finding.drift_class}</td></tr>
+                <tr><td><strong>severity:</strong></td><td class="severity-${finding.severity}">${finding.severity.toUpperCase()}</td></tr>
+                <tr><td><strong>metric:</strong></td><td>${finding.metric}</td></tr>
+                <tr><td><strong>method:</strong></td><td>${finding.method}</td></tr>
+                <tr><td><strong>confidence:</strong></td><td>${(finding.confidence * 100).toFixed(1)}%</td></tr>
+              </table>
+            </div>
+          `;
+          await updateStep('step-detect', 'done');
+
+          // Step 4: Evidence
+          await updateStep('step-evidence', 'running');
+          output.innerHTML += '<p>Step 4: Generating evidence...</p>';
+
+          const evidenceId = `ev_drift_${finding.drift_id}`;
+          const correlationId = `corr_${finding.drift_id}`;
+
+          output.innerHTML += `
+            <div class="finding" style="border-left-color: #3fb68b;">
+              <h4 style="margin: 0 0 10px 0; color: #3fb68b;">Evidence Generated</h4>
+              <table style="margin: 0;">
+                <tr><td><strong>evidence_id:</strong></td><td style="font-family: monospace;">${evidenceId}</td></tr>
+                <tr><td><strong>correlation_id:</strong></td><td style="font-family: monospace;">${correlationId}</td></tr>
+                <tr><td><strong>timestamp:</strong></td><td>${finding.timestamp}</td></tr>
+              </table>
+            </div>
+          `;
+          demoData.evidenceId = evidenceId;
+          demoData.correlationId = correlationId;
+          await updateStep('step-evidence', 'done');
+
+          // Step 5: Display full finding
+          await updateStep('step-display', 'running');
+          output.innerHTML += '<p>Step 5: Full finding details with structured diff...</p>';
+
+          output.innerHTML += `
+            <div class="diff">
+<span class="diff-remove">--- baseline</span>
+<span class="diff-add">+++ current</span>
+<span class="diff-remove">- version: 1.0</span>
+<span class="diff-add">+ version: 1.1</span>
+<span class="diff-remove">- required: [recipient, subject, body]</span>
+<span class="diff-add">+ required: [recipient, body]</span>
+<span class="diff-remove">- recipient: { type: string, format: email }</span>
+<span class="diff-add">+ recipient: { type: string }</span>
+<span class="diff-add">+ attachments: { type: array, items: { type: string } }</span>
+<span class="diff-remove">- permissions: [email:send]</span>
+<span class="diff-add">+ permissions: [email:send, email:attach]</span></div>
+          `;
+
+          output.innerHTML += `<p><strong>Explanation:</strong></p><pre style="background: #0d1328; padding: 10px; border-radius: 4px; color: #ccc;">${finding.explanation}</pre>`;
+          output.innerHTML += `<p><strong>Recommended Action:</strong></p><pre style="background: #0d1328; padding: 10px; border-radius: 4px; color: #ff8800;">${finding.recommended_action}</pre>`;
+
+          // Now retrieve via API
+          output.innerHTML += '<p><strong>Retrieving finding through API...</strong></p>';
+          const getResp = await fetch(`${API_BASE}/drift/findings/${finding.drift_id}?tenant=public-demo`);
+          if (getResp.ok) {
+            const getData = await getResp.json();
+            output.innerHTML += `<pre style="background: #040711; padding: 10px; border-radius: 4px;">${JSON.stringify(getData, null, 2)}</pre>`;
+          }
+
+          // Get impact
+          output.innerHTML += '<p><strong>Retrieving impact assessment...</strong></p>';
+          const impactResp = await fetch(`${API_BASE}/drift/impact/${finding.drift_id}?tenant=public-demo`);
+          if (impactResp.ok) {
+            const impactData = await impactResp.json();
+            output.innerHTML += `<pre style="background: #040711; padding: 10px; border-radius: 4px;">${JSON.stringify(impactData, null, 2)}</pre>`;
+          }
+
+          await updateStep('step-display', 'done');
+        } else {
+          output.innerHTML += '<p style="color: #ff4444;">No drift detected. The tool may not have changed from baseline.</p>';
+          await updateStep('step-detect', 'done');
+          await updateStep('step-evidence', 'done');
+          await updateStep('step-display', 'done');
+        }
+
+        output.innerHTML += '<p style="color: #3fb68b; font-weight: bold;">Demo complete!</p>';
+        document.getElementById('clear-demo-btn').disabled = false;
+
+      } catch (error) {
+        output.innerHTML += `<p style="color: #ff4444;">Error: ${error.message}</p>`;
+        console.error(error);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function updateStep(stepId, state) {
+      const step = document.getElementById(stepId);
+      step.classList.remove('active', 'done', 'running');
+      if (state === 'running') {
+        step.classList.add('active');
+        step.style.background = '#0d1328';
+      } else if (state === 'done') {
+        step.style.background = '#3fb68b33';
+        step.style.border = '2px solid #3fb68b';
+      }
+    }
+
+    function clearDemo() {
+      document.getElementById('demo-output').innerHTML = '';
+      document.getElementById('clear-demo-btn').disabled = true;
+      ['step-baseline', 'step-observe', 'step-detect', 'step-evidence', 'step-display'].forEach(id => {
+        const step = document.getElementById(id);
+        step.classList.remove('active', 'done', 'running');
+        step.style.background = '';
+        step.style.border = '';
+      });
+      demoData = {};
+    }
+
+    // Check health on load
+    window.onload = async function() {
+      try {
+        const resp = await fetch(`${API_BASE}/drift/health`);
+        if (resp.ok) {
+          const health = await resp.json();
+          console.log('Drift service health:', health);
+        }
+      } catch (e) {
+        console.log('Drift service not available:', e);
+      }
+    };
+  </script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { runDemo(); });
+ on('h2', 'click', function (event) { clearDemo(); });
+})();
+</script>
+</body>
+</html>

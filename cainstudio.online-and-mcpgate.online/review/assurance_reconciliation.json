@@ -1,0 +1,55 @@
+{
+ "banners_seen_on_mcpgate_and_clawx": [
+  "NO LONGER SELF-ATTESTED",
+  "NOW REMOTELY VERIFIED",
+  "self-attested, pre-production",
+  "not yet independently audited",
+  "0 independently verified"
+ ],
+ "correction": {
+  "action": "Reconciled: 'remotely verified' is REAL (operator-run remote verifier quorum) but is NOT an independent audit. Both facts are now stated together.",
+  "date_utc": "2026-10-09T16:58:51Z"
+ },
+ "independent_review_claims": {
+  "date": null,
+  "funded_by": null,
+  "note": "the remote appraisal mechanism IS operator-run and is NOT an independent audit; any AI-assisted review was the operator's own tooling",
+  "relationship_to_firme_ai": null,
+  "report": null,
+  "reviewer": null,
+  "scope": null,
+  "status": "NONE \u2014 no independent security review has been performed"
+ },
+ "reconciliation": [
+  {
+   "evidence": "CAIN42_E14_EPISTEMIC_QUORUM.json; E6 remote Byzantine appraisal bundle",
+   "meaning": "TRUE at operator scope: evidence is appraised by a remote verifier quorum, not only self-declared. 'Remote' is the mechanism; independence of the verifiers is NOT claimed.",
+   "phrase": "NO LONGER SELF-ATTESTED / NOW REMOTELY VERIFIED"
+  },
+  {
+   "evidence": "this package",
+   "meaning": "TRUE: no external independent verification exists.",
+   "phrase": "self-attested, pre-production / not yet independently audited / 0 independently verified"
+  }
+ ],
+ "schema": "cain42.review.assurance_reconciliation.v1",
+ "what_actually_exists": [
+  {
+   "artifacts": [
+    "clawx-site/evidence/CAIN42_E14_EPISTEMIC_QUORUM.json",
+    "clawx-site/evidence/CAIN42_E13_MEASURED_EPISTEMIC_BFT.json",
+    "clawx-site/evidence/sovereign-isolation-2026-10-09/ (E6 remote Byzantine appraisal)"
+   ],
+   "capability": "remote Byzantine appraisal / remote verification",
+   "does_not_mean": "an independent third-party audit. The verifiers are operator-controlled.",
+   "means": "the platform appraises evidence through a quorum of remote verifiers (up to 3 verifiers / 3 clusters). This is a REAL mechanism that ran and produced artifacts.",
+   "ran": true,
+   "scope": "operator-run remote verifier quorum"
+  },
+  {
+   "capability": "external independent audit",
+   "ran": false,
+   "status": "NONE \u2014 no independent third party has audited the system"
+  }
+ ]
+}

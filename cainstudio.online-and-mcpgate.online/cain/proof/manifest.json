@@ -1,0 +1,89 @@
+{
+  "name": "CAIN Trust Fabric",
+  "description": "An enforcement and evidence layer for consequential actions performed by autonomous software.",
+  "proof_version": "1.0",
+  "proof_protocol": "v1",
+  "canonical_uri": "https://cainstudio.online/cain/proof",
+  "timestamp": "2026-09-01T00:00:00Z",
+  
+  "manifest": {
+    "uri": "/cain/proof/manifest.json",
+    "purpose": "Complete system manifest for this CAIN deployment"
+  },
+  
+  "schemas": {
+    "action": {
+      "uri": "/cain/schema/action/v1/schema.json",
+      "version": "1.0"
+    },
+    "decision": {
+      "uri": "/cain/schema/decision/v1/schema.json",
+      "version": "1.0"
+    },
+    "evidence": {
+      "uri": "/cain/schema/evidence/v1/schema.json",
+      "version": "1.0"
+    }
+  },
+  
+  "vectors": {
+    "allow": {
+      "uri": "/cain/vectors/allow.json",
+      "purpose": "Synthetic ALLOW test vector"
+    },
+    "deny": {
+      "uri": "/cain/vectors/deny.json",
+      "purpose": "Synthetic DENY test vector"
+    },
+    "require_approval": {
+      "uri": "/cain/vectors/require_approval.json",
+      "purpose": "Synthetic REQUIRE_APPROVAL test vector"
+    },
+    "unknown": {
+      "uri": "/cain/vectors/unknown.json",
+      "purpose": "Synthetic UNKNOWN test vector (fail-closed)"
+    },
+    "error": {
+      "uri": "/cain/vectors/error.json",
+      "purpose": "Synthetic ERROR test vector (fail-closed)"
+    },
+    "tampered_evidence": {
+      "uri": "/cain/vectors/tampered_evidence.json",
+      "purpose": "Tampered evidence - must fail verification"
+    }
+  },
+  
+  "conformance": {
+    "uri": "/api/v1/proof/conformance",
+    "results": "/api/v1/proof/conformance"
+  },
+  
+  "verification": {
+    "evidence": "/api/v1/proof/evidence",
+    "integrity": "/api/v1/proof/integrity"
+  },
+  
+  "synthetic_test": {
+    "uri": "/api/v1/proof/test",
+    "deny": "/api/v1/proof/test",
+    "allow": "/api/v1/proof/test"
+  },
+  
+  "release": {
+    "version": "1.0.0",
+    "id": "production-2026-08-31",
+    "manifest": "/api/v1/proof/manifest",
+    "provenance": "/api/v1/proof/provenance"
+  },
+  
+  "endpoints": {
+    "api": "https://cainstudio.online/api/v1",
+    "mcp": "https://cainstudio.online/mcp",
+    "discovery": "https://cainstudio.online/.well-known/cain.json"
+  },
+  
+  "limitations": {
+    "uri": "/api/v1/proof/limitations",
+    "count": 10
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.e236.publication.v1",
+ "evolution": "E236",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-25T01:15:40Z",
+ "merkle_root": "fb313b1a887a352fc2efa07b3323a643213eeeab854936dc522cf65cee690e2f",
+ "seal": "OMEGA-000000175",
+ "surfaces": {
+  "cainstudio.online": "https://cainstudio.online/e236.html",
+  "mcpgate.online": "https://mcpgate.online/e236.html",
+  "clawx.click": "https://clawx.click/e236.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifiers": {
+  "verify_e236_offline.py": "35/35",
+  "transfer_verify.py": "42/42"
+ },
+ "tamper": "11/11 rejected",
+ "limits": [
+  "constructed string-transformation families, same team",
+  "consolidation did not beat naive accumulation (H-A4 NOT SUPPORTED)",
+  "forgetting 5.9% > 5% on the main salt",
+  "archive vs greedy not significant; greedy saturates by G4",
+  "post-hoc: transferred content interferes with target-only learning (-8/+0)",
+  "in-process MCPGate, one host; hosted compute BLOCKED",
+  "0 model calls; no external benchmark or reviewer",
+  "engine source withheld: record-level public verification"
+ ],
+ "sessions": [
+  "cain-studio-platform-e0",
+  "cain-studio-platform-c8"
+ ]
+}

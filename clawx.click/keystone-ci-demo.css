@@ -1,0 +1,51 @@
+/* keystone-ci-demo.js (self-hosted for clawx.click's CSP) */
+#keystone-ci .kci-bar{display:flex;gap:8px;margin-top:18px;min-width:0}
+#keystone-ci .kci-url{flex:1;min-width:0;padding:11px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.35);color:#eef1f8;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+#keystone-ci .kci-btn{padding:8px 13px;border-radius:9px;border:0;font-weight:800;font-size:12.5px;cursor:pointer;color:#03140a;background:linear-gradient(90deg,#39ff14,#22d3ee);white-space:nowrap}
+#keystone-ci .kci-btn:disabled{opacity:.55;cursor:wait}
+#keystone-ci .kci-ghost{background:transparent;color:#cfd6ea;border:1px solid rgba(255,255,255,.2)}
+#keystone-ci .kci-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+#keystone-ci .kci-tab{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#cfd6ea;font-size:12px;cursor:pointer}
+#keystone-ci .kci-tab[aria-pressed=true]{border-color:#22d3ee;color:#fff;background:rgba(34,211,238,.12)}
+#keystone-ci .kci-out{padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(8,12,24,.55);min-height:120px;min-width:0}
+#keystone-ci .kci-verdict{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 14px;border-radius:12px;margin-bottom:10px}
+#keystone-ci .kci-verdict b{font:900 24px/1.1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.05em}
+#keystone-ci .kci-verdict small{flex-basis:100%;opacity:.72;font-size:11.5px;overflow-wrap:anywhere}
+#keystone-ci .kci-v-ok{background:rgba(57,255,20,.08);border:1px solid rgba(57,255,20,.45);color:#b6ff9e}
+#keystone-ci .kci-v-hold{background:rgba(255,179,0,.08);border:1px solid rgba(255,179,0,.5);color:#ffd98a}
+#keystone-ci .kci-v-stop{background:rgba(255,92,108,.1);border:1px solid rgba(255,92,108,.55);color:#ffb3bb}
+#keystone-ci .kci-file{margin-top:10px;border:1px solid rgba(255,255,255,.1);border-radius:10px;overflow:hidden}
+#keystone-ci .kci-file-h{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;background:rgba(255,255,255,.05);font:700 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+#keystone-ci .kci-count{flex:none;font-weight:600;color:#ffd98a}
+#keystone-ci .kci-diff{overflow-x:auto;font:12px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace}
+#keystone-ci .kci-row{display:flex;min-width:max-content}
+#keystone-ci .kci-ln{flex:none;width:42px;padding-right:8px;text-align:right;opacity:.45;user-select:none}
+#keystone-ci .kci-code{white-space:pre;padding-right:12px}
+#keystone-ci .kci-a{background:rgba(57,255,20,.07)}#keystone-ci .kci-d{background:rgba(255,92,108,.08);opacity:.85}
+#keystone-ci .kci-h{color:#7dd3fc;opacity:.7}
+#keystone-ci .kci-f{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:6px;align-items:start;margin:6px 8px;padding:7px 9px;border-radius:8px;font-size:12.5px;line-height:1.45;background:rgba(255,255,255,.04);overflow-wrap:anywhere}
+#keystone-ci .kci-f em{grid-column:1/-1;font-style:normal;opacity:.6;font-size:11px}
+#keystone-ci .kci-f b{font-size:10.5px;letter-spacing:.06em;padding:1px 6px;border-radius:5px}
+#keystone-ci .kci-f span{opacity:.88}
+#keystone-ci .kci-critical{border-left:3px solid #ff5c6c}#keystone-ci .kci-critical b{background:rgba(255,92,108,.25);color:#ffc2c8}
+#keystone-ci .kci-high{border-left:3px solid #ffb300}#keystone-ci .kci-high b{background:rgba(255,179,0,.22);color:#ffe0a3}
+#keystone-ci .kci-medium,#keystone-ci .kci-low{border-left:3px solid #22d3ee}#keystone-ci .kci-medium b,#keystone-ci .kci-low b{background:rgba(34,211,238,.18);color:#b5f3ff}
+#keystone-ci .kci-none{display:block}
+#keystone-ci .kci-gh{display:inline-block;margin-top:10px;font-size:12.5px}
+#keystone-ci .kci-att{margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,255,255,.15)}
+#keystone-ci .kci-att-h{font-size:12.5px;font-weight:700;margin-bottom:6px}
+#keystone-ci .kci-mono{white-space:pre-wrap;overflow-wrap:anywhere;font:11.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;opacity:.8;background:rgba(0,0,0,.35);padding:8px 10px;border-radius:8px}
+#keystone-ci .kci-att-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px;font-size:12px}
+#keystone-ci .kci-vr-ok{color:#b6ff9e}#keystone-ci .kci-vr-bad{color:#ffb3bb}
+#keystone-ci .kci-badge{vertical-align:middle}
+#keystone-ci .kci-busy{opacity:.8;font-size:13px}
+#keystone-ci .kci-livebadge{display:inline-block;margin-left:10px;font:900 .55em/1 system-ui,sans-serif;letter-spacing:.08em;vertical-align:middle;padding:5px 8px;border-radius:999px}
+#keystone-ci .kci-live{color:#b6ff9e;background:rgba(57,255,20,.1);border:1px solid rgba(57,255,20,.45)}
+#keystone-ci .kci-caution{color:#ffd98a;background:rgba(255,179,0,.1);border:1px solid rgba(255,179,0,.45)}
+#keystone-ci .kci-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+#keystone-ci .kci-grid div{padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);font-size:12.5px;line-height:1.4}
+#keystone-ci .kci-grid b{display:block;font-size:13.5px;color:#eef1f8}
+#keystone-ci .kci-install{margin-top:16px;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(8,12,24,.55)}
+#keystone-ci .kci-install h3{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+#keystone-ci .kci-install pre{margin:8px 0 0;padding:10px;border-radius:9px;background:rgba(0,0,0,.4);font-size:12px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:560px){#keystone-ci .kci-bar{flex-direction:column}}

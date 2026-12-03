@@ -1,0 +1,368 @@
+{
+ "schema": "cain42.ler1.snapshot.v1",
+ "study": "LER-1",
+ "title": "Level-E replication and repair discovery: six generations, twelve lineages",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "REPAIR_SUSTAINS_DISCOVERY_FAILS",
+ "level_e": "NOT ESTABLISHED",
+ "rsi": "EXPERIMENTAL",
+ "agi": "NOT ESTABLISHED",
+ "seal": "OMEGA-000001534",
+ "seal_number": 1534,
+ "merkle_root": "e5aed052387ffa7165adaff0c474bd29f3e1b32de19aeb1312f25362226038d6",
+ "bundle": "https://clawx.click/evidence/ler1-level-e-replication-2026-12-01/",
+ "verifier": "verify_ler1_offline.py",
+ "verifier_checks": "23/23",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "cum_true": {
+  "912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa": {
+   "discovered": 5.25,
+   "frozen": 0.16666666666666666,
+   "oracle": 7.25,
+   "paired": 0.8333333333333334,
+   "random": 6.25,
+   "supplied": 7.666666666666667
+  },
+  "b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134": {
+   "discovered": 3.8333333333333335,
+   "frozen": 0.0,
+   "oracle": 7.083333333333333,
+   "paired": 1.5,
+   "random": 5.833333333333333,
+   "supplied": 6.833333333333333
+  }
+ },
+ "per_gen": {
+  "discovered": [
+   1.3333333333333333,
+   0.0,
+   0.8333333333333334,
+   0.041666666666666664,
+   1.0833333333333333,
+   1.25
+  ],
+  "frozen": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.08333333333333333,
+   0.0
+  ],
+  "oracle": [
+   1.25,
+   1.4583333333333333,
+   1.1666666666666667,
+   1.0,
+   0.9583333333333334,
+   1.3333333333333333
+  ],
+  "paired": [
+   0.125,
+   0.20833333333333334,
+   0.25,
+   0.125,
+   0.20833333333333334,
+   0.25
+  ],
+  "random": [
+   0.9166666666666666,
+   1.25,
+   1.0,
+   0.7916666666666666,
+   1.2916666666666667,
+   0.7916666666666666
+  ],
+  "supplied": [
+   1.25,
+   1.5,
+   1.2916666666666667,
+   0.875,
+   1.0,
+   1.3333333333333333
+  ]
+ },
+ "downstream": {
+  "912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa": {
+   "discovered": 0.20833333333333334,
+   "frozen": 0.013888888888888888,
+   "oracle": 0.3611111111111111,
+   "paired": 0.05555555555555555,
+   "random": 0.3055555555555555,
+   "supplied": 0.375
+  },
+  "b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134": {
+   "discovered": 0.16666666666666666,
+   "frozen": 0.0,
+   "oracle": 0.3611111111111111,
+   "paired": 0.041666666666666664,
+   "random": 0.25,
+   "supplied": 0.3055555555555555
+  }
+ },
+ "hypotheses": {
+  "H1_repair_replicates (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "SUPPLIED - FROZEN >= 3.0 true components over 6 generations (paired)",
+   "decidability": {
+    "ci95": [
+     6.124635510336965,
+     8.875364489663035
+    ],
+    "mde80": 1.9659547439507126,
+    "mean": 7.5,
+    "n": 12,
+    "outcome": "CONFIRMED",
+    "sd": 2.4308621740219887,
+    "sesoi": 1.0
+   },
+   "supported": true
+  },
+  "H1_repair_replicates (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "SUPPLIED - FROZEN >= 3.0 true components over 6 generations (paired)",
+   "decidability": {
+    "ci95": [
+     5.3891586367543525,
+     8.277508029912314
+    ],
+    "mde80": 2.064312491104542,
+    "mean": 6.833333333333333,
+    "n": 12,
+    "outcome": "CONFIRMED",
+    "sd": 2.5524794837866014,
+    "sesoi": 1.0
+   },
+   "supported": true
+  },
+  "H2_discovery_matches_supplied (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "DISCOVERED - SUPPLIED >= -0.5 true components (non-inferiority)",
+   "decidability": {
+    "ci95": [
+     -3.334017042477938,
+     -1.4993162908553952
+    ],
+    "mde80": 1.3112664582702647,
+    "mean": -2.4166666666666665,
+    "n": 12,
+    "outcome": "NEGATIVE",
+    "sd": 1.6213537179739277,
+    "sesoi": 1.0
+   },
+   "supported": false
+  },
+  "H2_discovery_matches_supplied (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "DISCOVERED - SUPPLIED >= -0.5 true components (non-inferiority)",
+   "decidability": {
+    "ci95": [
+     -3.994719398396321,
+     -2.005280601603679
+    ],
+    "mde80": 1.4218582309451389,
+    "mean": -3.0,
+    "n": 12,
+    "outcome": "NEGATIVE",
+    "sd": 1.7580981459830651,
+    "sesoi": 1.0
+   },
+   "supported": false
+  },
+  "H3_discovery_beats_supplied (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "DISCOVERED - SUPPLIED >= 0.5 (a discovered improvement over the supplied rule)",
+   "decidability": {
+    "ci95": [
+     -3.334017042477938,
+     -1.4993162908553952
+    ],
+    "mde80": 1.3112664582702647,
+    "mean": -2.4166666666666665,
+    "n": 12,
+    "outcome": "NEGATIVE",
+    "sd": 1.6213537179739277,
+    "sesoi": 1.0
+   },
+   "supported": false
+  },
+  "H3_discovery_beats_supplied (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "DISCOVERED - SUPPLIED >= 0.5 (a discovered improvement over the supplied rule)",
+   "decidability": {
+    "ci95": [
+     -3.994719398396321,
+     -2.005280601603679
+    ],
+    "mde80": 1.4218582309451389,
+    "mean": -3.0,
+    "n": 12,
+    "outcome": "NEGATIVE",
+    "sd": 1.7580981459830651,
+    "sesoi": 1.0
+   },
+   "supported": false
+  },
+  "H4_repair_beats_random (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "SUPPLIED - RANDOM >= 1.0 (the repair is not any gate)",
+   "decidability": {
+    "ci95": [
+     0.38015935758650565,
+     2.453173975746828
+    ],
+    "mde80": 1.4815901360991035,
+    "mean": 1.4166666666666667,
+    "n": 12,
+    "outcome": "CONFIRMED",
+    "sd": 1.8319554050414564,
+    "sesoi": 1.0
+   },
+   "supported": true
+  },
+  "H4_repair_beats_random (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "SUPPLIED - RANDOM >= 1.0 (the repair is not any gate)",
+   "decidability": {
+    "ci95": [
+     -1.1032113792329072,
+     3.1032113792329072
+    ],
+    "mde80": 3.0063437144193594,
+    "mean": 1.0,
+    "n": 12,
+    "outcome": "UNDERPOWERED",
+    "sd": 3.7172815091383407,
+    "sesoi": 1.0
+   },
+   "supported": true
+  },
+  "H5_compounding (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "SUPPLIED generation 6 net >= generation 1 net + 0.5 (later generations are not worse)",
+   "supported": false,
+   "values": [
+    1.3333333333333333,
+    1.25
+   ]
+  },
+  "H5_compounding (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "SUPPLIED generation 6 net >= generation 1 net + 0.5 (later generations are not worse)",
+   "supported": false,
+   "values": [
+    1.3333333333333333,
+    1.25
+   ]
+  },
+  "H6_downstream (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "pair-capable generations (>=2 true components inherited): SUPPLIED >= FROZEN + 0.20",
+   "supported": true,
+   "values": [
+    0.375,
+    0.013888888888888888
+   ]
+  },
+  "H6_downstream (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "pair-capable generations (>=2 true components inherited): SUPPLIED >= FROZEN + 0.20",
+   "supported": true,
+   "values": [
+    0.3055555555555555,
+    0.0
+   ]
+  },
+  "H7_oracle_headroom (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "ORACLE - SUPPLIED >= 2.0 (headroom remains for a better process)",
+   "supported": false,
+   "values": [
+    0.5833333333333334,
+    0.9166666666666666
+   ]
+  },
+  "H7_oracle_headroom (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "ORACLE - SUPPLIED >= 2.0 (headroom remains for a better process)",
+   "supported": false,
+   "values": [
+    -1.3333333333333333,
+    -1.0
+   ]
+  },
+  "H8_paired_discovery (912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa)": {
+   "claim": "PAIRED - SUPPLIED >= -0.5 (a paired pilot of the same total budget finds the repair)",
+   "decidability": {
+    "ci95": [
+     -8.668034084955876,
+     -4.99863258171079
+    ],
+    "mde80": 2.6225329165405293,
+    "mean": -6.833333333333333,
+    "n": 12,
+    "outcome": "NEGATIVE",
+    "sd": 3.2427074359478554,
+    "sesoi": 1.0
+   },
+   "supported": false
+  },
+  "H8_paired_discovery (b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134)": {
+   "claim": "PAIRED - SUPPLIED >= -0.5 (a paired pilot of the same total budget finds the repair)",
+   "decidability": {
+    "ci95": [
+     -7.587915902257955,
+     -3.078750764408711
+    ],
+    "mde80": 3.2227146551470782,
+    "mean": -5.333333333333333,
+    "n": 12,
+    "outcome": "NEGATIVE",
+    "sd": 3.984819679582488,
+    "sesoi": 1.0
+   },
+   "supported": false
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 16,
+ "design": {
+  "K": 40,
+  "arms": [
+   "frozen",
+   "supplied",
+   "random",
+   "discovered",
+   "paired",
+   "oracle"
+  ],
+  "cap": 4800,
+  "delta": 0.1,
+  "fresh_rows": 60,
+  "gates": [
+   "old",
+   "m100",
+   "m125",
+   "m150",
+   "n12",
+   "n24",
+   "raw",
+   "level"
+  ],
+  "gens": 6,
+  "lineages": 12,
+  "regimes": [
+   "contrast",
+   "common"
+  ],
+  "salts": [
+   "912798a870fec13425e744d4cc4fa0d840026068d840a5e7eae21a8741cae2fa",
+   "b89076a2c6de7a6e75ffb5177dcdae5eefc9be9b459fae4555de41e608f59134"
+  ],
+  "sesoi": 0.1,
+  "supplied_gate": "m100",
+  "tn": 3
+ },
+ "primary_replication": true,
+ "discovery_beat_supplied": false,
+ "discovery_noninferior": false,
+ "limits": [
+  "constructed single-factor world (SIA-6/MGT-1); not a benchmark or a customer workload",
+  "the gate library and the supplied repair are operator-declared; the study measures discovery among them, not invention of a new statistical rule",
+  "the observable proxy is a 60-row re-measurement per promoted component; it is an experiment, not access to the truth vector",
+  "the net endpoint counts a non-replicating promotion as -1; a different utility could rank the gates differently",
+  "the discovered arm reserves 10% of every campaign budget for the re-measurement that produces its reward; that reserve is part of the cost",
+  "six generations and twelve lineages per salt on one host; not an independent reviewer or organisation",
+  "record-level verification: the standalone auditor recomputes every aggregate, contrast and hypothesis from the rows; the engine source is withheld"
+ ],
+ "next_decisive_experiment": "If discovery fails at this budget, the economic question is whether any paired meta-experiment that is powerful enough to identify the repair costs more than the repair earns; if so, the repair must be supplied and Level E cannot be reached by learning it from these outcomes alone.",
+ "generated_at": "2026-12-01T14:50:13Z"
+}

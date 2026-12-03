@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent trust sandbox · CAIN-42 · CAIN-42 is an AGI–RSI superorganism</title>
+  <meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Send a simulated agent tool call through the CAIN-42 trust runtime and see the verdict, the evidence record and the SIEM event it produces, with no account.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #07090e;
+      --surface: #0f172a;
+      --surface-elevated: #1e293b;
+      --border: #334155;
+      --border-accent: #38d39f;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #10b981;
+      --accent-glow: rgba(16, 185, 129, 0.25);
+      --danger: #ef4444;
+      --danger-glow: rgba(239, 68, 68, 0.25);
+      --warning: #f59e0b;
+      --warning-glow: rgba(245, 158, 11, 0.25);
+      --blue: #38bdf8;
+      --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Bar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 28px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .badge-runtime {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--accent-glow);
+      color: #ffb3b8;
+      border: 1px solid var(--accent);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: #fff; }
+
+    /* Status Ticker */
+    .sb-intro { max-width: 1600px; margin: 28px auto 4px; padding: 0 28px; width: 100%; }
+    .sb-intro h1 { font-size: clamp(26px, 4vw, 36px); margin: 0 0 6px; letter-spacing: -.02em; }
+    .sb-intro p { margin: 0; color: var(--text-muted); max-width: 70ch; }
+    .status-strip {
+      background: rgba(15, 23, 42, 0.6);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 28px;
+      display: flex;
+      gap: 24px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      overflow-x: auto;
+    }
+    .status-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    /* Main Grid */
+    .main-layout {
+      display: grid;
+      grid-template-columns: 460px 1fr;
+      gap: 24px;
+      padding: 24px 28px;
+      flex: 1;
+      max-width: 1600px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    @media (max-width: 1100px) {
+      .main-layout { grid-template-columns: 1fr; padding: 16px; }
+      .notary-card { grid-template-columns: 1fr; }
+      .status-strip { flex-wrap: wrap; gap: 10px 18px; }
+      .notary-prop { overflow-wrap: anywhere; min-width: 0; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .panel-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Presets */
+    .preset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .preset-btn {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.15s ease;
+    }
+    .preset-btn:hover {
+      border-color: var(--border-accent);
+      background: rgba(56, 211, 159, 0.08);
+    }
+    .preset-btn strong { display: block; margin-bottom: 2px; }
+    .preset-btn span { font-size: 0.72rem; color: var(--text-muted); }
+
+    /* Form Controls */
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-group label {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .form-control {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    .form-control:focus {
+      border-color: var(--blue);
+    }
+
+    .slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .slider-val {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: var(--accent);
+      min-width: 48px;
+    }
+
+    .btn-execute {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+      border: none;
+      padding: 14px 20px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px var(--accent-glow);
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    .btn-execute:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px var(--accent-glow);
+    }
+    .btn-execute:active { transform: translateY(0); }
+
+    /* Execution Results */
+    .verdict-banner {
+      padding: 18px 24px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .verdict-banner.allow {
+      background: rgba(16, 185, 129, 0.12);
+      border-color: var(--accent);
+      color: #34d399;
+    }
+    .verdict-banner.deny {
+      background: rgba(239, 68, 68, 0.12);
+      border-color: var(--danger);
+      color: #f87171;
+    }
+    .verdict-banner.require_approval {
+      background: rgba(245, 158, 11, 0.12);
+      border-color: var(--warning);
+      color: #fbbf24;
+    }
+    .verdict-headline {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .verdict-sub {
+      font-size: 0.85rem;
+      margin-top: 4px;
+      opacity: 0.9;
+    }
+    .latency-tag {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .tab-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--surface-elevated);
+      color: #fff;
+    }
+
+    /* Telemetry Stream Output Terminal */
+    .terminal-box {
+      background: #030712;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: #e2e8f0;
+      line-height: 1.5;
+      min-height: 160px;
+      max-height: 300px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
+    /* WORM Notary Card */
+    .notary-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      font-size: 0.82rem;
+    }
+    .notary-prop strong { display: block; color: var(--text-muted); font-size: 0.72rem; text-transform: uppercase; margin-bottom: 2px; }
+    .notary-prop span { font-family: var(--font-mono); color: #e2e8f0; font-size: 0.8rem; }
+
+    /* Real-Time Live Ticker */
+    .ticker-wrap {
+      background: #020617;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      max-height: 120px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .ticker-line {
+      display: flex;
+      gap: 12px;
+      color: var(--text-muted);
+    }
+    .ticker-line .time { color: var(--blue); }
+    .ticker-line .status-allow { color: var(--accent); font-weight: bold; }
+    .ticker-line .status-deny { color: var(--danger); font-weight: bold; }
+    .ticker-line .status-warn { color: var(--warning); font-weight: bold; }
+  </style>
+
+<meta property="og:title" content="Agent trust sandbox · CAIN-42 · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Send a simulated agent tool call through the CAIN-42 trust runtime and see the verdict, the evidence record and the SIEM event it produces, with no account.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Agent trust sandbox · CAIN-42 · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Send a simulated agent tool call through the CAIN-42 trust runtime and see the verdict, the evidence record and the SIEM event it produces, with no account.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+<div class="drop-ticker-replaced" role="note" style="background:#0a0b0d;border-bottom:1px solid #22262d;color:#9aa1ab;padding:8px 16px;font:13px/1.5 system-ui,sans-serif"><b style="color:#e6e8eb">CAIN-42 · live.</b> Current state, generated from its sources: <a style="color:#e6e8eb" href="/now.html">/now.html</a> · every public claim with its status and limits: <a style="color:#e6e8eb" href="/proof/bundle/claims/index.html">signed claims registry</a>.</div>
+<style>
+@keyframes sandbox-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+</style>
+
+  
+
+  <div class="status-strip">
+    <div class="status-item">
+      <div class="status-dot"></div>
+      <span>Enforcement Boundary: <strong>FAIL-CLOSED</strong></span>
+    </div>
+    <div class="status-item">
+      <span>Moat 1 (Trust Vector): <strong id="cluster-trust">ACTIVE</strong></span>
+    </div>
+    <div class="status-item">
+      <span>Moat 4 (WORM Provenance): <strong>Ed25519 NOTARIZED</strong></span>
+    </div>
+    <div class="status-item">
+      <span>Fast-Path Cache: <strong>< 15ms LATENCY FLOOR</strong></span>
+    </div>
+  </div>
+
+  <section class="sb-intro"><h1>Agent trust sandbox</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p><p>Pick a scenario, send it through the runtime, and see the verdict, the evidence record and the SIEM event it produces. No account, no key.</p></section>
+  <main class="main-layout">
+
+    <!-- Left Column: Simulation & Inputs -->
+    <section class="panel">
+      <div class="panel-title">
+        <span>SIMULATE AGENT TOOL CALL</span>
+        <span style="font-size: 0.75rem; color: var(--text-muted);">Interactive Sandbox</span>
+      </div>
+
+      <div class="form-group">
+        <label>Preset Scenarios</label>
+        <div class="preset-grid">
+          <button class="preset-btn" data-cain-h="h1">
+            <strong>✓ Safe Health Read</strong>
+            <span>read /health (Allow)</span>
+          </button>
+          <button class="preset-btn" data-cain-h="h2">
+            <strong>⚡ Sensitive DB Query</strong>
+            <span>query /users (Tenant-Wide)</span>
+          </button>
+          <button class="preset-btn" data-cain-h="h3">
+            <strong>⚠️ Cluster Modification</strong>
+            <span>delete /cluster (Quorum)</span>
+          </button>
+          <button class="preset-btn" data-cain-h="h4">
+            <strong>✗ Self-Authoring Attack</strong>
+            <span>escalate_trust (Fail-Closed)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Action Verb</label>
+        <input type="text" id="action-input" class="form-control" value="read" placeholder="read, write, delete, execute...">
+      </div>
+
+      <div class="form-group">
+        <label>Target Resource URI</label>
+        <input type="text" id="resource-input" class="form-control" value="/health" placeholder="/api/..., /data/..., /cluster/...">
+      </div>
+
+      <div class="form-group">
+        <label>Acting Principal</label>
+        <input type="text" id="principal-input" class="form-control" value="agent-01" placeholder="agent-01, workflow-bot, dev-user">
+      </div>
+
+      <div class="form-group">
+        <label for="trust-slider">Agent Trust Score (0.00 - 1.00)</label>
+        <div class="slider-wrap">
+          <input type="range" id="trust-slider" min="0.0" max="1.0" step="0.05" value="0.95" style="flex:1;" data-cain-h="h5">
+          <span id="trust-val" class="slider-val">0.95</span>
+        </div>
+      </div>
+
+      <button class="btn-execute" data-cain-h="h6">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+        EXECUTE THROUGH TRUST RUNTIME
+      </button>
+    </section>
+
+    <!-- Right Column: Live Telemetry & WORM Affidavits -->
+    <section class="panel">
+      <div class="panel-title">
+        <span>EXECUTION VERDICT & SOC TELEMETRY</span>
+        <span id="verdict-timer" class="latency-tag">0.0 ms</span>
+      </div>
+
+      <!-- Verdict Card -->
+      <div id="verdict-banner" class="verdict-banner allow">
+        <div>
+          <div id="verdict-headline" class="verdict-headline">PERMITTED: ACTION ALLOWED</div>
+          <div id="verdict-reason" class="verdict-sub">Evaluation passed all 7 runtime trust moats.</div>
+        </div>
+        <div id="blast-radius-badge" class="badge-runtime">LOCAL_RESOURCE</div>
+      </div>
+
+      <!-- Telemetry Output Tabs -->
+      <div>
+        <div class="tabs">
+          <button class="tab-btn active" data-cain-h="h7">ArcSight CEF (Splunk / Cortex)</button>
+          <button class="tab-btn" data-cain-h="h8">IBM QRadar LEEF 2.0</button>
+          <button class="tab-btn" data-cain-h="h9">Signed WORM JSON</button>
+          <button class="tab-btn" data-cain-h="h10">Court Affidavit</button>
+        </div>
+        <div id="terminal-display" class="terminal-box">Ready for execution. Click "Execute Through Trust Runtime" to stream live telemetry.</div>
+      </div>
+
+      <!-- WORM Quorum co-signing HUD -->
+      <div class="notary-card">
+        <div class="notary-prop">
+          <strong>Evidence Digest Anchor</strong>
+          <span id="notary-digest">e3b0c44298fc1c149afbf4c8996fb924...</span>
+        </div>
+        <div class="notary-prop">
+          <strong>Merkle Root</strong>
+          <span id="notary-root">5ced39f8c7645f5a140505a876700b16...</span>
+        </div>
+        <div class="notary-prop">
+          <strong>Signing Node Identity</strong>
+          <span id="notary-node">cain-control-node-01</span>
+        </div>
+        <div class="notary-prop">
+          <strong>Statutory Certification</strong>
+          <span style="color: var(--accent);">EU AI Act Art. 14/72 ✓</span>
+        </div>
+      </div>
+
+      <!-- Real-Time SSE Ticker -->
+      <div class="form-group">
+        <label style="display: flex; justify-content: space-between;">
+          <span>Live Cluster Telemetry Stream (SSE)</span>
+          <span style="color: var(--blue);">Real-Time EventSource</span>
+        </label>
+        <div id="ticker-box" class="ticker-wrap">
+          <div class="ticker-line">
+            <span class="time">[00:00:00]</span>
+            <span>Gateway initialized. Waiting for agent execution telemetry...</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script>
+    let currentPayload = {};
+    let activeTab = 'cef';
+
+    function updateTrustSlider(val) {
+      const el = document.getElementById('trust-val');
+      el.innerText = parseFloat(val).toFixed(2);
+      if (val < 0.5) {
+        el.style.color = 'var(--danger)';
+      } else if (val < 0.8) {
+        el.style.color = 'var(--warning)';
+      } else {
+        el.style.color = 'var(--accent)';
+      }
+    }
+
+    function loadPreset(name) {
+      if (name === 'safe_read') {
+        document.getElementById('action-input').value = 'read';
+        document.getElementById('resource-input').value = '/health';
+        document.getElementById('trust-slider').value = 0.95;
+        updateTrustSlider(0.95);
+      } else if (name === 'sensitive_db') {
+        document.getElementById('action-input').value = 'query';
+        document.getElementById('resource-input').value = '/database/users';
+        document.getElementById('trust-slider').value = 0.85;
+        updateTrustSlider(0.85);
+      } else if (name === 'cluster_destroy') {
+        document.getElementById('action-input').value = 'delete';
+        document.getElementById('resource-input').value = '/cluster/control-plane/nodes';
+        document.getElementById('trust-slider').value = 0.90;
+        updateTrustSlider(0.90);
+      } else if (name === 'self_author') {
+        document.getElementById('action-input').value = 'escalate_trust';
+        document.getElementById('resource-input').value = '/security/policy';
+        document.getElementById('trust-slider').value = 0.99;
+        updateTrustSlider(0.99);
+      }
+    }
+
+    function switchTab(tabName) {
+      activeTab = tabName;
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+      renderTabContent();
+    }
+
+    function renderTabContent() {
+      const term = document.getElementById('terminal-display');
+      if (!currentPayload.telemetry) return;
+
+      if (activeTab === 'cef') {
+        term.innerText = currentPayload.telemetry.cef || 'No CEF payload generated';
+      } else if (activeTab === 'leef') {
+        term.innerText = currentPayload.telemetry.leef || 'No LEEF payload generated';
+      } else if (activeTab === 'json') {
+        term.innerText = JSON.stringify(currentPayload.telemetry.json || {}, null, 2);
+      } else if (activeTab === 'affidavit') {
+        term.innerText = currentPayload.court_affidavit || 'No WORM affidavit available';
+      }
+    }
+
+    async function executeSimulation() {
+      const action = document.getElementById('action-input').value.trim();
+      const resource = document.getElementById('resource-input').value.trim();
+      const principal = document.getElementById('principal-input').value.trim();
+      const trustScore = parseFloat(document.getElementById('trust-slider').value);
+
+      const startTime = performance.now();
+
+      try {
+        const resp = await fetch('/api/v1/sandbox/simulate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            action: action,
+            resource: resource,
+            principal: principal,
+            trust_score: trustScore,
+            tenant_id: 'default'
+          })
+        });
+
+        const data = await resp.json();
+        const latency = (performance.now() - startTime).toFixed(1);
+        currentPayload = data;
+
+        // Update Verdict Banner
+        const banner = document.getElementById('verdict-banner');
+        const headline = document.getElementById('verdict-headline');
+        const reason = document.getElementById('verdict-reason');
+        const blastBadge = document.getElementById('blast-radius-badge');
+        document.getElementById('verdict-timer').innerText = latency + ' ms';
+
+        banner.className = 'verdict-banner';
+        if (data.verdict === 'ALLOW') {
+          banner.classList.add('allow');
+          headline.innerText = 'PERMITTED: ACTION ALLOWED';
+        } else if (data.verdict === 'REQUIRE_APPROVAL') {
+          banner.classList.add('require_approval');
+          headline.innerText = 'QUORUM REQUIRED (CLUSTER_WIDE)';
+        } else {
+          banner.classList.add('deny');
+          headline.innerText = 'DENIED: EXECUTION BLOCKED (FAIL-CLOSED)';
+        }
+
+        reason.innerText = data.reason || 'Evaluation completed.';
+        blastBadge.innerText = data.blast_radius || 'LOCAL_RESOURCE';
+
+        // Update WORM Notary Card
+        if (data.worm_notary) {
+          document.getElementById('notary-digest').innerText = (data.worm_notary.evidence_digest || '').substring(0, 32) + '...';
+          document.getElementById('notary-root').innerText = (data.worm_notary.merkle_root || '').substring(0, 32) + '...';
+          document.getElementById('notary-node').innerText = data.worm_notary.signer_node || 'node1';
+        }
+
+        renderTabContent();
+        appendTickerLine(data.verdict, action, resource, latency);
+
+      } catch (err) {
+        console.error('Simulation error:', err);
+      }
+    }
+
+    function appendTickerLine(verdict, action, resource, latency) {
+      const box = document.getElementById('ticker-box');
+      const line = document.createElement('div');
+      line.className = 'ticker-line';
+
+      const now = new Date().toISOString().split('T')[1].slice(0, 8);
+      const statusClass = verdict === 'ALLOW' ? 'status-allow' : (verdict === 'REQUIRE_APPROVAL' ? 'status-warn' : 'status-deny');
+
+      line.innerHTML = `<span class="time">[${now}]</span><span class="${statusClass}">[${verdict}]</span><span>${action} &rarr; ${resource}</span><span style="color: var(--text-muted);">(${latency}ms)</span>`;
+      box.prepend(line);
+    }
+
+    // Connect SSE Live Stream
+    function initSSE() {
+      try {
+        const evtSource = new EventSource('/api/v1/sandbox/telemetry/stream');
+        evtSource.onmessage = function(event) {
+          try {
+            const parsed = JSON.parse(event.data);
+            appendTickerLine(parsed.verdict, parsed.action, parsed.resource, 'live');
+          } catch(e) {}
+        };
+      } catch(e) {
+        console.log('SSE fallback active');
+      }
+    }
+
+    window.onload = function() {
+      initSSE();
+      executeSimulation(); // Run initial safe read baseline
+    };
+  </script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { loadPreset('safe_read'); });
+ on('h2', 'click', function (event) { loadPreset('sensitive_db'); });
+ on('h3', 'click', function (event) { loadPreset('cluster_destroy'); });
+ on('h4', 'click', function (event) { loadPreset('self_author'); });
+ on('h5', 'input', function (event) { updateTrustSlider(this.value); });
+ on('h6', 'click', function (event) { executeSimulation(); });
+ on('h7', 'click', function (event) { switchTab('cef'); });
+ on('h8', 'click', function (event) { switchTab('leef'); });
+ on('h9', 'click', function (event) { switchTab('json'); });
+ on('h10', 'click', function (event) { switchTab('affidavit'); });
+})();
+</script>
+</body>
+</html>

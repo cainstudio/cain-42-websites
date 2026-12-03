@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.aln.snapshot.v1",
+ "evolution": "ALN",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T14:02:48Z",
+ "verdict": "NOT_SUPPORTED",
+ "finding": "The split is the result: on salt 1 the adaptive two-sided probe beats a cold start by 36 and the agent-only probe by 34; on salt 2 it loses by 24 and 13. The composed alignment is exact in 3/3 and 1/3 missions; the two failures ended at the cap with a 0.0 margin (a tie). Identity transfer is harmful (203 / 172). H5 is reported: 90.3% / 69.9% of the oracle.",
+ "headline": {
+  "arms": 5,
+  "agents": 6,
+  "missions": 3,
+  "phase2_budget": 176,
+  "adapt_s1": 269,
+  "adapt_s2": 216,
+  "cold_s1": 233,
+  "cold_s2": 240,
+  "fixed_s1": 235,
+  "fixed_s2": 229,
+  "identity_s1": 203,
+  "identity_s2": 172,
+  "oracle_s1": 298,
+  "oracle_s2": 309,
+  "probes_s1": [
+   48,
+   32,
+   32
+  ],
+  "probes_s2": [
+   48,
+   48,
+   32
+  ],
+  "exact_s1": 3,
+  "exact_s2": 1,
+  "memory_entries": 8608,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_adaptive_beats_cold": "NOT_SUPPORTED",
+  "H2_two_sided_beats_agent_only": "NOT_SUPPORTED",
+  "H3_identity_transfer_hurts": "SUPPORTED",
+  "H4_alignment_recovery": "NOT_SUPPORTED",
+  "H5_near_oracle": "NOT_SUPPORTED",
+  "H6_integrity_and_no_authority": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000775",
+ "seal_number": 775,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "98bf84b489bd4d6825d169786cd5419779cfd43fa2105ab9c496640820ce48d8",
+ "bundle": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/",
+ "verifier_checks": "305/305",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED",
+ "honest_limits": [
+  "constructed microcosm with a designed competence matrix, not LLM agents",
+  "both mappings change, the competence structure does not",
+  "fixed 1.2 log-likelihood margin, 3-round cap",
+  "two salts on one host",
+  "not general RSI, no third-party audit"
+ ]
+}

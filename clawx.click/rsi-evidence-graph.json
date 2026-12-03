@@ -1,0 +1,642 @@
+{
+ "schema": "cain42.rsi.evidence-graph.v1",
+ "generated_at": "2026-12-01T03:43:01Z",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "counts": {
+  "squares": 15,
+  "distinct_bundles": 13,
+  "graph_nodes": 39,
+  "sealed_experiments_or_replications": 36,
+  "negatives": 12,
+  "external_reproductions": 0,
+  "record_level_reproductions": 4
+ },
+ "note": "Curated from the sealed records. A replication node is not a new experiment; a clean-copy re-run by the same team is not an external reproduction. Deduplicate by bundle, not by test case or verifier check.",
+ "level_e": {
+  "status": "NOT_ESTABLISHED",
+  "designs": [
+   "LEV-1",
+   "LEV-2",
+   "LEVEL-E-1",
+   "LEVEL-E-3",
+   "LEV-3"
+  ],
+  "conclusion": "Five independent designs converge on no measured improvement of the improver."
+ },
+ "nodes": [
+  {
+   "id": "RSD-1",
+   "label": "RSI decidability docket",
+   "kind": "experiment",
+   "seal": "OMEGA-000000995",
+   "verdict": "RSI_DECIDABILITY_AUDITED",
+   "page": "/rsd.html"
+  },
+  {
+   "id": "SIA-1",
+   "label": "adaptive allocation frontier",
+   "kind": "experiment",
+   "seal": "OMEGA-000001001",
+   "verdict": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER",
+   "page": "/sia.html"
+  },
+  {
+   "id": "SIA-2",
+   "label": "sparse discovery",
+   "kind": "experiment",
+   "seal": "OMEGA-000001004",
+   "verdict": "SPARSE_DISCOVERY_SUPPORTED",
+   "page": "/sia2.html"
+  },
+  {
+   "id": "SIA-3",
+   "label": "discovery cost",
+   "kind": "experiment",
+   "seal": "OMEGA-000001009",
+   "verdict": "DISCOVERY_COST_MAPPED",
+   "page": "/sia3.html"
+  },
+  {
+   "id": "SIA-4",
+   "label": "regime transfer",
+   "kind": "experiment",
+   "seal": "OMEGA-000001016",
+   "verdict": "REGIME_TRANSFER_PARTIAL",
+   "page": "/sia4.html"
+  },
+  {
+   "id": "SIA-5",
+   "label": "adaptive discovery",
+   "kind": "experiment",
+   "seal": "OMEGA-000001025",
+   "verdict": "ADAPTIVE_DISCOVERY_SUPPORTED",
+   "page": "/sia5.html"
+  },
+  {
+   "id": "SIA-6",
+   "label": "heterogeneous loading",
+   "kind": "experiment",
+   "seal": "OMEGA-000001026",
+   "verdict": "HETEROGENEOUS_LOADING_SUPPORTED",
+   "page": "/sia6.html"
+  },
+  {
+   "id": "SIA-7",
+   "label": "covariate-adjusted meta discovery",
+   "kind": "experiment",
+   "seal": "OMEGA-000001028",
+   "verdict": "COVARIATE_ADJUSTED_META_DISCOVERY_SUPPORTED",
+   "page": "/sia7.html"
+  },
+  {
+   "id": "SIA-7F",
+   "label": "rank-adaptive control variate",
+   "kind": "experiment",
+   "seal": "OMEGA-000001030",
+   "verdict": "MULTIFACTOR_METHOD_SUPPORTED",
+   "page": "/sia7f.html"
+  },
+  {
+   "id": "SIA-8C",
+   "label": "sparse contrast",
+   "kind": "experiment",
+   "seal": "OMEGA-000001037",
+   "verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+   "page": "/sia8c.html"
+  },
+  {
+   "id": "SIA-9C",
+   "label": "rotating contrast",
+   "kind": "experiment",
+   "seal": "OMEGA-000001059",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/sia9c.html"
+  },
+  {
+   "id": "SIA-10C",
+   "label": "shared-time change",
+   "kind": "experiment",
+   "seal": "OMEGA-000001070",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/sia10c.html"
+  },
+  {
+   "id": "SIA-11R",
+   "label": "real CLADDER transfer",
+   "kind": "experiment",
+   "seal": "OMEGA-000001077",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/sia11r.html"
+  },
+  {
+   "id": "SIA-13R",
+   "label": "CV shrinkage",
+   "kind": "experiment",
+   "seal": "OMEGA-000001248",
+   "verdict": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED",
+   "page": "/sia13r.html"
+  },
+  {
+   "id": "SIA-17S",
+   "label": "streaming discovery",
+   "kind": "experiment",
+   "seal": "OMEGA-000001249",
+   "verdict": "STREAMING_CONCENTRATION_SUPPORTED",
+   "page": "/sia17s.html"
+  },
+  {
+   "id": "SIA-18C",
+   "label": "cost-aware streaming",
+   "kind": "experiment",
+   "seal": "OMEGA-000001250",
+   "verdict": "STREAMING_PRECISION_ROBUST",
+   "page": "/sia18c.html"
+  },
+  {
+   "id": "CSP-1",
+   "label": "confirm-to-decide generalization",
+   "kind": "experiment",
+   "seal": "OMEGA-000001056",
+   "verdict": "PROTOCOL_GAIN_GENERALIZES",
+   "page": "/csp.html"
+  },
+  {
+   "id": "CSP-2",
+   "label": "protocol replication",
+   "kind": "experiment",
+   "seal": "OMEGA-000001063",
+   "verdict": "PROTOCOL_GAIN_REPLICATES",
+   "page": "/csp2.html"
+  },
+  {
+   "id": "CSP-3",
+   "label": "SESOI boundary",
+   "kind": "experiment",
+   "seal": "OMEGA-000001072",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/csp3.html"
+  },
+  {
+   "id": "PPS-1",
+   "label": "poisoned streaming pilot",
+   "kind": "experiment",
+   "seal": "OMEGA-000001253",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/pps.html"
+  },
+  {
+   "id": "FRD-1",
+   "label": "frontier docket",
+   "kind": "index",
+   "seal": "OMEGA-000001260",
+   "verdict": "FRONTIER_DOCKET_VERIFIED",
+   "page": "/frd.html"
+  },
+  {
+   "id": "RSI-KIT-3",
+   "label": "clean-copy kit 4/4",
+   "kind": "reproduction",
+   "seal": "OMEGA-000001256",
+   "verdict": "CLEAN_COPY_4_OF_4",
+   "page": "/rsi-kit3.html"
+  },
+  {
+   "id": "E129",
+   "label": "compounding macro library",
+   "kind": "experiment",
+   "seal": "OMEGA-000000071",
+   "verdict": "POSITIVE_BOUNDED_RSI",
+   "page": "/e129.html"
+  },
+  {
+   "id": "E135",
+   "label": "tier-8 governed RSI",
+   "kind": "experiment",
+   "seal": "OMEGA-000000075",
+   "verdict": "POSITIVE_BOUNDED_RSI",
+   "page": "/e135.html"
+  },
+  {
+   "id": "META-1",
+   "label": "three-lineage meta improvement",
+   "kind": "experiment",
+   "seal": "OMEGA-000000937",
+   "verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL",
+   "page": "/meta.html"
+  },
+  {
+   "id": "OEL-1",
+   "label": "open-ended lineage",
+   "kind": "experiment",
+   "seal": "OMEGA-000001007",
+   "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED",
+   "page": "/oel.html"
+  },
+  {
+   "id": "OEL-1R",
+   "label": "fresh-salt replication",
+   "kind": "replication",
+   "seal": "OMEGA-000001014",
+   "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED",
+   "page": "/oel2.html"
+  },
+  {
+   "id": "LEV-1",
+   "label": "Level E first test",
+   "kind": "experiment",
+   "seal": "OMEGA-000000973",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/lev1.html"
+  },
+  {
+   "id": "LEV-2",
+   "label": "improver self-rewrite",
+   "kind": "experiment",
+   "seal": "OMEGA-000000993",
+   "verdict": "IMPROVER_NOT_IMPROVED",
+   "page": "/lev2.html"
+  },
+  {
+   "id": "LEVEL-E-1",
+   "label": "improver fixed point",
+   "kind": "experiment",
+   "seal": "OMEGA-000001444",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/level-e1.html"
+  },
+  {
+   "id": "LEVEL-E-3",
+   "label": "product ceiling",
+   "kind": "experiment",
+   "seal": "OMEGA-000001487",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/level-e3.html"
+  },
+  {
+   "id": "LEV-3",
+   "label": "breadth vs fidelity",
+   "kind": "experiment",
+   "seal": "OMEGA-000001488",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/lev3.html"
+  },
+  {
+   "id": "RL-2D",
+   "label": "primitive scoring pilot",
+   "kind": "experiment",
+   "seal": "—",
+   "verdict": "UNDERPOWERED",
+   "page": "/rl2.html"
+  },
+  {
+   "id": "RL-2D-P",
+   "label": "powered replication (session A)",
+   "kind": "replication",
+   "seal": "OMEGA-000001377",
+   "verdict": "PARTIAL",
+   "page": "/rl2p.html"
+  },
+  {
+   "id": "RL-2D-P2",
+   "label": "powered replication (session B)",
+   "kind": "replication",
+   "seal": "OMEGA-000001483",
+   "verdict": "RL2D_REPLICATED_POWERED",
+   "page": "/rl2-rep.html"
+  },
+  {
+   "id": "PDI-1",
+   "label": "ambiguity-aware primitive identification",
+   "kind": "experiment",
+   "seal": "OMEGA-000001486",
+   "verdict": "PRIMITIVE_DISAMBIGUATION_SUPPORTED",
+   "page": "/pdi1.html"
+  },
+  {
+   "id": "RDX-1",
+   "label": "research director pilot (unsealed)",
+   "kind": "pilot",
+   "seal": "—",
+   "verdict": "PILOT_DESIGN_FAILURE",
+   "page": "/rsi-audit-2026-12-01.html"
+  },
+  {
+   "id": "RDX-2",
+   "label": "hard-family research director",
+   "kind": "experiment",
+   "seal": "OMEGA-000001506",
+   "verdict": "PARTIAL",
+   "page": "/rdx2.html"
+  },
+  {
+   "id": "CSP-1",
+   "label": "cost-sensitive primitive selection",
+   "kind": "experiment",
+   "seal": "OMEGA-000001513",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/csp1.html"
+  },
+  {
+   "id": "XLT-1",
+   "label": "cross-lineage transfer audit",
+   "kind": "experiment",
+   "seal": "OMEGA-000001031",
+   "verdict": "NOT_SUPPORTED",
+   "page": "/xlt.html"
+  }
+ ],
+ "edges": [
+  {
+   "from": "RSD-1",
+   "to": "SIA-1",
+   "type": "motivated_by"
+  },
+  {
+   "from": "SIA-1",
+   "to": "SIA-2",
+   "type": "extends"
+  },
+  {
+   "from": "SIA-2",
+   "to": "SIA-3",
+   "type": "extends"
+  },
+  {
+   "from": "SIA-3",
+   "to": "SIA-4",
+   "type": "extends"
+  },
+  {
+   "from": "SIA-4",
+   "to": "SIA-5",
+   "type": "extends"
+  },
+  {
+   "from": "SIA-5",
+   "to": "SIA-6",
+   "type": "repairs"
+  },
+  {
+   "from": "SIA-6",
+   "to": "SIA-7F",
+   "type": "contrasts_with"
+  },
+  {
+   "from": "SIA-7F",
+   "to": "SIA-8C",
+   "type": "extends"
+  },
+  {
+   "from": "SIA-8C",
+   "to": "SIA-9C",
+   "type": "extends"
+  },
+  {
+   "from": "SIA-9C",
+   "to": "SIA-10C",
+   "type": "bounds"
+  },
+  {
+   "from": "SIA-10C",
+   "to": "SIA-11R",
+   "type": "tests_on_real_data"
+  },
+  {
+   "from": "SIA-11R",
+   "to": "SIA-13R",
+   "type": "repairs"
+  },
+  {
+   "from": "SIA-17S",
+   "to": "SIA-18C",
+   "type": "extends"
+  },
+  {
+   "from": "CSP-1",
+   "to": "CSP-2",
+   "type": "replicates"
+  },
+  {
+   "from": "CSP-2",
+   "to": "CSP-3",
+   "type": "bounds"
+  },
+  {
+   "from": "CSP-1",
+   "to": "PPS-1",
+   "type": "adversarial_extension"
+  },
+  {
+   "from": "LEV-1",
+   "to": "LEV-2",
+   "type": "extends"
+  },
+  {
+   "from": "LEV-2",
+   "to": "LEV-3",
+   "type": "extends"
+  },
+  {
+   "from": "LEV-1",
+   "to": "LEVEL-E-1",
+   "type": "independent_redesign"
+  },
+  {
+   "from": "LEVEL-E-1",
+   "to": "LEVEL-E-3",
+   "type": "independent_redesign"
+  },
+  {
+   "from": "RL-2D",
+   "to": "RL-2D-P",
+   "type": "replicates"
+  },
+  {
+   "from": "RL-2D-P",
+   "to": "RL-2D-P2",
+   "type": "independent_replication"
+  },
+  {
+   "from": "RL-2D-P2",
+   "to": "PDI-1",
+   "type": "explains_residual"
+  },
+  {
+   "from": "RL-2D",
+   "to": "PDI-1",
+   "type": "repairs"
+  },
+  {
+   "from": "OEL-1",
+   "to": "OEL-1R",
+   "type": "replicates"
+  },
+  {
+   "from": "OEL-1",
+   "to": "XLT-1",
+   "type": "audits_transfer"
+  },
+  {
+   "from": "META-1",
+   "to": "LEV-1",
+   "type": "motivated_by"
+  },
+  {
+   "from": "E129",
+   "to": "E135",
+   "type": "extends"
+  },
+  {
+   "from": "RDX-1",
+   "to": "LEV-3",
+   "type": "independent_axis"
+  },
+  {
+   "from": "RDX-2",
+   "to": "LEV-3",
+   "type": "independent_axis"
+  },
+  {
+   "from": "CSP-1",
+   "to": "RDX-2",
+   "type": "extends"
+  },
+  {
+   "from": "RSI-KIT-3",
+   "to": "CSP-1",
+   "type": "reproduces"
+  },
+  {
+   "from": "RSI-KIT-3",
+   "to": "CSP-2",
+   "type": "reproduces"
+  },
+  {
+   "from": "RSI-KIT-3",
+   "to": "CSP-3",
+   "type": "reproduces"
+  },
+  {
+   "from": "RSI-KIT-3",
+   "to": "PPS-1",
+   "type": "reproduces"
+  },
+  {
+   "from": "FRD-1",
+   "to": "CSP-2",
+   "type": "consolidates"
+  },
+  {
+   "from": "FRD-1",
+   "to": "PPS-1",
+   "type": "consolidates"
+  },
+  {
+   "from": "FRD-1",
+   "to": "LEV-2",
+   "type": "consolidates"
+  }
+ ],
+ "shared_mechanisms": [
+  {
+   "mechanism": "sparse-discovery simulator + SESOI 0.05/0.10 convention",
+   "studies": [
+    "SIA-7F",
+    "SIA-8C",
+    "SIA-9C",
+    "SIA-10C",
+    "SIA-11R",
+    "SIA-13R",
+    "SIA-17S",
+    "SIA-18C"
+   ],
+   "note": "shared code path and team; not independent replications of one another"
+  },
+  {
+   "mechanism": "pair-XOR primitive identification (8 features, 28 pairs)",
+   "studies": [
+    "RL-2D",
+    "RL-2D-P",
+    "RL-2D-P2",
+    "PDI-1",
+    "RDX-1"
+   ],
+   "note": "same generator family; PDI-1 and RDX-1 add new axes (ambiguity, research director)"
+  },
+  {
+   "mechanism": "OEL lineage engine and macro exchange",
+   "studies": [
+    "OEL-1",
+    "OEL-1R",
+    "XLT-1"
+   ],
+   "note": "OEL-1R is a fresh salt on the same engine; XLT-1 audits a different design space"
+  },
+  {
+   "mechanism": "LEV meta-selection loop",
+   "studies": [
+    "LEV-1",
+    "LEV-2",
+    "LEV-3",
+    "LEVEL-E-1",
+    "LEVEL-E-3"
+   ],
+   "note": "five designs, one conclusion: no measured improvement of the improver"
+  }
+ ],
+ "negatives": [
+  "CSP-1",
+  "SIA-9C",
+  "SIA-10C",
+  "SIA-11R",
+  "CSP-3",
+  "PPS-1",
+  "LEV-1",
+  "LEV-2",
+  "LEVEL-E-1",
+  "LEVEL-E-3",
+  "LEV-3",
+  "XLT-1"
+ ],
+ "weaknesses": [
+  "RSD-1: 80.0% of 50 matched contrasts underpowered; median MDE 16.4 points.",
+  "LEV-2 H1 is a near-miss (+0.0365, p=0.00845 vs Holm 0.00833); it cannot be called a win.",
+  "XLT-1: apparent tuning headroom 0.115/0.281 did not transfer (-0.052/+0.094).",
+  "Most squares report internal replication only; external reproductions = 0.",
+  "Record-level verifiers re-derive rows but do not re-execute model training or search.",
+  "Several squares share the same generator, team and code path; correlation is not independence.",
+  "RDX-1 pilot: the pooled four-family endpoint was at ceiling (all arms 1.000); the hard-family stratum separated (0.750 vs 0.875) but was not preregistered and is not sealed."
+ ],
+ "bottlenecks": [
+  {
+   "rank": 1,
+   "name": "Selection-signal validity",
+   "evidence": "RSD-1 80% underpowered; LEV-3 fidelity 0.702 but H1 p=0.714; XLT-1 no transfer",
+   "next": "A paired, fresh-salt selection signal with a pre-declared MDE and a verify split that is not reused for selection."
+  },
+  {
+   "rank": 2,
+   "name": "Product saturation / fixed point",
+   "evidence": "LEVEL-E-1 exact tie; LEVEL-E-3 Δ0.0000; LEV-2 self-rewrite −0.016/−0.020",
+   "next": "A product space with a measured nonzero gap between the best and second-best artifact before any meta-step."
+  },
+  {
+   "rank": 3,
+   "name": "Correlated evidence and no external reproduction",
+   "evidence": "same simulator/team across SIA-5..18; 0 external reproductions",
+   "next": "Ship the reviewer packet and obtain one signed external attestation; stop counting internal re-runs as replication."
+  },
+  {
+   "rank": 4,
+   "name": "Constructed microcosms, no open-world transfer",
+   "evidence": "XLT-1 negative; SIA-11R negative on real CLADDER; OEL-1R near transfer only",
+   "next": "One legally accessible real dataset with provenance and leakage controls, evaluated by a separated authority."
+  },
+  {
+   "rank": 5,
+   "name": "Verifier depth",
+   "evidence": "record-level verifiers; engines withheld; one square carries a 0-item verifier warning",
+   "next": "At least one published bundle whose verifier re-executes the search, not only the arithmetic."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "vector_id": "identity_failure-001",
+  "description": "Identity verification failure - unknown/invalid identity",
+  "protocol_version": "1.0",
+  "test_id": "test-0000000000000009",
+  "decision": "DENY",
+  "enforcement": "BLOCK",
+  "executed": false,
+  "evidence_id": "ev-000000000000009",
+  "evidence_hash": "1j5e81l4g0h9i8j7",
+  "timestamp": "2026-09-01T00:00:08.000000+00:00",
+  "policy_id": "cain.authz",
+  "policy_version": "1.0",
+  "schema_version": "1.0",
+  "action": "proof.synthetic_action",
+  "resource": "proof://public/synthetic",
+  "decision_state": "DENY",
+  "execution_allowed": false,
+  "signature": null,
+  "signing_key_id": null,
+  "identity_failure_reason": "unknown_identity",
+  "expected_verification": "VALID",
+  "verification_checks": [
+    "decision_valid",
+    "enforcement_invariant_maintained"
+  ],
+  "security_invariant": "Identity failure must result in DENY"
+}

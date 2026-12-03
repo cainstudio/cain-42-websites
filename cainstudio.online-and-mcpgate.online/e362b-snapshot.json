@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.e362b.snapshot.v1",
+ "evolution": "E362-B",
+ "parent_evolution": "E357-A",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T13:49:43Z",
+ "verdict": "BATCHED_ANCHOR_PROOFS",
+ "headline": {
+  "entries": 8,
+  "anchors": 2,
+  "sequences": [
+   807335,
+   807343
+  ],
+  "reduction": 4.0,
+  "proofs_verified": 8,
+  "tamper_ok": true,
+  "anchor_down_http": 0
+ },
+ "hypotheses": {
+  "H1_batched_anchors": "SUPPORTED",
+  "H2_inclusion_proofs": "SUPPORTED",
+  "H3_tamper_rejected": "SUPPORTED",
+  "H4_anchor_down_writes_nothing": "SUPPORTED",
+  "H5_anchor_call_reduction": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000384",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3b82fefc1f8745b12eae955151e1eb92bbe67d37274593845b70319039777407",
+ "bundle": "https://clawx.click/evidence/e362b-batched-anchor-2026-11-26/",
+ "verifier_checks": "28/28",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live study: the QaaS cluster was reachable at run time; receipts and proofs verify offline.",
+  "The batching coordinator is study-side; the issuer still anchors per entry when the gate is enabled.",
+  "A batch is anchored after its entries are written; the per-entry proof makes each entry verifiable, but the synchronous accept gate of E357-A is not combined with batching here.",
+  "The cluster is cain-mr-03, quarantined for customer anchoring; a study anchor, not a customer safety claim.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

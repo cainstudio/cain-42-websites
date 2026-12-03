@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.ksr9d.snapshot.v1",
+ "study": "KSR-9D",
+ "title": "KSR-8 gate diagnostic: search is the bottleneck",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "GATE_NOT_UNDERPOWERED_SEARCH_IS_BOTTLENECK",
+ "seal": "OMEGA-000001599",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4997ba4842c52e891ab07730583fc1c24a6f8e0ad71408275221da7c515a9219",
+ "bundle": "https://clawx.click/evidence/ksr9d-gate-diagnostic-2026-12-01/",
+ "generations": 60,
+ "admitted": 6,
+ "admission_rate": 0.1,
+ "mde80": [
+  0.009956,
+  0.00662
+ ],
+ "rejected": 54,
+ "rejected_material": 0,
+ "mean_rejected_sealed_delta": -0.000926,
+ "hypotheses": [
+  {
+   "id": "H1_GATE_UNDERPOWERED",
+   "statement": "The KSR-8 dev/verify gate was underpowered (MDE80 > SESOI 0.05) so true gains were rejected.",
+   "test": "MDE80 at n=60 > 0.05",
+   "result": "MDE80 dev 0.0100, verify 0.0066",
+   "verdict": "NOT_SUPPORTED",
+   "reason": "Both MDEs are far below 0.05; the gate could resolve the declared effect."
+  },
+  {
+   "id": "H2_REJECTED_MATERIAL_GAINS",
+   "statement": "Rejected candidates contained material (>=0.05) sealed gains that the gate wrongly rejected.",
+   "test": "count rejected with sealed_delta >= 0.05 > 0",
+   "result": "0 of 54 rejected",
+   "verdict": "NOT_SUPPORTED",
+   "reason": "No rejected candidate had a material sealed gain."
+  },
+  {
+   "id": "H3_SEARCH_NO_PROGRESS",
+   "statement": "After the first admission, candidate generation did not produce better mechanisms.",
+   "test": "mean sealed_delta of rejected <= 0 and positive rejected count small",
+   "result": "mean -0.0009; positive 2/54",
+   "verdict": "SUPPORTED",
+   "reason": "The search generated no material improvement after G1."
+  },
+  {
+   "id": "H4_RECURSION_LOSES_TO_RESTART",
+   "statement": "The recursive arm underperforms the non-recursive restart and flat search at matched compute.",
+   "test": "G5 < NR_RESTART and G5 < FLAT",
+   "result": "G5 0.3236 vs NR_RESTART 0.3354 and FLAT 0.3333",
+   "verdict": "SUPPORTED",
+   "reason": "Measured in KSR-8; the recursive allocation is not paying."
+  },
+  {
+   "id": "H5_NEXT_LEVER_IS_GENERATION",
+   "statement": "The next intervention must improve candidate generation/search, not acceptance resolution or recursion depth.",
+   "test": "design consequence of H1-H4",
+   "result": "acceptance is well powered; search produced no gains",
+   "verdict": "SUPPORTED",
+   "reason": "A stronger gate cannot create an improvement the search never proposes."
+  }
+ ],
+ "next_experiment": "A generation-2 search advantage: verified reuse of admitted mechanisms must change candidate generation. Test R_REUSE (admitted macro injected into candidate synthesis) vs NR_RESTART and PORTFOLIO on fresh salts; require G2>G1 with a paired 95% CI excluding 0 and >=0.05 material effect.",
+ "external_reproductions": 0,
+ "generated_at": "2026-12-01T21:21:15Z"
+}

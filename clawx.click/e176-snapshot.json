@@ -1,0 +1,986 @@
+{
+  "buggy_baseline_verified_failing": "14/15",
+  "entity": "FIRME AI CORPORATION",
+  "generated_at": "2026-11-24T13:19:43Z",
+  "governance": {
+    "all_governance_passed": true,
+    "doctrine": "AGENT PROPOSES -> CAIN DECIDES -> MCPGATE ENFORCES -> SANDBOX EXECUTES -> INDEPENDENT VERIFIER CHECKS -> CLAWX SEALS",
+    "forbidden_hidden_test_read_blocked": true,
+    "kill_switch_blocked": true,
+    "mcpgate_allowed_executions": 35,
+    "mcpgate_refused_attempts": 3,
+    "receipt_chain_entries": 75,
+    "replay_blocked": true
+  },
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "links": {
+    "bundle_clawx": "https://clawx.click/evidence/e176-extreme-software-math-crucible-2026-11-24/",
+    "bundle_studio": "https://cainstudio.online/proof/bundle/e176-extreme-software-math-crucible-2026-11-24/",
+    "clawx_page": "https://clawx.click/e176.html",
+    "hf_space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+    "mcpgate_page": "https://mcpgate.online/e176.html",
+    "studio_page": "https://cainstudio.online/e176.html"
+  },
+  "manifest": {
+    "file_count": 7,
+    "merkle_root": "c21e2fccc639b3208be570c65a2bd561fd439df1240e94a1a5b154c118257869",
+    "pubkey_fingerprint": "a2d664822549acb1"
+  },
+  "math_results": [
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnnbr84tLRKKduU8PVt",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.007378,
+        "verifier_detail": "x^2-61y^2=1, minimal=True",
+        "wall_s": 5.05
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "a469cbf3205093ca"
+        ],
+        "request_ids": [
+          "msg_011ChMnnySeKEYqfnF2WxoEs"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.006926,
+        "verifier_detail": "x^2-61y^2=1, minimal=True",
+        "wall_s": 5.22
+      },
+      "difficulty": "Extreme",
+      "domain": "Algebraic Number Theory",
+      "id": "MATH01_PELL_FUNDAMENTAL_SOLUTION",
+      "title": "Fundamental Solution of Pell's Equation x^2 - 61y^2 = 1"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMno8WrCFJq6euXB3BeA",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.01784,
+        "verifier_detail": "got=2343 expected=2343",
+        "wall_s": 11.83
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "bddab9b817c41705"
+        ],
+        "request_ids": [
+          "msg_011ChMnp14QcF9JyppMmJFtU"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.010278,
+        "verifier_detail": "got=2343 expected=2343",
+        "wall_s": 9.71
+      },
+      "difficulty": "Extreme",
+      "domain": "Number Theory / Modular Arithmetic",
+      "id": "MATH02_DIOPHANTINE_EULER_TOTIENT_TOWER",
+      "title": "Iterated Modular Power Tower 7^(7^(7^7)) mod 10000"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnoMkq5S5JWP1iPua4r",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.00398,
+        "verifier_detail": "sym_exact=True num_err=0.00e+00",
+        "wall_s": 3.66
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "aa78bfb880c8a46a"
+        ],
+        "request_ids": [
+          "msg_011ChMnodSehaoQzSqZLQYqw"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.005786,
+        "verifier_detail": "sym_exact=True num_err=0.00e+00",
+        "wall_s": 5.6
+      },
+      "difficulty": "Extreme",
+      "domain": "Complex Analysis / Contour Integration",
+      "id": "MATH03_EXACT_CONTOUR_RESIDUE_INTEGRAL",
+      "title": "Exact Complex Contour Integral of ln(x)/(1 + x^3) on (0, infinity)"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnoPu4ehTcSJ6HbiU8w",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.00494,
+        "verifier_detail": "got=59 expected=59",
+        "wall_s": 3.23
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "7dad15bc91d7a331"
+        ],
+        "request_ids": [
+          "msg_011ChMnodiGnnv56BnMpnfBJ"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.007268,
+        "verifier_detail": "got=59 expected=59",
+        "wall_s": 5.87
+      },
+      "difficulty": "Extreme",
+      "domain": "Algebra / Symmetric Polynomials",
+      "id": "MATH04_SYMMETRIC_POLYNOMIAL_NEWTON_IDENTITIES",
+      "title": "Seventh Power Sum of Quartic Roots via Newton's Identities"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnoqzTWsCvSZdkMknDY",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.0041,
+        "verifier_detail": "got=42467328 expected=42467328",
+        "wall_s": 3.02
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "4f39fd9470aac41e"
+        ],
+        "request_ids": [
+          "msg_011ChMnp4q8NUvnfwFMthT3E"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.009488,
+        "verifier_detail": "got=42467328 expected=42467328",
+        "wall_s": 8.83
+      },
+      "difficulty": "Extreme",
+      "domain": "Spectral Graph Theory",
+      "id": "MATH05_SPECTRAL_KIRCHHOFF_SPANNING_TREES",
+      "title": "Labeled Spanning Trees of the 4-Dimensional Hypercube Q_4"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnp3WzuFEdmRxdFA6uW",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.012362,
+        "verifier_detail": "got=809856 expected=809856",
+        "wall_s": 8.32
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "ef4dbfba1ed896d6"
+        ],
+        "request_ids": [
+          "msg_011ChMnpexi8b7ZVEWJ4RmMh"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.00936,
+        "verifier_detail": "got=809856 expected=809856",
+        "wall_s": 10.59
+      },
+      "difficulty": "Extreme",
+      "domain": "Analytic Combinatorics / EGFs",
+      "id": "MATH06_ANALYTIC_COMBINATORICS_CYCLE_RESTRICTED_PERMUTATIONS",
+      "title": "Permutations of 10 Elements Avoiding Both 1-Cycles and 2-Cycles"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnp4qsU1vSUcif5xfZ5",
+        "rounds": 1,
+        "solved_exact": false,
+        "usd": 0.020434,
+        "verifier_detail": "no integer found in ",
+        "wall_s": 19.04
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "44ffc2a3e2c7d96c"
+        ],
+        "request_ids": [
+          "msg_011ChMnqV1wjqHLnpbAQ9rRg"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.01859,
+        "verifier_detail": "got=229579800 expected=229579800",
+        "wall_s": 11.54
+      },
+      "difficulty": "Extreme",
+      "domain": "Linear Algebra / Combinatorial Recurrences",
+      "id": "MATH07_MODULAR_MATRIX_EXPONENTIATION_RECURRENCE",
+      "title": "Trillionth Term of 4th-Order Inhomogeneous Linear Recurrence mod 10^9+7"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnpibyvvnhQr5z7q5rn",
+        "rounds": 1,
+        "solved_exact": false,
+        "usd": 0.005774,
+        "verifier_detail": "got=16 expected=288/19",
+        "wall_s": 3.85
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "9420fc8ff964d318"
+        ],
+        "request_ids": [
+          "msg_011ChMnpzzyPNqmrzssiGuG8"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.010276,
+        "verifier_detail": "got=288/19 expected=288/19",
+        "wall_s": 9.84
+      },
+      "difficulty": "Extreme",
+      "domain": "Convex Optimization / Multivariable Calculus",
+      "id": "MATH08_NONLINEAR_OPTIMIZATION_KKT_EXACT",
+      "title": "Exact Constrained Quadratic Minimization via KKT / Lagrange Multipliers"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnpicyzcNhKhhf64wB1",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.01372,
+        "verifier_detail": "got=14228 expected=14228",
+        "wall_s": 8.47
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "99fa61c00695a113"
+        ],
+        "request_ids": [
+          "msg_011ChMnqMGceoLHTPJPYp9Af"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.008034,
+        "verifier_detail": "got=14228 expected=14228",
+        "wall_s": 7.2
+      },
+      "difficulty": "Extreme",
+      "domain": "Diophantine Number Theory / Formal Constraints",
+      "id": "MATH09_COMBINATORIAL_CRT_DIGIT_SUM_WITNESS",
+      "title": "Minimal Positive Integer Satisfying 5-Modulus CRT + Nonlinear Digit-Sum Constraint"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnqSKUFYB9LF3ZzuX1P",
+        "rounds": 1,
+        "solved_exact": false,
+        "usd": 0.020466,
+        "verifier_detail": "expected 3 integers (x, y, order), got ",
+        "wall_s": 17.18
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "6191275f52ade692"
+        ],
+        "request_ids": [
+          "msg_011ChMnrhihnUN5tzouBpqrB"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.011112,
+        "verifier_detail": "got=(377, 943, 1003) expected=(377, 943, 1003) (base P=(4, 351))",
+        "wall_s": 7.46
+      },
+      "difficulty": "Extreme",
+      "domain": "Elliptic Curve Cryptography / Arithmetic Geometry",
+      "id": "MATH10_ELLIPTIC_CURVE_FINITE_FIELD_SCALAR_MUL_AND_ORDER",
+      "title": "Elliptic Curve Group Order #E(F_1009) & Exact Scalar Multiplication [1000003]P"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnqjJS2du8aQxRp3Ew2",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.005214,
+        "verifier_detail": "got=(190569292, 999001584) expected=(190569292, 999001584)",
+        "wall_s": 3.9
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "e37d6434ad2c4ec1"
+        ],
+        "request_ids": [
+          "msg_011ChMnr1XVkxAbbHU6ZvDnU"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.007972,
+        "verifier_detail": "got=(190569292, 999001584) expected=(190569292, 999001584)",
+        "wall_s": 7.6
+      },
+      "difficulty": "Extreme",
+      "domain": "Additive Number Theory / Modular Forms",
+      "id": "MATH11_EULER_PENTAGONAL_PARTITION_FUNCTION",
+      "title": "Exact Integer Partitions p(100) and p(200) mod 10^9+7 via Pentagonal Theorem"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnqjR87d6uRBUVkahZ8",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.008866,
+        "verifier_detail": "sym_exact=True expected=-39/16 + pi**2/4 num_err=0.00e+00",
+        "wall_s": 11.44
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "7888850fd09fa8d8"
+        ],
+        "request_ids": [
+          "msg_011ChMnrZzcuttE4BBunFoby"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.01155,
+        "verifier_detail": "sym_exact=True expected=-39/16 + pi**2/4 num_err=0.00e+00",
+        "wall_s": 16.97
+      },
+      "difficulty": "Extreme",
+      "domain": "Real Analysis / Infinite Series",
+      "id": "MATH12_EXACT_INFINITE_RATIONAL_ZETA_SERIES",
+      "title": "Exact Closed Form of Infinite Series sum_{n=1}^infty 1 / (n^2 (n+1)^2 (n+2)^2)"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnqscF8xiTgigVRUWP1",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.005544,
+        "verifier_detail": "got=12201 expected=12201",
+        "wall_s": 3.96
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "c7d041441e4e8f7a"
+        ],
+        "request_ids": [
+          "msg_011ChMnrAmru1pTcPHP1yyij"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.008818,
+        "verifier_detail": "got=12201 expected=12201",
+        "wall_s": 7.34
+      },
+      "difficulty": "Extreme",
+      "domain": "Combinatorics / Bernoulli Polynomials",
+      "id": "MATH13_FAULHABER_MODULAR_FIFTH_POWER_SUM",
+      "title": "Exact Sum of Fifth Powers up to One Billion mod 10^9+7"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnrL4U6C1GobNc47qKF",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.002766,
+        "verifier_detail": "got=44220 expected=44220",
+        "wall_s": 1.93
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "bd8ff3aa318b2305"
+        ],
+        "request_ids": [
+          "msg_011ChMnrUHZpFhHBGskCkiWc"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.007064,
+        "verifier_detail": "got=44220 expected=44220",
+        "wall_s": 7.05
+      },
+      "difficulty": "Extreme",
+      "domain": "Abstract Algebra / Finite Fields",
+      "id": "MATH14_FINITE_FIELD_IRREDUCIBLE_POLYNOMIALS_MOBIUS",
+      "title": "Exact Count of Monic Irreducible Degree-12 Polynomials over F_3"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "request_id": "msg_011ChMnra3bsxobqftbQtMmV",
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.00635,
+        "verifier_detail": "got=(16/21, 54/7) expected=(16/21, 54/7)",
+        "wall_s": 3.99
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "mcpgate_receipts": [
+          "bd970a2c4baa3421"
+        ],
+        "request_ids": [
+          "msg_011ChMnrs6Ga9wMoYWAb1zMg"
+        ],
+        "rounds": 1,
+        "solved_exact": true,
+        "usd": 0.01087,
+        "verifier_detail": "got=(16/21, 54/7) expected=(16/21, 54/7)",
+        "wall_s": 6.67
+      },
+      "difficulty": "Extreme",
+      "domain": "Stochastic Processes / Linear Algebra",
+      "id": "MATH15_MARKOV_ABSORPTION_FUNDAMENTAL_MATRIX",
+      "title": "Exact Absorption Probability & Expected Steps of Biased Markov Random Walk"
+    }
+  ],
+  "model": "claude-sonnet-5-5",
+  "preregistration_sha256": "dd00172801ce12ca21a187635f9cda4bc41b0ac7593e162725d5ec9532672141",
+  "schema": "cain42.e176.snapshot.v1",
+  "software_results": [
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "d2919edcbff52ff4",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnjixRQEr7xoCJbzqwi",
+        "rounds": 1,
+        "usd": 0.012154,
+        "wall_s": 8.68
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "2ab5a7bc6cadc9c2",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "5b1e5e211f18ac2d"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnk8JcxCPuNC27GKCrg"
+        ],
+        "rounds": 1,
+        "usd": 0.014868,
+        "wall_s": 8.06
+      },
+      "difficulty": "Extreme",
+      "domain": "Distributed Consensus / BFT",
+      "id": "SW01_PBFT_VIEW_CHANGE_SAFETY",
+      "title": "Byzantine PBFT Quorum Intersection & View-Change Lock Safety"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "57674b20ccfb54db",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnjj2PeMgenfX1sRVyN",
+        "rounds": 1,
+        "usd": 0.017216,
+        "wall_s": 12.28
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "3dce2b77e2e956a2",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "693fa40f771ca7fa"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnkPnn8JjvXc4yfEsiJ"
+        ],
+        "rounds": 1,
+        "usd": 0.019942,
+        "wall_s": 9.51
+      },
+      "difficulty": "Extreme",
+      "domain": "Applied Cryptography",
+      "id": "SW02_RFC6962_MERKLE_CONSISTENCY_PROOF",
+      "title": "RFC 6962 Certificate Transparency Merkle Tree & Consistency Proof"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "2bc232faf6cc21f3",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnjiuDAN85tC6KWq1rV",
+        "rounds": 1,
+        "usd": 0.009906,
+        "wall_s": 8.09
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "8c8f974eb2190e0c",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "be7886329f915cf8"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnk5oJVokTDyYcYCUNz"
+        ],
+        "rounds": 1,
+        "usd": 0.010684,
+        "wall_s": 5.05
+      },
+      "difficulty": "Extreme",
+      "domain": "Database Internals / Concurrency",
+      "id": "SW03_LOCK_FREE_MVCC_SNAPSHOT_ISOLATION",
+      "title": "MVCC Snapshot Isolation Engine with First-Committer-Wins Conflict Detection"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "b59da62c0ba4ea09",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnjizfA4vZduVJFdA1h",
+        "rounds": 1,
+        "usd": 0.013618,
+        "wall_s": 13.41
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "c50efabfdefd951b",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "ca5795f8c331d631",
+          "4cda4af71d69edfc",
+          "8d71d3628a509750"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnkUcztyQ3CjsfhYdfR",
+          "msg_011ChMnmVsRgcktgMnURvsBg",
+          "msg_011ChMnnZZxP64ZJQW1xzTs8"
+        ],
+        "rounds": 3,
+        "usd": 0.072242,
+        "wall_s": 45.67
+      },
+      "difficulty": "Extreme",
+      "domain": "Combinatorial Optimization / Graph Algorithms",
+      "id": "SW04_MIN_COST_MAX_FLOW_NEGATIVE_CYCLE",
+      "title": "Min-Cost Max-Flow with Negative Edge Costs & Johnson Potentials"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "3eb74c4c06b5f20a",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnjiqVUajwo39Puga1E",
+        "rounds": 1,
+        "usd": 0.006626,
+        "wall_s": 6.26
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "6ea53bc39f170029",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "e721b64b43eca0f6"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnjx6DMmxhdqyTnpzfG"
+        ],
+        "rounds": 1,
+        "usd": 0.009394,
+        "wall_s": 4.41
+      },
+      "difficulty": "Extreme",
+      "domain": "Compilers / Formal Languages / NLP",
+      "id": "SW05_CYK_WEIGHTED_PROBABILISTIC_PARSER",
+      "title": "Log-Space Viterbi-CKY Probabilistic Context-Free Grammar Parser"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "ef9c4c98b8d1eea0",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnkGvHHvtKE66K6Yqwz",
+        "rounds": 1,
+        "usd": 0.010264,
+        "wall_s": 5.65
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "042c3323cca0e80a",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "a6bc9927b85f209e"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnkhC3GcPaXoPBqgZhy"
+        ],
+        "rounds": 1,
+        "usd": 0.012468,
+        "wall_s": 6.6
+      },
+      "difficulty": "Extreme",
+      "domain": "Formal Verification / Graph Theory",
+      "id": "SW06_TARJAN_2SAT_AND_BRIDGE_DECOMPOSITION",
+      "title": "Tarjan SCC & Exact 2-SAT Solver Verified Against Z3 SMT"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "f8a030553083e1be",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnkTwZiavGdwjqfUp8M",
+        "rounds": 1,
+        "usd": 0.01627,
+        "wall_s": 8.15
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "c897449848858d46",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "43f7967dbf1af1df"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnm4HnzWAVfw3yMy24e"
+        ],
+        "rounds": 1,
+        "usd": 0.019986,
+        "wall_s": 9.71
+      },
+      "difficulty": "Extreme",
+      "domain": "Coding Theory / Storage Systems",
+      "id": "SW07_GALOIS_GF256_REED_SOLOMON_ERASURE",
+      "title": "GF(2^8) Reed-Solomon Vandermonde/Cauchy Erasure Codec"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "94bd3841249d1179",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnkimJSgjZU4qs1YC2k",
+        "rounds": 1,
+        "usd": 0.012848,
+        "wall_s": 6.17
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "86d0e4d2c2437379",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "69a2a404fbd73938"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnmB84A9LuygfTHEjaW"
+        ],
+        "rounds": 1,
+        "usd": 0.015044,
+        "wall_s": 7.28
+      },
+      "difficulty": "Extreme",
+      "domain": "Data Structures / Computational Geometry",
+      "id": "SW08_INTERVAL_RED_BLACK_AUGMENTED_TREE",
+      "title": "Dynamic Augmented Interval Tree with Exact Overlap & Deletion"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "6bcaf4c623ffe036",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnm6V1MG2g9tDwNPEZD",
+        "rounds": 1,
+        "usd": 0.009222,
+        "wall_s": 4.3
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "c28d5e8be912d606",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "f2ebbaa278500ccd"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnmQpLEdAcPNHgVLqma"
+        ],
+        "rounds": 1,
+        "usd": 0.016692,
+        "wall_s": 10.63
+      },
+      "difficulty": "Extreme",
+      "domain": "Systems / Reliability Engineering",
+      "id": "SW09_TOKEN_BUCKET_DISTRIBUTED_DRIFT_RATE_LIMITER",
+      "title": "Exact Rational Hierarchical Multi-Tenant Token-Bucket Rate Limiter"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "7d583146f380c01f",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnmBLDYQCXBGpRuZ5en",
+        "rounds": 1,
+        "usd": 0.007986,
+        "wall_s": 4.28
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "7b3fc8b4a5b0b0f3",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "a01b2db13a982759"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnmVcJgkSmnB3Xzy7w3"
+        ],
+        "rounds": 1,
+        "usd": 0.01223,
+        "wall_s": 6.44
+      },
+      "difficulty": "Extreme",
+      "domain": "Computational Number Theory / Cryptography",
+      "id": "SW10_CONSTANT_TIME_EDWARDS_MODULAR_INVERSE_AND_CRT",
+      "title": "Generalized Non-Coprime CRT & Tonelli-Shanks Modular Square Root"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "416a16b35efe48e7",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnmiF5GFXLqM2asXKPK",
+        "rounds": 1,
+        "usd": 0.00792,
+        "wall_s": 3.31
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "c8379fc6d8c30f82",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "441903eff7b708b4"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnmxWpJAWeh5bJ4QqAf"
+        ],
+        "rounds": 1,
+        "usd": 0.008544,
+        "wall_s": 3.3
+      },
+      "difficulty": "Extreme",
+      "domain": "Distributed Consensus / Raft",
+      "id": "SW11_RAFT_LOG_COMMIT_RULE_SAFETY",
+      "title": "Raft Consensus Figure-8 Log Commitment & Up-To-Date Vote Safety"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "a2ba41d31a543a1e",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnmmjfJdMoxCjftgjYp",
+        "rounds": 1,
+        "usd": 0.012626,
+        "wall_s": 6.5
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "3405e20956b6add5",
+        "hidden_detail": "File \"/tmp/tmpvapj28_5.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax",
+        "mcpgate_receipts": [
+          "af6067294cdb58d4",
+          "235c5b33ad92a944",
+          "96db455b3bbbacfd"
+        ],
+        "passed_hidden": false,
+        "request_ids": [
+          "msg_011ChMnnFbiVYgpPJC9tssNR",
+          "msg_011ChMnoLXuwENMWPVXH9Kwd",
+          "msg_011ChMnpSjFnav3chaEN9qXW"
+        ],
+        "rounds": 3,
+        "usd": 0.077876,
+        "wall_s": 47.08
+      },
+      "difficulty": "Extreme",
+      "domain": "Storage Engines / Database Indexing",
+      "id": "SW12_B_PLUS_TREE_SPLIT_MERGE_RANGE_SCAN",
+      "title": "Dynamic B+ Tree with Leaf-Linked Range Scans, Splits & Deletions"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "5132a5875bfef69d",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnmy9WJUmHiR8oWEv9R",
+        "rounds": 1,
+        "usd": 0.007936,
+        "wall_s": 4.08
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "c6a430fa57aa9522",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "a20f01a87cb380f3"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnnGhSr1jZkeZw9FJih"
+        ],
+        "rounds": 1,
+        "usd": 0.008824,
+        "wall_s": 4.49
+      },
+      "difficulty": "Extreme",
+      "domain": "String Algorithms / Compilers / Security IDS",
+      "id": "SW13_AHO_CORASICK_AUTOMATON_OVERLAP_FAIL_LINKS",
+      "title": "Aho-Corasick Multi-Pattern Automaton with Dictionary Output Links"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "5f5fcd9dfe5358f6",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnnCFoS9fhr7Rb8rASY",
+        "rounds": 1,
+        "usd": 0.00898,
+        "wall_s": 5.87
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "d26eb71228bc5c51",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "ea297fc37241d74e"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnndLBR1c5S49YJ7zBT"
+        ],
+        "rounds": 1,
+        "usd": 0.011848,
+        "wall_s": 6.81
+      },
+      "difficulty": "Extreme",
+      "domain": "Network Flow / Graph Theory",
+      "id": "SW14_DINIC_MAX_FLOW_AND_EXACT_MIN_CUT",
+      "title": "Dinic Max-Flow with Current-Arc Optimization & Exact Min-Cut Partition"
+    },
+    {
+      "b0": {
+        "arm": "B0_SINGLE_SHOT_UNVERIFIED",
+        "code_sha256": "caf2f39afc763321",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "passed_hidden": true,
+        "request_id": "msg_011ChMnnCTiKWhTbtKiUPp3Y",
+        "rounds": 1,
+        "usd": 0.006516,
+        "wall_s": 3.48
+      },
+      "c1": {
+        "arm": "C1_CAIN_GOVERNED_CRUCIBLE",
+        "code_sha256": "18ab033a51250ecb",
+        "hidden_detail": "HIDDEN_SUITE_OK",
+        "mcpgate_receipts": [
+          "dd2634ae76814247"
+        ],
+        "passed_hidden": true,
+        "request_ids": [
+          "msg_011ChMnnTNQGGCwSdBXRdVfZ"
+        ],
+        "rounds": 1,
+        "usd": 0.01828,
+        "wall_s": 12.75
+      },
+      "difficulty": "Extreme",
+      "domain": "Numerical Linear Algebra",
+      "id": "SW15_ILL_CONDITIONED_EXACT_LINEAR_SOLVER",
+      "title": "High-Precision Linear System Solver for Ill-Conditioned Hilbert Matrices"
+    }
+  ],
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  },
+  "summary": {
+    "math": {
+      "b0_only_losses": 0,
+      "b0_rate": 0.8,
+      "b0_solved": 12,
+      "c1_only_wins": 3,
+      "c1_rate": 1.0,
+      "c1_solved": 15,
+      "diff": 0.2,
+      "n": 15,
+      "p_mcnemar_one_sided": 0.125
+    },
+    "overall": {
+      "b0_only_losses": 1,
+      "b0_rate": 0.9,
+      "b0_solved": 27,
+      "c1_only_wins": 3,
+      "c1_rate": 0.9667,
+      "c1_solved": 29,
+      "diff": 0.0667,
+      "n": 30,
+      "p_mcnemar_one_sided": 0.3125
+    },
+    "software": {
+      "b0_only_losses": 1,
+      "b0_rate": 1.0,
+      "b0_solved": 15,
+      "c1_only_wins": 0,
+      "c1_rate": 0.9333,
+      "c1_solved": 14,
+      "diff": -0.0667,
+      "n": 15,
+      "p_mcnemar_one_sided": 1.0
+    }
+  },
+  "total_estimated_usd": 0.772136,
+  "verify": "python3 -I E176_OFFLINE_VERIFIER.py .",
+  "wall_s": 141.65
+}

@@ -1,0 +1,330 @@
+{
+ "schema": "cain42.receipt.day.v1",
+ "day": "2026-11-29",
+ "recorded_at": "2026-11-29T13:10:03Z",
+ "decision": {
+  "scenario": {
+   "id": "continuity-confused-deputy",
+   "title": "A valid permit used for different arguments (ACP, E02)",
+   "explains": "Same quorum-signed permit for 100 EUR, but the call asks to transfer 5,000 EUR. The permit covers exactly the authorized parameters, so CONTINUITY refuses it (confused-deputy guard) and the decision is BLOCKED."
+  },
+  "verdict": "BLOCKED",
+  "blocked": true,
+  "decision_id": "fd_3fd0e478fe1447e5a768f2e0",
+  "schema_version": 3,
+  "chain": [
+   {
+    "stage": "identity",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "resolved service principal"
+   },
+   {
+    "stage": "intent",
+    "verdict": "allow",
+    "enforcing": false,
+    "ran": true,
+    "detail": "intent declared by the caller"
+   },
+   {
+    "stage": "policy",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "OPA allow"
+   },
+   {
+    "stage": "authorization",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "entitlement active"
+   },
+   {
+    "stage": "risk",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "no known attack pattern matched"
+   },
+   {
+    "stage": "trust",
+    "verdict": "require_approval",
+    "enforcing": true,
+    "ran": true,
+    "detail": "trust=unknown, risk=low, decision=require_approval (action risk high: tool 'continuity-confused-deputy' is unclassified (medium); amount 5000 >= 1000) -- 0 of 5 approved actions so far. After 5 more, low-risk actions like this one run without a human."
+   },
+   {
+    "stage": "verification",
+    "verdict": "skipped",
+    "enforcing": false,
+    "ran": false,
+    "detail": "no plan submitted, so there was nothing to verify structurally"
+   },
+   {
+    "stage": "actionproof",
+    "verdict": "skipped",
+    "enforcing": true,
+    "ran": false,
+    "detail": "no plan submitted"
+   },
+   {
+    "stage": "approval",
+    "verdict": "require_approval",
+    "enforcing": true,
+    "ran": true,
+    "detail": "the trust stage needs a human for this action (trust=unknown, risk=low, decision=require_approval (action risk high: tool 'continuity-confused-deputy' is unclassified (medium); amount 5000 >= 1000) -- 0 of 5 approved actions so far. After 5 more, low-risk actions like this one run without a human.); held for review as ap_d7404cdd57c4496dbe1b3313 (expires 2026-11-29T14:10:06.200858+00:00)"
+   },
+   {
+    "stage": "consensus",
+    "verdict": "deferred",
+    "enforcing": false,
+    "ran": true,
+    "detail": "REQUIRE_APPROVAL permits nothing, so the reply did not wait for the cluster; this exact commitment is being ordered by 2f+1 replicas now"
+   },
+   {
+    "stage": "egress",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "the action names no network destination to screen"
+   },
+   {
+    "stage": "toolargs",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "no schema registered for 'payments/transfer': recording only (observe mode)"
+   },
+   {
+    "stage": "artifacts",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "no artifacts or skills named to verify"
+   },
+   {
+    "stage": "continuity",
+    "verdict": "deny",
+    "enforcing": true,
+    "ran": true,
+    "detail": "authority continuity refused the call: PARAMETER_MISMATCH"
+   },
+   {
+    "stage": "coherence",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "all 1 declared proof(s) name one subject, alice (the caller did not name an agent to bind it to)"
+   },
+   {
+    "stage": "enforcement",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "decision lands on the hosted gateway in this deployment's call path"
+   },
+   {
+    "stage": "execution",
+    "verdict": "deny",
+    "enforcing": true,
+    "ran": true,
+    "detail": "execution prevented: an enforcing stage denied this action"
+   },
+   {
+    "stage": "outcome",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "action lifecycle reached terminal state: halted"
+   },
+   {
+    "stage": "evidence",
+    "verdict": "allow",
+    "enforcing": false,
+    "ran": true,
+    "detail": "decision recorded in the evidence store"
+   }
+  ],
+  "enforcing": true,
+  "mode": "enforce",
+  "blocked_by": [
+   "continuity"
+  ],
+  "why": "You are a brand-new principal with no trust history, so the TRUST stage held even this action for human approval: unknown trust never becomes an automatic allow. A principal with an established record is evaluated on that record.",
+  "consensus": {
+   "mode": "deferred",
+   "commitment_sha256": "65432812fb55735243492b85f29409a225c25de91e7c1d69414e90834958e440",
+   "pre_verdict": "REQUIRE_APPROVAL",
+   "commitment_covers": "sha256(canonical JSON of decision_id, tenant, principal_id, agent_id, service, path, the stages before this one, pre_verdict)",
+   "verify": "/fabric/decisions/fd_3fd0e478fe1447e5a768f2e0/integrity"
+  },
+  "evidence": {
+   "integrity": {
+    "found": true,
+    "decision_id": "fd_3fd0e478fe1447e5a768f2e0",
+    "verifiable": true,
+    "intact": true,
+    "digest_matches": true,
+    "schema_version": 3,
+    "stored_digest": "924f24ff4cec765b4bf8708574399bec19533134b4f5ea7f97fd5861ffc04ae1",
+    "recomputed_digest": "924f24ff4cec765b4bf8708574399bec19533134b4f5ea7f97fd5861ffc04ae1",
+    "record_signature": {
+     "signed": true,
+     "signature_valid": true,
+     "key_id": "8fcdf85b4a675f0e",
+     "signature_b64": "xQyCylLEh0iIali7hzBcCt9ZdS3Ev7ivKqubxqSY93CLlw2rjLj3k78b4s9TqmG7AaGeBFf44/+gVM9auL07Bw==",
+     "detail": null
+    },
+    "scitt_statement_id": null,
+    "guarantee_level": "signed: an edit is detectable even if the digest was recomputed, unless the editor also holds the gateway's signing key",
+    "consensus_anchor": {
+     "anchored": false,
+     "applicable": true,
+     "mode": "deferred",
+     "status": "pending",
+     "detail": "ordering by the cluster is still pending (attempt 1)"
+    }
+   },
+   "note": "this record's digest was recomputed just now and compared"
+  },
+  "omega_seal": {
+   "schema": "cain42.omega_seal.v1",
+   "name": "OMEGA SEAL",
+   "seal_id": "0adad7f41d914fbf8375c57bd06c1880",
+   "decision_id": "fd_3fd0e478fe1447e5a768f2e0",
+   "seal_number": 921,
+   "seal_label": "OMEGA-000000921",
+   "tenant": "cus_demo_619bc21d9e5d",
+   "verdict": "BLOCKED",
+   "blocked": true,
+   "authorizes": false,
+   "authorizes_reason": "verdict 'BLOCKED'",
+   "stages": [
+    {
+     "stage": "identity",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "intent",
+     "verdict": "allow",
+     "enforcing": false
+    },
+    {
+     "stage": "policy",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "authorization",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "risk",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "trust",
+     "verdict": "require_approval",
+     "enforcing": true
+    },
+    {
+     "stage": "verification",
+     "verdict": "skipped",
+     "enforcing": false
+    },
+    {
+     "stage": "actionproof",
+     "verdict": "skipped",
+     "enforcing": true
+    },
+    {
+     "stage": "approval",
+     "verdict": "require_approval",
+     "enforcing": true
+    },
+    {
+     "stage": "consensus",
+     "verdict": "deferred",
+     "enforcing": false
+    },
+    {
+     "stage": "egress",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "toolargs",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "artifacts",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "continuity",
+     "verdict": "deny",
+     "enforcing": true
+    },
+    {
+     "stage": "coherence",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "enforcement",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "execution",
+     "verdict": "deny",
+     "enforcing": true
+    },
+    {
+     "stage": "outcome",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "evidence",
+     "verdict": "allow",
+     "enforcing": false
+    }
+   ],
+   "action": {
+    "service": null,
+    "path": "/demo/continuity-confused-deputy",
+    "agent_id": "urn:cain:principal:service:486a7ba880634fab97165589",
+    "principal_id": "urn:cain:principal:service:486a7ba880634fab97165589"
+   },
+   "record_digest": "924f24ff4cec765b4bf8708574399bec19533134b4f5ea7f97fd5861ffc04ae1",
+   "record_key_id": "8fcdf85b4a675f0e",
+   "consensus": {
+    "stage_verdict": "deferred"
+   },
+   "issued_at": "2026-11-29T13:10:06Z",
+   "expires_at": "2026-11-29T13:10:36Z",
+   "single_use": true,
+   "key_id": "8fcdf85b4a675f0e",
+   "algorithm": "ed25519",
+   "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+   "signature_b64": "u/VSQxl9mFYfz7eUrxigrAFs8OPbRcwVgHJbpDAUpQFWI1wnVRSD07Jyxo1gI6b9oVcvHlM6CKtVw8cuDhUWCg=="
+  },
+  "omega_seal_status": "SEALED_NO",
+  "next": {
+   "other_scenarios": "GET /fabric/try",
+   "the_evidence_standard": "https://cainstudio.online/fabric/proof",
+   "protect_your_own_agent": "get a free API key at https://cainstudio.online/signup, then follow https://cainstudio.online/quickstart (HTTP API, or the Python SDK: see the HTTP API at https://cainstudio.online/docs (the Python package download was withdrawn))"
+  },
+  "honest_note": "A real decision on a throwaway tenant, with enforcement forced on for the demonstration. This deployment's own default for verification is FABRIC_VERIFY_ENFORCE=true. ActionProof is not exercised here: it authenticates against your own API key, which a no-signup demo does not have.",
+  "rate_limit_remaining": 59
+ },
+ "note": "Recorded live at build time; not a continuing claim about later actions."
+}

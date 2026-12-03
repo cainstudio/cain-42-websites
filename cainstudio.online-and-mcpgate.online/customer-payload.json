@@ -1,0 +1,803 @@
+{
+ "schema": "cain42.mvc.payload.v1",
+ "ledgers": {
+  "acme": {
+   "schema": "cain42.mlr.ledger.v1",
+   "tenant": "acme",
+   "declared_missions": 3,
+   "entries": [
+    {
+     "seq": 0,
+     "tenant": "acme",
+     "mission_id": "mlr-acme-0",
+     "receipt": {
+      "header": {
+       "schema": "cain42.gmr.mission_header.v1",
+       "mission_id": "mlr-acme-0",
+       "plan_kinds": [
+        "open",
+        "g0",
+        "g1",
+        "close"
+       ],
+       "plan_hash": "d6a4ccacc1ea2d703cf2615c3be6521441fe38093d06e7ee14a65161ceff1be6",
+       "plan_steps": 4,
+       "start_head": "0000000000000000000000000000000000000000000000000000000000000000",
+       "pubkey": "5205ca0f9afda0409cd46042cf373a72ee82bba25fc26d79b5ff7c09c850f07e",
+       "signature": "09d901cd5b14e5dff901740c6d0c241a3c7c2dd1732e2d0e64f127ab22854dee2462fe1b56dc250698540c1bb6cf0dc6048d3f691ff78e17852bc76f49f69e0e"
+      },
+      "steps": [
+       {
+        "mission_id": "mlr-acme-0",
+        "index": 0,
+        "kind": "open",
+        "detail": {
+         "tenant": "acme",
+         "index": 0,
+         "plan": [
+          "open",
+          "g0",
+          "g1",
+          "close"
+         ]
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step_hash": "adf7f295290a317764eafe8dd9cd92d864aad78c7b526ccf43dd81f67777a0bd",
+        "signature": "cae2e496f11bdec7d231e5275e0b41d81b60a027afd2d438011db48b827fa7c0f1bb5c579d622c7fbd5311da23f1d05f9dd48ca220da3b9336c5d6152e24cd0f"
+       },
+       {
+        "mission_id": "mlr-acme-0",
+        "index": 1,
+        "kind": "g0",
+        "detail": {
+         "library": 8,
+         "capability": {
+          "L4": 8,
+          "L8": 0,
+          "L12": 0
+         }
+        },
+        "prev_hash": "adf7f295290a317764eafe8dd9cd92d864aad78c7b526ccf43dd81f67777a0bd",
+        "step_hash": "59bfadd7368a456aea936184df66e64ab03271f34a2ab308fce081d5a2188f1c",
+        "signature": "f8fcc4cb4ffa9142b20deb7a611722884a50fff864079ee619c72c7f8641f2579b4e8f0b2892a84670029679809efa367a194efbc10fdd4a2133fabfee80100b"
+       },
+       {
+        "mission_id": "mlr-acme-0",
+        "index": 2,
+        "kind": "g1",
+        "detail": {
+         "library": 72,
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         }
+        },
+        "prev_hash": "59bfadd7368a456aea936184df66e64ab03271f34a2ab308fce081d5a2188f1c",
+        "step_hash": "377b649be3a96ea8eefa8c3517f6c70cc26a4bba66b0069067bfa7080ffe3a70",
+        "signature": "75c9ef48845531dcd1abe8b13aceda31c919c29c479763eb9dfaf64b43e97f4873de5d57790d0d48efc3ffd3da70293a3edf247b6e41ba1ba481998051cd510b"
+       },
+       {
+        "mission_id": "mlr-acme-0",
+        "index": 3,
+        "kind": "close",
+        "detail": {
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         },
+         "library": 72
+        },
+        "prev_hash": "377b649be3a96ea8eefa8c3517f6c70cc26a4bba66b0069067bfa7080ffe3a70",
+        "step_hash": "5d0252a774629a607ac16fa5d3bc5449ac71fa5ace0d0b63fed4b9d348867598",
+        "signature": "d024af9befaed91fe407036050307ead127020f7f773380971a0b4c0f5a945b36fdf1e4e85db8360f7d915b63f9ce7bb47fa6bcefab42d42174b2c83118b2e01"
+       }
+      ],
+      "close": {
+       "schema": "cain42.gmr.mission_close.v1",
+       "mission_id": "mlr-acme-0",
+       "steps": 4,
+       "head": "5d0252a774629a607ac16fa5d3bc5449ac71fa5ace0d0b63fed4b9d348867598",
+       "merkle_root": "c405639a55cc319dc3cce4d3d21c97f39b8b9f0d8a28f9ef840795e6b90ce35b",
+       "outcome": {
+        "tenant": "acme",
+        "index": 0,
+        "capability": {
+         "L4": 8,
+         "L8": 8,
+         "L12": 0
+        },
+        "library": 72
+       },
+       "signature": "f0a935cef854bde7db8d74a27039951a9f97dc9a0e3732041001059554283e709ca14d105a403bc7ab479171da4698d73bd59c58e685805594f447da5d9e3f0b"
+      }
+     },
+     "receipt_root": "c405639a55cc319dc3cce4d3d21c97f39b8b9f0d8a28f9ef840795e6b90ce35b",
+     "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+     "ack": {
+      "schema": "cain42.mlr.ack.v1",
+      "tenant": "acme",
+      "seq": 0,
+      "mission_id": "mlr-acme-0",
+      "receipt_root": "c405639a55cc319dc3cce4d3d21c97f39b8b9f0d8a28f9ef840795e6b90ce35b",
+      "customer_pubkey": "b11bee903e20dfca047c91bb1d780deff18e9f82143b19a63aa6ddf2d28f1368",
+      "signature": "f8c05f9fc407c2fd9a3119be46d8ae95d686d73cec1d81873a9369d8f1638cef13a03e72020a29d3199163ccdeb38ba6bd0d0b2027764f6eafbe7ecc3c9c1b03"
+     },
+     "entry_hash": "ab5ede54fcb555ef729fedb52611f08cb576aab973ddd72b5357f3c8f1b213d2"
+    },
+    {
+     "seq": 1,
+     "tenant": "acme",
+     "mission_id": "mlr-acme-1",
+     "receipt": {
+      "header": {
+       "schema": "cain42.gmr.mission_header.v1",
+       "mission_id": "mlr-acme-1",
+       "plan_kinds": [
+        "open",
+        "g0",
+        "g1",
+        "close"
+       ],
+       "plan_hash": "d6a4ccacc1ea2d703cf2615c3be6521441fe38093d06e7ee14a65161ceff1be6",
+       "plan_steps": 4,
+       "start_head": "0000000000000000000000000000000000000000000000000000000000000000",
+       "pubkey": "5205ca0f9afda0409cd46042cf373a72ee82bba25fc26d79b5ff7c09c850f07e",
+       "signature": "b4f3af5dcad48cf8dd7b3d4e79a6b718d562415c2a513d4899b3ee077654d239f00074eb1c5de547dc8f7cc01ae0672cb244e2a26619328249c281bee905cb0a"
+      },
+      "steps": [
+       {
+        "mission_id": "mlr-acme-1",
+        "index": 0,
+        "kind": "open",
+        "detail": {
+         "tenant": "acme",
+         "index": 1,
+         "plan": [
+          "open",
+          "g0",
+          "g1",
+          "close"
+         ]
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step_hash": "386fde6898fa97a28f65fe8af173dc35488e87314d4428fa7ea39ad7b6db315d",
+        "signature": "9e74a3c6eabdf879f8fbe7a8c166f936820e7b3649e53bf1d1574af0619438dfb04c9c5203dcab835e595816ddbd2a321b629f7c2524af1bdf165b9e6750c40c"
+       },
+       {
+        "mission_id": "mlr-acme-1",
+        "index": 1,
+        "kind": "g0",
+        "detail": {
+         "library": 8,
+         "capability": {
+          "L4": 8,
+          "L8": 0,
+          "L12": 0
+         }
+        },
+        "prev_hash": "386fde6898fa97a28f65fe8af173dc35488e87314d4428fa7ea39ad7b6db315d",
+        "step_hash": "a1d5ac26af23154e4ceaeeb92ff69a9e5c36f44ff0843ae3f65c57ec6ba805ff",
+        "signature": "af632e96a721609ec617e585feed3ef897889505dbc2ad2606ae2f0e0e742c5746c173d5fed9cbaaebf3d2194dad39f2a7ecf6af52ba0efdf16426a042acdd00"
+       },
+       {
+        "mission_id": "mlr-acme-1",
+        "index": 2,
+        "kind": "g1",
+        "detail": {
+         "library": 72,
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         }
+        },
+        "prev_hash": "a1d5ac26af23154e4ceaeeb92ff69a9e5c36f44ff0843ae3f65c57ec6ba805ff",
+        "step_hash": "29678407ea83f85010dd31a8ee2ed551e04d3b74ae96804790d17958a11eeb11",
+        "signature": "3bc58d26ed5c1b2f8e1df9e5501ee791c29d012588e017981507654737887ddf42e39328a859469eebe1d87ba2d2d255faeecef30a7a30dd81adff54c617020e"
+       },
+       {
+        "mission_id": "mlr-acme-1",
+        "index": 3,
+        "kind": "close",
+        "detail": {
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         },
+         "library": 72
+        },
+        "prev_hash": "29678407ea83f85010dd31a8ee2ed551e04d3b74ae96804790d17958a11eeb11",
+        "step_hash": "1a0607b9d1b18088abab1156e3cdd827ead2353cd991425083d1aed06a2e27f3",
+        "signature": "0ab7896c3f227e6eefbeddc6e6f84dab1da0bf22c18c691631a058fea37e8875c5da08cf3e71c60565ddcabe60d4901761db167472b1f637025845909b553307"
+       }
+      ],
+      "close": {
+       "schema": "cain42.gmr.mission_close.v1",
+       "mission_id": "mlr-acme-1",
+       "steps": 4,
+       "head": "1a0607b9d1b18088abab1156e3cdd827ead2353cd991425083d1aed06a2e27f3",
+       "merkle_root": "039fb0edaa819b9da08513889beeea58c302157bd27f22431bcd75b8bfca757a",
+       "outcome": {
+        "tenant": "acme",
+        "index": 1,
+        "capability": {
+         "L4": 8,
+         "L8": 8,
+         "L12": 0
+        },
+        "library": 72
+       },
+       "signature": "49298fcae3dde39b88f07b37ef73b9c87959d9c199e564c5873ab4aaba51aca893ff073671be87f651d70a5f64777e7630b238c6b8d08af690f77e3ad583ce0f"
+      }
+     },
+     "receipt_root": "039fb0edaa819b9da08513889beeea58c302157bd27f22431bcd75b8bfca757a",
+     "prev": "ab5ede54fcb555ef729fedb52611f08cb576aab973ddd72b5357f3c8f1b213d2",
+     "ack": {
+      "schema": "cain42.mlr.ack.v1",
+      "tenant": "acme",
+      "seq": 1,
+      "mission_id": "mlr-acme-1",
+      "receipt_root": "039fb0edaa819b9da08513889beeea58c302157bd27f22431bcd75b8bfca757a",
+      "customer_pubkey": "b11bee903e20dfca047c91bb1d780deff18e9f82143b19a63aa6ddf2d28f1368",
+      "signature": "a499e7e48433e37ac02c4acc23073f959c6b36088a68e443cd45c3105b62dd7d6e6206eb5608f01dfa28258d5afcdb16083280752f33de1d01cfb66aa76bd30f"
+     },
+     "entry_hash": "d106a228367bb4cd28e128d16320e8ececc77b5f1ad028f21623a556592a05e9"
+    },
+    {
+     "seq": 2,
+     "tenant": "acme",
+     "mission_id": "mlr-acme-2",
+     "receipt": {
+      "header": {
+       "schema": "cain42.gmr.mission_header.v1",
+       "mission_id": "mlr-acme-2",
+       "plan_kinds": [
+        "open",
+        "g0",
+        "g1",
+        "close"
+       ],
+       "plan_hash": "d6a4ccacc1ea2d703cf2615c3be6521441fe38093d06e7ee14a65161ceff1be6",
+       "plan_steps": 4,
+       "start_head": "0000000000000000000000000000000000000000000000000000000000000000",
+       "pubkey": "5205ca0f9afda0409cd46042cf373a72ee82bba25fc26d79b5ff7c09c850f07e",
+       "signature": "794bc7dbe0ccb3e159549378ca176c7fa4c512f9d46a4f47d189ff63cc052d6b0995af63f1567943e3adea2038523bf9b0ea81c209ba2e147b8a59fd982bf104"
+      },
+      "steps": [
+       {
+        "mission_id": "mlr-acme-2",
+        "index": 0,
+        "kind": "open",
+        "detail": {
+         "tenant": "acme",
+         "index": 2,
+         "plan": [
+          "open",
+          "g0",
+          "g1",
+          "close"
+         ]
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step_hash": "a55d81478bc0cf43d6a785afe880b17b2abd21f2a9c25bffd8f8af705710c76d",
+        "signature": "eb41c0faffc3030a4a5f51924258d15fea3cfa1e0e302a3d9d1f979cdb6c961156bf64bfd5cb0aabc9234529e7271a4b7b016c5b96fec3cbe894c73429861c0f"
+       },
+       {
+        "mission_id": "mlr-acme-2",
+        "index": 1,
+        "kind": "g0",
+        "detail": {
+         "library": 8,
+         "capability": {
+          "L4": 8,
+          "L8": 0,
+          "L12": 0
+         }
+        },
+        "prev_hash": "a55d81478bc0cf43d6a785afe880b17b2abd21f2a9c25bffd8f8af705710c76d",
+        "step_hash": "457c7d892541a12ee9eb9d022694a37e509584b9d9b91614e6938d5f5a3af5f8",
+        "signature": "76cb644f412c5604ac4b8f66e49463feb6f4455db07a5060ad6e633f186e82f207612b5c163438fe5e7d79fead61ac307189b03883d999bde4ada42713c0fb01"
+       },
+       {
+        "mission_id": "mlr-acme-2",
+        "index": 2,
+        "kind": "g1",
+        "detail": {
+         "library": 72,
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         }
+        },
+        "prev_hash": "457c7d892541a12ee9eb9d022694a37e509584b9d9b91614e6938d5f5a3af5f8",
+        "step_hash": "851fa50098e9e82d47dee6c32db253a8d634106c30e51e83f9303c0ac74c35a4",
+        "signature": "48a6a3900d3edf74e245134a11b05efb7847d068ddfae5492af91f5707dba35205ec0af16581d27c5b811c782f29eaa5177f143a4838e7ee222c10d989d78406"
+       },
+       {
+        "mission_id": "mlr-acme-2",
+        "index": 3,
+        "kind": "close",
+        "detail": {
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         },
+         "library": 72
+        },
+        "prev_hash": "851fa50098e9e82d47dee6c32db253a8d634106c30e51e83f9303c0ac74c35a4",
+        "step_hash": "4c68e97aecab002c8e081d2b25787d637253b6b2e82f1e3cb3e13073e3d9cb88",
+        "signature": "7b965a4b0993e5731dcecc3983543167cd6c54098745a49b3067d4ddd4f48ff8295c0983526086f0df305d40139a94961c805748dacc7b0815de61c3ff8a9c04"
+       }
+      ],
+      "close": {
+       "schema": "cain42.gmr.mission_close.v1",
+       "mission_id": "mlr-acme-2",
+       "steps": 4,
+       "head": "4c68e97aecab002c8e081d2b25787d637253b6b2e82f1e3cb3e13073e3d9cb88",
+       "merkle_root": "b6a10678f34c17a15b610da7848ef27562b9ec6b6242cb244b8e6a3daf83a2bd",
+       "outcome": {
+        "tenant": "acme",
+        "index": 2,
+        "capability": {
+         "L4": 8,
+         "L8": 8,
+         "L12": 0
+        },
+        "library": 72
+       },
+       "signature": "de390b6764928e18d5d6f6afe0e69982a6025a8b792e60913905e8fc9c4d51d29ae0d92e629fd43a7c5f7c5b55a3304166d65c3f6d75ed904a143c8d47b96c0a"
+      }
+     },
+     "receipt_root": "b6a10678f34c17a15b610da7848ef27562b9ec6b6242cb244b8e6a3daf83a2bd",
+     "prev": "d106a228367bb4cd28e128d16320e8ececc77b5f1ad028f21623a556592a05e9",
+     "ack": {
+      "schema": "cain42.mlr.ack.v1",
+      "tenant": "acme",
+      "seq": 2,
+      "mission_id": "mlr-acme-2",
+      "receipt_root": "b6a10678f34c17a15b610da7848ef27562b9ec6b6242cb244b8e6a3daf83a2bd",
+      "customer_pubkey": "b11bee903e20dfca047c91bb1d780deff18e9f82143b19a63aa6ddf2d28f1368",
+      "signature": "bb888243b40927ef4da5896afa05b827f63272d66fff57f628ecde196262a645119e4f728513e8a6f2c70294f2d060ff454da76b36d3911f6a9a5c22c758450f"
+     },
+     "entry_hash": "85a7f35887f1d0aa2feb18f93ba57cbeb58e13bbb848a1f50d261634c9c66e55"
+    }
+   ],
+   "head": "85a7f35887f1d0aa2feb18f93ba57cbeb58e13bbb848a1f50d261634c9c66e55",
+   "merkle_root": "33627a04758aa4010ddc6b49541cb12b598de261560a555d7cabcb85ababb54f",
+   "operator_pubkey": "6190200eb81df34cd80184212a7fa9facb4d413474b393327b15f6af98e86a91",
+   "signature": "2ba105be93cab4edd3b44cd91949c90616a6705243e0cbcb443dda13a0be6c5d7c7d436a8a8016674fd28dbe6afe717556a0c0e49314ffd5264fb1b32e9bea0a"
+  },
+  "globex": {
+   "schema": "cain42.mlr.ledger.v1",
+   "tenant": "globex",
+   "declared_missions": 3,
+   "entries": [
+    {
+     "seq": 0,
+     "tenant": "globex",
+     "mission_id": "mlr-globex-0",
+     "receipt": {
+      "header": {
+       "schema": "cain42.gmr.mission_header.v1",
+       "mission_id": "mlr-globex-0",
+       "plan_kinds": [
+        "open",
+        "g0",
+        "g1",
+        "close"
+       ],
+       "plan_hash": "d6a4ccacc1ea2d703cf2615c3be6521441fe38093d06e7ee14a65161ceff1be6",
+       "plan_steps": 4,
+       "start_head": "0000000000000000000000000000000000000000000000000000000000000000",
+       "pubkey": "5a64f180d0651d99a37b8463b8c2151764d830ca639ac6422bac4b1089a063c4",
+       "signature": "6be5256e05c8dd3b08b99d3fb3e35953512e689a5a08e117261391da6917a7b0967f03a014dca54e17d4f5cae20717dc7868c60529a9f624833597925d58b60c"
+      },
+      "steps": [
+       {
+        "mission_id": "mlr-globex-0",
+        "index": 0,
+        "kind": "open",
+        "detail": {
+         "tenant": "globex",
+         "index": 0,
+         "plan": [
+          "open",
+          "g0",
+          "g1",
+          "close"
+         ]
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step_hash": "0d2f642be721e3848af761612cdc0408bdb5593dbc8e27bef0131f13215a9004",
+        "signature": "0ad3ed53d12c385cdb7c01a956df63a4324fe20457c86b1d3e61693c2b6e75029d5b1f7e24816ea7d5365aa5aca267370672b85b8b1ec06dde3f62ccfebb9e0f"
+       },
+       {
+        "mission_id": "mlr-globex-0",
+        "index": 1,
+        "kind": "g0",
+        "detail": {
+         "library": 8,
+         "capability": {
+          "L4": 8,
+          "L8": 0,
+          "L12": 0
+         }
+        },
+        "prev_hash": "0d2f642be721e3848af761612cdc0408bdb5593dbc8e27bef0131f13215a9004",
+        "step_hash": "b88f66734c0eee3f32592469e142bb7f0f388491df0c001f6cdb013e70012c9b",
+        "signature": "78117dfa6d4e54b270f6edef48d656da73ddc4e591a87f67a9fc283b31b9f149c240becc8925717d21a32561958ec56deee0b93276044e3dd53e90d79e892306"
+       },
+       {
+        "mission_id": "mlr-globex-0",
+        "index": 2,
+        "kind": "g1",
+        "detail": {
+         "library": 72,
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         }
+        },
+        "prev_hash": "b88f66734c0eee3f32592469e142bb7f0f388491df0c001f6cdb013e70012c9b",
+        "step_hash": "fe8764f84e76bf6fa58fb999281cfff32db9ab6b364f0f6c899964d5bbc0a01e",
+        "signature": "e6e9516e9d55c259289075d630ec6ad560e0ecda6dce3d0c96b913241847f126a65877b0066641ddcb6bb89eaf64a140ed0c42b26d007de94b4c346d6d857807"
+       },
+       {
+        "mission_id": "mlr-globex-0",
+        "index": 3,
+        "kind": "close",
+        "detail": {
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         },
+         "library": 72
+        },
+        "prev_hash": "fe8764f84e76bf6fa58fb999281cfff32db9ab6b364f0f6c899964d5bbc0a01e",
+        "step_hash": "beebf1be303f1a83c46cb79465e70928df12de291ac45063c3deaaf8a97ec347",
+        "signature": "2b0ff455a0c82d6def140cd65a4aa0664dbaebb804653b3a72c0871239794145dea45170e35cab70e30451c8a0894b60c7e5c4274633e6be8a9a51850ab5ad08"
+       }
+      ],
+      "close": {
+       "schema": "cain42.gmr.mission_close.v1",
+       "mission_id": "mlr-globex-0",
+       "steps": 4,
+       "head": "beebf1be303f1a83c46cb79465e70928df12de291ac45063c3deaaf8a97ec347",
+       "merkle_root": "c56210df4074fde46c497bd6bcecd2b1d5552df95124c34aee9aaa941acbded8",
+       "outcome": {
+        "tenant": "globex",
+        "index": 0,
+        "capability": {
+         "L4": 8,
+         "L8": 8,
+         "L12": 0
+        },
+        "library": 72
+       },
+       "signature": "0a58a4b8651d91df45873058d608e0d2440a23c81074653d8547f542f634424495ede6c4d64e3cb53996c7ee45994a20291173c671bb03a41ac0ce0b7fdd5a00"
+      }
+     },
+     "receipt_root": "c56210df4074fde46c497bd6bcecd2b1d5552df95124c34aee9aaa941acbded8",
+     "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+     "ack": {
+      "schema": "cain42.mlr.ack.v1",
+      "tenant": "globex",
+      "seq": 0,
+      "mission_id": "mlr-globex-0",
+      "receipt_root": "c56210df4074fde46c497bd6bcecd2b1d5552df95124c34aee9aaa941acbded8",
+      "customer_pubkey": "7ed7e453654753af3f4fc2a8835efec52fb8290d7efa80fa4252509af3821d2e",
+      "signature": "495b4e899a7f962ff01e2110fe2c0e0cc2f9736ed4e790175304209eddae0915cf5d94cbc7cb360bfae85372c4ccda8da4fb3616ab0bb0272bbb50d78468d104"
+     },
+     "entry_hash": "54ad8329dbea53283e631c4a4ef80dfb0dc8aa86be6b646d305d7d3ecc99db54"
+    },
+    {
+     "seq": 1,
+     "tenant": "globex",
+     "mission_id": "mlr-globex-1",
+     "receipt": {
+      "header": {
+       "schema": "cain42.gmr.mission_header.v1",
+       "mission_id": "mlr-globex-1",
+       "plan_kinds": [
+        "open",
+        "g0",
+        "g1",
+        "close"
+       ],
+       "plan_hash": "d6a4ccacc1ea2d703cf2615c3be6521441fe38093d06e7ee14a65161ceff1be6",
+       "plan_steps": 4,
+       "start_head": "0000000000000000000000000000000000000000000000000000000000000000",
+       "pubkey": "5a64f180d0651d99a37b8463b8c2151764d830ca639ac6422bac4b1089a063c4",
+       "signature": "6009f5d846f38bf1e1b1119af8843f24d3d1eb5ab1c470d12ebdc1b66f403fdb17be2c87b4b6c115fe1483f12491a365ef0bfa12fd43c6ab55a8d02a61b01004"
+      },
+      "steps": [
+       {
+        "mission_id": "mlr-globex-1",
+        "index": 0,
+        "kind": "open",
+        "detail": {
+         "tenant": "globex",
+         "index": 1,
+         "plan": [
+          "open",
+          "g0",
+          "g1",
+          "close"
+         ]
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step_hash": "08ed9a2cb1849b86e34e5dd7d4f9a309a2c51da02fb66addf2ef77f9b647f7f0",
+        "signature": "c0859953a6170a73fd74116f9bddbb090f06372747542c397158edb3b7d0e148b69cc76b1687475f544d20bd29bf1c23313dc788ae4de516f0603c93c548830f"
+       },
+       {
+        "mission_id": "mlr-globex-1",
+        "index": 1,
+        "kind": "g0",
+        "detail": {
+         "library": 8,
+         "capability": {
+          "L4": 8,
+          "L8": 0,
+          "L12": 0
+         }
+        },
+        "prev_hash": "08ed9a2cb1849b86e34e5dd7d4f9a309a2c51da02fb66addf2ef77f9b647f7f0",
+        "step_hash": "47a680fab8bd7cde5e7de1d25e81ad3c204b76aa6988114fa2f2884b47b92036",
+        "signature": "1280827c0a72e0426e7e4eec6a2fd7a6997aa956493dcd3460558f86c66474b3b7cee558070d9eb804937d650283df961a26266929184432d47adc2f50298d04"
+       },
+       {
+        "mission_id": "mlr-globex-1",
+        "index": 2,
+        "kind": "g1",
+        "detail": {
+         "library": 72,
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         }
+        },
+        "prev_hash": "47a680fab8bd7cde5e7de1d25e81ad3c204b76aa6988114fa2f2884b47b92036",
+        "step_hash": "edcbed5c3e39830f862ec3621ba95d73339f5f170c0ced07f219f4d89a08384d",
+        "signature": "24f20974b09b64ffd515a4447f861b147865527e70e655be1b2d4276f21f83580cf36ea15b3c2237f8d50b8614884c3fbf661e5fe638799706e6df468f735104"
+       },
+       {
+        "mission_id": "mlr-globex-1",
+        "index": 3,
+        "kind": "close",
+        "detail": {
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         },
+         "library": 72
+        },
+        "prev_hash": "edcbed5c3e39830f862ec3621ba95d73339f5f170c0ced07f219f4d89a08384d",
+        "step_hash": "58cb4c2d79dee40b96371de2d414ad9c93c308ba7d179a921c4e8c7ecc339d15",
+        "signature": "9a972002df076085ef3f96476160d270beb2690a9c3a9b5208e62c1e3efd6097ae71b4cd83ca52aae8d09c3e6f0f565510e8eda59e9e0d44e9e2aadbb7faf90d"
+       }
+      ],
+      "close": {
+       "schema": "cain42.gmr.mission_close.v1",
+       "mission_id": "mlr-globex-1",
+       "steps": 4,
+       "head": "58cb4c2d79dee40b96371de2d414ad9c93c308ba7d179a921c4e8c7ecc339d15",
+       "merkle_root": "f07e0d56e3f11fa949a4b4d7b8b3396324f1475d759950e58e6cd83c2d9006cd",
+       "outcome": {
+        "tenant": "globex",
+        "index": 1,
+        "capability": {
+         "L4": 8,
+         "L8": 8,
+         "L12": 0
+        },
+        "library": 72
+       },
+       "signature": "be8a0457672354fdccb2a301ae1b73fb0883b264f3593a07e08d36a0703f5dc8326b65d4ace8ed7a7cbf0050521ff1f156a7ea228f2518d0b27088b6e934590f"
+      }
+     },
+     "receipt_root": "f07e0d56e3f11fa949a4b4d7b8b3396324f1475d759950e58e6cd83c2d9006cd",
+     "prev": "54ad8329dbea53283e631c4a4ef80dfb0dc8aa86be6b646d305d7d3ecc99db54",
+     "ack": {
+      "schema": "cain42.mlr.ack.v1",
+      "tenant": "globex",
+      "seq": 1,
+      "mission_id": "mlr-globex-1",
+      "receipt_root": "f07e0d56e3f11fa949a4b4d7b8b3396324f1475d759950e58e6cd83c2d9006cd",
+      "customer_pubkey": "7ed7e453654753af3f4fc2a8835efec52fb8290d7efa80fa4252509af3821d2e",
+      "signature": "bf55b2cb086248c544050b5208a585c8effe74ce0f37819af92e3f4ba283c43df150f2dd75b8f1e9896ab6704b7b74f4766d0c6b0c76e2f1d6f20ec58289cd07"
+     },
+     "entry_hash": "9586368927f1ab86ae57cf23302e3d565475bccc30a006ac17ef02a24139bc39"
+    },
+    {
+     "seq": 2,
+     "tenant": "globex",
+     "mission_id": "mlr-globex-2",
+     "receipt": {
+      "header": {
+       "schema": "cain42.gmr.mission_header.v1",
+       "mission_id": "mlr-globex-2",
+       "plan_kinds": [
+        "open",
+        "g0",
+        "g1",
+        "close"
+       ],
+       "plan_hash": "d6a4ccacc1ea2d703cf2615c3be6521441fe38093d06e7ee14a65161ceff1be6",
+       "plan_steps": 4,
+       "start_head": "0000000000000000000000000000000000000000000000000000000000000000",
+       "pubkey": "5a64f180d0651d99a37b8463b8c2151764d830ca639ac6422bac4b1089a063c4",
+       "signature": "c8991a451222f600a6509dfda57017ba0c39403ca412c56b9d2370fdd8e01053f482477304ebcb90057f66adac441d4133f9a8d122588b2b89e33892c594a00f"
+      },
+      "steps": [
+       {
+        "mission_id": "mlr-globex-2",
+        "index": 0,
+        "kind": "open",
+        "detail": {
+         "tenant": "globex",
+         "index": 2,
+         "plan": [
+          "open",
+          "g0",
+          "g1",
+          "close"
+         ]
+        },
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step_hash": "2b2029c96caaa3bfee64ee97b609d26c2409622dd376680a7853a3418c688ab2",
+        "signature": "7ee0969608b80630855a6fadd675a3668cbda5689bfe3e9ae45508d510e73103f191dda2b2835e045f95ec1766b185e4a8b2e792259135009029a7c5464a270a"
+       },
+       {
+        "mission_id": "mlr-globex-2",
+        "index": 1,
+        "kind": "g0",
+        "detail": {
+         "library": 8,
+         "capability": {
+          "L4": 8,
+          "L8": 0,
+          "L12": 0
+         }
+        },
+        "prev_hash": "2b2029c96caaa3bfee64ee97b609d26c2409622dd376680a7853a3418c688ab2",
+        "step_hash": "cddfe8118e3bdd6346a7b5c5b31c26ce71e725313f2da904f54f984ab82421a2",
+        "signature": "4d34204ab7cf24e55fc761b82d9f06c70eac30cd2dee34b0a3d112792383e9a3c971ce4b9bb3fd89f69933499227ad7b12a33cde850ba9d93048fcb0933ee203"
+       },
+       {
+        "mission_id": "mlr-globex-2",
+        "index": 2,
+        "kind": "g1",
+        "detail": {
+         "library": 72,
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         }
+        },
+        "prev_hash": "cddfe8118e3bdd6346a7b5c5b31c26ce71e725313f2da904f54f984ab82421a2",
+        "step_hash": "ae9a3ed2de18d0bc6039b66430a11226058528ec05087f816eb0ffc93077972e",
+        "signature": "a82e5974f3b96940f20af51108beb0fff47d4fb435e3b43dff31d02adebe1a16a18ec4c517ee78cd87aaaf5852897ce4eb5a57ef30a263edac90d3f62fd66b03"
+       },
+       {
+        "mission_id": "mlr-globex-2",
+        "index": 3,
+        "kind": "close",
+        "detail": {
+         "capability": {
+          "L4": 8,
+          "L8": 8,
+          "L12": 0
+         },
+         "library": 72
+        },
+        "prev_hash": "ae9a3ed2de18d0bc6039b66430a11226058528ec05087f816eb0ffc93077972e",
+        "step_hash": "b83714fc98075fad8c3dd403aaf11371f982446d0e71b317d06816d5f74f80e6",
+        "signature": "9119f83212b7c2f1861fa1d4e2e589a57d5ccf7be1741dfc6a235c3f0e31db25deafc65fa90a41d3a7b38ac4473b54cd20f3bb80d022d6c375cae49600392503"
+       }
+      ],
+      "close": {
+       "schema": "cain42.gmr.mission_close.v1",
+       "mission_id": "mlr-globex-2",
+       "steps": 4,
+       "head": "b83714fc98075fad8c3dd403aaf11371f982446d0e71b317d06816d5f74f80e6",
+       "merkle_root": "202ad210edfb8a79a4251c54f9e9967c358b5b8ea9c20281cdddea827a06cad1",
+       "outcome": {
+        "tenant": "globex",
+        "index": 2,
+        "capability": {
+         "L4": 8,
+         "L8": 8,
+         "L12": 0
+        },
+        "library": 72
+       },
+       "signature": "fa5ea79a0372ad5aa07a26a3a1b2ea9358b3163cc83ff8e9e3191ab54a1a1231f44778c7a48daaae25faeba6e8db4c7f288cdaa0ba19a8333ec5c0e77561d00d"
+      }
+     },
+     "receipt_root": "202ad210edfb8a79a4251c54f9e9967c358b5b8ea9c20281cdddea827a06cad1",
+     "prev": "9586368927f1ab86ae57cf23302e3d565475bccc30a006ac17ef02a24139bc39",
+     "ack": {
+      "schema": "cain42.mlr.ack.v1",
+      "tenant": "globex",
+      "seq": 2,
+      "mission_id": "mlr-globex-2",
+      "receipt_root": "202ad210edfb8a79a4251c54f9e9967c358b5b8ea9c20281cdddea827a06cad1",
+      "customer_pubkey": "7ed7e453654753af3f4fc2a8835efec52fb8290d7efa80fa4252509af3821d2e",
+      "signature": "754905ad478de4004d9587d78173b89ca0ea16a938bcf68cbb965de56ee4f88b360fce2779f8465019e97d0ce96f6c84dcd09bb138c040c6748a9ea34a160f0b"
+     },
+     "entry_hash": "b11292054faf7bd8f02905cbe465a46fce9a81b74bc7ebbb6c56f0be7f957b16"
+    }
+   ],
+   "head": "b11292054faf7bd8f02905cbe465a46fce9a81b74bc7ebbb6c56f0be7f957b16",
+   "merkle_root": "7567ec1ca5f1eed6481ffe47ef6641a6f2757172222ab61d37a32c5d038d6889",
+   "operator_pubkey": "aa2859b098e1d0d1c95a30c3c3a26bb5d2da2be9dccdd267728528273469ecab",
+   "signature": "c831f04fa7c9749f4070daa38535a942a80b3c23ebc7eb78cebefea9f80a943ffa1948457b4f1439a2d04e7f61115e4f4e8f5aeebe71642c0f64c24e2fd31504"
+  }
+ },
+ "acks": [
+  {
+   "schema": "cain42.mlr.ack.v1",
+   "tenant": "acme",
+   "seq": 0,
+   "mission_id": "mlr-acme-0",
+   "receipt_root": "c405639a55cc319dc3cce4d3d21c97f39b8b9f0d8a28f9ef840795e6b90ce35b",
+   "customer_pubkey": "b11bee903e20dfca047c91bb1d780deff18e9f82143b19a63aa6ddf2d28f1368",
+   "signature": "f8c05f9fc407c2fd9a3119be46d8ae95d686d73cec1d81873a9369d8f1638cef13a03e72020a29d3199163ccdeb38ba6bd0d0b2027764f6eafbe7ecc3c9c1b03"
+  },
+  {
+   "schema": "cain42.mlr.ack.v1",
+   "tenant": "acme",
+   "seq": 1,
+   "mission_id": "mlr-acme-1",
+   "receipt_root": "039fb0edaa819b9da08513889beeea58c302157bd27f22431bcd75b8bfca757a",
+   "customer_pubkey": "b11bee903e20dfca047c91bb1d780deff18e9f82143b19a63aa6ddf2d28f1368",
+   "signature": "a499e7e48433e37ac02c4acc23073f959c6b36088a68e443cd45c3105b62dd7d6e6206eb5608f01dfa28258d5afcdb16083280752f33de1d01cfb66aa76bd30f"
+  },
+  {
+   "schema": "cain42.mlr.ack.v1",
+   "tenant": "acme",
+   "seq": 2,
+   "mission_id": "mlr-acme-2",
+   "receipt_root": "b6a10678f34c17a15b610da7848ef27562b9ec6b6242cb244b8e6a3daf83a2bd",
+   "customer_pubkey": "b11bee903e20dfca047c91bb1d780deff18e9f82143b19a63aa6ddf2d28f1368",
+   "signature": "bb888243b40927ef4da5896afa05b827f63272d66fff57f628ecde196262a645119e4f728513e8a6f2c70294f2d060ff454da76b36d3911f6a9a5c22c758450f"
+  },
+  {
+   "schema": "cain42.mlr.ack.v1",
+   "tenant": "globex",
+   "seq": 0,
+   "mission_id": "mlr-globex-0",
+   "receipt_root": "c56210df4074fde46c497bd6bcecd2b1d5552df95124c34aee9aaa941acbded8",
+   "customer_pubkey": "7ed7e453654753af3f4fc2a8835efec52fb8290d7efa80fa4252509af3821d2e",
+   "signature": "495b4e899a7f962ff01e2110fe2c0e0cc2f9736ed4e790175304209eddae0915cf5d94cbc7cb360bfae85372c4ccda8da4fb3616ab0bb0272bbb50d78468d104"
+  },
+  {
+   "schema": "cain42.mlr.ack.v1",
+   "tenant": "globex",
+   "seq": 1,
+   "mission_id": "mlr-globex-1",
+   "receipt_root": "f07e0d56e3f11fa949a4b4d7b8b3396324f1475d759950e58e6cd83c2d9006cd",
+   "customer_pubkey": "7ed7e453654753af3f4fc2a8835efec52fb8290d7efa80fa4252509af3821d2e",
+   "signature": "bf55b2cb086248c544050b5208a585c8effe74ce0f37819af92e3f4ba283c43df150f2dd75b8f1e9896ab6704b7b74f4766d0c6b0c76e2f1d6f20ec58289cd07"
+  },
+  {
+   "schema": "cain42.mlr.ack.v1",
+   "tenant": "globex",
+   "seq": 2,
+   "mission_id": "mlr-globex-2",
+   "receipt_root": "202ad210edfb8a79a4251c54f9e9967c358b5b8ea9c20281cdddea827a06cad1",
+   "customer_pubkey": "7ed7e453654753af3f4fc2a8835efec52fb8290d7efa80fa4252509af3821d2e",
+   "signature": "754905ad478de4004d9587d78173b89ca0ea16a938bcf68cbb965de56ee4f88b360fce2779f8465019e97d0ce96f6c84dcd09bb138c040c6748a9ea34a160f0b"
+  }
+ ]
+}

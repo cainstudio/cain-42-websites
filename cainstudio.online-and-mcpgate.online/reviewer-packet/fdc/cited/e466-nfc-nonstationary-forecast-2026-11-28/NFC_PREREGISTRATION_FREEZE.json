@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.nfc.preregistration_freeze.v1",
+ "evolution": "NFC",
+ "frozen_at": "2026-11-28T20:17:26Z",
+ "preregistration_sha256": "41284ae8a9e8e6e34006713271e3d94049e193c32163a384548c3627f3961888",
+ "salt_commitments": {
+  "salt1": "1c9e3286a60709d3ad9a5ab385d28e1e6bb5d14a38129cb3df5e2c38994056a2",
+  "salt2": "f0c4044e2bd7fc7f3c1dec6dbb8ecc5ccd2aa55ffb506cb407d022c8b26ed160"
+ },
+ "engine_sha256": {
+  "cain/nonstationary_forecast/run.py": "83d71c2764369933d42770ee3aa93005213bbeb5fce9c968a92efce6b8aada0d",
+  "cain/nonstationary_forecast/domain.py": "14aa4dcda831884b6af47f2ba6469749d1cec882d7a7d47a9230d3c47ec270bc",
+  "cain/nonstationary_forecast/memory.py": "3a5f2c03cb0dda8d9268e936fa59d812c2be472a669b729a69f15a225d75789a",
+  "cain/nonstationary_forecast/verify_nfc_offline.py": "b3ec186e37f682cd083b165e5e00cca34c1b8d2341088a22c886895f03631464"
+ },
+ "head_at_freeze": "e6777fe3e6dbe7b0e3cd990485902076c6644d46",
+ "note": "Sealed salts generated and committed here, before the reported run.",
+ "amended_at": "2026-11-28T20:18:37Z",
+ "amendment": "D1: verifier-only. The auditor now recomputes each hypothesis and the verdict from the report and compares them, so a negative result audit passes; it no longer requires a positive study. No measurement, arm, threshold, salt or world changed."
+}

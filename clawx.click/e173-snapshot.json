@@ -1,0 +1,240 @@
+{
+ "schema": "cain42.e173.snapshot.v1",
+ "generated_at": "2026-11-24T12:52:29Z",
+ "evolution": "E173",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E173 \u2014 Self-improvement on real benchmarks (MATH, HumanEval)",
+ "answer": "Hardest test \u2014 AIME 2024/2025 (60 real olympiad-qualifying problems): the process CAIN-42 selected for itself solved 63.3% vs 15.0% for its original process (H5 SUPPORTED). On REAL public benchmarks, CAIN-42 selected its own solving process on development problems and was tested on sealed problems it never used. MATH Level 5 (hardest competition level, 200 sealed): self-selected 86.5% vs original 57.0% (+0.295, H1 SUPPORTED); replication (100) 88.0% vs 65.0% (H4 SUPPORTED). HumanEval (84 sealed, official hidden tests): 100.0% vs 100.0% (+0.000, H2 NOT_SUPPORTED); replication (40) 97.5% vs 100.0% (H4 NOT_SUPPORTED). Model claude-haiku-5-5, at most 2 calls per problem. Not general intelligence. Hard software: APPS competition-level programs 65.0% vs 68.3% (H6 NOT_SUPPORTED); HumanEvalFix real bug repair 100.0% vs 100.0% (H7 NOT_SUPPORTED).",
+ "verdicts": {
+  "H0_math": "SUPPORTED",
+  "H0_code": "SUPPORTED",
+  "H1": "SUPPORTED",
+  "H2": "NOT_SUPPORTED",
+  "H3_math": "NOT_SUPPORTED",
+  "H3_code": "NOT_SUPPORTED",
+  "H4_math": "SUPPORTED",
+  "H4_code": "NOT_SUPPORTED",
+  "H5_aime": "SUPPORTED",
+  "H6_apps": "NOT_SUPPORTED",
+  "H7_fix": "NOT_SUPPORTED"
+ },
+ "selection": {
+  "math": {
+   "theta0": {
+    "style": "direct",
+    "tool": "none",
+    "second": "none"
+   },
+   "theta_star": {
+    "second": "verify",
+    "style": "cot",
+    "tool": "none"
+   },
+   "theta_random": {
+    "second": "verify",
+    "style": "cot",
+    "tool": "none"
+   }
+  },
+  "code": {
+   "theta0": {
+    "plan": "direct",
+    "second": "none"
+   },
+   "theta_star": {
+    "plan": "plan_first",
+    "second": "none"
+   },
+   "theta_random": {
+    "plan": "direct",
+    "second": "doctest_repair"
+   }
+  }
+ },
+ "headline": {
+  "H1": {
+   "n": 200,
+   "mean_treat": 0.865,
+   "mean_ctrl": 0.57,
+   "mean_diff": 0.295,
+   "ci95": [
+    0.231637,
+    0.358363
+   ],
+   "p_one_sided": 4.034818930909252e-17,
+   "wins": 59,
+   "losses": 0,
+   "ties": 141,
+   "p_sign": 1.734723475976807e-18,
+   "cohen_dz": 0.6452,
+   "p_one_sided_exact": 1.734723475976807e-18,
+   "accuracy_a": 0.865,
+   "accuracy_b": 0.57
+  },
+  "H2": {
+   "n": 84,
+   "mean_treat": 1.0,
+   "mean_ctrl": 1.0,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 84,
+   "p_sign": 1.0,
+   "cohen_dz": null,
+   "p_one_sided_exact": 1.0,
+   "accuracy_a": 1.0,
+   "accuracy_b": 1.0
+  },
+  "H3_math": {
+   "n": 200,
+   "mean_treat": 0.865,
+   "mean_ctrl": 0.865,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 200,
+   "p_sign": 1.0,
+   "cohen_dz": null,
+   "p_one_sided_exact": 1.0,
+   "accuracy_a": 0.865,
+   "accuracy_b": 0.865
+  },
+  "H3_code": {
+   "n": 84,
+   "mean_treat": 1.0,
+   "mean_ctrl": 1.0,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 84,
+   "p_sign": 1.0,
+   "cohen_dz": null,
+   "p_one_sided_exact": 1.0,
+   "accuracy_a": 1.0,
+   "accuracy_b": 1.0
+  },
+  "H4_math": {
+   "n": 100,
+   "mean_treat": 0.88,
+   "mean_ctrl": 0.65,
+   "mean_diff": 0.23,
+   "ci95": [
+    0.142546,
+    0.317454
+   ],
+   "p_one_sided": 6.507494546235214e-07,
+   "wins": 24,
+   "losses": 1,
+   "ties": 75,
+   "p_sign": 7.748603820800781e-07,
+   "cohen_dz": 0.5155,
+   "p_one_sided_exact": 7.748603820800781e-07,
+   "accuracy_a": 0.88,
+   "accuracy_b": 0.65
+  },
+  "H4_code": {
+   "n": 40,
+   "mean_treat": 0.975,
+   "mean_ctrl": 1.0,
+   "mean_diff": -0.025,
+   "ci95": [
+    -0.074,
+    0.024
+   ],
+   "p_one_sided": 0.8382625274143084,
+   "wins": 0,
+   "losses": 1,
+   "ties": 39,
+   "p_sign": 1.0,
+   "cohen_dz": -0.1581,
+   "p_one_sided_exact": 1.0,
+   "accuracy_a": 0.975,
+   "accuracy_b": 1.0
+  },
+  "H5_aime": {
+   "n": 60,
+   "mean_treat": 0.633333,
+   "mean_ctrl": 0.15,
+   "mean_diff": 0.483333,
+   "ci95": [
+    0.355819,
+    0.610848
+   ],
+   "p_one_sided": 2.534635345580706e-10,
+   "wins": 29,
+   "losses": 0,
+   "ties": 31,
+   "p_sign": 1.862645149230957e-09,
+   "cohen_dz": 0.9591,
+   "p_one_sided_exact": 1.862645149230957e-09,
+   "accuracy_a": 0.6333333333333333,
+   "accuracy_b": 0.15
+  },
+  "H6_apps": {
+   "n": 60,
+   "mean_treat": 0.65,
+   "mean_ctrl": 0.683333,
+   "mean_diff": -0.033333,
+   "ci95": [
+    -0.098667,
+    0.032
+   ],
+   "p_one_sided": 0.8393028601152775,
+   "wins": 1,
+   "losses": 3,
+   "ties": 56,
+   "p_sign": 0.9375,
+   "cohen_dz": -0.1291,
+   "p_one_sided_exact": 0.9375,
+   "accuracy_a": 0.65,
+   "accuracy_b": 0.6833333333333333
+  },
+  "H7_fix": {
+   "n": 164,
+   "mean_treat": 1.0,
+   "mean_ctrl": 1.0,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 164,
+   "p_sign": 1.0,
+   "cohen_dz": null,
+   "p_one_sided_exact": 1.0,
+   "accuracy_a": 1.0,
+   "accuracy_b": 1.0
+  }
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e173-real-benchmarks-2026-11-24/",
+  "merkle_root": "a7ec1d115829b62a43d39c7f908a96111b568262d437254d5a374531d48a16ce",
+  "verifier": "25/25 checks passed"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_label": "OMEGA-000000126",
+ "limits": [
+  "real public benchmarks (MATH, HumanEval); may be in the model's training data (inflates absolute accuracy for every process equally)",
+  "the organism selects among designed solving strategies; it does not invent strategies; no weights change; the original process uses 1 call, others up to 2",
+  "not SWE-bench or ARC; not a leaderboard submission; one model, one run, same team; external review NOT COMPLETED"
+ ]
+}

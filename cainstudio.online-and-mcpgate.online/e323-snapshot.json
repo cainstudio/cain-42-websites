@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e323.snapshot.v1",
+ "evolution": "E323",
+ "parent_evolution": "E322/E321",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:55:04Z",
+ "verdict": "DEFECTS_FOUND",
+ "headline": {
+  "claims": 17,
+  "pages": 17,
+  "blocks": 17,
+  "seals": 17,
+  "verifier_sample": 6,
+  "verifiers": 6,
+  "injected": 6,
+  "injected_detected": 6,
+  "order_ok": false,
+  "defect": "E306 (18:52:28Z, seal 270) sits below E307 (18:49:55Z, seal 268) on all four homepages",
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_completeness": "SUPPORTED",
+  "H2_seal_parity": "SUPPORTED",
+  "H3_top_order": "NOT_SUPPORTED",
+  "H4_index_catalog": "SUPPORTED",
+  "H5_ip_guard": "SUPPORTED",
+  "H6_bundle_reverify": "SUPPORTED",
+  "H7_injected_defects": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000285",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6bc19af729d499da65eed3c590ed80934dc0cbbc7a3e6866570010a078e57d02",
+ "bundle": "https://clawx.click/evidence/e323-surface-attestation-2026-11-25/",
+ "page": "https://cainstudio.online/e323.html",
+ "verifier_checks": "25/25",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "scope is the current E3xx claim line; legacy E1xx/E2xx claims are not audited here",
+  "record-level: the attestation is a signed measurement of the filesystem at generated_at, not a live re-fetch",
+  "bundle re-verification samples the newest six E3xx bundles, not all of them",
+  "the index/catalog/IP/verifier flags are attested booleans; the published verifier re-checks their arithmetic and the injected defects",
+  "no third-party audit; external reviewer NOT OBTAINED; no model calls",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

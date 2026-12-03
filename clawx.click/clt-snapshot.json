@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.clt.snapshot.v1",
+ "study": "CLT-1",
+ "title": "Cross-lineage discovery transfer: A discovers, a verifier admits, B reproduces and extends",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CROSS_LINEAGE_TRANSFER_PARTIAL",
+ "sealed": true,
+ "seal": "OMEGA-000001342",
+ "seal_number": 1342,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "bf01e5906d48dd292336cf4bf32ad40949dfc64fe36760590150bf13bb12beba",
+ "bundle": "https://clawx.click/evidence/clt-cross-lineage-transfer-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/clt-cross-lineage-transfer-2026-11-30/verify_clt_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:20:45Z",
+ "hypotheses": {
+  "H1_verified_beats_alone": true,
+  "H2_separation": false,
+  "H3_poison_no_gain": true,
+  "H4_verifier_discriminates": true,
+  "H5_persistence": true,
+  "H6_a_retains_own": false,
+  "H7_verification_cost": true
+ },
+ "supported": 5,
+ "total": 7,
+ "summary": {
+  "primary": {
+   "b_alone": 0.744141,
+   "b_verified": 0.946615,
+   "b_trust": 0.759115,
+   "a_solo": 0.734375,
+   "a_own": 0.989583,
+   "a_publish_rate": 0.979167,
+   "honest_admit_rate": 1.0,
+   "poison_admit_rate": 0.0,
+   "persistence_rate": 1.0,
+   "verify_cost_ratio": 0.000733,
+   "n": 48
+  },
+  "replication": {
+   "b_alone": 0.747396,
+   "b_verified": 0.938802,
+   "b_trust": 0.74349,
+   "a_solo": 0.731771,
+   "a_own": 1.0,
+   "a_publish_rate": 1.0,
+   "honest_admit_rate": 1.0,
+   "poison_admit_rate": 0.0,
+   "persistence_rate": 1.0,
+   "verify_cost_ratio": 0.000733,
+   "n": 48
+  }
+ },
+ "finding": "Cross-lineage transfer: A discovers a parity macro, a separate verifier recomputes it, B reproduces it and composes it with its own monotone primitive. B+verified 0.947/0.939 vs B alone 0.744/0.747 (+0.202/+0.191, CONFIRMED); an unverified false macro buys nothing. H2 (>=0.95) and H6 (A always publishes) fail; PARTIAL.",
+ "extra": {
+  "paired": {
+   "primary": {
+    "mean": 0.202474,
+    "sd": 0.083303,
+    "mde80": 0.033686,
+    "ci95": [
+     0.178908,
+     0.22604
+    ],
+    "outcome": "CONFIRMED"
+   },
+   "replication": {
+    "mean": 0.191406,
+    "sd": 0.065622,
+    "mde80": 0.026536,
+    "ci95": [
+     0.172842,
+     0.20997
+    ],
+    "outcome": "CONFIRMED"
+   }
+  },
+  "poison_admitted": [
+   0.0,
+   0.0
+  ],
+  "deviations": "D1 parser fix + D2 persistence predicate; both published in the bundle"
+ },
+ "limits": [
+  "constructed 5-bit boolean functions; one target family; one delta (the structural gap between alphabets)",
+  "A's discovery is a 2-step XOR/AND circuit for parity: bounded enumerative search, not invention of a new primitive",
+  "B's alphabet is monotone by construction, so the separation is structural (parity is not monotone), not a statistical effect",
+  "the verifier is a separate OS process on the same host, not a separate organisation",
+  "the memory is a signed hash-chained JSONL file, not a distributed store",
+  "one host; two salts; no external reviewer; 0 model calls"
+ ]
+}

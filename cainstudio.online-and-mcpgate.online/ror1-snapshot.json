@@ -1,0 +1,250 @@
+{
+ "schema": "cain42.ror1.snapshot.v1",
+ "study": "LEVEL-E-10",
+ "codename": "ROR-1",
+ "title": "The research organism that must cash in a revisited regime",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "primary_gate_passed": false,
+ "primary_gate": "H1 and H2 and H5 and H7 after Holm",
+ "seal": "OMEGA-000001536",
+ "seal_number": 1536,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "94ec4086f9c6d161b76ae18be6d88c3df5189884260ba479f295e1d033fbb956",
+ "bundle": "https://clawx.click/evidence/ror1-research-organism-2026-12-01/",
+ "page": "/ror1.html",
+ "verifier": "https://clawx.click/evidence/ror1-research-organism-2026-12-01/verify_leve10_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T14:53:57Z",
+ "headline": "Meta-research improvement +0.134 (CI +0.098..+0.171, p=2.6e-13) over a compute-matched organism with no memory; successor improvement +0.103 over the frozen procedure; generalization +0.011 on an unseen regime D; compounding generation 5 vs 2 +0.095.",
+ "three_headline_numbers": {
+  "01_meta_research_improvement": {
+   "value": 0.134487,
+   "ci95": [
+    0.097982,
+    0.170991
+   ],
+   "mde80": 0.052187,
+   "p": 2.5841496482301396e-13,
+   "supported": true,
+   "definition": "RECURSIVE minus MATCHED at generation 5, same sealed families"
+  },
+  "02_successor_improvement": {
+   "value": 0.102679,
+   "ci95": [
+    0.064586,
+    0.140771
+   ],
+   "mde80": 0.054457,
+   "p": 6.349592035717066e-08,
+   "supported": true,
+   "definition": "RECURSIVE minus FROZEN at generation 5, same sealed families"
+  },
+  "03_generalization": {
+   "value": 0.010603,
+   "ci95": [
+    -0.023422,
+    0.044628
+   ],
+   "mde80": 0.048642,
+   "p": 0.2706777150959685,
+   "supported": false,
+   "definition": "RECURSIVE minus MATCHED on held-out regime D"
+  }
+ },
+ "hypotheses": {
+  "H1_RECURSIVE_gt_MATCHED": {
+   "mean": 0.134487,
+   "ci95": [
+    0.097982,
+    0.170991
+   ],
+   "mde80": 0.052187,
+   "p": 2.5841496482301396e-13,
+   "wins": 80,
+   "losses": 17,
+   "n": 128,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H2_RECURSIVE_gt_FROZEN": {
+   "mean": 0.102679,
+   "ci95": [
+    0.064586,
+    0.140771
+   ],
+   "mde80": 0.054457,
+   "p": 6.349592035717066e-08,
+   "wins": 75,
+   "losses": 23,
+   "n": 128,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H3_RECURSIVE_gt_RANDOM": {
+   "mean": 0.071429,
+   "ci95": [
+    0.035376,
+    0.107481
+   ],
+   "mde80": 0.05154,
+   "p": 5.153068070593757e-05,
+   "wins": 61,
+   "losses": 24,
+   "n": 128,
+   "supported": true,
+   "supported_holm": false
+  },
+  "H4_RECURSIVE_gt_ABLATION": {
+   "mean": 0.098772,
+   "ci95": [
+    0.061113,
+    0.136431
+   ],
+   "mde80": 0.053837,
+   "p": 1.3686253755458523e-07,
+   "wins": 73,
+   "losses": 24,
+   "n": 128,
+   "supported": true,
+   "supported_holm": false
+  },
+  "H5_COMPOUNDING_gen5_gt_gen2": {
+   "mean": 0.095424,
+   "ci95": [
+    0.057856,
+    0.132992
+   ],
+   "mde80": 0.053707,
+   "p": 3.2042096153826037e-07,
+   "wins": 66,
+   "losses": 26,
+   "n": 128,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H6_RECURSIVE_gt_ADVERSARIAL": {
+   "mean": 0.079241,
+   "ci95": [
+    0.039582,
+    0.1189
+   ],
+   "mde80": 0.056696,
+   "p": 4.497188477695912e-05,
+   "wins": 65,
+   "losses": 29,
+   "n": 128,
+   "supported": true,
+   "supported_holm": false
+  },
+  "H7_GENERALIZATION_heldout": {
+   "mean": 0.010603,
+   "ci95": [
+    -0.023422,
+    0.044628
+   ],
+   "mde80": 0.048642,
+   "p": 0.2706777150959685,
+   "wins": 46,
+   "losses": 41,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  }
+ },
+ "generation_table": {
+  "FROZEN": [
+   0.5893,
+   0.7243,
+   0.6518,
+   0.6021,
+   0.7472,
+   0.6479
+  ],
+  "RANDOM": [
+   0.6021,
+   0.774,
+   0.6702,
+   0.6016,
+   0.7517,
+   0.6791
+  ],
+  "MATCHED": [
+   0.6066,
+   0.7997,
+   0.6423,
+   0.6122,
+   0.7573,
+   0.6161
+  ],
+  "LEARNED": [
+   0.7355,
+   0.6663,
+   0.7249,
+   0.7104,
+   0.6501,
+   0.7673
+  ],
+  "RECURSIVE": [
+   0.6412,
+   0.7042,
+   0.6869,
+   0.7455,
+   0.7528,
+   0.7506
+  ],
+  "ABLATION": [
+   0.6412,
+   0.6663,
+   0.6869,
+   0.6484,
+   0.7712,
+   0.6518
+  ],
+  "ADVERSARIAL": [
+   0.6378,
+   0.7065,
+   0.6791,
+   0.7355,
+   0.7405,
+   0.6713
+  ]
+ },
+ "regime_cycle": [
+  "A",
+  "B",
+  "C",
+  "A",
+  "B",
+  "C"
+ ],
+ "sesoi": 0.05,
+ "sealed_n_per_salt": 64,
+ "generations": 6,
+ "arms": [
+  "FROZEN",
+  "RANDOM",
+  "MATCHED",
+  "LEARNED",
+  "RECURSIVE",
+  "ABLATION",
+  "ADVERSARIAL"
+ ],
+ "seconds": 473.92,
+ "level_e": "NOT ESTABLISHED by this experiment",
+ "limits": [
+  "constructed conjunction-learning world, not a real research field or a language model",
+  "two salts on one host; no third-party audit and no external attestation",
+  "the regime cycle (A,B,C,A,B,C) and the relevance sets are designed by the operator",
+  "the research procedure is chosen from a declared 24-configuration space; it is selected, not invented",
+  "utility is balanced accuracy over 2^12 inputs; a campaign costs 6 labelled rows",
+  "the held-out regime D is a near transfer (same concept family), not a different domain",
+  "the verifier is record-level: it re-checks statistics and balanced accuracy, it does not re-run the secret-salt campaigns",
+  "the evidence key is integrity, not external identity"
+ ],
+ "deviations": [],
+ "next_hypothesis": "If H1 holds but H5 does not, test whether the compounding contrast needs a second within-regime visit before the SESOI is exceeded; if H1 fails, the meta-selector is noise-bound and the prior, not the selector, is the whole effect."
+}

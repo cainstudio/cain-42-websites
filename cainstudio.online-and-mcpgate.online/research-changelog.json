@@ -1,0 +1,134 @@
+{
+ "schema": "cain42.research.changelog.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-12-03T06:15:01Z",
+ "entries": [
+  {
+   "date": "2026-12-01",
+   "experiment_id": "MGT-1",
+   "change": "The materiality gate: was the SESOI boundary a wall, or a question?",
+   "evidence_added": "sealed bundle mgt-materiality-gate-2026-12-01",
+   "verified": "manifest + verifier + seal OMEGA-000001333 (ALLOWED)",
+   "not_verified": "no external reproduction; no independent scientific review",
+   "verdict": "MATERIALITY_GATE_REPAIRED",
+   "limitations": [
+    "constructed single-factor world (SIA-6); the gate is the only thing that changes",
+    "the corrected gate tests H0: delta <= 0 at family-wise alpha and additionally requires the point estimate to meet the SESOI; it does NOT certify delta >= SESOI",
+    "effects at exactly the SESOI pass about half the time by construction (the screen is on a point estimate)",
+    "the gate is evaluated once at the cap, which gives up CTD's early stopping; the cost is measured",
+    "one host; no external reviewer; no third-party audit; engine source withheld from the public bundle"
+   ],
+   "artifact": "https://clawx.click/evidence/mgt-materiality-gate-2026-12-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "experiment_id": "RDL-1",
+   "change": "Does deeper recursion buy anything? The depth ladder of the RSI mechanisms",
+   "evidence_added": "sealed bundle rdl-depth-ladder-2026-12-01",
+   "verified": "manifest + verifier + seal OMEGA-000001338 (ALLOWED)",
+   "not_verified": "no external reproduction; no independent scientific review",
+   "verdict": "DEPTH_SATURATES_AT_LADDER_SIZE",
+   "limitations": [
+    "the ladder is the three mechanisms this line actually discovered; it is not a universal basis",
+    "depth is measured as greedy forward selection on a dev split of the same regime family, so this is near transfer",
+    "depths 4..100 are identity wrappers by construction; the study reports that identity rather than calling it a gain",
+    "constructing 100 functionally distinct levels would require 100 distinct mechanisms, which is not demonstrated",
+    "constructed world; one host; no external reviewer; no third-party audit"
+   ],
+   "artifact": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "experiment_id": "MAL-1",
+   "change": "Mechanism acquisition: can the functional depth be raised by growing the ladder?",
+   "evidence_added": "sealed bundle mal-mechanism-library-2026-12-01",
+   "verified": "manifest + verifier + seal OMEGA-000001345 (ALLOWED)",
+   "not_verified": "no external reproduction; no independent scientific review",
+   "verdict": "MECHANISM_LIBRARY_RAISES_FUNCTIONAL_DEPTH",
+   "limitations": [
+    "the six mechanisms are declared by the operator; the improver selects and verifies, it does not invent a mechanism",
+    "a mechanism's value is measured on held-out worlds of the same regime family (near transfer)",
+    "depths 7..100 are identity wrappers by construction and are reported as such",
+    "the redundancy threshold (0.02) is pre-specified; a smaller threshold would count fewer functional levels",
+    "constructed world; one host; no external reviewer; no third-party audit"
+   ],
+   "artifact": "https://clawx.click/evidence/mal-mechanism-library-2026-12-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "experiment_id": "LRL-1",
+   "change": "The lineage relay: A discovers, the memory carries, B reproduces and builds",
+   "evidence_added": "sealed bundle lrl-lineage-relay-2026-12-01",
+   "verified": "manifest + verifier + seal OMEGA-000001365 (ALLOWED)",
+   "not_verified": "no external reproduction; no independent scientific review",
+   "verdict": "CROSS_LINEAGE_RELAY_SUPPORTED",
+   "limitations": [
+    "constructed boolean functions on 8 inputs; the operator alphabets are declared by the operator",
+    "the search is exact and bounded (depth <= 3); it is not open-ended program synthesis",
+    "the relay is sequential over one shared record; concurrent lineages and conflicts are not tested",
+    "the verifier is a separate code path in the same process, not an independent organisation",
+    "one host; no external reviewer; no third-party audit"
+   ],
+   "artifact": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "experiment_id": "LEV-E1",
+   "change": "Does repairing the evaluation rule produce better subsequent improvements?",
+   "evidence_added": "sealed bundle leve-evaluation-repair-compounding-2026-12-01",
+   "verified": "manifest + verifier + seal OMEGA-000001484 (ALLOWED)",
+   "not_verified": "no external reproduction; no independent scientific review",
+   "verdict": "LEVEL_E_COMPOUNDING_SUPPORTED",
+   "limitations": [
+    "constructed world: the two generations share the SIA-6 single-factor campaign and a designed pair task",
+    "generation 2 is deterministic given the inherited set; no extra search budget is spent there",
+    "the gate decides what to promote, never what may execute",
+    "one host; no external reviewer; no third-party audit"
+   ],
+   "artifact": "https://clawx.click/evidence/leve-evaluation-repair-compounding-2026-12-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "experiment_id": "LEV-E2",
+   "change": "Six generations: does each generation improve the next, and can the order be discovered?",
+   "evidence_added": "sealed bundle leve2-six-generations-2026-12-01",
+   "verified": "manifest + verifier + seal OMEGA-000001508 (ALLOWED)",
+   "not_verified": "no external reproduction; no independent scientific review",
+   "verdict": "NOT_SUPPORTED",
+   "limitations": [
+    "the mechanism library is operator-declared; this measures discovering the ORDER, not inventing mechanisms",
+    "F and G (self-improved / repeatedly self-improved discovery process) are not run: no second-order improver exists in this substrate",
+    "six generations on one constructed world family; a fresh family is not tested",
+    "the endpoint is deterministic given the inherited set; no extra search budget is spent there",
+    "one host; no external reviewer; no independent implementation"
+   ],
+   "artifact": "https://clawx.click/evidence/leve2-six-generations-2026-12-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "experiment_id": "RSI-AUDIT-1",
+   "change": "RSI-AUDIT-1",
+   "evidence_added": "sealed bundle rsi-evidence-audit-2026-12-01",
+   "verified": "manifest + verifier + seal OMEGA-000001495 (ALLOWED)",
+   "not_verified": "no external reproduction; no independent scientific review",
+   "verdict": null,
+   "limitations": null,
+   "artifact": "https://clawx.click/evidence/rsi-evidence-audit-2026-12-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "experiment_id": "OEL-4-PILOT",
+   "change": "grammar-free joint identification pilot",
+   "evidence_added": "artifacts/oel4/OEL4_PILOT_FINDING.json",
+   "verified": "nothing (unsealed)",
+   "not_verified": "preregistration, power, external review",
+   "verdict": "NO_GENERAL_ADVANTAGE_OBSERVED (pilot, unsealed)",
+   "limitations": [
+    "it does not overturn OEL-3's sealed result inside its declared families",
+    "it is unsealed and has no verdict",
+    "3 worlds per family and 2 salts is not powered"
+   ],
+   "artifact": null
+  }
+ ]
+}

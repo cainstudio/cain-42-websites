@@ -1,0 +1,95 @@
+#rsi-proof{
+  --rp-bg:#060a17; --rp-panel:#0c1730; --rp-gold:#f7c948; --rp-dim:#a9b4c9; --rp-line:#1b2740;
+  background:var(--rp-bg); color:#e8eefc; padding:28px 0 34px;
+  border-bottom:1px solid var(--rp-line);
+  font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+#rsi-proof .rp-w{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+#rsi-proof .rp-kicker{margin:0 0 6px;color:var(--rp-gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+#rsi-proof h2{margin:0 0 10px;font-size:clamp(20px,2.6vw,30px);line-height:1.2;color:#fff}
+#rsi-proof .rp-lead{margin:0 0 18px;max-width:920px;color:var(--rp-dim)}
+#rsi-proof .rp-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+#rsi-proof .rp-card{display:block;padding:14px 16px;border:1px solid var(--rp-line);border-radius:12px;background:var(--rp-panel);text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+#rsi-proof .rp-card:hover,#rsi-proof .rp-card:focus-visible{border-color:var(--rp-gold);transform:translateY(-1px);outline:none}
+#rsi-proof .rp-card b{display:block;color:#fff;font-size:13px;letter-spacing:.02em}
+#rsi-proof .rp-num{display:block;margin:6px 0 4px;color:var(--rp-gold);font-weight:900;font-size:22px;font-variant-numeric:tabular-nums}
+#rsi-proof .rp-sub{display:block;color:var(--rp-dim);font-size:12.5px;line-height:1.45}
+#rsi-proof .rp-status{margin:16px 0 0;color:var(--rp-dim);font-size:13px}
+#rsi-proof .rp-status b{color:#fca5a5}
+#rsi-proof .rp-verify{color:var(--rp-gold);font-weight:800;text-decoration:none}
+#rsi-proof .rp-verify:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){#rsi-proof .rp-card{transition:none}}
+
+/* Compact wins strip inside the AGI–RSI portal (server-rendered). */
+.cp-wins{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px}
+.cp-wins a{display:inline-flex;align-items:baseline;gap:6px;padding:5px 10px;border:1px solid #1b2740;border-radius:999px;background:#0c1730;color:#e8eefc;text-decoration:none;font:12.5px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.cp-wins a b{color:#f7c948;font-variant-numeric:tabular-nums}
+.cp-wins a:hover,.cp-wins a:focus-visible{border-color:#f7c948;outline:none}
+.cp-wins .cp-wins-all{border-color:#f7c948;color:#f7c948;font-weight:800}
+
+/* 15-win grid inside the portal: first thing a visitor sees. */
+.cp-wins-block{margin:12px 0 6px}
+.cp-wins-h{margin:0 0 8px;color:#f7c948;font-weight:900;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase}
+.cp-wins-grid{display:grid;gap:7px;grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}
+.cp-win{display:block;padding:8px 10px;border:1px solid #1b2740;border-radius:10px;background:#0c1730;text-decoration:none;color:#e8eefc}
+.cp-win b{display:block;color:#f7c948;font-size:16px;font-variant-numeric:tabular-nums;line-height:1.15}
+.cp-win span{display:block;color:#a9b4c9;font-size:11.5px;line-height:1.35;margin-top:2px}
+.cp-win:hover,.cp-win:focus-visible{border-color:#f7c948;outline:none}
+.cp-wins-foot{margin:8px 0 0;color:#a9b4c9;font-size:12px}
+.cp-wins-foot a{color:#f7c948;font-weight:800;text-decoration:none}
+
+/* 2026-11-29 (owner): the portal is the homepage. Give it room: full-bleed width,
+   larger type, breathing cards — about three quarters of the first screens. */
+#cain-portal{padding:clamp(24px,3.4vw,56px) clamp(16px,3vw,48px);min-height:75vh}
+#cain-portal .cp-w{max-width:1760px;width:100%}
+#cain-portal .cp-h{font-size:clamp(30px,4.6vw,60px);margin:10px 0 10px}
+#cain-portal .cp-sub{max-width:1400px;font-size:clamp(15px,1.6vw,18px)}
+#cain-portal .cp-about{max-width:1500px}
+#cain-portal .cp-about-body p{max-width:1320px}
+.cp-wins-block{margin:18px 0 10px;min-height:75vh;display:flex;flex-direction:column}
+.cp-wins-h{font-size:16px;letter-spacing:.07em}
+.cp-wins-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));grid-auto-rows:1fr;align-content:stretch;gap:18px;flex:1 1 auto}
+.cp-win{padding:20px 22px;min-height:128px;display:flex;flex-direction:column;justify-content:center;border-radius:16px}
+.cp-win b{font-size:27px;line-height:1.1}
+.cp-win span{font-size:14.5px;margin-top:5px}
+.cp-wins-foot{font-size:13.5px;margin-top:14px}
+@media (max-width:700px){
+  #cain-portal{min-height:auto;padding:18px 14px}
+  .cp-wins-block{min-height:auto}
+  .cp-wins-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .cp-win{min-height:88px;padding:12px 12px}
+  .cp-win b{font-size:19px}
+  .cp-win span{font-size:12px}
+}
+
+/* Rank badge: qualified, in-sentence, links to the published index. */
+.cp-rank{display:block;margin:10px 0 6px;padding:10px 14px;border:1px solid #f7c948;border-radius:10px;background:#140f02;color:#f7c948;text-decoration:none;font:13.5px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.cp-rank b{font-size:15px}
+.cp-rank:hover,.cp-rank:focus-visible{background:#1a1405;outline:none}
+.rp-rank{display:inline-block;margin:0 0 10px;padding:8px 12px;border:1px solid #f7c948;border-radius:999px;color:#f7c948;font-size:13px;font-weight:800;text-decoration:none}
+.rp-rank:hover{background:#140f02}
+.ri-entry{margin:0;padding:14px 16px;border-left:3px solid #f7c948;background:#0c1730;color:#e8eefc;font:14.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ri-entry h2{margin:0 0 8px;font-size:18px;color:#f7c948}
+.ri-entry a{color:#f7c948}
+
+#rsi-proof .rp-statement{margin:0 0 14px;font-size:clamp(19px,2.7vw,29px);line-height:1.28;font-weight:600;color:#eef4ff;letter-spacing:-.01em}
+#rsi-proof .rp-statement b{color:#f7c948}
+@media(max-width:640px){#rsi-proof .rp-statement{font-size:19px;line-height:1.35}}
+
+#rsi-proof .rp-statement2{margin:0 0 16px;font-size:clamp(15px,1.8vw,18px);line-height:1.5;color:#c3d2ea;max-width:1000px}
+#rsi-proof .rp-statement2 b{color:#f7c948}
+
+#rsi-proof .rp-statement3{margin:0 0 14px;font-size:clamp(16px,2vw,20px);line-height:1.45;color:#dfe8f6;max-width:1050px;border-left:3px solid #f7c948;padding-left:14px}
+#rsi-proof .rp-statement3 b{color:#f7c948}
+
+#rsi-proof .rp-hero{margin:0 0 12px;font-size:clamp(24px,4vw,42px);line-height:1.15;font-weight:750;letter-spacing:-.02em;color:#eef4ff}
+#rsi-proof .rp-hero b{color:#f7c948}
+@media(max-width:640px){#rsi-proof .rp-hero{font-size:24px}}
+
+#rsi-proof .rp-more{margin:0 0 14px;font-size:14px}
+#rsi-proof .rp-more a{color:#f7c948;text-decoration:none;font-weight:600}
+#rsi-proof .rp-more a:hover{text-decoration:underline}
+
+#rsi-proof .rp-hero2{margin:0 0 12px;font-size:clamp(14px,1.7vw,17px);line-height:1.5;color:#c3d2ea;max-width:1050px}
+#rsi-proof .rp-hero2 b{color:#f7c948}
+#rsi-proof .rp-hero2 a{color:#8fb6f5}

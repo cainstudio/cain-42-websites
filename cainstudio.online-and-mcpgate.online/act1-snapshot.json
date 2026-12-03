@@ -1,0 +1,29 @@
+{
+ "admitted": false,
+ "best_single_literal_f1": 0.1399,
+ "evidence": "https://clawx.click/evidence/act1-real-activation-2026-11-29/",
+ "external_review": "NOT_OBTAINED",
+ "f1_floor": 0.2,
+ "independent_reproductions": 0,
+ "limits": [
+  "This host's production traffic, not customer data.",
+  "One temporal split; ~6% positive class; F1 reported.",
+  "Capability refused by its own gate and not applied.",
+  "In-process MCPGate boundary on loopback."
+ ],
+ "merkle_root": "b7e02babb09d800ff57fa70c83b91c9693bf3c904143be4b7e6d9f8fc9166674",
+ "model_calls": 0,
+ "rows": {
+  "sealed": 40000,
+  "train": 60000,
+  "verify": 20000
+ },
+ "schema": "cain42.act1.snapshot.v1",
+ "seal": "OMEGA-000000951",
+ "sealed_if_forced_f1": 0.1943,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "ACT-1",
+ "title": "Activation of a sealed capability on real production traffic",
+ "verdict": "ACTIVATION_NOT_SUPPORTED",
+ "verify_f1": 0.1913
+}

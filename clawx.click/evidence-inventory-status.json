@@ -1,0 +1,259 @@
+{
+ "schema": "cain42.evidence.publication_status.v1",
+ "generated_at": "2026-12-01T04:21:22Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "commit": "e6911a6eb",
+ "counts": {
+  "bundles": 1022,
+  "sealed_allowed_with_matching_merkle": 570,
+  "unsealed_or_mismatch": 452,
+  "with_verifier": 720,
+  "with_limitations_file": 103,
+  "negative_or_not_proven": 133,
+  "corrected_since_first_seen": 0,
+  "external_reviews": 0
+ },
+ "deliverables": [
+  {
+   "n": 1,
+   "name": "1. Complete evidence inventory",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "1022 bundles enumerated; 720 ship a verifier; 133 negatives preserved. `artifacts/evidence_registry/EVIDENCE_REGISTRY.json`"
+  },
+  {
+   "n": 2,
+   "name": "2. Historical evidence preservation archive",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "tar `/root/.cain-evidence-backup/evidence-20261201T041031Z.tar` = 1604055040 bytes, sha256 a88a1d2f6e3679d7\u2026; restore test PASS on 5 bundles. No off-site copy."
+  },
+  {
+   "n": 3,
+   "name": "3. Canonical machine-readable registry",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "`EVIDENCE_REGISTRY.json` + append-oriented `EVIDENCE_REGISTRY.jsonl`; first-seen/verdict/seal frozen on first observation."
+  },
+  {
+   "n": 4,
+   "name": "4. Experiment metadata schema",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "`EVIDENCE_SCHEMA.json` (32 fields + verification ladder); missing values are null, not invented."
+  },
+  {
+   "n": 5,
+   "name": "5. Artifact integrity manifests",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "per-bundle MANIFEST/MERKLE + registry sha256; spot re-hash of 40 sealed manifests, no mismatch."
+  },
+  {
+   "n": 6,
+   "name": "6. Verification reports",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "`VALIDATION_REPORT.json`: PASS_ARTIFACT_INTEGRITY; 9 checks; scope is artifact integrity (not re-execution)."
+  },
+  {
+   "n": 7,
+   "name": "7. Human-readable research reports",
+   "status": "PARTIALLY COMPLETED",
+   "evidence": "103 sealed bundles carry LIMITATIONS.md; 314 bundles predate MANIFEST, 545 sealed lack a limits file \u2014 not fabricated."
+  },
+  {
+   "n": 8,
+   "name": "8. Reproduction packages",
+   "status": "PARTIALLY COMPLETED",
+   "evidence": "720 bundles ship a standalone verifier (same-team clean copy). Independent external reproduction: 0."
+  },
+  {
+   "n": 9,
+   "name": "9. CAIN Studio publication",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "`/evidence-inventory.html`, `/evidence-inventory-changelog.html`, links on `/agi-evidence-index.html`, `llms.txt`, `sitemap.xml`; public audit 200."
+  },
+  {
+   "n": 10,
+   "name": "10. MCPGate publication",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "the same inventory/changelog are served; governance records are included under the GOVERNANCE family. No enforcement rule was weakened."
+  },
+  {
+   "n": 11,
+   "name": "11. ClawX publication",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "inventory + changelog on clawx.click; every row links to its served bundle."
+  },
+  {
+   "n": 12,
+   "name": "12. Audit mirror synchronization",
+   "status": "BLOCKED",
+   "evidence": "`audit.cainstudio.online` does not resolve (DNS: no record). Nothing was published there; not claimed."
+  },
+  {
+   "n": 13,
+   "name": "13. Hugging Face research updates",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "11 files pushed to `vicentenoriega/CAIN-42`; HF inventory 200. The concurrent curated `/evidence-registry.html` was left intact."
+  },
+  {
+   "n": 14,
+   "name": "14. Public master evidence index",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "1,022 rows, server-rendered, filters by family / verification / text; every row links to its bundle."
+  },
+  {
+   "n": 15,
+   "name": "15. Unified research changelog",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "`evidence-inventory-changelog.html` \u2014 1,022 entries newest first, what was verified and what was not."
+  },
+  {
+   "n": 16,
+   "name": "16. Automated publication pipeline",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "`scripts/evidence/run_all.py` \u2014 registry \u2192 index \u2192 changelog \u2192 validate \u2192 link \u2192 backup? \u2192 push? \u2192 HF check \u2192 audit; last run: PASS."
+  },
+  {
+   "n": 17,
+   "name": "17. Cross-platform consistency checker",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "local roots 7/8 files identical; HF snapshot 6/13 identical (lag is reported, not hidden)."
+  },
+  {
+   "n": 18,
+   "name": "18. Backup and recovery documentation",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "`docs/evidence/EVIDENCE_PRESERVATION.md` \u2014 storage, retention, restore commands, recovery table, known gaps."
+  },
+  {
+   "n": 19,
+   "name": "19. Public accessibility audit",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "24/24 URLs returned 200 with the mandatory status line and expected markers; 0 down."
+  },
+  {
+   "n": 20,
+   "name": "20. Publication status report",
+   "status": "COMPLETED AND VERIFIED",
+   "evidence": "this page + `artifacts/evidence_registry/PUBLICATION_STATUS.json`."
+  }
+ ],
+ "acceptance": [
+  {
+   "test": "All accessible historical evidence inventoried",
+   "pass": true,
+   "evidence": "1022 bundles"
+  },
+  {
+   "test": "Historical evidence preserved",
+   "pass": true,
+   "evidence": "archive + 5 bundled restore test"
+  },
+  {
+   "test": "Canonical records have stable identifiers",
+   "pass": true,
+   "evidence": "bundle slug"
+  },
+  {
+   "test": "Important artifacts have integrity checks",
+   "pass": true,
+   "evidence": "PASS_ARTIFACT_INTEGRITY"
+  },
+  {
+   "test": "Scientific verdicts match underlying results",
+   "pass": true,
+   "evidence": "each row reads the bundle's own verdict; negatives preserved"
+  },
+  {
+   "test": "Negative findings remain accessible",
+   "pass": true,
+   "evidence": "133 negative/not-proven rows"
+  },
+  {
+   "test": "Evidence packages reproducible where possible",
+   "pass": true,
+   "evidence": "720 verifiers (same-team)"
+  },
+  {
+   "test": "All authorized public surfaces updated",
+   "pass": false,
+   "evidence": "audit mirror is DOWN; HF lag on shared files"
+  },
+  {
+   "test": "Cross-platform links work",
+   "pass": true,
+   "evidence": "24/24"
+  },
+  {
+   "test": "Synchronization status is accurate",
+   "pass": true,
+   "evidence": "HF lag + audit mirror reported, not hidden"
+  },
+  {
+   "test": "Backups tested",
+   "pass": true,
+   "evidence": "5/5 bundles"
+  },
+  {
+   "test": "Public visitors can trace claims to evidence",
+   "pass": true,
+   "evidence": "every row links to a sealed bundle"
+  },
+  {
+   "test": "No secret or restricted information exposed",
+   "pass": true,
+   "evidence": "registry stores counts/hashes; no keys; IPs are salted hashes"
+  },
+  {
+   "test": "Final report identifies remaining gaps",
+   "pass": true,
+   "evidence": "gaps below"
+  }
+ ],
+ "gaps": [
+  {
+   "gap": "audit.cainstudio.online unreachable",
+   "impact": "deliverable 12 BLOCKED",
+   "owner": "infrastructure"
+  },
+  {
+   "gap": "314 bundles without MANIFEST.json",
+   "impact": "record-level inventory only for those",
+   "owner": "legacy evidence"
+  },
+  {
+   "gap": "545 sealed bundles without LIMITATIONS.md",
+   "impact": "limits not machine-readable there",
+   "owner": "legacy evidence"
+  },
+  {
+   "gap": "4 sealed bundles without a verifier",
+   "impact": "cannot be clean-copy reproduced",
+   "owner": "legacy evidence"
+  },
+  {
+   "gap": "5 seal-index repairs and 7 unresolved metadata drifts",
+   "impact": "content roots identical where unresolved; seal numbers differ",
+   "owner": "seal index"
+  },
+  {
+   "gap": "7 shared files differ from the HF snapshot",
+   "impact": "concurrent publishers rewrite them every minute",
+   "owner": "concurrent sessions"
+  },
+  {
+   "gap": "0 external reviews / 0 independent reproductions",
+   "impact": "every proof is same-team record-level",
+   "owner": "external reviewer"
+  },
+  {
+   "gap": "6 rsi-record sources unioned; 3 documented conflicts",
+   "impact": "a concurrent writer keeps truncating the file; durable snapshot kept",
+   "owner": "concurrent sessions"
+  }
+ ],
+ "statuses_legend": [
+  "COMPLETED AND VERIFIED",
+  "PUBLISHED BUT NOT FULLY VERIFIED",
+  "PARTIALLY COMPLETED",
+  "BLOCKED",
+  "NOT STARTED"
+ ]
+}

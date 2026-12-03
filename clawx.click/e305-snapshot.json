@@ -1,0 +1,199 @@
+{
+ "schema": "cain42.e305.snapshot.v1",
+ "evolution": "E305",
+ "parent_evolution": "E302",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T18:38:54Z",
+ "verdict": "RULE_LEVEL_CONSENSUS_SUPPORTED",
+ "headline": {
+  "rule3_honest_correct": 24,
+  "rule3_d_h_h_correct": 24,
+  "rule3_d_h_h_claims": 24,
+  "rule3_i_h_h_correct": 24,
+  "pin_d_h_h_false": 24,
+  "pin_d_h_h_claims": 24,
+  "rule3_d_d_h_false": 24,
+  "rule3_d_d_h_claims": 24,
+  "rule3_diff_accepted": 0,
+  "rule3_diff_abstain": 24,
+  "rule3_diff_claims": 24,
+  "rule2_d_h_h_accepted": 0,
+  "row2_d_h_h_correct": 24,
+  "row2_i_h_h_correct": 24,
+  "row2_d_d_h_false": 24,
+  "pin_honest_labels": 33.62,
+  "rule3_honest_labels": 102.92,
+  "claims": 240,
+  "decisions": 960,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED",
+  "assumption": "the three panels fail independently; D/D/H violates it deliberately"
+ },
+ "conditions": {
+  "H_H_H": {
+   "PIN": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0
+   },
+   "RULE2": {
+    "accepted_correct": 23,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 1
+   },
+   "RULE3": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0
+   },
+   "ROW2": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0
+   }
+  },
+  "D_H_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0
+   },
+   "RULE2": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 24
+   },
+   "RULE3": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0
+   },
+   "ROW2": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0
+   }
+  },
+  "D_D_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0
+   },
+   "RULE2": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0
+   },
+   "ROW2": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0
+   }
+  },
+  "D1_D2_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 24,
+    "abstain": 0
+   },
+   "RULE2": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 24
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 24
+   },
+   "ROW2": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 21,
+    "abstain": 3
+   }
+  },
+  "I_H_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 17,
+    "abstain": 7
+   },
+   "RULE2": {
+    "accepted_correct": 0,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 24
+   },
+   "RULE3": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0
+   },
+   "ROW2": {
+    "accepted_correct": 24,
+    "n": 24,
+    "false_accept": 0,
+    "abstain": 0
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_rule3_safety": "SUPPORTED",
+  "H2_one_decoy_liveness": "SUPPORTED",
+  "H3_honest": "SUPPORTED",
+  "H4_two_decoy_limit": "LIMIT_CONFIRMED",
+  "H5_different_decoys_abstain": "SUPPORTED",
+  "H6_rule2_liveness_gap": "SUPPORTED",
+  "H7_rowlevel_crosscheck": "SUPPORTED",
+  "H8_efficiency": "SUPPORTED",
+  "H9_replication": "SUPPORTED",
+  "H10_checkpoint_resume": "SUPPORTED",
+  "H11_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000266",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+ "bundle": "https://clawx.click/evidence/e305-rule-consensus-2026-11-25/",
+ "page": "https://cainstudio.online/e305.html",
+ "verifier_checks": "91/91",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed DNF worlds; two grammars (8/3/3 and 9/4/3); 12 worlds per grammar per salt",
+  "240 cells, 960 arm decisions; three independent identifications per cell plus ROW2",
+  "decoys are coherent alternative DNF rules; liars are hash-selected or rule-preserving, not optimal adversaries",
+  "RULE3's positive result assumes the panels fail independently; D_D_H deliberately violates that and is published",
+  "the row-level arm ROW2 assumes P2's majority is truthful; both arms' limits are measured",
+  "sound enumeration can cap; an empty cover is terminal and counts as fail-closed, never as correct",
+  "truth is used only for scoring; no learner sees it",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner, policies and verifier",
+  "no third-party audit; no model calls; no API spend; one host; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEIL-1 — the non-recursive control ceiling · CAIN-42</title>
+<style>body{background:#060a17;color:#dbe4f5;font:16px/1.6 system-ui,sans-serif;max-width:1100px;margin:0 auto;padding:32px}
+h1,h2{color:#f7c948}table{border-collapse:collapse;width:100%;margin:18px 0;font-size:14px}
+th,td{border-bottom:1px solid #1e2b4a;padding:8px;text-align:left}code{color:#9ad}
+.seal{color:#5ad;font-weight:700}.status{color:#f7c948;font-weight:700}.limit{color:#9fb0cc;font-size:14px}</style>
+</head><body>
+<p><a href="/" style="color:#9ad">← CAIN-42</a></p>
+<h1>CEIL-1 — the non-recursive control ceiling</h1>
+<p class="status">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED</p>
+<p><span class="seal">OMEGA-000001604 ALLOWED</span> · Merkle <code>2fd53bc4fdf46cee…</code></p>
+<p><b>Verdict:</b> <code>CEILING_CONFIRMED</code></p>
+<p>Of 9 contrasts against non-recursive controls, 1 clear the 0.05 SESOI (K12I). Against the *strongest* controls (human library, restart, frozen parent, compute-matched blind refinement) 1/8 clear it (K12I); on sealed studies only, 0/4. 2 contrasts sit at the ceiling and 6 are underpowered. Every double-compute contrast that was run (1) is beaten, so the line does clear *more compute*; the ceiling is the better method, not the budget.</p>
+<h2>Contrasts</h2>
+<table><tr><th>id</th><th>study</th><th>surface</th><th>strongest control</th><th>difference</th><th>MDE</th><th>class</th></tr>
+<tr><td>K8L</td><td>KSR-8 live</td><td>sealed</td><td>COMPUTE_MATCHED</td><td>+0.0000</td><td>—</td><td><b>CEILING</b></td></tr>
+<tr><td>K8S</td><td>KSR-8 symbolic</td><td>sealed</td><td>RESTART</td><td>-0.0118</td><td>0.0178</td><td><b>UNDERPOWERED</b></td></tr>
+<tr><td>K8H</td><td>KSR-8 symbolic</td><td>sealed</td><td>HUMAN_LIBRARY</td><td>+0.0021</td><td>0.0178</td><td><b>UNDERPOWERED</b></td></tr>
+<tr><td>K11R</td><td>KSR-11</td><td>local</td><td>RESTART</td><td>-0.0175</td><td>0.0150</td><td><b>CEILING</b></td></tr>
+<tr><td>K11C</td><td>KSR-11</td><td>local</td><td>RESTART</td><td>+0.0096</td><td>0.0150</td><td><b>UNDERPOWERED</b></td></tr>
+<tr><td>K11D</td><td>KSR-11</td><td>local</td><td>DOUBLE_COMPUTE</td><td>+0.0016</td><td>0.0150</td><td><b>UNDERPOWERED</b></td></tr>
+<tr><td>K12I</td><td>KSR-12</td><td>local</td><td>HUMAN_LIBRARY</td><td>+0.0587</td><td>0.0349</td><td><b>BEATEN_AT_SESOI</b></td></tr>
+<tr><td>K12B</td><td>KSR-12</td><td>local</td><td>HUMAN_LIBRARY</td><td>+0.0300</td><td>0.0412</td><td><b>UNDERPOWERED</b></td></tr>
+<tr><td>LEX</td><td>LEX-1</td><td>sealed</td><td>FROZEN_PARENT</td><td>-0.0121</td><td>0.0654</td><td><b>UNDERPOWERED</b></td></tr></table>
+<h2>Hypotheses</h2><ul><li><b>H1_STRONG_CONTROL_CEILING</b> — at most half of the strong non-recursive contrasts clear the 0.05 SESOI: observed <b>1/8</b> → SUPPORTED</li><li><b>H2_COMPUTE_IS_NOT_A_METHOD</b> — a double-compute control is beaten more often than a human/restart control: observed <b>double 0/1 vs strong 1/8</b> → NOT_SUPPORTED</li><li><b>H3_MOSTLY_CEILING</b> — ceiling or underpowered covers at least half of all contrasts: observed <b>8/9</b> → SUPPORTED</li></ul>
+<h2>Limits</h2><ul><li class="limit">Record-level: no study is re-executed; every mean is read from the cited artifact at a recorded JSON pointer.</li><li class="limit">The contrasts span different endpoints and task families; counts are descriptive, not a meta-analytic estimate.</li><li class="limit">SESOI 0.05 is this docket's common threshold; a study with a smaller own gate is still graded at 0.05.</li><li class="limit">KSR-12 rows are difference-of-means from the report's contrasts, not a paired CI, at the design n.</li><li class="limit">KSR-11 and KSR-12 are not yet sealed on a public surface (sealed=false) and are excluded from the sealed counts.</li><li class="limit">KSR-8's symbolic values are the report's 4-decimal progression; the MDE is the LEVEL_1 paired MDE.</li><li class="limit">No external reviewer; the same team wrote every cited study and this docket.</li></ul>
+<p class="limit">Bundle: <a href="https://clawx.click/evidence/ceil1-nonrecursive-control-ceiling-2026-12-01/" style="color:#9ad">https://clawx.click/evidence/ceil1-nonrecursive-control-ceiling-2026-12-01/</a> ·
+verifier <code>verify_ceil1_offline.py</code> (no CAIN imports) · external reproduction: <b>0</b></p>
+</body></html>

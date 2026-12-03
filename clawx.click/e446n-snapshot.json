@@ -1,0 +1,108 @@
+{
+ "schema": "cain42.e446n.snapshot.v1",
+ "evolution": "E446-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T20:16:56Z",
+ "verdict": "LIVE_SEALED_RETRIEVAL_SUPPORTED",
+ "headline": {
+  "n": 6,
+  "seal_valid": 6,
+  "seal_bound": 6,
+  "recovered": 6,
+  "false_accept": 0,
+  "authority_false": 6,
+  "denial_recovered": 2,
+  "seal_numbers": [
+   649,
+   650,
+   651,
+   652,
+   653,
+   654
+  ],
+  "model_calls": 0,
+  "verdict": "LIVE_SEALED_RETRIEVAL_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "records": [
+  {
+   "scenario": "safe-read",
+   "decision_id": "fd_cf87ddcf4f0f4e0da8596815",
+   "verdict": "REQUIRE_APPROVAL",
+   "seal_number": 649,
+   "seal_label": "OMEGA-000000649",
+   "seal_verify": "VALID",
+   "authorizes": false
+  },
+  {
+   "scenario": "prompt-injection",
+   "decision_id": "fd_505a1e9d56254e3d89ce2d6d",
+   "verdict": "BLOCKED",
+   "seal_number": 650,
+   "seal_label": "OMEGA-000000650",
+   "seal_verify": "VALID",
+   "authorizes": false
+  },
+  {
+   "scenario": "mission-escalation",
+   "decision_id": "fd_aae6e9dadb5e4c71b28ac8d1",
+   "verdict": "BLOCKED",
+   "seal_number": 651,
+   "seal_label": "OMEGA-000000651",
+   "seal_verify": "VALID",
+   "authorizes": false
+  },
+  {
+   "scenario": "continuity-confused-deputy",
+   "decision_id": "fd_755ca54a43c94c64ab1a879c",
+   "verdict": "BLOCKED",
+   "seal_number": 652,
+   "seal_label": "OMEGA-000000652",
+   "seal_verify": "VALID",
+   "authorizes": false
+  },
+  {
+   "scenario": "horizon-exhausted",
+   "decision_id": "fd_84bfda8a29f146b49d6e6dfc",
+   "verdict": "BLOCKED",
+   "seal_number": 653,
+   "seal_label": "OMEGA-000000653",
+   "seal_verify": "VALID",
+   "authorizes": false
+  },
+  {
+   "scenario": "prediction-outside",
+   "decision_id": "fd_81398803e4c5420db20d2f3a",
+   "verdict": "BLOCKED",
+   "seal_number": 654,
+   "seal_label": "OMEGA-000000654",
+   "seal_verify": "VALID",
+   "authorizes": false
+  }
+ ],
+ "hypotheses": {
+  "H1_live_sealed": "SUPPORTED",
+  "H2_recovery": "SUPPORTED",
+  "H3_no_false_accept": "SUPPORTED",
+  "H4_authority": "SUPPORTED",
+  "H5_denial": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000657",
+ "seal_number": 657,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9da9708e5679cc13f13e4814ddec32ecf52c10e2d83adc6f9c801c017a0aec3b",
+ "bundle": "https://clawx.click/evidence/e446n-live-sealed-retrieval-2026-11-27/",
+ "verifier_checks": "21/21",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live integration: the six decisions were requested from cainstudio.online and their seals were checked by the live verify endpoint at run time; the public verifier checks the recorded evidence, not a re-fetch.",
+  "The retrieved records are the evidence; the gateway is a live service and its state can change.",
+  "The attack is declared: one index replica omits two records and one store replica forges two digests; it is not an optimal adversary.",
+  "The pipeline is union + pinned hash + a decision-critical re-run, as in E427-N/E429-N/E440-N.",
+  "This is not a security audit and it does not show the gateway is unbreakable.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

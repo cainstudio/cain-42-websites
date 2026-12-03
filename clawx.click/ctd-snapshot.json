@@ -1,0 +1,183 @@
+{
+ "schema": "cain42.ctd.snapshot.v1",
+ "study": "CTD",
+ "title": "Confirm-to-decide: the confirmation protocol, not the estimator, was the ceiling",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CONFIRMATION_PROTOCOL_REPAIRED",
+ "seal": "OMEGA-000001035",
+ "seal_number": 1035,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "724fba03cd478182885297a3f904ee98ceeb0719d3980c2d7dc5075a4765dd29",
+ "bundle": "https://clawx.click/evidence/ctd-confirm-to-decide-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/ctd-confirm-to-decide-2026-11-30/verify_ctd_offline.py",
+ "verifier_checks": "{\n \"checks\": 30,\n \"passed\": 30,\n \"failed\": [],\n \"verdict\": \"CONFIRMATION_PROTOCOL_REPAIRED\"\n}",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T17:06:29Z",
+ "headline": {
+  "mean_true": {
+   "74dcc78deaf9170fdfb2852550cc1067": {
+    "ctd": 2.325,
+    "oracle": 3.0,
+    "sia6": 2.1806,
+    "split": 1.8222
+   },
+   "b4d4f9618ef24e5f18b8a17208d17ede": {
+    "ctd": 2.3,
+    "oracle": 3.0,
+    "sia6": 2.1167,
+    "split": 1.7139
+   }
+  },
+  "mean_budget": {
+   "74dcc78deaf9170fdfb2852550cc1067": {
+    "ctd": 4068.56,
+    "oracle": 0.0,
+    "sia6": 4800.0,
+    "split": 4800.0
+   },
+   "b4d4f9618ef24e5f18b8a17208d17ede": {
+    "ctd": 4091.59,
+    "oracle": 0.0,
+    "sia6": 4800.0,
+    "split": 4800.0
+   }
+  },
+  "by_loading": {
+   "74dcc78deaf9170fdfb2852550cc1067": {
+    "homog": {
+     "ctd": 2.4,
+     "oracle": 3.0,
+     "sia6": 2.3583,
+     "split": 1.8333
+    },
+    "mild": {
+     "ctd": 2.2833,
+     "oracle": 3.0,
+     "sia6": 2.2,
+     "split": 1.8333
+    },
+    "strong": {
+     "ctd": 2.2917,
+     "oracle": 3.0,
+     "sia6": 1.9833,
+     "split": 1.8
+    }
+   },
+   "b4d4f9618ef24e5f18b8a17208d17ede": {
+    "homog": {
+     "ctd": 2.325,
+     "oracle": 3.0,
+     "sia6": 2.0667,
+     "split": 1.7917
+    },
+    "mild": {
+     "ctd": 2.3,
+     "oracle": 3.0,
+     "sia6": 2.125,
+     "split": 1.7333
+    },
+    "strong": {
+     "ctd": 2.275,
+     "oracle": 3.0,
+     "sia6": 2.1583,
+     "split": 1.6167
+    }
+   }
+  },
+  "null_false": {
+   "74dcc78deaf9170fdfb2852550cc1067": {
+    "ctd": 0.0,
+    "oracle": 0.0,
+    "sia6": 0.0056,
+    "split": 0.0
+   },
+   "b4d4f9618ef24e5f18b8a17208d17ede": {
+    "ctd": 0.0,
+    "oracle": 0.0,
+    "sia6": 0.0,
+    "split": 0.0
+   }
+  },
+  "noshock": {
+   "74dcc78deaf9170fdfb2852550cc1067": {
+    "ctd": 2.1667,
+    "oracle": 3.0,
+    "sia6": 1.9333,
+    "split": 1.2667
+   },
+   "b4d4f9618ef24e5f18b8a17208d17ede": {
+    "ctd": 2.1833,
+    "oracle": 3.0,
+    "sia6": 1.9333,
+    "split": 1.3667
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_confirm_to_decide_beats_the_fixed_split": true,
+  "H2_ctd_repairs_the_end_to_end_negative": true,
+  "H3_no_inflation_of_false_promotions": true,
+  "H4_ctd_respects_the_cap": true,
+  "H5_the_fixed_split_loses_under_strong_loadings": true,
+  "H6_no_harm_without_a_shock": true,
+  "H7_replication": true
+ },
+ "hypotheses_supported": 7,
+ "hypotheses_total": 7,
+ "decidability": {
+  "74dcc78deaf9170fdfb2852550cc1067|ctd_vs_sia6": [
+   "CONFIRMED",
+   0.1444,
+   0.1141,
+   360
+  ],
+  "74dcc78deaf9170fdfb2852550cc1067|ctd_vs_split": [
+   "CONFIRMED",
+   0.5028,
+   0.1022,
+   360
+  ],
+  "74dcc78deaf9170fdfb2852550cc1067|split_vs_sia6_strong": [
+   "NEGATIVE",
+   -0.1833,
+   0.2148,
+   120
+  ],
+  "b4d4f9618ef24e5f18b8a17208d17ede|ctd_vs_sia6": [
+   "CONFIRMED",
+   0.1833,
+   0.1124,
+   360
+  ],
+  "b4d4f9618ef24e5f18b8a17208d17ede|ctd_vs_split": [
+   "CONFIRMED",
+   0.5861,
+   0.1117,
+   360
+  ],
+  "b4d4f9618ef24e5f18b8a17208d17ede|split_vs_sia6_strong": [
+   "NEGATIVE",
+   -0.5417,
+   0.2342,
+   120
+  ]
+ },
+ "governance": {
+  "entries": 81,
+  "chain_ok": true,
+  "duplicate_refused": true,
+  "no_authority": true,
+  "tamper_detected": true
+ },
+ "finding": "Confirm-to-decide. On SIA-7F's 60/40 protocol, the fixed split promotes 1.71 / 1.82 true candidates; spending confirmation only on undecided finalists promotes 2.30 / 2.32 at 4092 / 4069 of the 4,800 cap (SIA-6: 2.12 / 2.18). Paired CTD\u2212SPLIT +0.59 / +0.50; CTD\u2212SIA-6 +0.18 / +0.14. 0 false promotions on nulls.",
+ "lineage": "SIA-6 (control variate) -> SIA-7F (multi-factor; 60/40 split; end-to-end negative) -> CTD (confirmation protocol repaired)",
+ "limits": [
+  "simulated single-factor loading world (SIA-6); SIA-7F's multi-factor engine is not imported",
+  "the 60/40 split and the Bonferroni-over-8 gate are SIA-7F's protocol, reimplemented",
+  "confirmation uses the same regression estimator in both arms; only the spending rule differs",
+  "a finalist promoted at an early look is not re-audited; the family-wise gate is the control",
+  "one host; two salts; no external reviewer"
+ ]
+}

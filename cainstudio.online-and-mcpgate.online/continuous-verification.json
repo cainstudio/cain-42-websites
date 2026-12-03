@@ -1,0 +1,341 @@
+{
+ "what": "Continuous verification of the live CAIN-42 surface, every 15 minutes, failures included. Method: scripts/ops/continuous_verify.py.",
+ "latest": {
+  "at": "2026-12-03T22:00:25Z",
+  "passed": 10,
+  "total": 12,
+  "status": "FAILURES",
+  "checks": [
+   {
+    "check": "site cainstudio.online",
+    "pass": true,
+    "detail": "HTTP 200 in 0.082 s",
+    "seconds": 0.08
+   },
+   {
+    "check": "site mcpgate.online",
+    "pass": true,
+    "detail": "HTTP 200 in 0.054 s",
+    "seconds": 0.05
+   },
+   {
+    "check": "site clawx.click",
+    "pass": true,
+    "detail": "HTTP 200 in 0.033 s",
+    "seconds": 0.03
+   },
+   {
+    "check": "gateway instance :8088",
+    "pass": true,
+    "detail": "HTTP 200 in 0.011 s",
+    "seconds": 0.01
+   },
+   {
+    "check": "gateway instance :8098",
+    "pass": true,
+    "detail": "HTTP 200 in 0.011 s",
+    "seconds": 0.01
+   },
+   {
+    "check": "catalog availability",
+    "pass": false,
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat",
+    "seconds": 0.05
+   },
+   {
+    "check": "decision API",
+    "pass": true,
+    "detail": "HTTP 200, verdict REQUIRE_APPROVAL, 0.11 s",
+    "seconds": 0.11
+   },
+   {
+    "check": "MCP initialize mcpgate.online",
+    "pass": true,
+    "detail": "HTTP 200 in 0.083 s",
+    "seconds": 0.08
+   },
+   {
+    "check": "MCP initialize cainstudio.online",
+    "pass": true,
+    "detail": "HTTP 200 in 0.074 s",
+    "seconds": 0.07
+   },
+   {
+    "check": "governance end to end (public)",
+    "pass": true,
+    "detail": "{\"create\": 200, \"B_cannot_see\": 404, \"stolen_token_refused\": 403, \"proposer_vote_refused\": 409, \"alice_votes\": 200, \"carol_votes\": 200, \"dave_votes\": 200, \"hil_approval\": [200, true], \"tally\": [3.0, 0], \"compliance\": [200, true, \"limited\"], \"finalize\": \"passed\", \"audit_A\": \"valid\", \"verdict\": \"PASS\"",
+    "seconds": 3.92
+   },
+   {
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "pass": false,
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}",
+    "seconds": 0.5
+   },
+   {
+    "check": "cross-instance revocation + kill switch",
+    "pass": true,
+    "detail": "B refuses revoked key after (s): 0.06 | kill-switch on A: 200 -> decision on B: 200 BLOCKED  | release on A: 200 -> B after release: REQUIRE_APPROVAL",
+    "seconds": 0.82
+   }
+  ]
+ },
+ "last_24h": {
+  "runs": 96,
+  "all_pass_runs": 0,
+  "checks_run": 936,
+  "checks_passed": 813,
+  "failures": [
+   {
+    "at": "2026-12-03T12:30:13Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T12:45:31Z",
+    "check": "gateway instance :8098",
+    "detail": "HTTP 0 in 5.025 s"
+   },
+   {
+    "at": "2026-12-03T12:45:31Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T13:01:01Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T13:01:01Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T13:15:16Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T13:30:35Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T13:45:35Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T14:00:18Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T14:00:18Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T14:15:27Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T14:30:17Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T14:45:20Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T15:00:23Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T15:00:23Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T15:15:33Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T15:30:32Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T15:45:12Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T16:00:19Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T16:00:19Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T16:15:13Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T16:30:13Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T16:45:17Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T17:00:30Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T17:00:30Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T17:15:08Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T17:30:17Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T17:45:17Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T18:00:33Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T18:00:33Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T18:15:19Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T18:30:19Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T18:45:19Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T19:00:12Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T19:00:12Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T19:15:22Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T19:30:16Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T19:45:07Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T20:00:39Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T20:00:39Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T20:15:22Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T20:30:02Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T20:45:13Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T21:00:20Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T21:00:20Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   },
+   {
+    "at": "2026-12-03T21:15:35Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T21:30:22Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T21:45:19Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T22:00:25Z",
+    "check": "catalog availability",
+    "detail": "60 of 105 available; down (excluding the internal actionproof): ['a2a-guard', 'action-firewall', 'agent-id', 'autonomous-task-engine', 'cainbench', 'caingovern', 'cainloan', 'cainpay', 'cainroute', 'cainschema', 'cainwitness', 'contamination-scanner', 'content-provenance', 'guardian-scorecard', 'lat"
+   },
+   {
+    "at": "2026-12-03T22:00:25Z",
+    "check": "DIDs + Policy Cards + TEE (public)",
+    "detail": "{\"identity_create\": 200, \"did_key\": [200, \"did:key:z6Mk\"], \"publish\": 200, \"resolve_public_no_key\": [200, true], \"resolve_after_revoke\": 410, \"policy_card_preview\": [200, [\"deny\"]], \"tee_snp\": [503, null], \"verdict\": \"FAIL\"}"
+   }
+  ]
+ }
+}

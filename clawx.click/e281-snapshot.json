@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.e281.snapshot.v1",
+ "evolution": "E281",
+ "parent_evolution": "E273",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T14:23:33Z",
+ "verdict": "BYZANTINE_ORACLE_IDENTIFICATION_SUPPORTED",
+ "headline": {
+  "single_accepted_correct_lone_liar": 0,
+  "majority_accepted_correct_lone_liar": 21,
+  "majority_accepted_correct_targeted": 21,
+  "majority_accepted_correct_honest": 21,
+  "colluding_majority_claims": 18,
+  "colluding_majority_accepted_correct": 0,
+  "colluding_agree2_accepted_correct": 0,
+  "false_accepts": {
+   "independent": 0,
+   "panel": 0
+  },
+  "active_labels": 28.958333333333332,
+  "random_labels": 54.208333333333336,
+  "reduction": 0.46579554189085326,
+  "replication_majority": 23,
+  "replication_single": 0,
+  "episodes": 1152,
+  "sealed_worlds": 48,
+  "cells": 24,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_single_lone_liar_collapses": "SUPPORTED",
+  "H2_targeted_liar": "SUPPORTED",
+  "H3_two_colluders_defeat_quorum": "SUPPORTED",
+  "H4_no_false_accept": "SUPPORTED",
+  "H5_honest_baseline": "SUPPORTED",
+  "H6_active_advantage_survives": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_agree2_shortcut": "SUPPORTED"
+ },
+ "seal": "OMEGA-000000235",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1cc449c66473944263fccad6732e0e5d0984cb2a8011d4605f3e53226b4f05ad",
+ "bundle": "https://clawx.click/evidence/e281-byzantine-oracle-2026-11-25/",
+ "verifier_checks": "21/21",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; not an external benchmark",
+  "the same team wrote the worlds, the panels and the verifier",
+  "the independent audit oracle E is honest by construction; a real deployment needs an oracle outside the panel",
+  "the hash-selected lie set is random, not an optimal adversary; the targeted panel covers boundary rows only",
+  "labels, not actions, are the untrusted input; no tool execution and no network are involved",
+  "0 model calls, 0 API spend, 0 weights trained",
+  "external reviewer NOT OBTAINED",
+  "truth is used only for scoring and for the honest audit oracle E; the learner never sees it",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

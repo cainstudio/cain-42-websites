@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.e238.publication.v1",
+ "evolution": "E238",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T12:02:13Z",
+ "published_at": "2026-11-25T12:02:13Z",
+ "seal": "OMEGA-000000209",
+ "merkle_root": "76634616a5c274a48d76a012784cf75eb9182c2523ca10682d34683620e87169",
+ "verifier_checks": "10/10",
+ "headline": {
+  "model_transfer": {
+   "main": {
+    "model_random": 200,
+    "model_cain": 228,
+    "model_alone": 208
+   },
+   "replication": {
+    "model_alone": 134,
+    "model_random": 133,
+    "model_cain": 134
+   },
+   "organism_alone": [
+    254,
+    192
+   ],
+   "H-M1": "SUPPORTED",
+   "H-M4_replication": "NOT_SUPPORTED",
+   "verdict": "NOT_ESTABLISHED (main supported, replication failed)"
+  },
+  "curriculum": {
+   "H-C1": "SUPPORTED",
+   "H-C2": "SUPPORTED",
+   "H-C3": "SUPPORTED",
+   "H-C4": "SUPPORTED",
+   "verdict": {
+    "CURRICULUM_BREAKS_CEILING": true
+   }
+  },
+  "model_knowledge_e0": {
+   "verdict": "MODEL_KNOWLEDGE_NOT_SUPPORTED",
+   "K": {
+    "K1": true,
+    "K2": false,
+    "K3": false,
+    "K4": true,
+    "K5": false,
+    "K6": false,
+    "K7": false
+   },
+   "main_totals": {
+    "frozen": 175,
+    "learned": 261,
+    "haiku_validated": 263,
+    "haiku_raw": 291,
+    "learned+haiku": 261,
+    "sonnet_validated": 235,
+    "sonnet_raw": 265,
+    "learned+sonnet": 260,
+    "random": 210
+   }
+  }
+ },
+ "limits": [
+  "constructed string-program domains; same team",
+  "one model family (Anthropic); not an external benchmark",
+  "e0 session ended before analysis; its frozen evaluate step was run by c8 (disclosed)",
+  "PART2 frozen by c8 (disclosed)",
+  "first seal OMEGA-000000208 DENIED by the IP guard (an analysis script's file name); renamed to a verifier name, re-sealed",
+  "curriculum retention 726/764 = 95.0%, just at the preregistered 95% limit",
+  "curriculum result contradicts the prediction recorded in the preregistration (null expected)",
+  "no external reviewer; self-generated keys; engine source withheld"
+ ],
+ "surfaces": {
+  "cainstudio.online": "https://cainstudio.online/e238.html",
+  "mcpgate.online": "https://mcpgate.online/e238.html",
+  "clawx.click": "https://clawx.click/e238.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ }
+}

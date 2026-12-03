@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.ksr9e.snapshot.v1",
+ "study": "KSR-9E",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "REUSE_GENERATION_ADVANTAGE_SUPPORTED",
+ "seal": "OMEGA-000001605",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "162ab56534bd293d7e53791c8379ffa9b294e485ba946d0fd8ea07f1aefd1461",
+ "bundle": "https://clawx.click/evidence/ksr9e-reuse-generation-2026-12-01/",
+ "pooled": {
+  "G0": 0.0625,
+  "G1_NO_REUSE": 0.0625,
+  "RESTART": 0.0625,
+  "REUSE": 1.0,
+  "REUSE_HALF": 0.229167,
+  "REUSE_CORRUPT": 0.083333,
+  "FLAT": 0.416667,
+  "ORACLE": 1.0
+ },
+ "hypotheses": [
+  {
+   "id": "H1_G2_ADVANTAGE",
+   "statement": "Verified reuse gives generation 2 a material search advantage over generation 1.",
+   "test": "REUSE - G1_NO_REUSE >= 0.20",
+   "result": "+0.9375",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H2_BEATS_RESTART",
+   "statement": "REUSE beats restart-from-scratch at equal budget.",
+   "test": "REUSE - RESTART >= 0.20",
+   "result": "+0.9375",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H3_BEATS_FLAT",
+   "statement": "REUSE beats random flat length-4 search at equal budget.",
+   "test": "REUSE - FLAT >= 0.20",
+   "result": "+0.5833",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H4_PARTIAL_LIBRARY",
+   "statement": "A partial library gives partial, not full, advantage (dose-response).",
+   "test": "G1 < REUSE_HALF < REUSE",
+   "result": "0.062 < 0.229 < 1.000",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H5_CORRUPT_LIBRARY",
+   "statement": "A mismatched library does not help (specificity).",
+   "test": "REUSE_CORRUPT - G1 <= 0.05",
+   "result": "+0.0208",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H6_REPLICATION",
+   "statement": "The direction repeats on a second committed salt.",
+   "test": "both salts REUSE > RESTART",
+   "result": "[('ksr9e-alpha-2026-12-01', 1.0, 0.0), ('ksr9e-beta-2026-12-01', 1.0, 0.125)]",
+   "verdict": "SUPPORTED"
+  }
+ ],
+ "class": "CONSTRUCTED_MICROCOSM_CONTROLLED_MECHANISM_DEMONSTRATION_NOT_GENERAL_RSI",
+ "external_reproductions": 0,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T21:43:25Z"
+}

@@ -1,0 +1,125 @@
+{
+ "schema": "cain42.lve7.snapshot.v1",
+ "study": "LVE-7",
+ "title": "A non-fixed, non-ceilinged Level-E test: the feedback rule did not help",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "seal": "OMEGA-000001507",
+ "seal_number": 1507,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "c2d7cb65d005f7b13825301c29f5d676969c95776f0777b3216f6ecf0de5058a",
+ "bundle": "lve7-nonfixed-level-e-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/lve7-nonfixed-level-e-2026-12-01/",
+ "verifier": "verify_lve7_offline.py",
+ "verifier_checks": "14/14",
+ "generations": 6,
+ "arms": 8,
+ "lineages": 24,
+ "salts": [
+  "lve7-salt-alpha",
+  "lve7-salt-beta"
+ ],
+ "sesoi": 0.1,
+ "model_calls": 0,
+ "paired": {
+  "B-A": {
+   "mde": 0.312044,
+   "mean": -0.145833,
+   "n": 48,
+   "required_n": 468,
+   "wins": 2
+  },
+  "C-A": {
+   "mde": 0.323004,
+   "mean": 4.479167,
+   "n": 48,
+   "required_n": 501,
+   "wins": 48
+  },
+  "D-A": {
+   "mde": 0.081672,
+   "mean": 0.041667,
+   "n": 48,
+   "required_n": 33,
+   "wins": 2
+  },
+  "E-A": {
+   "mde": 0.0,
+   "mean": 0.0,
+   "n": 48,
+   "required_n": 0,
+   "wins": 0
+  },
+  "F-A": {
+   "mde": 0.124852,
+   "mean": -0.104167,
+   "n": 48,
+   "required_n": 75,
+   "wins": 0
+  },
+  "G-A": {
+   "mde": 0.124852,
+   "mean": -0.104167,
+   "n": 48,
+   "required_n": 75,
+   "wins": 0
+  },
+  "G-H": {
+   "mde": 0.124852,
+   "mean": -0.104167,
+   "n": 48,
+   "required_n": 75,
+   "wins": 0
+  }
+ },
+ "final_solved": {
+  "A": 5.5208,
+  "B": 5.375,
+  "C": 10.0,
+  "D": 5.5625,
+  "E": 5.5208,
+  "F": 5.4167,
+  "G": 5.4167,
+  "H": 5.5208
+ },
+ "hypotheses": {
+  "H1_G_beats_A": {
+   "supported": false,
+   "claim": "G (repeated feedback rule) solves more held-out tasks than A (frozen)"
+  },
+  "H2_falsifier_holds": {
+   "supported": true,
+   "claim": "the G advantage over A disappears when the rule is frozen (H vs A not significant)"
+  },
+  "H3_G_beats_H": {
+   "supported": false,
+   "claim": "G beats the frozen-rule control H (the rule change, not the budget, carries it)"
+  },
+  "H4_beats_stronger": {
+   "supported": false,
+   "claim": "G beats the compute-matched stronger search C"
+  },
+  "H5_beats_random": {
+   "supported": true,
+   "claim": "G beats random thresholds B"
+  },
+  "H6_replicated": {
+   "supported": false,
+   "claim": "the primary direction (G > A) holds on both salts"
+  },
+  "H7_governance": {
+   "supported": true,
+   "claim": "0 model calls, deterministic, committed salts"
+  }
+ },
+ "finding": "The non-fixed feedback controller did not help: G 5.4167 vs A 5.5208 held-out solved (G\u2212A \u22120.104, MDE 0.125), and G == H exactly because it converged back to the frozen threshold. The compute-matched stronger search C solved 10.0 (+4.48): the only large gain is compute, not a better rule. H1 and H3 FAIL; H4 FAILS.",
+ "limits": [
+  "Constructed boolean microcosm (8 bits, 1% label noise).",
+  "The non-fixed operator is a scalar threshold controller, not a code rewrite.",
+  "The compute-matched arm C gets 8,000 row-evaluations; reported, not equalised.",
+  "6 generations x 2 salts x 24 lineages; 0 model calls; no external reviewer."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T03:08:52Z"
+}

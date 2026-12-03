@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.ret.snapshot.v1",
+ "evolution": "E431-T",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:10:37Z",
+ "verdict": "RETENTION_BOUNDARY_SUPPORTED",
+ "headline": {
+  "keep": [
+   24,
+   24
+  ],
+  "dev_unused": [
+   13,
+   14
+  ],
+  "supersede": [
+   24,
+   24
+  ],
+  "forget_field": [
+   16,
+   14
+  ],
+  "blind_half": [
+   8,
+   9
+  ],
+  "memory_entries": 50,
+  "probes": "7/7",
+  "model_calls": 0
+ },
+ "doctrine": "Forget what is superseded, not what development happened not to use. A retention policy learned from the development sample removed a field the sealed set needed; supersession kept the live version and cost nothing. The memory may forget only when non-use is proven over the declared task class.",
+ "hypotheses": {
+  "H1_keep": "SUPPORTED",
+  "H2_dev_unused_unsafe": "SUPPORTED",
+  "H3_supersede_safe": "SUPPORTED",
+  "H4_blind_forget_cost": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000607",
+ "seal_number": 607,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c82ed7c62253dac00a15ce1c8f738f78b6a97aa0ad3b94a377ff2203e26838c8",
+ "bundle": "https://clawx.click/evidence/e431-t-2026-11-27/",
+ "verifier_checks": "75/75",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm; deterministic arithmetic, not LLM agents; 0 model calls.",
+  "The development set deliberately omits field 3; the sealed set uses all four.",
+  "Supersession is modelled by a versioned record plus a tombstone.",
+  "One host; two salts; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "cain42.memory_rsi_replication.v1",
+ "generated_at": "2026-11-27T12:48:22Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "kind": "independent re-verification note (not a new study)",
+ "verified_from": "clean copies of the published bundles",
+ "verifier": "each bundle's own standalone offline verifier, run by this session",
+ "bundles": [
+  {
+   "id": "E408-R",
+   "name": "e408r-shared-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000554",
+   "checks": "21/21",
+   "headline": "99.83% primary / 99.58% replication vs 62.50% / 61.81% isolated; 96 poisoned clauses admitted ungoverned vs 0 governed.",
+   "page": "/e408r.html",
+   "url": "https://clawx.click/evidence/e408r-shared-memory-rsi-2026-11-27/"
+  },
+  {
+   "id": "E403-M",
+   "name": "e403m-governed-memory-rsi-2026-11-27",
+   "seal": "OMEGA-000000553",
+   "checks": "34/34",
+   "headline": "Shared memory 24/24 on both salts vs best isolated agent 2/24 and 6/24; 3/3 false macros and 3/3 fabricated promotions refused.",
+   "page": "/e403m.html",
+   "url": "https://clawx.click/evidence/e403m-governed-memory-rsi-2026-11-27/"
+  }
+ ],
+ "live_surfaces": {
+  "cainstudio": 200,
+  "mcpgate": 200,
+  "clawx": 200,
+  "huggingface": 200
+ },
+ "homepage_order": [
+  "e408r (554)",
+  "e403m (553)"
+ ],
+ "not_claimed": [
+  "not an external reviewer and not a third-party audit",
+  "the re-run uses the bundles' own verifiers, not a newly written independent implementation",
+  "no new capability result; the sealed results are E408-R and E403-M",
+  "all agents in both studies are deterministic; neither study makes a model call"
+ ]
+}

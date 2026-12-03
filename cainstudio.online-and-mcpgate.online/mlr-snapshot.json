@@ -1,0 +1,234 @@
+{
+ "schema": "cain42.mlr.snapshot.v1",
+ "evolution": "MLR",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:41:15Z",
+ "verdict": "TWO_PARTY_LEDGER_SUPPORTED",
+ "finding": "A history can be proved to the counterparty: the customer co-signs every mission, and completeness is set equality between the ledger and the acknowledgements. 12/12 attacks rejected; an operator-only verifier still accepts six rewrites because it has no customer evidence to compare against.",
+ "law": "Completeness is a property of the counterparty's evidence, not the operator's promise. A chain cannot see a mission that was never written; a customer's signed acknowledgement can.",
+ "headline": {
+  "attacks": 12,
+  "twoparty_rejected": {
+   "acme": 12,
+   "globex": 12
+  },
+  "operator_missed": {
+   "acme": [
+    "drop_middle_mission",
+    "drop_tail_and_redeclare",
+    "reorder_missions",
+    "substitute_mission",
+    "replay_mission_from_other_tenant",
+    "invent_unacked_mission"
+   ],
+   "globex": [
+    "drop_middle_mission",
+    "drop_tail_and_redeclare",
+    "reorder_missions",
+    "substitute_mission",
+    "replay_mission_from_other_tenant",
+    "invent_unacked_mission"
+   ]
+  },
+  "anchors": {
+   "acme": {
+    "sequence": 968369,
+    "merkle": "33627a04758aa4010ddc6b49541cb12b598de261560a555d7cabcb85ababb54f",
+    "verdict": "NOTARIZED"
+   },
+   "globex": {
+    "sequence": 968374,
+    "merkle": "7567ec1ca5f1eed6481ffe47ef6641a6f2757172222ab61d37a32c5d038d6889",
+    "verdict": "NOTARIZED"
+   }
+  },
+  "missions": {
+   "acme": 3,
+   "globex": 3
+  },
+  "cross_host": {
+   "machine_id": "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+   "ok": true,
+   "heads": {
+    "acme": "85a7f35887f1d0aa2feb18f93ba57cbeb58e13bbb848a1f50d261634c9c66e55",
+    "globex": "b11292054faf7bd8f02905cbe465a46fce9a81b74bc7ebbb6c56f0be7f957b16"
+   }
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0,
+  "verdict": "TWO_PARTY_LEDGER_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "anchors": {
+  "acme": {
+   "sequence": 968369,
+   "merkle": "33627a04758aa4010ddc6b49541cb12b598de261560a555d7cabcb85ababb54f",
+   "verdict": "NOTARIZED"
+  },
+  "globex": {
+   "sequence": 968374,
+   "merkle": "7567ec1ca5f1eed6481ffe47ef6641a6f2757172222ab61d37a32c5d038d6889",
+   "verdict": "NOTARIZED"
+  }
+ },
+ "operator_missed": [
+  "drop_middle_mission",
+  "drop_tail_and_redeclare",
+  "reorder_missions",
+  "substitute_mission",
+  "replay_mission_from_other_tenant",
+  "invent_unacked_mission"
+ ],
+ "attacks": {
+  "acme": [
+   {
+    "attack": "drop_middle_mission",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "drop_tail_and_redeclare",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "reorder_missions",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "substitute_mission",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "replay_mission_from_other_tenant",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "invent_unacked_mission",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "alter_declared_count",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "truncate_ledger_tail",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "forge_entry_signature",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "tamper_inner_receipt",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "drop_customer_ack",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "mix_other_tenant_entry",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   }
+  ],
+  "globex": [
+   {
+    "attack": "drop_middle_mission",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "drop_tail_and_redeclare",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "reorder_missions",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "substitute_mission",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "replay_mission_from_other_tenant",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "invent_unacked_mission",
+    "twoparty_rejected": true,
+    "operator_rejected": false
+   },
+   {
+    "attack": "alter_declared_count",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "truncate_ledger_tail",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "forge_entry_signature",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "tamper_inner_receipt",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "drop_customer_ack",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   },
+   {
+    "attack": "mix_other_tenant_entry",
+    "twoparty_rejected": true,
+    "operator_rejected": true
+   }
+  ]
+ },
+ "hypotheses": {
+  "H1_two_party_completeness": "SUPPORTED",
+  "H2_attack_suite": "SUPPORTED",
+  "H3_live_anchor": "SUPPORTED",
+  "H4_cross_host": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000768",
+ "seal_number": 768,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f987d0a5a70580c34b7dbaf14d793229ada06c9a1740359b897015a313ad0e91",
+ "bundle": "https://clawx.click/evidence/mlr-two-party-ledger-2026-11-28/",
+ "verifier_checks": "31/31",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed permutation campaigns behind each mission; deterministic, not LLM agents.",
+  "The customer key is study-generated; the study shows the mechanism, not a real customer relationship.",
+  "The operator is modelled as able to rewrite and re-sign its own ledger, but not the customer's acks.",
+  "The anchor is the vendor-operated Quorum-QaaS on cain-mr-03 in one administrative domain.",
+  "The cross-host check is a second machine in the same administrative domain.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

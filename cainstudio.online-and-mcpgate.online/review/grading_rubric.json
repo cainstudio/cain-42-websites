@@ -1,0 +1,75 @@
+{
+ "coverage_summary": {
+  "criteria_partial": 3,
+  "criteria_with_evidence": 3,
+  "criteria_without_evidence": 1,
+  "externally_reproduced": 0
+ },
+ "criteria": [
+  {
+   "criterion": "Architecture and threat-model clarity",
+   "evidence_available": true,
+   "externally_reproduced": false,
+   "known_failures": [
+    "brand vs security-boundary conflation (now stated)"
+   ],
+   "weight": 0.15
+  },
+  {
+   "criterion": "Implementation correctness",
+   "evidence_available": "partial",
+   "externally_reproduced": false,
+   "known_failures": [
+    "source withheld -> not independently re-executed"
+   ],
+   "weight": 0.2
+  },
+  {
+   "criterion": "Enforcement-boundary security",
+   "evidence_available": "partial",
+   "externally_reproduced": false,
+   "known_failures": [
+    "direct-backend bypass outside declared coverage",
+    "historical zero-signature ALLOW (fixed)"
+   ],
+   "weight": 0.25
+  },
+  {
+   "criterion": "Evidence and verifier rigor",
+   "evidence_available": true,
+   "externally_reproduced": false,
+   "known_failures": [],
+   "note": "verifier v2 + assurance suite; categories separated",
+   "weight": 0.15
+  },
+  {
+   "criterion": "Reliability/performance",
+   "evidence_available": "partial",
+   "externally_reproduced": false,
+   "known_failures": [
+    "72h soak RUNNING; performance boundaries unreconciled"
+   ],
+   "weight": 0.1
+  },
+  {
+   "criterion": "Developer usability",
+   "evidence_available": false,
+   "externally_reproduced": false,
+   "known_failures": [
+    "no clean-env SDK install/mwe artifact published here"
+   ],
+   "weight": 0.1
+  },
+  {
+   "criterion": "Website claim accuracy and clarity",
+   "evidence_available": true,
+   "externally_reproduced": false,
+   "known_failures": [
+    "conflicting assurance banners (reconciled here)"
+   ],
+   "weight": 0.05
+  }
+ ],
+ "note": "evidence coverage, not a self-assigned grade. Missing evidence is not scored as passing.",
+ "schema": "cain42.review.grading_rubric.v1"
+}

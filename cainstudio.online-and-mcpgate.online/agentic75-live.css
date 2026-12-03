@@ -1,0 +1,19 @@
+/* AGENTIC 75 live spotlight: neutral dark card that sits on both the cainstudio and mcpgate themes. */
+.a75l{max-width:1180px;margin:18px auto;padding:18px 20px;border:1px solid rgba(255,59,74,.45);border-radius:12px;background:linear-gradient(180deg,rgba(255,59,74,.08),rgba(255,255,255,.02));color:#e8edf3;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.a75l a{color:#ff9aa2}.a75l-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.a75l-kick{font:600 11px ui-monospace,Menlo,Consolas,monospace;letter-spacing:1px;color:#ff6b75}
+.a75l-n{font-size:30px;line-height:1;color:#fff}.a75l-sub{color:#b9c3cf;flex:1 1 360px}
+.a75l-bar{height:8px;border-radius:99px;background:rgba(255,255,255,.08);margin:12px 0 6px;overflow:hidden}.a75l-bar i{display:block;height:100%;background:#ef0a22}
+.a75l-mix{margin:0 0 10px;color:#9aa6b4;font-size:13px}
+.a75l-new{border-top:1px solid rgba(255,255,255,.1);padding-top:10px}.a75l-new h3{margin:4px 0;font-size:18px}
+.a75l-tag{font:600 11px ui-monospace,Menlo,Consolas,monospace;color:#5eead4}.a75l-new p{margin:4px 0;color:#c9d2dc}
+.a75l-links,.a75l-recent{font-size:13.5px}.a75l-recent{color:#9aa6b4;margin:8px 0 0}
+.a75l-h2{margin:20px 0 10px;font-size:20px;line-height:1.2;color:#fff}
+.a75l-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:9px;margin:0 0 4px}
+.a75l-card{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border:1px solid rgba(255,255,255,.12);
+ border-radius:9px;background:rgba(255,255,255,.025);text-decoration:none;color:#e8edf3;transition:border-color .15s,background .15s}
+.a75l-card:hover,.a75l-card:focus{border-color:#ff6b75;background:rgba(255,59,74,.10);outline:none}
+.a75l-card b{font-size:14px;letter-spacing:-.01em;color:#fff}
+.a75l-card span{font-size:11.5px;color:#9aa6b4;line-height:1.25}
+.a75l-card em{font-style:normal;font:600 9.5px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;color:#5eead4;margin-top:3px}
+@media(max-width:520px){.a75l-grid{grid-template-columns:1fr 1fr}.a75l-card{padding:8px 9px}.a75l-card b{font-size:12.5px}.a75l-card span{font-size:10.5px}}

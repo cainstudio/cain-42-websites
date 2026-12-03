@@ -1,0 +1,53 @@
+{
+  "schema": "cain42.ksr18.snapshot.v1",
+  "study": "KSR-18-EXTERNAL-TASK-BANK-RSI",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T04:50:53Z",
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "bundle_url": "https://clawx.click/evidence/ksr18-external-task-bank-2026-12-02/",
+  "seal": "OMEGA-000001628",
+  "seal_verdict": "ALLOWED",
+  "hypotheses_supported": 7,
+  "hypotheses_total": 7,
+  "results": {
+    "linear": {
+      "wins": 45,
+      "losses": 3,
+      "p_raw": 6.562927978848165e-11,
+      "label": "engine vs linear"
+    },
+    "random_128": {
+      "wins": 47,
+      "losses": 1,
+      "p_raw": 1.7408297026122455e-13,
+      "label": "engine vs random 128"
+    },
+    "random_256": {
+      "wins": 47,
+      "losses": 1,
+      "p_raw": 1.7408297026122455e-13,
+      "label": "engine vs random 256"
+    },
+    "batch_wins_linear": {
+      "1": 14,
+      "2": 15,
+      "3": 16
+    },
+    "batch_losses_linear": {
+      "1": 2,
+      "2": 1,
+      "3": 0
+    },
+    "mean_engine_score": -7.602222481153996,
+    "mean_linear_score": -11.483342815008983,
+    "mean_random_score": -16.1630174262543,
+    "mean_random_2x_score": -14.845427245309613,
+    "engine_win_rate_linear": 0.9375
+  },
+  "cost_usd": 0.125766,
+  "model_calls": 3,
+  "external_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING",
+  "headline": "KSR-18 external task-bank RSI (OMEGA-000001628 ALLOWED): 48 model-authored held-out tasks; 45W/3L vs linear, 47W/1L vs random AST, 47W/1L vs 2x random AST; mean score -7.602 vs -11.483/-16.163/-14.845; 7/7 Holm; $0.125766 API; tamper 8/8."
+}

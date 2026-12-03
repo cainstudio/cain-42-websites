@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.r6b.snapshot.v1",
+ "study": "R6-C2",
+ "title": "The rung-6 plateau was a training-size artifact; mechanistic depth k=2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "LABEL_BUDGET_CURVE_SUPPORTED",
+ "seal": "OMEGA-000001337",
+ "seal_number": 1337,
+ "sealed": true,
+ "merkle_root": "92a8460cfe9d63d7cde7005e89f5e1d8850b97539660c03b575a0d970cb6288a",
+ "bundle": "https://clawx.click/evidence/rsi-r6-label-budget-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rsi-r6-label-budget-2026-12-01/verify_r6b_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "base": 0.719375,
+ "arms": {
+  "b0": 0.98546875,
+  "b60": 0.995,
+  "b120": 0.99609375,
+  "b240": 0.995,
+  "prior": 0.915625,
+  "oracle": 0.993125
+ },
+ "correct": {
+  "b0": 31,
+  "b60": 31,
+  "b120": 31,
+  "b240": 31,
+  "prior": 20
+ },
+ "depth_ceiling": {
+  "k_measured": 2,
+  "k2_train_labels": 120,
+  "k2_sealed": 0.98546875,
+  "k2_baseline": 0.719375,
+  "k2_gain": 0.26609375,
+  "k3_partitions": 126126,
+  "k3_status": "NOT RUN \u2014 the 3-way partition search is 126,126 unordered splits of 15 bits at the same label budget; the identifiability bound (RSD-1) predicts failure, not a capability.",
+  "statement": "Mechanistic depth reached: k=2 (one composition level). R7\u2013R12 are coverage, not mechanistic. 100 levels of validated capability are NOT established."
+ },
+ "finding": "With 120 training labels the two-block partition is identified 31/32 times: the composition operator reaches 0.985 vs 0.719 baseline (+0.276). Extra labels add ~0.01 (curve flat); the structural prior reaches 0.916. The earlier rung-6 \"plateau\" was a 60/90-label training-size artifact, not a policy limit. Mechanistic depth is k=2; k=3 would need 126,126 partitions and is not established.",
+ "limits": [
+  "constructed 10-bit families; two salts",
+  "k=3 not run (126,126 partitions); no 100-level claim",
+  "no external reviewer"
+ ]
+}

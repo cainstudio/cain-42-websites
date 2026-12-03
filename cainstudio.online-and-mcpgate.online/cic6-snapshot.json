@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.cic6.snapshot.v1",
+ "study": "CIC-6",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T14:34:06Z",
+ "verdict": "LEARNED_RESEARCH_POLICY_SUPPORTED",
+ "gates_passed": 5,
+ "gates_total": 5,
+ "third_order": "NOT_DEMONSTRATED",
+ "seal": "OMEGA-000000935",
+ "seal_number": 935,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "001c18eecf722127bbcabef884336836f851373156c00310ee836111efc5b2c8",
+ "bundle": "cic6-learned-research-policy-2026-11-29",
+ "verifier": "verify_cic6_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "Q1_POLICY_MATCHES_SEARCH": true,
+  "Q2_POLICY_IS_CHEAPER": true,
+  "Q3_NO_FALSE_PROMOTION": true,
+  "Q4_POLICY_INHERITED": true,
+  "Q5_GOVERNANCE": true,
+  "Q6_POLICY_LEARNER_IMPROVEMENT": false,
+  "Q7_EXTERNAL_REVIEW": "BLOCKED"
+ },
+ "arms": {
+  "P0": {
+   "salt1": 1.0,
+   "salt2": 1.0,
+   "fits": 4.0
+  },
+  "k1": {
+   "salt1": 0.99963,
+   "salt2": 0.992407,
+   "fits": 1.0
+  },
+  "k3": {
+   "salt1": 0.99963,
+   "salt2": 0.992407,
+   "fits": 1.0
+  }
+ },
+ "finding": "A policy learned from signed development outcomes chooses the mechanism directly: 0.99963/0.99241 accuracy at 1.00 fit per task versus exhaustive 1.00000/1.00000 at 4.00. The two policy learners tie, so third-order improvement is NOT demonstrated. On salt 2 the policy made one wrong choice of 36 (F2_TREE:4, LINEAR 0.727 against the default's 1.000): the policy is cheap, not infallible.",
+ "evidence_url": "https://clawx.click/evidence/cic6-learned-research-policy-2026-11-29/",
+ "known_failure": {
+  "salt": "salt2",
+  "world": "F2_TREE:4",
+  "chosen": "LINEAR",
+  "acc": 0.726667,
+  "default_acc": 1.0
+ }
+}

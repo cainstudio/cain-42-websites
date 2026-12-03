@@ -1,0 +1,212 @@
+{
+ "schema": "cain42.rdx2.snapshot.v1",
+ "study": "RDX-2",
+ "title": "The research director on a hard family: a confirmatory Level-E test",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "seal": "OMEGA-000001506",
+ "seal_number": 1506,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "eb8a594d5c40970209c35a65b83def297bcb725e39a0a805227e0cdfedb99954",
+ "bundle": "e487-rdx2-hard-family-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/",
+ "verifier": "verify_rdx2_offline.py",
+ "verifier_checks": "17/17",
+ "model_calls": 0,
+ "primary": {
+  "ACTIVE": 0.7708,
+  "CHAIN0": 0.7708,
+  "CHAIN1": 0.7708,
+  "CHAIN2": 0.7708,
+  "CHAIN3": 0.7708,
+  "CHAIN4": 0.7708,
+  "CHAIN5": 0.7708,
+  "CHAIN6": 0.7708,
+  "FLAT": 0.7708,
+  "FROZEN": 0.5833,
+  "HUMAN": 0.7708,
+  "RANDOM": 0.7708
+ },
+ "near": {
+  "ACTIVE": 0.9427,
+  "CHAIN0": 0.9427,
+  "CHAIN1": 0.9427,
+  "CHAIN2": 0.9427,
+  "CHAIN3": 0.9427,
+  "CHAIN4": 0.9427,
+  "CHAIN5": 0.9427,
+  "CHAIN6": 0.9427,
+  "FLAT": 0.9427,
+  "FROZEN": 0.8802,
+  "HUMAN": 0.9427,
+  "RANDOM": 0.9427
+ },
+ "far": {
+  "ACTIVE": 0.7708,
+  "CHAIN0": 0.7708,
+  "CHAIN1": 0.7708,
+  "CHAIN2": 0.7708,
+  "CHAIN3": 0.7708,
+  "CHAIN4": 0.7708,
+  "CHAIN5": 0.7708,
+  "CHAIN6": 0.7708,
+  "FLAT": 0.7708,
+  "FROZEN": 0.6667,
+  "HUMAN": 0.7708,
+  "RANDOM": 0.7708
+ },
+ "chain": {
+  "CHAIN0": 0.9427,
+  "CHAIN1": 0.9427,
+  "CHAIN2": 0.9427,
+  "CHAIN3": 0.9427,
+  "CHAIN4": 0.9427,
+  "CHAIN5": 0.9427,
+  "CHAIN6": 0.9427
+ },
+ "hypotheses": {
+  "H1_meta_selection_works": {
+   "supported": true,
+   "claim": "FLAT - FROZEN >= +0.10 on the hard family H3 (pooled, CI>0)",
+   "value": {
+    "ci95": [
+     0.0759,
+     0.2991
+    ],
+    "mde": 0.1595,
+    "mean": 0.1875,
+    "n": 48,
+    "nonties": 9,
+    "p": 0.001953,
+    "wins": 9
+   }
+  },
+  "H2_level_e": {
+   "supported": false,
+   "claim": "CHAIN6 - FLAT >= +0.05 on H3 (equal 900 meta evals)",
+   "value": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde": 0.0,
+    "mean": 0.0,
+    "n": 48,
+    "nonties": 0,
+    "p": 1.0,
+    "wins": 0
+   }
+  },
+  "H3_compounding": {
+   "supported": false,
+   "claim": "CHAIN6 - CHAIN0 >= +0.05 on H3",
+   "value": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde": 0.0,
+    "mean": 0.0,
+    "n": 48,
+    "nonties": 0,
+    "p": 1.0,
+    "wins": 0
+   }
+  },
+  "H4_director": {
+   "supported": false,
+   "claim": "ACTIVE - FLAT >= +0.05 on H3",
+   "value": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde": 0.0,
+    "mean": 0.0,
+    "n": 48,
+    "nonties": 0,
+    "p": 1.0,
+    "wins": 0
+   }
+  },
+  "H5_far_transfer": {
+   "supported": true,
+   "claim": "FAR: FLAT - FROZEN >= +0.05 and CHAIN6 >= FLAT - 0.05",
+   "value": {
+    "chain_minus_flat": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mde": 0.0,
+     "mean": 0.0,
+     "n": 96,
+     "nonties": 0,
+     "p": 1.0,
+     "wins": 0
+    },
+    "flat_minus_frozen": {
+     "ci95": [
+      0.0427,
+      0.1656
+     ],
+     "mde": 0.0878,
+     "mean": 0.1042,
+     "n": 96,
+     "nonties": 10,
+     "p": 0.000977,
+     "wins": 10
+    }
+   }
+  },
+  "H6_equal_meta_compute": {
+   "supported": true,
+   "claim": "FLAT, ACTIVE and CHAIN each use 900 meta world-evaluations",
+   "value": [
+    {
+     "active": 900,
+     "chain": 900,
+     "flat": 900
+    },
+    {
+     "active": 900,
+     "chain": 900,
+     "flat": 900
+    }
+   ]
+  },
+  "H7_both_salts": {
+   "supported": false,
+   "claim": "H1 and H2 directions hold on each salt",
+   "value": [
+    {
+     "H1": 0.3333,
+     "H2": 0.0
+    },
+    {
+     "H1": 0.0417,
+     "H2": 0.0
+    }
+   ]
+  },
+  "H8_restart": {
+   "supported": true,
+   "claim": "the final procedure reproduces its target rows exactly on a fresh replay",
+   "value": "checked by the offline verifier"
+  }
+ },
+ "finding": "On the preregistered hard family, a frozen cap-96 procedure solves 0.583. FLAT, RANDOM, HUMAN and ACTIVE all solve 0.771, and the six-generation chain solves 0.771 (0.000 gain at every generation). The gain is therefore the procedure class (a cap of 128), not meta-selection: a random pick from the same 12 procedures does just as well. Pooled H1 +0.1875 (p=0.00195) passes, but salt 2 alone is +0.0417, so H7 fails. Level E is not supported.",
+ "limits": [
+  "Constructed pair-XOR microcosm; H3 is a 4-literal family inside the declared class.",
+  "H3 is in the meta-dev set: this is not open-world transfer.",
+  "The 12-procedure grid is not cost-sensitive; a random pick is already near-optimal.",
+  "The preregistration omitted a FLAT-vs-RANDOM gate; the sealed report states the omission.",
+  "The six generations are a procedure chain, not six independent meta-levels.",
+  "Two fresh salt pairs; one host; no external reviewer; no third-party audit."
+ ],
+ "replication": "2 fresh salt pairs; independent verifier re-derives every meta procedure and all 48 H3 rows per arm; 17/17.",
+ "lineage": "LEV-1/2/3 → LEVEL-E-1/3 → RDX-2 (hard-family selection; no meta-selection value over random).",
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T03:04:35Z"
+}

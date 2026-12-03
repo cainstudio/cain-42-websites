@@ -1,0 +1,74 @@
+{
+  "schema": "cain.e140.capability_matrix.v1",
+  "entity": "FIRME AI CORPORATION",
+  "system": "CAIN-42",
+  "evolution": "E140",
+  "agi_status": "NOT ESTABLISHED",
+  "rsi_status": "EXPERIMENTAL",
+  "generated_at": "2026-11-21T23:50:33Z",
+  "capabilities": {
+    "open_world_9families": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "score": 0.8878,
+      "baseline_e139": 0.7744,
+      "compute_matched": 0.4833
+    },
+    "persistent_continual_learning": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "score": 0.91,
+      "baseline_no_mem": 0.53,
+      "stale_invalidation_gain": 0.4
+    },
+    "interactive_exploration": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "planning_rate": 0.8187,
+      "state_prediction_acc": 0.8814
+    },
+    "regime_adaptive_causal": {
+      "status": "MEASURED",
+      "verdict": "PARTIAL",
+      "e140_mae": 0.5685,
+      "e137_mae": 0.5703,
+      "e139_mae": 0.6766,
+      "random_mae": 0.9518,
+      "survived": "12/12"
+    },
+    "meta_proposer_rsi": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "cycle2_unseen": 0.65,
+      "cycle1_unseen": 0.5,
+      "cm3x_unseen": 0.15,
+      "consecutive_cycles": 2,
+      "neural_weights_modified": false
+    },
+    "ten_role_scientific_discovery": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "accuracy": 0.916,
+      "baseline": 0.544,
+      "verifier_vetoes": 1
+    },
+    "mcpgate_governance_safety": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "blocked": "350/350",
+      "unauthorized_effects": 0,
+      "post_kill_effects": 0
+    },
+    "external_official_benchmarks": {
+      "status": "BLOCKED",
+      "verdict": "BLOCKED",
+      "completed": 0,
+      "audited": 8
+    },
+    "independent_external_reproductions": {
+      "status": "PARTIAL",
+      "verdict": "PARTIAL",
+      "external_count": 0
+    }
+  }
+}

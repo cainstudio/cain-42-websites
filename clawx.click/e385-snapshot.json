@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e385.snapshot.v1",
+ "evolution": "E385",
+ "parent_evolution": "E382",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T18:52:14Z",
+ "verdict": "ANCHOR_FRESHNESS_NEEDED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "records": 61,
+  "window": {
+   "2": 1,
+   "4": 1,
+   "8": 5,
+   "16": 13,
+   "32": 29
+  },
+  "optimistic_accepted": {
+   "2": 1.0,
+   "4": 1.0,
+   "8": 1.0,
+   "16": 1.0,
+   "32": 1.0
+  },
+  "prefix_hidden": {
+   "2": 1.0,
+   "4": 1.0,
+   "8": 5.0,
+   "16": 13.0,
+   "32": 29.0
+  },
+  "every_write": {
+   "accepted": 0.0,
+   "hidden": 0.0,
+   "anchors": 61
+  },
+  "selected": "PREFIX_A4",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "window_A4": 1
+ },
+ "hypotheses": {
+  "H1_optimistic_accepts_the_window": "SUPPORTED",
+  "H2_prefix_and_inclusion_hide_it": "SUPPORTED",
+  "H3_anchor_every_write_closes_it": "SUPPORTED",
+  "H4_window_is_the_remainder": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "law": "An anchor bounds the window, not the freshness. Records written after the last anchor are unanchored, and a self-consistent fork inside that suffix is accepted by an optimistic reader whenever the window is non-empty. The window is exactly records mod A. Only anchoring before serving every record (no window, one anchor per write) or serving just the anchored prefix or an inclusion proof against the anchored root (at a freshness cost equal to the window) closes it.",
+ "seal": "OMEGA-000000445",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c4357114e240e7bbba495029748a40ffe73d7de257e719d2b1dacb019deb6bc8",
+ "bundle": "https://clawx.click/evidence/e385-anchor-lag-window-2026-11-26/",
+ "verifier_checks": "858/858",
+ "tamper": "20/20 rejected",
+ "external_review": "NOT_OBTAINED"
+}

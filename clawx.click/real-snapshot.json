@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.real.snapshot.v1",
+ "evolution": "REAL",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T22:53:50Z",
+ "verdict": "REAL_WORKLOAD_VERIFIED",
+ "finding": "A real workload over 3,398,811 real production HTTP records, through the production MCPGate interceptor with a single-use JIT capability per call: 8 governed reads, 4/4 aggregates independently recomputed exact, 8 signed hash-chained memory entries, the unlisted tool refused, the forbidden ip_hash column blocked by the tool, and a replayed capability rejected.",
+ "headline": {
+  "rows_in_table": 3398811,
+  "day": "2026-11-28",
+  "governed_reads": 8,
+  "recomputed": 4,
+  "memory_entries": 8,
+  "chain_ok": true,
+  "unlisted_tool": "REQUIRE_APPROVAL",
+  "ip_hash_blocked": true,
+  "replay_blocked": true,
+  "model_calls": 0,
+  "data_provenance": "REAL PRODUCTION TRAFFIC (hashed client IPs; ip_hash never selected)"
+ },
+ "seal": "OMEGA-000000855",
+ "seal_number": 855,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b13e066e0d865bb85fc4aaba3e30f5de4e842b0a4db8a95aa1baa8207fc36347",
+ "bundle": "https://clawx.click/evidence/real-governed-workload-2026-11-29/",
+ "verifier_checks": "16/16",
+ "external_review": "NOT_OBTAINED"
+}

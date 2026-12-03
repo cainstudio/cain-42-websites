@@ -1,0 +1,102 @@
+{
+ "schema": "cain42.e170.snapshot.v1",
+ "generated_at": "2026-11-24T12:03:31Z",
+ "evolution": "E170",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E170 \u2014 Improving the improvement process",
+ "answer": "CAIN-42 searched its own improvement process and selected a new policy (no change). On 40 fresh campaigns the improvements produced by the self-selected process scored +0.0000 vs the original process (95% CI [0.0, 0.0]; H1 NOT_TESTABLE_THETA_UNCHANGED); fresh replication +0.0000 (H5 NOT_TESTABLE_THETA_UNCHANGED). Second-order improvement not established by the preregistered rule. Not general intelligence.",
+ "verdicts": {
+  "H0_process_changed": "NOT_SUPPORTED",
+  "H1": "NOT_TESTABLE_THETA_UNCHANGED",
+  "H2": "NOT_TESTABLE_THETA_UNCHANGED",
+  "H3": "PASS",
+  "H4": "PASS",
+  "H5": "NOT_TESTABLE_THETA_UNCHANGED"
+ },
+ "theta_change": {},
+ "headline": {
+  "H1": {
+   "n": 1440,
+   "mean_treat": 0.777485,
+   "mean_ctrl": 0.777485,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 1440,
+   "p_sign": 1.0,
+   "cohen_dz": null,
+   "cluster_ci95_by_campaign": [
+    0.0,
+    0.0
+   ]
+  },
+  "H2": {
+   "n": 1440,
+   "mean_treat": 0.777485,
+   "mean_ctrl": 0.656073,
+   "mean_diff": 0.121413,
+   "ci95": [
+    0.111744,
+    0.131081
+   ],
+   "p_one_sided": 3.128768887233381e-112,
+   "wins": 827,
+   "losses": 189,
+   "ties": 424,
+   "p_sign": 5.605989129076768e-96,
+   "cohen_dz": 0.6486,
+   "cluster_ci95_by_campaign": [
+    0.095933,
+    0.147919
+   ]
+  },
+  "H5": {
+   "n": 720,
+   "mean_treat": 0.780472,
+   "mean_ctrl": 0.780472,
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p_one_sided": 1.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 720,
+   "p_sign": 1.0,
+   "cohen_dz": null,
+   "cluster_ci95_by_campaign": [
+    0.0,
+    0.0
+   ],
+   "campaigns": 20
+  },
+  "acceptance_rate": {
+   "theta0": 1.0,
+   "theta_star": 1.0,
+   "theta_random": 0.75
+  },
+  "meta_dev": {
+   "theta0_meta_dev_gain": 0.24546079563492063,
+   "theta_star_meta_dev_gain": 0.24546079563492063,
+   "rounds": 4
+  }
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e170-second-order-rsi-2026-11-24/",
+  "merkle_root": "5031cefd2e27fbbb9573f84765dca82bf1a71f1938caeda51edb5c4c609a4c4b",
+  "verifier": "16/16 checks passed"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_label": "OMEGA-000000122",
+ "limits": [
+  "designed policy space of a human-built meta-researcher (the organism selects, it does not write new process code)",
+  "constructed tasks; one host; same team; $0, no model calls; external review NOT COMPLETED"
+ ]
+}

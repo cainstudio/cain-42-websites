@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.arcx.snapshot.v1",
+ "study": "ARCX-1",
+ "title": "ARC-AGI-1: color-role canonicalisation gains 1.1 points, below the 3-point bar",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "COLOR_ROLE_NOT_SUPPORTED",
+ "seal": "OMEGA-000001546",
+ "seal_number": 1546,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "437c2be185bebe822582379cce946735d0ebc4149f72b8dbb9350e54ef97d89c",
+ "bundle": "https://clawx.click/evidence/arcx-color-role-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/arcx-color-role-2026-12-01/verify_arcx_offline.py",
+ "verifier_checks": "30/30",
+ "tamper": "5/5 rejected",
+ "generated_at": "2026-12-01T15:44:35Z",
+ "sealed_at": "2026-12-01T15:43:27Z",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "tasks": 400,
+ "sesoi": 0.03,
+ "means": {
+  "RAW": 0.532911,
+  "COLOR": 0.543778,
+  "SHUFFLE": 0.532693
+ },
+ "h1": {
+  "n": 400,
+  "mean": 0.010867,
+  "sd": 0.112133,
+  "se": 0.005607,
+  "t": 1.938217,
+  "p_one_sided": 0.026298349828935787,
+  "ci95": [
+   -0.000122,
+   0.021856
+  ],
+  "mde80": 0.015707,
+  "wins": 9,
+  "losses": 5,
+  "sesoi": 0.03,
+  "outcome": "INFORMATIVE_NULL",
+  "supported": false
+ },
+ "h2": {
+  "n": 400,
+  "mean": 0.011085,
+  "sd": 0.120776,
+  "se": 0.006039,
+  "t": 1.835553,
+  "p_one_sided": 0.03321189672685179,
+  "ci95": [
+   -0.000751,
+   0.02292
+  ],
+  "mde80": 0.016918,
+  "wins": 10,
+  "losses": 7,
+  "sesoi": 0.03,
+  "outcome": "INFORMATIVE_NULL"
+ },
+ "h3": {
+  "n": 400,
+  "mean": 0.0,
+  "sd": 0.0,
+  "se": 0.0,
+  "t": 0.0,
+  "p_one_sided": 1.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "mde80": 0.0,
+  "wins": 0,
+  "losses": 0,
+  "sesoi": 0.03,
+  "outcome": "INFORMATIVE_NULL"
+ },
+ "finding": "On the 400 sealed ARC-AGI-1 evaluation tasks, first-appearance colour canonicalisation moves per-cell accuracy from 0.5329 to 0.5438 (+0.0109, 95% CI [-0.0001, +0.0219], MDE 0.0157). The shuffled-permutation control moves by the same scale (+0.0111), and exact solve is unchanged. Below the 0.03 bar: NOT SUPPORTED.",
+ "limits": [
+  "declared 35-primitive depth-2 DSL, not an ARC leaderboard solver",
+  "COLOR was selected on 100 training tasks before the freeze; eval untouched",
+  "cell accuracy is graded; exact solve 9 vs 9 and unchanged",
+  "deterministic engine, 0 model calls; one host",
+  "record-level verification; engine withheld; no external reviewer"
+ ]
+}

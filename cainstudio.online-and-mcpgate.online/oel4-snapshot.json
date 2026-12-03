@@ -1,0 +1,184 @@
+{
+ "schema": "cain42.oel.snapshot.v1",
+ "study": "OEL-3",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T14:42:14Z",
+ "verdict": "JOINT_IDENTIFICATION_PARTIAL",
+ "seal": "OMEGA-000001023",
+ "seal_number": 1023,
+ "merkle_root": "0bf50ce98ba2cc406fb6b62881960e7e0286666639643603448d2cacff0c3148",
+ "bundle": "e484-oel-joint-identification-2026-11-30",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "finding": "OEL-2 diagnosed stage-1 identifiability. OEL-3 adds a joint-identification research macro (parity stage-1 searched jointly with the residual table, chosen by full-pipeline training fit). Diagnosed family PX_C: JOINT 0.992 / 0.985 vs incumbent 0.746 / 0.795 (primary / replication). Unseen PX_E: JOINT 1.000 / 1.000 vs 0.877 / 1.000. A 1/8-budget random joint control reached mean 0.964 vs JOINT 0.995: the lever is the joint criterion, not exhaustive search. 5/7 hypotheses.",
+ "headline": {
+  "primary": {
+   "MARG": {
+    "PX_A": 1.0,
+    "PX_C": 0.74583333,
+    "PX_E": 0.8775,
+    "PX_N": 0.99958333
+   },
+   "JOINT": {
+    "PX_A": 1.0,
+    "PX_C": 0.99208333,
+    "PX_E": 1.0,
+    "PX_N": 0.99958333
+   },
+   "RANDJ": {
+    "PX_A": 1.0,
+    "PX_C": 0.908125,
+    "PX_E": 1.0,
+    "PX_N": 0.99958333
+   }
+  },
+  "replication": {
+   "MARG": {
+    "PX_A": 0.99458333,
+    "PX_C": 0.79520833,
+    "PX_E": 1.0,
+    "PX_N": 0.99104167
+   },
+   "JOINT": {
+    "PX_A": 0.99458333,
+    "PX_C": 0.98479167,
+    "PX_E": 1.0,
+    "PX_N": 0.99104167
+   },
+   "RANDJ": {
+    "PX_A": 0.99458333,
+    "PX_C": 0.88041667,
+    "PX_E": 1.0,
+    "PX_N": 0.99104167
+   }
+  }
+ },
+ "decidability": {
+  "primary": {
+   "PX_A": {
+    "n": 24,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": 0.0,
+    "required_n_80pct_for_SESOI": 0,
+    "outcome": "INFORMATIVE_NULL"
+   },
+   "PX_C": {
+    "n": 24,
+    "mean": 0.24625,
+    "ci95": [
+     0.222905,
+     0.269595
+    ],
+    "mde80": 0.033374,
+    "required_n_80pct_for_SESOI": 3,
+    "outcome": "CONFIRMED"
+   },
+   "PX_E": {
+    "n": 24,
+    "mean": 0.1225,
+    "ci95": [
+     0.078546,
+     0.166454
+    ],
+    "mde80": 0.062836,
+    "required_n_80pct_for_SESOI": 10,
+    "outcome": "CONFIRMED"
+   },
+   "PX_N": {
+    "n": 24,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": 0.0,
+    "required_n_80pct_for_SESOI": 0,
+    "outcome": "INFORMATIVE_NULL"
+   }
+  },
+  "replication": {
+   "PX_A": {
+    "n": 24,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": 0.0,
+    "required_n_80pct_for_SESOI": 0,
+    "outcome": "INFORMATIVE_NULL"
+   },
+   "PX_C": {
+    "n": 24,
+    "mean": 0.189583,
+    "ci95": [
+     0.175625,
+     0.203542
+    ],
+    "mde80": 0.019955,
+    "required_n_80pct_for_SESOI": 1,
+    "outcome": "CONFIRMED"
+   },
+   "PX_E": {
+    "n": 24,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": 0.0,
+    "required_n_80pct_for_SESOI": 0,
+    "outcome": "INFORMATIVE_NULL"
+   },
+   "PX_N": {
+    "n": 24,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mde80": 0.0,
+    "required_n_80pct_for_SESOI": 0,
+    "outcome": "INFORMATIVE_NULL"
+   }
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "pass": true
+  },
+  "H2": {
+   "pass": true
+  },
+  "H3": {
+   "pass": false
+  },
+  "H4": {
+   "pass": true
+  },
+  "H5": {
+   "pass": false
+  },
+  "H6": {
+   "pass": true
+  },
+  "H7": {
+   "pass": true
+  }
+ },
+ "verification": {
+  "checks": 68,
+  "failed": 0
+ },
+ "links": {
+  "evidence": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/",
+  "page": "/oel4.html",
+  "verifier": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/verify_oel4_offline.py",
+  "preregistration": "https://clawx.click/evidence/e484-oel-joint-identification-2026-11-30/OEL4_PREREGISTRATION.json",
+  "previous": "/oel3.html"
+ }
+}

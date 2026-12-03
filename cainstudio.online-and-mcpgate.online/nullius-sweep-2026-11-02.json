@@ -1,0 +1,310 @@
+{
+ "mission_journal": {
+  "verifier": "verify_mission_journal.py",
+  "baseline_exit": 0,
+  "fields_edited": 712,
+  "refused": 712,
+  "still_accepted": 0,
+  "crashes": 0,
+  "accepted_paths": [],
+  "crash_paths": []
+ },
+ "execution_truth_receipt": {
+  "verifier": "verify_execution_truth.py",
+  "baseline_exit": 0,
+  "fields_edited": 435,
+  "refused": 435,
+  "still_accepted": 0,
+  "crashes": 0,
+  "accepted_paths": [],
+  "crash_paths": []
+ },
+ "execution_truth_anchors": {
+  "verifier": "verify_execution_truth.py",
+  "baseline_exit": 0,
+  "fields_edited": 4,
+  "refused": 4,
+  "still_accepted": 0,
+  "crashes": 0,
+  "accepted_paths": [],
+  "crash_paths": []
+ },
+ "launchpad_export": {
+  "verifier": "verify_launchpad.py",
+  "baseline_exit": 0,
+  "fields_edited": 1168,
+  "refused": 1123,
+  "still_accepted": 45,
+  "crashes": 0,
+  "accepted_paths": [
+   [
+    "producer_summary",
+    "note"
+   ],
+   [
+    "producer_summary",
+    "quorum_met"
+   ],
+   [
+    "statements",
+    0,
+    "body",
+    "checkpoint_digest"
+   ],
+   [
+    "statements",
+    0,
+    "body",
+    "decision"
+   ],
+   [
+    "statements",
+    0,
+    "body",
+    "federation_id"
+   ],
+   [
+    "statements",
+    0,
+    "body",
+    "member_id"
+   ],
+   [
+    "statements",
+    0,
+    "body",
+    "nonce"
+   ],
+   [
+    "statements",
+    0,
+    "body",
+    "reason"
+   ],
+   [
+    "statements",
+    0,
+    "digest"
+   ],
+   [
+    "statements",
+    0,
+    "signature"
+   ],
+   [
+    "statements",
+    0,
+    "signer_pub"
+   ],
+   [
+    "statements",
+    0,
+    "version"
+   ],
+   [
+    "statements",
+    1,
+    "body",
+    "checkpoint_digest"
+   ],
+   [
+    "statements",
+    1,
+    "body",
+    "decision"
+   ],
+   [
+    "statements",
+    1,
+    "body",
+    "federation_id"
+   ],
+   [
+    "statements",
+    1,
+    "body",
+    "member_id"
+   ],
+   [
+    "statements",
+    1,
+    "body",
+    "nonce"
+   ],
+   [
+    "statements",
+    1,
+    "body",
+    "reason"
+   ],
+   [
+    "statements",
+    1,
+    "digest"
+   ],
+   [
+    "statements",
+    1,
+    "signature"
+   ],
+   [
+    "statements",
+    1,
+    "signer_pub"
+   ],
+   [
+    "statements",
+    1,
+    "version"
+   ],
+   [
+    "statements",
+    2,
+    "body",
+    "checkpoint_digest"
+   ],
+   [
+    "statements",
+    2,
+    "body",
+    "decision"
+   ],
+   [
+    "statements",
+    2,
+    "body",
+    "federation_id"
+   ],
+   [
+    "statements",
+    2,
+    "body",
+    "member_id"
+   ],
+   [
+    "statements",
+    2,
+    "body",
+    "nonce"
+   ],
+   [
+    "statements",
+    2,
+    "body",
+    "reason"
+   ],
+   [
+    "statements",
+    2,
+    "digest"
+   ],
+   [
+    "statements",
+    2,
+    "signature"
+   ],
+   [
+    "statements",
+    2,
+    "signer_pub"
+   ],
+   [
+    "statements",
+    2,
+    "version"
+   ],
+   [
+    "statements",
+    3,
+    "body",
+    "checkpoint_digest"
+   ],
+   [
+    "statements",
+    3,
+    "body",
+    "decision"
+   ],
+   [
+    "statements",
+    3,
+    "body",
+    "federation_id"
+   ],
+   [
+    "statements",
+    3,
+    "body",
+    "member_id"
+   ],
+   [
+    "statements",
+    3,
+    "body",
+    "nonce"
+   ],
+   [
+    "statements",
+    3,
+    "body",
+    "reason"
+   ],
+   [
+    "statements",
+    3,
+    "digest"
+   ],
+   [
+    "statements",
+    3,
+    "signature"
+   ],
+   [
+    "statements",
+    3,
+    "signer_pub"
+   ],
+   [
+    "statements",
+    3,
+    "version"
+   ],
+   [
+    "steps",
+    13,
+    "history",
+    1,
+    "seq"
+   ],
+   [
+    "window",
+    "after_step_seq"
+   ],
+   [
+    "window",
+    "last_step_seq"
+   ]
+  ],
+  "crash_paths": []
+ },
+ "verifier_sha256": {
+  "verify_mission_journal.py": "682ce068363f5f74983b0e04e8bec63f32e52c8c25ddff622577017713e9205f",
+  "verify_execution_truth.py": "5dc6d991de7b9740b82fa3933fb96553ea94d73998df149adbdbc461e54ea754",
+  "verify_launchpad.py": "f6ff02e2a7f270eb3eaacb2c033ff0dbb9c6b7bcc592bb69ba100102fba9354f"
+ },
+ "ran_at": "2026-11-02",
+ "who": "FIRME AI CORPORATION (self-run, NOT independent)",
+ "launchpad_threshold_checks": {
+  "two witness statements broken (all 6 pairs)": "refused (exit 1) x6",
+  "only 2 statements": "refused",
+  "one statement duplicated (3 distinct remain)": "accepted (threshold 3 met by distinct statements)",
+  "one statement tripled (2 distinct)": "refused"
+ },
+ "launchpad_accepted_classes": {
+  "one witness statement of four (10 fields x 4)": 40,
+  "producer_summary/note": 1,
+  "producer_summary/quorum_met (under-claim)": 1,
+  "one history seq, still strictly increasing": 1,
+  "window paging fields (labelled unverified)": 2
+ }
+}

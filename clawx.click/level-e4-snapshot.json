@@ -1,0 +1,95 @@
+{
+ "bundle": "https://clawx.click/evidence/level-e4-heterogeneous-2026-12-01/",
+ "design": {
+  "budget": 60,
+  "dev_worlds": 60,
+  "heldout_worlds": 40,
+  "mixtures": {
+   "H1": 0.5,
+   "H2": 0.3,
+   "dev": 0.5
+  },
+  "operators": [
+   "litmax",
+   "joint",
+   "overlap"
+  ],
+  "policy": "lit-only if best-literals sample fit >= theta else XOR+literals",
+  "salts": [
+   "leve4-alpha",
+   "leve4-beta"
+  ],
+  "sesoi": 0.1,
+  "thetas": [
+   0.5,
+   0.85,
+   0.95,
+   0.999
+  ]
+ },
+ "external_review": "NOT_OBTAINED",
+ "finding": "Level E is not established. The conditional policy class is worth a large gain on the shifted held-out mixture (H2 passes on both salts), but the gated process failed to beat a matched random search of the same class (H3 fails) and lost on salt 1 because a 5-world screen eliminated the correct threshold. The bottleneck moved from product space (LEVEL-E3) to selection reliability under a 60-evaluation meta-budget.",
+ "generated_at": "2026-12-01T02:47:40Z",
+ "hypotheses": {
+  "H1_policy_beats_frozen_H1": false,
+  "H2_policy_beats_frozen_shifted": true,
+  "H3_beats_random_policy": false,
+  "H4_budget_matched": true,
+  "H5_product_differs": true,
+  "H6_replicated": false
+ },
+ "hypotheses_supported": 3,
+ "hypotheses_total": 6,
+ "improvement": {
+  "leve4-alpha": {
+   "H1": {
+    "FROZEN": 0.275,
+    "ORACLE": 0.375,
+    "POLICY": 0.15000000000000002,
+    "RANDOM": 0.375
+   },
+   "H2": {
+    "FROZEN": 0.025000000000000022,
+    "ORACLE": 0.32499999999999996,
+    "POLICY": 0.25,
+    "RANDOM": 0.32499999999999996
+   }
+  },
+  "leve4-beta": {
+   "H1": {
+    "FROZEN": 0.15000000000000002,
+    "ORACLE": 0.29999999999999993,
+    "POLICY": 0.29999999999999993,
+    "RANDOM": 0.29999999999999993
+   },
+   "H2": {
+    "FROZEN": 0.0,
+    "ORACLE": 0.25,
+    "POLICY": 0.25,
+    "RANDOM": 0.25
+   }
+  }
+ },
+ "independent_reproductions": 0,
+ "limits": [
+  "constructed Boolean mixture; not a benchmark",
+  "the product space is operator-declared (three operators, four thresholds)",
+  "the policy gain is attributable to the conditional product class, not to a better single operator",
+  "held-out families are near transfer (fresh worlds, same generator)",
+  "one host; two salts; no external reviewer; no independent reproduction"
+ ],
+ "merkle_root": "8ba005e90ecbd8e6e0c962c679ede653c60f015b8272fe113deb60435bb7d39c",
+ "model_calls": 0,
+ "schema": "cain42.level_e4.snapshot.v1",
+ "seal": "OMEGA-000001496",
+ "seal_number": 1496,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "LEVEL-E4",
+ "tamper": "7/7 rejected including re-signed semantic mutations",
+ "title": "A Level-E test with a heterogeneous product space (policy vs single operator)",
+ "verdict": "LEVEL_E_NOT_SUPPORTED",
+ "verifier": "https://clawx.click/evidence/level-e4-heterogeneous-2026-12-01/verify_leve4_offline.py",
+ "verifier_checks": "every held-out rate, improvement and hypothesis recomputed from rows"
+}

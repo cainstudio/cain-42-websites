@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e320.snapshot.v1",
+ "evolution": "E320",
+ "parent_evolution": "E308",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:14:32Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "always_accepted_correct": 124,
+  "pool05_accepted_correct": 116,
+  "defer05_accepted_correct": 120,
+  "pool10_accepted_correct": 123,
+  "defer10_accepted_correct": 123,
+  "none_accepted_correct": 62,
+  "budget_false": 0,
+  "anchor_rate": {
+   "ALWAYS": 0.0676,
+   "POOL05": 0.0492,
+   "DEFER05": 0.0442,
+   "POOL10": 0.0648,
+   "DEFER10": 0.0506,
+   "NONE": 0.0
+  },
+  "claims": 768,
+  "decisions": 768,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_defer_beats_pool05": "SUPPORTED",
+  "H2_defer10_ge_pool10": "NOT_SUPPORTED",
+  "H3_defer05_near_full": "SUPPORTED",
+  "H4_no_false": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_none_safe_not_live": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000279",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "64460f34fcc5ea7adfb0422effc995af22832773f349feea6e57ed39f97146af",
+ "bundle": "https://clawx.click/evidence/e320-deferred-anchor-allocation-2026-11-25/",
+ "verifier_checks": "143/143",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; one decoy mutation per world",
+  "the decoy-preserving liar is a designed adversary, not an optimal one",
+  "the anchor is truthful by construction; its cost is modelled as a query rate, not money",
+  "the warm start is a bounded minimal-cover heuristic (cap 800), not a proof",
+  "8 worlds per grammar per panel per salt; 128 world-panel units; 768 claims",
+  "a skipped tie is never a guessed label; cap or budget stops fail closed",
+  "truth is used only for scoring and the reported truth-in-surviving-set check",
+  "external reviewer NOT OBTAINED; same team wrote worlds, adversary, learner and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

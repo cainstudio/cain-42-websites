@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cainstudio.online/cain/schema/evidence/v1/schema.json",
+  "title": "CAIN Evidence Protocol v1.0",
+  "description": "Canonical representation of CAIN evidence",
+  "version": "1.0",
+  "type": "object",
+  "required": ["protocol_version", "evidence_id", "decision_id", "request_id", "timestamp", "recorded_at", "action", "decision", "evaluation", "evidence_metadata", "integrity"],
+  
+  "properties": {
+    "protocol_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^ev-[a-zA-Z0-9_-]+$"
+    },
+    "decision_id": {
+      "type": "string",
+      "pattern": "^dec-[a-zA-Z0-9_-]+$"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^req-[a-zA-Z0-9_-]+$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the action was proposed"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When evidence was recorded"
+    },
+    "action": {
+      "type": "object",
+      "properties": {
+        "actor": {"type": "string"},
+        "actor_type": {"type": "string"},
+        "name": {"type": "string"},
+        "resource": {"type": "string"},
+        "requested_effect": {"type": "string"}
+      }
+    },
+    "decision": {
+      "type": "object",
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": ["ALLOW", "DENY", "REQUIRE_APPROVAL", "UNKNOWN", "ERROR"]
+        },
+        "enforcement": {
+          "type": "string",
+          "enum": ["PERMIT", "BLOCK"]
+        },
+        "execution": {
+          "type": "string",
+          "enum": ["EXECUTED", "NOT_EXECUTED", "UNKNOWN"]
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "properties": {
+        "identity": {"type": "object"},
+        "policy": {"type": "object"},
+        "authorization": {"type": "object"},
+        "risk": {"type": "object"},
+        "verification": {"type": "object"}
+      }
+    },
+    "evidence_metadata": {
+      "type": "object",
+      "required": ["schema_version", "release"],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "release": {"type": "string"},
+        "environment": {"type": "string"},
+        "region": {"type": "string"}
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "required": ["algorithm", "hash", "canonical_form"],
+      "properties": {
+        "algorithm": {
+          "type": "string",
+          "enum": ["SHA-256", "SHA-384", "SHA-512"]
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]+$"
+        },
+        "canonical_form": {
+          "type": "string",
+          "description": "Canonical serialization of evidence"
+        },
+        "signature": {
+          "type": ["string", "null"]
+        },
+        "signature_algorithm": {
+          "type": ["string", "null"]
+        },
+        "public_key_id": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "session_id": {"type": "string"},
+        "task_id": {"type": "string"},
+        "source": {"type": "string"}
+      }
+    }
+  }
+}

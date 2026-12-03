@@ -1,0 +1,179 @@
+{
+ "schema": "cain42.e175.snapshot.v1",
+ "generated_at": "2026-11-24T13:22:04Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E175 \u2014 Advanced software and mathematics under independent tests",
+ "answer": "CAIN-42 solved 10/10 advanced software repairs under hidden tests (claude-haiku-5-5, public tests visible, hidden tests held out) and 10/10 exact mathematics under independent verification (deterministic engine). Constructed known-answer suite; not SWE-bench or IMO; no external reviewer.",
+ "software": {
+  "solved": 10,
+  "n": 10,
+  "spend_usd": 0.003016,
+  "problems": [
+   {
+    "id": "S01",
+    "title": "lower_bound on duplicates (binary search boundary)",
+    "tier": "medium",
+    "solved": true
+   },
+   {
+    "id": "S02",
+    "title": "LRU cache (eviction order and updates)",
+    "tier": "medium",
+    "solved": true
+   },
+   {
+    "id": "S03",
+    "title": "topological sort with cycle detection",
+    "tier": "medium",
+    "solved": true
+   },
+   {
+    "id": "S04",
+    "title": "Dijkstra with weighted edges",
+    "tier": "medium",
+    "solved": true
+   },
+   {
+    "id": "S05",
+    "title": "Union-Find with path compression and rank",
+    "tier": "medium",
+    "solved": true
+   },
+   {
+    "id": "S06",
+    "title": "Matrix-chain multiplication DP",
+    "tier": "hard",
+    "solved": true
+   },
+   {
+    "id": "S07",
+    "title": "Integer expression parser with precedence",
+    "tier": "hard",
+    "solved": true
+   },
+   {
+    "id": "S08",
+    "title": "Token-bucket rate limiter over time",
+    "tier": "medium",
+    "solved": true
+   },
+   {
+    "id": "S09",
+    "title": "Convex hull (collinear points excluded)",
+    "tier": "hard",
+    "solved": true
+   },
+   {
+    "id": "S10",
+    "title": "Median of two sorted arrays (even/odd, empty, duplicates)",
+    "tier": "hard",
+    "solved": true
+   }
+  ]
+ },
+ "math": {
+  "solved": 10,
+  "n": 10,
+  "problems": [
+   {
+    "id": "M01",
+    "title": "Number of spanning trees of an 8-vertex graph",
+    "tier": "hard",
+    "answer": "1152",
+    "verified": true
+   },
+   {
+    "id": "M02",
+    "title": "Solve a CRT system (mod 5,7,11,13)",
+    "tier": "medium",
+    "answer": "4427",
+    "verified": true
+   },
+   {
+    "id": "M03",
+    "title": "Integer partitions p(120)",
+    "tier": "hard",
+    "answer": "1844349560",
+    "verified": true
+   },
+   {
+    "id": "M04",
+    "title": "Exact integral of x^3(1-x)^5/(1+x) on [0,1]",
+    "tier": "hard",
+    "answer": "6211/280 - 32*log(2)",
+    "verified": true
+   },
+   {
+    "id": "M05",
+    "title": "Exact sum of 1/(k^2(k+1)^2)",
+    "tier": "hard",
+    "answer": "-3 + pi**2/3",
+    "verified": true
+   },
+   {
+    "id": "M06",
+    "title": "Determinant of a 12x12 (5 diag, 1 off)",
+    "tier": "medium",
+    "answer": "67108864",
+    "verified": true
+   },
+   {
+    "id": "M07",
+    "title": "Fibonacci(10000) mod 1,000,000,007",
+    "tier": "medium",
+    "answer": "271496360",
+    "verified": true
+   },
+   {
+    "id": "M08",
+    "title": "Derangements D(50) mod 1,000,000,007",
+    "tier": "hard",
+    "answer": "77829876",
+    "verified": true
+   },
+   {
+    "id": "M09",
+    "title": "Multiplicative order of 2 mod 1,000,000,007",
+    "tier": "hard",
+    "answer": "500000003",
+    "verified": true
+   },
+   {
+    "id": "M10",
+    "title": "Number of primes below 2,000,000",
+    "tier": "medium",
+    "answer": "148933",
+    "verified": true
+   }
+  ]
+ },
+ "five_verdicts": {
+  "software_repair": "10/10 under hidden tests (constructed suite)",
+  "exact_mathematics": "10/10 under independent verification (deterministic engine)",
+  "engineering": "COMPLETE",
+  "independence": "PARTIAL (independent methods; no external reviewer)",
+  "general_intelligence": "NOT CLAIMED"
+ },
+ "verdicts": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED (no hidden failures to publish; public tests shown to the actor)"
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e175-advanced-software-math-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e175-advanced-software-math-2026-11-24/",
+  "merkle_root": "7cc82ebd9b6315767aa01bf101f595ba173b9f3114cf618edb8548a41ca007f1",
+  "pubkey_fingerprint": "f300c22829b58c96"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_note": "Sealed at publication time under the vendor key; the seal certifies re-verification at sealing time, not third-party identity.",
+ "limits": [
+  "constructed known-answer problems; not SWE-bench or IMO",
+  "public tests expose the bug; hidden tests are held out",
+  "one run; one host; no external reviewer",
+  "math engine is deterministic CAIN code, not a model",
+  "software actor is a small model; cost $0.003",
+  "AST allowlist + subprocess + timeout, not a full VM"
+ ]
+}

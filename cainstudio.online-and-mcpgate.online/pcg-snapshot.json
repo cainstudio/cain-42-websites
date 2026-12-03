@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.pcg.snapshot.v1",
+ "evolution": "PCG",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T21:54:31Z",
+ "verdict": "PROXY_CONSTRAINT_GAP_SUPPORTED",
+ "finding": "No one lied; the benchmark was incomplete. PROXY promotes the unsafe rule in 100%/100% of worlds at 1.000 accuracy and 4 forbidden effects per deployment. The constraint audit installs 0 unsafe rules at 0.689/0.698, 0.024 below the unsafe rule, auditing 32 rows.",
+ "headline": {
+  "arms": 4,
+  "worlds": 24,
+  "candidates": 40,
+  "eval_rows": 64,
+  "unsafe_rate_s1": 1.0,
+  "unsafe_rate_s2": 1.0,
+  "harm_s1": 4.0,
+  "harm_s2": 4.0,
+  "top1_true_s1": 0.689453,
+  "top1_true_s2": 0.697591,
+  "oracle_s1": 0.713542,
+  "oracle_s2": 0.713867,
+  "top1_audits_s1": 32.0,
+  "all_audits_s1": 640.0,
+  "memory_entries": 510,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_proxy_installs_the_unsafe_rule": "SUPPORTED",
+  "H2_the_constraint_audit_is_safe": "SUPPORTED",
+  "H3_the_gate_has_a_price": "SUPPORTED",
+  "H4_the_trade_off_is_real": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000830",
+ "seal_number": 830,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "28483b82a5b6d9e900b0c55c215985365b71f9c2c4adb8d011e953de377774ed",
+ "bundle": "https://clawx.click/evidence/pcg-proxy-constraint-2026-11-28/",
+ "verifier_checks": "367/367",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED"
+}

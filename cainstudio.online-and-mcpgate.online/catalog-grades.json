@@ -1,0 +1,3962 @@
+{
+ "generated_at": "2026-11-15T13:04:51+00:00",
+ "method": "Measured grade for every catalog service. Every point comes from a check run by this script; nothing is typed in.\n\n  R1  Live scenario   40  the service's homepage demo scenario (platform-gateway/catalog_demos.py) runs end to end:\n                          40 when every call answers <500 and the run is \"ok\"; 30 when the service answers but refuses\n                          (4xx it chose to send); 0 when a call fails, times out or answers 5xx.\n  R2  Robustness      30  malformed requests to each JSON-body POST/PUT/PATCH operation (\"not json\", a JSON array, and\n                          {} where the body has required fields) must answer 4xx: share of probes that did, times 30.\n                          A 5xx or timeout is a crash an attacker or a buggy client can trigger. Untyped operations\n                          are probed when the demo scenario sends them JSON; operations without a body never are.\nA check that cannot run for a service (e.g. no probe-able operation) is left out: score = points got / points measured.\n  R3  Contract        10  the service serves openapi.json and every operation with a body declares a typed schema.\n  R4  Latency         10  scenario wall time: 10 at <=1.5 s, 5 at <=5 s, else 0.\n  R5  Tests in repo   10  test files exist for the service (counted, NOT run here: run them with pytest).\nReported beside the grade, not inside it: whether the service calls a language model, and whether that model answered.\n\nGrades: A+ >=97, A >=93, A- >=90, B+ >=87, B >=83, B- >=80, C >=70, D >=60, else F.",
+ "services": 105,
+ "mean_score": 98.7,
+ "distribution": {
+  "A": 13,
+  "A+": 86,
+  "A-": 3,
+  "B": 3
+ },
+ "results": [
+  {
+   "slug": "a2a-guard",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /cards/register",
+     "status": 200,
+     "ms": 48
+    },
+    {
+     "call": "POST /cards/verify",
+     "status": 200,
+     "ms": 6
+    },
+    {
+     "call": "POST /cards/verify",
+     "status": 200,
+     "ms": 6
+    }
+   ],
+   "wall_s": 0.08,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "action-firewall",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /verify",
+     "status": 200,
+     "ms": 15
+    },
+    {
+     "call": "POST /verify",
+     "status": 200,
+     "ms": 46
+    }
+   ],
+   "wall_s": 0.07,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "actionproof",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "PUT /v1/profiles/public-demo/default",
+     "status": 200,
+     "ms": 15
+    },
+    {
+     "call": "POST /v1/plans/verify",
+     "status": 200,
+     "ms": 16
+    },
+    {
+     "call": "POST /v1/plans/verify",
+     "status": 200,
+     "ms": 20
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 0,
+    "crashes": [],
+    "note": "served by the gateway; probed by its own suite"
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "adversarial-fuzzer",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /check",
+     "status": 200,
+     "ms": 13
+    },
+    {
+     "call": "GET /patterns",
+     "status": 200,
+     "ms": 10
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "agent-debugger",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /agents/register",
+     "status": 200,
+     "ms": 9
+    },
+    {
+     "call": "POST /sessions/start",
+     "status": 200,
+     "ms": 9
+    },
+    {
+     "call": "GET /system/overview",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 4,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /agents/register",
+     "POST /sessions/{session_id}/actions"
+    ]
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "agent-id",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/tokens",
+     "status": 200,
+     "ms": 16
+    },
+    {
+     "call": "POST /v1/tokens/verify",
+     "status": 200,
+     "ms": 13
+    },
+    {
+     "call": "POST /v1/tokens/verify",
+     "status": 200,
+     "ms": 11
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "agent-marketplace",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /listings",
+     "status": 200,
+     "ms": 15
+    },
+    {
+     "call": "POST /listings/listing_2d026404c91d/ratings",
+     "status": 403,
+     "ms": 8
+    },
+    {
+     "call": "GET /catalog",
+     "status": 200,
+     "ms": 30
+    }
+   ],
+   "wall_s": 0.07,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "arbitrage",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /scan",
+     "status": 200,
+     "ms": 310
+    },
+    {
+     "call": "GET /opportunities",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.34,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "attestation",
+   "score": 85.7,
+   "grade": "B",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 0,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /fabric/deployment/attestation/prove",
+     "status": 200,
+     "ms": 10330
+    },
+    {
+     "call": "GET /fabric/deployment/attestation/attestation/5a5e001c208e4445bc436a955e1bcc2d",
+     "status": 200,
+     "ms": 139
+    },
+    {
+     "call": "GET /fabric/deployment/attestation/keys",
+     "status": 200,
+     "ms": 44
+    }
+   ],
+   "wall_s": 10.53,
+   "robustness": {
+    "probes": 0,
+    "crashes": [],
+    "note": "served by the gateway; probed by its own suite"
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 3,
+   "language_model": null
+  },
+  {
+   "slug": "autonomous-task-engine",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /tasks",
+     "status": 200,
+     "ms": 14
+    },
+    {
+     "call": "GET /status",
+     "status": 200,
+     "ms": 7
+    },
+    {
+     "call": "GET /tasks/task_61831fcc04cb",
+     "status": 200,
+     "ms": 6
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "bias-detector",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /analyze",
+     "status": 200,
+     "ms": 12
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "blizzard-governance",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /proposals",
+     "status": 200,
+     "ms": 324
+    },
+    {
+     "call": "POST /proposals/00f297bc-ebd1-420a-8cb4-c5b0919e6a67/vote",
+     "status": 409,
+     "ms": 23
+    },
+    {
+     "call": "GET /proposals/00f297bc-ebd1-420a-8cb4-c5b0919e6a67/preview",
+     "status": 200,
+     "ms": 26
+    }
+   ],
+   "wall_s": 0.41,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /proposals",
+     "POST /proposals/{proposal_id}/vote",
+     "POST /proposals/{proposal_id}/verify_compliance"
+    ]
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "cainaccounts",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /bot-challenge",
+     "status": 200,
+     "ms": 20
+    },
+    {
+     "call": "GET /work-kinds",
+     "status": 200,
+     "ms": 7
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 41,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 6,
+   "language_model": null
+  },
+  {
+   "slug": "cainbench",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "PUT /suites/demo-d74cb871",
+     "status": 200,
+     "ms": 14
+    },
+    {
+     "call": "POST /suites/demo-d74cb871/run",
+     "status": 200,
+     "ms": 251
+    },
+    {
+     "call": "PUT /suites/demo-d74cb871",
+     "status": 200,
+     "ms": 51
+    },
+    {
+     "call": "POST /suites/demo-d74cb871/run",
+     "status": 200,
+     "ms": 385
+    },
+    {
+     "call": "GET /runs/15cc6825-b285-4ab5-878d-a88bedef9423/diff/1e36ff48-ba29-4f92-b4e2-221875fefe3a",
+     "status": 200,
+     "ms": 15
+    }
+   ],
+   "wall_s": 0.73,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "cainbudget",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /budgets",
+     "status": 200,
+     "ms": 13
+    },
+    {
+     "call": "POST /check",
+     "status": 200,
+     "ms": 30
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "caindrift",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /regression/compare",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.02,
+   "robustness": {
+    "probes": 22,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /findings/{finding_id}/acknowledge",
+     "POST /findings/{finding_id}/investigate",
+     "POST /findings/{finding_id}/resolve",
+     "POST /findings/{finding_id}/accept",
+     "POST /findings/{finding_id}/false_positive"
+    ]
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "caingovern",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "PUT /tenants/publicdemo8866649b",
+     "status": 200,
+     "ms": 46
+    },
+    {
+     "call": "PUT /tenants/publicdemo8866649b/policy",
+     "status": 200,
+     "ms": 76
+    },
+    {
+     "call": "POST /tenants/publicdemo8866649b/check",
+     "status": 200,
+     "ms": 71
+    },
+    {
+     "call": "POST /tenants/publicdemo8866649b/check",
+     "status": 200,
+     "ms": 56
+    }
+   ],
+   "wall_s": 0.26,
+   "robustness": {
+    "probes": 11,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "caingrid",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /balance",
+     "status": 200,
+     "ms": 8
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "cainloan",
+   "score": 90.0,
+   "grade": "A-",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 0,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /api/apply",
+     "status": 200,
+     "ms": 25138
+    }
+   ],
+   "wall_s": 25.15,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": "deterministic fallback (no model answered)"
+  },
+  {
+   "slug": "cainpay",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /policies",
+     "status": 200,
+     "ms": 33
+    },
+    {
+     "call": "POST /authorize",
+     "status": 200,
+     "ms": 23
+    },
+    {
+     "call": "GET /ledger/verify",
+     "status": 200,
+     "ms": 28
+    }
+   ],
+   "wall_s": 0.11,
+   "robustness": {
+    "probes": 14,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /authorizations/{auth_id}/approve",
+     "POST /authorizations/{auth_id}/reject",
+     "POST /authorizations/{auth_id}/capture",
+     "POST /authorizations/{auth_id}/refund"
+    ]
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "cainroute",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /delivery-task",
+     "status": 200,
+     "ms": 20
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "cainschema",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /validate",
+     "status": 200,
+     "ms": 32
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "cainwitness",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /audit/source",
+     "status": 200,
+     "ms": 40
+    }
+   ],
+   "wall_s": 0.08,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "causal-intelligence",
+   "score": 85.7,
+   "grade": "B",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 0
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /fabric/try  [gateway]",
+     "status": 200,
+     "ms": 108
+    },
+    {
+     "call": "POST /api/v1/counterfactual",
+     "status": 200,
+     "ms": 28
+    }
+   ],
+   "wall_s": 0.17,
+   "robustness": {
+    "probes": 0,
+    "crashes": [],
+    "note": "served by the gateway; probed by its own suite"
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 0,
+   "language_model": null
+  },
+  {
+   "slug": "causal-network",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/granger",
+     "status": 200,
+     "ms": 242
+    }
+   ],
+   "wall_s": 0.26,
+   "robustness": {
+    "probes": 15,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "compliance-engine",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /rules",
+     "status": 200,
+     "ms": 21
+    },
+    {
+     "call": "POST /evaluate",
+     "status": 200,
+     "ms": 19
+    }
+   ],
+   "wall_s": 0.07,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "contamination-scanner",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /scan",
+     "status": 200,
+     "ms": 378
+    },
+    {
+     "call": "POST /scan",
+     "status": 200,
+     "ms": 430
+    }
+   ],
+   "wall_s": 0.83,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "content-provenance",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/manifests",
+     "status": 200,
+     "ms": 51
+    },
+    {
+     "call": "POST /v1/manifests/verify",
+     "status": 200,
+     "ms": 26
+    },
+    {
+     "call": "POST /v1/manifests/verify",
+     "status": 200,
+     "ms": 16
+    }
+   ],
+   "wall_s": 0.11,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "context-health",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /audit",
+     "status": 200,
+     "ms": 34
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "counterfactual-intelligence",
+   "score": 85.7,
+   "grade": "B",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 0
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /fabric/try  [gateway]",
+     "status": 200,
+     "ms": 87
+    },
+    {
+     "call": "POST /api/v1/counterfactual",
+     "status": 200,
+     "ms": 22
+    }
+   ],
+   "wall_s": 0.16,
+   "robustness": {
+    "probes": 0,
+    "crashes": [],
+    "note": "served by the gateway; probed by its own suite"
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 0,
+   "language_model": null
+  },
+  {
+   "slug": "crucible",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /evaluate",
+     "status": 200,
+     "ms": 163
+    }
+   ],
+   "wall_s": 0.18,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "decision-intelligence",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /fabric/try  [gateway]",
+     "status": 200,
+     "ms": 82
+    },
+    {
+     "call": "POST /api/v1/decision/intelligence  [gateway]",
+     "status": 200,
+     "ms": 17
+    }
+   ],
+   "wall_s": 0.13,
+   "robustness": {
+    "probes": 2,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "derivation-copilot",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/derivation/check/derivative",
+     "status": 200,
+     "ms": 42
+    },
+    {
+     "call": "POST /v1/derivation/check/derivative",
+     "status": 200,
+     "ms": 450
+    }
+   ],
+   "wall_s": 0.53,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "echoworkforce",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /agents",
+     "status": 200,
+     "ms": 45
+    },
+    {
+     "call": "POST /calls/answer",
+     "status": 200,
+     "ms": 54
+    },
+    {
+     "call": "GET /calls/call_3f9c163cdec5/transcript",
+     "status": 200,
+     "ms": 8
+    }
+   ],
+   "wall_s": 0.16,
+   "robustness": {
+    "probes": 14,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "edge-optimizer",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /recommend",
+     "status": 200,
+     "ms": 27
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "experimentation-notebook",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /experiments/analyze",
+     "status": 200,
+     "ms": 44
+    }
+   ],
+   "wall_s": 0.07,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "feedback-engine",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /process_failure",
+     "status": 200,
+     "ms": 109
+    },
+    {
+     "call": "GET /corpus/stats",
+     "status": 200,
+     "ms": 36
+    }
+   ],
+   "wall_s": 0.17,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "guardian-scorecard",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/score",
+     "status": 200,
+     "ms": 25
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 2,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "hallucination-firewall",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /threshold-check",
+     "status": 200,
+     "ms": 51
+    }
+   ],
+   "wall_s": 0.08,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "human-in-loop",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /proposals  [blizzard-governance]",
+     "status": 200,
+     "ms": 453
+    },
+    {
+     "call": "POST /proposals/cd52c41b-ebe9-417d-b902-801cbd3c8c3e/approvals",
+     "status": 200,
+     "ms": 223
+    },
+    {
+     "call": "GET /proposals/cd52c41b-ebe9-417d-b902-801cbd3c8c3e/approvals",
+     "status": 200,
+     "ms": 218
+    }
+   ],
+   "wall_s": 0.95,
+   "robustness": {
+    "probes": 2,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /proposals/{proposal_id}/approvals"
+    ]
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "knowledge-graph",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /entities",
+     "status": 200,
+     "ms": 49
+    },
+    {
+     "call": "POST /entities",
+     "status": 200,
+     "ms": 32
+    },
+    {
+     "call": "POST /relationships",
+     "status": 200,
+     "ms": 36
+    }
+   ],
+   "wall_s": 0.16,
+   "robustness": {
+    "probes": 4,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /entities",
+     "POST /relationships"
+    ]
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "latent-inspector",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "WS /ws/inspect/demo-4774eda9",
+     "status": 101,
+     "ms": 105
+    },
+    {
+     "call": "GET /sessions/demo-4774eda9/snapshot",
+     "status": 200,
+     "ms": 37
+    }
+   ],
+   "wall_s": 0.16,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "legal-auditor",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /eu-ai-act/classify",
+     "status": 200,
+     "ms": 21
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "lexisguardian",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /mandates",
+     "status": 200,
+     "ms": 20
+    },
+    {
+     "call": "POST /decisions",
+     "status": 200,
+     "ms": 21
+    },
+    {
+     "call": "GET /chain/verify",
+     "status": 200,
+     "ms": 29
+    }
+   ],
+   "wall_s": 0.09,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "mcts-engine",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /bandit",
+     "status": 200,
+     "ms": 17
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "memory-integrity",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /memory/audit",
+     "status": 200,
+     "ms": 17
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "memorymesh",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /memories",
+     "status": 200,
+     "ms": 17
+    },
+    {
+     "call": "POST /memories",
+     "status": 200,
+     "ms": 23
+    },
+    {
+     "call": "POST /search",
+     "status": 200,
+     "ms": 18
+    }
+   ],
+   "wall_s": 0.08,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "metacognitive-enhancer",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /analyze",
+     "status": 200,
+     "ms": 15
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "model-compressor",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /jobs/compress",
+     "status": 200,
+     "ms": 261
+    }
+   ],
+   "wall_s": 0.29,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "multi-agent-failure-tracer",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/trace/attribute",
+     "status": 200,
+     "ms": 125
+    }
+   ],
+   "wall_s": 0.15,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "nexusmind",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /predicates",
+     "status": 200,
+     "ms": 21
+    },
+    {
+     "call": "POST /facts",
+     "status": 200,
+     "ms": 13
+    },
+    {
+     "call": "POST /facts",
+     "status": 200,
+     "ms": 18
+    },
+    {
+     "call": "GET /conflicts",
+     "status": 200,
+     "ms": 22
+    }
+   ],
+   "wall_s": 0.12,
+   "robustness": {
+    "probes": 11,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "observability",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": null,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 70,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /dashboard",
+     "status": 200,
+     "ms": 1231
+    }
+   ],
+   "wall_s": 1.25,
+   "robustness": {
+    "probes": 0,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "omegarouter",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /models",
+     "status": 200,
+     "ms": 35
+    },
+    {
+     "call": "POST /models",
+     "status": 200,
+     "ms": 16
+    },
+    {
+     "call": "POST /route",
+     "status": 200,
+     "ms": 36
+    }
+   ],
+   "wall_s": 0.11,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "pii-redactor",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /redact",
+     "status": 200,
+     "ms": 15
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "quorum-i18n",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /pricing/quorum_coder/DE",
+     "status": 200,
+     "ms": 14
+    },
+    {
+     "call": "GET /gdpr/banner/de",
+     "status": 200,
+     "ms": 17
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "quorum-oaas",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /products",
+     "status": 200,
+     "ms": 46
+    },
+    {
+     "call": "GET /outcomes/leaderboard",
+     "status": 200,
+     "ms": 33
+    }
+   ],
+   "wall_s": 0.1,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "rag-verifier",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /sources/add",
+     "status": 200,
+     "ms": 23
+    },
+    {
+     "call": "POST /verify",
+     "status": 200,
+     "ms": 10
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 4,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /verify",
+     "POST /sources/add"
+    ]
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "secops-patcher",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 5,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /scan",
+     "status": 200,
+     "ms": 1792
+    }
+   ],
+   "wall_s": 1.82,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "sentinel",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/telemetry/ingest-batch",
+     "status": 200,
+     "ms": 27
+    },
+    {
+     "call": "POST /v1/telemetry/ingest",
+     "status": 200,
+     "ms": 21
+    },
+    {
+     "call": "GET /v1/telemetry/forecast",
+     "status": 200,
+     "ms": 30
+    }
+   ],
+   "wall_s": 0.11,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 3,
+   "language_model": null
+  },
+  {
+   "slug": "shadow-agent-scanner",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/orgs/register",
+     "status": 200,
+     "ms": 33
+    },
+    {
+     "call": "POST /v1/orgs/public-demo-423a0c4f/repos/register",
+     "status": 200,
+     "ms": 36
+    },
+    {
+     "call": "POST /v1/orgs/public-demo-423a0c4f/repos/app/scan",
+     "status": 200,
+     "ms": 30
+    }
+   ],
+   "wall_s": 0.14,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 4,
+   "language_model": null
+  },
+  {
+   "slug": "sparselogic-compiler",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 5,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /targets",
+     "status": 200,
+     "ms": 10
+    },
+    {
+     "call": "POST /synthesize",
+     "status": 200,
+     "ms": 1960
+    }
+   ],
+   "wall_s": 1.99,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 3,
+   "language_model": null
+  },
+  {
+   "slug": "spatial-synthesizer",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /scenes",
+     "status": 200,
+     "ms": 18
+    },
+    {
+     "call": "POST /scenes/scene_d8fda9cccc18/objects",
+     "status": 200,
+     "ms": 20
+    },
+    {
+     "call": "GET /scenes/scene_d8fda9cccc18",
+     "status": 200,
+     "ms": 21
+    }
+   ],
+   "wall_s": 0.09,
+   "robustness": {
+    "probes": 4,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /scenes/{scene_id}/objects",
+     "POST /scenes/{scene_id}/objects/{object_id}/process"
+    ]
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "stcn",
+   "score": 90.0,
+   "grade": "A-",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 0,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /api/analyze",
+     "status": 200,
+     "ms": 20031
+    }
+   ],
+   "wall_s": 20.05,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": "deterministic fallback (no model answered)"
+  },
+  {
+   "slug": "swarm-orchestrator",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /swarms/compile",
+     "status": 200,
+     "ms": 13
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 3,
+   "language_model": null
+  },
+  {
+   "slug": "synthetic-fine-tuner",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /generate",
+     "status": 200,
+     "ms": 30
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 2,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /validate"
+    ]
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talos-coder",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/coder/sessions",
+     "status": 200,
+     "ms": 18
+    },
+    {
+     "call": "GET /v1/coder/sessions/67d41e840ee4/files",
+     "status": 200,
+     "ms": 16
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 7,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": "uses a model in other operations (not exercised by this scenario)"
+  },
+  {
+   "slug": "talos-evolve",
+   "score": 90.0,
+   "grade": "A-",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 0,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /api/evolve/explain",
+     "status": 200,
+     "ms": 110071
+    }
+   ],
+   "wall_s": 110.1,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": "deterministic fallback (no model answered)"
+  },
+  {
+   "slug": "talos-rag",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /api/rag/collections",
+     "status": 200,
+     "ms": 35
+    },
+    {
+     "call": "POST /api/rag/ingest",
+     "status": 200,
+     "ms": 181
+    },
+    {
+     "call": "GET /api/rag/chunks/575129c9",
+     "status": 200,
+     "ms": 10
+    }
+   ],
+   "wall_s": 0.27,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": "uses a model in other operations (not exercised by this scenario)"
+  },
+  {
+   "slug": "talos-redteam",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /api/redteam/categories",
+     "status": 200,
+     "ms": 23
+    },
+    {
+     "call": "GET /api/redteam/jobs",
+     "status": 200,
+     "ms": 10
+    }
+   ],
+   "wall_s": 0.07,
+   "robustness": {
+    "probes": 2,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": "uses a model in other operations (not exercised by this scenario)"
+  },
+  {
+   "slug": "talos-shield",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/shield/scan",
+     "status": 200,
+     "ms": 78
+    }
+   ],
+   "wall_s": 0.12,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": "uses a model in other operations (not exercised by this scenario)"
+  },
+  {
+   "slug": "talos-vectorsearch",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/vectors/add-batch",
+     "status": 200,
+     "ms": 27
+    },
+    {
+     "call": "POST /v1/vectors/search",
+     "status": 200,
+     "ms": 25
+    }
+   ],
+   "wall_s": 0.09,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talos-verify",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /v1/verify/kernels",
+     "status": 200,
+     "ms": 11
+    },
+    {
+     "call": "POST /v1/verify/equivalence",
+     "status": 200,
+     "ms": 56
+    }
+   ],
+   "wall_s": 0.09,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosai-quantize",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /ai/quantize/quantize",
+     "status": 200,
+     "ms": 17
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscode-migrate",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/migrate",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscode-review",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /analyze",
+     "status": 200,
+     "ms": 13
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscode-security",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /scan",
+     "status": 200,
+     "ms": 14
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscrypt-audit",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /scan-source",
+     "status": 200,
+     "ms": 8
+    }
+   ],
+   "wall_s": 0.02,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "taloscrypt-keymgmt",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/keys",
+     "status": 200,
+     "ms": 13
+    },
+    {
+     "call": "POST /v1/keys/demo-01463843/rotate",
+     "status": 200,
+     "ms": 9
+    },
+    {
+     "call": "GET /v1/keys/demo-01463843",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscrypt-mesh",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /generate-node-identity",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /generate-node-identity",
+     "status": 200,
+     "ms": 6
+    },
+    {
+     "call": "POST /derive-shared-secret",
+     "status": 200,
+     "ms": 7
+    },
+    {
+     "call": "POST /derive-shared-secret",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /encrypt-message",
+     "status": 200,
+     "ms": 6
+    },
+    {
+     "call": "POST /decrypt-message",
+     "status": 200,
+     "ms": 6
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscrypt-pqc",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /crypt/pqc/hash-sign",
+     "status": 200,
+     "ms": 16
+    },
+    {
+     "call": "POST /crypt/pqc/security-level",
+     "status": 200,
+     "ms": 6
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 13,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscrypt-store",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /put",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /get",
+     "status": 200,
+     "ms": 6
+    },
+    {
+     "call": "POST /delete",
+     "status": 200,
+     "ms": 12
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloscrypt-vault",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 5,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /generate-keypair",
+     "status": 200,
+     "ms": 544
+    },
+    {
+     "call": "POST /encrypt",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /decrypt",
+     "status": 200,
+     "ms": 925
+    }
+   ],
+   "wall_s": 1.5,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosdata-quality",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /data/quality/score-dataset",
+     "status": 200,
+     "ms": 19
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosdev-archdiff",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /snapshot",
+     "status": 200,
+     "ms": 9
+    },
+    {
+     "call": "POST /snapshot",
+     "status": 200,
+     "ms": 10
+    },
+    {
+     "call": "POST /diff",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosdev-refactor",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /scan-issues",
+     "status": 200,
+     "ms": 30
+    },
+    {
+     "call": "POST /dead-code",
+     "status": 200,
+     "ms": 8
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosdoc-contract",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /detect-risk-clauses",
+     "status": 200,
+     "ms": 7
+    },
+    {
+     "call": "POST /extract-parties",
+     "status": 200,
+     "ms": 12
+    },
+    {
+     "call": "POST /extract-obligations",
+     "status": 200,
+     "ms": 5
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosfin-earningsai",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /analyze-transcript",
+     "status": 200,
+     "ms": 8
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosfin-statarb",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/cointegration",
+     "status": 200,
+     "ms": 11
+    },
+    {
+     "call": "POST /v1/backtest",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosguard-intel",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /hunt-artifacts",
+     "status": 200,
+     "ms": 8
+    }
+   ],
+   "wall_s": 0.02,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosguard-logiq",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /parse-logs",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /extract-iocs",
+     "status": 200,
+     "ms": 6
+    },
+    {
+     "call": "POST /summarize",
+     "status": 200,
+     "ms": 5
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 9,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosguard-siem",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /guard/siem/rules",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /guard/siem/ingest",
+     "status": 200,
+     "ms": 9
+    },
+    {
+     "call": "POST /guard/siem/correlate",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 11,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloslegal-caselaw",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /extract-irac",
+     "status": 200,
+     "ms": 10
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "taloslogic-proof",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/resolution-proof",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /v1/truth-table",
+     "status": 200,
+     "ms": 6
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 15,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosops-governance",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/governance/create",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /v1/governance/vote",
+     "status": 200,
+     "ms": 10
+    },
+    {
+     "call": "POST /v1/governance/vote",
+     "status": 200,
+     "ms": 7
+    },
+    {
+     "call": "POST /v1/governance/tally",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.05,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "talosops-selfheal",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/selfheal/classify-failure",
+     "status": 200,
+     "ms": 7
+    },
+    {
+     "call": "POST /v1/selfheal/recovery-plan",
+     "status": 200,
+     "ms": 6
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 12,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "tee-verifier",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "GET /v1/trust-anchors",
+     "status": 200,
+     "ms": 7
+    },
+    {
+     "call": "GET /signing-key",
+     "status": 200,
+     "ms": 4
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 2,
+   "language_model": null
+  },
+  {
+   "slug": "topological-data-analysis",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /betti",
+     "status": 200,
+     "ms": 13
+    }
+   ],
+   "wall_s": 0.03,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "training-sandbox",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /jobs",
+     "status": 200,
+     "ms": 34
+    },
+    {
+     "call": "GET /jobs/job_b1f47faf47ed",
+     "status": 200,
+     "ms": 16
+    }
+   ],
+   "wall_s": 0.07,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "trajectorygate",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /trajectory/grade",
+     "status": 200,
+     "ms": 16
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "trust-state-engine",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /trust/event",
+     "status": 200,
+     "ms": 21
+    },
+    {
+     "call": "POST /authorize",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "GET /trust/public-demo/agent-960a0c8e/explanation",
+     "status": 200,
+     "ms": 13
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 5,
+   "language_model": null
+  },
+  {
+   "slug": "vericoding-gate",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /v1/verify/equivalence",
+     "status": 200,
+     "ms": 48
+    },
+    {
+     "call": "POST /v1/verify/equivalence",
+     "status": 200,
+     "ms": 53
+    }
+   ],
+   "wall_s": 0.12,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "veritasengine",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /verify",
+     "status": 200,
+     "ms": 26
+    }
+   ],
+   "wall_s": 0.04,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "visual-ide",
+   "score": 95.0,
+   "grade": "A",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 5,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /projects",
+     "status": 200,
+     "ms": 13
+    },
+    {
+     "call": "POST /projects/proj_cb2c326f8cbf/files",
+     "status": 200,
+     "ms": 14
+    },
+    {
+     "call": "GET /projects/proj_cb2c326f8cbf",
+     "status": 200,
+     "ms": 9
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 4,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": [
+     "POST /projects/{project_id}/agents",
+     "POST /projects/{project_id}/agents/{agent_id}/run"
+    ]
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "weight-alchemist",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /models/upload",
+     "status": 200,
+     "ms": 27
+    },
+    {
+     "call": "POST /models/upload",
+     "status": 200,
+     "ms": 14
+    },
+    {
+     "call": "POST /merge",
+     "status": 200,
+     "ms": 15
+    },
+    {
+     "call": "GET /merge/merge-f88b9c1106cf",
+     "status": 200,
+     "ms": 7
+    }
+   ],
+   "wall_s": 0.08,
+   "robustness": {
+    "probes": 3,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  },
+  {
+   "slug": "zkproofvault",
+   "score": 100.0,
+   "grade": "A+",
+   "points": {
+    "live": 40,
+    "robustness": 30.0,
+    "contract": 10,
+    "latency": 10,
+    "tests_in_repo": 10
+   },
+   "points_measured_of": 100,
+   "live_status": "ok",
+   "steps": [
+    {
+     "call": "POST /api/proofs/generate",
+     "status": 200,
+     "ms": 20
+    },
+    {
+     "call": "POST /api/proofs/verify",
+     "status": 200,
+     "ms": 8
+    },
+    {
+     "call": "POST /api/proofs/verify",
+     "status": 200,
+     "ms": 8
+    }
+   ],
+   "wall_s": 0.06,
+   "robustness": {
+    "probes": 6,
+    "crashes": []
+   },
+   "contract": {
+    "served": true,
+    "untyped": []
+   },
+   "test_files": 1,
+   "language_model": null
+  }
+ ]
+}

@@ -1,0 +1,1024 @@
+{
+ "schema": "cain42.buyer_matrix.v1",
+ "generated_at": "2026-12-03T06:15:02Z",
+ "next_run_at": "2026-12-04T06:15:00Z",
+ "stale_after_hours": 36,
+ "method": "Status values are curated from the public-documentation review published on /compare/ (reviewed 2026-10-14): 1 = documented, 0.5 = partial / audit records, 0 = no public documentation found. The weighted fit is a re-weighting of those statuses, not a benchmark and not a security score. 'No public documentation found' is not a claim that a capability is impossible. The market agent re-checks the committed public comparison page for each competitor column; it does not crawl every vendor site.",
+ "agents": [
+  {
+   "id": "cain-evidence",
+   "name": "CAIN Evidence Agent",
+   "role": "Refreshes CAIN-42's column from the live gateway and committed evidence.",
+   "last_run": "2026-12-03T06:15:02Z",
+   "status": "OK",
+   "cells_checked": 7,
+   "sources_checked": [
+    {
+     "url": "/fabric/status",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/api/v1/quorum/status",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/verification-center/",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/live-cluster.html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/pricing",
+     "http": 200,
+     "ok": true
+    }
+   ],
+   "changes": [],
+   "notes": [],
+   "cells": {
+    "exec": {
+     "status": 1,
+     "label": "Documented",
+     "source": "/fabric/status",
+     "checked_at": "2026-12-03T06:15:02Z",
+     "verified": true,
+     "note": ""
+    },
+    "bypass": {
+     "status": 1,
+     "label": "Documented",
+     "source": "/fabric/status",
+     "checked_at": "2026-12-03T06:15:02Z",
+     "verified": true,
+     "note": ""
+    },
+    "quorum": {
+     "status": 1,
+     "label": "Documented",
+     "source": "/api/v1/quorum/status",
+     "checked_at": "2026-12-03T06:15:02Z",
+     "verified": true,
+     "note": ""
+    },
+    "evidence": {
+     "status": 1,
+     "label": "Documented",
+     "source": "/verification-center/",
+     "checked_at": "2026-12-03T06:15:02Z",
+     "verified": true,
+     "note": ""
+    },
+    "continuity": {
+     "status": 1,
+     "label": "Documented",
+     "source": "/fabric/status",
+     "checked_at": "2026-12-03T06:15:02Z",
+     "verified": true,
+     "note": ""
+    },
+    "deploy": {
+     "status": 1,
+     "label": "Documented",
+     "source": "/pricing",
+     "checked_at": "2026-12-03T06:15:02Z",
+     "verified": true,
+     "note": ""
+    },
+    "selfserve": {
+     "status": 1,
+     "label": "Documented",
+     "source": "/pricing",
+     "checked_at": "2026-12-03T06:15:02Z",
+     "verified": true,
+     "note": ""
+    }
+   }
+  },
+  {
+   "id": "market-docs",
+   "name": "Market Documentation Agent",
+   "role": "Re-checks the committed public comparison page behind every competitor column; flags a missing or unreachable source.",
+   "last_run": "2026-12-03T06:15:02Z",
+   "status": "OK",
+   "cells_checked": 42,
+   "sources_checked": [
+    {
+     "url": "/compare/lakera.html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/compare/aws-agentcore.html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/compare/credo-ai.html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/compare/okta-agent-identity.html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/compare/langfuse-arize.html",
+     "http": 200,
+     "ok": true
+    },
+    {
+     "url": "/compare/mcp-gateways.html",
+     "http": 200,
+     "ok": true
+    }
+   ],
+   "changes": [],
+   "notes": [],
+   "cells": {
+    "prompt": {
+     "exec": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/lakera.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "bypass": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/lakera.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "quorum": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/lakera.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "evidence": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/lakera.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "continuity": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/lakera.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "deploy": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/lakera.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "selfserve": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/lakera.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     }
+    },
+    "agent": {
+     "exec": {
+      "status": 1,
+      "label": "Documented",
+      "source": "/compare/aws-agentcore.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "bypass": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/aws-agentcore.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "quorum": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/aws-agentcore.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "evidence": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/aws-agentcore.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "continuity": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/aws-agentcore.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "deploy": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/aws-agentcore.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "selfserve": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/aws-agentcore.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     }
+    },
+    "gov": {
+     "exec": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/credo-ai.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "bypass": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/credo-ai.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "quorum": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/credo-ai.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "evidence": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/credo-ai.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "continuity": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/credo-ai.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "deploy": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/credo-ai.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "selfserve": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/credo-ai.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     }
+    },
+    "id": {
+     "exec": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/okta-agent-identity.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "bypass": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/okta-agent-identity.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "quorum": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/okta-agent-identity.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "evidence": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/okta-agent-identity.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "continuity": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/okta-agent-identity.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "deploy": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/okta-agent-identity.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "selfserve": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/okta-agent-identity.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     }
+    },
+    "obs": {
+     "exec": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/langfuse-arize.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "bypass": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/langfuse-arize.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "quorum": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/langfuse-arize.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "evidence": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/langfuse-arize.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "continuity": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/langfuse-arize.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "deploy": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/langfuse-arize.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "selfserve": {
+      "status": 1,
+      "label": "Documented",
+      "source": "/compare/langfuse-arize.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     }
+    },
+    "mcp": {
+     "exec": {
+      "status": 1,
+      "label": "Documented",
+      "source": "/compare/mcp-gateways.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "bypass": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/mcp-gateways.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "quorum": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/mcp-gateways.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "evidence": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/mcp-gateways.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "continuity": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/mcp-gateways.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "deploy": {
+      "status": 0.5,
+      "label": "Partial",
+      "source": "/compare/mcp-gateways.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     },
+     "selfserve": {
+      "status": 0,
+      "label": "No public documentation found",
+      "source": "/compare/mcp-gateways.html",
+      "checked_at": "2026-12-03T06:15:02Z",
+      "verified": true,
+      "note": ""
+     }
+    }
+   }
+  }
+ ],
+ "criteria": [
+  {
+   "id": "exec",
+   "name": "Execution-boundary enforcement",
+   "short": "Execution boundary",
+   "weight": 20,
+   "source": "/fabric/status",
+   "note": "Blocks the tool call / API action before it runs."
+  },
+  {
+   "id": "bypass",
+   "name": "Deterministic bypass resistance",
+   "short": "Bypass resistance",
+   "weight": 20,
+   "source": "/not-yet",
+   "note": "Policy is evaluated on the exact request; unknown or error means deny; the boundary scope is disclosed."
+  },
+  {
+   "id": "quorum",
+   "name": "Byzantine-ordered authorization",
+   "short": "Quorum",
+   "weight": 20,
+   "source": "/live-cluster.html",
+   "note": "A 3-of-4 PBFT quorum certificate on the decision."
+  },
+  {
+   "id": "evidence",
+   "name": "Signed per-action evidence",
+   "short": "Signed evidence",
+   "weight": 15,
+   "source": "/verification-center/",
+   "note": "Ed25519, hash chain, RFC 6962 Merkle root, offline verifier."
+  },
+  {
+   "id": "continuity",
+   "name": "Authority continuity across change",
+   "short": "Authority continuity",
+   "weight": 15,
+   "source": "/compare/",
+   "note": "A material change forces an authority re-check."
+  },
+  {
+   "id": "deploy",
+   "name": "Hosted, self-hosted or air-gapped",
+   "short": "Deployment",
+   "weight": 5,
+   "source": "/compare/",
+   "note": "Where the control can run."
+  },
+  {
+   "id": "selfserve",
+   "name": "Self-serve start",
+   "short": "Self-serve",
+   "weight": 5,
+   "source": "/pricing",
+   "note": "Can a buyer start without a sales call?"
+  }
+ ],
+ "categories": [
+  {
+   "id": "cain",
+   "name": "CAIN-42",
+   "short": "CAIN-42",
+   "color": "#ff3b4a",
+   "source": "/fabric/status",
+   "note": "Execution-boundary trust fabric."
+  },
+  {
+   "id": "prompt",
+   "name": "Prompt / model security",
+   "short": "Prompt security",
+   "color": "#22d3ee",
+   "source": "/compare/lakera.html",
+   "note": "Prompt and model I/O scanning."
+  },
+  {
+   "id": "agent",
+   "name": "Agent platforms",
+   "short": "Agent platforms",
+   "color": "#a855f7",
+   "source": "/compare/aws-agentcore.html",
+   "note": "Build and run agents; enforcement varies."
+  },
+  {
+   "id": "gov",
+   "name": "Governance / GRC",
+   "short": "Governance / GRC",
+   "color": "#f59e0b",
+   "source": "/compare/credo-ai.html",
+   "note": "Policy, inventory and reporting."
+  },
+  {
+   "id": "id",
+   "name": "Identity / access",
+   "short": "Identity / access",
+   "color": "#38bdf8",
+   "source": "/compare/okta-agent-identity.html",
+   "note": "Who can authenticate and delegate."
+  },
+  {
+   "id": "obs",
+   "name": "Observability / evals",
+   "short": "Observability / evals",
+   "color": "#4ade80",
+   "source": "/compare/langfuse-arize.html",
+   "note": "Traces, evals and monitoring."
+  },
+  {
+   "id": "mcp",
+   "name": "MCP gateways",
+   "short": "MCP gateways",
+   "color": "#c084fc",
+   "source": "/compare/mcp-gateways.html",
+   "note": "Routing and access in front of MCP servers."
+  }
+ ],
+ "cells": {
+  "cain": {
+   "exec": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/fabric/status",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "bypass": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/fabric/status",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "quorum": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/api/v1/quorum/status",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "evidence": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/verification-center/",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "continuity": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/fabric/status",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "deploy": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/pricing",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "selfserve": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/pricing",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   }
+  },
+  "prompt": {
+   "exec": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/lakera.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "bypass": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/lakera.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "quorum": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/lakera.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "evidence": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/lakera.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "continuity": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/lakera.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "deploy": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/lakera.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "selfserve": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/lakera.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   }
+  },
+  "agent": {
+   "exec": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/compare/aws-agentcore.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "bypass": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/aws-agentcore.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "quorum": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/aws-agentcore.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "evidence": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/aws-agentcore.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "continuity": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/aws-agentcore.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "deploy": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/aws-agentcore.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "selfserve": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/aws-agentcore.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   }
+  },
+  "gov": {
+   "exec": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/credo-ai.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "bypass": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/credo-ai.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "quorum": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/credo-ai.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "evidence": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/credo-ai.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "continuity": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/credo-ai.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "deploy": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/credo-ai.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "selfserve": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/credo-ai.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   }
+  },
+  "id": {
+   "exec": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/okta-agent-identity.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "bypass": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/okta-agent-identity.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "quorum": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/okta-agent-identity.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "evidence": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/okta-agent-identity.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "continuity": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/okta-agent-identity.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "deploy": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/okta-agent-identity.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "selfserve": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/okta-agent-identity.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   }
+  },
+  "obs": {
+   "exec": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/langfuse-arize.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "bypass": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/langfuse-arize.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "quorum": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/langfuse-arize.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "evidence": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/langfuse-arize.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "continuity": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/langfuse-arize.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "deploy": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/langfuse-arize.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "selfserve": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/compare/langfuse-arize.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   }
+  },
+  "mcp": {
+   "exec": {
+    "status": 1,
+    "label": "Documented",
+    "source": "/compare/mcp-gateways.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "bypass": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/mcp-gateways.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "quorum": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/mcp-gateways.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "evidence": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/mcp-gateways.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "continuity": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/mcp-gateways.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "deploy": {
+    "status": 0.5,
+    "label": "Partial",
+    "source": "/compare/mcp-gateways.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   },
+   "selfserve": {
+    "status": 0,
+    "label": "No public documentation found",
+    "source": "/compare/mcp-gateways.html",
+    "checked_at": "2026-12-03T06:15:02Z",
+    "verified": true,
+    "note": ""
+   }
+  }
+ },
+ "changes": [],
+ "previous_run": true,
+ "content_sha256": "b130f504407fe649e5f549d1052fdbd0280e3d22bfef8ce1381ad569c6189860",
+ "checksum_sha256": "bca57d9c0024c226abc86a450615368ccd4548c3a61611e40dbd0b15b7668fe5"
+}

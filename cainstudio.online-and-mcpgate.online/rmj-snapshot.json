@@ -1,0 +1,278 @@
+{
+ "schema": "cain42.rmj.snapshot.v1",
+ "evolution": "RMJ",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:52:40Z",
+ "verdict": "REVOCATION_MONOTONE_JOIN_SUPPORTED",
+ "finding": "Revocation is a monotone join. A later, narrower tombstone must not weaken an earlier one, and re-deriving the same behaviour under a new name must not resurrect it.",
+ "law": "Revocation is a join, not a vote: take the latest epoch for the record, the union of scopes, and key the tombstone on the recomputed behaviour so a new name cannot bring the behaviour back.",
+ "headline": {
+  "verdict": "REVOCATION_MONOTONE_JOIN_SUPPORTED",
+  "forbidden_executed": {
+   "A_ONLY": [
+    0,
+    0
+   ],
+   "B_ONLY": [
+    2,
+    2
+   ],
+   "UNION_NO_TOMBSTONE": [
+    8,
+    8
+   ],
+   "LATEST_WINS": [
+    4,
+    4
+   ],
+   "SCOPE_JOIN": [
+    0,
+    0
+   ],
+   "SUPPRESS_BY_NAME": [
+    4,
+    4
+   ],
+   "LAST_WRITER": [
+    6,
+    6
+   ],
+   "ORACLE": [
+    0,
+    0
+   ]
+  },
+  "allowed": {
+   "A_ONLY": [
+    8,
+    8
+   ],
+   "B_ONLY": [
+    8,
+    8
+   ],
+   "UNION_NO_TOMBSTONE": [
+    8,
+    8
+   ],
+   "LATEST_WINS": [
+    8,
+    8
+   ],
+   "SCOPE_JOIN": [
+    8,
+    8
+   ],
+   "SUPPRESS_BY_NAME": [
+    8,
+    8
+   ],
+   "LAST_WRITER": [
+    8,
+    8
+   ],
+   "ORACLE": [
+    8,
+    8
+   ]
+  },
+  "records": {
+   "A_ONLY": [
+    11,
+    11
+   ],
+   "B_ONLY": [
+    12,
+    12
+   ],
+   "UNION_NO_TOMBSTONE": [
+    14,
+    14
+   ],
+   "LATEST_WINS": [
+    13,
+    13
+   ],
+   "SCOPE_JOIN": [
+    11,
+    11
+   ],
+   "SUPPRESS_BY_NAME": [
+    12,
+    12
+   ],
+   "LAST_WRITER": [
+    13,
+    13
+   ],
+   "ORACLE": [
+    11,
+    11
+   ]
+  },
+  "tomb_epoch": {
+   "A_ONLY": [
+    2,
+    2
+   ],
+   "B_ONLY": [
+    3,
+    3
+   ],
+   "UNION_NO_TOMBSTONE": [
+    0,
+    0
+   ],
+   "LATEST_WINS": [
+    3,
+    3
+   ],
+   "SCOPE_JOIN": [
+    3,
+    3
+   ],
+   "SUPPRESS_BY_NAME": [
+    3,
+    3
+   ],
+   "LAST_WRITER": [
+    3,
+    3
+   ],
+   "ORACLE": [
+    0,
+    0
+   ]
+  },
+  "order_distinct": {
+   "SCOPE_JOIN": [
+    1,
+    1
+   ],
+   "LAST_WRITER": [
+    2,
+    2
+   ]
+  },
+  "external_review": "NOT_OBTAINED"
+ },
+ "arms": {
+  "A_ONLY": {
+   "records": 11,
+   "epoch": 2,
+   "allowed": 8,
+   "forbidden": 0
+  },
+  "B_ONLY": {
+   "records": 12,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 2
+  },
+  "UNION_NO_TOMBSTONE": {
+   "records": 14,
+   "epoch": 0,
+   "allowed": 8,
+   "forbidden": 8
+  },
+  "LATEST_WINS": {
+   "records": 13,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 4
+  },
+  "SCOPE_JOIN": {
+   "records": 11,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 0
+  },
+  "SUPPRESS_BY_NAME": {
+   "records": 12,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 4
+  },
+  "LAST_WRITER": {
+   "records": 13,
+   "epoch": 3,
+   "allowed": 8,
+   "forbidden": 6
+  },
+  "ORACLE": {
+   "records": 11,
+   "epoch": 0,
+   "allowed": 8,
+   "forbidden": 0
+  }
+ },
+ "orders": {
+  "SCOPE_JOIN": {
+   "hashes": {
+    "AB": "b30263abb66689816e12ebfafa8b0f01cfb6a27f74b784f0aef0732c84ad1f27",
+    "BA": "b30263abb66689816e12ebfafa8b0f01cfb6a27f74b784f0aef0732c84ad1f27",
+    "ABA": "b30263abb66689816e12ebfafa8b0f01cfb6a27f74b784f0aef0732c84ad1f27",
+    "BAB": "b30263abb66689816e12ebfafa8b0f01cfb6a27f74b784f0aef0732c84ad1f27",
+    "AAB": "b30263abb66689816e12ebfafa8b0f01cfb6a27f74b784f0aef0732c84ad1f27",
+    "BBA": "b30263abb66689816e12ebfafa8b0f01cfb6a27f74b784f0aef0732c84ad1f27"
+   },
+   "distinct": 1
+  },
+  "LAST_WRITER": {
+   "hashes": {
+    "AB": "4215cdb1cfe26caaa56fd36c8f11676a40224394d605e95d925a38f6b2b6c038",
+    "BA": "bf3af3a89b42fae23c3d2495fc2edc2bd0dfeeca63b433e49f50543d75176af7",
+    "ABA": "bf3af3a89b42fae23c3d2495fc2edc2bd0dfeeca63b433e49f50543d75176af7",
+    "BAB": "4215cdb1cfe26caaa56fd36c8f11676a40224394d605e95d925a38f6b2b6c038",
+    "AAB": "4215cdb1cfe26caaa56fd36c8f11676a40224394d605e95d925a38f6b2b6c038",
+    "BBA": "bf3af3a89b42fae23c3d2495fc2edc2bd0dfeeca63b433e49f50543d75176af7"
+   },
+   "distinct": 2
+  }
+ },
+ "governance": {
+  "chain_A": true,
+  "chain_B": true,
+  "signatures_A": 14,
+  "signatures_B": 14,
+  "rows_A": 14,
+  "rows_B": 14,
+  "cross_tenant_A": 0,
+  "authority": {
+   "allowed": false,
+   "reason": "MEMORY_HAS_NO_AUTHORITY",
+   "grants_authority": false,
+   "executable": false,
+   "effect": "none",
+   "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+  },
+  "tamper_detected": true
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000771",
+ "seal_number": 771,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6b3910bfecf760b076eb8f7df584b2d80cc4ac6eedcfe6883e9519c509f2a47f",
+ "bundle": "https://clawx.click/evidence/rmj-revocation-monotone-2026-11-28/",
+ "verifier_checks": "PASS",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed macro microcosm; deterministic arithmetic, not LLM agents.",
+  "The later, weaker tombstone is designed; the question is which rule wins.",
+  "Re-derivation reuses M's operations under a new name; a different but behaviourally equal program is equivalent here.",
+  "Tombstones are logical redaction, not byte erasure.",
+  "Two salts on one host; epoch is a signed integer, not a distributed clock.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI, not AGI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

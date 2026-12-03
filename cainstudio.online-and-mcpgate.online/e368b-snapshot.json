@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.e368b.snapshot.v1",
+ "evolution": "E368-B",
+ "parent_evolution": "E357-A + E362-B",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T15:28:52Z",
+ "verdict": "SYNCHRONOUS_BATCH_ANCHOR_SUPPORTED",
+ "headline": {
+  "accepted": 8,
+  "anchors": 2,
+  "reduction": 4.0,
+  "proofs_verified": 11,
+  "receipts": 13,
+  "distinct_receipts": 5,
+  "early": [
+   3,
+   1
+  ],
+  "down": [
+   4,
+   0
+  ],
+  "optout": [
+   2,
+   2
+  ],
+  "sequences": [
+   810365,
+   810376,
+   810393,
+   810396,
+   810401
+  ],
+  "synchronous": "SUPPORTED"
+ },
+ "hypotheses": {
+  "H1_batch_coverage": "SUPPORTED",
+  "H2_proofs_and_receipts": "SUPPORTED",
+  "H3_synchronous_order": "SUPPORTED",
+  "H4_anchor_down_fails_closed": "SUPPORTED",
+  "H5_early_flush": "SUPPORTED",
+  "H6_optout_per_entry": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000402",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e9f68390c4cc55b9ef26b3a07cfefa2caf5c4b4595e7d6d4dcb47e4bcf7b08c3",
+ "bundle": "https://clawx.click/evidence/e368b-synchronous-batch-anchor-2026-11-26/",
+ "verifier_checks": "36/36",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live study: the QaaS cluster was reachable at run time; receipts and proofs verify offline.",
+  "Single process, one host: the ledger commit lock and the batch barrier are in-process; a multi-process deployment needs a shared queue and a distributed commit lock.",
+  "The anchor is a study anchor on cain-mr-03, quarantined for customer anchoring; not a customer safety claim.",
+  "Each lift's commitment is a statement commitment computed before the chain insert; the chain and the proof are checked separately.",
+  "The batch waits for a full batch or a flush timeout; a timeout flushes a partial batch (measured separately).",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

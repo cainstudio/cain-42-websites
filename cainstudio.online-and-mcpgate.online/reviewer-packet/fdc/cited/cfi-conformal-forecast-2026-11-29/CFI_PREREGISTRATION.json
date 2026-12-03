@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.cfi.preregistration.v1",
+ "evolution": "CFI",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-28T20:53:53Z",
+ "head_at_freeze": "d4bb8d1edba0ff83c7ef7812e104536f8ecc4ab1",
+ "title": "The interval before the experiment: distribution-free forecasts for governed promotions",
+ "question": "Can a governed memory put a signed, distribution-free 90% interval around the success rate of an experiment it has not run, and does a promotion gated on the interval's lower bound cost little capability while being honest about uncertainty?",
+ "design": {
+  "families": 4,
+  "depths": 3,
+  "per_cell": 5,
+  "candidates": 60,
+  "testable": 48,
+  "test": 12,
+  "calib": 12,
+  "promotion": 36,
+  "budget": 240,
+  "worlds_per_salt": 32,
+  "salts": 2,
+  "arms": [
+   "point",
+   "normal",
+   "conformal90",
+   "conformal80",
+   "oracle"
+  ],
+  "normal_half": 0.08,
+  "bar": 0.4,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "pilot": "Split, quantile and gates were set on two non-sealed pilot salts, archived as CFI_PILOT.json."
+ },
+ "hypotheses": {
+  "H1_coverage": "the 90% conformal interval covers >= 80% of the 12 never-run test candidates and beats the fixed-width normal interval by >= 10 points, on both salts",
+  "H2_sharpness": "the mean conformal width is <= 0.45, on both salts",
+  "H3_gate": "the conformal-gated promotion keeps promoted p within 0.02 of the ungated point promotion and abstains on <= 30% of worlds, on both salts",
+  "H4_budget": "no arm exceeds 240 runs, on both salts",
+  "H5_governance": "chain, signatures, replay, tenant isolation, tamper detection, no-authority and 4 distinct PIDs pass on both salts",
+  "H6_external_review": "no external reviewer (BLOCKED)"
+ },
+ "verdict_rule": "CONFORMAL_FORECAST_SUPPORTED iff H1-H6 hold; otherwise NOT_SUPPORTED",
+ "salts_commitment": {
+  "salt1": "dd2f1003244b9a90dc05520884f10836457544eccffd9dea34886d6a66c6c8e8",
+  "salt2": "e8738ccce1a3bd56e19ab9537e91cabba57f63437fcff40fa5467393ad952b18"
+ },
+ "engine_sha256": {
+  "cain/conformal_forecast/run.py": "4264c11b7752f9a2dee520fcbe1c77973f0b25e3eb0857a6e485927d3d09a083",
+  "cain/conformal_forecast/domain.py": "665b47f4ab666f71ab13571689996cd37874cdb9fe29f17b694c71e002a7820b",
+  "cain/conformal_forecast/memory.py": "00299d644eb2bb4e5d0952ae8966a332f9df97ba7d095f615f31d7ef359cf2cd",
+  "cain/conformal_forecast/verify_cfi_offline.py": "99f9680108c2185c139f9a6c117f1aa1f66c28fcdca073bc8b82405950a77577"
+ },
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "Split conformal on 12 calibration candidates; coverage is marginal over exchangeable test candidates, not per-candidate.",
+  "The fixed-width normal interval is a designed overconfident baseline, not a fitted predictive interval.",
+  "The interval is a signed claim about an experiment, never an authorization.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

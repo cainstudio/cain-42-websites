@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.e395m.snapshot.v1",
+ "evolution": "E395-M",
+ "parent_evolution": "E380-M/E394-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:14:21Z",
+ "verdict": "FIELD_LEVEL_DISCLOSURE_SUPPORTED",
+ "headline": {
+  "records": 60,
+  "views": 240,
+  "full_views_ok": 60,
+  "restricted_views": 180,
+  "leaks": 0,
+  "integrity_ok": 240,
+  "forged_rejected": true,
+  "hidden_absent": true,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "verdict": "FIELD_LEVEL_DISCLOSURE_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_full_scope_verifies": "SUPPORTED",
+  "H2_scoped_reads_no_leak": "SUPPORTED",
+  "H3_visible_fields_recompute_root": "SUPPORTED",
+  "H4_forged_field_rejected": "SUPPORTED",
+  "H5_hidden_value_absent": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "law": "a governed memory can serve a scoped view of a record: visible fields carry inclusion proofs, the reader recomputes the signed field root, and hidden fields are never served",
+ "scopes": {
+  "FULL": [
+   "amount",
+   "payload",
+   "record_id",
+   "status",
+   "timestamp"
+  ],
+  "ANALYST": [
+   "amount",
+   "record_id",
+   "status",
+   "timestamp"
+  ],
+  "AUDITOR": [
+   "record_id",
+   "status",
+   "timestamp"
+  ],
+  "NONE": []
+ },
+ "fields": [
+  "record_id",
+  "status",
+  "amount",
+  "payload",
+  "timestamp"
+ ],
+ "seal": "OMEGA-000000453",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e1587d4238f882b67f242d5711fd4f2b8e9077c503900cc07400aab8b2073939",
+ "bundle": "https://clawx.click/evidence/e395m-selective-disclosure-2026-11-26/",
+ "verifier_checks": "18/18",
+ "tamper": "14/14 rejected"
+}

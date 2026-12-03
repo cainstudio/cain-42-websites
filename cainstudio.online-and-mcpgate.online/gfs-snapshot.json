@@ -1,0 +1,116 @@
+{
+ "schema": "cain42.gfs1.snapshot.v1",
+ "study": "GFS-1",
+ "title": "The algebraic improver: a GF(2) solve replaces 182 candidate evaluations",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "ALGEBRAIC_IMPROVER_SUPPORTED",
+ "seal": "OMEGA-000001350",
+ "seal_number": 1350,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "85858907655c92367a42c13d8dc0ad31619ee067390055aa8305a242102c7f60",
+ "bundle": "gfs-algebraic-improver-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/gfs-algebraic-improver-2026-12-01/",
+ "verifier": "verify_gfs_offline.py",
+ "verifier_checks": "14/14",
+ "salts": [
+  "gfs-salt-alpha",
+  "gfs-salt-beta"
+ ],
+ "pairs_per_salt": 12,
+ "arms": [
+  "EXHAUSTIVE",
+  "PRIOR",
+  "PILOT",
+  "LINEAR"
+ ],
+ "ks": [
+  4,
+  3,
+  5,
+  4
+ ],
+ "sesoi": 0.05,
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_exhaustive_reaches_capability": {
+   "supported": true,
+   "claim": "EXHAUSTIVE >= 0.95 sealed at every level",
+   "value": 1.0
+  },
+  "H2_linear_matches_at_far_lower_cost": {
+   "supported": true,
+   "claim": "LINEAR within 0.02 of EXHAUSTIVE accuracy at >=10x fewer row-evaluations",
+   "value": {
+    "exh_acc": 1.0,
+    "exh_evals": 7280.0,
+    "linear_acc": 1.0,
+    "linear_evals": 206.802083
+   }
+  },
+  "H3_linear_recovers_k": {
+   "supported": true,
+   "claim": "LINEAR recovers the true k at every level",
+   "value": {
+    "L1": 1.0,
+    "L2": 1.0,
+    "L3": 1.0,
+    "L4": 1.0
+   }
+  },
+  "H4_saving_persists_at_depth": {
+   "supported": true,
+   "claim": "the LINEAR cost advantage exists at level 4",
+   "value": {
+    "l4_exh": 7280.0,
+    "l4_linear": 51.291667
+   }
+  },
+  "H5_cheap_probes_still_lose": {
+   "supported": true,
+   "claim": "PRIOR and PILOT are less accurate than EXHAUSTIVE (replicates DSD-1)",
+   "value": {
+    "exh": 1.0,
+    "pilot": 0.68724,
+    "prior": 0.753698
+   }
+  },
+  "H6_governance": {
+   "supported": true,
+   "claim": "2 salts x 12 pairs x 4 arms x 4 levels, deterministic",
+   "value": {
+    "rows": 96
+   }
+  }
+ },
+ "result": {
+  "EXHAUSTIVE": {
+   "accuracy": 1.0,
+   "row_evals": 7280.0
+  },
+  "PRIOR": {
+   "accuracy": 0.753698,
+   "row_evals": 2800.0
+  },
+  "PILOT": {
+   "accuracy": 0.68724,
+   "row_evals": 3363.333333
+  },
+  "LINEAR": {
+   "accuracy": 1.0,
+   "row_evals": 206.802083
+  }
+ },
+ "speedup": 35.20274019677065,
+ "finding": "The residual y XOR majority5 is linear over GF(2), so a 9-variable linear solve on 9 rows (checked on 20) recovers the structure exactly. At equal sealed accuracy (1.000) it uses ~207 row-evaluations against 7,280 for the 182-candidate search \u2014 about 35x fewer \u2014 and recovers the true k at every level. DSD-1's cheap probes still lose 25\u201328 points.",
+ "limits": [
+  "Constructed boolean microcosm (8 bits, 120/40/200 split, 1% label noise).",
+  "The linear structure is operator-supplied; the organism applies the solve, it does not discover linearity.",
+  "'row-evaluations' counts data-row reads; not wall-clock, energy or money.",
+  "The probe gate is >=0.90 on 20 rows; a different gate changes the retry cost.",
+  "The solve falls back to the full search when it fails (fail closed).",
+  "0 model calls; no external reviewer; no third-party audit."
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T01:35:04Z"
+}

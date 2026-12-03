@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>CAIN-42 External Grading Package</title>
+<style>body{background:#0b0f14;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:1100px;margin:0 auto;padding:24px 16px 70px}
+a{color:#58a6ff}h1{font-size:25px;margin:0 0 4px}h2{font-size:18px;margin:30px 0 8px;border-bottom:1px solid #243040;padding-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid #243040}
+code{background:#0a0e13;border:1px solid #243040;border-radius:4px;padding:1px 5px;font-size:12px}.lim{color:#9aa7b4}
+.card{background:#131a22;border:1px solid #243040;border-radius:8px;padding:12px 14px;margin:10px 0}.warn{color:#f85149}.ok{color:#3fb950}.mut{color:#9aa7b4}</style>
+</head><body>
+<h1>CAIN-42 External Grading Package</h1>
+<p>Package <code>cain42-grading</code> · version <code>2026.10.09</code> · published <code>2026-10-09T17:20:26Z</code> ·
+release <code>4.0.0</code> · source commit <code>0c22524b30d63f4f6306e538619ff115fde32198</code>.</p>
+<div class="card"><strong>Purpose.</strong> Let an outside reviewer assign separate, defensible grades for
+architecture, implementation correctness, enforcement-boundary security, evidence/verifier rigor,
+reliability/performance, developer usability, and website claim accuracy. Evidence categories are
+<strong>not</strong> equivalent and are not summed into one "verified" number. Honest
+INCOMPLETE / NOT_ESTABLISHED is used where evidence is unavailable.</div>
+<div class="card warn"><strong>Independence:</strong> 0 independent reviews. Every artifact is
+operator-generated. "Remotely verified" means CAIN's own replicas, not an external auditor.
+<strong>Soak:</strong> NOT_ESTABLISHED (running). <strong>Appraisal:</strong> none (internal scenario only).</div>
+
+<h2>Manifest</h2>
+<p><a href="/review/manifest.json">manifest.json</a> ·
+<a href="/review/manifest.txt">manifest.txt</a> (same JSON as text/plain) ·
+<a href="/review/delivery-check.json">delivery-check.json</a> ·
+<a href="/review/corrections.md">corrections.md</a> ·
+<a href="/review/cain42-review-2026.10.09.zip">cain42-review-2026.10.09.zip</a> (sanitized attachment)</p>
+
+<h2>Sections</h2>
+<ul>
+<li><a href="/review/system-map.json">System map</a> — three brands, one shared backend (not three security boundaries).</li>
+<li><a href="/review/banner-reconciliation.json">Assurance-banner reconciliation</a> + <a href="/review/corrections.md">corrections</a>.</li>
+<li><a href="/review/commercial-vs-technical.json">Commercial vs technical</a> — valuation excluded from grading.</li>
+<li><a href="/review/technical-bundle.json">Technical bundle A–F</a> — deployment, certificate, formal, tests, reliability, enforcement.</li>
+<li><a href="/review/verifier-findings.json">Verifier findings (F1–F7) fixed</a> + assurance suite.</li>
+<li><a href="/review/e2e-workflow.json">End-to-end protected workflow</a> — NOT_ESTABLISHED (needs isolated env + approval).</li>
+<li><a href="/review/developer-website-grading.json">Developer &amp; website grading evidence</a>.</li>
+<li><a href="/review/rubric.json">Grading rubric</a> — evidence coverage only; no self-grade.</li>
+<li><a href="/proof/bundle/review-core-2026-10-09/README.md">Core bundle</a> — compact technical package.</li>
+</ul>
+
+<h2>Artifacts (current)</h2>
+<table><tr><th>Artifact</th><th>Category</th><th>Type</th><th>Bytes</th><th>SHA-256</th><th>Limitations</th></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/README.md">README.md</a></td><td>bundle_index</td><td>text/markdown</td><td>2315</td><td><code>20dec01ac306f8df…</code></td><td class=lim>verification artefacts only</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/MANIFEST.json">MANIFEST.json</a></td><td>artifact_integrity</td><td>application/json</td><td>4757</td><td><code>91200c3e2a643ba1…</code></td><td class=lim>operator-generated</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/PUBLISHER_KEY.json">PUBLISHER_KEY.json</a></td><td>publisher_authentication</td><td>application/json</td><td>550</td><td><code>0dca93bf2417753a…</code></td><td class=lim>self-published key; identity not authenticated</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/_publisher/review-core-2026-10-09.json">review-core-2026-10-09.json</a></td><td>publisher_authentication</td><td>application/json</td><td>2284</td><td><code>8911a52cfac9cd6a…</code></td><td class=lim>signature valid against pinned key; key is self-published</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/QUORUM_CERTIFICATE.json">QUORUM_CERTIFICATE.json</a></td><td>recomputed_semantics</td><td>application/json</td><td>7386</td><td><code>95f99766bee1d8bd…</code></td><td class=lim>disposable cluster, not live</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/PBFT_QC_BUNDLE.json">PBFT_QC_BUNDLE.json</a></td><td>recomputed_semantics</td><td>application/json</td><td>946231</td><td><code>f96088a8edf710b3…</code></td><td class=lim>disposable cluster; single host</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/verify_pbft_qc_bundle.py">verify_pbft_qc_bundle.py</a></td><td>recomputed_semantics</td><td>text/x-python</td><td>20717</td><td><code>ba452ce42528f11f…</code></td><td class=lim>offline verifier</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/MEMBERSHIP.json">MEMBERSHIP.json</a></td><td>deployment</td><td>application/json</td><td>726</td><td><code>604b4723f3a54e8d…</code></td><td class=lim>disposable cluster membership</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/REPLICA_KEYS.json">REPLICA_KEYS.json</a></td><td>deployment</td><td>application/json</td><td>760</td><td><code>c4bd4e1d7cc9cbd0…</code></td><td class=lim>public keys only</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/CANONICALIZATION.md">CANONICALIZATION.md</a></td><td>schema</td><td>text/markdown</td><td>1120</td><td><code>995946b3dc21e80c…</code></td><td class=lim>spec only</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/CERTIFICATE_SCHEMA.json">CERTIFICATE_SCHEMA.json</a></td><td>schema</td><td>application/json</td><td>1339</td><td><code>ecfc6e816ed2bdf4…</code></td><td class=lim>spec only</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/NEGATIVE_FIXTURES.md">NEGATIVE_FIXTURES.md</a></td><td>verifier_rigor</td><td>text/markdown</td><td>615</td><td><code>442381dec10907dc…</code></td><td class=lim>built-in controls</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/TEST_RECONCILIATION.md">TEST_RECONCILIATION.md</a></td><td>report_consistency</td><td>text/markdown</td><td>880</td><td><code>b528a01823434109…</code></td><td class=lim>operator-run; source not public</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/FORMAL_SUMMARY.md">FORMAL_SUMMARY.md</a></td><td>recomputed_semantics</td><td>text/markdown</td><td>1018</td><td><code>3cec001669fa5457…</code></td><td class=lim>bounded models; no refinement</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/ENFORCEMENT_BOUNDARY.md">ENFORCEMENT_BOUNDARY.md</a></td><td>enforcement</td><td>text/markdown</td><td>1285</td><td><code>fe4c4dc9138f669f…</code></td><td class=lim>bypass demos NOT_ESTABLISHED</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/SOAK_VERDICT.json">SOAK_VERDICT.json</a></td><td>reliability</td><td>application/json</td><td>644</td><td><code>9a78e580a2d1ada4…</code></td><td class=lim>NOT_ESTABLISHED while running</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/E42_VERIFIER_V2.py">E42_VERIFIER_V2.py</a></td><td>verifier_rigor</td><td>text/x-python</td><td>22783</td><td><code>4ca9fc761c22ca7d…</code></td><td class=lim>corrected verifier</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/E42_VERIFIER_REPORT.json">E42_VERIFIER_REPORT.json</a></td><td>verifier_rigor</td><td>application/json</td><td>3704</td><td><code>e7efea80096668c5…</code></td><td class=lim>categorised; behavioural pass false</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/E42_VERIFIER_ASSURANCE.json">E42_VERIFIER_ASSURANCE.json</a></td><td>verifier_rigor</td><td>application/json</td><td>3749</td><td><code>245a16754c6e1456…</code></td><td class=lim>15/15 mutations caught</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/EVIDENCE_CATEGORIES.json">EVIDENCE_CATEGORIES.json</a></td><td>verifier_rigor</td><td>application/json</td><td>3107</td><td><code>68352313af24b20a…</code></td><td class=lim>categories not summed</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/review-core-2026-10-09/KNOWN_LIMITATIONS.md">KNOWN_LIMITATIONS.md</a></td><td>limitations</td><td>text/markdown</td><td>5496</td><td><code>ba6f8623873429fa…</code></td><td class=lim>operator-generated</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/formal-2026-09-27/REPRODUCE.txt">REPRODUCE.txt</a></td><td>recomputed_semantics</td><td>text/plain</td><td>2648</td><td><code>9d1d31bb2e8cc633…</code></td><td class=lim>bounded models</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/formal-2026-09-27/CAINPBFTCommitSafety.tlc.json">CAINPBFTCommitSafety.tlc.json</a></td><td>recomputed_semantics</td><td>application/json</td><td>2464</td><td><code>078d1bc438d8ac7b…</code></td><td class=lim>bounded model</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/proof-fabric/TEST_MANIFEST.json">TEST_MANIFEST.json</a></td><td>report_consistency</td><td>application/json</td><td>2600494</td><td><code>c6f3ca8aa8498db6…</code></td><td class=lim>operator-run; source not public</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/soak-multiregion-2026-10-06/heartbeat.json">heartbeat.json</a></td><td>reliability</td><td>application/json</td><td>480</td><td><code>0921686a00efbc63…</code></td><td class=lim>RUNNING; volatile</td></tr>
+<tr><td><a href="https://cainstudio.online/proof/bundle/hourly-proof/latest.json">latest.json</a></td><td>live_observation</td><td>application/json</td><td>1855</td><td><code>0112085ed5c5b3f5…</code></td><td class=lim>volatile; operator-run</td></tr>
+<tr><td><a href="https://cainstudio.online/review/system-map.json">system-map.json</a></td><td>architecture</td><td>application/json</td><td>2341</td><td><code>83844659ddc76d68…</code></td><td class=lim>operator-attested</td></tr>
+<tr><td><a href="https://cainstudio.online/review/banner-reconciliation.json">banner-reconciliation.json</a></td><td>website_accuracy</td><td>application/json</td><td>1766</td><td><code>6d62e27e149c9e39…</code></td><td class=lim>correction record</td></tr>
+<tr><td><a href="https://cainstudio.online/review/commercial-vs-technical.json">commercial-vs-technical.json</a></td><td>commercial</td><td>application/json</td><td>1279</td><td><code>0f2b8d746632ca4e…</code></td><td class=lim>internal scenario, not appraisal</td></tr>
+<tr><td><a href="https://cainstudio.online/review/technical-bundle.json">technical-bundle.json</a></td><td>bundle_index</td><td>application/json</td><td>2024</td><td><code>7f3785f77dc3db95…</code></td><td class=lim>A-F statuses</td></tr>
+<tr><td><a href="https://cainstudio.online/review/verifier-findings.json">verifier-findings.json</a></td><td>verifier_rigor</td><td>application/json</td><td>3808</td><td><code>ad4fa18bad544b87…</code></td><td class=lim>7 findings</td></tr>
+<tr><td><a href="https://cainstudio.online/review/e2e-workflow.json">e2e-workflow.json</a></td><td>enforcement</td><td>application/json</td><td>1034</td><td><code>963eda8a2a6e2eee…</code></td><td class=lim>NOT_ESTABLISHED</td></tr>
+<tr><td><a href="https://cainstudio.online/review/developer-website-grading.json">developer-website-grading.json</a></td><td>usability</td><td>application/json</td><td>1858</td><td><code>d04e0baa84225ab6…</code></td><td class=lim>operator-run</td></tr>
+<tr><td><a href="https://cainstudio.online/review/rubric.json">rubric.json</a></td><td>rubric</td><td>application/json</td><td>2932</td><td><code>f3208f8829b34ffe…</code></td><td class=lim>no self-grade</td></tr>
+<tr><td><a href="https://cainstudio.online/review/retrieval-check.json">retrieval-check.json</a></td><td>artifact_integrity</td><td>application/json</td><td>15364</td><td><code>e58d7a8c592600f4…</code></td><td class=lim>operator-run check</td></tr>
+<tr><td><a href="https://cainstudio.online/review/delivery-check.json">delivery-check.json</a></td><td>artifact_integrity</td><td>application/json</td><td>11753</td><td><code>7c7c5b03ca2032b7…</code></td><td class=lim>operator-run delivery check</td></tr>
+<tr><td><a href="https://cainstudio.online/review/corrections.md">corrections.md</a></td><td>website_accuracy</td><td>text/markdown</td><td>1428</td><td><code>e4390e1e6185ebcf…</code></td><td class=lim>dated corrections</td></tr>
+</table>
+<p class=mut>Historical versions are preserved at their immutable URLs (e.g. the original
+<code>scripts/cain45/verify_e42.py</code> v1 is retained; v2 supersedes it).</p>
+
+<h2>Why /evidence/ was unreachable to the external reviewer</h2>
+<p>Cause (known): the gateway catch-all <code>/{slug}/{path:path}</code> matched
+<code>/evidence/…</code> and returned <code>no such service 'evidence'</code> (404). Fixed
+2026-10-09 by registering <code>/evidence</code> and <code>/review</code> before the catch-all.
+No security control was disabled; sanitized static evidence is served through a safe read-only route.</p>
+
+<h2>Known limitations</h2>
+<ul>
+<li>No independent reproduction or audit of any claim.</li>
+<li>Soak not passed; performance figures lack public benchmark code and percentiles.</li>
+<li>Enforcement bypass demonstrations and E2E workflow NOT_ESTABLISHED.</li>
+<li>Test report is operator-run; source not public.</li>
+<li>Commercial valuation is an internal scenario, not an appraisal.</li>
+</ul>
+<p class=mut>This page is server-rendered HTML with no client-side JavaScript. Same data as JSON at
+<a href="/review/manifest.json">/review/manifest.json</a>.</p>
+</body></html>

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAIN Compliance - Continuous Compliance Fabric · CAIN-42 is an AGI–RSI superorganism</title>
+  <link rel="stylesheet" href="/cain_shared.css">
+  <style>
+    :root {
+      --cain-bg: #0a0e17;
+      --cain-surface: #111827;
+      --cain-surface-2: #1f2937;
+      --cain-border: #374151;
+      --cain-text: #f9fafb;
+      --cain-text-muted: #9ca3af;
+      --cain-primary: #3b82f6;
+      --cain-success: #10b981;
+      --cain-warning: #f59e0b;
+      --cain-danger: #ef4444;
+      --cain-purple: #8b5cf6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--cain-bg);
+      color: var(--cain-text);
+      min-height: 100vh;
+    }
+    .header {
+      background: var(--cain-surface);
+      border-bottom: 1px solid var(--cain-border);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .header h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .badge {
+      background: var(--cain-primary);
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+    .badge-success { background: var(--cain-success); }
+    .badge-warning { background: var(--cain-warning); color: #000; }
+    .badge-danger { background: var(--cain-danger); }
+    .main-container {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      min-height: calc(100vh - 70px);
+    }
+    .sidebar {
+      background: var(--cain-surface);
+      border-right: 1px solid var(--cain-border);
+      padding: 1rem;
+      overflow-y: auto;
+    }
+    .nav-section { margin-bottom: 1.5rem; }
+    .nav-section h3 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--cain-text-muted);
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.625rem 0.75rem;
+      border-radius: 0.5rem;
+      color: var(--cain-text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+      font-size: 0.875rem;
+    }
+    .nav-item:hover { background: var(--cain-surface-2); color: var(--cain-text); }
+    .nav-item.active { background: var(--cain-primary); color: white; }
+    .content { padding: 1.5rem; overflow-y: auto; }
+    .panel {
+      background: var(--cain-surface);
+      border: 1px solid var(--cain-border);
+      border-radius: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .panel-header {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--cain-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .panel-header h2 { font-size: 1rem; font-weight: 600; }
+    .panel-body { padding: 1.25rem; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .stat-card {
+      background: var(--cain-surface-2);
+      border-radius: 0.5rem;
+      padding: 1rem;
+    }
+    .stat-card .label {
+      font-size: 0.75rem;
+      color: var(--cain-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .stat-card .value {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 0.5rem 0;
+    }
+    .stat-card .sub { font-size: 0.75rem; color: var(--cain-text-muted); }
+    table { width: 100%; border-collapse: collapse; }
+    th, td {
+      text-align: left;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--cain-border);
+      font-size: 0.875rem;
+    }
+    th {
+      font-weight: 600;
+      color: var(--cain-text-muted);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    tr:hover td { background: var(--cain-surface-2); }
+    .loading { text-align: center; padding: 2rem; color: var(--cain-text-muted); }
+    .error { color: var(--cain-danger); padding: 1rem; background: rgba(239,68,68,0.1); border-radius: 0.5rem; }
+    .empty-state {
+      text-align: center;
+      padding: 3rem;
+      color: var(--cain-text-muted);
+    }
+    .empty-state .icon { font-size: 3rem; margin-bottom: 1rem; }
+    .btn {
+      padding: 0.5rem 1rem;
+      border-radius: 0.375rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+      border: none;
+    }
+    .btn-primary { background: var(--cain-primary); color: white; }
+    .btn-primary:hover { background: #2563eb; }
+    .status-pass { color: var(--cain-success); }
+    .status-fail { color: var(--cain-danger); }
+    .status-partial { color: var(--cain-warning); }
+    .status-unknown { color: var(--cain-text-muted); }
+  </style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Compliance - Continuous Compliance Fabric · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Compliance - Continuous Compliance Fabric · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+  <div class="header">
+    <h1>
+      <span>🛡️</span>
+      CAIN Compliance
+      <span class="badge">Production</span>
+    </h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+    <div class="status-indicator">
+      <span class="status-dot"></span>
+      <span>Real-time compliance monitoring</span>
+    </div>
+  </div>
+
+  <div class="main-container">
+    <div class="sidebar">
+      <div class="nav-section">
+        <h3>Overview</h3>
+        <div class="nav-item active" data-cain-h="h1">📊 Dashboard</div>
+        <div class="nav-item" data-cain-h="h2">📋 Frameworks</div>
+        <div class="nav-item" data-cain-h="h3">⚙️ Controls</div>
+      </div>
+      <div class="nav-section">
+        <h3>Evaluations</h3>
+        <div class="nav-item" data-cain-h="h4">✅ Evaluations</div>
+        <div class="nav-item" data-cain-h="h5">🔍 Findings</div>
+        <div class="nav-item" data-cain-h="h6">📈 Drift</div>
+      </div>
+      <div class="nav-section">
+        <h3>Audit</h3>
+        <div class="nav-item" data-cain-h="h7">📦 Audit Package</div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div id="section-dashboard">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Compliance Posture</h2>
+            <button class="btn btn-primary" data-cain-h="h8">🔄 Refresh</button>
+          </div>
+          <div class="panel-body">
+            <div class="grid-3" id="stats-grid">
+              <div class="stat-card">
+                <div class="label">Frameworks</div>
+                <div class="value" id="stat-frameworks">—</div>
+                <div class="sub">Active frameworks</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">Controls</div>
+                <div class="value" id="stat-controls">—</div>
+                <div class="sub">Defined controls</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">Evaluations</div>
+                <div class="value" id="stat-evaluations">—</div>
+                <div class="sub">Total evaluations</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">Passing</div>
+                <div class="value status-pass" id="stat-passing">—</div>
+                <div class="sub">Controls passing</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">Findings</div>
+                <div class="value" id="stat-findings">—</div>
+                <div class="sub">Open findings</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">Drift</div>
+                <div class="value" id="stat-drift">—</div>
+                <div class="sub">Entities with drift</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Framework Status</h2>
+          </div>
+          <div class="panel-body">
+            <div id="frameworks-table-container">
+              <div class="loading">Loading frameworks...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="section-frameworks" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Compliance Frameworks</h2>
+          </div>
+          <div class="panel-body">
+            <div id="frameworks-detail-container">
+              <div class="loading">Loading frameworks...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="section-controls" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Control Definitions</h2>
+          </div>
+          <div class="panel-body">
+            <div id="controls-table-container">
+              <div class="loading">Loading controls...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="section-evaluations" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Control Evaluations</h2>
+          </div>
+          <div class="panel-body">
+            <div id="evaluations-table-container">
+              <div class="loading">Loading evaluations...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="section-findings" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Compliance Findings</h2>
+          </div>
+          <div class="panel-body">
+            <div id="findings-table-container">
+              <div class="loading">Loading findings...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="section-drift" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Compliance Drift</h2>
+          </div>
+          <div class="panel-body">
+            <div id="drift-container">
+              <div class="empty-state">
+                <div class="icon">📈</div>
+                <p>No drift detected</p>
+                <p class="sub">Compliance drift will appear here when detected</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="section-audit" style="display:none;">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>Audit Package</h2>
+            <button class="btn btn-primary" data-cain-h="h9">📦 Generate Package</button>
+          </div>
+          <div class="panel-body">
+            <div id="audit-container">
+              <div class="empty-state">
+                <div class="icon">📦</div>
+                <p>Generate an audit package for export</p>
+                <p class="sub">Contains frameworks, controls, evaluations, findings, and evidence</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = '/fabric/compliance';
+    const TENANT = 'public-demo';
+
+    function getHeaders() {
+      return {
+        'X-Tenant-ID': TENANT,
+        'Accept': 'application/json'
+      };
+    }
+
+    async function apiCall(method, path, body = null) {
+      const opts = { method, headers: getHeaders() };
+      if (body) opts.body = JSON.stringify(body);
+      const sep = path.includes('?') ? '&' : '?';
+      const resp = await fetch(API_BASE + path + sep + 'tenant=' + encodeURIComponent(TENANT), opts);
+      if (!resp.ok) {
+        const txt = await resp.text();
+        throw new Error(`API error ${resp.status}: ${txt}`);
+      }
+      return resp.json();
+    }
+
+    function showSection(name) {
+      document.querySelectorAll('[id^="section-"]').forEach(el => el.style.display = 'none');
+      document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
+      document.getElementById('section-' + name).style.display = 'block';
+      const _ev = window.event, _it = _ev && _ev.target && _ev.target.closest ? _ev.target.closest('.nav-item') : null;
+      if (_it) _it.classList.add('active');
+    }
+
+    async function loadDashboard() {
+      try {
+        const [frameworks, controls, summary] = await Promise.all([
+          apiCall('GET', '/frameworks'),
+          apiCall('GET', '/controls'),
+          apiCall('GET', '/summary').catch(() => null)
+        ]);
+
+        document.getElementById('stat-frameworks').textContent = frameworks?.length || 0;
+        document.getElementById('stat-controls').textContent = controls?.length || 0;
+
+        const fwData = Array.isArray(frameworks) ? frameworks : [];
+        renderFrameworksTable(fwData);
+
+      } catch (e) {
+        console.error('Dashboard load failed:', e);
+      }
+    }
+
+    function renderFrameworksTable(frameworks) {
+      const container = document.getElementById('frameworks-table-container');
+      if (!frameworks.length) {
+        container.innerHTML = '<div class="empty-state"><p>NO DATA</p><p class="sub">No frameworks configured</p></div>';
+        return;
+      }
+      container.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>Framework</th>
+              <th>Type</th>
+              <th>Status</th>
+              <th>Controls</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${frameworks.map(fw => `
+              <tr>
+                <td>${fw.name || 'Unknown'}</td>
+                <td>${fw.framework_type || 'N/A'}</td>
+                <td><span class="badge badge-success">${fw.status || 'active'}</span></td>
+                <td>${fw.control_count || 0}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `;
+    }
+
+    async function loadFrameworks() {
+      try {
+        const data = await apiCall('GET', '/frameworks');
+        const fwData = Array.isArray(data) ? data : [];
+        document.getElementById('frameworks-detail-container').innerHTML = fwData.length
+          ? renderJson(fwData)
+          : '<div class="empty-state"><p>NO DATA</p></div>';
+      } catch (e) {
+        document.getElementById('frameworks-detail-container').innerHTML =
+          `<div class="error">Failed to load: ${e.message}</div>`;
+      }
+    }
+
+    async function loadControls() {
+      try {
+        const data = await apiCall('GET', '/controls');
+        const ctrlData = Array.isArray(data) ? data : (data.controls || []);
+        const container = document.getElementById('controls-table-container');
+        if (!ctrlData.length) {
+          container.innerHTML = '<div class="empty-state"><p>NO DATA</p><p class="sub">No controls defined</p></div>';
+          return;
+        }
+        container.innerHTML = `
+          <table>
+            <thead>
+              <tr>
+                <th>Control</th>
+                <th>Type</th>
+                <th>Category</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${ctrlData.map(c => `
+                <tr>
+                  <td>${c.name || c.id || 'Unknown'}</td>
+                  <td>${c.control_type || 'N/A'}</td>
+                  <td>${c.category || 'N/A'}</td>
+                  <td><span class="badge badge-success">${c.status || 'active'}</span></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      } catch (e) {
+        document.getElementById('controls-table-container').innerHTML =
+          `<div class="error">Failed to load: ${e.message}</div>`;
+      }
+    }
+
+    async function loadFindings() {
+      try {
+        const data = await apiCall('GET', '/findings');
+        const findingsData = Array.isArray(data) ? data : (data.findings || []);
+        const container = document.getElementById('findings-table-container');
+        if (!findingsData.length) {
+          container.innerHTML = '<div class="empty-state"><p>NO DATA</p><p class="sub">No findings detected</p></div>';
+          return;
+        }
+        container.innerHTML = `
+          <table>
+            <thead>
+              <tr>
+                <th>Severity</th>
+                <th>Control</th>
+                <th>Status</th>
+                <th>Detected</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${findingsData.map(f => `
+                <tr>
+                  <td><span class="badge badge-danger">${f.severity || 'unknown'}</span></td>
+                  <td>${f.control_id || 'N/A'}</td>
+                  <td>${f.status || 'open'}</td>
+                  <td>${f.detected_at || 'N/A'}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+      } catch (e) {
+        document.getElementById('findings-table-container').innerHTML =
+          `<div class="error">Failed to load: ${e.message}</div>`;
+      }
+    }
+
+    async function generateAuditPackage() {
+      const container = document.getElementById('audit-container');
+      container.innerHTML = '<div class="loading">Generating audit package...</div>';
+      try {
+        const pkg = await apiCall('POST', '/audit-package', {
+          frameworks: ['all'],
+          period: '30d'
+        });
+        container.innerHTML = `<pre style="background:var(--cain-surface-2);padding:1rem;border-radius:0.5rem;overflow:auto;font-size:0.75rem">${JSON.stringify(pkg, null, 2)}</pre>`;
+      } catch (e) {
+        container.innerHTML = `<div class="error">Failed to generate: ${e.message}</div>`;
+      }
+    }
+
+    function renderJson(data) {
+      return `<pre style="background:var(--cain-surface-2);padding:1rem;border-radius:0.5rem;overflow:auto;font-size:0.75rem">${JSON.stringify(data, null, 2)}</pre>`;
+    }
+
+    async function refreshAll() {
+      await loadDashboard();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadDashboard();
+    });
+  </script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { showSection('dashboard'); });
+ on('h2', 'click', function (event) { showSection('frameworks'); });
+ on('h3', 'click', function (event) { showSection('controls'); });
+ on('h4', 'click', function (event) { showSection('evaluations'); });
+ on('h5', 'click', function (event) { showSection('findings'); });
+ on('h6', 'click', function (event) { showSection('drift'); });
+ on('h7', 'click', function (event) { showSection('audit'); });
+ on('h8', 'click', function (event) { refreshAll(); });
+ on('h9', 'click', function (event) { generateAuditPackage(); });
+})();
+</script>
+</body>
+</html>

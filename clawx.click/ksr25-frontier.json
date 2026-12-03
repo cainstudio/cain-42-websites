@@ -1,0 +1,190 @@
+{
+  "schema": "cain42.ksr25.frontier.v1",
+  "worlds": [
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 0,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 1,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 2,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 3,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 4,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 5,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 6,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 7,
+      "k_per_target": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mean_k": 2.0,
+      "min_k": 2,
+      "max_k": 2
+    }
+  ],
+  "mean_decompositions_per_target": 2.0,
+  "min_decompositions": 2,
+  "max_decompositions": 2,
+  "expected_coverage_by_bridges_built": {
+    "64": 0.031,
+    "256": 0.1211,
+    "1056": 0.4492,
+    "2176": 0.7803,
+    "4096": 1.0
+  },
+  "note": "Each target has exactly 2 valid (bridge, motif) decompositions. Exact random-order coverage is 1 - C(4094,N)/C(4096,N); at N=4096 it is 1.0. The measured deterministic curve 0.50/0.74/1.00 beats the random expectation at 1,056 and 2,176, so lexicographic order is favourable but not a guarantee below 4,096.",
+  "limits": [
+    "8 sealed SG worlds",
+    "12 model targets",
+    "decompositions counted over all 64 motifs x 4096 bridges",
+    "no API calls"
+  ]
+}

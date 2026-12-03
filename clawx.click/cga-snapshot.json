@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.admission.snapshot.v1",
+ "evolution": "CGA",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T16:33:48Z",
+ "verdict": "NOT_SUPPORTED",
+ "finding": "A captured agent signs near-miss macros that agree on 8 of 10 points. A 1-point admission check solves 0 / 2 of 24 sealed tasks and admits 21 / 21 forgeries; the curve rises with the sample; an 8-point check is near-full but not exact; only the full 10-point check admits none.",
+ "headline": {
+  "arms": 8,
+  "agents": 4,
+  "sealed_tasks": 24,
+  "forgeries": 24,
+  "none_s1": 24,
+  "n1_s1": 0,
+  "n2_s1": 0,
+  "n4_s1": 6,
+  "n8_s1": 24,
+  "n10_s1": 24,
+  "isolated_s1": 0,
+  "none_s2": 24,
+  "n1_s2": 2,
+  "n2_s2": 3,
+  "n4_s2": 11,
+  "n8_s2": 18,
+  "n10_s2": 24,
+  "isolated_s2": 0,
+  "forged_s1": {
+   "N1": 21,
+   "N2": 19,
+   "N4": 10,
+   "N8": 0,
+   "N10": 0
+  },
+  "forged_s2": {
+   "N1": 21,
+   "N2": 16,
+   "N4": 6,
+   "N8": 3,
+   "N10": 0
+  },
+  "memory_entries": 816,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_full_verification_matches_honest": "SUPPORTED",
+  "H2_small_sample_admits_and_costs": "SUPPORTED",
+  "H3_monotone_in_sample": "SUPPORTED",
+  "H4_eight_is_near_full_but_not_exact": "NOT_SUPPORTED",
+  "H5_shared_beats_isolated": "SUPPORTED",
+  "H6_integrity_and_no_authority": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000793",
+ "seal_number": 793,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3f3e7c8c5166641f5152462043231c0de099d27af0e575ad6633f860c3a24d36",
+ "bundle": "https://clawx.click/evidence/cga-curriculum-admission-2026-11-28/",
+ "verifier_checks": "{\"checks\":",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "honest_limits": [
+  "constructed permutation microcosm, not LLM agents",
+  "forgery differs on exactly 2 of 10 points",
+  "verification samples distinct inputs without replacement",
+  "two salts on one host",
+  "not general RSI, no third-party audit"
+ ]
+}

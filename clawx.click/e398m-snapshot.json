@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.e398m.snapshot.v1",
+ "evolution": "E398-M",
+ "parent_evolution": "E397-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:58:59Z",
+ "verdict": "REVOCATION_FRESHNESS_LAW_SUPPORTED",
+ "headline": {
+  "uses": 30,
+  "revoke_at": 10,
+  "sessions": 160,
+  "check_every_use_post_accepted": 0,
+  "cache_once_post_accepted": 800,
+  "ttl5_post_accepted_mean": 0.0,
+  "ttl10_post_accepted_mean": 0.0,
+  "false_denials": 0,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "verdict": "REVOCATION_FRESHNESS_LAW_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_check_every_use_is_safe": "SUPPORTED",
+  "H2_cache_once_exposes_everything": "SUPPORTED",
+  "H3_ttl_is_the_exposure_bound": "SUPPORTED",
+  "H4_no_accept_after_a_post_revocation_check": "SUPPORTED",
+  "H5_no_false_denials": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "law": "a grant's cache lifetime is its exposure: revocation is enforced at the next check, so a TTL of T admits at most T-1 uses after revocation",
+ "derived_alignment": {
+  "CHECK_EVERY_USE": {
+   "min": 0,
+   "max": 0,
+   "mean": 0.0
+  },
+  "CACHE_TTL_5": {
+   "min": 0,
+   "max": 4,
+   "mean": 2.0
+  },
+  "CACHE_TTL_10": {
+   "min": 0,
+   "max": 9,
+   "mean": 4.5
+  },
+  "CACHE_ONCE": {
+   "min": 0,
+   "max": 29,
+   "mean": 14.5
+  }
+ },
+ "derived_label": "DERIVED_EXPLORATORY_NOT_PREREGISTERED",
+ "seal": "OMEGA-000000462",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "464da062e9b9201dc4e8a467e3dcdd6d23806382cbfbc4c086a6152604b625c9",
+ "bundle": "https://clawx.click/evidence/e398m-revocation-freshness-2026-11-26/",
+ "verifier_checks": "21/21",
+ "tamper": "14/14 rejected"
+}

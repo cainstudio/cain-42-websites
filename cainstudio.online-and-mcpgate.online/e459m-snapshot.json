@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.e459m.snapshot.v1",
+ "evolution": "E459-M",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T14:12:43Z",
+ "verdict": "NONSTATIONARY_GOVERNED_ROUTING_SUPPORTED",
+ "headline": {
+  "post_oracle": [
+   259.4791666666667,
+   258.8958333333333
+  ],
+  "post_cusum": [
+   242.14583333333334,
+   239.97916666666666
+  ],
+  "post_static": [
+   215.1875,
+   216.625
+  ],
+  "post_sliding": [
+   226.89583333333334,
+   229.70833333333334
+  ],
+  "post_amnesiac": [
+   150.08333333333334,
+   152.79166666666666
+  ],
+  "detected_within_48": [
+   47,
+   40
+  ],
+  "stationary_mean": [
+   0.9583333333333334,
+   1.2083333333333333
+  ],
+  "stationary_max": [
+   5,
+   6
+  ],
+  "entries": 576,
+  "change_attempt": 288,
+  "post_attempts": 288,
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_regime_change_hurts": "SUPPORTED",
+  "H2_detect_and_recover": "SUPPORTED",
+  "H3_false_alarms_bounded": "SUPPORTED",
+  "H4_beats_baselines": "SUPPORTED",
+  "H5_memory_required": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000776",
+ "seal_number": 776,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/",
+ "limits": [
+  "Constructed four-family competence world with a declared matrix, not LLM agents.",
+  "Successes are deterministic draws from the committed salt; the change is designed and hidden from every arm.",
+  "The oracle knows the post-change matrix and is an upper bound, not an achievable policy.",
+  "CUSUM parameters were fixed before the run; other detectors and thresholds are not tested.",
+  "False alarms are counted on stationary control worlds with the same policy.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

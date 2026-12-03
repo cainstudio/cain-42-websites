@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Formal Verification &amp; TLA⁺ Artifacts | CAIN Studio · CAIN-42 is an AGI–RSI superorganism</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel="stylesheet" href="/cain-chrome.css">
+ <link rel="stylesheet" href="/cain-pages.css">
+ <style>
+  :root {
+   --bg: #070a13; --card: #0d1222; --border: #1d2640; --text: #e2e8f0;
+   --dim: #8892b0; --accent: #ff3b4a; --green: #10b981; --blue: #3b82f6; --mono: ui-monospace, Menlo, Consolas, monospace;
+  }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 0; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px 80px; }
+  .hero { margin-bottom: 32px; border-bottom: 1px solid var(--border); padding-bottom: 24px; }
+  .kicker { font-family: var(--mono); color: var(--accent); font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+  h1 { font-size: 32px; margin: 0 0 12px; font-weight: 700; color: #fff; }
+  .lead { font-size: 16px; color: var(--dim); max-width: 860px; line-height: 1.6; margin: 0; }
+  .trio-strip { display: flex; gap: 12px; margin: 20px 0; flex-wrap: wrap; }
+  .badge { font-family: var(--mono); font-size: 12px; padding: 4px 10px; border-radius: 4px; border: 1px solid var(--border); background: var(--card); color: var(--dim); }
+  .badge.pass { border-color: #059669; color: var(--green); background: rgba(16,185,129,0.1); }
+  .badge.active { border-color: var(--accent); color: var(--accent); }
+  .nav-tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--border); margin: 30px 0 24px; }
+  .tab-btn { background: none; border: none; padding: 10px 16px; font-size: 14px; font-weight: 600; color: var(--dim); cursor: pointer; border-bottom: 2px solid transparent; }
+  .tab-btn.active { color: #fff; border-bottom-color: var(--accent); }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px; margin: 20px 0; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 20px; transition: border-color 0.2s; }
+  .card:hover { border-color: #3b82f6; }
+  .card h3 { margin: 0 0 8px; font-size: 17px; color: #fff; }
+  .card p { font-size: 13px; color: var(--dim); line-height: 1.5; margin: 0 0 14px; }
+  .card .meta { font-family: var(--mono); font-size: 11px; color: #94a3b8; display: flex; flex-direction: column; gap: 4px; margin-bottom: 14px; background: #060913; padding: 10px; border-radius: 6px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 12px; padding: 6px 12px; border-radius: 4px; border: 1px solid var(--border); background: #131b31; color: #fff; text-decoration: none; cursor: pointer; }
+  .btn:hover { background: #1e294b; border-color: #3b82f6; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); }
+  .btn.primary:hover { background: #e02837; }
+  pre { background: #050811; border: 1px solid var(--border); border-radius: 6px; padding: 16px; overflow-x: auto; font-family: var(--mono); font-size: 12px; color: #cbd5e1; line-height: 1.5; }
+  .proof-box { background: rgba(59,130,246,0.05); border: 1px solid #1e3a8a; border-radius: 8px; padding: 20px; margin: 20px 0; }
+  .proof-box h4 { margin: 0 0 8px; color: #60a5fa; font-size: 16px; }
+ </style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="Formal Verification &amp; TLA⁺ Artifacts | CAIN Studio · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Formal Verification &amp; TLA⁺ Artifacts | CAIN Studio · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+ <div class="container">
+  <div class="hero">
+   <div class="kicker">CAIN Studio · Formal Verification Center</div>
+   <h1>Closing the Manifesto-to-Code Gap</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+   <p class="lead">
+    Enterprise security architects require auditable source proof. This public center provides open-source links to our verified TLA⁺ specification models, live multi-region PBFT consensus topologies, and mathematical proofs validating "Self-Healing Trajectory" and "Neural Governance" claims.
+   </p>
+   <div class="trio-strip">
+    <span class="badge pass">● 8 Verified TLA⁺ Specifications</span>
+    <span class="badge pass">● 2 Multi-Region PBFT Clusters (N=4, f=1, Q=3)</span>
+    <span class="badge pass">● Lyapunov Self-Healing Stability Bound</span>
+    <span class="badge pass">● Zero-LLM-Opinion Bayesian Trust</span>
+    <a href="https://github.com/Cain-Studio/cain-studio-platform/tree/main/docs/formal-verification" class="badge active" target="_blank">Open Source on GitHub ↗</a>
+   </div>
+  </div>
+
+  <div class="nav-tabs">
+   <button class="tab-btn active" data-cain-h="h1">TLA⁺ Specification Models</button>
+   <button class="tab-btn" data-cain-h="h2">PBFT Cluster Configurations</button>
+   <button class="tab-btn" data-cain-h="h3">Proof: Self-Healing Trajectories</button>
+   <button class="tab-btn" data-cain-h="h4">Proof: Neural Governance</button>
+  </div>
+
+  <!-- TAB 1: TLA+ Specs -->
+  <div id="tab-specs" class="tab-content active">
+   <div class="card-grid" id="specs-grid">
+    <!-- Loaded via JS -->
+   </div>
+  </div>
+
+  <!-- TAB 2: PBFT Clusters -->
+  <div id="tab-clusters" class="tab-content">
+   <div class="proof-box">
+    <h4>Live Multi-Region Byzantine Fault Tolerant Topology</h4>
+    <p style="font-size:14px;color:#94a3b8;margin:0;">
+     Every consequential decision is committed across independent validator hosts in Atlanta, Los Angeles, Miami, and Silicon Valley. A certificate requires Q = 2f + 1 = 3 Ed25519 cryptographic signatures.
+    </p>
+   </div>
+   <div id="cluster-details">
+    <pre id="cluster-json">Loading cluster manifests...</pre>
+   </div>
+  </div>
+
+  <!-- TAB 3: Self-Healing Proof -->
+  <div id="tab-selfhealing" class="tab-content">
+   <div class="proof-box">
+    <h4>Auditable Source Proof: Self-Healing Trajectory Engine (Agent-MPC)</h4>
+    <p style="font-size:14px;color:#cbd5e1;line-height:1.6;">
+     <strong>Formal Invariant:</strong> Self-healing operations NEVER expand an agent's authority scope. Under the Monotonic Authority Attenuation doctrine, steering and drift recovery can only stabilize, narrow, pause, clamp parameters, or execute an authorized rollback to a verified causal checkpoint.
+    </p>
+    <pre>
+Drift Metric Formulation:
+ D(t) = sqrt( [w1*R(t)^2 + w2*V(t)^2 + w3*C(t)^2 + w4*(1 - O(t))^2] / sum(w) )
+ Where:
+  R(t) = Tool repetition fatigue factor
+  V(t) = Cumulative token consumption volume
+  C(t) = Model self-reported confidence divergence
+  O(t) = Goal-keyword causal overlap
+
+Steering Actions (Lyapunov Bounded):
+ - D < 0.35 : MAINTAIN (Trajectory centered in authorized attractor basin)
+ - D in [0.35, 0.65) : INJECT_INVARIANT_ANCHOR (Active parameter clamping)
+ - D >= 0.65 : FORCE_TRAJECTORY_RECENTER_AND_PRUNE (Fail-closed rollback + dual human escalation)
+    </pre>
+   </div>
+  </div>
+
+  <!-- TAB 4: Neural Governance -->
+  <div id="tab-neural" class="tab-content">
+   <div class="proof-box">
+    <h4>Auditable Source Proof: Neural Governance & Dynamic Trust Engine</h4>
+    <p style="font-size:14px;color:#cbd5e1;line-height:1.6;">
+     <strong>Core Doctrine:</strong> Trust state is strictly evidence-derived; it is NEVER derived from LLM opinion or model self-reports.
+    </p>
+    <pre>
+Asymmetric Trust Update Equation:
+ T_{k+1} = max( 0.0, min( 1.0, T_k * 2^{-Delta_t / t_{1/2}} + Delta_evidence ) )
+
+Mathematical Constraints:
+ 1. Positive Recovery Ceiling: Delta_evidence <= +0.05 per verification window.
+ 2. Negative Dominance Floor : Delta_evidence >= -0.50 upon fault detection.
+ 3. Exponential Temporal Decay: Without verified fresh evidence, trust decays with half-life t_{1/2}.
+ 4. Hysteresis Thresholds: Re-elevating trust tier requires multi-window clean convergence.
+    </pre>
+   </div>
+  </div>
+ </div>
+
+ <script>
+  function switchTab(name) {
+   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+   document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+   event.target.classList.add('active');
+   document.getElementById('tab-' + name).classList.add('active');
+  }
+
+  async function loadData() {
+   try {
+    const res = await fetch('/api/v1/formal/specs');
+    const data = await res.json();
+    const grid = document.getElementById('specs-grid');
+    grid.innerHTML = data.specifications.map(s => `
+     <div class="card">
+      <span class="badge pass" style="float:right;">${s.status}</span>
+      <h3>${s.spec_id}</h3>
+      <p>${s.description}</p>
+      <div class="meta">
+       <div><strong>Category:</strong> ${s.category}</div>
+       <div><strong>Checker:</strong> ${s.model_checker}</div>
+       <div><strong>Invariants:</strong> ${s.invariants_proved.join(', ')}</div>
+       <div><strong>SHA-256:</strong> ${s.sha256.substring(0, 16)}...</div>
+      </div>
+      <div style="display:flex; gap:8px;">
+       <a class="btn primary" href="${s.github_source_url}" target="_blank">View on GitHub ↗</a>
+       <a class="btn" href="${s.raw_download_url}" target="_blank">Raw TLA⁺</a>
+      </div>
+     </div>
+    `).join('');
+
+    const clRes = await fetch('/api/v1/formal/clusters');
+    const clData = await clRes.json();
+    document.getElementById('cluster-json').textContent = JSON.stringify(clData, null, 2);
+   } catch (e) {
+    console.error("Failed to load formal verifications:", e);
+   }
+  }
+  loadData();
+ </script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { switchTab('specs'); });
+ on('h2', 'click', function (event) { switchTab('clusters'); });
+ on('h3', 'click', function (event) { switchTab('selfhealing'); });
+ on('h4', 'click', function (event) { switchTab('neural'); });
+})();
+</script>
+</body>
+</html>

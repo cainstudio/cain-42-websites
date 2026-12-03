@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.gmc.snapshot.v1",
+ "evolution": "GMC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "BROWSER_VERIFIER_PASSES",
+ "generated_at": "2026-11-28T21:41:24Z",
+ "finding": "The assurance certificate can be checked in the visitor's own browser. A single readable WebCrypto module verifies the Ed25519 signature, recomputes the scope root from the rows, and checks every row against the seal snapshot: 15/15 on the real certificate; a changed row fails 3 checks and a changed scope root fails 3. No CAIN code runs in the browser; record-level only.",
+ "headline": {
+  "clean_passed": 15,
+  "clean_total": 15,
+  "tamper_row_failed": 3,
+  "tamper_root_failed": 3,
+  "node": "v22.22.1",
+  "webcrypto": true
+ },
+ "seal": "OMEGA-000000826",
+ "seal_number": 826,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c982ca6f70c059b1a4fc6c3da0e88c2d5c417603c1813f543256741b0b3fc7c2",
+ "verifier": "verify_gmc_offline.py",
+ "verifier_checks": "12/12",
+ "external_review": "NOT_OBTAINED",
+ "evidence": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/",
+ "model_calls": 0
+}

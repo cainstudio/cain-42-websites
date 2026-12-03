@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 MCP Security Assessment — $500 one-pager</title>
+<meta name="description" content="A $500 fixed-price static security assessment of one MCP server or agent, up to 20 tools, with a human-reviewed report, a default-deny policy and a signed evidence bundle you verify offline.">
+<link rel="stylesheet" href="assets/site.css">
+<style>@media print{.site,footer,.noprint{display:none}body{background:#fff;color:#111}main{padding:0}.card,table{border-color:#ccc}}</style>
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="index.html"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></a>
+ <nav class="top"><a href="index.html">Assessment</a><a href="offers/agent-mcp-security-assessment.html">Scope</a><a href="sample.html">Sample</a></nav>
+</div></header>
+<main><div class="wrap">
+<section style="padding-top:36px">
+ <p class="eyebrow">One page · fixed price · 3 business days</p>
+ <h1 style="max-width:26ch">MCP Security Assessment — $500</h1>
+ <p class="lede">One MCP server or AI agent, up to 20 tools. A static review of the declared tool surface, a human-reviewed findings report, a default-deny policy, and a signed evidence bundle your buyer verifies offline.</p>
+ <div class="cta-row">
+  <a class="btn primary" href="https://buy.stripe.com/28E4gAcfBcWTbwYe0p9AB0d" rel="noopener">Pay $500 securely</a>
+  <a class="btn ghost" href="sample.html">See the sample</a>
+  <a class="btn ghost" href="offers/agent-mcp-security-assessment.html">Read the scope</a>
+ </div>
+</section>
+
+<section>
+ <h2>The problem</h2>
+ <p>You are giving an agent tools that touch files, shells, databases, browsers, cloud APIs or customer data. A buyer or security reviewer asks: <strong>what stops a tool call you did not authorize?</strong> A paragraph in a document is not an answer. A signed, checkable artifact is.</p>
+</section>
+
+<section>
+ <h2>What you receive</h2>
+ <table>
+  <tr><th>File</th><th>What it is</th></tr>
+  <tr><td><code>report.md</code></td><td>Executive summary, scope, method, findings with evidence and reproduction, remediation, limitations</td></tr>
+  <tr><td><code>findings.json</code></td><td>Machine-readable findings with stable locations and severity</td></tr>
+  <tr><td><code>policy.json</code></td><td>A default-deny MCPGate policy generated from the findings (a recommendation, not a certification)</td></tr>
+  <tr><td><code>evidence.zip</code></td><td>Signed, hash-chained record with a standalone verifier that imports no CAIN code</td></tr>
+  <tr><td>Walkthrough</td><td>30 minutes on the findings, the policy and offline verification</td></tr>
+ </table>
+</section>
+
+<section>
+ <h2>Scope</h2>
+ <div class="grid g2">
+  <div>
+   <h3>Included</h3>
+   <ul class="clean">
+    <li>One MCP server or one agent.</li>
+    <li>Up to 20 tool definitions.</li>
+    <li>Prompt-injection and tool-poisoning phrases.</li>
+    <li>Destructive-action exposure.</li>
+    <li>Unbounded path, URL/SSRF, shell, SQL and code parameters.</li>
+    <li>Credential material in descriptions or examples.</li>
+    <li>Human review of every finding.</li>
+    <li>Default-deny policy and prioritized remediation.</li>
+   </ul>
+  </div>
+  <div>
+   <h3>Not included</h3>
+   <ul class="clean">
+    <li>Live exploitation or penetration testing.</li>
+    <li>A guarantee that every issue is found.</li>
+    <li>Production remediation (separately contracted).</li>
+    <li>Compliance certification, legal advice or an audit opinion.</li>
+    <li>More than 20 tools or more than one server/agent.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section>
+ <h2>Why you can trust it — and what that does not mean</h2>
+ <p>The bundle is signed with Ed25519 and hash-chained. The verifier recomputes the record on your machine with no CAIN import. If the report changes, the verifier fails.</p>
+ <div class="grid g2">
+  <div class="card"><h3>The signature proves</h3><p>The record is the one we signed, the chain is intact, and the report, findings and policy match the signed hashes.</p></div>
+  <div class="card"><h3>The signature does not prove</h3><p>That your system is secure, that every vulnerability was found, that a third party reviewed it, or that the policy is correct for your environment.</p></div>
+ </div>
+ <p class="small">The review is heuristic and static. A clean section means no rule matched, not that the tool is safe.</p>
+</section>
+
+<section>
+ <h2>What you provide</h2>
+ <ol>
+  <li>A <code>tools/list</code> JSON response, or a bare list of tool definitions.</li>
+  <li>The policy you think you have, if one exists.</li>
+  <li>One technical contact authorized to confirm what is deployed.</li>
+  <li>A signed authorization form.</li>
+ </ol>
+ <div class="callout warn"><p class="small" style="margin:0"><strong>Do not send live credentials, API keys, private keys, customer records or production data.</strong> Redact secret values yourself and keep the schema shape; we run a redactor again on receipt; if it finds a live secret we stop, delete it and ask you to rotate it. Email is not encrypted by CAIN; agree on a channel first if your policy requires it.</p></div>
+</section>
+
+<section>
+ <h2>What happens after payment</h2>
+ <ol>
+  <li>You receive the receipt and the intake form.</li>
+  <li>You send the redacted definitions and the signed authorization.</li>
+  <li>We confirm the scope and delivery date within one business day.</li>
+  <li>The 3-business-day clock starts when the inputs are accepted.</li>
+  <li>You receive the report, findings, policy and signed bundle; we offer a 30-minute walkthrough.</li>
+  <li>You run the verifier yourself. If it fails, we fix it or refund the affected deliverable.</li>
+ </ol>
+</section>
+
+<section>
+ <h2>Price and refund</h2>
+ <p><strong>$500 USD, fixed fee, one-time.</strong> Stripe handles the payment; we never see or store your card number.</p>
+ <p>Full refund before work starts. After work starts and before delivery, 50%. After delivery, we fix or refund the affected deliverable if a material defect is confirmed. The remedy is limited to the fee paid.</p>
+ <div class="cta-row noprint">
+  <a class="btn primary" href="https://buy.stripe.com/28E4gAcfBcWTbwYe0p9AB0d" rel="noopener">Pay $500 securely</a>
+  <a class="btn ghost" href="mailto:firmeai2026@gmail.com?subject=MCP%20assessment%20question">Ask a question</a>
+ </div>
+</section>
+
+<section style="border-bottom:0">
+ <p class="small">FIRME AI CORPORATION · firmeai2026@gmail.com · https://cainstudio.online/assessment/</p>
+</section>
+</div></main>
+</body>
+</html>

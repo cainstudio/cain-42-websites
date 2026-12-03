@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.cbt.snapshot.v1",
+ "evolution": "E426-C",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T16:25:42Z",
+ "verdict": "CONTENT_BOUNDARY_PARITY_SUPPORTED",
+ "headline": {
+  "colony": [
+   24,
+   24
+  ],
+  "solo_all": [
+   24,
+   24
+  ],
+  "solo_field": [
+   1,
+   2
+  ],
+  "siloed": [
+   1,
+   2
+  ],
+  "expansions_colony": [
+   13248,
+   12624
+  ],
+  "expansions_solo": [
+   78984,
+   71416
+  ],
+  "efficiency": [
+   5.96,
+   5.66
+  ],
+  "memory_entries": 18,
+  "probes": "6/6",
+  "model_calls": 0
+ },
+ "doctrine": "One governed memory lets four agents that each hold two primitives match one agent that holds all eight, at lower search cost; it does not make them better than the all-content agent. The memory removes the content boundary; it does not raise the ceiling.",
+ "falsifier": "A colony beating a single agent with identical total experience and identical available content on a held-out task would falsify E425-L's parity clause; this test found parity.",
+ "hypotheses": {
+  "H1_content_parity": "SUPPORTED",
+  "H2_search_efficiency": "SUPPORTED",
+  "H3_content_boundary": "SUPPORTED",
+  "H4_all_content_single": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000591",
+ "seal_number": 591,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "5d109a4d88af9fd2c47cc4429eee783956cab24ef8fa9fb472da3a06a4775886",
+ "bundle": "https://clawx.click/evidence/e426-cbt-2026-11-27/",
+ "verifier_checks": "283/283",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm; deterministic arithmetic, not LLM agents; 0 model calls.",
+  "The all-content single is given the same 16 within-field macros; H4 is exact by construction.",
+  "Parity is solved tasks; the efficiency result counts solver expansions, not wall-clock.",
+  "One host; two salts; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

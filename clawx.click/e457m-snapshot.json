@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.e457m.snapshot.v1",
+ "evolution": "E457-M",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:29:30Z",
+ "verdict": "SCOPE_CERTIFIED_REPAIR_SUPPORTED",
+ "headline": {
+  "agents": 4,
+  "departed": "cetus",
+  "lost_action": "p4",
+  "trace": "none \u2014 every record of the departed agent is retracted",
+  "closure": "A7 (2520 even permutations)",
+  "one_scope_agreement": 5,
+  "synth_solved": [
+   27,
+   28
+  ],
+  "oracle_solved": [
+   28,
+   28
+  ],
+  "tasks_per_salt": 35,
+  "synth_by_level_salt1": {
+   "2": 7,
+   "3": 7,
+   "4": 7,
+   "5": 6,
+   "6": 0
+  },
+  "synth_by_level_salt2": {
+   "2": 7,
+   "3": 7,
+   "4": 7,
+   "5": 7,
+   "6": 0
+  },
+  "primitive_k3_5": [
+   3,
+   6
+  ],
+  "unscoped_overclaims": [
+   29,
+   27
+  ],
+  "synth_overclaims": 0,
+  "exact_solved": 0,
+  "parity_even_agreements_on_6_subsets": 0,
+  "entries": 101,
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_scope_frontier": "SUPPORTED",
+  "H2_memory_is_the_mechanism": "SUPPORTED",
+  "H3_scope_certificate": "SUPPORTED",
+  "H4_exact_impossible": "SUPPORTED",
+  "H5_capability_restored": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000765",
+ "seal_number": 765,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/",
+ "limits": [
+  "Constructed S7 microcosm; deterministic arithmetic, not LLM agents.",
+  "Exact recovery is impossible by parity in this colony; the study measures behavioural repair, not identity.",
+  "A repair agrees with the lost action only on the inputs it is certified for; outside that scope it is a different permutation.",
+  "Tasks are subsets of 7 points chosen from the salts; a task is solved iff every point in its subset maps correctly.",
+  "The depth-6 budget leaves one 5-input subset unreached on at least one salt; that residual is reported.",
+  "Two salts on one host; no external reviewer; not general RSI."
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "api_usd": 0.0,
+ "benchmark": {
+  "discovery_efficiency": "one learner fit per candidate; G1 constructs from one Walsh diagnosis",
+  "discovery_quality": "mean accuracy on 256 rows after dev-only selection; 12 worlds/family/salt",
+  "generalization": "2 salts; 12 worlds per family; held-out rows",
+  "meta_improvement": "G2 and G3 are improvements of the discovery process itself (grammar bound), not of a task score",
+  "novelty": "the constructed parity feature is absent from the base library; the grammar bound is self-expanded",
+  "recursion": "G0 \u2192 G1 \u2192 G2 \u2192 G3, each reaching a family the previous process cannot",
+  "reliability": "no regression on the plain conjunction control (1.00 at every generation)",
+  "retention": "deterministic feature construction; no weights",
+  "transfer": "G3 on order 7, a family G1 and G2 miss; collective on a mixed parity+majority target",
+  "verification": "176/176 independent re-execution; tamper 6/6"
+ },
+ "bundle": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/",
+ "collective": {
+  "governed": 1.0,
+  "iso_l1": 0.875,
+  "iso_l2": 0.75,
+  "poison_accepted_score": 0.875,
+  "poison_rejected": 1.0,
+  "random": 0.875,
+  "shared": 1.0
+ },
+ "generated_at": "2026-12-01T11:20:59Z",
+ "headline": {
+  "F4": [
+   0.5,
+   1.0
+  ],
+  "F6": [
+   0.5,
+   1.0
+  ],
+  "F7": [
+   0.5,
+   1.0
+  ],
+  "G0_8X": 0.5
+ },
+ "hypotheses": {
+  "H1_construction_escapes": {
+   "detail": {
+    "salt1": {
+     "G0": 0.5,
+     "G1": 1.0
+    },
+    "salt2": {
+     "G0": 0.5,
+     "G1": 1.0
+    }
+   },
+   "supported": true
+  },
+  "H2_compute_does_not_escape": {
+   "detail": {
+    "salt1": {
+     "G0": 0.5,
+     "G0_8X": 0.5
+    },
+    "salt2": {
+     "G0": 0.5,
+     "G0_8X": 0.5
+    }
+   },
+   "supported": true
+  },
+  "H3_grammar_expansion": {
+   "detail": {
+    "salt1": {
+     "G1": 0.5,
+     "G2": 1.0
+    },
+    "salt2": {
+     "G1": 0.5,
+     "G2": 1.0
+    }
+   },
+   "supported": true
+  },
+  "H4_unbounded_generalization": {
+   "detail": {
+    "salt1": {
+     "G2": 0.5,
+     "G3": 1.0
+    },
+    "salt2": {
+     "G2": 0.5,
+     "G3": 1.0
+    }
+   },
+   "supported": true
+  },
+  "H5_random_and_oracle": {
+   "detail": {
+    "salt1": {
+     "oracle_F4": 1.0,
+     "oracle_F6": 1.0,
+     "random_F4": 0.6562,
+     "random_F6": 0.625
+    },
+    "salt2": {
+     "oracle_F4": 1.0,
+     "oracle_F6": 1.0,
+     "random_F4": 0.6354,
+     "random_F6": 0.6146
+    }
+   },
+   "supported": true
+  },
+  "H6_no_regression": {
+   "detail": {
+    "salt1": {
+     "G0": 1.0,
+     "G2": 1.0,
+     "G3": 1.0
+    },
+    "salt2": {
+     "G0": 1.0,
+     "G2": 1.0,
+     "G3": 1.0
+    }
+   },
+   "supported": true
+  },
+  "H7_collective_composition": {
+   "detail": {
+    "salt1": {
+     "governed": 1.0,
+     "iso_l1": 0.875,
+     "iso_l2": 0.75,
+     "poison_accepted_score": 0.875,
+     "poison_rejected": 1.0,
+     "random": 0.875,
+     "shared": 1.0
+    },
+    "salt2": {
+     "governed": 1.0,
+     "iso_l1": 0.875,
+     "iso_l2": 0.75,
+     "poison_accepted_score": 0.875,
+     "poison_rejected": 1.0,
+     "random": 0.875,
+     "shared": 1.0
+    }
+   },
+   "supported": true
+  },
+  "H8_governance": {
+   "detail": {
+    "actions": 16,
+    "chain": 16,
+    "model_calls": 0
+   },
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 8,
+ "hypotheses_total": 8,
+ "limits": [
+  "constructed boolean substrate; not an external benchmark and not a customer workload",
+  "the learner architecture and the constructor grammar are declared by the designer; the organism discovers the missing representation, not a new algebra",
+  "the escape is representational, not computational: G0_8X shows compute alone does not move it",
+  "two salts on one host; the cross-lineage collective is two processes in one campaign, not independent organisations",
+  "no external reviewer; the offline verifier re-executes the record from the salt"
+ ],
+ "model_calls": 0,
+ "provenance": {
+  "auto_composed": [
+   "the parity feature combined with a majority feature across lineages"
+  ],
+  "auto_constructed": [
+   "a parity feature selected by the organism's Walsh diagnosis"
+  ],
+  "human_declared": [
+   "8 base features",
+   "conjunction learner (<=3 literals)",
+   "parity/majority constructor grammar"
+  ],
+  "independently_re_executed": [
+   "the imported constructor is recomputed on all 256 rows before use"
+  ]
+ },
+ "reproduction": {
+  "external_review": "NOT_OBTAINED",
+  "independent": "NOT OBTAINED",
+  "internal_verifier": "176/176",
+  "same_team_clean_copy": "PASS",
+  "tamper": "6/6 rejected"
+ },
+ "schema": "cain42.e247.snapshot.v1",
+ "seal": "OMEGA-000001527",
+ "status": "SEALED",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "E247",
+ "title": "Escaping a representational ceiling by constructing new features",
+ "verdict": "REPRESENTATION_ESCAPE_SUPPORTED"
+}

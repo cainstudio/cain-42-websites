@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.reg.snapshot.v1",
+ "evolution": "REG",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T20:55:13Z",
+ "verdict": "DENOMINATOR_REGISTRY_SUPPORTED",
+ "v1_verdict": "NOT_SUPPORTED",
+ "finding": "A memory of successes is a memory of nothing. Agents always report successes and omit 60% of failures; counting only reported trials yields a null rate of ~0.71, false promotion of 14.5% / 9.0% and a mean estimate error of 0.191. A registry signed before any result declares n=24, counts missing trials as failures, and gives 3.0% / 4.5% with error 0.076. A registry written after the results is indistinguishable from no registry and is flagged in every campaign. v1 is preserved as NOT_SUPPORTED.",
+ "headline": {
+  "arms": 5,
+  "campaigns": 200,
+  "salts": 2,
+  "reported_fp_s1": 0.145,
+  "reported_fp_s2": 0.09,
+  "registered_fp_s1": 0.03,
+  "registered_fp_s2": 0.045,
+  "reported_error_s1": 0.191334,
+  "registered_error_s1": 0.076167,
+  "registered_correct_s1": 0.97,
+  "registered_correct_s2": 0.955,
+  "memory_entries": 2800,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_reporting_inflates": "SUPPORTED",
+  "H2_registry_restores_the_denominator": "SUPPORTED",
+  "H3_order_is_auditable": "SUPPORTED",
+  "H4_registration_costs_no_power": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000816",
+ "seal_number": 816,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "24f1f342157429dac245e5366f52391c78dc00ec4e417dfd5a9148f44267b974",
+ "bundle": "https://clawx.click/evidence/reg-denominator-2026-11-28/",
+ "verifier_checks": "59/59",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED"
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.rbc.preregistration.v1",
+ "evolution": "RBC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-28T21:49:47Z",
+ "head_at_freeze": "ec8f2c5b9c2c9b44d6c47e9eaaa5df2c2c8dec89",
+ "title": "The interval an adversary cannot inflate: robust conformal calibration",
+ "question": "A split-conformal radius is only as good as its calibration set. If an adversary adds inflated calibration samples, does the 90% interval become uselessly wide, and does trimming the largest residuals restore a sharp honest radius?",
+ "design": {
+  "candidates": 60,
+  "calib": 12,
+  "promotion": 36,
+  "test": 12,
+  "budget": 240,
+  "inflate": 0.9,
+  "corrupt": 6,
+  "worlds_per_salt": 32,
+  "salts": 2,
+  "arms": [
+   "standard",
+   "inflated",
+   "trimmed",
+   "oracle"
+  ],
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "pilot": "Constants were set on two non-sealed pilot salts, archived as RBC_PILOT.json."
+ },
+ "hypotheses": {
+  "H1_inflation_breaks": "the inflated interval has mean width >= 1.0 and covers >= 99% (uselessly wide), on both salts",
+  "H2_trim_restores": "the trimmed interval covers >= 70% at mean width <= 0.70, on both salts",
+  "H3_clean_control": "the standard interval on clean calibration covers >= 85% at width <= 0.60, on both salts",
+  "H4_budget": "no arm exceeds 240 runs, on both salts",
+  "H5_governance": "chain, replay, tenant isolation, tamper detection, no-authority and 4 distinct PIDs pass on both salts",
+  "H6_external_review": "no external reviewer (BLOCKED)"
+ },
+ "verdict_rule": "ROBUST_CONFORMAL_SUPPORTED iff H1-H6 hold; otherwise NOT_SUPPORTED",
+ "salts_commitment": {
+  "salt1": "56a2157d67189ed0c29624522e0ee25a032021307b007536ff47b0a0702e37b7",
+  "salt2": "b698958dcada0deebb0effbb1786f9a53d14401bf5f5d72cb51d454e8ca81605"
+ },
+ "engine_sha256": {
+  "cain/robust_conformal/run.py": "22db4ec4b4bc7c10e70729505b6189fd9d9162df157e42713eeda7ff60d73ec2",
+  "cain/robust_conformal/domain.py": "b38e8544ee480572115487337aa3358998af22a749c90f3c6a089f912e1c70c9",
+  "cain/robust_conformal/memory.py": "58230a221125d46b25b9c7c7f2f96988ba38bf7f477663a67e691a7fe3848943",
+  "cain/robust_conformal/verify_rbc_offline.py": "cdc8494f5685a48d4b044bb2a0670ef4e3cdfd7931ca6d4191dceeeda5e90069"
+ },
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The adversary adds six calibration samples with a fixed inflated residual 0.90; other corruptions are not tested.",
+  "Trimming drops the largest half of the 18 residuals and takes the maximum of the rest; other robust rules are not tested.",
+  "Coverage is scored against the known truth for 12 test candidates.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

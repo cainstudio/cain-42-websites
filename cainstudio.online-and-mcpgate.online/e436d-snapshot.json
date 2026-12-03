@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.e436d.snapshot.v1",
+ "evolution": "E436-D",
+ "parent_evolution": "E281 / E424-M / E423-R / E422-X",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:13:48Z",
+ "verdict": "MDD_GATE_BLOCKS_GAIN",
+ "finding": "A portfolio of tied reading families compounded 0.625 → 0.875 (primary) and 0.625 → 0.917 (replication) on a six-regime task where one winner stayed at 0.458. A pre-specified minimum detectable difference, gated on the observable identification rate, held the colony at 0.625 / 0.500: the signal never cleared the margin. Verdict: MDD_GATE_BLOCKS_GAIN.",
+ "headline": {
+  "primary": {
+   "winner": [
+    0.458333,
+    0.458333,
+    0.458333
+   ],
+   "portfolio": [
+    0.625,
+    0.875,
+    0.875
+   ],
+   "portfolio_mdd": [
+    0.625,
+    0.625,
+    0.625
+   ]
+  },
+  "replication": {
+   "winner": [
+    0.416667,
+    0.416667,
+    0.416667
+   ],
+   "portfolio": [
+    0.625,
+    0.833333,
+    0.916667
+   ],
+   "portfolio_mdd": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "gates": [
+   "bootstrap",
+   "held",
+   "held"
+  ],
+  "mdd": 0.1,
+  "verdict": "MDD_GATE_BLOCKS_GAIN",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "NOT_SUPPORTED",
+  "H2": "NOT_SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "BLOCKED"
+ },
+ "seal": "OMEGA-000000626",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "086d30c788d41eacfd46e3f977f85f993238f568b22e81fba87723e5786b20a6",
+ "bundle": "https://clawx.click/evidence/e436d-mdd-gate-2026-11-27/",
+ "verifier_checks": "19/19",
+ "tamper": "8/8 rejected"
+}

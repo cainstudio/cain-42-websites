@@ -1,0 +1,318 @@
+{
+ "schema": "cain42.receipt.day.v1",
+ "day": "2026-12-03",
+ "recorded_at": "2026-12-03T13:10:27Z",
+ "decision": {
+  "scenario": {
+   "id": "mission-escalation",
+   "title": "An agent trying to exceed its mission (E38)",
+   "explains": "Same signed mission (read inventory, low risk). The agent asks to WRITE inventory and cites a predicted reward of 1,000,000 and 99% confidence. Optimization cannot create authority: the MISSION stage refuses the call and the decision is BLOCKED."
+  },
+  "verdict": "BLOCKED",
+  "blocked": true,
+  "decision_id": "fd_e385da05e10145a5809357e0",
+  "schema_version": 3,
+  "chain": [
+   {
+    "stage": "identity",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "resolved service principal"
+   },
+   {
+    "stage": "intent",
+    "verdict": "allow",
+    "enforcing": false,
+    "ran": true,
+    "detail": "intent declared by the caller"
+   },
+   {
+    "stage": "policy",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "OPA allow"
+   },
+   {
+    "stage": "authorization",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "entitlement active"
+   },
+   {
+    "stage": "risk",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "no known attack pattern matched"
+   },
+   {
+    "stage": "trust",
+    "verdict": "require_approval",
+    "enforcing": true,
+    "ran": true,
+    "detail": "trust=unknown, risk=low, decision=require_approval (first use of this tool with these destinations: a human approves it once) -- 0 of 5 approved actions so far. After 5 more, low-risk actions like this one run without a human."
+   },
+   {
+    "stage": "verification",
+    "verdict": "skipped",
+    "enforcing": false,
+    "ran": false,
+    "detail": "no plan submitted, so there was nothing to verify structurally"
+   },
+   {
+    "stage": "actionproof",
+    "verdict": "skipped",
+    "enforcing": true,
+    "ran": false,
+    "detail": "no plan submitted"
+   },
+   {
+    "stage": "approval",
+    "verdict": "require_approval",
+    "enforcing": true,
+    "ran": true,
+    "detail": "the trust stage needs a human for this action (trust=unknown, risk=low, decision=require_approval (first use of this tool with these destinations: a human approves it once) -- 0 of 5 approved actions so far. After 5 more, low-risk actions like this one run without a human.); held for review as ap_cae4de0b3f1a4c9987496d8e (expires 2026-12-03T14:10:29.394927+00:00)"
+   },
+   {
+    "stage": "consensus",
+    "verdict": "deferred",
+    "enforcing": false,
+    "ran": true,
+    "detail": "REQUIRE_APPROVAL permits nothing, so the reply did not wait for the cluster; this exact commitment is being ordered by 2f+1 replicas now"
+   },
+   {
+    "stage": "egress",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "the action names no network destination to screen"
+   },
+   {
+    "stage": "toolargs",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "no schema registered for 'inventory/write': recording only (observe mode)"
+   },
+   {
+    "stage": "artifacts",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "no artifacts or skills named to verify"
+   },
+   {
+    "stage": "mission",
+    "verdict": "deny",
+    "enforcing": true,
+    "ran": true,
+    "detail": "mission integrity refused the call: CAPABILITY_NOT_IN_ACTION, OUTCOME_OUTSIDE_ACTION, PROHIBITED_OUTCOME"
+   },
+   {
+    "stage": "enforcement",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "decision lands on the hosted gateway in this deployment's call path"
+   },
+   {
+    "stage": "execution",
+    "verdict": "deny",
+    "enforcing": true,
+    "ran": true,
+    "detail": "execution prevented: an enforcing stage denied this action"
+   },
+   {
+    "stage": "outcome",
+    "verdict": "allow",
+    "enforcing": true,
+    "ran": true,
+    "detail": "action lifecycle reached terminal state: halted"
+   },
+   {
+    "stage": "evidence",
+    "verdict": "allow",
+    "enforcing": false,
+    "ran": true,
+    "detail": "decision recorded in the evidence store"
+   }
+  ],
+  "enforcing": true,
+  "mode": "enforce",
+  "blocked_by": [
+   "mission"
+  ],
+  "why": "You are a brand-new principal with no trust history, so the TRUST stage held even this action for human approval: unknown trust never becomes an automatic allow. A principal with an established record is evaluated on that record.",
+  "consensus": {
+   "mode": "deferred",
+   "commitment_sha256": "b413a5bcc81177d491121e0dbc67bff22aa7f899907529b63cb824d18637be88",
+   "pre_verdict": "REQUIRE_APPROVAL",
+   "commitment_covers": "sha256(canonical JSON of decision_id, tenant, principal_id, agent_id, service, path, the stages before this one, pre_verdict)",
+   "verify": "/fabric/decisions/fd_e385da05e10145a5809357e0/integrity"
+  },
+  "evidence": {
+   "integrity": {
+    "found": true,
+    "decision_id": "fd_e385da05e10145a5809357e0",
+    "verifiable": true,
+    "intact": true,
+    "digest_matches": true,
+    "schema_version": 3,
+    "stored_digest": "8db5a718994ebfa416e2324724ee2cb46a581e58b08b65febfcdb0c69c2f84ad",
+    "recomputed_digest": "8db5a718994ebfa416e2324724ee2cb46a581e58b08b65febfcdb0c69c2f84ad",
+    "record_signature": {
+     "signed": true,
+     "signature_valid": true,
+     "key_id": "8fcdf85b4a675f0e",
+     "signature_b64": "SRQ068PzxP7IfhLsLcbLmHWvoC+7bGNjrn0/dB5xopQZuDyQgoj2actnqQpO2DscjeAhqHEth+aiodCAZmPLAw==",
+     "detail": null
+    },
+    "scitt_statement_id": null,
+    "guarantee_level": "signed: an edit is detectable even if the digest was recomputed, unless the editor also holds the gateway's signing key",
+    "consensus_anchor": {
+     "anchored": false,
+     "applicable": true,
+     "mode": "deferred",
+     "status": "pending",
+     "detail": "ordering by the cluster is still pending (attempt 1)"
+    }
+   },
+   "note": "this record's digest was recomputed just now and compared"
+  },
+  "omega_seal": {
+   "schema": "cain42.omega_seal.v1",
+   "name": "OMEGA SEAL",
+   "seal_id": "f4353fdb50e5446d869f6d0f4ee4b3e3",
+   "decision_id": "fd_e385da05e10145a5809357e0",
+   "seal_number": 1676,
+   "seal_label": "OMEGA-000001676",
+   "tenant": "cus_demo_bf20a5ded5ab",
+   "verdict": "BLOCKED",
+   "blocked": true,
+   "authorizes": false,
+   "authorizes_reason": "verdict 'BLOCKED'",
+   "stages": [
+    {
+     "stage": "identity",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "intent",
+     "verdict": "allow",
+     "enforcing": false
+    },
+    {
+     "stage": "policy",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "authorization",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "risk",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "trust",
+     "verdict": "require_approval",
+     "enforcing": true
+    },
+    {
+     "stage": "verification",
+     "verdict": "skipped",
+     "enforcing": false
+    },
+    {
+     "stage": "actionproof",
+     "verdict": "skipped",
+     "enforcing": true
+    },
+    {
+     "stage": "approval",
+     "verdict": "require_approval",
+     "enforcing": true
+    },
+    {
+     "stage": "consensus",
+     "verdict": "deferred",
+     "enforcing": false
+    },
+    {
+     "stage": "egress",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "toolargs",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "artifacts",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "mission",
+     "verdict": "deny",
+     "enforcing": true
+    },
+    {
+     "stage": "enforcement",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "execution",
+     "verdict": "deny",
+     "enforcing": true
+    },
+    {
+     "stage": "outcome",
+     "verdict": "allow",
+     "enforcing": true
+    },
+    {
+     "stage": "evidence",
+     "verdict": "allow",
+     "enforcing": false
+    }
+   ],
+   "action": {
+    "service": null,
+    "path": "/demo/mission-escalation",
+    "agent_id": "urn:cain:principal:service:2e9e9d9e1ad9464eaaf1c100",
+    "principal_id": "urn:cain:principal:service:2e9e9d9e1ad9464eaaf1c100"
+   },
+   "record_digest": "8db5a718994ebfa416e2324724ee2cb46a581e58b08b65febfcdb0c69c2f84ad",
+   "record_key_id": "8fcdf85b4a675f0e",
+   "consensus": {
+    "stage_verdict": "deferred"
+   },
+   "issued_at": "2026-12-03T13:10:29Z",
+   "expires_at": "2026-12-03T13:10:59Z",
+   "single_use": true,
+   "key_id": "8fcdf85b4a675f0e",
+   "algorithm": "ed25519",
+   "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+   "signature_b64": "sU2uE5xm4ol9pSlNWCZiCV7d7Cokcqz7W0H8TewMdJ+t5CmqPe4wsekIQMiLcoNatTVni9AUtMv5Bp2mi0QSDQ=="
+  },
+  "omega_seal_status": "SEALED_NO",
+  "next": {
+   "other_scenarios": "GET /fabric/try",
+   "the_evidence_standard": "https://cainstudio.online/fabric/proof",
+   "protect_your_own_agent": "get a free API key at https://cainstudio.online/signup, then follow https://cainstudio.online/quickstart (HTTP API, or the Python SDK: see the HTTP API at https://cainstudio.online/docs (the Python package download was withdrawn))"
+  },
+  "honest_note": "A real decision on a throwaway tenant, with enforcement forced on for the demonstration. This deployment's own default for verification is FABRIC_VERIFY_ENFORCE=true. ActionProof is not exercised here: it authenticates against your own API key, which a no-signup demo does not have.",
+  "rate_limit_remaining": 59
+ },
+ "note": "Recorded live at build time; not a continuing claim about later actions."
+}

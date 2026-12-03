@@ -1,0 +1,18 @@
+/* Homepage performance guard (v2, 2026-11-28).
+
+   The `content-visibility: auto` rules that used to live here caused the
+   "black / blank spaces" a visitor saw while scrolling: off-screen sections
+   were skipped until the browser could catch up, and `contain-intrinsic-size`
+   guesses made the scrollbar jump.
+
+   Section widgets are now loaded on approach (perf-first-paint.js) instead of
+   hiding layout. This file keeps ONLY print safety and a cheap containment win
+   for pure text evidence cards — no paint/size containment, so nothing can
+   render blank. */
+
+@media print {
+  .om, .om-card, #organism-history, #e180-live, #vagi-verify,
+  #cain-workstation, #cain-agi-rsi-portal, #cain-400-layouts, .c42-portal {
+    content-visibility: visible;
+  }
+}

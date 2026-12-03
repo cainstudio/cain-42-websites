@@ -1,0 +1,353 @@
+{
+ "schema": "cain42.rsi_capability.v1",
+ "generated_at": "2026-11-24T16:32:24Z",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "e184": {
+  "label": "CONFIRMATORY",
+  "verdict": "COMPOUNDING_SUPPORTED",
+  "replications": 3,
+  "sealed_tasks": 144,
+  "prereg_frozen_at": "2026-11-24T16:06:03Z",
+  "salt_master_commitment_sha256": "5e23401f49742baf8509caed28e48a2f9c9852591e0045bd887683fabdb826f3",
+  "pooled": [
+   {
+    "step": "G1 vs G0",
+    "child_only": 38,
+    "parent_only": 0,
+    "n": 38,
+    "p_one_sided": 3.637978807091713e-12
+   },
+   {
+    "step": "G2 vs G1",
+    "child_only": 23,
+    "parent_only": 0,
+    "n": 23,
+    "p_one_sided": 1.1920928955078125e-07
+   }
+  ],
+  "holm": {
+   "G1-G0": 7.275957614183426e-12,
+   "G2-G1": 1.1920928955078125e-07
+  },
+  "curves": {
+   "rep1": [
+    0.333333,
+    0.583333,
+    0.854167,
+    0.916667,
+    0.958333
+   ],
+   "rep2": [
+    0.375,
+    0.791667,
+    0.9375,
+    1.0,
+    1.0
+   ],
+   "rep3": [
+    0.395833,
+    0.520833,
+    0.583333,
+    0.604167,
+    0.604167
+   ]
+  },
+  "controls": {
+   "rep1": 0.333333,
+   "rep2": 0.375,
+   "rep3": 0.395833
+  },
+  "capabilities": {
+   "rep1": "11/12",
+   "rep2": "12/12",
+   "rep3": "11/12"
+  },
+  "hypotheses": {
+   "H1": "SUPPORTED",
+   "H2": "SUPPORTED",
+   "H3": "SUPPORTED",
+   "H4": "NOT_SUPPORTED",
+   "H5": "REPORTED",
+   "H6": "PENDING",
+   "H7": "SUPPORTED",
+   "H8": "DESCRIPTIVE"
+  },
+  "merkle_root": "9bc11754cd99219795841466473ef19d7e2d6708b24d396d6b51afa2b8d0198c",
+  "bundle": "https://clawx.click/evidence/e184-rsi-compounding-2026-11-24/",
+  "verifier": "python3 -I verify_e184_offline.py .",
+  "omega_seal": "OMEGA-000000137",
+  "omega_seal_verdict": "ALLOWED",
+  "effective_claim": "two per-step gains (G1, G2) on 65 distinct tasks; G3/G4 not supported; the published 144-task counts include development-overlapping tasks",
+  "retention": {
+   "rep1": true,
+   "rep2": true,
+   "rep3": true
+  }
+ },
+ "e183": {
+  "label": "EXPLORATORY",
+  "capabilities": "11/12",
+  "runs": [
+   {
+    "id": "A",
+    "sealed_tasks": 12,
+    "curve": [
+     0.416667,
+     0.5,
+     0.666667,
+     0.666667,
+     0.666667
+    ],
+    "per_step": [
+     {
+      "child_only": 1,
+      "parent_only": 0,
+      "n": 1,
+      "p_one_sided": 0.5,
+      "step": "G1 vs G0"
+     },
+     {
+      "child_only": 2,
+      "parent_only": 0,
+      "n": 2,
+      "p_one_sided": 0.25,
+      "step": "G2 vs G1"
+     }
+    ],
+    "cumulative": {
+     "child_only": 3,
+     "parent_only": 0,
+     "n": 3,
+     "p_one_sided": 0.125
+    }
+   },
+   {
+    "id": "B",
+    "sealed_tasks": 24,
+    "curve": [
+     0.333333,
+     0.416667,
+     0.541667,
+     0.541667,
+     0.541667
+    ],
+    "per_step": [
+     {
+      "child_only": 2,
+      "parent_only": 0,
+      "n": 2,
+      "p_one_sided": 0.25,
+      "step": "G1 vs G0"
+     },
+     {
+      "child_only": 3,
+      "parent_only": 0,
+      "n": 3,
+      "p_one_sided": 0.125,
+      "step": "G2 vs G1"
+     }
+    ],
+    "cumulative": {
+     "child_only": 5,
+     "parent_only": 0,
+     "n": 5,
+     "p_one_sided": 0.03125
+    }
+   }
+  ],
+  "per_step_significant": false,
+  "freeze_order": {
+   "results_at": "2026-11-24T15:51:24Z",
+   "freeze_at": "2026-11-24T15:53:09Z",
+   "conclusion": "the freeze came after the results; E183 is exploratory, not confirmatory"
+  },
+  "what_changed": {
+   "sealed_tasks": "12 -> 24",
+   "seeds": "500-502 -> 500-505 per concept count",
+   "code": "only the C04 task-count check/detail; domain, concepts, solver, budget and promotion rule unchanged",
+   "reason": "increase power for the sealed comparison",
+   "effect": "the curves differ because the denominator and the included tasks changed; Run B was run after seeing Run A, so it is not confirmatory"
+  },
+  "merkle_root": "a359b21143f666e1fec40d6f271799a71aecd92364097e305c916eb7bf3ba5c9",
+  "bundle": "https://clawx.click/evidence/e183-rsi-capability-stack-2026-11-24/",
+  "verifier": "python3 -I verify_e183_offline.py .",
+  "errata": "https://clawx.click/evidence/e183-rsi-capability-stack-2026-11-24/E183_ERRATA.md",
+  "omega_seal": "OMEGA-000000136",
+  "omega_seal_verdict": "ALLOWED"
+ },
+ "e179": {
+  "bundle": "https://clawx.click/evidence/e179-compounding-generations-2026-11-24/",
+  "seal": "OMEGA-000000131",
+  "verdict": "COMPOUNDING_NOT_ESTABLISHED",
+  "note": "the strongest sealed compounding evidence on the owner's record: two consecutive generations held in 4 of 4 independent chains; the preregistered 3-generation bar was not reached"
+ },
+ "limits": [
+  "E185 is an exploratory post-publication audit; same team; not preregistered",
+  "65 distinct sealed tasks not in development, answers checked on 200 unseen inputs",
+  "62 of the published 144 sealed tasks behave like development tasks (50 share the same program)",
+  "only G1 and G2 hold under the strict count; G3/G4 do not",
+  "the published 2x control is weak; a depth-4 search wins replication 3",
+  "the three replications share the same four concepts and are not independent domains",
+  "constructed string domain; no external reviewer; not general RSI",
+  "public verification is record-level; engine source withheld under the IP rule; private full verifier 39/39 before withholding",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ],
+ "e185": {
+  "label": "EXPLORATORY post-publication audit; same team; not preregistered",
+  "seal": "OMEGA-000000135",
+  "verdict": "ALLOWED",
+  "url": "https://clawx.click/evidence/e185-audit-of-e184-2026-11-24/",
+  "strict": {
+   "published_gate:G1vsG0": {
+    "child_only": 8,
+    "parent_only": 0,
+    "p_one_sided": 0.00390625
+   },
+   "published_gate:G2vsG1": {
+    "child_only": 14,
+    "parent_only": 0,
+    "p_one_sided": 6.103515625e-05
+   },
+   "published_gate:G3vsG2": {
+    "child_only": 6,
+    "parent_only": 1,
+    "p_one_sided": 0.0625
+   },
+   "published_gate:G4vsG3": {
+    "child_only": 1,
+    "parent_only": 0,
+    "p_one_sided": 0.5
+   },
+   "no_gate:G1vsG0": {
+    "child_only": 8,
+    "parent_only": 0,
+    "p_one_sided": 0.00390625
+   },
+   "no_gate:G2vsG1": {
+    "child_only": 14,
+    "parent_only": 0,
+    "p_one_sided": 6.103515625e-05
+   },
+   "no_gate:G3vsG2": {
+    "child_only": 6,
+    "parent_only": 1,
+    "p_one_sided": 0.0625
+   },
+   "no_gate:G4vsG3": {
+    "child_only": 1,
+    "parent_only": 0,
+    "p_one_sided": 0.5
+   }
+  },
+  "strict_curve": [
+   6,
+   14,
+   28,
+   33,
+   34
+  ],
+  "reps": {
+   "rep1": {
+    "novel_distinct": 22,
+    "strict_curve": [
+     1,
+     3,
+     9,
+     11,
+     12
+    ],
+    "published_curve": [
+     16,
+     28,
+     41,
+     44,
+     46
+    ],
+    "depth4_strict": 4,
+    "depth4_all48": 27
+   },
+   "rep2": {
+    "novel_distinct": 18,
+    "strict_curve": [
+     2,
+     7,
+     13,
+     16,
+     16
+    ],
+    "published_curve": [
+     18,
+     38,
+     45,
+     48,
+     48
+    ],
+    "depth4_strict": 7,
+    "depth4_all48": 34
+   },
+   "rep3": {
+    "novel_distinct": 25,
+    "strict_curve": [
+     3,
+     4,
+     6,
+     6,
+     6
+    ],
+    "published_curve": [
+     19,
+     25,
+     28,
+     29,
+     29
+    ],
+    "depth4_strict": 9,
+    "depth4_all48": 29
+   }
+  },
+  "leakage": {
+   "behaviour_seen_in_dev": 62,
+   "exact_program_in_dev": 50,
+   "distinct_behaviours": 98,
+   "distinct_tasks": 65
+  },
+  "control": "the published 2x control enumerates max_len=2 over 12 primitives = 156 candidates, so its 4,000 budget is never used",
+  "depth4": "a frozen depth-4 search (24,000 candidates) solves 20/65; per replication 4 vs 12, 7 vs 16, 9 vs 6 — it wins replication 3",
+  "seal_timeline": "E185 audited the first E183/E184 bundles when seals 133/134 were DENIED (engine source in the public bundle). After the audit the source was withdrawn, the bundles rebuilt with new manifests and record-level verifiers, and re-sealed as 136/137 ALLOWED. The E184 numbers are unchanged; the strict count is the narrower claim. The DENIED seals remain in the history and are not approvals."
+ },
+ "e188": {
+  "seal": "OMEGA-000000141",
+  "verdict": "ALLOWED",
+  "guard": {
+   "surfaces": 22,
+   "forbidden": 0
+  },
+  "browser": {
+   "all_ok": true,
+   "signature_ok": true,
+   "file_hashes_ok": true,
+   "per_step_ok": true,
+   "pooled_ok": true,
+   "holm_ok": true,
+   "strict_ok": true,
+   "claims_ok": true,
+   "strict_curve": [
+    6,
+    14,
+    28,
+    33,
+    34
+   ]
+  },
+  "url": "https://clawx.click/verify-rsi.html",
+  "bundle": "https://clawx.click/evidence/e188-claim-integrity-2026-11-24/",
+  "live_browser": {
+   "all_pass": true,
+   "hosts": 3,
+   "runtime": "Playwright Chromium 159.0.8154.6",
+   "url": "https://clawx.click/rsi-live-browser.json",
+   "note": "post-seal live check; seal 141 covers the signed bundle, not the live run"
+  }
+ }
+}

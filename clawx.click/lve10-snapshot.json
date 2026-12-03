@@ -1,0 +1,366 @@
+{
+ "schema": "cain42.lve10.snapshot.v1",
+ "study": "LVE-10",
+ "title": "Gate calibration: per-type admission vs pooled admission",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001545",
+ "seal_number": 1545,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "641e3b67cca4c6b69837533803d6f35e73aea4fafe5da31395448f30dc4b43c2",
+ "bundle": "https://clawx.click/evidence/lve10-gate-calibration-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/lve10-gate-calibration-2026-12-01/verify_lve10_offline.py",
+ "verifier_checks": "22/22 from a clean copy",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T15:28:18Z",
+ "design": {
+  "generations": 6,
+  "lineages": 12,
+  "worlds_per_lineage": 12,
+  "salts": 2,
+  "paired_units": 288,
+  "sesoi": 0.05,
+  "mde80": 0.011216,
+  "unit": "world"
+ },
+ "means": {
+  "lve10-salt-65b99d551621": {
+   "0": {
+    "A": 0.633545,
+    "B": 0.633545,
+    "D": 0.666721,
+    "EOLD": 0.633545,
+    "EPAIR": 0.633545,
+    "EBEST": 0.633545
+   },
+   "1": {
+    "A": 0.633545,
+    "B": 0.638618,
+    "D": 0.666721,
+    "EOLD": 0.637994,
+    "EPAIR": 0.657959,
+    "EBEST": 0.632107
+   },
+   "2": {
+    "A": 0.633545,
+    "B": 0.646647,
+    "D": 0.666721,
+    "EOLD": 0.65549,
+    "EPAIR": 0.657959,
+    "EBEST": 0.638102
+   },
+   "3": {
+    "A": 0.633545,
+    "B": 0.650825,
+    "D": 0.666721,
+    "EOLD": 0.666233,
+    "EPAIR": 0.657959,
+    "EBEST": 0.648058
+   },
+   "4": {
+    "A": 0.633545,
+    "B": 0.661757,
+    "D": 0.666721,
+    "EOLD": 0.666233,
+    "EPAIR": 0.657959,
+    "EBEST": 0.667209
+   },
+   "5": {
+    "A": 0.633545,
+    "B": 0.667942,
+    "D": 0.666721,
+    "EOLD": 0.666233,
+    "EPAIR": 0.657959,
+    "EBEST": 0.667209
+   }
+  },
+  "lve10-salt-84d9b0517610": {
+   "0": {
+    "A": 0.632812,
+    "B": 0.632812,
+    "D": 0.662109,
+    "EOLD": 0.632812,
+    "EPAIR": 0.632812,
+    "EBEST": 0.632812
+   },
+   "1": {
+    "A": 0.632812,
+    "B": 0.641656,
+    "D": 0.662109,
+    "EOLD": 0.632731,
+    "EPAIR": 0.632812,
+    "EBEST": 0.632731
+   },
+   "2": {
+    "A": 0.632812,
+    "B": 0.649143,
+    "D": 0.662109,
+    "EOLD": 0.653809,
+    "EPAIR": 0.632812,
+    "EBEST": 0.653809
+   },
+   "3": {
+    "A": 0.632812,
+    "B": 0.653375,
+    "D": 0.662109,
+    "EOLD": 0.653809,
+    "EPAIR": 0.632812,
+    "EBEST": 0.653809
+   },
+   "4": {
+    "A": 0.632812,
+    "B": 0.658664,
+    "D": 0.662109,
+    "EOLD": 0.653809,
+    "EPAIR": 0.654188,
+    "EBEST": 0.654487
+   },
+   "5": {
+    "A": 0.632812,
+    "B": 0.661079,
+    "D": 0.662109,
+    "EOLD": 0.661377,
+    "EPAIR": 0.654188,
+    "EBEST": 0.654487
+   }
+  }
+ },
+ "contrasts": {
+  "EPAIR-EOLD|gen5": {
+   "n": 288,
+   "mean": -0.007731,
+   "sd": 0.059607,
+   "se": 0.003512,
+   "t": -2.2011,
+   "p": 0.02772849,
+   "ci95": [
+    -0.014615,
+    -0.000847
+   ],
+   "mde80": 0.00984,
+   "required_n": 12,
+   "wins": 111,
+   "losses": 134,
+   "outcome": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "EBEST-EOLD|gen5": {
+   "n": 288,
+   "mean": -0.002957,
+   "sd": 0.040033,
+   "se": 0.002359,
+   "t": -1.2534,
+   "p": 0.21004277,
+   "ci95": [
+    -0.00758,
+    0.001667
+   ],
+   "mde80": 0.006609,
+   "required_n": 6,
+   "wins": 80,
+   "losses": 73,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "EBEST-B|gen5": {
+   "n": 288,
+   "mean": -0.003662,
+   "sd": 0.0401,
+   "se": 0.002363,
+   "t": -1.5498,
+   "p": 0.12118657,
+   "ci95": [
+    -0.008293,
+    0.000969
+   ],
+   "mde80": 0.00662,
+   "required_n": 6,
+   "wins": 90,
+   "losses": 77,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "EBEST-D|gen5": {
+   "n": 288,
+   "mean": -0.003567,
+   "sd": 0.043903,
+   "se": 0.002587,
+   "t": -1.3789,
+   "p": 0.16792631,
+   "ci95": [
+    -0.008638,
+    0.001503
+   ],
+   "mde80": 0.007248,
+   "required_n": 7,
+   "wins": 98,
+   "losses": 98,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "EBEST-A|gen5": {
+   "n": 288,
+   "mean": 0.027669,
+   "sd": 0.067937,
+   "se": 0.004003,
+   "t": 6.9117,
+   "p": 0.0,
+   "ci95": [
+    0.019823,
+    0.035516
+   ],
+   "mde80": 0.011216,
+   "required_n": 15,
+   "wins": 125,
+   "losses": 72,
+   "outcome": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "EPAIR-B|gen5": {
+   "n": 288,
+   "mean": -0.008436,
+   "sd": 0.057266,
+   "se": 0.003374,
+   "t": -2.5001,
+   "p": 0.01241671,
+   "ci95": [
+    -0.01505,
+    -0.001822
+   ],
+   "mde80": 0.009454,
+   "required_n": 11,
+   "wins": 123,
+   "losses": 133,
+   "outcome": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "EBEST-A|gen1": {
+   "n": 288,
+   "mean": -0.00076,
+   "sd": 0.03466,
+   "se": 0.002042,
+   "t": -0.3719,
+   "p": 0.70997284,
+   "ci95": [
+    -0.004763,
+    0.003243
+   ],
+   "mde80": 0.005722,
+   "required_n": 4,
+   "wins": 39,
+   "losses": 42,
+   "outcome": "INFORMATIVE_NULL"
+  }
+ },
+ "hypotheses": {
+  "H1_calibration": false,
+  "H2_besttype": false,
+  "H3_beats_random": false,
+  "H4_matches_existing": true,
+  "H5_beats_frozen": false,
+  "H6_retention": true
+ },
+ "hypotheses_supported": 2,
+ "hypotheses_total": 6,
+ "compounding": {
+  "gen1-gen0": {
+   "n": 288,
+   "mean": -0.00076,
+   "sd": 0.03466,
+   "se": 0.002042,
+   "t": -0.3719,
+   "p": 0.70997284,
+   "ci95": [
+    -0.004763,
+    0.003243
+   ],
+   "mde80": 0.005722,
+   "required_n": 4,
+   "wins": 39,
+   "losses": 42
+  },
+  "gen2-gen1": {
+   "n": 288,
+   "mean": 0.013536,
+   "sd": 0.046436,
+   "se": 0.002736,
+   "t": 4.947,
+   "p": 7.5e-07,
+   "ci95": [
+    0.008173,
+    0.018899
+   ],
+   "mde80": 0.007666,
+   "required_n": 7,
+   "wins": 67,
+   "losses": 31
+  },
+  "gen3-gen2": {
+   "n": 288,
+   "mean": 0.004978,
+   "sd": 0.038661,
+   "se": 0.002278,
+   "t": 2.185,
+   "p": 0.02888804,
+   "ci95": [
+    0.000513,
+    0.009443
+   ],
+   "mde80": 0.006382,
+   "required_n": 5,
+   "wins": 58,
+   "losses": 53
+  },
+  "gen4-gen3": {
+   "n": 288,
+   "mean": 0.009915,
+   "sd": 0.03833,
+   "se": 0.002259,
+   "t": 4.3898,
+   "p": 1.135e-05,
+   "ci95": [
+    0.005488,
+    0.014342
+   ],
+   "mde80": 0.006328,
+   "required_n": 5,
+   "wins": 57,
+   "losses": 28
+  },
+  "gen5-gen4": {
+   "n": 288,
+   "mean": 0.0,
+   "sd": 0.0,
+   "se": 0.0,
+   "t": 0.0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0,
+   "required_n": 0,
+   "wins": 0,
+   "losses": 0
+  }
+ },
+ "adopted_ops": {
+  "EOLD": [
+   "or2",
+   "residual",
+   "xor2"
+  ],
+  "EPAIR": [
+   "or2"
+  ],
+  "EBEST": [
+   "maj5",
+   "or2",
+   "parity3",
+   "residual",
+   "xor2"
+  ]
+ },
+ "finding": "All three admission rules converge. EBEST adopts all five useful operators and reaches 0.667, exactly the existing CAIN process (0.667); random reaches 0.668. EPAIR is too strict (adopts only or2, 0.658). The ceiling is the operator supply, not the gate: no admission rule beats random, and none beats the existing process.",
+ "limits": [
+  "constructed boolean families; declared operator ladder",
+  "the successor types need at most a few of the declared operators, so the ladder is exhausted by generation 4",
+  "near transfer only; one host; two salts; no external reviewer",
+  "random acquisition is a strong baseline here; the burden of proof is on any measured policy"
+ ]
+}

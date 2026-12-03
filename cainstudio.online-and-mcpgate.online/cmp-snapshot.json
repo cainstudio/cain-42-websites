@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.cmp.snapshot.v1",
+ "study": "CMP-1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "COMPOSITION_ADDITIVE_WITH_INTERFERENCE",
+ "seal": "OMEGA-000000964",
+ "seal_number": 964,
+ "merkle_root": "3012d8e4e2a5940019c3a31976acd71b5173ff9660f68a5bac1ebac2fbc7e853",
+ "evidence": "https://clawx.click/evidence/cmp-composition-2026-11-29/",
+ "salts": [
+  "f7f27f3b9e29ecf1e25fb619c72b40e0",
+  "69bef86ef6c7edb4520c1e2b354366ce"
+ ],
+ "totals": {
+  "69bef86ef6c7edb4520c1e2b354366ce": {
+   "COMPOSED": 40,
+   "COMPOSED_SPLIT": 45,
+   "GRAMMAR": 26,
+   "MEMO": 41,
+   "ORACLE": 72
+  },
+  "f7f27f3b9e29ecf1e25fb619c72b40e0": {
+   "COMPOSED": 42,
+   "COMPOSED_SPLIT": 47,
+   "GRAMMAR": 25,
+   "MEMO": 40,
+   "ORACLE": 72
+  }
+ },
+ "hypotheses": {
+  "H1_composition_beats_each_component": true,
+  "H2_naive_composition_starves_the_grammar": true,
+  "H3_a_budget_split_recovers_the_gain": true,
+  "H4_split_does_not_lose_repeats": true,
+  "H5_super_additivity": false,
+  "H6_governance": true
+ },
+ "gain_over_best": [
+  7,
+  4
+ ],
+ "external_review": "NOT_OBTAINED",
+ "independent_reproductions": 0,
+ "model_calls": 0,
+ "generated_at": "2026-11-29T18:28:21Z"
+}

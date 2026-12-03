@@ -1,0 +1,47 @@
+{
+  "schema": "cain42.external_reproduction.v1",
+  "nonce": "REPLACE_WITH_AT_LEAST_16_RANDOM_CHARACTERS",
+  "attestor": {
+    "name": "YOUR NAME",
+    "organization": "YOUR ORGANIZATION OR 'INDEPENDENT'",
+    "email": "you@example.com",
+    "role": "AI engineer / security researcher"
+  },
+  "independence": {
+    "no_cain_code_imported": true,
+    "project_affiliation": false,
+    "statement": "I ran the published verifier on a machine outside the CAIN-42 repository. I did not import CAIN code, edit the bundle, or reuse the project's signing key."
+  },
+  "environment": {
+    "os": "Ubuntu 24.04",
+    "kernel": "6.8.0",
+    "python": "3.12.3",
+    "cryptography": "46.0.5",
+    "machine": "x86_64",
+    "container_image": "python:3.12-slim"
+  },
+  "artifact": {
+    "bundle_zip_sha256": "484f4dfe54cc83de618f3ff420427afacacb5a3201ae3309590435336e63096f",
+    "merkle_root": "63868034b46e901f2cec392cd25c22ab947516e594543e02155857a9c31c5ac9",
+    "manifest_sha256": "c0fa080c79d6a0af0289b351c2a8366f3fb3512e99189aa9d577565df6228f54",
+    "file_count": 240
+  },
+  "commands": [
+    "sha256sum CAIN42_E82_EVIDENCE_BUNDLE.zip",
+    "unzip CAIN42_E82_EVIDENCE_BUNDLE.zip",
+    "python3 -m pip install cryptography",
+    "python3 verify_e82_offline.py bundle"
+  ],
+  "result": {
+    "ok": true,
+    "checks_passed": 55,
+    "checks_total": 55,
+    "merkle_root": "63868034b46e901f2cec392cd25c22ab947516e594543e02155857a9c31c5ac9",
+    "failures": [],
+    "raw_output_sha256": "REPLACE_WITH_SHA256_OF_YOUR_VERIFIER_OUTPUT"
+  },
+  "timestamp_utc": "2026-11-17T00:00:00Z",
+  "public_key_b64": "REPLACE_WITH_YOUR_ED25519_PUBLIC_KEY_BASE64",
+  "signature_b64": "REPLACE_WITH_YOUR_ED25519_SIGNATURE_BASE64",
+  "notes": "Optional. State anything that could affect independence or reproducibility."
+}

@@ -1,0 +1,681 @@
+{
+  "details": {
+    "arc": {
+      "arc1_400_p_vs_v0": 3.0517578125e-05,
+      "arc_agi_1_120": {
+        "archive": "arc_agi_1_master.zip",
+        "classification": "LOCAL_PUBLIC_SPLIT_NOT_OFFICIAL_LEADERBOARD",
+        "external_llm_used": false,
+        "n_evaluated": 120,
+        "solved_programs": [
+          {
+            "op": "connect_hv:exact",
+            "task": "070dd51e"
+          },
+          {
+            "op": "or_v:cmap",
+            "task": "0c9aba6e"
+          },
+          {
+            "op": "rarest_1x1:cmap",
+            "task": "1a2e2828"
+          },
+          {
+            "op": "xor_v:cmap",
+            "task": "31d5ba1a"
+          },
+          {
+            "op": "xor_h:cmap",
+            "task": "34b99a2b"
+          }
+        ],
+        "v0_e158_solved": 0,
+        "v1_e159_solved": 3,
+        "v2_e160_solved": 4,
+        "v2_over_v3_wins": 0,
+        "v3_e161_solved": 5,
+        "v3_over_v2_wins": 1,
+        "v3_rate": 0.0417,
+        "wall_s": 95.99
+      },
+      "arc_agi_1_full_400": {
+        "archive": "arc_agi_1_master.zip",
+        "classification": "LOCAL_PUBLIC_SPLIT_NOT_OFFICIAL_LEADERBOARD",
+        "external_llm_used": false,
+        "n_evaluated": 400,
+        "solved_programs": [
+          {
+            "op": "connect_hv:exact",
+            "task": "070dd51e"
+          },
+          {
+            "op": "or_v:cmap",
+            "task": "0c9aba6e"
+          },
+          {
+            "op": "rarest_1x1:cmap",
+            "task": "1a2e2828"
+          },
+          {
+            "op": "xor_v:cmap",
+            "task": "31d5ba1a"
+          },
+          {
+            "op": "xor_h:cmap",
+            "task": "34b99a2b"
+          },
+          {
+            "op": "or_v:cmap",
+            "task": "506d28a5"
+          },
+          {
+            "op": "scale2:exact",
+            "task": "60c09cac"
+          },
+          {
+            "op": "or_h:cmap",
+            "task": "66f2d22f"
+          },
+          {
+            "op": "downsample_2x2_tl:exact",
+            "task": "68b67ca3"
+          },
+          {
+            "op": "invert_bin:cmap",
+            "task": "6ea4a07e"
+          },
+          {
+            "op": "grid_nonbg:exact",
+            "task": "7039b2d7"
+          },
+          {
+            "op": "or_v:cmap",
+            "task": "d19f7514"
+          },
+          {
+            "op": "or_h:cmap",
+            "task": "e133d23d"
+          },
+          {
+            "op": "or_h:cmap",
+            "task": "e345f17b"
+          },
+          {
+            "op": "downsample_5x5_nonbg:exact",
+            "task": "e57337a4"
+          }
+        ],
+        "v0_e158_solved": 0,
+        "v1_e159_solved": 9,
+        "v2_e160_solved": 13,
+        "v2_over_v3_wins": 0,
+        "v3_e161_solved": 15,
+        "v3_over_v2_wins": 2,
+        "v3_rate": 0.0375,
+        "wall_s": 333.75
+      },
+      "arc_agi_2_120": {
+        "archive": "arc_agi_2_main.zip",
+        "classification": "LOCAL_PUBLIC_SPLIT_NOT_OFFICIAL_LEADERBOARD",
+        "external_llm_used": false,
+        "n_evaluated": 120,
+        "solved_programs": [],
+        "v0_e158_solved": 0,
+        "v1_e159_solved": 0,
+        "v2_e160_solved": 0,
+        "v2_over_v3_wins": 0,
+        "v3_e161_solved": 0,
+        "v3_over_v2_wins": 0,
+        "v3_rate": 0.0,
+        "wall_s": 123.3
+      },
+      "blocked_official_benchmarks": [
+        "ARC-AGI-2 Private",
+        "ARC-AGI-3",
+        "SWE-bench Pro",
+        "METR Time-Horizon",
+        "OSWorld",
+        "GPQA Diamond",
+        "AIME"
+      ],
+      "classification": "LOCAL_PUBLIC_SPLIT_NOT_OFFICIAL_LEADERBOARD",
+      "external_llm_used": false,
+      "paired_240_v3_vs_v2": {
+        "n": 240,
+        "p_sign_v3_vs_v2": 0.5,
+        "v0_solved": 0,
+        "v1_solved": 3,
+        "v2_over_v3_wins": 0,
+        "v2_solved": 4,
+        "v3_over_v2_wins": 1,
+        "v3_solved": 5
+      },
+      "schema": "cain42.e161.arc_v3_report.v1"
+    },
+    "cladder": {
+      "by_query_type": {
+        "ate": {
+          "n": 1476,
+          "v0": "1196/1476",
+          "v1": "1191/1476",
+          "v2": "1214/1476",
+          "v3": "1233/1476",
+          "v3_acc": 0.8354
+        },
+        "backadj": {
+          "n": 1644,
+          "v0": "822/1644",
+          "v1": "822/1644",
+          "v2": "1644/1644",
+          "v3": "1644/1644",
+          "v3_acc": 1.0
+        },
+        "collider_bias": {
+          "n": 168,
+          "v0": "84/168",
+          "v1": "84/168",
+          "v2": "156/168",
+          "v3": "156/168",
+          "v3_acc": 0.9286
+        },
+        "correlation": {
+          "n": 1476,
+          "v0": "748/1476",
+          "v1": "857/1476",
+          "v2": "1412/1476",
+          "v3": "1412/1476",
+          "v3_acc": 0.9566
+        },
+        "det-counterfactual": {
+          "n": 1476,
+          "v0": "738/1476",
+          "v1": "738/1476",
+          "v2": "1073/1476",
+          "v3": "1067/1476",
+          "v3_acc": 0.7229
+        },
+        "ett": {
+          "n": 1296,
+          "v0": "666/1296",
+          "v1": "247/1296",
+          "v2": "1066/1296",
+          "v3": "1066/1296",
+          "v3_acc": 0.8225
+        },
+        "exp_away": {
+          "n": 168,
+          "v0": "109/168",
+          "v1": "126/168",
+          "v2": "164/168",
+          "v3": "164/168",
+          "v3_acc": 0.9762
+        },
+        "marginal": {
+          "n": 1644,
+          "v0": "1070/1644",
+          "v1": "644/1644",
+          "v2": "1592/1644",
+          "v3": "1592/1644",
+          "v3_acc": 0.9684
+        },
+        "nde": {
+          "n": 384,
+          "v0": "196/384",
+          "v1": "191/384",
+          "v2": "362/384",
+          "v3": "362/384",
+          "v3_acc": 0.9427
+        },
+        "nie": {
+          "n": 828,
+          "v0": "409/828",
+          "v1": "437/828",
+          "v2": "721/828",
+          "v3": "721/828",
+          "v3_acc": 0.8708
+        }
+      },
+      "by_rung": {
+        "rung_1": {
+          "n": 3288,
+          "v0": 0.5861,
+          "v1": 0.4948,
+          "v2": 0.9635,
+          "v3": 0.9635,
+          "v3_frac": "3168/3288"
+        },
+        "rung_2": {
+          "n": 3288,
+          "v0": 0.6393,
+          "v1": 0.6378,
+          "v2": 0.9167,
+          "v3": 0.9224,
+          "v3_frac": "3033/3288"
+        },
+        "rung_3": {
+          "n": 3984,
+          "v0": 0.5043,
+          "v1": 0.4049,
+          "v2": 0.8087,
+          "v3": 0.8072,
+          "v3_frac": "3216/3984"
+        }
+      },
+      "classification": "LOCAL_PUBLIC_SPLIT_NOT_OFFICIAL_LEADERBOARD",
+      "diff_v3_vs_v0": 0.31998,
+      "diff_v3_vs_v1": 0.38636,
+      "diff_v3_vs_v2": 0.00123,
+      "external_llm_used": false,
+      "n_total": 10560,
+      "p_mcnemar_vs_v0": 0.0,
+      "p_mcnemar_vs_v1": 0.0,
+      "p_mcnemar_vs_v2": 0.1875458111963109,
+      "rung2_plus_rung3_acc": 0.85932,
+      "rung2_plus_rung3_n": 7272,
+      "rung2_plus_rung3_p_vs_chance": 0.0,
+      "schema": "cain42.e161.cladder_full_10560.v1",
+      "text_only_no_meta_leak": true,
+      "v0_e158_acc": 0.57178,
+      "v1_e159_acc": 0.5054,
+      "v2_e160_acc": 0.89053,
+      "v2_over_v3_wins": 85,
+      "v3_correct": 9417,
+      "v3_e161_acc": 0.89176,
+      "v3_over_v2_wins": 98,
+      "wall_s": 4.58
+    },
+    "negative_results": [
+      {
+        "detail": "CLADDER v3 (0.8918) vs E160 v2 (0.8905): +98/-85",
+        "id": "H3",
+        "mean_diff": 0.00123,
+        "p_holm": 0.7501832447852436,
+        "verdict": "INCONCLUSIVE"
+      },
+      {
+        "detail": "ARC-AGI-1/2 paired 240 (0 LLM): v2=4 -> v3=5/240",
+        "id": "H4",
+        "mean_diff": 1.0,
+        "p_holm": 1.0,
+        "verdict": "INCONCLUSIVE"
+      },
+      {
+        "detail": "Zero-shot unseen 2 domains (N=160 packing+realdata in bwrap): G2_e159 vs G0_code",
+        "id": "H6",
+        "mean_diff": -0.04208,
+        "p_holm": 1.0,
+        "verdict": "FAILED"
+      },
+      {
+        "detail": "Fresh-salt OS subprocess replication (N=120 unseen in bwrap): \u0394=-0.0358, p=8.409e-01",
+        "id": "H7",
+        "mean_diff": -0.03581,
+        "p_holm": 1.0,
+        "verdict": "FAILED"
+      },
+      {
+        "detail": "7 official private leaderboards remain BLOCKED; 0 third-party external reproductions completed.",
+        "id": "OFFICIAL_PRIVATE_LEADERBOARDS",
+        "mean_diff": 0.0,
+        "p_holm": 1.0,
+        "verdict": "BLOCKED"
+      }
+    ],
+    "replication": {
+      "generated_at": "2026-11-23T21:44:40Z",
+      "note": "Independent OS subprocess on fresh salt (same host/team; 0 external third-party reproductions).",
+      "pid": 2321143,
+      "replicated": false,
+      "replication_salt_sha256": "96b0c03b84c98115c19878a609e9ce7418697124cb6c1de5377f2974df47bea1",
+      "result": {
+        "champion_name": "G2_e159_vaulted",
+        "champion_sha256": "f5483549d7a70cc3ec6c72dc5b4e04458f60b56b9dfeeb70bdd8a9e5a9634e39",
+        "combined_vs_G0": {
+          "ci95": [
+            -0.10585,
+            0.03422
+          ],
+          "mean_ctrl": 0.61484,
+          "mean_diff": -0.03581,
+          "mean_treat": 0.57903,
+          "n": 120,
+          "p_one_sided_t": 0.840865587459592,
+          "p_one_sided_wilcoxon": 0.8590061617653478,
+          "valid_ctrl": 120,
+          "valid_treat": 120
+        },
+        "g0_sha256": "9b529d5ef9204fd1af53025543357b22e91f9dedfb36ee5805954c3bda2d4d4f",
+        "n_per_domain": 60,
+        "n_total": 120,
+        "per_domain": {
+          "packing": {
+            "ci95": [
+              -0.0867,
+              0.0526
+            ],
+            "err_champ": null,
+            "err_g0": null,
+            "mean_ctrl": 0.81432,
+            "mean_diff": -0.01705,
+            "mean_treat": 0.79727,
+            "n": 60,
+            "p_one_sided_t": 0.6834161198549904,
+            "p_one_sided_wilcoxon": 0.6991834259078107,
+            "unseen_domain": true,
+            "valid_ctrl": 60,
+            "valid_treat": 60
+          },
+          "realdata": {
+            "ci95": [
+              -0.1766,
+              0.06745
+            ],
+            "err_champ": null,
+            "err_g0": null,
+            "mean_ctrl": 0.41537,
+            "mean_diff": -0.05458,
+            "mean_treat": 0.36079,
+            "n": 60,
+            "p_one_sided_t": 0.8078771710332342,
+            "p_one_sided_wilcoxon": 0.8482793314118598,
+            "unseen_domain": true,
+            "valid_ctrl": 60,
+            "valid_treat": 60
+          }
+        },
+        "sandbox": "MCPGate + bwrap --unshare-all + AST guard",
+        "schema": "cain42.e161.unseen_code_transfer.v1",
+        "source_disclosure": "WITHHELD_BLACK_BOX_IP_VAULT; SHA-256 commitments only",
+        "tag": "replication",
+        "unseen_domains": [
+          "packing",
+          "realdata"
+        ],
+        "wall_s": 164.64
+      },
+      "schema": "cain42.e161.independent_replication.v1"
+    },
+    "unseen": {
+      "champion_name": "G2_e159_vaulted",
+      "champion_sha256": "f5483549d7a70cc3ec6c72dc5b4e04458f60b56b9dfeeb70bdd8a9e5a9634e39",
+      "combined_vs_G0": {
+        "ci95": [
+          -0.11663,
+          0.03247
+        ],
+        "mean_ctrl": 0.6268,
+        "mean_diff": -0.04208,
+        "mean_treat": 0.58472,
+        "n": 160,
+        "p_one_sided_t": 0.8648733049589286,
+        "p_one_sided_wilcoxon": 0.8177446502289687,
+        "valid_ctrl": 160,
+        "valid_treat": 160
+      },
+      "g0_sha256": "9b529d5ef9204fd1af53025543357b22e91f9dedfb36ee5805954c3bda2d4d4f",
+      "n_per_domain": 80,
+      "n_total": 160,
+      "per_domain": {
+        "packing": {
+          "ci95": [
+            -0.12674,
+            -0.0034
+          ],
+          "err_champ": null,
+          "err_g0": null,
+          "mean_ctrl": 0.84316,
+          "mean_diff": -0.06507,
+          "mean_treat": 0.77809,
+          "n": 80,
+          "p_one_sided_t": 0.9790484210908095,
+          "p_one_sided_wilcoxon": 0.9318314289249396,
+          "unseen_domain": true,
+          "valid_ctrl": 80,
+          "valid_treat": 80
+        },
+        "realdata": {
+          "ci95": [
+            -0.15517,
+            0.11699
+          ],
+          "err_champ": null,
+          "err_g0": null,
+          "mean_ctrl": 0.41043,
+          "mean_diff": -0.01909,
+          "mean_treat": 0.39134,
+          "n": 80,
+          "p_one_sided_t": 0.6079728555516497,
+          "p_one_sided_wilcoxon": 0.49368035220112255,
+          "unseen_domain": true,
+          "valid_ctrl": 80,
+          "valid_treat": 80
+        }
+      },
+      "sandbox": "MCPGate + bwrap --unshare-all + AST guard",
+      "schema": "cain42.e161.unseen_code_transfer.v1",
+      "source_disclosure": "WITHHELD_BLACK_BOX_IP_VAULT; SHA-256 commitments only",
+      "tag": "sealed",
+      "unseen_domains": [
+        "packing",
+        "realdata"
+      ],
+      "wall_s": 244.04
+    },
+    "vault": {
+      "encrypted_ip_vault": {
+        "cipher": "AES-256-GCM",
+        "ciphertext_sha256": "37b7f3f02056814644cc1c2b834e6d03d809edf0a772cdc1f5fa72888e88bca6",
+        "encrypted_bytes": 1822114,
+        "files_vaulted": 602,
+        "roundtrip_decrypt_verified": true,
+        "vault_file": "/root/cain-ip-vault/cain42_e161_ip_vault.tar.gz.aes256gcm"
+      },
+      "entity": "FIRME AI CORPORATION",
+      "four_host_security_audit": "SECURITY AUDIT: 23/23 checks passed",
+      "generated_at": "2026-11-23T21:51:26Z",
+      "https_leak_probes": {
+        "https://cainstudio.online/.env": 404,
+        "https://clawx.click/.env": 404,
+        "https://clawx.click/evidence/e161-fullscale-superorganism-2026-11-23/_sealed_salt.txt": 404,
+        "https://clawx.click/evidence/e161-fullscale-superorganism-2026-11-23/_signing_key.pem": 404,
+        "https://mcpgate.online/.env": 404
+      },
+      "lockdown_status": "LOCKED_AND_VERIFIED",
+      "offsite_encrypted_replication": {
+        "hosts": {
+          "lax": {
+            "ip": "10.88.0.2",
+            "key_copied": false,
+            "replicated": true,
+            "sha256_match": true
+          },
+          "mia": {
+            "ip": "10.88.0.3",
+            "key_copied": false,
+            "replicated": true,
+            "sha256_match": true
+          },
+          "sjc": {
+            "ip": "10.88.0.4",
+            "key_copied": false,
+            "replicated": true,
+            "sha256_match": true
+          }
+        },
+        "hosts_total": 3,
+        "hosts_verified": 3,
+        "master_key_replicated": false
+      },
+      "schema": "cain42.e161.ip_vault_lockdown_report.v1",
+      "zero_leaks_in_e161_bundles": true
+    }
+  },
+  "entity": "FIRME AI CORPORATION",
+  "gate_counts": {
+    "FAIL": 0,
+    "PARTIAL": 4,
+    "PASS": 8,
+    "PENDING": 0
+  },
+  "gates": {
+    "G1": {
+      "detail": "Preregistration H1-H8 frozen before sealed/replication salt generation ($0.00 LLM spend).",
+      "status": "PASS"
+    },
+    "G10": {
+      "detail": "5 negative/inconclusive/blocked items published in negative_results.json; 7 official private leaderboards marked BLOCKED.",
+      "status": "PASS"
+    },
+    "G11": {
+      "detail": "Black-Box Core + AES-256-GCM IP Vault + 3-host offsite encrypted backup.",
+      "status": "PASS"
+    },
+    "G12": {
+      "detail": "All 4 public surfaces published + 900-layout live portal verified via Playwright desktop/mobile.",
+      "status": "PASS"
+    },
+    "G2": {
+      "detail": "Full 10,560 CLADDER v1 (0 LLM, text-only): v3=0.8918 (9417/10560) vs v1=0.5054 (p=0.00e+00).",
+      "status": "PASS"
+    },
+    "G3": {
+      "detail": "Full CLADDER Rung 2+3 (N=7272, 0 LLM): 0.8593 (p=0.00e+00).",
+      "status": "PASS"
+    },
+    "G4": {
+      "detail": "CLADDER v3 vs E160 v2 across 10,560 Qs: \u0394=+0.00123 (+98/-85, p=1.88e-01).",
+      "status": "PARTIAL"
+    },
+    "G5": {
+      "detail": "ARC-AGI-1/2 paired 240 (0 LLM): v2=4 -> v3=5/240 (p=5.00e-01).",
+      "status": "PARTIAL"
+    },
+    "G6": {
+      "detail": "Full ARC-AGI-1 Public Eval (400 puzzles, 0 LLM): v0=0 -> v3=15/400.",
+      "status": "PASS"
+    },
+    "G7": {
+      "detail": "Zero-shot unseen 2 domains (N=160 packing+realdata in bwrap): \u0394=-0.0421 (p=8.65e-01, FAILED).",
+      "status": "PARTIAL"
+    },
+    "G8": {
+      "detail": "Fresh-salt OS subprocess replication (N=120 unseen in bwrap): \u0394=-0.0358, p=8.41e-01, replicated=False (0 third-party reproductions).",
+      "status": "PARTIAL"
+    },
+    "G9": {
+      "detail": "Zero-CAIN-import verify_e161_offline.py passes 10/10 checks + 0 proprietary source leaks + 6/6 tamper rejection.",
+      "status": "PASS"
+    }
+  },
+  "generated_at": "2026-11-23T21:51:28Z",
+  "headline": {
+    "anthropic_usd_est": 0.0,
+    "arc1_120_v3": 5,
+    "arc1_400_v3": 15,
+    "arc2_120_v3": 0,
+    "cladder_n": 10560,
+    "cladder_r23_acc": 0.85932,
+    "cladder_v0_acc": 0.57178,
+    "cladder_v1_acc": 0.5054,
+    "cladder_v2_acc": 0.89053,
+    "cladder_v3_acc": 0.89176,
+    "cladder_v3_correct": 9417,
+    "hypotheses_total": 8,
+    "supported_or_replicated": 4,
+    "unseen_repl_diff": -0.03581,
+    "unseen_repl_p": 0.840865587459592,
+    "unseen_replicated": false,
+    "unseen_sealed_diff": -0.04208,
+    "unseen_sealed_p": 0.8648733049589286
+  },
+  "hypotheses": {
+    "H1": {
+      "detail": "Full 10,560 CLADDER v1 (0 LLM, text-only): v1=0.5054 -> v3=0.8918 (9417/10560)",
+      "id": "H1",
+      "mean_diff": 0.38636,
+      "p_holm": 0.0,
+      "p_raw": 0.0,
+      "verdict": "SUPPORTED"
+    },
+    "H2": {
+      "detail": "Full CLADDER Rung 2+3 (N=7272, 0 LLM): 0.8593",
+      "id": "H2",
+      "mean_diff": 0.35932,
+      "p_holm": 0.0,
+      "p_raw": 0.0,
+      "verdict": "SUPPORTED"
+    },
+    "H3": {
+      "detail": "CLADDER v3 (0.8918) vs E160 v2 (0.8905): +98/-85",
+      "id": "H3",
+      "mean_diff": 0.00123,
+      "p_holm": 0.7501832447852436,
+      "p_raw": 0.1875458111963109,
+      "verdict": "INCONCLUSIVE"
+    },
+    "H4": {
+      "detail": "ARC-AGI-1/2 paired 240 (0 LLM): v2=4 -> v3=5/240",
+      "id": "H4",
+      "mean_diff": 1.0,
+      "p_holm": 1.0,
+      "p_raw": 0.5,
+      "verdict": "INCONCLUSIVE"
+    },
+    "H5": {
+      "detail": "Full ARC-AGI-1 Public Eval (400 puzzles, 0 LLM): v0=0 -> v3=15/400",
+      "id": "H5",
+      "mean_diff": 15.0,
+      "p_holm": 0.000152587890625,
+      "p_raw": 3.0517578125e-05,
+      "verdict": "SUPPORTED"
+    },
+    "H6": {
+      "detail": "Zero-shot unseen 2 domains (N=160 packing+realdata in bwrap): G2_e159 vs G0_code",
+      "id": "H6",
+      "mean_diff": -0.04208,
+      "p_holm": 1.0,
+      "p_raw": 0.8648733049589286,
+      "verdict": "FAILED"
+    },
+    "H7": {
+      "detail": "Fresh-salt OS subprocess replication (N=120 unseen in bwrap): \u0394=-0.0358, p=8.409e-01",
+      "id": "H7",
+      "mean_diff": -0.03581,
+      "p_holm": 1.0,
+      "p_raw": 0.840865587459592,
+      "verdict": "FAILED"
+    },
+    "H8": {
+      "detail": "Black-box zero-leak verifier + AES-256-GCM vault + 3-host offsite backup + 900-layout portal",
+      "id": "H8",
+      "mean_diff": 1.0,
+      "p_holm": 0.0,
+      "p_raw": 0.0,
+      "verdict": "SUPPORTED"
+    }
+  },
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "links": {
+    "bundle_clawx": "https://clawx.click/evidence/e161-fullscale-superorganism-2026-11-23/",
+    "bundle_studio": "https://cainstudio.online/proof/bundle/e161-fullscale-superorganism-2026-11-23/",
+    "clawx_page": "https://clawx.click/e161.html",
+    "hf_space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+    "mcpgate_page": "https://mcpgate.online/e161.html",
+    "studio_page": "https://cainstudio.online/e161.html"
+  },
+  "manifest": {
+    "file_count": 13,
+    "merkle_root": "ae6a4bb3fd8c0969e7b5671637ab01af285411ddf706ac35ea736be6c2284293",
+    "pubkey_fingerprint": "148e4be144c08d67"
+  },
+  "overall": "PARTIAL",
+  "preregistration_sha256": "09297f21d4d304cfc31134d32228cde411af4ff6431efd6d0e7289c15488489e",
+  "promotion": "PARTIAL_FULLSCALE_BREAKTHROUGH; AGI NOT ESTABLISHED, RSI EXPERIMENTAL",
+  "schema": "cain42.e161.snapshot.v1",
+  "source_commit": "851cd248389537a596fb6b64a644cd7085ac2ccc",
+  "status": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  },
+  "verify": "python3 -I verify_e161_offline.py ."
+}

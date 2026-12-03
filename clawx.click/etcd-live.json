@@ -1,0 +1,69 @@
+{
+ "schema": "CAIN42/ETCD-LIVE/v1",
+ "what": "Raw responses of the four requests verify_etcd_cluster.py makes, fetched every minute through the public read-only proxy. The clawx.click homepage re-runs the five checks in your browser against the signed capture. For a check that does not depend on us, run the verifier yourself.",
+ "checked_at": "2026-11-11T21:12:38Z",
+ "generator": "scripts/cain42_site/etcd_live_snapshot.py (cron, every minute)",
+ "endpoint": "http://45.76.60.231:2379",
+ "capture": "evidence/etcd-coordination-2026-10-15/ETCD_CLUSTER.json",
+ "capture_sha256": "d365aadfeb30155b9a1084d27956cea2414c0d5d9b74601424d2a8c3f1e18dc1",
+ "responses": {
+  "status": {
+   "method": "POST",
+   "url": "http://45.76.60.231:2379/v3/maintenance/status",
+   "http": 200,
+   "body": "{\"header\":{\"cluster_id\":\"10933886556755453700\",\"member_id\":\"3470502659514611043\",\"revision\":\"3\",\"raft_term\":\"25\"},\"version\":\"3.5.9\",\"dbSize\":\"20480\",\"leader\":\"3470502659514611043\",\"raftIndex\":\"39\",\"raftTerm\":\"25\",\"raftAppliedIndex\":\"39\",\"dbSizeInUse\":\"16384\"}",
+   "ms": 31.0
+  },
+  "members": {
+   "method": "POST",
+   "url": "http://45.76.60.231:2379/v3/cluster/member/list",
+   "http": 200,
+   "body": "{\"header\":{\"cluster_id\":\"10933886556755453700\",\"member_id\":\"3470502659514611043\",\"raft_term\":\"25\"},\"members\":[{\"ID\":\"3470502659514611043\",\"name\":\"node-002\",\"peerURLs\":[\"http://45.76.60.231:2380\"],\"clientURLs\":[\"http://45.76.60.231:2379\"]},{\"ID\":\"9961921743510569516\",\"name\":\"node-004\",\"peerURLs\":[\"http://207.246.66.130:2380\"],\"clientURLs\":[\"http://207.246.66.130:2379\"]},{\"ID\":\"17824182448100050553\",\"name\":\"node-003\",\"peerURLs\":[\"http://45.76.169.191:2380\"],\"clientURLs\":[\"http://45.76.169.191:2379\"]}]}",
+   "ms": 4.8
+  },
+  "version": {
+   "method": "GET",
+   "url": "http://45.76.60.231:2379/version",
+   "http": 200,
+   "body": "{\"etcdserver\":\"3.5.9\",\"etcdcluster\":\"3.5.0\"}",
+   "ms": 3.4
+  },
+  "health": {
+   "method": "GET",
+   "url": "http://45.76.60.231:2379/health",
+   "http": 200,
+   "body": "{\"health\":\"true\",\"reason\":\"\"}",
+   "ms": 18.5
+  }
+ },
+ "server_checks": [
+  {
+   "check": "cluster id",
+   "pass": true
+  },
+  {
+   "check": "raft leader",
+   "pass": true
+  },
+  {
+   "check": "member set",
+   "pass": true
+  },
+  {
+   "check": "etcd version",
+   "pass": true
+  },
+  {
+   "check": "health",
+   "pass": true
+  }
+ ],
+ "server_verdict": "PASS",
+ "history": [
+  {
+   "at": "2026-11-11T21:12:38Z",
+   "pass": true
+  }
+ ],
+ "reproduce": "curl -so verify_etcd_cluster.py https://clawx.click/evidence/etcd-coordination-2026-10-15/verify_etcd_cluster.py.txt && curl -sO https://clawx.click/evidence/etcd-coordination-2026-10-15/ETCD_CLUSTER.json && python3 verify_etcd_cluster.py ETCD_CLUSTER.json"
+}

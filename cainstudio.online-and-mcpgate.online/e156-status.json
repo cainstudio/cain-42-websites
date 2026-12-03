@@ -1,0 +1,437 @@
+{
+ "decision_rules": "see scripts/evolution156/analyze_e156.py docstring (primary: fewer research evaluations, sign test p<0.05, AND discovery non-inferiority 95% CI lower > -0.05 on 'bool'; Holm secondaries S1-S4)",
+ "design": {
+  "arms": [
+   "G0",
+   "D2",
+   "B3"
+  ],
+  "families": {
+   "bool": 900,
+   "bool_F4": 300,
+   "bool_F7": 90,
+   "thr": 150
+  }
+ },
+ "forecast": {
+  "label": "SEALED FORECAST (made before any E156 data existed)",
+  "made_at": "2026-11-23T12:29:17Z",
+  "model": "claude-sonnet-5-5",
+  "per_family": {
+   "bool": {
+    "budget_ratio": 0.75,
+    "p_replicated": 0.5,
+    "rate_diff": -0.02,
+    "reason": "D lineage cheaper in e150 (~0.6-0.8x); discovery slightly lower, n=900 gives tight CI so non-inferiority is roughly a coin flip."
+   },
+   "bool_F4": {
+    "budget_ratio": 0.75,
+    "p_replicated": 0.35,
+    "rate_diff": -0.02,
+    "reason": "Same cheaper-search mechanism, but n=300 gives a wider CI, so non-inferiority is less certain."
+   },
+   "bool_F7": {
+    "budget_ratio": 0.78,
+    "p_replicated": 0.15,
+    "rate_diff": -0.02,
+    "reason": "Only 90 tasks; wide CI makes the -0.05 non-inferiority bound hard to satisfy."
+   },
+   "thr": {
+    "budget_ratio": 0.8,
+    "p_replicated": 0.25,
+    "rate_diff": -0.01,
+    "reason": "Different family, uncertain transfer; budget savings likely smaller and the CI is wide at n=150."
+   }
+  },
+  "sha256": "7e7968ec12e82e3437dc39cceed14c34882a0d51c8f6a82177cb53311a0a0cb0"
+ },
+ "generated_at": "2026-11-23T21:00:00Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+ "power": "bool N=900: non-inferiority CI half-width ~0.025 for discovery-rate differences; if the true difference equals E150's -0.031, the NI condition is likely to fail (power ~0.4); if it is 0, power ~1. The budget-reduction condition has power ~1 given E150 (160/160).",
+ "preregistered_at": "2026-11-23T12:28:25Z",
+ "preregistration_hash": "2e1ea156f572833408b0cdbcf3023307418fea475a3ee19f06cd55fcb4125d55",
+ "results": {
+  "atlas": {
+   "bool": {
+    "budget_ratio_D2_over_G0": 0.5694589552238806,
+    "problems": 900,
+    "rate_diff": -0.05
+   },
+   "bool_F4": {
+    "budget_ratio_D2_over_G0": 0.5737313432835821,
+    "problems": 300,
+    "rate_diff": -0.043333333333333335
+   },
+   "bool_F7": {
+    "budget_ratio_D2_over_G0": 0.5775290215588723,
+    "problems": 90,
+    "rate_diff": -0.044444444444444446
+   },
+   "thr": {
+    "budget_ratio_D2_over_G0": 0.5737313432835821,
+    "problems": 150,
+    "rate_diff": 0
+   }
+  },
+  "bundle": {
+   "clawx": "https://clawx.click/evidence/e156-atlas-replication-2026-11-23/",
+   "studio": "https://cainstudio.online/proof/bundle/e156-atlas-replication-2026-11-23/",
+   "verify": "python3 -I verify_e156_offline.py ."
+  },
+  "entity": "FIRME AI CORPORATION",
+  "evolution": "E156",
+  "families": {
+   "bool": {
+    "B3": {
+     "discoveries": 95,
+     "false_promotions": 25,
+     "mean_h1_gain": 0.014969796666666667,
+     "n": 900,
+     "per_1000_evals": 0.11683593529010977,
+     "rate": 0.10555555555555556,
+     "research_evals": 813106,
+     "submitted": 209
+    },
+    "D2": {
+     "discoveries": 97,
+     "false_promotions": 111,
+     "mean_h1_gain": 0.016815274444444445,
+     "n": 900,
+     "per_1000_evals": 0.17655174422202566,
+     "rate": 0.10777777777777778,
+     "research_evals": 549414,
+     "submitted": 425
+    },
+    "G0": {
+     "discoveries": 142,
+     "false_promotions": 152,
+     "mean_h1_gain": 0.02360870888888889,
+     "n": 900,
+     "per_1000_evals": 0.14718076285240464,
+     "rate": 0.15777777777777777,
+     "research_evals": 964800,
+     "submitted": 580
+    }
+   },
+   "bool_F4": {
+    "B3": {
+     "discoveries": 9,
+     "false_promotions": 6,
+     "mean_h1_gain": 0.005687026666666667,
+     "n": 300,
+     "per_1000_evals": 0.034122446503586645,
+     "rate": 0.03,
+     "research_evals": 263756,
+     "submitted": 48
+    },
+    "D2": {
+     "discoveries": 8,
+     "false_promotions": 37,
+     "mean_h1_gain": 0.00747084,
+     "n": 300,
+     "per_1000_evals": 0.043357613596947626,
+     "rate": 0.02666666666666667,
+     "research_evals": 184512,
+     "submitted": 128
+    },
+    "G0": {
+     "discoveries": 21,
+     "false_promotions": 42,
+     "mean_h1_gain": 0.014924336666666666,
+     "n": 300,
+     "per_1000_evals": 0.06529850746268656,
+     "rate": 0.07,
+     "research_evals": 321600,
+     "submitted": 186
+    }
+   },
+   "bool_F7": {
+    "B3": {
+     "discoveries": 16,
+     "false_promotions": 5,
+     "mean_h1_gain": 0.03249231111111111,
+     "n": 90,
+     "per_1000_evals": 0.18823972328760677,
+     "rate": 0.17777777777777778,
+     "research_evals": 84998,
+     "submitted": 34
+    },
+    "D2": {
+     "discoveries": 18,
+     "false_promotions": 13,
+     "mean_h1_gain": 0.037441522222222225,
+     "n": 90,
+     "per_1000_evals": 0.3230437903804738,
+     "rate": 0.2,
+     "research_evals": 55720,
+     "submitted": 54
+    },
+    "G0": {
+     "discoveries": 22,
+     "false_promotions": 20,
+     "mean_h1_gain": 0.04275023333333333,
+     "n": 90,
+     "per_1000_evals": 0.22802653399668324,
+     "rate": 0.24444444444444444,
+     "research_evals": 96480,
+     "submitted": 69
+    }
+   },
+   "thr": {
+    "B3": {
+     "discoveries": 11,
+     "false_promotions": 3,
+     "mean_h1_gain": 0.027340026666666666,
+     "n": 150,
+     "per_1000_evals": 0.08120598266621389,
+     "rate": 0.07333333333333333,
+     "research_evals": 135458,
+     "submitted": 22
+    },
+    "D2": {
+     "discoveries": 11,
+     "false_promotions": 22,
+     "mean_h1_gain": 0.02483832,
+     "n": 150,
+     "per_1000_evals": 0.11923343739160597,
+     "rate": 0.07333333333333333,
+     "research_evals": 92256,
+     "submitted": 52
+    },
+    "G0": {
+     "discoveries": 11,
+     "false_promotions": 24,
+     "mean_h1_gain": 0.028801233333333332,
+     "n": 150,
+     "per_1000_evals": 0.06840796019900497,
+     "rate": 0.07333333333333333,
+     "research_evals": 160800,
+     "submitted": 77
+    }
+   }
+  },
+  "forecast_score": {
+   "baseline_brier_p05": 0.25,
+   "brier": 0.239375,
+   "disclosure": "two model calls: the first answer did not parse and the second was sealed (both recorded in forecast.json attempts); the portal session additionally reported one earlier unparsed model call that is not in the file",
+   "label": "exploratory; forecast sealed before any E156 data",
+   "per_family": {
+    "bool": {
+     "abs_err_budget_ratio": 0.1805,
+     "abs_err_rate_diff": 0.03,
+     "brier": 0.25,
+     "forecast": {
+      "budget_ratio": 0.75,
+      "p_replicated": 0.5,
+      "rate_diff": -0.02
+     },
+     "observed": {
+      "budget_ratio": 0.5694589552238806,
+      "rate_diff": -0.05,
+      "verdict": "INCONCLUSIVE"
+     }
+    },
+    "bool_F4": {
+     "abs_err_budget_ratio": 0.1763,
+     "abs_err_rate_diff": 0.0233,
+     "brier": 0.1225,
+     "forecast": {
+      "budget_ratio": 0.75,
+      "p_replicated": 0.35,
+      "rate_diff": -0.02
+     },
+     "observed": {
+      "budget_ratio": 0.5737313432835821,
+      "rate_diff": -0.043333333333333335,
+      "verdict": "INCONCLUSIVE"
+     }
+    },
+    "bool_F7": {
+     "abs_err_budget_ratio": 0.2025,
+     "abs_err_rate_diff": 0.0244,
+     "brier": 0.0225,
+     "forecast": {
+      "budget_ratio": 0.78,
+      "p_replicated": 0.15,
+      "rate_diff": -0.02
+     },
+     "observed": {
+      "budget_ratio": 0.5775290215588723,
+      "rate_diff": -0.044444444444444446,
+      "verdict": "INCONCLUSIVE"
+     }
+    },
+    "thr": {
+     "abs_err_budget_ratio": 0.2263,
+     "abs_err_rate_diff": 0.01,
+     "brier": 0.5625,
+     "forecast": {
+      "budget_ratio": 0.8,
+      "p_replicated": 0.25,
+      "rate_diff": -0.01
+     },
+     "observed": {
+      "budget_ratio": 0.5737313432835821,
+      "rate_diff": 0,
+      "verdict": "REPLICATED"
+     }
+    }
+   }
+  },
+  "generated_at": "2026-11-23T20:56:04Z",
+  "headline": "E156 INCONCLUSIVE (preregistered rule): on 900 sealed training-family problems, verified discoveries were 10.8% for the self-modified researcher vs 15.8% for frozen G0 (difference -5.0 points, 95% CI -7.0 to -3.0), with 43.1% less research compute.",
+  "identity": "CAIN-42 is an AGI\u2013RSI superorganism.",
+  "interpretation": "Condition (a) of the primary rule (fewer research evaluations) is fixed by the researchers' settings and carries no evidence by itself (docs/E156_INTERPRETATION_NOTE.md, committed before any row existed). The evidence is condition (b): the discovery difference and its interval. A discovery loss smaller than 5 points is not excluded by the rule.",
+  "limits": [
+   "Constructed task families; treatments come from E150 (same team).",
+   "Same administrative domain; no external reviewer; external benchmarks BLOCKED.",
+   "Replication of an efficiency result from E150; it does not test more discoveries or recursion.",
+   "The mechanism library is human-designed."
+  ],
+  "merkle_root": "e9b6c8276e0f6408b833288a63feffaad4642115c8f5eced92a2ab0408b6f513",
+  "per_family_replication": {
+   "bool": {
+    "budget_ratio": 0.5694589552238806,
+    "ci95": [
+     -0.06958025120831218,
+     -0.030419748791687823
+    ],
+    "diff": -0.05,
+    "n": 900,
+    "p_uses_less": 1.1830521861667747e-271,
+    "rate_a": 0.10777777777777778,
+    "rate_b": 0.15777777777777777,
+    "uses_less": 900,
+    "uses_more": 0,
+    "verdict": "INCONCLUSIVE"
+   },
+   "bool_F4": {
+    "budget_ratio": 0.5737313432835821,
+    "ci95": [
+     -0.07143247635302402,
+     -0.015234190313642645
+    ],
+    "diff": -0.043333333333333335,
+    "n": 300,
+    "p_uses_less": 4.909093465297727e-91,
+    "rate_a": 0.02666666666666667,
+    "rate_b": 0.07,
+    "uses_less": 300,
+    "uses_more": 0,
+    "verdict": "INCONCLUSIVE"
+   },
+   "bool_F7": {
+    "budget_ratio": 0.5775290215588723,
+    "ci95": [
+     -0.11307803415572568,
+     0.02418914526683679
+    ],
+    "diff": -0.044444444444444446,
+    "n": 90,
+    "p_uses_less": 8.077935669463161e-28,
+    "rate_a": 0.2,
+    "rate_b": 0.24444444444444444,
+    "uses_less": 90,
+    "uses_more": 0,
+    "verdict": "INCONCLUSIVE"
+   },
+   "thr": {
+    "budget_ratio": 0.5737313432835821,
+    "ci95": [
+     -0.018540623229429478,
+     0.018540623229429478
+    ],
+    "diff": 0,
+    "n": 150,
+    "p_uses_less": 7.006492321624085e-46,
+    "rate_a": 0.07333333333333333,
+    "rate_b": 0.07333333333333333,
+    "uses_less": 150,
+    "uses_more": 0,
+    "verdict": "REPLICATED"
+   }
+  },
+  "preregistration_hash": "2e1ea156f572833408b0cdbcf3023307418fea475a3ee19f06cd55fcb4125d55",
+  "primary": {
+   "budget_ratio": 0.5694589552238806,
+   "ci95": [
+    -0.06958025120831218,
+    -0.030419748791687823
+   ],
+   "diff": -0.05,
+   "n": 900,
+   "p_uses_less": 1.1830521861667747e-271,
+   "rate_a": 0.10777777777777778,
+   "rate_b": 0.15777777777777777,
+   "uses_less": 900,
+   "uses_more": 0,
+   "verdict": "INCONCLUSIVE"
+  },
+  "primary_verdict": "INCONCLUSIVE",
+  "problems": 1440,
+  "promotion": "NOT_PROMOTED (E156 does not test promotion)",
+  "rows": 4320,
+  "schema": "cain42.e156.snapshot.v1",
+  "secondary": {
+   "S1": {
+    "diff": 0.02937098136962102,
+    "eff_a": 0.17655174422202566,
+    "eff_b": 0.14718076285240464,
+    "holm_p": 0.028298585070746462,
+    "n": 900,
+    "p_one_sided": 0.014149292535373231,
+    "result": "SUPPORTED"
+   },
+   "S2": {
+    "a_only": 61,
+    "b_only": 102,
+    "holm_p": 0.002470308647229562,
+    "n": 900,
+    "p_a_fewer": 0.0008234362157431874,
+    "result": "SUPPORTED"
+   },
+   "S3": {
+    "budget_ratio": 0.5743642896627972,
+    "ci95": [
+     -0.051533407943003304,
+     -0.011429555019959653
+    ],
+    "diff": -0.03148148148148148,
+    "holm_p": 1.0,
+    "n": 540,
+    "p_uses_less": 2.778448436856347e-163,
+    "rate_a": 0.06851851851851852,
+    "rate_b": 0.1,
+    "result": "NOT_SUPPORTED",
+    "uses_less": 540,
+    "uses_more": 0,
+    "verdict": "INCONCLUSIVE"
+   },
+   "S4": {
+    "diff": 0.05971580893191589,
+    "eff_a": 0.17655174422202566,
+    "eff_b": 0.11683593529010977,
+    "holm_p": 0.000199990000499975,
+    "n": 900,
+    "p_one_sided": 4.999750012499375e-05,
+    "result": "SUPPORTED"
+   }
+  },
+  "status": {
+   "AGI": "NOT ESTABLISHED",
+   "RSI": "EXPERIMENTAL"
+  },
+  "title": "E156 \u2014 Atlas replication of CAIN's self-modified research process (E150 D2 vs frozen G0) on thousands of sealed problems",
+  "wall_s": 29342.8
+ },
+ "run": {
+  "salt_committed_at": "2026-11-23T12:29:44Z",
+  "state": "SEALED"
+ },
+ "schema": "cain42.e156.status.v1",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "title": "E156 \u2014 Atlas replication of CAIN's self-modified research process (E150 D2 vs frozen G0) on thousands of sealed problems"
+}

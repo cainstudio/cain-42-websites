@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Governance - Organizational Rules for Autonomous AI · CAIN-42 is an AGI–RSI superorganism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. CAIN Governance coordinates organizational rules, authorities, and approval workflows for autonomous AI agents.">
+<link rel="canonical" href="https://cainstudio.online/governance">
+<meta property="og:title" content="CAIN Governance - Organizational Rules for Autonomous AI · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. CAIN Governance coordinates organizational rules, authorities, and approval workflows for autonomous AI agents.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="/icon/cain-v5.svg">
+<style>
+:root{--bg:#090c12;--panel:#11151f;--panel-2:#151a26;--border:#1f2531;--text:#eef1f6;--text-dim:#c7cdd9;--muted:#7c8598;--muted-dim:#5b6479;--accent:#5b8cff;--accent-soft:#5b8cff26;--accent2:#ef0a22;--accent2-soft:#ef0a2222;--success:#22c55e;--warning:#f59e0b;--mono:ui-monospace,"SF Mono","Cascadia Code","JetBrains Mono",Consolas,monospace;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",ui-sans-serif,Inter,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--border);padding:14px 0;position:sticky;top:0;background:rgba(9,12,18,0.95);backdrop-filter:blur(10px);z-index:50}
+header .wrap{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:0.95rem}
+.brand .dot{width:8px;height:8px;border-radius:50%;background:var(--success);box-shadow:0 0 6px var(--success)}
+.nav-links{display:flex;gap:20px;font-size:0.85rem;color:var(--text-dim)}
+.nav-links a:hover{color:var(--text)}
+.hero{padding:50px 0 30px;text-align:center}
+.hero .badge{display:inline-block;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;background:rgba(34,197,94,0.15);color:var(--success);border:1px solid rgba(34,197,94,0.3);padding:4px 12px;border-radius:20px;margin-bottom:12px}
+.hero h1{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 12px;letter-spacing:-0.02em}
+.hero h1 span{background:linear-gradient(90deg,var(--accent),#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:1.05rem;max-width:640px;margin:0 auto}
+.section{margin:40px 0}
+.section h2{font-size:1.3rem;margin:0 0 16px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{font-size:1rem;margin:0 0 8px}
+.card p{color:var(--muted);font-size:0.88rem;margin:0 0 12px}
+.card .meta{font-size:0.75rem;color:var(--muted-dim);font-family:var(--mono)}
+.status-badge{font-size:0.65rem;padding:2px 8px;border-radius:4px;font-weight:700;text-transform:uppercase}
+.status-active{background:var(--success);color:white}
+.status-draft{background:var(--muted);color:black}
+.status-review{background:var(--warning);color:black}
+.status-suspended{background:var(--accent2);color:white}
+.status-retired{background:var(--muted-dim);color:black}
+table{width:100%;border-collapse:collapse;font-size:0.9rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--border)}
+th{color:var(--muted);font-weight:600;font-size:0.75rem;text-transform:uppercase}
+.api-example{background:var(--panel-2);border:1px solid var(--border);border-radius:10px;padding:16px;margin:12px 0}
+.api-example code{font-family:var(--mono);font-size:0.8rem;color:var(--text-dim);display:block;white-space:pre-wrap}
+.btn{padding:8px 16px;border-radius:6px;border:none;font-weight:600;cursor:pointer;font-size:0.85rem;transition:opacity 0.2s}
+.btn-primary{background:var(--accent);color:white}
+.btn-primary:hover{opacity:0.85}
+.btn-secondary{background:var(--panel-2);color:var(--text);border:1px solid var(--border)}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:24px 0}
+.stat-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center}
+.stat-value{font-size:1.6rem;font-weight:700;color:var(--accent);font-family:var(--mono)}
+.stat-label{font-size:0.75rem;color:var(--muted);margin-top:4px;text-transform:uppercase}
+.search-bar{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.search-bar input{padding:8px 12px;border-radius:6px;border:1px solid var(--border);background:var(--panel-2);color:var(--text);font-size:0.9rem;flex:1;min-width:200px}
+.empty-state{text-align:center;padding:50px 20px;color:var(--muted)}
+.loading{text-align:center;padding:30px;color:var(--muted)}
+.verdict{font-weight:700;padding:4px 12px;border-radius:6px}
+.verdict-allow{background:rgba(34,197,94,0.15);color:var(--success)}
+.verdict-deny{background:rgba(239,10,34,0.15);color:var(--accent2)}
+.verdict-require{background:rgba(245,158,11,0.15);color:var(--warning)}
+footer{border-top:1px solid var(--border);padding:24px 0;margin-top:50px}
+footer p{color:var(--muted);font-size:0.85rem;margin:0}
+@media(max-width:768px){.hero h1{font-size:1.5rem}.card-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Governance - Organizational Rules for Autonomous AI · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. CAIN Governance coordinates organizational rules, authorities, and approval workflows for autonomous AI agents.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+<main class="wrap">
+ <section class="hero">
+  <div class="badge">&#9679; Live - Production</div>
+  <h1>CAIN <span>Governance</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Organizational rules, authorities, and approval workflows for autonomous AI agents. Control what your AI can do, who can approve it, and prove it was enforced.</p>
+ </section>
+
+ <div class="section">
+  <h2>What is CAIN Governance?</h2>
+  <div class="card-grid">
+   <div class="card">
+    <h3>Governance</h3>
+    <p>Organizational rules that define what autonomous systems are allowed to do, under whose authority, under which rules, with what approvals, scope, and lifecycle.</p>
+    <div class="meta">Sits above policies</div>
+   </div>
+   <div class="card">
+    <h3>Policy</h3>
+    <p>Evaluates whether a specific action is allowed. Returns allow/deny for each action.</p>
+    <div class="meta">Per-action evaluation</div>
+   </div>
+   <div class="card">
+    <h3>Control</h3>
+    <p>Runtime enforcement of what agents can/cannot do. Kill switches, tool permissions, agent controls.</p>
+    <div class="meta">Runtime enforcement</div>
+   </div>
+   <div class="card">
+    <h3>Budget</h3>
+    <p>Financial governance. Hard spending limits enforced before every action executes.</p>
+    <div class="meta">Financial limits</div>
+   </div>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Real-Time Dashboard</h2>
+  <div style="margin-bottom:16px">
+   <input type="text" id="tenant-id" placeholder="Enter Tenant ID" style="padding:10px 14px;border-radius:8px;border:1px solid var(--border);background:var(--panel-2);color:var(--text);font-size:0.9rem;width:280px" data-cain-h="h1">
+  </div>
+
+  <div class="stats-grid">
+   <div class="stat-card">
+    <div class="stat-value" id="stat-policies">-</div>
+    <div class="stat-label">Policies</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-active">-</div>
+    <div class="stat-label">Active</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-pending">-</div>
+    <div class="stat-label">Pending Approvals</div>
+   </div>
+   <div class="stat-card">
+    <div class="stat-value" id="stat-authorities">-</div>
+    <div class="stat-label">Authorities</div>
+   </div>
+  </div>
+
+  <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap">
+   <button class="btn btn-primary" data-cain-h="h2">+ Create Policy</button>
+   <button class="btn btn-secondary" data-cain-h="h3">Refresh</button>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Governance Policies</h2>
+  <div id="policy-list"><div class="loading">Enter tenant ID and press Enter to load</div></div>
+ </div>
+
+ <div class="section">
+  <h2>API Reference</h2>
+  <div class="api-example"><strong style="color:var(--accent)">GET</strong> /fabric/governance/policies<code>curl -H "X-Tenant-ID: your-tenant" https://cainstudio.online/fabric/governance/policies</code></div>
+  <div class="api-example"><strong style="color:var(--accent)">POST</strong> /fabric/governance/policies<code>{"name":"Require Approval for Deployments","constraints":[{"type":"require_approval","action":"deploy"}]}</code></div>
+  <div class="api-example"><strong style="color:var(--accent)">POST</strong> /fabric/governance/evaluate<code>{"identity_id":"user:123","action":"deploy","resource":"production"}</code></div>
+  <div class="api-example"><strong style="color:var(--accent)">POST</strong> /fabric/governance/approvals<code>{"requester_id":"agent-456","action":"deploy","justification":"Production deployment"}</code></div>
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:12px">Full API reference at <a href="/docs/governance">/docs/governance</a></p>
+ </div>
+</main>
+
+<div id="create-modal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.8);z-index:100;align-items:center;justify-content:center">
+ <div style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:24px;width:100%;max-width:440px">
+  <h3 style="margin:0 0 16px">Create Governance Policy</h3>
+  <div style="margin-bottom:12px">
+   <label for="policy-name" style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:4px">Name</label>
+   <input type="text" id="policy-name" style="width:100%;padding:8px 12px;border-radius:6px;border:1px solid var(--border);background:var(--panel-2);color:var(--text);font-size:0.9rem">
+  </div>
+  <div style="margin-bottom:12px">
+   <label for="policy-desc" style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:4px">Description</label>
+   <input type="text" id="policy-desc" style="width:100%;padding:8px 12px;border-radius:6px;border:1px solid var(--border);background:var(--panel-2);color:var(--text);font-size:0.9rem">
+  </div>
+  <div style="margin-bottom:12px">
+   <label for="policy-priority" style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:4px">Priority (1-1000, lower = higher priority)</label>
+   <input type="number" id="policy-priority" value="100" style="width:100%;padding:8px 12px;border-radius:6px;border:1px solid var(--border);background:var(--panel-2);color:var(--text);font-size:0.9rem">
+  </div>
+  <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:20px">
+   <button class="btn btn-secondary" data-cain-h="h4">Cancel</button>
+   <button class="btn btn-primary" data-cain-h="h5">Create</button>
+  </div>
+ </div>
+</div>
+
+<footer>
+ <div class="wrap">
+  <p>CAIN Governance &middot; <a href="/docs/governance">API</a> &middot; <a href="/docs/governance">Documentation</a> &middot; <a href="/">CAIN Studio</a></p>
+ </div>
+</footer>
+
+<script>
+const API = '/fabric/governance';
+let currentTenant = '';
+
+function getTenant() {
+ return document.getElementById('tenant-id').value.trim() || 'public-demo';
+}
+
+async function api(method, path, data) {
+ const tenant = getTenant();
+ const key = (() => { try { return localStorage.getItem('cainstudio_api_key') || localStorage.getItem('cain_api_key') || ''; } catch (e) { return ''; } })(); // signed in: your key picks your workspace; tenant ids alone only reach the public demo
+ const opts = { method, headers: key ? {'Content-Type':'application/json','X-API-Key':key} : {'Content-Type':'application/json','X-Tenant-ID':tenant} };
+ if (data) opts.body = JSON.stringify(data);
+ const r = await fetch(API + path, opts);
+ if (!r.ok) {
+  const err = await r.json().catch(()=>({detail:r.statusText}));
+  throw new Error(err.detail || r.statusText);
+ }
+ return r.json();
+}
+
+function showCreateModal() {
+ document.getElementById('create-modal').style.display = 'flex';
+}
+
+function hideCreateModal() {
+ document.getElementById('create-modal').style.display = 'none';
+}
+
+async function createPolicy() {
+ const name = document.getElementById('policy-name').value;
+ const desc = document.getElementById('policy-desc').value;
+ const priority = parseInt(document.getElementById('policy-priority').value);
+ if (!name) { alert('Name is required'); return; }
+ try {
+  await api('POST', '/policies', {name, description:desc, priority});
+  hideCreateModal();
+  loadDashboard();
+ } catch(e) { alert('Error: ' + e.message); }
+}
+
+async function loadDashboard() {
+ const tenant = getTenant();
+ currentTenant = tenant;
+ const container = document.getElementById('policy-list');
+
+ try {
+  const [policies, approvals, authorities] = await Promise.all([
+   api('GET', '/policies'),
+   api('GET', '/approvals?status=pending'),
+   api('GET', '/authorities')
+  ]);
+
+  const pols = policies.policies || [];
+  const active = pols.filter(p => p.status === 'active').length;
+
+  document.getElementById('stat-policies').textContent = pols.length;
+  document.getElementById('stat-active').textContent = active;
+  document.getElementById('stat-pending').textContent = (approvals.count || 0);
+  document.getElementById('stat-authorities').textContent = authorities.count || 0;
+
+  if (pols.length === 0) {
+   container.innerHTML = '<div class="empty-state">No governance policies. Create one to get started.</div>';
+   return;
+  }
+
+  container.innerHTML = '<table><thead><tr><th>Name</th><th>Status</th><th>Priority</th><th>Version</th><th>Actions</th></tr></thead><tbody>' +
+   pols.map(p => {
+    const statusClass = p.status === 'active' ? 'status-active' : p.status === 'draft' ? 'status-draft' : p.status === 'review' ? 'status-review' : p.status === 'suspended' ? 'status-suspended' : 'status-retired';
+    return `<tr>
+     <td><strong>${p.name}</strong><br><span class="meta">${p.policy_id.substring(0,20)}...</span></td>
+     <td><span class="status-badge ${statusClass}">${p.status}</span></td>
+     <td>${p.priority}</td>
+     <td>v${p.version}</td>
+     <td>
+      ${p.status !== 'active' ? '<button class="btn btn-primary" style="padding:4px 8px;font-size:0.75rem" data-cain-click="activatePolicy" data-cain-arg="' + p.policy_id + '\">Activate</button>' : '<button class="btn btn-secondary" style="padding:4px 8px;font-size:0.75rem" data-cain-click="suspendPolicy" data-cain-arg="' + p.policy_id + '\">Suspend</button>'}
+     </td>
+    </tr>`;
+   }).join('') + '</tbody></table>';
+ } catch(e) {
+  container.innerHTML = '<div class="empty-state">Error: ' + e.message + '</div>';
+ }
+}
+
+async function activatePolicy(policyId) {
+ try {
+  await api('POST', '/policies/' + policyId + '/activate');
+  loadDashboard();
+ } catch(e) { alert('Error: ' + e.message); }
+}
+
+async function suspendPolicy(policyId) {
+ try {
+  await api('POST', '/policies/' + policyId + '/deactivate', {reason:'suspended'});
+  loadDashboard();
+ } catch(e) { alert('Error: ' + e.message); }
+}
+
+document.getElementById('tenant-id').addEventListener('keypress', function(e) {
+ if (e.key === 'Enter') loadDashboard();
+});
+</script>
+<script>
+/* cain: delegated clicks for markup built at runtime (inline handlers do not run under the CSP) */
+document.addEventListener('click', function (e) {
+ var t = e.target.closest('[data-cain-click],[data-cain-remove-parent]');
+ if (!t) return;
+ if (t.hasAttribute('data-cain-remove-parent')) { t.parentElement.remove(); return; }
+ var fn = window[t.getAttribute('data-cain-click')];
+ if (typeof fn !== 'function') return;
+ var args = [t.getAttribute('data-cain-arg')];
+ if (t.hasAttribute('data-cain-arg2')) args.push(t.getAttribute('data-cain-arg2'));
+ fn.apply(t, args);
+});
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'change', function (event) { loadDashboard(); });
+ on('h2', 'click', function (event) { showCreateModal(); });
+ on('h3', 'click', function (event) { loadDashboard(); });
+ on('h4', 'click', function (event) { hideCreateModal(); });
+ on('h5', 'click', function (event) { createPolicy(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.e351.snapshot.v1",
+ "evolution": "E351",
+ "parent_evolution": "E349",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T11:29:18Z",
+ "verdict": "LIVE_ASSURANCE_ATTESTED",
+ "headline": {
+  "samples": 3,
+  "samples_attested": 3,
+  "cluster_mr01_ok": 3,
+  "cluster_mr03_ok": 3,
+  "governance_ok": 3,
+  "continuous_ok": 3,
+  "proof_ok": 3,
+  "verdict": "LIVE_ASSURANCE_ATTESTED"
+ },
+ "hypotheses": {
+  "H1_cluster_mr01": "SUPPORTED",
+  "H2_cluster_mr03": "SUPPORTED",
+  "H3_governance": "SUPPORTED",
+  "H4_continuous": "SUPPORTED",
+  "H5_proof": "SUPPORTED",
+  "H6_all_samples": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "live": {
+  "mr01_height": 143754,
+  "mr03_height": 800103,
+  "mr01_health": "HEALTHY",
+  "mr03_health": "HEALTHY",
+  "governance": "PASS",
+  "tally": [
+   3.0,
+   0
+  ],
+  "continuous": "ALL PASS",
+  "continuous_at": "2026-11-26T11:18:12Z",
+  "proof_health": "MINIMUM_QUORUM",
+  "proof_quorum": 3,
+  "proof_at": "2026-11-26T11:23:12Z"
+ },
+ "finding": {
+  "statement": "The live organism attests its own operational state across both PBFT clusters, the public governance path, continuous verification and the hourly proof. A missing or failing source is a typed failure, never a pass.",
+  "samples": 3,
+  "samples_attested": 3,
+  "cluster_mr01_ok": 3,
+  "cluster_mr03_ok": 3,
+  "governance_ok": 3,
+  "continuous_ok": 3,
+  "proof_ok": 3,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "seal": "OMEGA-000000350",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2a6029155b26c44dc3a145bf6dc843021ee6092a5c72c0e273ad4aa9e9dcae58",
+ "bundle": "https://clawx.click/evidence/e351-live-assurance-2026-11-26/",
+ "verifier_checks": "31/31",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "live operational attestation, not a capability or intelligence result",
+  "both clusters are vendor-operated on hosts in one administrative domain; not an independent witness",
+  "the governance e2e uses accounts under /root/cain-audit-1004; it is a live public-path test, not a third-party audit",
+  "the hourly proof is the published operational proof, not a consensus safety proof of every past sequence",
+  "a 3-of-4 proof is accepted as SAFE (normal finality); full participation is reported, not required",
+  "three samples 10 s apart catch a transient, not a multi-hour soak",
+  "0 model calls; $0 API; one host; external reviewer NOT OBTAINED; no third-party audit",
+  "self-generated evidence key (integrity, not identity); not general intelligence"
+ ]
+}

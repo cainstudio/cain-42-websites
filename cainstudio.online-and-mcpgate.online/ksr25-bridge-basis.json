@@ -1,0 +1,88 @@
+{
+  "schema": "cain42.ksr25.bridge-basis.v1",
+  "question": "is the unseen-bridge failure fundamental, or a coverage/capacity problem?",
+  "worlds": [
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 0,
+      "motifs": 6,
+      "bridges": 36,
+      "tasks": 12,
+      "solved": 2,
+      "rate": 0.166667
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 1,
+      "motifs": 7,
+      "bridges": 49,
+      "tasks": 12,
+      "solved": 4,
+      "rate": 0.333333
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 2,
+      "motifs": 7,
+      "bridges": 49,
+      "tasks": 12,
+      "solved": 3,
+      "rate": 0.25
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 3,
+      "motifs": 8,
+      "bridges": 64,
+      "tasks": 12,
+      "solved": 4,
+      "rate": 0.333333
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 4,
+      "motifs": 8,
+      "bridges": 64,
+      "tasks": 12,
+      "solved": 6,
+      "rate": 0.5
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 5,
+      "motifs": 10,
+      "bridges": 100,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 6,
+      "motifs": 8,
+      "bridges": 64,
+      "tasks": 12,
+      "solved": 3,
+      "rate": 0.25
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 7,
+      "motifs": 9,
+      "bridges": 81,
+      "tasks": 12,
+      "solved": 3,
+      "rate": 0.25
+    }
+  ],
+  "mean_solved_rate_upper_bound": 0.385417,
+  "mean_motifs": 7.88,
+  "mean_bridges": 63.38,
+  "note": "upper bound: full bridge basis over the motifs the library already contains; storage capacity is ignored. Compare with the measured SG 0.0052.",
+  "limits": [
+    "8 sealed SG worlds",
+    "12 model-authored targets",
+    "capacity ignored",
+    "no new API calls"
+  ]
+}

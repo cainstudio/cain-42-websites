@@ -1,0 +1,99 @@
+{
+ "schema": "cain42.e201.snapshot.v1",
+ "generated_at": "2026-11-24T18:10:00Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL_TWO_STEPS",
+ "pooled": [
+  {
+   "step": "G1 vs G0",
+   "child_only": 26,
+   "parent_only": 0,
+   "n": 26,
+   "p_one_sided": 1.4901161193847656e-08
+  },
+  {
+   "step": "G2 vs G1",
+   "child_only": 24,
+   "parent_only": 0,
+   "n": 24,
+   "p_one_sided": 5.960464477539063e-08
+  },
+  {
+   "step": "G3 vs G2",
+   "child_only": 3,
+   "parent_only": 0,
+   "n": 3,
+   "p_one_sided": 0.125
+  },
+  {
+   "step": "G4 vs G3",
+   "child_only": 6,
+   "parent_only": 0,
+   "n": 6,
+   "p_one_sided": 0.015625
+  }
+ ],
+ "controls": {
+  "final_vs_depth4": {
+   "child_only": 14,
+   "parent_only": 24,
+   "n": 38,
+   "p_one_sided": 0.9635243057418847
+  },
+  "final_vs_random": {
+   "child_only": 57,
+   "parent_only": 0,
+   "n": 57,
+   "p_one_sided": 6.938893903907228e-18
+  },
+  "final_vs_frozen": {
+   "child_only": 59,
+   "parent_only": 0,
+   "n": 59,
+   "p_one_sided": 1.734723475976807e-18
+  },
+  "final_vs_twox": {
+   "child_only": 59,
+   "parent_only": 0,
+   "n": 59,
+   "p_one_sided": 1.734723475976807e-18
+  }
+ },
+ "families": {
+  "A": [
+   0.0625,
+   0.291667,
+   0.416667,
+   0.416667,
+   0.416667
+  ],
+  "B": [
+   0.0,
+   0.125,
+   0.208333,
+   0.208333,
+   0.208333
+  ],
+  "C": [
+   0.0625,
+   0.25,
+   0.541667,
+   0.604167,
+   0.729167
+  ]
+ },
+ "seal": "OMEGA-000000148",
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e201-program-disjoint-2026-11-24/",
+ "limits": [
+  "constructed string domain",
+  "3 designed concept families",
+  "same team wrote engine/tasks/verifier",
+  "no external reviewer",
+  "no model calls",
+  "one host",
+  "the depth-4 control enumerates primitives only; it is matched on candidate count, not on library learning"
+ ],
+ "errata": "first aggregation used development solved sets; corrected to sealed G1 26/0, G2 24/0; data/libraries/controls/verdict unchanged"
+}

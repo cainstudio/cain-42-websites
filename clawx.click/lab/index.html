@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 is an AGI–RSI superorganism · Lab: verify the cluster yourself</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Exercise a real 4-node PBFT sandbox and verify every signature in your own browser.">
+<link rel="stylesheet" href="/lab/lab.css">
+<meta property="og:title" content="CAIN-42 is an AGI–RSI superorganism · Lab: verify the cluster yourself">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Exercise a real 4-node PBFT sandbox and verify every signature in your own browser.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN-42 is an AGI–RSI superorganism · Lab: verify the cluster yourself">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Exercise a real 4-node PBFT sandbox and verify every signature in your own browser.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head><body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END --><main>
+<nav><a href="/">home</a><a href="/changelog">changelog</a><a href="/evidence/AI_VERIFY.json" id="aiv">AI_VERIFY.json</a></nav>
+<h1>CAIN-42 Lab</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p class="mut">Exercise a real 4-node PBFT cluster (n=4, f=1, quorum 3) and check every signature <b>in your own browser</b>. Nothing on this page asks you to trust the server.</p>
+<div class="card banner"><b>Read first.</b> same-operator sandbox on one host. What you can verify here: signatures, quorum-certificate votes and cross-node agreement. What you cannot verify here: independent fault domains, network partitions, a malicious validator, or that anyone outside the operator has reviewed it. The implementation is proprietary and not published; verification rests on signed data. <span id="webcrypto"></span></div>
+
+<div class="card"><h2>1. Verify a recorded fault test</h2>
+<p class="mut">A disposable twin cluster was run through: commit with 4 nodes, crash 1 then commit with 3, crash 2 (no commit), restarts. The recording is signed data. Verify it, then tamper with it and watch verification fail.</p>
+<button id="rec-load">Load and verify recording</button><button id="rec-tamper" class="sec" disabled>Tamper one field, re-verify</button>
+<div id="rec-out"></div></div>
+
+<div class="card"><h2>2. Live cluster state proofs</h2>
+<p class="mut">The four replicas of the live multi-region cluster (Atlanta, Los Angeles, Miami, San Jose) each sign a state proof. Your browser verifies the four signatures, checks each key against the published membership, and checks that the replicas agree.</p>
+<button id="live-go">Fetch and verify now</button><div id="live-out"></div></div>
+
+<div class="card"><h2>3. Sandbox: send requests, crash nodes, verify the result</h2>
+<p class="mut">A dedicated sandbox twin (own keys, own state). Crash up to 2 nodes: with 3 up a request still commits; with only 2 up it must not. Nodes you leave down are restarted automatically after 2 minutes. A restarted node catches up when the next request commits.</p>
+<div id="sbx-nodes" class="grid"></div>
+<p><button id="sbx-refresh" class="sec">Refresh</button>
+<label>Send an authorization request</label>
+<input id="f-action" value="read" size="14" maxlength="64" aria-label="action"> <input id="f-resource" value="reports/q3" size="18" maxlength="128" aria-label="resource">
+<select id="f-auth" aria-label="authority"><option>standard</option><option>elevated</option></select>
+<button id="sbx-send">Submit</button></p>
+<p><label>Fault injection</label>
+<select id="f-node" aria-label="node"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+<button id="sbx-crash" class="dng">Crash node</button><button id="sbx-restore" class="sec">Restore stopped nodes</button></p>
+<div id="sbx-out"></div><pre id="sbx-log" aria-live="polite">ready</pre></div>
+
+<div id="measured-strip" aria-label="Measured on our own code"><div data-measured-strip><p>Measured on our own code: FALSEWORK re-checks the CAIN-42 codebase every 42 seconds and KEYSTONE applies only fixes it has proved. <a href="https://cainstudio.online/#codebase-scan">See the results</a>.</p></div></div>
+<div class="card"><h2>Other ways to verify</h2>
+<p>Machine-readable recipes: <a href="/evidence/AI_VERIFY.json" id="aiv2">AI_VERIFY.json</a>. Standalone verifiers import nothing from CAIN. Everything here is same-author and self-attested.</p></div>
+
+<script src="/lab/lab.js"></script><script src="/measured-strip.js?v=9a3e5fa29f" defer></script></main></body></html>

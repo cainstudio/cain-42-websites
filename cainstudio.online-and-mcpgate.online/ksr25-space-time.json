@@ -1,0 +1,86 @@
+{
+  "schema": "cain42.ksr25.space-time.v1",
+  "protocols": {
+    "materialized": {
+      "storage_evals": 4160,
+      "inference_ops_per_target": 64,
+      "rate": 1.0
+    },
+    "compressed": {
+      "storage_evals": 64,
+      "inference_bridge_compositions_per_world": 4096,
+      "inference_ops_per_target": 64,
+      "rate": 1.0
+    },
+    "materialized_1120": {
+      "storage_evals": 1120,
+      "inference_ops_per_target": 64,
+      "rate": 0.5
+    }
+  },
+  "worlds": [
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 0,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 1,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 2,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 3,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 4,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 5,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 6,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    },
+    {
+      "salt": "ksr25-confirmatory-salt-alpha-2026-12-02",
+      "world": 7,
+      "tasks": 12,
+      "solved": 12,
+      "rate": 1.0
+    }
+  ],
+  "note": "same solve set; the compressed protocol stores 64 motifs and pays 4,096 compositions at inference. It is a time-space trade-off, not a free gain; the budget line must say which cost is counted.",
+  "limits": [
+    "8 sealed SG worlds",
+    "12 model-authored targets",
+    "no API calls",
+    "inference counted separately from storage"
+  ]
+}

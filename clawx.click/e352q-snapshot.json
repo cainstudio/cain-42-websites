@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.e352q.snapshot.v1",
+ "evolution": "E352-Q",
+ "parent_evolution": "E350-G",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T11:52:48Z",
+ "verdict": "LIFT_QUOTA_ENFORCED",
+ "headline": {
+  "parity": {
+   "matched": 8,
+   "cells": 8
+  },
+  "quota": {
+   "cells": 8,
+   "first_three_ok": 8,
+   "fourth_refused": 8,
+   "repeated_flag": 8
+  },
+  "window": {
+   "cells": 8,
+   "third_refused": 8,
+   "fourth_allowed": 8
+  },
+  "ledger": {
+   "event_chain_ok": true,
+   "event_count": 64,
+   "lift_chain_ok": true,
+   "lift_count": 48,
+   "counts_ok": true
+  }
+ },
+ "replication": {
+  "parity": {
+   "matched": 4,
+   "cells": 4
+  },
+  "quota": {
+   "cells": 4,
+   "first_three_ok": 4,
+   "fourth_refused": 4,
+   "repeated_flag": 4
+  },
+  "window": {
+   "cells": 4,
+   "third_refused": 4,
+   "fourth_allowed": 4
+  }
+ },
+ "hypotheses": {
+  "H1_lifetime_quota": "SUPPORTED",
+  "H2_repeated_cycle_flag": "SUPPORTED",
+  "H3_rolling_window": "SUPPORTED",
+  "H4_event_ledger": "SUPPORTED",
+  "H5_parity": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "production_change": "opt-in quotas + event ledger; default unchanged",
+ "seal": "OMEGA-000000362",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "dbb81789a4f84b138d07cccd898bfa5b935a91ac3c22cbeb7f23c56f8f69d5e5",
+ "bundle": "https://clawx.click/evidence/e352q-lift-quota-2026-11-26/",
+ "verifier_checks": "36/36",
+ "tamper": "20/20 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; E306/E334 and the production paths are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "The lifetime quota (3) and the rolling window (2 per 2 s for the test) are policy, not proofs of the right policy.",
+  "The reason and ticket are recorded, not validated against an external ticketing system.",
+  "The ledgers are hash-chained for detection in the verifier; SQLite itself is not tamper-proof.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

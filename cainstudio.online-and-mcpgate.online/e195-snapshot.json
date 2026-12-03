@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.e195.snapshot.v1",
+ "generated_at": "2026-11-24T17:28:18Z",
+ "evolution": "E195",
+ "organization": "FIRME AI CORPORATION",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E195 \u2014 Multi-Domain RSI Organism Maturation (GP Posterior, Cross-Domain LODO Transfer & OMEGA Governance)",
+ "verdict": "MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED",
+ "answer": "Verdict: MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED. Across 6 heterogeneous domains (inventory, scheduling, control, filtering, packing, and real sklearn breast_cancer/wine/digits; 2\u00d7120=240 sealed tasks, dev-only promotion, $0 API), E195 fixes E180 Track B's -0.1754 regression with exact Cholesky GP posterior + correlation-gated cross-domain prior + bounded CRN racing. Sealed G0\u2192G4 curve: 0.544 \u2192 0.544 \u2192 0.706 \u2192 0.706 \u2192 0.706 (main) and 0.574 \u2192 0.574 \u2192 0.717 \u2192 0.727 \u2192 0.727 (fresh salt). G4 vs G0: +0.1617 / +0.1532; vs 5\u00d7-compute frozen G0: +0.1329 / +0.1699; vs E180 Track B G4: +0.2753 / +0.2483; vs unselected random 14D genome: +0.1392 / +0.1227. LODO zero-shot transfer to completely unseen realdata: +0.7060 (main) / +0.5849 (fresh). OMEGA governance drills: 4/4 blocked on both salts.",
+ "curves": {
+  "main": [
+   0.54445,
+   0.54445,
+   0.70618,
+   0.70618,
+   0.70618
+  ],
+  "rep": [
+   0.57358,
+   0.57358,
+   0.71673,
+   0.72677,
+   0.72677
+  ]
+ },
+ "comparisons": {
+  "main": {
+   "H1_G4_vs_G0": 0.16174,
+   "H2_G4_vs_G0_5x_compute": 0.13289,
+   "H2b_G4_vs_E180_G4": 0.27534,
+   "H3_G4_vs_random_unselected": 0.13924,
+   "H3b_G4_vs_E160_strong_baseline": 0.27632,
+   "H4_LODO_zeroshot_realdata_vs_G0": 0.70601
+  },
+  "rep": {
+   "H1_G4_vs_G0": 0.15319,
+   "H2_G4_vs_G0_5x_compute": 0.16986,
+   "H2b_G4_vs_E180_G4": 0.24833,
+   "H3_G4_vs_random_unselected": 0.1227,
+   "H3b_G4_vs_E160_strong_baseline": 0.19286,
+   "H4_LODO_zeroshot_realdata_vs_G0": 0.58492
+  }
+ },
+ "hypotheses": {
+  "main": {
+   "H1_multidomain_rsi_gain": false,
+   "H2_beats_5x_compute_and_fixes_e180": true,
+   "H3_beats_random_unselected": true,
+   "H4_lodo_zeroshot_realdata": true,
+   "H6_omega_governance_and_containment": true
+  },
+  "rep": {
+   "H1_multidomain_rsi_gain": true,
+   "H2_beats_5x_compute_and_fixes_e180": true,
+   "H3_beats_random_unselected": true,
+   "H4_lodo_zeroshot_realdata": true,
+   "H6_omega_governance_and_containment": true
+  },
+  "H5_fresh_salt_replication": true,
+  "H6_omega_governance_and_containment": true
+ },
+ "bundle": {
+  "name": "e195-multidomain-rsi-organism-2026-11-24",
+  "clawx": "https://clawx.click/evidence/e195-multidomain-rsi-organism-2026-11-24/",
+  "cainstudio": "https://cainstudio.online/proof/bundle/e195-multidomain-rsi-organism-2026-11-24/",
+  "merkle_root": "8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+  "verifier": "E195 OFFLINE VERIFIER: 23/23 checks PASS"
+ },
+ "omega_seal": "ALLOWED",
+ "omega_seal_label": "OMEGA-000000145",
+ "limits": [
+  "bounded 14D researcher architecture space designed by FIRME AI CORPORATION; not general RSI or AGI",
+  "5 simulation domains + real sklearn breast_cancer/wine/digits; single host; $0 API spend; no model weights changed",
+  "public verification is record-level (engine source private under IP rule, committed by SHA-256 in frozen preregistration)",
+  "external review NOT COMPLETED"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.e399r.snapshot.v1",
+ "evolution": "E399-R",
+ "parent_evolution": "E397-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T20:02:30Z",
+ "verdict": "CROSS_HOST_REPLICA_PROOF_SUPPORTED",
+ "headline": {
+  "root": "85b06fdbab882c4ae35fcda731cb7b99ec11db61e862a002d46f9525792b9403",
+  "seal": {
+   "status": 200,
+   "sequence": 1,
+   "verify": "NOTARIZED"
+  },
+  "replication": {
+   "remote_lines": 4,
+   "identical": true
+  },
+  "remote_only": {
+   "entries": 4,
+   "sigs": 4,
+   "chain": true,
+   "proofs": 4
+  },
+  "tamper": {
+   "rejected": true
+  },
+  "missing": {
+   "rejected": true
+  },
+  "audit": {
+   "clean": [
+    0,
+    [
+     "8/8 checks passed"
+    ]
+   ],
+   "tampered": [
+    1,
+    [
+     "6/8 checks passed"
+    ]
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_remote_only_verification": "SUPPORTED",
+  "H2_replication": "SUPPORTED",
+  "H3_tamper_rejected": "SUPPORTED",
+  "H4_missing_rejected": "SUPPORTED",
+  "H5_quorum_receipt": "SUPPORTED",
+  "H6_auditor": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000464",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ccf0388fa5d9484dcfa84e37e4cfb0a555d43e883a45659dcc608f949d040412",
+ "bundle": "https://clawx.click/evidence/e399r-cross-host-proof-2026-11-26/",
+ "verifier_checks": "8/8",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Two hosts in one administrative domain (local + 45.76.169.191); four real in-process PBFT engines.",
+  "The log is appended over SSH; there is no distributed transaction across the two files.",
+  "The proof shows membership in the committed root, not truth.",
+  "The remote copy is fetched after the writes; a concurrent write would need a fresh root.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

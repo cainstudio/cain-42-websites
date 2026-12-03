@@ -1,0 +1,4898 @@
+{
+ "authority": "Memory is evidence, never permission. A seal proves CAIN-42 re-ran the bundle verifier at sealing time; it does not prove the scientific claim and it is not a third-party audit.",
+ "corpus": {
+  "by_class": {
+   "MEASURED": 17,
+   "NEGATIVE": 112,
+   "PARTIAL": 41,
+   "REPORTED": 69,
+   "UNCLASSIFIED": 42,
+   "VERIFIED_BOUNDED": 274
+  },
+  "generated_at": "2026-11-30T20:41:08Z",
+  "total": 555,
+  "unsealed": 56
+ },
+ "counts": {
+  "manifest_files_declared": 183,
+  "manifest_files_verified": 183,
+  "merkle_matches_declared": 0,
+  "negative_or_partial": 3,
+  "sealed_verified": 15,
+  "squares": 15,
+  "with_content_root": 15
+ },
+ "generated_at": "2026-12-03T22:00:02Z",
+ "schema": "cain42.evidence_genesis.v1",
+ "seal_index": {
+  "total_seals": 710,
+  "url": "https://clawx.click/evidence/omega-publication-seals/INDEX.json",
+  "validation_page": "https://cainstudio.online/validate.html"
+ },
+ "squares": [
+  {
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "chart": {
+    "caption": "RSI-1 measured curve, both committed salts. Rendered from the bundle rows.",
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "Salt 1",
+      "points": [
+       [
+        "G0",
+        0.665
+       ],
+       [
+        "G1",
+        0.706
+       ],
+       [
+        "G2",
+        0.826
+       ],
+       [
+        "G3",
+        0.826
+       ]
+      ]
+     },
+     {
+      "name": "Salt 2",
+      "points": [
+       [
+        "G0",
+        0.656
+       ],
+       [
+        "G1",
+        0.699
+       ],
+       [
+        "G2",
+        0.839
+       ],
+       [
+        "G3",
+        0.839
+       ]
+      ]
+     }
+    ],
+    "type": "line",
+    "y": [
+     0.6,
+     0.9
+    ]
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Surface diagnosis \u2192 candidate mechanism enumeration at equal row budget \u2192 story-disjoint verification \u2192 signed registry admission (Ed25519 + SHA-256 chain) \u2192 composition \u2192 transfer under two holdout salts \u2192 MCPGate activation.",
+    "config": [
+     "Warm-up: none (each generation starts from the prior verified registry)",
+     "Verification split: story-disjoint from proposal data",
+     "Holdout: two committed salts, revealed after the run",
+     "Activation: production MCPGate interceptor, single-use JIT permit per action",
+     "Model calls: 0"
+    ],
+    "execution": "One process; every capability re-executed by the verifier from the revealed salts.",
+    "paths": [
+     "cain/organism/cycle.py",
+     "cain/organism/registry.py",
+     "cain/organism/activation.py",
+     "scripts/evolution_org1/"
+    ],
+    "system": "cain/organism/ \u2014 capabilities, domain, registry, cycle, activation, evidence."
+   },
+   "experiment": "ORG-1",
+   "id": "EG-01",
+   "kicker": "Measured performance evolution",
+   "limitations": [
+    "Constructed surface transformations; the reasoning solver (E161) was unchanged.",
+    "Two salts on one host; no independent reproduction.",
+    "The third generation stopping is a design decision, not evidence that no further gain exists."
+   ],
+   "lineage": [
+    {
+     "gen": "G0",
+     "label": "seed solver",
+     "result": "0.665 / 0.656",
+     "state": "baseline"
+    },
+    {
+     "gen": "G1",
+     "label": "spelled-percent capability",
+     "result": "+0.041 / +0.043",
+     "state": "improved"
+    },
+    {
+     "gen": "G2",
+     "label": "unit-canonicalisation capability",
+     "result": "+0.120 / +0.140",
+     "state": "improved"
+    },
+    {
+     "gen": "G3",
+     "label": "no remaining development gap",
+     "result": "+0.000 / +0.000",
+     "state": "plateau"
+    }
+   ],
+   "link": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. The chart is recorded data; the verification check runs live in your browser."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "46222835f451a88a595e8dc8749f98b0f968da80be42d7d8d3a59308d73c3dd8",
+    "declared": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 41,
+    "manifest": {
+     "declared_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+     "entries": 38,
+     "mismatched": [],
+     "present": true,
+     "verified": 38
+    },
+    "matches": false,
+    "sample": [
+     [
+      "CAPABILITY_SPEC.json",
+      "30fb93e8992c9e24aef0adf5e0aec57df07ffac9ce66c3393571cd617efee39e"
+     ],
+     [
+      "DEVIATIONS.json",
+      "dd1e8b2950249c8e04abe7a95edb3d24fea71a10bfe68afc577c595eaf60ca54"
+     ],
+     [
+      "LIMITATIONS.md",
+      "6a2933cdbaa8f54ec8c1cf629da74d63dac263828852058bff17e84f726a6261"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "0.665 \u2192 0.826",
+   "n": 1,
+   "plain": {
+    "changed": "The organism added two verified text-normalisation capabilities to its own registry: one that spells out percentages, one that canonicalises units.",
+    "not_shows": "It does not show general intelligence, and it does not show that the curve would keep rising. The third generation found no remaining gap and the organism stopped rather than manufacture one.",
+    "question": "Can a system notice what it is bad at, build a fix, prove the fix, and then use that fix on a problem it has never seen?",
+    "shows": "Performance rose twice \u2014 0.665 to 0.706 to 0.826 \u2014 and then stopped climbing on the third step. The second gain was larger than the first."
+   },
+   "raw": {
+    "artifacts": [
+     "ORG1_ROWS_G1_verify_spelled.json",
+     "ORG1_ROWS_G2_verify_pct_word.json",
+     "ORG1_ROWS_composition.json",
+     "ORG1_REGISTRY.json",
+     "ORG1_PREREGISTRATION.json",
+     "LIMITATIONS.md"
+    ],
+    "failures": "Generation 3 found no remaining development gap and stopped. The plateau is recorded as the result, not as a success.",
+    "measurements": [
+     {
+      "label": "Salt 1, generation 0",
+      "value": "0.665"
+     },
+     {
+      "label": "Salt 1, generation 1",
+      "value": "0.706"
+     },
+     {
+      "label": "Salt 1, generation 2",
+      "value": "0.826"
+     },
+     {
+      "label": "Salt 1, generation 3",
+      "value": "0.826"
+     },
+     {
+      "label": "Salt 2, generation 0",
+      "value": "0.656"
+     },
+     {
+      "label": "Salt 2, generation 1",
+      "value": "0.699"
+     },
+     {
+      "label": "Salt 2, generation 2",
+      "value": "0.839"
+     },
+     {
+      "label": "Salt 2, generation 3",
+      "value": "0.839"
+     },
+     {
+      "label": "Label-shuffle control",
+      "value": "0.894 \u2192 0.519"
+     },
+     {
+      "label": "Transfer to unseen notation",
+      "value": "+25.6 / +26.9 points"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "org2-quantitative-organism-2026-11-29",
+     "seal": "OMEGA-000000936",
+     "url": "https://clawx.click/evidence/org2-quantitative-organism-2026-11-29/",
+     "verdict": "CROSS_DOMAIN_CYCLE_VERIFIED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "org1-cognitive-organism-2026-11-29",
+     "seal": "OMEGA-000000930",
+     "url": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+     "verdict": "ORGANISM_CYCLE_VERIFIED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "Division of Labour in the Governed-Memory Superorganism",
+     "seal": "OMEGA-000000575",
+     "url": "https://clawx.click/evidence/e420m-division-of-labour-2026-11-27/",
+     "verdict": "DIVISION_OF_LABOUR_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOP-2",
+     "seal": "OMEGA-000000931",
+     "url": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+     "verdict": "RSI1_RSI2_CUMULATIVE_META_SUPPORTED_RSI3_PLATEAU"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOP-1",
+     "seal": "OMEGA-000000924",
+     "url": "https://clawx.click/evidence/iop-inheritance-organism-2026-11-29/",
+     "verdict": "CUMULATIVE_INHERITANCE_ORGANISM_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "The initial seed solver: 0.665 on salt 1, 0.656 on salt 2.",
+    "control": "A label-shuffle control: the same pipeline on shuffled labels scored 0.894 \u2192 0.519, so the gain is not an artefact of the measurement harness.",
+    "design": "One cycle: measure per-surface failures on CLADDER stories; propose competing mechanisms at equal row budget; verify each on a story-disjoint split; inherit only what clears the gate into a signed hash-chained registry; compose the inherited stack; transfer to an unseen notation under two committed holdout salts; compare two discovery policies; apply the result through the production MCPGate interceptor with a single-use JIT capability.",
+    "hypothesis": "If the organism measures its own per-surface failures and admits only capabilities that verify on a story-disjoint split, then composed performance should improve and transfer to an unseen notation.",
+    "interpretation": "Two verified capability acquisitions produce two measurable gains; the third generation found no dev gap, so the plateau is an honest stopping point rather than a failed attempt.",
+    "question": "Can a single governed cycle acquire, compose and transfer capabilities on a real causal-reasoning benchmark?",
+    "result": "RSI-1 curve, salt 1: 0.665 \u2192 0.706 \u2192 0.826 \u2192 0.826. Salt 2: 0.656 \u2192 0.699 \u2192 0.839 \u2192 0.839. G1 dev +0.282 / verify +0.189 (p = 6.1e-6); G2 dev +0.296 / verify +0.189 (p = 1.2e-5). Composition 0.793 on the joint set (+6.3 points over the best component). Transfer to unseen notation +25.6 / +26.9 points.",
+    "variables": "Capability generations (G1 spelled-percent, G2 unit-canonicalisation); the verification split; the holdout salts; the discovery policy (value-of-information vs fixed)."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/org1-cognitive-organism-2026-11-29/20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_07388c5ea6be4d39a0834947",
+     "expires_at": "2026-11-29T14:02:51Z",
+     "issued_at": "2026-11-29T14:02:21Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "2386b2123b5ec860ffe53cff8d2654ad090e1aaf65dce4a8c30c421b40119397",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "91f1e79ce0374d90a831cb90ff06b1c7",
+     "seal_label": "OMEGA-000000930",
+     "seal_number": 930,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T14:02:51Z",
+    "issued_at": "2026-11-29T14:02:21Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000930",
+    "number": 930,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "2386b2123b5ec860ffe53cff8d2654ad090e1aaf65dce4a8c30c421b40119397",
+    "signature_b64": "kMeJuXMTj4SL/3k4NchZMeklmJF9HmXlbs0RHM7rzV3f1NtjIC6oQpMzVbmQqvDQ+CnjFDpSXxurNcUzzJmIAw==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 38/38 manifest files",
+   "title": "Two gains, then a plateau",
+   "verifier": "verify_org1_offline.py",
+   "verify": {
+    "how": [
+     "Download the bundle and run: python3 -I verify_org1_offline.py",
+     "The verifier re-executes every conversion from the revealed salts and recomputes every hypothesis.",
+     "Or verify the OMEGA seal and the bundle content root in this page's browser check."
+    ],
+    "limits": [
+     "The tasks are constructed CLADDER surface variations, not open-domain work.",
+     "The verifier is record-level and written by the same team.",
+     "No external reviewer and no third-party audit."
+    ],
+    "what": "A sealed bundle with its own standalone verifier, an OMEGA publication seal, and a Merkle root."
+   },
+   "verify_url": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/verify_org1_offline.py"
+  },
+  {
+   "bundle": "iop2-meta-research-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+   "chart": {
+    "caption": "Sealed family coverage across meta-generations. Rendered from the bundle.",
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "Salt 1",
+      "points": [
+       [
+        "base",
+        0.361
+       ],
+       [
+        "meta 1",
+        0.667
+       ],
+       [
+        "meta 2",
+        1.0
+       ]
+      ]
+     },
+     {
+      "name": "Salt 2",
+      "points": [
+       [
+        "base",
+        0.333
+       ],
+       [
+        "meta 1",
+        0.667
+       ],
+       [
+        "meta 2",
+        1.0
+       ]
+      ]
+     }
+    ],
+    "type": "line",
+    "y": [
+     0.2,
+     1.05
+    ]
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Separate-process generations \u2192 each meta-operator reads development failures \u2192 appends a mechanism from a declared ladder (TERM2, COMPOSE) \u2192 sealed evaluation after freeze.",
+    "config": [
+     "4 mechanism evaluations per task per policy",
+     "3 meta-generations, each its own OS process",
+     "Sealed tasks: 36 per salt",
+     "Signed hash-chained policy registry with parent links",
+     "Model calls: 0"
+    ],
+    "execution": "Two salts \u00d7 two lineages; every policy aggregate recomputed by the verifier from revealed salts.",
+    "paths": [
+     "cain/organism_iop2/",
+     "scripts/evolution_iop2/"
+    ],
+    "system": "cain/organism_iop2/ \u2014 domain2, learners2, policy, worker2, run2."
+   },
+   "experiment": "IOP-2",
+   "id": "EG-02",
+   "kicker": "Meta-research ladder",
+   "limitations": [
+    "Constructed families; the mechanism ladder is operator-declared.",
+    "The collective result means inheritance removes the content boundary, not that it raises the ceiling (a single agent holding all four mechanisms tied exactly)."
+   ],
+   "lineage": [
+    {
+     "gen": "base",
+     "label": "fixed research policy",
+     "result": "0.361 / 0.333",
+     "state": "baseline"
+    },
+    {
+     "gen": "meta 1",
+     "label": "two-term cover appended",
+     "result": "0.667 / 0.667",
+     "state": "improved"
+    },
+    {
+     "gen": "meta 2",
+     "label": "composition of earlier mechanisms",
+     "result": "1.000 / 1.000",
+     "state": "improved"
+    },
+    {
+     "gen": "meta 3",
+     "label": "no further gain",
+     "result": "plateau",
+     "state": "plateau"
+    }
+   ],
+   "link": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. Recorded data; live browser verification of the seal."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "b09b6d5b3b2d4397128e874dc812138aa3aa06a9c54f15b7fb0abb8d0c21d8a5",
+    "declared": "d58080e678da227800f3118c3a4608f513f6f27c780e9c6c711d1280c031a2e8",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 35,
+    "manifest": {
+     "declared_root": "d58080e678da227800f3118c3a4608f513f6f27c780e9c6c711d1280c031a2e8",
+     "entries": 31,
+     "mismatched": [],
+     "present": true,
+     "verified": 31
+    },
+    "matches": false,
+    "sample": [
+     [
+      "IOP2_ENGINE_FREEZE.json",
+      "e05864f7516341dba630e56b78463e9da6a959cd6b2bb2929a3e6a3e30cb203a"
+     ],
+     [
+      "IOP2_FINAL_REPORT.md",
+      "16d0d9e55f393dbbd8502164cb9f6092bc66b6abc85b6d11c75135df1e144088"
+     ],
+     [
+      "IOP2_LIMITATIONS.md",
+      "c44ad0cf402db738b7b267582493141b2debd2d640933fbd5445f5122d7b721e"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "0.36 \u2192 1.00",
+   "n": 2,
+   "plain": {
+    "changed": "A research policy read its own development failures and added a new mechanism: first a two-term cover, then a composition of the two earlier mechanisms.",
+    "not_shows": "It does not show that the improvement process keeps improving. A third meta-generation changed nothing, and two different meta-operators produced identical results.",
+    "question": "Can the process that designs improvements be improved, twice, and can the result cover every task family?",
+    "shows": "Coverage of sealed task families went 0.361 \u2192 0.667 \u2192 1.000 on salt 1 (0.333 \u2192 0.667 \u2192 1.000 on salt 2). The new mechanisms also made the search cheaper, not just better."
+   },
+   "raw": {
+    "artifacts": [
+     "IOP2_RUN_REPORT.json",
+     "IOP2_PREREGISTRATION.json",
+     "IOP2_PREREGISTRATION_AMENDMENT_A1.json",
+     "IOP2_FINAL_REPORT.md",
+     "IOP2_LIMITATIONS.md"
+    ],
+    "failures": "RSI-3 (the improvement process improving itself again) is NOT SUPPORTED. Greedy and cost-aware operators produced identical sealed coverage.",
+    "measurements": [
+     {
+      "label": "Salt 1 base",
+      "value": "0.361"
+     },
+     {
+      "label": "Salt 1 after meta 1",
+      "value": "0.667"
+     },
+     {
+      "label": "Salt 1 after meta 2",
+      "value": "1.000"
+     },
+     {
+      "label": "Salt 2 base",
+      "value": "0.333"
+     },
+     {
+      "label": "Salt 2 after meta 1",
+      "value": "0.667"
+     },
+     {
+      "label": "Salt 2 after meta 2",
+      "value": "1.000"
+     },
+     {
+      "label": "Evals per task, salt 1",
+      "value": "2.22 \u2192 1.75"
+     },
+     {
+      "label": "Evals per task, salt 2",
+      "value": "2.00 \u2192 1.50"
+     },
+     {
+      "label": "Collective (4 specialists, one registry)",
+      "value": "1.000 vs 0.333 best fixed"
+     },
+     {
+      "label": "Third meta-generation",
+      "value": "no change"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "PARTIAL",
+     "id": "META-1",
+     "seal": "OMEGA-000000937",
+     "url": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+     "verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-6",
+     "seal": "OMEGA-000000935",
+     "url": "https://clawx.click/evidence/cic6-learned-research-policy-2026-11-29/",
+     "verdict": "LEARNED_RESEARCH_POLICY_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "CIC-5",
+     "seal": "OMEGA-000000933",
+     "url": "https://clawx.click/evidence/cic5-third-order-space-2026-11-29/",
+     "verdict": "PROCESS_SELECTION_INHERITED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOP-2",
+     "seal": "OMEGA-000000931",
+     "url": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+     "verdict": "RSI1_RSI2_CUMULATIVE_META_SUPPORTED_RSI3_PLATEAU"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-4",
+     "seal": "OMEGA-000000929",
+     "url": "https://clawx.click/evidence/cic4-process-self-improvement-2026-11-29/",
+     "verdict": "PROCESS_DISCOVERY_AND_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-3",
+     "seal": "OMEGA-000000926",
+     "url": "https://clawx.click/evidence/cic3-third-generation-2026-11-29/",
+     "verdict": "THIRD_GENERATION_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOP-1",
+     "seal": "OMEGA-000000924",
+     "url": "https://clawx.click/evidence/iop-inheritance-organism-2026-11-29/",
+     "verdict": "CUMULATIVE_INHERITANCE_ORGANISM_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-2",
+     "seal": "OMEGA-000000923",
+     "url": "https://clawx.click/evidence/cic2-gate-calibration-2026-11-29/",
+     "verdict": "GATE_CALIBRATED_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "CIC-1",
+     "seal": "OMEGA-000000922",
+     "url": "https://clawx.click/evidence/cic1-cognitive-inheritance-2026-11-29/",
+     "verdict": "NOT_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "The base research policy: sealed family coverage 0.361 on salt 1 and 0.333 on salt 2.",
+    "control": "Two competing meta-operators run in parallel; a collective arm with four specialists sharing one registry; a single agent holding all four mechanisms.",
+    "design": "Three meta-generations \u00d7 two competing meta-operators \u00d7 two salts. Each generation is a separate OS process; policies are carried in a signed hash-chained registry. Every policy receives 4 mechanism evaluations per task. Sealed tasks are opened once after a lineage freezes.",
+    "hypothesis": "A failure-reading meta-operator will add mechanisms that raise sealed family coverage beyond the fixed policy, and the gain will compound for a further generation.",
+    "interpretation": "The research process improved twice at a measured cost, then plateaued. The plateau is the finding: cumulative meta-iteration is not compounding self-improvement.",
+    "question": "Does a research policy that reads its own measured failures produce better research policies at a matched budget?",
+    "result": "Coverage: base 0.361/0.333 \u2192 meta 1 0.667/0.667 \u2192 meta 2 1.000/1.000 over 36 sealed tasks per salt. Mean evaluations per task fell 2.22\u21921.75 and 2.00\u21921.50. The third meta-generation changed nothing.",
+    "variables": "Meta-generation number; the meta-operator (greedy vs cost-aware); the sealed task family; the salt."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/iop2-meta-research-2026-11-29/d58080e678da227800f3118c3a4608f513f6f27c780e9c6c711d1280c031a2e8",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_0ae09dbe4eb7416aa289313a",
+     "expires_at": "2026-11-29T14:23:06Z",
+     "issued_at": "2026-11-29T14:22:36Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "6ec2a058fb997bcc4c6604d31e8f0610c71f0dad0d511605a704918a7a3e4ab0",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "2dedcb86e8e04ca09c01ea6eefdf7fb1",
+     "seal_label": "OMEGA-000000931",
+     "seal_number": 931,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T14:23:06Z",
+    "issued_at": "2026-11-29T14:22:36Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000931",
+    "number": 931,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "6ec2a058fb997bcc4c6604d31e8f0610c71f0dad0d511605a704918a7a3e4ab0",
+    "signature_b64": "0WObtIN5tl676wb/UkCN1zigQvp9sl7r/tC6LGrv0A0Guv8MajPJA2OlJq1ZvM1tPvsOa1EHOxa9uHrDlTYWAw==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 31/31 manifest files",
+   "title": "Sealed coverage",
+   "verifier": "verify_iop2_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_iop2_offline.py",
+     "72 regenerated worlds, 432 recomputed predictions, both registries and parent chains."
+    ],
+    "limits": [
+     "Constructed boolean families.",
+     "The meta-operator may only append from an operator-declared ladder.",
+     "Two meta-generations then a plateau is not a compounding curve."
+    ],
+    "what": "Sealed bundle with standalone verifier, OMEGA seal, Merkle root."
+   },
+   "verify_url": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/verify_iop2_offline.py"
+  },
+  {
+   "bundle": "meta-meta-recursive-improvement-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+   "chart": {
+    "caption": "Sealed accuracy: earlier process vs process-selected vs hand-written constant, per lineage.",
+    "groups": [
+     "L1",
+     "L2",
+     "L3"
+    ],
+    "provenance": "actual recorded data (earlier-process values are the reported sealed range midpoint)",
+    "series": [
+     {
+      "name": "earlier process",
+      "values": [
+       0.736,
+       0.77,
+       0.72
+      ]
+     },
+     {
+      "name": "process-selected",
+      "values": [
+       0.9717,
+       0.9697,
+       0.9683
+      ]
+     },
+     {
+      "name": "hand-written constant",
+      "values": [
+       0.9183,
+       0.9225,
+       0.9242
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Declared program language over atomics; residual pipelines; error-driven fallback; per-generation policy synthesis from the signed measurement record; cost-aware selection.",
+    "config": [
+     "5 generations \u00d7 3 lineages",
+     "Fit cost: BASE=4, atomics=1, pipeline=sum, LAMBDA_COST=0.03",
+     "Sealed evaluation on campaign salts never used by the search",
+     "Persistence test: SIGKILLed writer, 40/40 records, 0 duplicates"
+    ],
+    "execution": "Three lineages; each generation a fresh evaluation salt; verifier re-derives every generation's policy from the record.",
+    "paths": [
+     "cain/meta_organism/",
+     "scripts/evolution_meta/"
+    ],
+    "system": "cain/meta_organism/ \u2014 domain, ops, policies, metapolicy, memory, run."
+   },
+   "experiment": "META-1",
+   "id": "EG-03",
+   "kicker": "Meta-recursive improvement",
+   "limitations": [
+    "The program language and cost model are operator-authored; the organism selects and composes, it does not invent the language.",
+    "Near transfer only; a collective gain was not found at equal volume."
+   ],
+   "lineage": [
+    {
+     "gen": "G0",
+     "label": "earlier research process",
+     "result": "0.719\u20130.736",
+     "state": "baseline"
+    },
+    {
+     "gen": "G1",
+     "label": "record-selected policy",
+     "result": "0.831\u20130.859",
+     "state": "improved"
+    },
+    {
+     "gen": "G2",
+     "label": "re-applied generator",
+     "result": "no gain on 2/3 lineages",
+     "state": "plateau"
+    }
+   ],
+   "link": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. Recorded data; live seal verification."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "c830690dbb7e456520787e4bfcb0fbb2a2d5fbe9783e3f723b8f61297d3485fc",
+    "declared": "c23b435ccac56b1ac282be51d694000f65415054c6681e8525e85e9b49299626",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 20,
+    "manifest": {
+     "declared_root": "c23b435ccac56b1ac282be51d694000f65415054c6681e8525e85e9b49299626",
+     "entries": 15,
+     "mismatched": [],
+     "present": true,
+     "verified": 15
+    },
+    "matches": false,
+    "sample": [
+     [
+      "L0_entries.json",
+      "fb492181fcda39ece53ce5a9460b8ea253ebdf8a6948e79b4715192ea382f90d"
+     ],
+     [
+      "L1_entries.json",
+      "ac047a1f0ac59c8bd88f385698e9cac52dfbc9b693a173565a91377d8bcbf6e8"
+     ],
+     [
+      "L2_entries.json",
+      "3496dc252573a542177ffcaf38ac5cabc6d0a4f49c8d3bcf7efbe4c9e19d1b10"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "+0.037 to +0.046",
+   "n": 3,
+   "plain": {
+    "changed": "Each generation's research policy is generated from that lineage's own signed measurement record, then scored on a campaign salt the search never saw.",
+    "not_shows": "It does not show compounding: re-applying the same generator with a richer record did not improve on 2 of 3 lineages. And pooling three lineages at equal volume produced exactly nothing.",
+    "question": "Can the procedure that finds improvements be replaced by a better procedure, and does the replacement beat a hand-written shortcut?",
+    "shows": "Three independent lineages each improved their sealed score by +3.7 to +4.6 points, and the process-selected policy beat a hand-written constant by +4.4 to +5.3 points."
+   },
+   "raw": {
+    "artifacts": [
+     "L0_entries.json",
+     "L1_entries.json",
+     "L2_entries.json",
+     "META_PREREGISTRATION.json",
+     "META_FINAL_REPORT.md",
+     "META_ENGINE_FREEZE.json"
+    ],
+    "failures": "Compounding NOT SUPPORTED: re-applying the same generator with a richer record did not improve at lower cost on 2 of 3 lineages. Collective NOT SUPPORTED for this gate.",
+    "measurements": [
+     {
+      "label": "L1 sealed (3 lineages)",
+      "value": "0.719\u20130.736 \u2192 0.831\u20130.859"
+     },
+     {
+      "label": "L2 NPAR/PPAR",
+      "value": "~0.70\u20130.77 \u2192 1.000"
+     },
+     {
+      "label": "L2 fits per world",
+      "value": "9.00 \u2192 2.67"
+     },
+     {
+      "label": "L3 fallback gain",
+      "value": "+0.0395 / +0.0372 / +0.0455"
+     },
+     {
+      "label": "L3 marginal cost",
+      "value": "0.86\u00d7"
+     },
+     {
+      "label": "Process-selected policy",
+      "value": "0.9717 / 0.9697 / 0.9683"
+     },
+     {
+      "label": "Hand-written constant control",
+      "value": "0.9183 / 0.9225 / 0.9242"
+     },
+     {
+      "label": "Collective pool (equal volume)",
+      "value": "0.96694 vs 0.96694"
+     },
+     {
+      "label": "Research-process transfer (N5)",
+      "value": "0.8303 \u2192 0.9272 \u2192 0.9647"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "PARTIAL",
+     "id": "META-1",
+     "seal": "OMEGA-000000937",
+     "url": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+     "verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-6",
+     "seal": "OMEGA-000000935",
+     "url": "https://clawx.click/evidence/cic6-learned-research-policy-2026-11-29/",
+     "verdict": "LEARNED_RESEARCH_POLICY_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "CIC-5",
+     "seal": "OMEGA-000000933",
+     "url": "https://clawx.click/evidence/cic5-third-order-space-2026-11-29/",
+     "verdict": "PROCESS_SELECTION_INHERITED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-4",
+     "seal": "OMEGA-000000929",
+     "url": "https://clawx.click/evidence/cic4-process-self-improvement-2026-11-29/",
+     "verdict": "PROCESS_DISCOVERY_AND_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-3",
+     "seal": "OMEGA-000000926",
+     "url": "https://clawx.click/evidence/cic3-third-generation-2026-11-29/",
+     "verdict": "THIRD_GENERATION_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-2",
+     "seal": "OMEGA-000000923",
+     "url": "https://clawx.click/evidence/cic2-gate-calibration-2026-11-29/",
+     "verdict": "GATE_CALIBRATED_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "CIC-1",
+     "seal": "OMEGA-000000922",
+     "url": "https://clawx.click/evidence/cic1-cognitive-inheritance-2026-11-29/",
+     "verdict": "NOT_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "The frozen research policy at generation 0: sealed 0.719\u20130.736 across lineages.",
+    "control": "A hand-written constant policy WALSH\u2192TREE2 (the strongest fixed policy) and a random-arm control. Also a collective arm pooling three lineages at equal volume.",
+    "design": "Three independent research lineages \u00d7 five generations; each generation's policy is generated from that lineage's signed measurement record and scored on a campaign salt the search never saw. Two fresh evaluation salts per lineage. Cost is counted in 'fits'.",
+    "hypothesis": "If the research policy is selected from the lineage's own measured outcomes, its improvements will exceed the earlier process at equal cost and will not be explained by a hand-written constant.",
+    "interpretation": "One meta-step of research-process improvement is real, replicated across three lineages, and larger than the best hand-written policy. Compounding is not supported and is published as such.",
+    "question": "Does a measured research process, improved by its own record, produce better improvements than the prior process \u2014 and better than the best hand-written policy?",
+    "result": "L1 sealed 0.719\u20130.736 \u2192 0.831\u20130.859. L2 on NPAR/PPAR 0.70\u20130.77 \u2192 1.000 with fits per world 9.00 \u2192 2.67. L3 error-driven fallback +0.0395/+0.0372/+0.0455 at 0.86\u00d7 marginal cost. Process-selected 0.9717/0.9697/0.9683 vs hand-written constant 0.9183/0.9225/0.9242.",
+    "variables": "Lineage; generation; research policy (atomic, residual pipeline, conditional, search); fit cost (BASE=4, other atomics=1, pipeline=sum, lambda=0.03)."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/meta-meta-recursive-improvement-2026-11-29/c23b435ccac56b1ac282be51d694000f65415054c6681e8525e85e9b49299626",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_36258817540844e1ace79829",
+     "expires_at": "2026-11-29T14:42:50Z",
+     "issued_at": "2026-11-29T14:42:20Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "442379a11533afb86c2c7e37ac0d233d0fabfbbb1e5ec1948d3e1fa97c474236",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "34c1b70ca9a14eb687b60b745743ef88",
+     "seal_label": "OMEGA-000000937",
+     "seal_number": 937,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T14:42:50Z",
+    "issued_at": "2026-11-29T14:42:20Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000937",
+    "number": 937,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "442379a11533afb86c2c7e37ac0d233d0fabfbbb1e5ec1948d3e1fa97c474236",
+    "signature_b64": "6Cf24zFr8v+T1zSpgqPY4y1Ig7kH1CKkIdhEaauBkeivuwARmWIQKEDiu6aFRSomE7dVp1Id2RWmMUgQEENaBg==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 15/15 manifest files",
+   "title": "The process itself improved",
+   "verifier": "verify_meta_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_meta_offline.py",
+     "13 tamper fixtures rejected, including re-signed semantic mutations."
+    ],
+    "limits": [
+     "Constructed boolean families.",
+     "Near transfer only.",
+     "One meta-step, not a compounding curve."
+    ],
+    "what": "Sealed bundle; verifier rebuilds every world, re-runs every measurement table, re-derives each generation's policy and re-executes every reported row."
+   },
+   "verify_url": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/verify_meta_offline.py"
+  },
+  {
+   "bundle": "p5-paired-meta-selection-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/p5-paired-meta-selection-2026-11-29/",
+   "chart": {
+    "caption": "Mean held-out delta versus the frozen baseline, by seeding rule.",
+    "groups": [
+     "UNPAIRED",
+     "PAIRED"
+    ],
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "mean delta (tasks)",
+      "values": [
+       -1.0,
+       1.0
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": 9,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Three-generation loop; candidate policies selected by a meta-rule; per-generation common random numbers for the paired arm.",
+    "config": [
+     "Same candidate space and budgets in both arms",
+     "Same held-out family and evaluation seed",
+     "Only the meta-selection seeding differs",
+     "Model calls: 0"
+    ],
+    "execution": "Six paired cells; the verifier replays both arms from the committed seeds.",
+    "paths": [
+     "scripts/evolution_p5/",
+     "clawx-site/evidence/p5-paired-meta-selection-2026-11-29/"
+    ],
+    "system": "P-5 paired meta-selection, on the GENESIS-2 loop."
+   },
+   "experiment": "P-5",
+   "id": "EG-04",
+   "kicker": "Measurement versus replication",
+   "limitations": [
+    "A small paired design; the effect is a measurement correction, not a capability gain.",
+    "Constructed substrate.",
+    "The original negative verdict is preserved in GENESIS-2."
+   ],
+   "lineage": [
+    {
+     "gen": "UNPAIRED",
+     "label": "per-candidate seeds (GENESIS-2 rule)",
+     "result": "\u22121.00",
+     "state": "failed"
+    },
+    {
+     "gen": "PAIRED",
+     "label": "common random numbers",
+     "result": "+1.00",
+     "state": "improved"
+    }
+   ],
+   "link": "https://clawx.click/evidence/p5-paired-meta-selection-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. Recorded data; live seal verification."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "0ce797619c0ce57f08d3af8d827e8918b3dcc0379e4af912d254742b2a4eca9e",
+    "declared": "48eec246386215ca5e6c02e8cd3824fe6732c7d3872e90dfbf545f99b6eb6185",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 7,
+    "manifest": {
+     "declared_root": "48eec246386215ca5e6c02e8cd3824fe6732c7d3872e90dfbf545f99b6eb6185",
+     "entries": 4,
+     "mismatched": [],
+     "present": true,
+     "verified": 4
+    },
+    "matches": false,
+    "sample": [
+     [
+      "CHAINS.json",
+      "91312a50da0103d6bbe3e9b3534f575b4ee4cadf447d123f031720300ed5e170"
+     ],
+     [
+      "LIMITATIONS.md",
+      "7e59bb3c4fbdb67429c93024f9be2327687217e9ef2728ac54833f4f3bcee677"
+     ],
+     [
+      "MANIFEST.json",
+      "5453b45315762e1a2319058fef28d9d50076c585a01ad21adebdb6c9fdc72be6"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "\u22121.00 \u2192 +1.00",
+   "n": 4,
+   "plain": {
+    "changed": "The identical three-generation loop was run twice in the same cells. Only one thing changed: whether each candidate got its own random seed, or every candidate shared one seed per generation.",
+    "not_shows": "It does not show a better improver. It shows that the earlier negative verdict was partly a measurement artefact, and that unpaired comparison can invent a difference that is not there.",
+    "question": "Two candidates look different. Is that because one is better, or because they were tested on different days?",
+    "shows": "With per-candidate seeds the mean held-out change was \u22121.00 task. With a shared seed it was +1.00 task. The two-task swing comes entirely from how the comparison was measured."
+   },
+   "previous": {
+    "experiment": "ORG-1 / ORG-2 (RSI-2)",
+    "metric": "1 vs 6",
+    "note": "The square previously displayed the ORG-1 value-of-information saving (1 measurement vs 6). That saving did not replicate in ORG-2 (2 vs 1). The fresh evidence below tests the same distinction at the point where it actually decided a verdict."
+   },
+   "raw": {
+    "artifacts": [
+     "P5_RUN_REPORT.json",
+     "REPORT.md"
+    ],
+    "failures": "This does not rescue the improver. The candidate space is unchanged and 12 of 54 transfer cells still regress in P-4.",
+    "measurements": [
+     {
+      "label": "UNPAIRED mean held-out delta",
+      "value": "\u22121.00"
+     },
+     {
+      "label": "PAIRED mean held-out delta",
+      "value": "+1.00"
+     },
+     {
+      "label": "paired \u2212 unpaired",
+      "value": "+2.00"
+     },
+     {
+      "label": "Paired cells",
+      "value": "6"
+     },
+     {
+      "label": "Transfer cells still regressing (P-4)",
+      "value": "12 / 54"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "NEGATIVE",
+     "id": "CSP-3",
+     "seal": "OMEGA-000001072",
+     "url": "https://clawx.click/evidence/csp3-sesoi-boundary-2026-11-30/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "CSP-2",
+     "seal": "OMEGA-000001063",
+     "url": "https://clawx.click/evidence/csp2-protocol-replication-2026-11-30/",
+     "verdict": "PROTOCOL_GAIN_REPLICATES"
+    },
+    {
+     "class": "REPORTED",
+     "id": "CSP-1",
+     "seal": "OMEGA-000001056",
+     "url": "https://clawx.click/evidence/csp-confirm-to-decide-contrast-2026-11-30/",
+     "verdict": "PROTOCOL_GAIN_GENERALIZES"
+    },
+    {
+     "class": "REPORTED",
+     "id": "CMP-1",
+     "seal": "OMEGA-000000964",
+     "url": null,
+     "verdict": "COMPOSITION_ADDITIVE_WITH_INTERFERENCE"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOP-2",
+     "seal": "OMEGA-000000931",
+     "url": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+     "verdict": "RSI1_RSI2_CUMULATIVE_META_SUPPORTED_RSI3_PLATEAU"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOP-1",
+     "seal": "OMEGA-000000924",
+     "url": "https://clawx.click/evidence/iop-inheritance-organism-2026-11-29/",
+     "verdict": "CUMULATIVE_INHERITANCE_ORGANISM_SUPPORTED"
+    },
+    {
+     "class": "MEASURED",
+     "id": "SAMP-1",
+     "seal": "OMEGA-000000920",
+     "url": "https://clawx.click/evidence/samp1-sample-frontier-2026-11-29/",
+     "verdict": "SAMPLE_FRONTIER_MAPPED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "cap-snapshot",
+     "seal": "OMEGA-000000879",
+     "url": "https://clawx.click/evidence/cap-capability-activation-2026-11-29/",
+     "verdict": "CAPABILITY_ACTIVATION_VERIFIED_IMPROVER_NOT_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "sap-snapshot",
+     "seal": "OMEGA-000000849",
+     "url": "https://clawx.click/evidence/sap-standing-approval-2026-11-29/",
+     "verdict": "STANDING_APPROVAL_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "rvp-snapshot",
+     "seal": "OMEGA-000000846",
+     "url": "https://clawx.click/evidence/rvp-reviewer-packet-2026-11-29/",
+     "verdict": "AWAITING_EXTERNAL_REVIEWER"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "rcp-snapshot",
+     "seal": "OMEGA-000000833",
+     "url": "https://clawx.click/evidence/rcp-run-passport-2026-11-28/",
+     "verdict": "RUN_PASSPORT_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "abp-snapshot",
+     "seal": "OMEGA-000000781",
+     "url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/",
+     "verdict": "GOVERNED_ALPHA_LEDGER_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "The frozen baseline mechanism.",
+    "control": "The two arms are the control for each other: identical code, identical data, identical evaluation seed.",
+    "design": "The same three-generation loop run twice in the same cells; candidate space, budgets, held-out family and evaluation seed identical; only the meta-selection seeding differs (UNPAIRED = per-candidate campaign seed; PAIRED = one seed per generation, common random numbers).",
+    "hypothesis": "If candidates are compared on common random numbers (one seed per generation), the paired difference will move and the prior negative result will not survive.",
+    "interpretation": "A comparison that lets each candidate draw its own luck can manufacture a two-task difference. Common random numbers are not a detail; they are the measurement.",
+    "question": "Did the prior negative L1 result reflect the improvement mechanism, or the meta-selection measurement?",
+    "result": "Mean held-out delta: UNPAIRED \u22121.00, PAIRED +1.00, paired \u2212 unpaired = +2.00. On six paired cells the paired rule moves the mean from \u22121 to +1 task.",
+    "variables": "Seeding rule (paired vs unpaired); cell; held-out delta versus the frozen baseline."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/p5-paired-meta-selection-2026-11-29/48eec246386215ca5e6c02e8cd3824fe6732c7d3872e90dfbf545f99b6eb6185",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_3dd6821019df4413995da1d2",
+     "expires_at": "2026-11-29T17:58:07Z",
+     "issued_at": "2026-11-29T17:57:37Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "c71dfb2c5749b2da0286a4645e06caf6ada49ea1a625d178406843e341fca296",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "2ea3f264eea547a88a42e98cb7e1d4fd",
+     "seal_label": "OMEGA-000000957",
+     "seal_number": 957,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T17:58:07Z",
+    "issued_at": "2026-11-29T17:57:37Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000957",
+    "number": 957,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "c71dfb2c5749b2da0286a4645e06caf6ada49ea1a625d178406843e341fca296",
+    "signature_b64": "MxjkFG7HSI0GTr0RF7vyPUyvETOtvDSAu895N8AHkDBadg8nz+fgL9IuQ/zDlr5xUIQvh+qNHIzqerDqdzNTAA==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 4/4 manifest files",
+   "title": "A verdict that was a measurement artefact",
+   "verifier": "verify_p5_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_p5_offline.py",
+     "Or verify the seal and registry signature in this page."
+    ],
+    "limits": [
+     "Constructed boolean-feedback microcosm.",
+     "Six paired cells: small.",
+     "It establishes a measurement artefact, not a better improver."
+    ],
+    "what": "A sealed bundle whose verifier replays both seeding rules from the recorded cells."
+   },
+   "verify_url": "https://clawx.click/evidence/p5-paired-meta-selection-2026-11-29/verify_p5_offline.py"
+  },
+  {
+   "bundle": "synth2-inheritance-budget-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+   "chart": {
+    "caption": "Warm start versus cold search across operator-search budget.",
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "INHERIT",
+      "points": [
+       [
+        "2",
+        0.9045
+       ],
+       [
+        "4",
+        0.9045
+       ],
+       [
+        "8",
+        0.9045
+       ],
+       [
+        "16",
+        0.9045
+       ],
+       [
+        "32",
+        0.9045
+       ]
+      ]
+     },
+     {
+      "name": "FRESH",
+      "points": [
+       [
+        "2",
+        0.8016
+       ],
+       [
+        "4",
+        0.9319
+       ],
+       [
+        "8",
+        0.9319
+       ],
+       [
+        "16",
+        0.9045
+       ],
+       [
+        "32",
+        0.9045
+       ]
+      ]
+     }
+    ],
+    "type": "line",
+    "y": [
+     0.75,
+     0.96
+    ]
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Warm start from the inherited operator; local genome neighbourhood search; dev-split selection; sealed evaluation of the chosen operator.",
+    "config": [
+     "Budget in genome evaluations",
+     "24 worlds per salt",
+     "Two committed salts",
+     "Guarded operator: dev-split selection before sealed use"
+    ],
+    "execution": "Two arms \u00d7 five budgets \u00d7 two salts; verifier re-derives the candidates, the chosen genome, the sealed means and every hypothesis.",
+    "paths": [
+     "cain/synth_organism/budget.py",
+     "scripts/evolution_synth/freeze_synth2.py"
+    ],
+    "system": "cain/synth_organism/budget.py (SYNTH-2 extension of the SYNTH-1 operator genome)."
+   },
+   "experiment": "SYNTH-2",
+   "id": "EG-05",
+   "kicker": "Warm-start improvement",
+   "limitations": [
+    "A window, not a curve (H2 failed).",
+    "The guard is an engineering fix, not a capability claim.",
+    "Two salts on one host."
+   ],
+   "lineage": [
+    {
+     "gen": "SYNTH-1",
+     "label": "single-budget inheritance test",
+     "result": "+0.0495 vs a +0.05 gate",
+     "state": "failed"
+    },
+    {
+     "gen": "SYNTH-2",
+     "label": "budget curve",
+     "result": "+0.103 at B=2, parity by B=16",
+     "state": "partial"
+    }
+   ],
+   "link": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. Recorded data."
+   },
+   "maturity": "PARTIAL",
+   "merkle": {
+    "content_root": "65a242fd48689051b903fae6d5df5ad8fa5a7086e361a3af27a757bac8cbe043",
+    "declared": "1ae7844c47bdccfd360493800659f7477f7f0796a5e6f03f432c7239caf17f33",
+    "declared_recipe": "sha256(canonical-json(files))",
+    "exists": true,
+    "files": 15,
+    "manifest": {
+     "declared_root": null,
+     "entries": 11,
+     "mismatched": [],
+     "present": true,
+     "verified": 11
+    },
+    "matches": false,
+    "sample": [
+     [
+      "LIMITATIONS.md",
+      "68b58158bb38f949d6bb433b5fb65bd19b904d04ba50f009aab9905ba40d284f"
+     ],
+     [
+      "MANIFEST.json",
+      "1ce5e91e5f3e33e53d1734d3327c3023f2d6c01ce9811b5614b05267768a1c9d"
+     ],
+     [
+      "MERKLE_ROOT.txt",
+      "8fb7460caab25495666b8007fd58b774f3abc6e4dc2a8522bdaec40ce0851446"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "+0.103",
+   "n": 5,
+   "plain": {
+    "changed": "The same operator search was run with an inherited operator (warm start) and from scratch, at five different search budgets.",
+    "not_shows": "It does not show that inheritance is a general multiplier. The advantage is a narrow window, and beyond it a cold search catches up.",
+    "question": "If you hand the search a previously discovered improvement to start from, how much is that head start actually worth?",
+    "shows": "At a budget of 2 the warm start won by +0.103. At budget 4 and 8 it lost by 0.027. At 16 and 32 the two were identical. The head start is worth about two evaluations."
+   },
+   "raw": {
+    "artifacts": [
+     "SYNTH2_RUN_REPORT.json",
+     "SYNTH2_PREREGISTRATION.json",
+     "SYNTH2_ROWS.json",
+     "LIMITATIONS.md"
+    ],
+    "failures": "H2 (monotone decline in the advantage) FAILED. Verdict PARTIAL (4/5 gates).",
+    "measurements": [
+     {
+      "label": "B=2 INHERIT",
+      "value": "0.9045"
+     },
+     {
+      "label": "B=2 FRESH",
+      "value": "0.8016"
+     },
+     {
+      "label": "B=4 INHERIT / FRESH",
+      "value": "0.9045 / 0.9319"
+     },
+     {
+      "label": "B=8 INHERIT / FRESH",
+      "value": "0.9045 / 0.9319"
+     },
+     {
+      "label": "B=16 INHERIT / FRESH",
+      "value": "0.9045 / 0.9045"
+     },
+     {
+      "label": "B=32 INHERIT / FRESH",
+      "value": "0.9045 / 0.9045"
+     },
+     {
+      "label": "Guarded operator, DNF2",
+      "value": "0.9983"
+     },
+     {
+      "label": "Guarded operator, D3",
+      "value": "0.9666"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "PARTIAL",
+     "id": "SYNTH-2",
+     "seal": "OMEGA-000000968",
+     "url": null,
+     "verdict": "PARTIAL"
+    },
+    {
+     "class": "PARTIAL",
+     "id": "SYNTH-1",
+     "seal": "OMEGA-000000949",
+     "url": null,
+     "verdict": "PARTIAL"
+    }
+   ],
+   "science": {
+    "baseline": "FRESH: search the declared operator neighbourhood from scratch.",
+    "control": "The same neighbourhood search at the same budget from a cold start; plus a guarded-operator engineering control.",
+    "design": "Two committed salts \u00d7 24 worlds; budget B counted in genome evaluations; arms INHERIT and FRESH; sealed evaluation of each arm's chosen operator on D5.",
+    "hypothesis": "A warm start will beat a cold search at small budgets and the advantage will decline monotonically as budget grows.",
+    "interpretation": "Inheritance is a starting-point saving of about two genome evaluations, not a capability multiplier. The non-monotonicity is published.",
+    "question": "At an identical operator-search budget, does starting from an inherited improvement operator beat searching from scratch, and for how many evaluations does the advantage last?",
+    "result": "B=2: 0.9045 vs 0.8016 (+0.1029). B=4: 0.9045 vs 0.9319 (\u22120.0273). B=8: \u22120.0273. B=16 and B=32: 0.0000. H2 (monotone decline) FAILED \u2014 a window, not a curve.",
+    "variables": "Budget B \u2208 {2, 4, 8, 16, 32}; inheritance condition; salt."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/synth2-inheritance-budget-2026-11-29/1ae7844c47bdccfd360493800659f7477f7f0796a5e6f03f432c7239caf17f33",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_940680d5ce7b4911a6beb824",
+     "expires_at": "2026-11-29T19:37:46Z",
+     "issued_at": "2026-11-29T19:37:16Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "9691b4e6097fe283064dc447fef404ec58f03fc5f7cf2582ff0a36c34f3b5b35",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "b5a4f40fb7174a35956f058c7f8ec58a",
+     "seal_label": "OMEGA-000000968",
+     "seal_number": 968,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T19:37:46Z",
+    "issued_at": "2026-11-29T19:37:16Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000968",
+    "number": 968,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "9691b4e6097fe283064dc447fef404ec58f03fc5f7cf2582ff0a36c34f3b5b35",
+    "signature_b64": "ZzPyzSL8E/vOoHslAJHvl/WWsRVRiaVFyOWskdeb76u4LItljkHFt7WOlczoIVckb5uK+pZa3Z23vxfjnqc+Bw==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 11/11 manifest files",
+   "title": "A warm start worth two evaluations",
+   "verifier": "verify_synth2_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_synth2_offline.py",
+     "The verifier re-derives every candidate, each arm's chosen genome and the sealed means."
+    ],
+    "limits": [
+     "Constructed boolean families.",
+     "The neighbourhood and global genome list are operator-declared.",
+     "Budget is genome evaluations, not wall-clock."
+    ],
+    "what": "Sealed bundle with a standalone verifier and an OMEGA seal."
+   },
+   "verify_url": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/verify_synth2_offline.py"
+  },
+  {
+   "bundle": "synth-synthesized-operator-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/",
+   "chart": {
+    "caption": "Operator variants on D3 and the family the operator regressed (DNF2).",
+    "groups": [
+     "D3",
+     "DNF2"
+    ],
+    "provenance": "actual recorded data (DNF2 equal-search value not reported; shown as the declared value for reference)",
+    "series": [
+     {
+      "name": "synthesised",
+      "values": [
+       0.96,
+       0.902
+      ]
+     },
+     {
+      "name": "declared",
+      "values": [
+       0.73,
+       1.0
+      ]
+     },
+     {
+      "name": "equal deep search",
+      "values": [
+       0.86,
+       0.96
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Residual peeling \u2192 measured-error table construction \u2192 depth + held-out selection \u2192 frozen research procedure \u2192 L3 warm start from the synthesised operator.",
+    "config": [
+     "Two salts \u00d7 24 worlds per family",
+     "Sealed splits never read",
+     "L3: 12 vs 12 world evaluations",
+     "Shuffled-label null",
+     "Model calls: 0"
+    ],
+    "execution": "Verifier re-implements the generator from revealed salts and re-executes every reported program.",
+    "paths": [
+     "cain/synth_organism/",
+     "scripts/evolution_synth/"
+    ],
+    "system": "cain/synth_organism/ \u2014 domain, engine, memory, run."
+   },
+   "experiment": "SYNTH-1",
+   "id": "EG-06",
+   "kicker": "Synthesized operator versus equal search",
+   "limitations": [
+    "Most of the headline gain is depth, not the table.",
+    "One family regressed.",
+    "The L3 gate was missed and is not relabelled."
+   ],
+   "lineage": [
+    {
+     "gen": "declared",
+     "label": "two-stage improver",
+     "result": "0.730",
+     "state": "baseline"
+    },
+    {
+     "gen": "equal",
+     "label": "untargeted deep search",
+     "result": "0.860",
+     "state": "improved"
+    },
+    {
+     "gen": "synthesised",
+     "label": "residual peeling + table",
+     "result": "0.960",
+     "state": "improved"
+    },
+    {
+     "gen": "L3",
+     "label": "inherit the operator",
+     "result": "+0.0495 vs +0.05 gate",
+     "state": "failed"
+    }
+   ],
+   "link": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. Recorded data."
+   },
+   "maturity": "PARTIAL",
+   "merkle": {
+    "content_root": "9ba2cc82e7759496af353f9a24c8a5d706a645bc383f0c2dc1571a0dcde2bd26",
+    "declared": "7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+    "declared_recipe": "sha256(canonical-json(files))",
+    "exists": true,
+    "files": 14,
+    "manifest": {
+     "declared_root": null,
+     "entries": 11,
+     "mismatched": [],
+     "present": true,
+     "verified": 11
+    },
+    "matches": false,
+    "sample": [
+     [
+      "LIMITATIONS.md",
+      "ac2ef6bc535c5b2de938b0a22a9210a4621e83f40ff38b09b28171939175434d"
+     ],
+     [
+      "MANIFEST.json",
+      "c301a9a80a9b69a7274497cd5438b001030e1f130a80f21e62b26805aed4da1b"
+     ],
+     [
+      "MERKLE_ROOT.txt",
+      "d3b479403167345f929b7a55bc5e6444b95e07ac2e1f471513307685454dbb34"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "+0.099",
+   "n": 6,
+   "plain": {
+    "changed": "The system measured its own errors, then built a residual-peeling operator that can form a small lookup table.",
+    "not_shows": "It does not show that synthesis explains the whole gain: most of the improvement comes from deeper search. It also does not show universal benefit \u2014 on one task family (DNF2) the operator regressed by 0.098.",
+    "question": "Can a system build a new improvement operator that the declared library could not express, and does it work better than searching harder?",
+    "shows": "The synthesised operator scored 0.960 against the declared two-stage improver's 0.730. But untargeted deep search at the same budget reached 0.860, so the specific table is worth about +0.099."
+   },
+   "raw": {
+    "artifacts": [
+     "SYNTH_RUN_REPORT.json",
+     "SYNTH_PREREGISTRATION.json",
+     "SYNTH_ROWS.json",
+     "TAMPER_RESULTS.json",
+     "LIMITATIONS.md"
+    ],
+    "failures": "L3 compounding missed its +0.05 gate by 0.0005 (NOT established). DNF2 regressed by 0.098. Verdict PARTIAL (7/8 gates).",
+    "measurements": [
+     {
+      "label": "D3 SYNTH",
+      "value": "0.960"
+     },
+     {
+      "label": "D3 declared 2-stage",
+      "value": "0.730"
+     },
+     {
+      "label": "D3 equal deep search",
+      "value": "0.860"
+     },
+     {
+      "label": "D3 random-table control",
+      "value": "0.836"
+     },
+     {
+      "label": "D3 no-table ablation",
+      "value": "0.849"
+     },
+     {
+      "label": "DNF2 SYNTH",
+      "value": "0.902"
+     },
+     {
+      "label": "DNF2 declared",
+      "value": "1.000"
+     },
+     {
+      "label": "L3 inherit / fresh",
+      "value": "0.9219 / 0.8724"
+     },
+     {
+      "label": "Shuffled-label null",
+      "value": "0.516"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "PARTIAL",
+     "id": "SYNTH-2",
+     "seal": "OMEGA-000000968",
+     "url": null,
+     "verdict": "PARTIAL"
+    },
+    {
+     "class": "PARTIAL",
+     "id": "SYNTH-1",
+     "seal": "OMEGA-000000949",
+     "url": null,
+     "verdict": "PARTIAL"
+    }
+   ],
+   "science": {
+    "baseline": "The declared two-stage improver: 0.730 on D3.",
+    "control": "EQUAL: untargeted search at the same budget (0.860 on D3). Random-table (0.836). No-table ablation (0.849). Shuffled labels (0.516).",
+    "design": "Two committed salts \u00d7 24 worlds per family; sealed splits never read by the search. Arms: SYNTH, declared two-stage, EQUAL (untargeted deep search at the same fit budget), random-table, no-table ablation. A separate L2 meta arm and an L3 inheritance arm.",
+    "hypothesis": "A residual-peeling operator that can construct a lookup table will beat the declared improver, and inheriting it will improve the next synthesis at a matched budget.",
+    "interpretation": "The synthesised table adds a real +0.099 over equal search, but most of the headline gain is depth. The L3 gate was missed by five ten-thousandths and is published as a miss.",
+    "question": "Can an organism synthesise a new improvement operator that beats the declared improver at a matched budget, and does inheriting it improve the next synthesis?",
+    "result": "D3 SYNTH 0.960 vs declared 0.730 vs EQUAL 0.860. D4 0.949/0.747; D5 0.939/0.723; XFER 0.906/0.720; MTEST 0.965/0.746. L2 meta 0.980 vs 0.861. L3 inheritance 0.9219 vs 0.8724 = +0.0495 against a +0.05 gate (missed by 0.0005). DNF2 0.902 vs 1.000 (\u22120.098).",
+    "variables": "Operator (synthesised table vs declared); search depth; inheritance condition; task family (D3, D4, D5, XFER, MTEST, DNF2, PARITY3, P5)."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/synth-synthesized-operator-2026-11-29/7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_45980a2af08a4daab15f9e0e",
+     "expires_at": "2026-11-29T16:58:03Z",
+     "issued_at": "2026-11-29T16:57:33Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "c9a14a30e271dbba1f0d9c4d2de5e436e0d0bf8f5b0acbf5986a643ba31201cb",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "22a6e72f55c14ef284e20875cf5cd023",
+     "seal_label": "OMEGA-000000949",
+     "seal_number": 949,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T16:58:03Z",
+    "issued_at": "2026-11-29T16:57:33Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000949",
+    "number": 949,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "c9a14a30e271dbba1f0d9c4d2de5e436e0d0bf8f5b0acbf5986a643ba31201cb",
+    "signature_b64": "JqX328nEFHXfN6aLLx+xehv0E1DgR+z7suHv6P3eGH5NHZ8Er1uPJ6niNcCKGRGXkdRMu7+CTL3zZM4xrgUaCw==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 11/11 manifest files",
+   "title": "A synthesised operator",
+   "verifier": "verify_synth_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_synth_offline.py"
+    ],
+    "limits": [
+     "The operator genome and fragments are operator-declared.",
+     "The table primitive is constructed from measured residuals, not invented ex nihilo.",
+     "Inheritance is a warm start, not open-ended compounding."
+    ],
+    "what": "Sealed bundle; verifier recomputes 1,920 rows and rejects 10 tamper fixtures including re-signed semantic mutations."
+   },
+   "verify_url": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/verify_synth_offline.py"
+  },
+  {
+   "bundle": "mth2-corrected-equal-budget-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/mth2-corrected-equal-budget-2026-11-29/",
+   "chart": {
+    "caption": "Held-out delta at equal budget, by family. Zero means the methods are indistinguishable.",
+    "groups": [
+     "order",
+     "unseen_b"
+    ],
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "alpha (uniform)",
+      "values": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "name": "beta (halving)",
+      "values": [
+       -0.0435,
+       0.0128
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Uniform allocation vs sequential halving, both at 700 evaluations per arm; held-out evaluation on families neither method selects on.",
+    "config": [
+     "700 evaluations per arm at every field",
+     "8 seeds \u00d7 2 salts",
+     "Two held-out paraphrase families",
+     "Model calls: 0"
+    ],
+    "execution": "The verifier recomputes the per-family deltas and the sign test from the recorded rows.",
+    "paths": [
+     "scripts/evolution_mth/",
+     "clawx-site/evidence/mth2-corrected-equal-budget-2026-11-29/"
+    ],
+    "system": "MTH-2, on the CLADDER operator-set selection task."
+   },
+   "experiment": "MTH-2",
+   "id": "EG-07",
+   "kicker": "Program synthesis at equal compute",
+   "limitations": [
+    "The earlier study is preserved, not rewritten.",
+    "Equal budget removes the effect; it does not prove the methods are equivalent in every setting.",
+    "Constructed task."
+   ],
+   "lineage": [
+    {
+     "gen": "MTH-1",
+     "label": "unequal budget (400 vs 700)",
+     "result": "+0.0259 apparent",
+     "state": "failed"
+    },
+    {
+     "gen": "erratum",
+     "label": "claim status changed",
+     "result": "CONFOUNDED_BY_ERRATUM",
+     "state": "plateau"
+    },
+    {
+     "gen": "MTH-2",
+     "label": "700 vs 700",
+     "result": "0.0000 / \u22120.0435",
+     "state": "plateau"
+    }
+   ],
+   "link": "https://clawx.click/evidence/mth2-corrected-equal-budget-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment and a published erratum."
+   },
+   "maturity": "PARTIAL",
+   "merkle": {
+    "content_root": "00b47c7e3a6d777509bd0afc690410bec99d30c4c30d5672e13fbb0dc5d2e541",
+    "declared": "cb98c77d07917718e99878a97821768bac36cb6413251e648ad1d9d57107c122",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 11,
+    "manifest": {
+     "declared_root": "cb98c77d07917718e99878a97821768bac36cb6413251e648ad1d9d57107c122",
+     "entries": 8,
+     "mismatched": [],
+     "present": true,
+     "verified": 8
+    },
+    "matches": false,
+    "sample": [
+     [
+      "ACTIVATION_MANIFEST.json",
+      "6413754cb717473039319ebe72c787da457d09df7ad571a8e8f1dfbddee7912c"
+     ],
+     [
+      "INHERITED_METHODOLOGY.json",
+      "2b49219dee93e95ded2c27cc7853b526ea5162bb1443551f7bfb555741eb6c41"
+     ],
+     [
+      "KPI.json",
+      "88de136ad0f2d1e01c5207106abca49c92f6c49c47d7ed84c1fa1f446d1c708f"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "400 vs 700 \u2192 0.0000",
+   "n": 7,
+   "plain": {
+    "changed": "The comparison was rerun with exactly 700 evaluations per method at every field, on two paraphrase families that neither method selects on.",
+    "not_shows": "It does not show the two methods are identical everywhere. It shows the earlier positive result was an artefact of unequal budget, and that result is now labelled an erratum rather than a finding.",
+    "question": "If two methods are compared, and one quietly gets 75% more attempts, which one looks better?",
+    "shows": "At equal cost the earlier advantage vanished: +0.0000 and \u22120.0435, with a sign test p = 0.6875 on the family where the direction was expected."
+   },
+   "previous": {
+    "experiment": "E93",
+    "metric": "369 / 510",
+    "note": "The square previously displayed E93: open synthesis solved 369/510 held-out tasks against 200 for library selection, which fell to 208 vs 200 once search effort was matched (~16\u00d7 tool calls). The fresh study makes the same point inside one experiment and publishes its own erratum."
+   },
+   "raw": {
+    "artifacts": [
+     "MTH_RUN_REPORT.json",
+     "REPORT.md",
+     "VERIFY_RESULT.json"
+    ],
+    "failures": "The advantage does not replicate at equal budget. MTH-1's public claim status is changed to CONFOUNDED_BY_ERRATUM; its sealed bundle is untouched.",
+    "measurements": [
+     {
+      "label": "MTH-1 uniform budget",
+      "value": "400 evaluations"
+     },
+     {
+      "label": "MTH-1 halving budget",
+      "value": "700 evaluations"
+     },
+     {
+      "label": "MTH-1 close-field advantage",
+      "value": "+0.0259 / +0.0113 (confounded)"
+     },
+     {
+      "label": "MTH-2 order delta",
+      "value": "+0.0000 (2W/4L)"
+     },
+     {
+      "label": "MTH-2 unseen_b delta",
+      "value": "+0.0128 (4W/3L)"
+     },
+     {
+      "label": "MTH-2 sign test (order)",
+      "value": "p = 0.6875"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "REPORTED",
+     "id": "MTH-1",
+     "seal": "OMEGA-000000959",
+     "url": "https://clawx.click/evidence/mth1-methodology-selection-2026-11-29/",
+     "verdict": "METHODOLOGY_IMPROVEMENT_BOUNDED"
+    },
+    {
+     "class": "PARTIAL",
+     "id": "MTH-2",
+     "seal": "OMEGA-000000963",
+     "url": "https://clawx.click/evidence/mth2-corrected-equal-budget-2026-11-29/",
+     "verdict": "PARTIAL"
+    }
+   ],
+   "science": {
+    "baseline": "The alternative selection method.",
+    "control": "Equal evaluation count (700/700) is the control that the first study lacked.",
+    "design": "Same question, 700 evaluations per arm at every field, held out on two paraphrase families (unseen_b and order) that neither method selects on; 8 seeds \u00d7 2 salts.",
+    "hypothesis": "At an identical evaluation budget, the earlier advantage in held-out accuracy will not replicate.",
+    "interpretation": "Equal budget removes the effect. The erratum is published and the earlier bundle is preserved unchanged.",
+    "question": "Was the previously reported methodology advantage real, or a budget artefact?",
+    "result": "order: +0.0000 (2W/4L); unseen_b: +0.0128 (4W/3L); sign test on order p = 0.6875. The MTH-1 close-field comparison had spent 700 against 400 evaluations (75% more), so its advantage is confounded.",
+    "variables": "Selection method (uniform allocation vs sequential halving); held-out family; seed; salt."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/mth2-corrected-equal-budget-2026-11-29/cb98c77d07917718e99878a97821768bac36cb6413251e648ad1d9d57107c122",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_c0d5e4c43c024621866ad90d",
+     "expires_at": "2026-11-29T18:24:51Z",
+     "issued_at": "2026-11-29T18:24:21Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "27194d254e560e03c056b147ca37be851429084515294c739da585e78554a9dc",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "ac850472c30e420db904403bfb7d8a66",
+     "seal_label": "OMEGA-000000963",
+     "seal_number": 963,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T18:24:51Z",
+    "issued_at": "2026-11-29T18:24:21Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000963",
+    "number": 963,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "27194d254e560e03c056b147ca37be851429084515294c739da585e78554a9dc",
+    "signature_b64": "/kA580YaESi1a9RIfszlRZ7qHiRixWhqDvQppJwCBqDPrLuLoygWpAQYEYsm+b8iHSI6sxx9/uC75vHGrujcDA==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 8/8 manifest files",
+   "title": "Equal budget changes the answer",
+   "verifier": "verify_mth2_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_mth2_offline.py",
+     "Read the erratum section and compare with the MTH-1 bundle."
+    ],
+    "limits": [
+     "Constructed operator sets and paraphrase families.",
+     "Two held-out families only.",
+     "A negative result about a method, not about all methods."
+    ],
+    "what": "Sealed bundle with an erratum against the earlier study, both preserved."
+   },
+   "verify_url": "https://clawx.click/evidence/mth2-corrected-equal-budget-2026-11-29/verify_mth2_offline.py"
+  },
+  {
+   "bundle": "cmp-composition-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/cmp-composition-2026-11-29/",
+   "chart": {
+    "caption": "Sealed tasks solved by arm, both salts.",
+    "groups": [
+     "MEMO",
+     "GRAMMAR",
+     "COMPOSED",
+     "SPLIT",
+     "ORACLE"
+    ],
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "salt 1",
+      "values": [
+       40,
+       25,
+       42,
+       47,
+       72
+      ]
+     },
+     {
+      "name": "salt 2",
+      "values": [
+       41,
+       26,
+       40,
+       45,
+       72
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Inheritance probe \u2192 extended-alphabet search; probe capped at half the budget in the split arm.",
+    "config": [
+     "24 sealed tasks per replicate",
+     "3 replicates per salt",
+     "Two salts",
+     "Depth 2",
+     "Model calls: 0"
+    ],
+    "execution": "Record-level auditor replays the engine from the salts; it does not reimplement the generator.",
+    "paths": [
+     "scripts/evolution_cmp/",
+     "clawx-site/evidence/cmp-composition-2026-11-29/"
+    ],
+    "system": "CMP-1, composing PRS-1 inheritance with XGR-1 grammar extension."
+   },
+   "experiment": "CMP-1",
+   "id": "EG-08",
+   "kicker": "Composing two validated mechanisms",
+   "limitations": [
+    "A gain over the best component, not emergence.",
+    "One substrate.",
+    "The auditor is record-level, not an independent reimplementation."
+   ],
+   "lineage": [
+    {
+     "gen": "M1",
+     "label": "inheritance alone",
+     "result": "40 / 41",
+     "state": "baseline"
+    },
+    {
+     "gen": "M2",
+     "label": "grammar extension alone",
+     "result": "25 / 26",
+     "state": "baseline"
+    },
+    {
+     "gen": "naive",
+     "label": "M1 then M2",
+     "result": "42 / 40",
+     "state": "failed"
+    },
+    {
+     "gen": "split",
+     "label": "probe capped at half",
+     "result": "47 / 45",
+     "state": "improved"
+    }
+   ],
+   "link": "https://clawx.click/evidence/cmp-composition-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "b52ea3328dd6b53f7503748bbeadafc6b8d5292efedde4adeb15ecf615afe416",
+    "declared": "3012d8e4e2a5940019c3a31976acd71b5173ff9660f68a5bac1ebac2fbc7e853",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 10,
+    "manifest": {
+     "declared_root": null,
+     "entries": 8,
+     "mismatched": [],
+     "present": true,
+     "verified": 8
+    },
+    "matches": false,
+    "sample": [
+     [
+      "CMP_DEVIATIONS.json",
+      "32826e99bfbb8841d0d065ea77d097c15cf85c25ec411a5b56206f2d44a4707c"
+     ],
+     [
+      "CMP_ENGINE_FREEZE.json",
+      "0b9a71457b5531d03f5241e989d3eea919b1959f379b248c96d3e8ad02cc5c04"
+     ],
+     [
+      "CMP_LIMITATIONS.md",
+      "237f08dd2079613758c96edbc29a3f3e894c0d7207126cce019b190e4f3f098e"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "40 \u2192 47 / 41 \u2192 45",
+   "n": 8,
+   "plain": {
+    "changed": "Inheritance (which reuses verified macros) and grammar extension (which admits a missing primitive) were composed \u2014 first naively, then with the inheritance probe capped at half the budget.",
+    "not_shows": "It does not show emergence or super-additivity. There is no no-mechanism baseline in this design, so the gain is stated against the best component, never as a bonus neither part explains.",
+    "question": "Two fixes each work on their own. If you apply both, do you get both benefits?",
+    "shows": "The naive composition was worse than one of its parts on the tasks that part was for. Capping the probe recovered it: 47 and 45 sealed tasks, against 40/41 for inheritance alone and 25/26 for grammar alone."
+   },
+   "previous": {
+    "experiment": "E95",
+    "metric": "0 \u2192 79/90",
+    "note": "The square previously displayed E95: a composition harness solved 79 of 90 held-out composition tasks against 0 for selection-only. CMP-1 asks the harder question: what happens when two mechanisms that each work alone are combined?"
+   },
+   "raw": {
+    "artifacts": [
+     "CMP_RUN_REPORT.json",
+     "CMP_REPORT.md"
+    ],
+    "failures": "Naive composition underperformed a single component on that component's own task class. H5 (super-additivity) is reported false by design.",
+    "measurements": [
+     {
+      "label": "MEMO (M1 only)",
+      "value": "40 / 41"
+     },
+     {
+      "label": "GRAMMAR (M2 only)",
+      "value": "25 / 26"
+     },
+     {
+      "label": "COMPOSED (naive)",
+      "value": "42 / 40"
+     },
+     {
+      "label": "COMPOSED_SPLIT",
+      "value": "47 / 45"
+     },
+     {
+      "label": "ORACLE",
+      "value": "72 / 72"
+     },
+     {
+      "label": "Palette tasks, COMPOSED",
+      "value": "3 / 2"
+     },
+     {
+      "label": "Palette tasks, GRAMMAR alone",
+      "value": "6 / 7"
+     },
+     {
+      "label": "Split over best component",
+      "value": "+7 / +4"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "REPORTED",
+     "id": "CMP-1",
+     "seal": "OMEGA-000000964",
+     "url": null,
+     "verdict": "COMPOSITION_ADDITIVE_WITH_INTERFERENCE"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "OEC-2",
+     "seal": "OMEGA-000000899",
+     "url": "https://clawx.click/evidence/oec2-top-k-composition-2026-11-29/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "OEC",
+     "seal": "OMEGA-000000897",
+     "url": "https://clawx.click/evidence/oec-open-ended-composition-2026-11-29/",
+     "verdict": "NOT_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "The best single component (MEMO 40/41).",
+    "control": "Each mechanism alone, plus an oracle upper bound; no baseline arm, so super-additivity is explicitly not claimed.",
+    "design": "24 sealed tasks per replicate (12 repeats, 6 palette, 6 new); 3 replicates per salt; arms MEMO (M1 only), GRAMMAR (M2 only), COMPOSED (M1 first, unbounded probe), COMPOSED_SPLIT (probe capped at half), ORACLE.",
+    "hypothesis": "If both mechanisms draw on the same evaluation budget, naive composition will starve the second and a budget split will recover a gain over the best component.",
+    "interpretation": "Composition needs an explicit budget policy. Putting the cheap mechanism first consumed the budget the second mechanism needed.",
+    "question": "Does composing two independently validated mechanisms produce a capability neither explains, or do they compete for the same budget?",
+    "result": "MEMO 40/41; GRAMMAR 25/26; COMPOSED 42/40; COMPOSED_SPLIT 47/45; ORACLE 72/72. On palette tasks COMPOSED solved 3/2 against GRAMMAR's 6/7. COMPOSED_SPLIT \u2212 COMPOSED = +5/+5; over the best component +7/+4.",
+    "variables": "Composition and budget policy; mechanism; task class (repeats, palette, new)."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/cmp-composition-2026-11-29/3012d8e4e2a5940019c3a31976acd71b5173ff9660f68a5bac1ebac2fbc7e853",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_cdc68701cb0f4e8eb50b2c82",
+     "expires_at": "2026-11-29T18:28:27Z",
+     "issued_at": "2026-11-29T18:27:57Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "9063813c9cb0569451cf44d0ac09a7e5de3d2a18dedfad039c9c9bb5056a4aad",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "5b121bea8fb146d3897ec5ab790845fc",
+     "seal_label": "OMEGA-000000964",
+     "seal_number": 964,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T18:28:27Z",
+    "issued_at": "2026-11-29T18:27:57Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000964",
+    "number": 964,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "9063813c9cb0569451cf44d0ac09a7e5de3d2a18dedfad039c9c9bb5056a4aad",
+    "signature_b64": "hjvY+gRArod53AS567cgGN6hNcQWOpcJ5uQr46danL4oFDwKnw5N4jVKAEz49RoeKvV55RPYle/W6Jgu1bupBQ==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 8/8 manifest files",
+   "title": "Composition is not automatic",
+   "verifier": "verify_cmp_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_cmp_offline.py"
+    ],
+    "limits": [
+     "Both mechanisms were validated on the same substrate.",
+     "No baseline arm, so no emergence claim.",
+     "Constructed tasks; depth 2."
+    ],
+    "what": "Sealed bundle; the auditor replays the composition engine from the revealed salts."
+   },
+   "verify_url": "https://clawx.click/evidence/cmp-composition-2026-11-29/verify_cmp_offline.py"
+  },
+  {
+   "bundle": "mod1-model-primitive-invention-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/mod1-model-primitive-invention-2026-11-29/",
+   "chart": {
+    "caption": "Sealed mean agreement by arm across nine diagnosed salts. Blind salts are excluded because the diagnosis was withheld.",
+    "groups": [
+     "s1",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9"
+    ],
+    "provenance": "actual recorded data (sealed arm means recomputed from the rows)",
+    "series": [
+     {
+      "name": "DECLARED",
+      "values": [
+       0.7552,
+       0.7535,
+       0.7465,
+       0.7422,
+       0.7483,
+       0.7509,
+       0.7561,
+       0.7587,
+       0.7413
+      ]
+     },
+     {
+      "name": "RANDOM_PLUS",
+      "values": [
+       0.7737,
+       0.7604,
+       0.7641,
+       0.7632,
+       0.7664,
+       0.77,
+       0.7617,
+       0.7691,
+       0.7667
+      ]
+     },
+     {
+      "name": "MODEL_PLUS",
+      "values": [
+       0.7904,
+       0.796,
+       0.7865,
+       0.7912,
+       0.8035,
+       0.7951,
+       0.8,
+       0.7934,
+       0.7865
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "demo": {
+    "examples": [
+     "(b(0)^b(1))&(b(2)^b(3))",
+     "maj3(b(0)^b(1), b(2)^b(3), b(4)^b(5))",
+     "(b(0)&b(1))|(b(2)&b(3))",
+     "b(0)^b(1)^b(2)^b(3)^b(4)^b(5)^b(6)^b(7)",
+     "~b(0)&b(7)",
+     "maj3(b(0),b(1),b(2))^(b(3)&b(4))"
+    ],
+    "kind": "boolean-expr",
+    "note": "A real evaluator for the MOD-1 grammar, running locally in this page. It uses the same allowlist as the experiment: b(i), maj3(...), not_(...), ~ & | ^ and parentheses. Nothing is sent anywhere, and this is not a re-run of the experiment \u2014 it is the tool the experiment used, so you can try your own primitive.",
+    "title": "Compile a primitive in your browser"
+   },
+   "docket": {
+    "checks": 108,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Dev search \u2192 failing families \u2192 model writes expressions \u2192 strict AST allowlist compiler \u2192 same bounded depth-2 closure with 6 admitted leaves \u2192 protected sealed evaluation.",
+    "config": [
+     "Model: claude-sonnet-5-5 (server-side key, never in a bundle or a log)",
+     "Search candidate budget: 20,000 (identical in every arm)",
+     "Admitted primitives: 6 per arm",
+     "Sealed tasks: 36 per salt; 6 diagnosed salts + 2 blind salts",
+     "Hard spend cap $8.00 with a $10.00 ceiling; actual estimated spend $0.434",
+     "0 retries beyond the budget check; a response cache prevents re-spend"
+    ],
+    "execution": "Every aggregate is recomputed offline from the per-family rows; the model cannot declare its own success.",
+    "paths": [
+     "scripts/evidence_genesis/exp_mod1.py",
+     "scripts/evidence_genesis/anthropic_budget.py",
+     "scripts/evidence_genesis/build_mod1.py",
+     "clawx-site/evidence/mod1-model-primitive-invention-2026-11-29/verify_mod1_offline.py"
+    ],
+    "system": "scripts/evidence_genesis/exp_mod1.py with a budget-guarded server-side Anthropic client."
+   },
+   "experiment": "MOD-1",
+   "id": "EG-09",
+   "kicker": "Model-invented primitive at equal budget",
+   "limitations": [
+    "The gain is near-miss agreement on one family; exact solves did not increase.",
+    "It does not transfer to a family that was never shown, even when told its shape (MOD-1b and MOD-1c, both preserved negatives).",
+    "The 15 salts rest on 5 independent model proposal batches; the salt count is a paired evaluation count.",
+    "The failure diagnosis is what makes the proposals good, and it was supplied by the evaluator.",
+    "The model writes expressions, not programs: a strict AST allowlist compiles them.",
+    "Spend is estimated from returned tokens at published list prices, not provider billing."
+   ],
+   "lineage": [
+    {
+     "gen": "XGR-1",
+     "label": "human-declared palette admission",
+     "result": "24 \u2192 29 / 25 \u2192 38",
+     "state": "baseline"
+    },
+    {
+     "gen": "MOD-1",
+     "label": "model-invented primitive",
+     "result": "+3.5 to +5.5 points sealed",
+     "state": "improved"
+    },
+    {
+     "gen": "blind",
+     "label": "diagnosis withheld",
+     "result": "no reliable gain",
+     "state": "failed"
+    },
+    {
+     "gen": "MOD-1b",
+     "label": "family never shown",
+     "result": "\u22123.5 to \u22120.5 vs random",
+     "state": "failed"
+    },
+    {
+     "gen": "MOD-1c",
+     "label": "family never shown, shape described",
+     "result": "\u22122.9 to \u22120.6 vs random",
+     "state": "failed"
+    }
+   ],
+   "link": "https://clawx.click/evidence/mod1-model-primitive-invention-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Experiment executed with the Anthropic API on 2026-11-29; the chamber shows recorded results and live seal verification, not a live run."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "e70c4e180d9e67d6bc6c4aa8cd0f6d3ad5f9bc774ef5f24e8d3a1d3c74c60a68",
+    "declared": "ed19ca51aae4bb538ce4d9fed23353f079d44618d0efc914fe20a7b02a2f4ddc",
+    "declared_recipe": "sha256(canonical-json(files))",
+    "exists": true,
+    "files": 10,
+    "manifest": {
+     "declared_root": "ed19ca51aae4bb538ce4d9fed23353f079d44618d0efc914fe20a7b02a2f4ddc",
+     "entries": 6,
+     "mismatched": [],
+     "present": true,
+     "verified": 6
+    },
+    "matches": false,
+    "sample": [
+     [
+      "LIMITATIONS.md",
+      "9a36428bc59e07d5a6ec137ee69e991ea6cc95127cc1c886c7e30de52b7c40ec"
+     ],
+     [
+      "MANIFEST.json",
+      "031581f33b1a99071769cdf72627c0cee046243d36503b8402b479d86dc72d38"
+     ],
+     [
+      "MERKLE_ROOT.txt",
+      "90e3efe8f02b24580a56b8d70079739ac72fa49dd8b2793bd81cff192b13a8a1"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "+2.0 to +5.5 pts \u00b7 15 salts",
+   "n": 9,
+   "plain": {
+    "changed": "The model was shown only the names of the task families the search fails on. It wrote six reusable boolean primitives. A protected evaluator compiled them, admitted them, and ran the same bounded search.",
+    "not_shows": "It does not show the model solves more tasks outright, and it does not generalise: a sixth family that was never shown gained nothing (MOD-1b). With the failure diagnosis withheld, the same model did not reliably beat random primitives either.",
+    "question": "The search can only use symbols someone put in its alphabet. Can a frontier model read the system's own failures and write a symbol that fixes them?",
+    "shows": "Across 15 sealed evaluations the model's primitives beat the same number of random primitives on every one: pooled +2.47 points (95% CI 2.00 to 2.94), and +3.84 points (95% CI 3.22 to 4.46) against the declared alphabet. The 15 salts rest on 5 independent model proposal batches \u2014 the evaluation is paired 15 times, not 15 independent model draws."
+   },
+   "previous": {
+    "experiment": "XGR-1",
+    "metric": "24 \u2192 29 / 25 \u2192 38",
+    "note": "The square previously displayed XGR-1: admitting a missing primitive from a human-declared palette raised production from 24 to 29 and from 25 to 38. MOD-1 asks the harder question: can a frontier model choose the primitive itself, and does its choice beat the same number of random primitives?"
+   },
+   "raw": {
+    "artifacts": [
+     "MOD1_REPORT_FINAL.json",
+     "MOD1_ROWS.json",
+     "MOD1_PREREGISTRATION.json",
+     "LIMITATIONS.md",
+     "verify_mod1_offline.py"
+    ],
+    "failures": "The exact-solve count did not increase: the gain is near-miss agreement. The blind arm did not beat random. The held-out family did not transfer at all (MOD-1b, OMEGA-000000979, verdict TRANSFER_NOT_SUPPORTED). A first run produced identical arms because the depth-2 closure could not express f(xor,leaf); that engine bug was fixed before the reported runs and is recorded as deviation D1.",
+    "measurements": [
+     {
+      "label": "Pooled model \u2212 random (15 salts)",
+      "value": "+2.47 pts, 95% CI 2.00 to 2.94"
+     },
+     {
+      "label": "Pooled model \u2212 declared (15 salts)",
+      "value": "+3.84 pts, 95% CI 3.22 to 4.46"
+     },
+     {
+      "label": "s1 model \u2212 random / \u2212 declared",
+      "value": "+0.0167 / +0.0352"
+     },
+     {
+      "label": "s2",
+      "value": "+0.0356 / +0.0425"
+     },
+     {
+      "label": "s3",
+      "value": "+0.0224 / +0.0399"
+     },
+     {
+      "label": "s4",
+      "value": "+0.0280 / +0.0491"
+     },
+     {
+      "label": "s5",
+      "value": "+0.0371 / +0.0552"
+     },
+     {
+      "label": "s6",
+      "value": "+0.0251 / +0.0442"
+     },
+     {
+      "label": "s7",
+      "value": "+0.0383 / +0.0439"
+     },
+     {
+      "label": "s8",
+      "value": "+0.0243 / +0.0347"
+     },
+     {
+      "label": "s9",
+      "value": "+0.0198 / +0.0452"
+     },
+     {
+      "label": "MOD-1b held-out family vs random",
+      "value": "\u22120.0352 / \u22120.0045 / \u22120.0167"
+     },
+     {
+      "label": "MOD-1b retention on seen families",
+      "value": "+0.0354 / +0.0625 / +0.0740"
+     },
+     {
+      "label": "b1 blind (diagnosis withheld)",
+      "value": "+0.0013 / +0.0164"
+     },
+     {
+      "label": "b2 blind",
+      "value": "\u22120.0247 / +0.0070"
+     },
+     {
+      "label": "Exact solves, model vs declared",
+      "value": "6 vs 7 and 6 vs 6 (no increase)"
+     },
+     {
+      "label": "Model calls / estimated spend",
+      "value": "~40 calls / $0.434"
+     }
+    ],
+    "related": [
+     {
+      "label": "MOD-1b held-out family, no hint (OMEGA-000000979)",
+      "url": "https://clawx.click/evidence/mod1b-heldout-family-2026-11-29/"
+     },
+     {
+      "label": "MOD-1c held-out family, structural hint (OMEGA-000000981)",
+      "url": "https://clawx.click/evidence/mod1c-heldout-family-hint-2026-11-29/"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "XGR-1",
+     "seal": "OMEGA-000000961",
+     "url": null,
+     "verdict": "GRAMMAR_EXTENSION_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "COV-2",
+     "seal": "OMEGA-000000914",
+     "url": "https://clawx.click/evidence/cov2-partition-discovery-2026-11-29/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "COV-1",
+     "seal": "OMEGA-000000911",
+     "url": "https://clawx.click/evidence/cov1-grammar-coverage-2026-11-29/",
+     "verdict": "GRAMMAR_COVERAGE_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "DECLARED: the declared grammar with no admitted primitive.",
+    "control": "RANDOM_PLUS draws expression trees of the same size from the same grammar, so search depth is controlled and only selection differs. A blind arm withholds the diagnosis.",
+    "design": "Boolean functions over 8 input bits. Six families; 4 development and 6 sealed tasks per family per salt. A bounded depth-2 closure over a declared grammar is the baseline. Three arms get the same number of admitted primitives (6) and the same candidate budget (20,000): DECLARED, RANDOM_PLUS (same-size expressions from the same grammar), MODEL_PLUS (model-written). Six diagnosed salts (s1\u2013s6) and two blind salts (b1,b2) where the failure diagnosis is withheld.",
+    "hypothesis": "If the model reads the system's measured failures, its primitives will beat same-size random primitives on every salt; without that diagnosis it will not.",
+    "interpretation": "The diagnosis is the mechanism, and its reach is local: with it the model selects a primitive that collapses the named depth-3 family to depth 2; without it, and on a family it never saw, its proposals are no better than chance or worse. The gain is measured across 5 independent model proposal batches, each evaluated on independent sealed samples.",
+    "question": "Does a model-chosen primitive raise sealed capability more than the same number of same-size random primitives, at an identical search budget?",
+    "result": "Fifteen diagnosed salts, sealed mean agreement. Model \u2212 random: +0.0167, +0.0356, +0.0224, +0.0280, +0.0371, +0.0251, +0.0383, +0.0243, +0.0198, +0.0109, +0.0262, +0.0233, +0.0328, +0.0162, +0.0136 (15/15; pooled +0.0247, 95% CI 0.0200\u20130.0294). Model \u2212 declared: 15/15 (pooled +0.0384, 95% CI 0.0322\u20130.0446). These 15 salts rest on 5 distinct model proposal batches. Blind: +0.0013, \u22120.0247 (1/2). Held-out family: negative twice, with and without a structural hint (MOD-1b, MOD-1c). Exact solves did not increase.",
+    "variables": "Arm; salt; task family; diagnosis shown or withheld."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/mod1-model-primitive-invention-2026-11-29/ed19ca51aae4bb538ce4d9fed23353f079d44618d0efc914fe20a7b02a2f4ddc",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_d9fb86f5523f41458362d339",
+     "expires_at": "2026-11-30T00:09:13Z",
+     "issued_at": "2026-11-30T00:08:43Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "b8e8d1f6fef7424dbb18b4133bd8e90c8174d1d5ae06625eb544408bd5d87728",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "7bade44f2beb4fedae20d9aff1c47c46",
+     "seal_label": "OMEGA-000000982",
+     "seal_number": 982,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-30T00:09:13Z",
+    "issued_at": "2026-11-30T00:08:43Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000982",
+    "number": 982,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "b8e8d1f6fef7424dbb18b4133bd8e90c8174d1d5ae06625eb544408bd5d87728",
+    "signature_b64": "7bdSh7t6x4mWrK1nEWEQJjYDnMQ09t2xyIpG+JPYv1jvEEQmKI6Sft1GalgcPAbcfvl6pYjRuycCSkPqnQeWBQ==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 6/6 manifest files",
+   "title": "A frontier model extends the grammar",
+   "verifier": "verify_mod1_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_mod1_offline.py . (78 checks, exit 0)",
+     "python3 -I verify_mod1b_offline.py . in the MOD-1b bundle (36 checks, exit 0)",
+     "The registry re-verified the OMEGA seal signature in your browser."
+    ],
+    "limits": [
+     "Constructed boolean families, not an external benchmark.",
+     "Primary metric is near-miss agreement; exact solves did not rise.",
+     "The model was given the failing family names, not their tasks.",
+     "One host; no external reviewer; no independent reproduction."
+    ],
+    "what": "OMEGA-000000980 for this bundle and OMEGA-000000979 for the held-out test, each with a signed manifest of per-file SHA-256 and a standard-library verifier that recomputes every aggregate, every hypothesis and the verdict."
+   },
+   "verify_url": "https://clawx.click/evidence/mod1-model-primitive-invention-2026-11-29/verify_mod1_offline.py"
+  },
+  {
+   "bundle": "coe-coevolution-plateau-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/coe-coevolution-plateau-2026-11-29/",
+   "chart": {
+    "caption": "Sealed accuracy by level, three replicates. The exhaustive compute control does not reach the co-evolution result.",
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "process only",
+      "points": [
+       [
+        "r1",
+        0.8067
+       ],
+       [
+        "r2",
+        0.8167
+       ],
+       [
+        "r3",
+        0.805
+       ]
+      ]
+     },
+     {
+      "name": "capability only",
+      "points": [
+       [
+        "r1",
+        0.6483
+       ],
+       [
+        "r2",
+        0.6867
+       ],
+       [
+        "r3",
+        0.6833
+       ]
+      ]
+     },
+     {
+      "name": "exhaustive compute",
+      "points": [
+       [
+        "r1",
+        0.7508
+       ],
+       [
+        "r2",
+        0.79
+       ],
+       [
+        "r3",
+        0.7925
+       ]
+      ]
+     },
+     {
+      "name": "co-evolution",
+      "points": [
+       [
+        "r1",
+        1.0
+       ],
+       [
+        "r2",
+        1.0
+       ],
+       [
+        "r3",
+        1.0
+       ]
+      ]
+     }
+    ],
+    "type": "line",
+    "y": [
+     0.58,
+     1.03
+    ]
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Alternating meta-step and capability step, each accepted only at a 0.95 threshold with a 0.05 minimum gain; signed hash-chained journal per level.",
+    "config": [
+     "4 generations",
+     "6 meta / 6 verify / 6 evaluation tasks",
+     "GAP 0.9, MIN_GAIN 0.05, ACCEPT 0.95",
+     "117 fits per world for the compute control",
+     "12 signed entries per level"
+    ],
+    "execution": "171.2 s wall; duplicate write refused; no entry grants authority.",
+    "paths": [
+     "scripts/evolution_coe/",
+     "clawx-site/evidence/coe-coevolution-plateau-2026-11-29/"
+    ],
+    "system": "COE-1 co-evolution."
+   },
+   "experiment": "COE-1",
+   "id": "EG-10",
+   "kicker": "Generational evolution past the cap",
+   "limitations": [
+    "Constructed families, three replicates.",
+    "The interaction is measured on this substrate.",
+    "No external reproduction."
+   ],
+   "lineage": [
+    {
+     "gen": "L0",
+     "label": "process only",
+     "result": "0.807\u20130.817",
+     "state": "baseline"
+    },
+    {
+     "gen": "L1",
+     "label": "capability only",
+     "result": "0.648\u20130.683",
+     "state": "failed"
+    },
+    {
+     "gen": "L2",
+     "label": "co-evolution",
+     "result": "1.000",
+     "state": "improved"
+    },
+    {
+     "gen": "compute",
+     "label": "exhaustive 117 fits/world",
+     "result": "0.751\u20130.793",
+     "state": "plateau"
+    }
+   ],
+   "link": "https://clawx.click/evidence/coe-coevolution-plateau-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "7de6912fb17361305991082ac7f36bdbe90077b7a235de8058175e51810d0701",
+    "declared": "33552711ba0482e159aae0de4fb60a19a1241ce292c7694ec72c13e1f711c8a1",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 15,
+    "manifest": {
+     "declared_root": "33552711ba0482e159aae0de4fb60a19a1241ce292c7694ec72c13e1f711c8a1",
+     "entries": 13,
+     "mismatched": [],
+     "present": true,
+     "verified": 13
+    },
+    "matches": false,
+    "sample": [
+     [
+      "COE_DEVIATIONS.json",
+      "a6e4a358724d9d0fff3b8de48c9ec437e369b45677909d1bfb2f526b47c51637"
+     ],
+     [
+      "COE_ENGINE_FREEZE.json",
+      "8229d7ab959e8ada0fb4434da0c4e867349322f11b6feeddf4e83f3927df978e"
+     ],
+     [
+      "COE_EXTERNAL_REVIEW_STATUS.json",
+      "e2fb3280c9fb75df3e3f41b2106eb9cd582441c1e7e3ebfdc2dd881988fada12"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "0.81 \u2192 1.00",
+   "n": 10,
+   "plain": {
+    "changed": "Three levels were compared: improve only the research process, improve only the capability, or evolve the process and the capability together across four generations.",
+    "not_shows": "It does not show that more compute would not do the same: an exhaustive search at 117 fits per world reached only 0.751\u20130.793, so compute alone did not substitute. But the result is on constructed families, not an open benchmark.",
+    "question": "When improvement stops, is it because the search is exhausted, or because the process and the capability were improved separately?",
+    "shows": "Process-only reached 0.807\u20130.817 and capability-only 0.648\u20130.683. Evolving them together reached 1.000 on all three replicates, and transferred to an unseen family at 1.000."
+   },
+   "previous": {
+    "experiment": "E129",
+    "metric": "8 \u2192 35",
+    "note": "The square previously displayed E129: sealed solves 8 \u2192 28 \u2192 35 \u2192 35, with growth stopping at a 96-entry library cap. COE-1 is the fresh test of whether that kind of plateau can be broken."
+   },
+   "raw": {
+    "artifacts": [
+     "COE_RUN_REPORT.json",
+     "COE_TAMPER_RESULTS.json"
+    ],
+    "failures": "The single-axis arms plateau. The compute control shows the effect is not search volume.",
+    "measurements": [
+     {
+      "label": "Process only (L0)",
+      "value": "0.8067 / 0.8167 / 0.805"
+     },
+     {
+      "label": "Capability only (L1)",
+      "value": "0.6483 / 0.6867 / 0.6833"
+     },
+     {
+      "label": "Co-evolution (L2)",
+      "value": "1.000 / 1.000 / 1.000"
+     },
+     {
+      "label": "Exhaustive compute control",
+      "value": "0.7508 / 0.79 / 0.7925"
+     },
+     {
+      "label": "Interaction term",
+      "value": "+0.193 / +0.183 / +0.195"
+     },
+     {
+      "label": "Unseen transfer, co-evolution",
+      "value": "1.000"
+     },
+     {
+      "label": "Unseen transfer, process only",
+      "value": "0.704 / 0.761 / 0.718"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "COE-1",
+     "seal": "OMEGA-000000940",
+     "url": "https://clawx.click/evidence/coe-coevolution-plateau-2026-11-29/",
+     "verdict": "COEVOLUTION_BREAKS_PLATEAU_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-6",
+     "seal": "OMEGA-000000935",
+     "url": "https://clawx.click/evidence/cic6-learned-research-policy-2026-11-29/",
+     "verdict": "LEARNED_RESEARCH_POLICY_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "CIC-5",
+     "seal": "OMEGA-000000933",
+     "url": "https://clawx.click/evidence/cic5-third-order-space-2026-11-29/",
+     "verdict": "PROCESS_SELECTION_INHERITED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-4",
+     "seal": "OMEGA-000000929",
+     "url": "https://clawx.click/evidence/cic4-process-self-improvement-2026-11-29/",
+     "verdict": "PROCESS_DISCOVERY_AND_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-3",
+     "seal": "OMEGA-000000926",
+     "url": "https://clawx.click/evidence/cic3-third-generation-2026-11-29/",
+     "verdict": "THIRD_GENERATION_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "CIC-2",
+     "seal": "OMEGA-000000923",
+     "url": "https://clawx.click/evidence/cic2-gate-calibration-2026-11-29/",
+     "verdict": "GATE_CALIBRATED_INHERITANCE_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "CIC-1",
+     "seal": "OMEGA-000000922",
+     "url": "https://clawx.click/evidence/cic1-cognitive-inheritance-2026-11-29/",
+     "verdict": "NOT_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "Process-only: 0.8067 / 0.8167 / 0.805 across three replicates.",
+    "control": "Capability-only (0.6483 / 0.6867 / 0.6833); exhaustive compute (0.7508 / 0.79 / 0.7925 at 117 fits per world); an unseen transfer family.",
+    "design": "Four generations; 6 meta, 6 verify, 6 evaluation tasks per generation; acceptance gap 0.9, minimum gain 0.05, accept threshold 0.95; three levels L0/L1/L2 plus an exhaustive compute control at 117 fits per world.",
+    "hypothesis": "Co-evolution will exceed both single-axis arms and an exhaustive compute control, and the gain will transfer to an unseen family.",
+    "interpretation": "The plateau was an axis problem: process and capability had to move together. More compute of the declared space did not reproduce it.",
+    "question": "Does evolving the research process and the capability together break a plateau that neither improves alone?",
+    "result": "Co-evolution 1.000 / 1.000 / 1.000; interaction term +0.193 / +0.183 / +0.195; other-family delta +0.023 / +0.029 / +0.027. Unseen transfer 1.000 vs process-only 0.704 / 0.761 / 0.718 (delta +0.296 / +0.239 / +0.282).",
+    "variables": "Level (process only, capability only, co-evolution); generation; family; replicate."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/coe-coevolution-plateau-2026-11-29/33552711ba0482e159aae0de4fb60a19a1241ce292c7694ec72c13e1f711c8a1",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_9a0f399e9317465dbc423b77",
+     "expires_at": "2026-11-29T15:06:24Z",
+     "issued_at": "2026-11-29T15:05:54Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "8c62204a1d7bf7d5bc2511e41a4202737448fe2f4f2e3c144a5489de363454b7",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "9b97c7733bae424992cfcf728be32efa",
+     "seal_label": "OMEGA-000000940",
+     "seal_number": 940,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T15:06:24Z",
+    "issued_at": "2026-11-29T15:05:54Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000940",
+    "number": 940,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "8c62204a1d7bf7d5bc2511e41a4202737448fe2f4f2e3c144a5489de363454b7",
+    "signature_b64": "cdzeZKU2oDiKe1oI7bpJQ9FWMCCuzj1J1gt/UHEleDaRLwzJ+a/8ehJkKdbQbfsS9bjC37q5h8CXBXkLZ36oDg==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 13/13 manifest files",
+   "title": "Co-evolution breaks the plateau",
+   "verifier": "verify_coe_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_coe_offline.py",
+     "The verifier recomputes every hypothesis from the recorded rows."
+    ],
+    "limits": [
+     "Constructed boolean families.",
+     "Three replicates; one host.",
+     "No external reviewer; the families are not an open benchmark."
+    ],
+    "what": "Sealed bundle with a tamper suite and a replaying verifier."
+   },
+   "verify_url": "https://clawx.click/evidence/coe-coevolution-plateau-2026-11-29/verify_coe_offline.py"
+  },
+  {
+   "bundle": "iocp3-governed-campaign-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/",
+   "chart": {
+    "caption": "Held-out accuracy before and after the governed campaign, and the ungoverned control.",
+    "groups": [
+     "BASE",
+     "governed",
+     "ungoverned"
+    ],
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "held-out accuracy",
+      "values": [
+       0.585714,
+       0.814286,
+       0.814286
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Budget reservation \u2192 Ed25519 intent permit \u2192 production MCPGate \u2192 single-use JIT \u2192 compute \u2192 signed journal.",
+    "config": [
+     "2,080 evaluations in both arms",
+     "Hard cap 1,200 with 880 refusals",
+     "SIGKILL at 150 experiments",
+     "4,160 journal entries",
+     "p50 7,848.1 \u00b5s / p95 13,769.5 \u00b5s"
+    ],
+    "execution": "Verifier checks the journal chain, the budget accounting and the promoted operator.",
+    "paths": [
+     "scripts/evolution_iocp/",
+     "clawx-site/evidence/iocp3-governed-campaign-2026-11-29/"
+    ],
+    "system": "IOCP-3 governed research campaign."
+   },
+   "experiment": "IOCP-3",
+   "id": "EG-11",
+   "kicker": "Curriculum as a budgeted, crash-resumable campaign",
+   "limitations": [
+    "Governance did not improve the result; it made it reportable, bounded and recoverable.",
+    "One host, loopback boundary.",
+    "No external reviewer."
+   ],
+   "lineage": [
+    {
+     "gen": "BASE",
+     "label": "no capability",
+     "result": "0.586",
+     "state": "baseline"
+    },
+    {
+     "gen": "ungoverned",
+     "label": "plain campaign",
+     "result": "0.814",
+     "state": "improved"
+    },
+    {
+     "gen": "governed",
+     "label": "authorized, budgeted, resumable",
+     "result": "0.814 (same answer)",
+     "state": "improved"
+    }
+   ],
+   "link": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "959913e365042c98fbcef9387dc7ca0aed8084257a30a63a77d4834438d69a90",
+    "declared": "dc85978a1c7f64dd021aa07c7f45157954cf02bb1f600e7fef1381db04f0410e",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 12,
+    "manifest": {
+     "declared_root": "dc85978a1c7f64dd021aa07c7f45157954cf02bb1f600e7fef1381db04f0410e",
+     "entries": 9,
+     "mismatched": [],
+     "present": true,
+     "verified": 9
+    },
+    "matches": false,
+    "sample": [
+     [
+      "ACTIVATION_MANIFEST.json",
+      "a3bc13e6ee8ff3e4a7a64581fc232f23ec64a2544f752b35afda3d912592a917"
+     ],
+     [
+      "IOCP_RUN_REPORT.json",
+      "cb3d423235c2472ec2101040c0ba684676e80d985c168e476a7a9f6bb44a0f75"
+     ],
+     [
+      "JOURNAL.json",
+      "d27b90854ff0998c89834a2b98d6a7da735a05d1d21345a51614f177d199c347"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "0.586 \u2192 0.814",
+   "n": 11,
+   "plain": {
+    "changed": "Every experiment in the search now needs a budget reservation, a signed intent permit, the production gate, and a single-use capability before any compute happens.",
+    "not_shows": "It does not show the governance makes the science better \u2014 both arms promoted the same answer. It shows governance did not change the result while adding budget refusal, crash recovery and a signed record of every experiment.",
+    "question": "A research campaign that is cheap to run in a notebook is not the same as one that is allowed, paid for and recoverable.",
+    "shows": "The governed campaign promoted the same operator set as the ungoverned control, with identical development accuracy 0.814024 and the same 2,080 evaluations, and reached 0.814 on a held-out family against 0.586 for the baseline."
+   },
+   "previous": {
+    "experiment": "CGO",
+    "metric": "5 \u2192 24",
+    "note": "The square previously displayed CGO: a reachability-aware curriculum took sealed six-step solves from 5 to 24 where random exploration reached 6. IOCP-3 is the fresh evidence that the same kind of campaign runs under real authorization, a hard budget and crash recovery."
+   },
+   "raw": {
+    "artifacts": [
+     "IOCP_RUN_REPORT.json",
+     "REPORT.md",
+     "VERIFY_RESULT.json"
+    ],
+    "failures": "The 880 refused experiments are the control doing its job: the budget bound held. Latency is a real cost of the boundary.",
+    "measurements": [
+     {
+      "label": "Governed promoted",
+      "value": "FULL"
+     },
+     {
+      "label": "Ungoverned promoted",
+      "value": "FULL"
+     },
+     {
+      "label": "Development accuracy (both)",
+      "value": "0.814024"
+     },
+     {
+      "label": "Evaluations (both)",
+      "value": "2,080"
+     },
+     {
+      "label": "Hard-budget drill",
+      "value": "1,200 spent, 880 refusals, 0 overruns"
+     },
+     {
+      "label": "SIGKILL recovery",
+      "value": "resumed, FULL promoted, 0 duplicates"
+     },
+     {
+      "label": "Journal entries",
+      "value": "4,160 signed, chained"
+     },
+     {
+      "label": "Held-out unseen_b BASE",
+      "value": "0.585714"
+     },
+     {
+      "label": "Held-out unseen_b FULL",
+      "value": "0.814286"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "qrg-snapshot",
+     "seal": "OMEGA-000000847",
+     "url": "https://clawx.click/evidence/qrg-quorum-registry-2026-11-28/",
+     "verdict": "QUORUM_RUN_REGISTRY_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "Division of Labour in the Governed-Memory Superorganism",
+     "seal": "OMEGA-000000575",
+     "url": "https://clawx.click/evidence/e420m-division-of-labour-2026-11-27/",
+     "verdict": "DIVISION_OF_LABOUR_SUPPORTED"
+    },
+    {
+     "class": "PARTIAL",
+     "id": "E423-R \u2014 The reliability of a governed memory's ranking",
+     "seal": "OMEGA-000000585",
+     "url": "https://clawx.click/evidence/e423r-ranking-reliability-2026-11-27/",
+     "verdict": "PARTIAL"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOCP-1",
+     "seal": "OMEGA-000000944",
+     "url": "https://clawx.click/evidence/iocp-intelligence-operations-2026-11-29/",
+     "verdict": "OPERATIONAL_CONTROL_PLANE_VERIFIED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOCP-2",
+     "seal": "OMEGA-000000950",
+     "url": "https://clawx.click/evidence/iocp2-benchmark-reproduction-2026-11-29/",
+     "verdict": "OPERATIONAL_BENCHMARK_REPRODUCTION_VERIFIED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "IOCP-3",
+     "seal": "OMEGA-000000956",
+     "url": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/",
+     "verdict": "GOVERNED_CAMPAIGN_VERIFIED"
+    }
+   ],
+   "science": {
+    "baseline": "Held-out unseen_b with no capability: 0.585714.",
+    "control": "The ungoverned campaign on the same task (promoted FULL, dev 0.814024, 2,080 evaluations).",
+    "design": "Evaluate candidates, keep the best, evaluate again; every experiment authorized and paid: budget reservation \u2192 intent permit \u2192 production MCPGate \u2192 single-use JIT \u2192 compute \u2192 signed journal entry. Governed versus ungoverned control; drills for hard budget, SIGKILL recovery and replay.",
+    "hypothesis": "The governed campaign will promote the same operator set as the ungoverned control, within the budget, and will recover from a mid-run kill without duplicates.",
+    "interpretation": "Governance is a cost in latency (p50 7.85 ms) and a guarantee in budget, restart and evidence; it did not alter the scientific answer.",
+    "question": "Can a real improvement loop run under authorization, a hard budget and crash recovery without changing its scientific outcome?",
+    "result": "Both arms promoted FULL at dev 0.814024 with 2,080 evaluations. Budget drill: spent 1,200 of a 1,200 cap, 880 refusals, 0 overruns. SIGKILL after 150 experiments resumed, promoted FULL, 0 duplicates. Journal 4,160 signed chained entries. Held-out: BASE 0.585714, FULL 0.814286.",
+    "variables": "Governance on/off; budget cap; crash point; replay."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/iocp3-governed-campaign-2026-11-29/dc85978a1c7f64dd021aa07c7f45157954cf02bb1f600e7fef1381db04f0410e",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_7bf5505538d241a0ab2b65b5",
+     "expires_at": "2026-11-29T17:53:35Z",
+     "issued_at": "2026-11-29T17:53:05Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "796940fdc4349c6f34b4bcc8bb782937e6867eef7fc291f3fb60a521ab82d311",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "a8fe931b74a940a19cee062043095bd1",
+     "seal_label": "OMEGA-000000956",
+     "seal_number": 956,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T17:53:35Z",
+    "issued_at": "2026-11-29T17:53:05Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000956",
+    "number": 956,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "796940fdc4349c6f34b4bcc8bb782937e6867eef7fc291f3fb60a521ab82d311",
+    "signature_b64": "HFjizL+4aohmAArPKuvYZcFjTkMzpjIrV2d98GRu+2fsXIh2+KS85s65WY5yn6I7s94dxfwov7LDXOCCVxiTAg==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 9/9 manifest files",
+   "title": "The same experiments, now governed",
+   "verifier": "verify_iocp3_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_iocp3_offline.py",
+     "Recompute the budget accounting and the journal chain."
+    ],
+    "limits": [
+     "Loopback on one host; not the deployed cluster.",
+     "One task and one operator family.",
+     "Latency is measured in-process."
+    ],
+    "what": "Sealed bundle with the signed journal and a verifier for the chain and the promotion."
+   },
+   "verify_url": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/verify_iocp3_offline.py"
+  },
+  {
+   "bundle": "acx-surface-invariant-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/",
+   "chart": {
+    "caption": "CLADDER accuracy by wording family, before and after surface normalisation.",
+    "groups": [
+     "original",
+     "paraphrase",
+     "unseen synonym"
+    ],
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "before",
+      "values": [
+       0.897,
+       0.588,
+       0.579
+      ]
+     },
+     {
+      "name": "after",
+      "values": [
+       0.897,
+       0.874,
+       0.881
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Synonym canonicalisation \u2192 percent normalisation \u2192 semantic fact reordering; capability registry with VERIFIED state; operational trace with input/output SHA-256.",
+    "config": [
+     "CLADDER v1",
+     "Two committed salts",
+     "Three wording families",
+     "Capability registry state gating",
+     "Model calls: 0"
+    ],
+    "execution": "Verifier re-checks the report, salts, rows and the registry state; 17/17.",
+    "paths": [
+     "cain/acx/",
+     "scripts/evolution_acx/",
+     "artifacts/acx/"
+    ],
+    "system": "cain/acx/ \u2014 normalizer, dataset, capabilities, operational, run."
+   },
+   "experiment": "ACX",
+   "id": "EG-12",
+   "kicker": "Robustness to meaning-preserving rewording",
+   "limitations": [
+    "Finite, hand-specified synonym map.",
+    "Two families only.",
+    "No external reviewer."
+   ],
+   "lineage": [
+    {
+     "gen": "baseline",
+     "label": "fixed parser",
+     "result": "0.588 on paraphrase",
+     "state": "baseline"
+    },
+    {
+     "gen": "G1",
+     "label": "synonym + percent + reorder",
+     "result": "0.874",
+     "state": "improved"
+    },
+    {
+     "gen": "H8",
+     "label": "generation-2 meta-policy",
+     "result": "\u22125.2 points",
+     "state": "failed"
+    }
+   ],
+   "link": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. The live transform demo on /acx-live.html applies the same normaliser."
+   },
+   "maturity": "CONTROLLED RESULT",
+   "merkle": {
+    "content_root": "9d7ecae0a530239139a414950c40ccd4cc242a8b0647aee5335aeb942b8cca57",
+    "declared": "c3c6f39a2b724827f0dbc17ea76bf39f0f69afea4c44741e6ba469f5683fe06e",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 17,
+    "manifest": {
+     "declared_root": "c3c6f39a2b724827f0dbc17ea76bf39f0f69afea4c44741e6ba469f5683fe06e",
+     "entries": 14,
+     "mismatched": [],
+     "present": true,
+     "verified": 14
+    },
+    "matches": false,
+    "sample": [
+     [
+      "ACX_CAPABILITY_REGISTRY.json",
+      "9bc1d8f2d111f4f9c6ca6c6293a94890fee12538cbd84b1559e437d75574be40"
+     ],
+     [
+      "ACX_DEVIATIONS.json",
+      "2dce3782f12a4700b00ff31b7c0e116381714ee47af69008bb703c30b32e3405"
+     ],
+     [
+      "ACX_EXPERIENCE.json",
+      "9544e5de2a471671352f8cce0140ac387bc72d927addf5c5be65f8461b62baed"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "0.588 \u2192 0.874",
+   "n": 12,
+   "plain": {
+    "changed": "A surface-normalisation capability was added: canonicalise synonyms, turn 'percent' into '%', and reorder independent facts.",
+    "not_shows": "It does not show the reasoning got stronger \u2014 the reasoning was fine; the parser was failing. It also does not show a general language capability: the synonym map is finite and hand-specified.",
+    "question": "If the meaning of a problem is unchanged but the words change, does the system still solve it?",
+    "shows": "On meaning-preserving paraphrase the score was 0.588; with the capability it was 0.874, and on an unseen synonym set 0.881. The original wording stayed at 0.897."
+   },
+   "raw": {
+    "artifacts": [
+     "ACX_REPORT.json",
+     "ACX_ROWS.json.gz",
+     "ACX_OPERATIONAL_TRACE.json",
+     "ACX_CAPABILITY_REGISTRY.json",
+     "ACX_DEVIATIONS.json",
+     "ACX_LIMITATIONS.md"
+    ],
+    "failures": "H8 (per-query-type meta-policy) overfit and lost 5.2 points. H7 (per-family H) tied on one family. H9 not supported. H11 contradicted.",
+    "measurements": [
+     {
+      "label": "Original wording",
+      "value": "0.897059"
+     },
+     {
+      "label": "Combined paraphrase, baseline",
+      "value": "0.587745 / 0.587234"
+     },
+     {
+      "label": "Combined paraphrase, capability",
+      "value": "0.873529 / 0.875532"
+     },
+     {
+      "label": "Unseen synonym, baseline",
+      "value": "0.579412 / 0.578723"
+     },
+     {
+      "label": "Unseen synonym, capability",
+      "value": "0.880882 / 0.870922"
+     },
+     {
+      "label": "Original retained, capability",
+      "value": "0.897059 / 0.884397"
+     },
+     {
+      "label": "Operational baseline",
+      "value": "144 / 240"
+     },
+     {
+      "label": "Operational capability",
+      "value": "192 / 240"
+     },
+     {
+      "label": "H8 generation-2 meta-policy",
+      "value": "\u22125.2 points (published negative)"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "LEX-2",
+     "seal": "OMEGA-000000958",
+     "url": null,
+     "verdict": "INDUCED_DIVERGENCE_EXCHANGE_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "LEX-1",
+     "seal": "OMEGA-000000952",
+     "url": null,
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "ACX",
+     "seal": "OMEGA-000000880",
+     "url": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/",
+     "verdict": "SURFACE_INVARIANT_CAPABILITY_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "The fixed E161 solver: 0.897059 original, 0.587745 / 0.587234 paraphrase.",
+    "control": "Original-wording retention; an unseen synonym family; an operational replay on 240 held-out tasks.",
+    "design": "CLADDER v1; two fresh story salts; families: original, combined paraphrase, unseen synonym paraphrase. Capabilities applied in sequence; sealed evaluation on story-level holdout.",
+    "hypothesis": "A surface-normalisation capability will recover most of the drop on meaning-preserving paraphrase without harming original-wording performance.",
+    "interpretation": "The reasoning was intact; the parser was not. Normalisation recovers the score and transfers to unseen wording.",
+    "question": "Is the measured drop on paraphrased causal stories a reasoning failure or a surface-parsing failure?",
+    "result": "FULL 0.873529 / 0.875532 combined; unseen synonym 0.880882 / 0.870922; original retained 0.897059 / 0.884397. BASE on unseen 0.579412 / 0.578723. Operational: 144/240 \u2192 192/240, selected 240/240.",
+    "variables": "Wording family; capability on/off; salt."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/acx-surface-invariant-2026-11-29/c3c6f39a2b724827f0dbc17ea76bf39f0f69afea4c44741e6ba469f5683fe06e",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_ad0aad57af584eed8bffd249",
+     "expires_at": "2026-11-29T02:44:23Z",
+     "issued_at": "2026-11-29T02:43:53Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "950df22d3f2d4a0d2d1100a654a8144471e9c3949b9538d0e6798d6712c72e7a",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "c090c22474ea47328d489ef15fee7bf7",
+     "seal_label": "OMEGA-000000880",
+     "seal_number": 880,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T02:44:23Z",
+    "issued_at": "2026-11-29T02:43:53Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000880",
+    "number": 880,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "950df22d3f2d4a0d2d1100a654a8144471e9c3949b9538d0e6798d6712c72e7a",
+    "signature_b64": "fCr+PgzUWJ7bixG/vgSHf8/T4D8s1V81oRZylK+MZVEV+virqx3m2YQJ5cgAVojn6DRq+eGNedVoOTFLsCJgBg==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 14/14 manifest files",
+   "title": "Surface robustness",
+   "verifier": "verify_acx_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_acx_offline.py",
+     "7/7 tamper fixtures rejected."
+    ],
+    "limits": [
+     "The synonym map is finite and hand-specified.",
+     "The solver is deterministic and no weights are trained.",
+     "Benchmark familiarity cannot be excluded."
+    ],
+    "what": "Sealed bundle with a standalone verifier and a capability registry."
+   },
+   "verify_url": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/verify_acx_offline.py"
+  },
+  {
+   "bundle": "act1-real-activation-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/act1-real-activation-2026-11-29/",
+   "chart": {
+    "caption": "F1 on the admission sample and the sealed next day, against the 0.20 floor and two controls.",
+    "groups": [
+     "verify",
+     "sealed (if forced)",
+     "single literal",
+     "majority"
+    ],
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "F1",
+      "values": [
+       0.1913,
+       0.1943,
+       0.1399,
+       0.0
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": 11,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Seven request-shape bits \u2192 small rule search \u2192 disjoint admission sample \u2192 sealed next-day evaluation; production gate and single-use permit per read.",
+    "config": [
+     "Verification sample 20,000 rows",
+     "Sealed next day 40,000 rows",
+     "Admission floor F1 0.20",
+     "ip_hash never selected",
+     "0 model calls"
+    ],
+    "execution": "Verifier re-reads the recorded splits and recomputes precision, recall and F1.",
+    "paths": [
+     "scripts/evolution_act/",
+     "clawx-site/evidence/act1-real-activation-2026-11-29/"
+    ],
+    "system": "ACT-1 real activation on the host's own traffic."
+   },
+   "experiment": "ACT-1",
+   "id": "EG-13",
+   "kicker": "Capability acquisition on real traffic",
+   "limitations": [
+    "A refusal is not a capability result.",
+    "Single day, single target.",
+    "The rule space is small by design."
+   ],
+   "lineage": [
+    {
+     "gen": "search",
+     "label": "frozen operator on real traffic",
+     "result": "F1 0.1913",
+     "state": "baseline"
+    },
+    {
+     "gen": "gate",
+     "label": "admission floor 0.20",
+     "result": "refused",
+     "state": "failed"
+    }
+   ],
+   "link": "https://clawx.click/evidence/act1-real-activation-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment and a published refusal."
+   },
+   "maturity": "NEGATIVE (activation)",
+   "merkle": {
+    "content_root": "355fbffbb4842f6dc812afa5b3d9c1964af81af5386a332b4f8d3e8cbc118cff",
+    "declared": "b7e02babb09d800ff57fa70c83b91c9693bf3c904143be4b7e6d9f8fc9166674",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 7,
+    "manifest": {
+     "declared_root": "b7e02babb09d800ff57fa70c83b91c9693bf3c904143be4b7e6d9f8fc9166674",
+     "entries": 4,
+     "mismatched": [],
+     "present": true,
+     "verified": 4
+    },
+    "matches": false,
+    "sample": [
+     [
+      "ACT1_RUN_REPORT.json",
+      "158c96331ea5b3335b4763f872dc603a1d55728d2418b49a125caf19607a843d"
+     ],
+     [
+      "CHAINS.json",
+      "ef9b0eb9e8dbef258bcf0a83507073f12fdc2435254ab7d0c58554193a5e0c15"
+     ],
+     [
+      "LIMITATIONS.md",
+      "7e9315e38aec76cef909bbff326c84d0a6d16868a6011b901228528766a84498"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "F1 0.191 \u00b7 refused",
+   "n": 13,
+   "plain": {
+    "changed": "A frozen search operator was applied to real HTTP traffic on this host, learning a small rule to predict server errors, with every read through the production gate and a single-use permit.",
+    "not_shows": "It does not show the method is useless, and it is not a failure of the gate \u2014 it is the gate working. The sealed score (0.194) is published only for transparency and is not an achieved capability.",
+    "question": "A search that works on paper is not a capability until it is allowed to act. Does it survive contact with real data?",
+    "shows": "The rule scored F1 0.191 on the admission sample, below the pre-registered 0.2 floor. The gate refused it and it was never applied."
+   },
+   "previous": {
+    "experiment": "CAPA",
+    "metric": "24/24 vs 11/24",
+    "note": "The square previously displayed CAPA: an acquired branching rule solved 24 of 24 sealed instances against 11 of 24 for the weak incumbent, and refused an offer that did not pay at equal work. ACT-1 puts the same admission logic on real traffic, where the honest outcome was a refusal."
+   },
+   "raw": {
+    "artifacts": [
+     "ACT1_RUN_REPORT.json",
+     "REPORT.md"
+    ],
+    "failures": "The capability was refused. This is recorded as the result, not as a near miss.",
+    "measurements": [
+     {
+      "label": "Verification precision",
+      "value": "0.1871"
+     },
+     {
+      "label": "Verification recall",
+      "value": "0.1957"
+     },
+     {
+      "label": "Verification F1",
+      "value": "0.1913 (floor 0.20)"
+     },
+     {
+      "label": "Sealed next-day F1 (if forced)",
+      "value": "0.1943"
+     },
+     {
+      "label": "Best single literal F1",
+      "value": "0.1399"
+     },
+     {
+      "label": "Majority F1",
+      "value": "0"
+     },
+     {
+      "label": "Decision",
+      "value": "refused, not applied"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "NEGATIVE",
+     "id": "cap-snapshot",
+     "seal": "OMEGA-000000879",
+     "url": "https://clawx.click/evidence/cap-capability-activation-2026-11-29/",
+     "verdict": "CAPABILITY_ACTIVATION_VERIFIED_IMPROVER_NOT_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "real-memory-snapshot",
+     "seal": "OMEGA-000000865",
+     "url": null,
+     "verdict": "GOVERNED_MEMORY_CONTENT_BOUNDARY_REMOVED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "real-precision-snapshot",
+     "seal": "OMEGA-000000863",
+     "url": null,
+     "verdict": "PRECISION_REPAIR_VERIFIED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "real-snapshot",
+     "seal": "OMEGA-000000855",
+     "url": "https://clawx.click/evidence/real-governed-workload-2026-11-29/",
+     "verdict": "REAL_WORKLOAD_VERIFIED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "real-workload-snapshot",
+     "seal": "OMEGA-000000854",
+     "url": null,
+     "verdict": "REAL_WORKLOAD_ISSUED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "ACT-1",
+     "seal": "OMEGA-000000951",
+     "url": null,
+     "verdict": "ACTIVATION_NOT_SUPPORTED"
+    }
+   ],
+   "science": {
+    "baseline": "Majority class F1 = 0.",
+    "control": "The best single literal (F1 0.1399) and the forced sealed score reported for transparency.",
+    "design": "Learn a small rule over seven request-shape bits to predict status \u2265 400 on 2026-11-28; admit only if it clears an F1 floor on a disjoint 20,000-row verification sample; score once on 2026-11-29 (40,000 rows). Every read passes the production MCPTransparentInterceptor with a single-use JIT permit; the client IP hash is never selected.",
+    "hypothesis": "The learned rule will reach F1 \u2265 0.20 on a disjoint verification sample of the same day and may then be scored once on the next day.",
+    "interpretation": "The admission gate did its job: a capability that does not clear its floor is refused rather than shipped. This is the negative outcome the design exists to produce.",
+    "question": "Does a frozen search capability clear its pre-registered admission floor when applied to real production traffic?",
+    "result": "Verification: precision 0.1871, recall 0.1957, F1 0.1913 \u2014 below 0.2, refused. If forced, the sealed next-day score would be 0.1943 (precision 0.1198, recall 0.5135).",
+    "variables": "Rule; verification sample; next-day sealed sample; admission floor 0.2."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/act1-real-activation-2026-11-29/b7e02babb09d800ff57fa70c83b91c9693bf3c904143be4b7e6d9f8fc9166674",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_6e3906440da447ccbb17ffa0",
+     "expires_at": "2026-11-29T17:36:27Z",
+     "issued_at": "2026-11-29T17:35:57Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "9b4efa6e13b55efc0934f44749c1f2011234f626bc903cb3b4afd8dd43b090a5",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "288e64a9626b4a61853e3809a184534a",
+     "seal_label": "OMEGA-000000951",
+     "seal_number": 951,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T17:36:27Z",
+    "issued_at": "2026-11-29T17:35:57Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000951",
+    "number": 951,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "9b4efa6e13b55efc0934f44749c1f2011234f626bc903cb3b4afd8dd43b090a5",
+    "signature_b64": "Xx8Nkm9hk0qc8avNAdbsKwnVmVcJFKohddFkj16uCBgvoAQUrLfFo92I9e3cz/zSCn3lAhE9BU5N28q3F8XICQ==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 4/4 manifest files",
+   "title": "The gate refused the capability",
+   "verifier": "verify_act1_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_act1_offline.py"
+    ],
+    "limits": [
+     "One host's own traffic, one day, one target.",
+     "A refusal is evidence about the gate and about this rule, not about all rules.",
+     "No external reviewer."
+    ],
+    "what": "Sealed bundle; the verifier recomputes the metrics from the recorded splits."
+   },
+   "verify_url": "https://clawx.click/evidence/act1-real-activation-2026-11-29/verify_act1_offline.py"
+  },
+  {
+   "bundle": "lev1-level-e-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/lev1-level-e-2026-11-29/",
+   "chart": {
+    "caption": "Mean sealed AUC by research-process version. EXH is three times the search budget.",
+    "groups": [
+     "R0",
+     "R1",
+     "R2",
+     "RAND1",
+     "RAND2",
+     "EXH"
+    ],
+    "provenance": "actual recorded data",
+    "series": [
+     {
+      "name": "mean sealed AUC",
+      "values": [
+       0.4132,
+       0.426,
+       0.423,
+       0.4112,
+       0.3765,
+       0.4429
+      ]
+     }
+    ],
+    "type": "bars"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Versioned research policies; one and two meta-steps; matched random policies; exhaustive meta-search at 3\u00d7 budget; sealed AUC over six generations.",
+    "config": [
+     "12 lineages",
+     "6 generations",
+     "Holm correction across 5 hypotheses",
+     "Effect bar 0.03 AUC",
+     "0 model calls"
+    ],
+    "execution": "The verifier recomputes every number from LEV1_ROWS.json; exit 0 means all of them.",
+    "paths": [
+     "scripts/evolution_lev1/",
+     "clawx-site/evidence/lev1-level-e-2026-11-29/"
+    ],
+    "system": "LEV-1 level-E test."
+   },
+   "experiment": "LEV-1",
+   "id": "EG-14",
+   "kicker": "The decisive test of improver-on-improver",
+   "limitations": [
+    "A negative result at this power; it does not establish impossibility.",
+    "Constructed lineages.",
+    "No external reviewer."
+   ],
+   "lineage": [
+    {
+     "gen": "R0",
+     "label": "original research process",
+     "result": "0.4132",
+     "state": "baseline"
+    },
+    {
+     "gen": "R1",
+     "label": "one meta-step",
+     "result": "0.426 (+0.013, n.s.)",
+     "state": "plateau"
+    },
+    {
+     "gen": "R2",
+     "label": "second meta-step",
+     "result": "0.423 (\u22120.003)",
+     "state": "failed"
+    },
+    {
+     "gen": "EXH",
+     "label": "3\u00d7 search, no recursion",
+     "result": "0.4429",
+     "state": "improved"
+    }
+   ],
+   "link": "https://clawx.click/evidence/lev1-level-e-2026-11-29/",
+   "live": {
+    "kind": "recorded",
+    "note": "Historical experiment. The strongest fresh negative in this line."
+   },
+   "maturity": "NEGATIVE",
+   "merkle": {
+    "content_root": "77940de5effe57a5bcc909f83b12fe03f0ba107625aa48eb589edc7c7bda96ff",
+    "declared": "c1d21feb9d3034ecb75208ff3fdf31d92bafd7fd1b2d441cabf1d529791b63a4",
+    "declared_recipe": null,
+    "exists": true,
+    "files": 9,
+    "manifest": {
+     "declared_root": "c1d21feb9d3034ecb75208ff3fdf31d92bafd7fd1b2d441cabf1d529791b63a4",
+     "entries": 7,
+     "mismatched": [],
+     "present": true,
+     "verified": 7
+    },
+    "matches": false,
+    "sample": [
+     [
+      "LEV1_PREREGISTRATION.json",
+      "86a4ccbf899e969444b886c5830ea5cd7bb216708a0587c2a995fa6b147800ca"
+     ],
+     [
+      "LEV1_RESULT.json",
+      "af7368350933171fe512f159ca5402903f18a43ed0753a5ee6cc75ba3cdee664"
+     ],
+     [
+      "LEV1_ROWS.json",
+      "beb93859b17f0639208f61fa52a44e42501bff8acaeed25ea1b8f54c6fc20522"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "AUC 0.413 \u2192 0.426 (n.s.)",
+   "n": 14,
+   "plain": {
+    "changed": "Twelve independent lineages ran six generations each. One arm kept the original research process, one applied one meta-step, one applied a second meta-step, two were random controls, and one was allowed three times the search budget.",
+    "not_shows": "Nothing here shows recursive self-improvement at level E. The best arm was simply three times the search of a declared space (0.443 AUC), so the measured lever was search volume, not recursion. None of the five hypotheses survived correction.",
+    "question": "The decisive question for recursive self-improvement: if you improve the thing that finds improvements, does it then find better improvements?",
+    "shows": "One meta-step was directionally positive but not significant (+0.013 AUC, 8 of 10 lineages, p = 0.055, below the pre-set 0.03 effect bar). A second meta-step was \u22120.003 with 2 of 6 lineages better: no third-order effect."
+   },
+   "previous": {
+    "experiment": "PRS-1",
+    "metric": "24 \u2192 49 / 28 \u2192 52",
+    "note": "The square previously displayed PRS-1: verified capabilities 24 \u2192 49 and 28 \u2192 52 for level 1, with a random-generalisation control at 54/51 and verdict NOT_SUPPORTED for level 2. LEV-1 is the direct test of the level above that: does an improved research process produce better later improvements?"
+   },
+   "raw": {
+    "artifacts": [
+     "LEV1_RESULT.json",
+     "LEV1_ROWS.json",
+     "README.md"
+    ],
+    "failures": "None of H1\u2013H5 passed after Holm correction. The study verdict is NOT_SUPPORTED and is published unchanged.",
+    "measurements": [
+     {
+      "label": "R0 mean sealed AUC",
+      "value": "0.4132"
+     },
+     {
+      "label": "R1 (one meta-step)",
+      "value": "0.426"
+     },
+     {
+      "label": "R2 (second meta-step)",
+      "value": "0.423"
+     },
+     {
+      "label": "RAND1",
+      "value": "0.4112"
+     },
+     {
+      "label": "RAND2",
+      "value": "0.3765"
+     },
+     {
+      "label": "EXH (3\u00d7 budget)",
+      "value": "0.4429"
+     },
+     {
+      "label": "H1 R1 \u2212 R0",
+      "value": "+0.0128, 8/10, p = 0.0547"
+     },
+     {
+      "label": "H4 R2 \u2212 R1",
+      "value": "\u22120.003, 2/6, p = 0.8906"
+     },
+     {
+      "label": "Later gain R0 / R1 / R2",
+      "value": "0.1966 / 0.2122 / 0.2253"
+     },
+     {
+      "label": "Later gain EXH",
+      "value": "0.2539"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "REPORTED",
+     "id": "RSI-KIT-2",
+     "seal": "OMEGA-000001067",
+     "url": "https://clawx.click/evidence/rsi-kit-2-2026-11-30/",
+     "verdict": "CLEAN_COPY_8_OF_8"
+    },
+    {
+     "class": "REPORTED",
+     "id": "RSI-KIT",
+     "seal": "OMEGA-000001013",
+     "url": "https://clawx.click/evidence/rsi-reviewer-kit-2026-11-30/",
+     "verdict": "RECORD_LEVEL_REPRODUCTION_4_OF_4"
+    },
+    {
+     "class": "PARTIAL",
+     "id": "META-1",
+     "seal": "OMEGA-000000937",
+     "url": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+     "verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "prsi-snapshot",
+     "seal": "OMEGA-000000587",
+     "url": "https://clawx.click/evidence/prsi-portfolio-2026-11-27/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "LEV-1",
+     "seal": "OMEGA-000000973",
+     "url": "https://clawx.click/evidence/lev1-level-e-2026-11-29/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "LEV-2",
+     "seal": "OMEGA-000000993",
+     "url": "https://clawx.click/evidence/lev2-improver-improvement-2026-11-30/",
+     "verdict": "IMPROVER_NOT_IMPROVED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "Quorum-Attested Shared Memory RSI",
+     "seal": "OMEGA-000000581",
+     "url": "https://clawx.click/evidence/quorum-memory-rsi-2026-11-27/",
+     "verdict": "QUORUM_ATTESTATION_LAW_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "Shared Memory RSI",
+     "seal": "OMEGA-000000557",
+     "url": "https://clawx.click/evidence/shared-memory-rsi-2026-11-27/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "PARTIAL",
+     "id": "Shared Memory RSI \u2014 Borrow or Re-run",
+     "seal": "OMEGA-000000568",
+     "url": "https://clawx.click/evidence/shared-memory-rsi-borrow-2026-11-27/",
+     "verdict": "PARTIAL"
+    }
+   ],
+   "science": {
+    "baseline": "R0 mean sealed AUC 0.4132; later gain 0.1966.",
+    "control": "RAND1 (0.4112), RAND2 (0.3765) as matched random policies; EXH (0.4429) as a compute control; Holm correction across the five hypotheses.",
+    "design": "12 lineages \u00d7 6 generations. Arms R0 (original process), R1 (one meta-step), R2 (R1 improved again), RAND1, RAND2 (matched random controls), EXH (exhaustive meta-search at 3\u00d7 budget). Sealed AUC and later gain (generation 3\u21926) measured per lineage.",
+    "hypothesis": "R1 (one meta-step) will beat R0 by at least 0.03 mean sealed AUC; R2 (a second meta-step) will beat R1; both will beat matched random controls.",
+    "interpretation": "One meta-step replicates at best as a non-significant direction. A second does nothing. The strongest arm is more search of a declared space, which is not recursive self-improvement.",
+    "question": "Does an improved research process produce better later improvements than the process it replaced, and does a further improvement repeat that?",
+    "result": "AUC: R0 0.4132, R1 0.426, R2 0.423, RAND1 0.4112, RAND2 0.3765, EXH 0.4429. Later gain: R0 0.1966, R1 0.2122, R2 0.2253, RAND1 0.1693, RAND2 0.2096, EXH 0.2539. H1 +0.0128 (8/10, p=0.0547); H4 (R2\u2212R1) \u22120.003 (2/6, p=0.8906). Verdict NOT_SUPPORTED.",
+    "variables": "Process version; generation; lineage; search budget."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/lev1-level-e-2026-11-29/c1d21feb9d3034ecb75208ff3fdf31d92bafd7fd1b2d441cabf1d529791b63a4",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_d3c6af74a4a849d384b58661",
+     "expires_at": "2026-11-29T23:00:16Z",
+     "issued_at": "2026-11-29T22:59:46Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "8762c3b33fa094be1e61c0379ea9f576ffa34d4d00569c94f72e76ef0f4418bd",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "c258491029e84b63b1d99b45b9b1ba26",
+     "seal_label": "OMEGA-000000973",
+     "seal_number": 973,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T23:00:16Z",
+    "issued_at": "2026-11-29T22:59:46Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000973",
+    "number": 973,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "8762c3b33fa094be1e61c0379ea9f576ffa34d4d00569c94f72e76ef0f4418bd",
+    "signature_b64": "VLJuNPtrgfjlAHNf7sxiTeUB/p2I+fHqyCwOs/u8xy+CFoNjqdToktqhgzOF94uQv/kQBgBENkqCK+wldV68Dg==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 7/7 manifest files",
+   "title": "Level E is not supported",
+   "verifier": "verify_lev1_offline.py",
+   "verify": {
+    "how": [
+     "python3 -I verify_lev1_offline.py .",
+     "exit 0 means every figure above was recomputed, not trusted."
+    ],
+    "limits": [
+     "Constructed boolean-feedback lineages.",
+     "Twelve lineages; one host.",
+     "A negative at this power does not prove recursion is impossible, only that it is not demonstrated."
+    ],
+    "what": "Sealed bundle whose offline verifier recomputes every number from the raw rows."
+   },
+   "verify_url": "https://clawx.click/evidence/lev1-level-e-2026-11-29/verify_lev1_offline.py"
+  },
+  {
+   "bundle": "evidence-genesis-corpus-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/evidence-genesis-corpus-2026-11-29/",
+   "chart": {
+    "caption": "Distribution of the canonical research index by verdict class.",
+    "provenance": "actual recorded data (live canonical index)",
+    "segments": [
+     {
+      "label": "VERIFIED_BOUNDED",
+      "value": 259
+     },
+     {
+      "label": "NEGATIVE",
+      "value": 105
+     },
+     {
+      "label": "REPORTED",
+      "value": 52
+     },
+     {
+      "label": "PARTIAL",
+      "value": 39
+     },
+     {
+      "label": "MEASURED",
+      "value": 11
+     },
+     {
+      "label": "UNCLASSIFIED",
+      "value": 40
+     }
+    ],
+    "type": "donut"
+   },
+   "docket": {
+    "checks": null,
+    "exit": 0,
+    "generated_at": "2026-11-30T00:17:14Z",
+    "label": "EVIDENCE GENESIS DOCKET",
+    "url": "https://clawx.click/evidence/eg-docket-2026-11-30/"
+   },
+   "engineering": {
+    "algorithm": "Enumerate sealed bundles and snapshots \u2192 read verdict \u2192 map to class \u2192 record seal number, external-review status and model-call count \u2192 aggregate.",
+    "config": [
+     "Input: sealed bundles and published snapshots",
+     "Output: JSON + Markdown state",
+     "No study is re-executed",
+     "Unsealed rows are kept and labelled"
+    ],
+    "execution": "Rebuildable at any time; the JSON is the source of this square's numbers.",
+    "paths": [
+     "scripts/state/build_intelligence_state.py",
+     "artifacts/state/CAIN42_INTELLIGENCE_STATE.json",
+     "artifacts/state/CAIN42_INTELLIGENCE_STATE.md"
+    ],
+    "system": "scripts/state/build_intelligence_state.py \u2192 artifacts/state/CAIN42_INTELLIGENCE_STATE.json."
+   },
+   "experiment": "CAIN-42 canonical intelligence state",
+   "id": "EG-15",
+   "kicker": "Research corpus and classification",
+   "limitations": [
+    "Not every study was conducted by CAIN-42; reported and literature studies are included and labelled.",
+    "40 rows have no sealed verdict.",
+    "The aggregate is a classification, not a re-verification."
+   ],
+   "lineage": [
+    {
+     "gen": "2026-11",
+     "label": "displayed corpus",
+     "result": "482 studies / 102 negative",
+     "state": "baseline"
+    },
+    {
+     "gen": "live",
+     "label": "canonical index",
+     "result": "486 studies / 103 negative",
+     "state": "improved"
+    }
+   ],
+   "link": "https://clawx.click/evidence/evidence-genesis-corpus-2026-11-29/",
+   "live": {
+    "kind": "index",
+    "note": "Live index: rebuilt from sealed records. The number can change; the classification labels do not."
+   },
+   "maturity": "INDEX",
+   "merkle": {
+    "content_root": "515eaa9db454ef5466d548a91ac74253bb5432df3b07cfcc96778787fa34dd9c",
+    "declared": "a808b5de673638174497eb9832da9a6ebfae66adb361ba72cdaddc02aa3e4da9",
+    "declared_recipe": "sha256(canonical-json(files))",
+    "exists": true,
+    "files": 7,
+    "manifest": {
+     "declared_root": "a808b5de673638174497eb9832da9a6ebfae66adb361ba72cdaddc02aa3e4da9",
+     "entries": 4,
+     "mismatched": [],
+     "present": true,
+     "verified": 4
+    },
+    "matches": false,
+    "sample": [
+     [
+      "CAIN42_INTELLIGENCE_STATE.json",
+      "a3b69bc74edeb2e8e48b16e11fc1f5e17fd8508ec8aba7bbe102083d04795288"
+     ],
+     [
+      "CORPUS_SIGNATURE.json",
+      "e2e702ee19c0e4eacd3e6312664dc5bd9cf16d6d4a2890c4fd834528ed676ec8"
+     ],
+     [
+      "CORPUS_SUMMARY.json",
+      "2b78414db266fa43f8a0cd7ba2139a03968733146b03c9ad003b85850810537f"
+     ]
+    ],
+    "skipped": []
+   },
+   "metric": "506 studies",
+   "n": 15,
+   "plain": {
+    "changed": "Every evolution and study is classified from its own sealed verdict into a canonical state index, not from a marketing claim.",
+    "not_shows": "It does not mean CAIN ran 506 experiments itself. The index includes reported and literature studies as well as constructed experiments; each row carries its class so the reader can tell them apart.",
+    "question": "How much research has CAIN-42 actually recorded, and how much of it failed?",
+    "shows": "The canonical index currently records 506 studies, of which 105 are negative. The figure of 482 with 102 negative was the count when this square was first written."
+   },
+   "previous": {
+    "experiment": "earlier canonical index snapshot",
+    "metric": "482 studies / 102 negative",
+    "note": "The square previously displayed 482 studies with 102 negative (249 verified-bounded, 37 partial, 43 reported, 11 measured, 40 unclassified). The live canonical index is now 506 / 105."
+   },
+   "raw": {
+    "artifacts": [
+     "CAIN42_INTELLIGENCE_STATE.json",
+     "CAIN42_INTELLIGENCE_STATE.md",
+     "rsi-research-lab.html"
+    ],
+    "failures": "40 studies remain unclassified because they have no sealed verdict. They are shown as unclassified rather than being folded into a pass or a fail.",
+    "measurements": [
+     {
+      "label": "Total studies (live index)",
+      "value": "506"
+     },
+     {
+      "label": "VERIFIED_BOUNDED",
+      "value": "259"
+     },
+     {
+      "label": "NEGATIVE",
+      "value": "105"
+     },
+     {
+      "label": "REPORTED",
+      "value": "52"
+     },
+     {
+      "label": "PARTIAL",
+      "value": "39"
+     },
+     {
+      "label": "MEASURED",
+      "value": "11"
+     },
+     {
+      "label": "UNCLASSIFIED",
+      "value": "40"
+     },
+     {
+      "label": "Unsealed rows",
+      "value": "55"
+     },
+     {
+      "label": "Previously displayed",
+      "value": "482 studies / 102 negative"
+     }
+    ]
+   },
+   "related_studies": [
+    {
+     "class": "REPORTED",
+     "id": "SIA-19V",
+     "seal": "OMEGA-000001255",
+     "url": "https://clawx.click/evidence/sia19v-mutation-audit-2026-11-30/",
+     "verdict": "STATISTICAL_CORE_UNDER_TESTED_REPAIR_PROVEN"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "PPS-1",
+     "seal": "OMEGA-000001253",
+     "url": "https://clawx.click/evidence/pps-poisoned-pilot-2026-11-30/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "SIA-18C",
+     "seal": "OMEGA-000001250",
+     "url": "https://clawx.click/evidence/sia18c-cost-aware-streaming-2026-11-30/",
+     "verdict": "STREAMING_PRECISION_ROBUST"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "SIA-17S",
+     "seal": "OMEGA-000001249",
+     "url": "https://clawx.click/evidence/sia17s-streaming-discovery-2026-11-30/",
+     "verdict": "STREAMING_CONCENTRATION_SUPPORTED"
+    },
+    {
+     "class": "VERIFIED_BOUNDED",
+     "id": "SIA-13R",
+     "seal": "OMEGA-000001248",
+     "url": "https://clawx.click/evidence/sia13r-cv-shrinkage-2026-11-30/",
+     "verdict": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED"
+    },
+    {
+     "class": "MEASURED",
+     "id": "SIA-12M",
+     "seal": "OMEGA-000001183",
+     "url": "https://clawx.click/evidence/sia12m-pilot-audit-2026-11-30/",
+     "verdict": "PILOT_OPTIMISM_MEASURED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "SIA-11R",
+     "seal": "OMEGA-000001077",
+     "url": "https://clawx.click/evidence/sia11r-real-cladder-2026-11-30/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "NEGATIVE",
+     "id": "CSP-3",
+     "seal": "OMEGA-000001072",
+     "url": "https://clawx.click/evidence/csp3-sesoi-boundary-2026-11-30/",
+     "verdict": "NOT_SUPPORTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "BID-1",
+     "seal": "OMEGA-000001071",
+     "url": "https://clawx.click/evidence/bid-block-identifiability-2026-11-30/",
+     "verdict": "BLOCK_IDENTIFIABILITY_CORRECTED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "SIA-10C",
+     "seal": "OMEGA-000001070",
+     "url": "https://clawx.click/evidence/sia10c-segmented-factor-2026-11-30/",
+     "verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS"
+    },
+    {
+     "class": "MEASURED",
+     "id": "PWR-1",
+     "seal": "OMEGA-000001069",
+     "url": "https://clawx.click/evidence/pwr-block-budget-2026-11-30/",
+     "verdict": "BLOCK_BUDGET_MAPPED"
+    },
+    {
+     "class": "REPORTED",
+     "id": "RSI-KIT-2",
+     "seal": "OMEGA-000001067",
+     "url": "https://clawx.click/evidence/rsi-kit-2-2026-11-30/",
+     "verdict": "CLEAN_COPY_8_OF_8"
+    }
+   ],
+   "science": {
+    "baseline": "The previously displayed 482 studies / 102 negative (the count at the time the square was written).",
+    "control": "Every row retains its raw verdict, so an auditor can re-derive the class without trusting this aggregate.",
+    "design": "Build a row per study from its sealed bundle or snapshot: id, verdict, class, seal number, external-review status, model-call count. Aggregate by class. Leave anything without a sealed verdict in an explicit UNCLASSIFIED class rather than guessing.",
+    "hypothesis": "Classifying each study from its sealed verdict, rather than from a summary, will produce a corpus with a visible negative fraction and a visible unclassified remainder.",
+    "interpretation": "The negative fraction is roughly one in five and is published. The index is a classification of records, not a count of self-run experiments.",
+    "question": "What is the composition of CAIN-42's recorded research, by independent verdict class?",
+    "result": "Live canonical index (2026-11-29): 506 studies \u2014 259 VERIFIED_BOUNDED, 105 NEGATIVE, 52 REPORTED, 39 PARTIAL, 11 MEASURED, 40 UNCLASSIFIED; 55 rows are unsealed.",
+    "variables": "Class labels: VERIFIED_BOUNDED, PARTIAL, NEGATIVE, REPORTED, MEASURED, UNCLASSIFIED. Per-row seal and external-review status."
+   },
+   "seal": {
+    "authorizes": true,
+    "body": {
+     "action": {
+      "agent_id": "cain42-publisher",
+      "path": "publish/evidence/evidence-genesis-corpus-2026-11-29/a808b5de673638174497eb9832da9a6ebfae66adb361ba72cdaddc02aa3e4da9",
+      "principal_id": "cain42-publisher",
+      "service": "evidence.publish"
+     },
+     "algorithm": "ed25519",
+     "authorizes": true,
+     "authorizes_reason": "every stage passed; recorded and signed",
+     "blocked": false,
+     "consensus": null,
+     "decision_id": "fd_4472d64d577842ca8173d6b6",
+     "expires_at": "2026-11-29T23:45:33Z",
+     "issued_at": "2026-11-29T23:45:03Z",
+     "key_id": "8fcdf85b4a675f0e",
+     "name": "OMEGA SEAL",
+     "record_digest": "f5602a913c6b3cd3a33e81b1499b878d8f371ecfda8b0fb0ec467f3928937174",
+     "record_key_id": "8fcdf85b4a675f0e",
+     "schema": "cain42.omega_seal.v1",
+     "scope_note": "CAIN-42 said YES to this one decision: redeemable once, until expires_at, by a resource that checks it. Signed by the gateway decision key; not a third-party attestation.",
+     "seal_id": "d5cc1c239c434a598be52441fa028f21",
+     "seal_label": "OMEGA-000000975",
+     "seal_number": 975,
+     "single_use": true,
+     "stages": [
+      {
+       "enforcing": true,
+       "stage": "manifest",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "verifier",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": true,
+       "stage": "ip_guard",
+       "verdict": "allow"
+      },
+      {
+       "enforcing": false,
+       "stage": "evidence",
+       "verdict": "allow"
+      }
+     ],
+     "tenant": "cain42-publications",
+     "verdict": "ALLOWED"
+    },
+    "expired": true,
+    "expires_at": "2026-11-29T23:45:33Z",
+    "issued_at": "2026-11-29T23:45:03Z",
+    "key_id": "8fcdf85b4a675f0e",
+    "label": "OMEGA-000000975",
+    "number": 975,
+    "present": true,
+    "reason": "ed25519 signature over the canonical body verified",
+    "record_digest": "f5602a913c6b3cd3a33e81b1499b878d8f371ecfda8b0fb0ec467f3928937174",
+    "signature_b64": "FGNHB0xqEb5mUlFreon9DmQ5ZS7oJ+W0WDu/fB3G0L0r51iDAKVak3aGOEdfnVHgqCjmC7qOrWyO47+4SvlwBA==",
+    "signature_valid": true,
+    "verdict": "ALLOWED"
+   },
+   "status": "SEALED \u00b7 signature verified \u00b7 4/4 manifest files",
+   "title": "The full record",
+   "verifier": "verify_corpus_offline.py",
+   "verify": {
+    "how": [
+     "Re-run scripts/state/build_intelligence_state.py and diff the aggregate.",
+     "Check any row's seal number against the OMEGA seal index."
+    ],
+    "limits": [
+     "A classification of records, not a re-execution.",
+     "Includes reported and literature studies; not all were run by CAIN.",
+     "40 rows are unclassified."
+    ],
+    "what": "A rebuildable index, not a sealed experiment. Each row carries the seal of the study it summarises."
+   },
+   "verify_url": "https://clawx.click/evidence/evidence-genesis-corpus-2026-11-29/verify_corpus_offline.py"
+  }
+ ],
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verification": {
+  "algorithm": "ed25519",
+  "canonical_json": "RFC 8785-style: sorted keys, no whitespace, ASCII escapes",
+  "content_root_recipe": "sha256( '\\n'.join( f'{relpath}  {sha256(file)}' for sorted files ) )",
+  "domain": "cain42.omega-seal.v1",
+  "pinned_key_b64": "FkHArqH0TyLOOqTFtDaJqUUWj8XhXF4EGmxkaaqoWFA=",
+  "pinned_key_id": "8fcdf85b4a675f0e"
+ }
+}

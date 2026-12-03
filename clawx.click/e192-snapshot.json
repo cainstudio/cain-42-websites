@@ -1,0 +1,464 @@
+{
+ "schema": "cain42.e192.snapshot.v1",
+ "generated_at": "2026-11-24T17:21:22Z",
+ "evolution": "E192",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E192 \u2014 Can the organism recover when its domain changes?",
+ "answer": "Verdict: RECOVERY_SUPPORTED. After 1 or 3 of 6 concepts changed, continuing from the old library with a few new development tasks was compared, on 2 x 48 random domains, with an ungated learner starting from scratch with a comparable (not exactly matched) search budget: +0.175 (95% CI +0.147 to +0.203) and +0.182 (95% CI +0.153 to +0.211) in sealed solve rate (H1 supported/supported); and with keeping the stale library: +0.056 (95% CI +0.043 to +0.069) and +0.075 (95% CI +0.058 to +0.092) (H2 supported/supported). When every concept changed, old library minus scratch: -0.035 (95% CI -0.046 to -0.024) and -0.035 (95% CI -0.048 to -0.023) (no negative transfer: H3 not supported/not supported). Pruning stale parts first, versus not: -0.036 (95% CI -0.043 to -0.028) and -0.038 (95% CI -0.046 to -0.029) (H4 not supported/not supported).",
+ "verdict": "RECOVERY_SUPPORTED",
+ "results": {
+  "main": {
+   "contrasts": {
+    "adapt_vs_scratchx": {
+     "mean": 0.17482638888888888,
+     "lo": 0.14691161578546497,
+     "hi": 0.2027411619923128
+    },
+    "adapt_vs_frozen": {
+     "mean": 0.05607638888888889,
+     "lo": 0.04312005301124771,
+     "hi": 0.06903272476653008
+    },
+    "adapt_vs_scratchx_drift6": {
+     "mean": -0.035069444444444445,
+     "lo": -0.04601631274497969,
+     "hi": -0.024122576143909197
+    },
+    "prune_vs_adapt": {
+     "mean": -0.0355324074074074,
+     "lo": -0.04320592340108646,
+     "hi": -0.027858891413728343
+    }
+   },
+   "cells": {
+    "drift1_k2": {
+     "rate": {
+      "g0": 0.225,
+      "frozen": 0.5743055555555555,
+      "adapt": 0.5805555555555556,
+      "prune": 0.4916666666666667,
+      "scratch": 0.23055555555555554,
+      "scratchx": 0.25625000000000003
+     },
+     "search": {
+      "adapt": 26544.895833333332,
+      "prune": 27234.875,
+      "scratch": 5247.270833333333,
+      "scratchx": 37519.9375
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.3243055555555555,
+      "lo": 0.27944859531642713,
+      "hi": 0.3691625157946839
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.35000000000000003,
+      "lo": 0.3058028568913249,
+      "hi": 0.39419714310867515
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.006249999999999999,
+      "lo": -0.0013937696311774389,
+      "hi": 0.013893769631177437
+     }
+    },
+    "drift1_k4": {
+     "rate": {
+      "g0": 0.225,
+      "frozen": 0.5743055555555555,
+      "adapt": 0.625,
+      "prune": 0.59375,
+      "scratch": 0.30833333333333335,
+      "scratchx": 0.35833333333333334
+     },
+     "search": {
+      "adapt": 79337.5625,
+      "prune": 72117.625,
+      "scratch": 24206.666666666668,
+      "scratchx": 92856.97916666667
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.26666666666666666,
+      "lo": 0.2171520164482046,
+      "hi": 0.31618131688512874
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.31666666666666665,
+      "lo": 0.26862307806633706,
+      "hi": 0.36471025526699624
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.05069444444444445,
+      "lo": 0.023173644539940908,
+      "hi": 0.078215244348948
+     }
+    },
+    "drift3_k2": {
+     "rate": {
+      "g0": 0.22152777777777777,
+      "frozen": 0.27847222222222223,
+      "adapt": 0.3034722222222222,
+      "prune": 0.25416666666666665,
+      "scratch": 0.22569444444444445,
+      "scratchx": 0.2513888888888889
+     },
+     "search": {
+      "adapt": 38805.291666666664,
+      "prune": 27496.104166666668,
+      "scratch": 5338.5625,
+      "scratchx": 36822.041666666664
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.052083333333333336,
+      "lo": 0.03304657358225827,
+      "hi": 0.07112009308440839
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.07777777777777777,
+      "lo": 0.06103310142117579,
+      "hi": 0.09452245413437974
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.024999999999999998,
+      "lo": 0.011983607900885195,
+      "hi": 0.0380163920991148
+     }
+    },
+    "drift3_k4": {
+     "rate": {
+      "g0": 0.22152777777777777,
+      "frozen": 0.27847222222222223,
+      "adapt": 0.42083333333333334,
+      "prune": 0.37986111111111104,
+      "scratch": 0.3201388888888889,
+      "scratchx": 0.3645833333333333
+     },
+     "search": {
+      "adapt": 131250.1875,
+      "prune": 75754.25,
+      "scratch": 24955.6875,
+      "scratchx": 97203.27083333333
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.05625,
+      "lo": 0.023371956393827886,
+      "hi": 0.08912804360617212
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.10069444444444443,
+      "lo": 0.07214275885236208,
+      "hi": 0.12924613003652677
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.14236111111111113,
+      "lo": 0.10962990738171674,
+      "hi": 0.17509231484050553
+     }
+    },
+    "drift6_k2": {
+     "rate": {
+      "g0": 0.22013888888888888,
+      "frozen": 0.22361111111111112,
+      "adapt": 0.23263888888888892,
+      "prune": 0.23055555555555554,
+      "scratch": 0.22916666666666666,
+      "scratchx": 0.25972222222222224
+     },
+     "search": {
+      "adapt": 38157.25,
+      "prune": 26919.833333333332,
+      "scratch": 5432.395833333333,
+      "scratchx": 37362.5625
+     },
+     "adapt_vs_scratchx": {
+      "mean": -0.02708333333333333,
+      "lo": -0.03883736730217059,
+      "hi": -0.015329299364496068
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.0034722222222222216,
+      "lo": 0.0004842278786462194,
+      "hi": 0.006460216565798224
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.009027777777777775,
+      "lo": 0.0011065450489445138,
+      "hi": 0.01694901050661104
+     }
+    },
+    "drift6_k4": {
+     "rate": {
+      "g0": 0.22013888888888888,
+      "frozen": 0.22361111111111112,
+      "adapt": 0.33055555555555555,
+      "prune": 0.3298611111111111,
+      "scratch": 0.32430555555555557,
+      "scratchx": 0.37361111111111106
+     },
+     "search": {
+      "adapt": 135483.8125,
+      "prune": 69618.1875,
+      "scratch": 25191.604166666668,
+      "scratchx": 97668.10416666667
+     },
+     "adapt_vs_scratchx": {
+      "mean": -0.04305555555555555,
+      "lo": -0.05975553300780026,
+      "hi": -0.02635557810331084
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.006249999999999999,
+      "lo": -0.0013937696311774389,
+      "hi": 0.013893769631177437
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.10694444444444441,
+      "lo": 0.08274010323641212,
+      "hi": 0.1311487856524767
+     }
+    }
+   },
+   "source_candidates": 129846.10416666667,
+   "H": {
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": false
+   }
+  },
+  "rep": {
+   "contrasts": {
+    "adapt_vs_scratchx": {
+     "mean": 0.18177083333333333,
+     "lo": 0.15255568761274035,
+     "hi": 0.2109859790539263
+    },
+    "adapt_vs_frozen": {
+     "mean": 0.07482638888888889,
+     "lo": 0.058073112386542884,
+     "hi": 0.09157966539123488
+    },
+    "adapt_vs_scratchx_drift6": {
+     "mean": -0.03506944444444444,
+     "lo": -0.04762753837876212,
+     "hi": -0.022511350510126753
+    },
+    "prune_vs_adapt": {
+     "mean": -0.037615740740740734,
+     "lo": -0.04586978972428222,
+     "hi": -0.02936169175719925
+    }
+   },
+   "cells": {
+    "drift1_k2": {
+     "rate": {
+      "g0": 0.21944444444444441,
+      "frozen": 0.5555555555555555,
+      "adapt": 0.5715277777777777,
+      "prune": 0.46875,
+      "scratch": 0.23124999999999996,
+      "scratchx": 0.2520833333333333
+     },
+     "search": {
+      "adapt": 27904.875,
+      "prune": 27432.541666666668,
+      "scratch": 5832.0625,
+      "scratchx": 37561.75
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.3194444444444444,
+      "lo": 0.272925547129098,
+      "hi": 0.36596334175979084
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.34027777777777773,
+      "lo": 0.2941839487940624,
+      "hi": 0.38637160676149307
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.015972222222222224,
+      "lo": 0.00522200736684094,
+      "hi": 0.02672243707760351
+     }
+    },
+    "drift1_k4": {
+     "rate": {
+      "g0": 0.21944444444444441,
+      "frozen": 0.5555555555555555,
+      "adapt": 0.6604166666666667,
+      "prune": 0.6319444444444445,
+      "scratch": 0.31805555555555554,
+      "scratchx": 0.37916666666666665
+     },
+     "search": {
+      "adapt": 91431.60416666667,
+      "prune": 81584.39583333333,
+      "scratch": 24700.666666666668,
+      "scratchx": 95842.35416666667
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.28125,
+      "lo": 0.22631903820239194,
+      "hi": 0.33618096179760804
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.3423611111111111,
+      "lo": 0.28540519014980525,
+      "hi": 0.399317032072417
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.10486111111111111,
+      "lo": 0.0694251469691316,
+      "hi": 0.14029707525309063
+     }
+    },
+    "drift3_k2": {
+     "rate": {
+      "g0": 0.21527777777777776,
+      "frozen": 0.2770833333333333,
+      "adapt": 0.30833333333333335,
+      "prune": 0.2548611111111111,
+      "scratch": 0.22291666666666665,
+      "scratchx": 0.24166666666666667
+     },
+     "search": {
+      "adapt": 39136.208333333336,
+      "prune": 27163.729166666668,
+      "scratch": 5570.083333333333,
+      "scratchx": 39654.229166666664
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.06666666666666665,
+      "lo": 0.045725903738507045,
+      "hi": 0.08760742959482626
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.08541666666666665,
+      "lo": 0.06627548784093978,
+      "hi": 0.10455784549239353
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.03125,
+      "lo": 0.014260359657087,
+      "hi": 0.048239640342913004
+     }
+    },
+    "drift3_k4": {
+     "rate": {
+      "g0": 0.21527777777777776,
+      "frozen": 0.2770833333333333,
+      "adapt": 0.42430555555555555,
+      "prune": 0.3868055555555556,
+      "scratch": 0.31111111111111106,
+      "scratchx": 0.3645833333333333
+     },
+     "search": {
+      "adapt": 132212.85416666666,
+      "prune": 75881.04166666667,
+      "scratch": 23850.604166666668,
+      "scratchx": 94630.16666666667
+     },
+     "adapt_vs_scratchx": {
+      "mean": 0.05972222222222221,
+      "lo": 0.019692122135134743,
+      "hi": 0.09975232230930968
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.11319444444444444,
+      "lo": 0.08040239963791515,
+      "hi": 0.14598648925097374
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.14722222222222223,
+      "lo": 0.1111814644823538,
+      "hi": 0.18326297996209065
+     }
+    },
+    "drift6_k2": {
+     "rate": {
+      "g0": 0.22708333333333333,
+      "frozen": 0.22777777777777777,
+      "adapt": 0.23124999999999998,
+      "prune": 0.2298611111111111,
+      "scratch": 0.2298611111111111,
+      "scratchx": 0.24722222222222223
+     },
+     "search": {
+      "adapt": 38001.895833333336,
+      "prune": 26401.0,
+      "scratch": 5443.354166666667,
+      "scratchx": 41189.166666666664
+     },
+     "adapt_vs_scratchx": {
+      "mean": -0.015972222222222218,
+      "lo": -0.023440123142983563,
+      "hi": -0.008504321301460872
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.0013888888888888885,
+      "lo": -0.000565695630271345,
+      "hi": 0.003343473408049122
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.0034722222222222216,
+      "lo": 0.00048422787864621985,
+      "hi": 0.006460216565798224
+     }
+    },
+    "drift6_k4": {
+     "rate": {
+      "g0": 0.22708333333333333,
+      "frozen": 0.22777777777777777,
+      "adapt": 0.3097222222222222,
+      "prune": 0.30763888888888885,
+      "scratch": 0.30972222222222223,
+      "scratchx": 0.36388888888888893
+     },
+     "search": {
+      "adapt": 131322.0625,
+      "prune": 66768.125,
+      "scratch": 24553.625,
+      "scratchx": 99320.04166666667
+     },
+     "adapt_vs_scratchx": {
+      "mean": -0.05416666666666666,
+      "lo": -0.07409542885724149,
+      "hi": -0.03423790447609183
+     },
+     "adapt_vs_scratch": {
+      "mean": 0.0,
+      "lo": -0.004890708548852703,
+      "hi": 0.004890708548852703
+     },
+     "adapt_vs_frozen": {
+      "mean": 0.08194444444444443,
+      "lo": 0.06442888615949086,
+      "hi": 0.099460002729398
+     }
+    }
+   },
+   "source_candidates": 129593.20833333333,
+   "H": {
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": false
+   }
+  }
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e192-drift-recovery-2026-11-24/",
+  "merkle_root": "8010e56f3bcd291584e2a8d5c95a26ae00542cd25499b57cabbb6540f98a045e",
+  "verifier": "12/12 checks passed"
+ },
+ "omega_seal": "ALLOWED",
+ "omega_seal_label": "OMEGA-000000143",
+ "limits": [
+  "constructed integer-tuple domain; concepts are shared by design when 1 or 3 of 6 change, so that advantage is partly built in",
+  "post-hoc, indicative only: among domains where adapting used no more search than scratch, the drift-1 advantage stays large but the drift-3, 4-concept advantage disappears (found by a second session recomputing 16/16 values)",
+  "search was not perfectly matched: at 3 of 6 changed with 4 concepts per level the adapting arm spent about 35-40% more than the scratch control (131-132k vs 95-97k candidates), and the old library also cost about 130k candidates earlier; both are reported",
+  "two of four hypotheses failed on both salts: with every concept changed the old library did worse than scratch (negative transfer), and pruning hurt",
+  "designed learner; no model; $0; one host; same team; external review NOT COMPLETED"
+ ]
+}

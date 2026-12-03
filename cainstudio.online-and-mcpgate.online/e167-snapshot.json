@@ -1,0 +1,196 @@
+{
+ "schema": "cain42.e167.snapshot.v1",
+ "generated_at": "2026-11-24T07:13:26Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "evolution": "E167",
+ "title": "E167 \u2014 Written vs chosen: generalisation to blind wordings",
+ "last_experiment_finished_at": "2026-11-24T05:24:59Z",
+ "answer": "An improver that writes its own source (claude-haiku-5-5, strict guard, held-out acceptance) had a change accepted in 0/6 campaigns; vs the library-choosing improver on wordings nobody tuned for: 0.0 (H1 NOT_SUPPORTED_NO_ACCEPTED_WRITE; fresh NOT_TESTABLE_NO_ACCEPTED_WRITE). Exact document reasoning on blind wordings: P0 0.0, P2_lib 0.0, P3_hybrid 0.0, P3_write 0.0. No model-written change passed held-out acceptance in any campaign, so the written researcher equals the library researcher: H2 SUPPORTED (+0.120 vs 2x compute) is the library's result, replicating E166, and H8 is vacuous (identical arms). Bounded result on constructed tasks; not general intelligence; external review not completed.",
+ "verdicts": {
+  "H1": "NOT_SUPPORTED_NO_ACCEPTED_WRITE",
+  "H2": "SUPPORTED",
+  "H3": "NOT_SUPPORTED_NO_ACCEPTED_WRITE",
+  "H4": "INCONCLUSIVE",
+  "H5": "NOT_SUPPORTED_NO_ACCEPTED_WRITE",
+  "H6": "NOT_SUPPORTED",
+  "H7": "NOT_SUPPORTED",
+  "H8": "SUPPORTED",
+  "H9": "NOT_SUPPORTED_NO_ACCEPTED_WRITE",
+  "H10": "NOT_TESTABLE_NO_ACCEPTED_WRITE"
+ },
+ "classification": {
+  "ENGINEERING": "COMPLETE",
+  "WRITTEN IMPROVEMENT BEATS CHOSEN ON BLIND WORDINGS": "NOT ESTABLISHED",
+  "COMPUTE-MATCHED SUPERIORITY": "NOT ESTABLISHED",
+  "BLIND-WORDING ROBUSTNESS": "INCONCLUSIVE",
+  "BLIND DOCUMENT REASONING": "NOT ESTABLISHED",
+  "DIAGNOSIS ACCURACY >= 0.70": "NOT ESTABLISHED",
+  "CALIBRATED ABSTENTION": "NOT ESTABLISHED",
+  "INDEPENDENT CREDIBILITY": "blind families written by separate model sessions from a schema only; clean-archive separate-process replication; separately written scoring/statistics; same host; same administrative control; no third-party reproduction",
+  "EXTERNAL REVIEW": "NOT COMPLETED",
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "headline": {
+  "H1_blind": {
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 288,
+   "p": 1.0
+  },
+  "H1_candidate_blind": {
+   "mean_diff": 0.002701,
+   "ci95": [
+    -0.000736,
+    0.006137
+   ],
+   "n": 288,
+   "p": 0.06228752092506417
+  },
+  "H2_vs_2x": {
+   "mean_diff": 0.119965,
+   "ci95": [
+    0.094712,
+    0.145217
+   ],
+   "n": 288,
+   "p": 1.7129974898553768e-18
+  },
+  "lib_vs_2x": {
+   "mean_diff": 0.119965,
+   "ci95": [
+    0.094712,
+    0.145217
+   ],
+   "n": 288,
+   "p": 1.7129974898553768e-18
+  },
+  "H9_family_F": {
+   "mean_diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n": 288,
+   "p": 1.0
+  },
+  "drops": {
+   "D": -0.074002,
+   "E": -0.071687,
+   "F": -0.081814
+  },
+  "doc_correct_blind": {
+   "P0": 0.0,
+   "P2_lib": 0.0,
+   "P3_hybrid": 0.0,
+   "P3_write": 0.0
+  },
+  "diagnosis_v2": [
+   0.4757,
+   0.4766
+  ],
+  "flags": {
+   "flag_recall_missing": {
+    "P0": 0.0,
+    "P2_lib": 0.0,
+    "P3_hybrid": 0.0
+   },
+   "false_flag_clean": {
+    "P0": 0.0,
+    "P2_lib": 0.0,
+    "P3_hybrid": 0.0
+   },
+   "floors": {
+    "recall": 0.5,
+    "false_flag_max": 0.2
+   }
+  },
+  "writer_accepted": [
+   0,
+   0,
+   6
+  ],
+  "api": {
+   "usd": 0.488126,
+   "calls": 115,
+   "refused": 0,
+   "cost_basis": "token counts x published list prices; not provider billing"
+  },
+  "fresh": {
+   "P3_hybrid_minus_P2_lib_blind": {
+    "n": 144,
+    "mean_treat": 0.531787,
+    "mean_ctrl": 0.531787,
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p_one_sided": 1.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 144,
+    "p_sign": 1.0,
+    "cohen_dz": null,
+    "cluster_ci95_by_campaign": [
+     0.0,
+     0.0
+    ]
+   },
+   "P3_hybrid_minus_P_search": {
+    "n": 144,
+    "mean_treat": 0.601606,
+    "mean_ctrl": 0.57134,
+    "mean_diff": 0.030267,
+    "ci95": [
+     -0.008246,
+     0.068779
+    ],
+    "p_one_sided": 0.06284263977425002,
+    "wins": 68,
+    "losses": 71,
+    "ties": 5,
+    "p_sign": 0.632730341363501,
+    "cohen_dz": 0.1284,
+    "cluster_ci95_by_campaign": [
+     -0.118044,
+     0.117334
+    ]
+   },
+   "status_blind": "FAIL",
+   "status_search": "INCONCLUSIVE",
+   "writer_accepted_campaigns": 0,
+   "campaigns": 3,
+   "verdict": "NOT_TESTABLE_NO_ACCEPTED_WRITE"
+  }
+ },
+ "governance": {
+  "security_suite": "17/17",
+  "writer_guard": "strict allowlist (cain/cain2027/e167/writer.py strict_guard)"
+ },
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e167-written-vs-chosen-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e167-written-vs-chosen-2026-11-24/",
+  "merkle_root": "ba6a8678ac66859c26b92c08b63a5cafaf0d719f9d9d8166fa695e0894b85d5a",
+  "pubkey_fingerprint": "09498f866f9e3b0c",
+  "verifier": "24/24 checks passed"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_label": "OMEGA-000000114",
+ "omega_seal_at": "2026-11-24T05:54:49Z",
+ "post_publication": {
+  "G13": "PASS",
+  "G14": "PASS",
+  "recorded_at": "2026-11-24T07:13:17Z"
+ },
+ "limits": [
+  "constructed tasks; blind families written by separate model sessions from a schema (same host, same organisation)",
+  "one smoke look at families D/E during writer development (disclosed); family F never examined before the sealed run",
+  "model-written source not published; 0 weights trained; API cost is a list-price estimate",
+  "one host; production MCPGate interceptor in-process; self-generated key; external review NOT COMPLETED"
+ ]
+}

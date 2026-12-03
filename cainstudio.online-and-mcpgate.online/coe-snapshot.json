@@ -1,0 +1,93 @@
+{
+ "schema": "cain42.coe.snapshot.v1",
+ "study": "COE-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T15:07:35Z",
+ "verdict": "COEVOLUTION_BREAKS_PLATEAU_SUPPORTED",
+ "seal": "OMEGA-000000940",
+ "seal_number": 940,
+ "merkle_root": "33552711ba0482e159aae0de4fb60a19a1241ce292c7694ec72c13e1f711c8a1",
+ "bundle": "coe-coevolution-plateau-2026-11-29",
+ "external_review": "NOT_OBTAINED",
+ "independent_reproduction": 0,
+ "model_calls": 0,
+ "finding": "The META-1/IOP-2/ORG-1 plateau is a capability ceiling, not a process ceiling. One generic operator, three arms, three lineages. Process moves alone stop at 0.81-0.82 on parity XOR 4-bit DNF; capability moves alone 0.65-0.69; together 1.000 on all three lineages, and 1.000 on an unseen inner-product family where process-only scores 0.70-0.76. Giving the process-only arm more compute (exhaustive pipelines, 117 fits/world) still scores 0.75-0.79. The acquired capability also cut the fits spent per world from about 9.1 to 3.0. After generation 2 the operator found no further gap and made no move: two productive moves, then a plateau again.",
+ "curve_PXD": {
+  "L0": {
+   "PROC": [
+    0.80583333,
+    0.79833333,
+    0.82083333,
+    0.80666667
+   ],
+   "CAP": [
+    0.64166667,
+    0.61833333,
+    0.67916667,
+    0.64833333
+   ],
+   "COEVO": [
+    0.80583333,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "L1": {
+   "PROC": [
+    0.80666667,
+    0.78,
+    0.8175,
+    0.81666667
+   ],
+   "CAP": [
+    0.66,
+    0.685,
+    0.695,
+    0.68666667
+   ],
+   "COEVO": [
+    0.80666667,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "L2": {
+   "PROC": [
+    0.79,
+    0.82666667,
+    0.81666667,
+    0.805
+   ],
+   "CAP": [
+    0.68833333,
+    0.70833333,
+    0.67916667,
+    0.68333333
+   ],
+   "COEVO": [
+    0.79,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_process_plateau": true,
+  "H2_capability_alone_insufficient": true,
+  "H3_coevolution_breaks_plateau": true,
+  "H4_interaction": true,
+  "H5_capability_acquired_after_process_step": true,
+  "H6_more_compute_does_not_substitute": true,
+  "H7_transfer_unseen_family": true,
+  "H8_governance": true,
+  "H9_third_move_descriptive": null
+ },
+ "links": {
+  "evidence": "https://clawx.click/evidence/coe-coevolution-plateau-2026-11-29/",
+  "page": "/coe.html",
+  "verifier": "https://clawx.click/evidence/coe-coevolution-plateau-2026-11-29/verify_coe_offline.py"
+ }
+}

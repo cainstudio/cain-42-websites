@@ -1,0 +1,45 @@
+{
+ "A_current_deployment": {
+  "placement_evidence": "operator deploy record + QC membership (self-attestation)",
+  "shared_failure_domains": "single provider/operator; independence NOT_ESTABLISHED",
+  "topology": "cain-mr-02, 4 replicas, regions atl/lax/mia/sjc, provider vultr",
+  "url": "https://cainstudio.online/evidence/v2/manifest.json"
+ },
+ "B_fresh_quorum_certificate": {
+  "negatives": "\u2026/v2/certificate/negative_fixtures.json",
+  "signed_bytes_spec": "RFC-8785-style canonical JSON; Ed25519",
+  "standalone_verifier": "\u2026/v2/verifier/verify_qc.py",
+  "threshold": "2f+1=3 of n=4",
+  "url": "https://cainstudio.online/evidence/v2/certificate/qc_sample.json"
+ },
+ "C_formal_verification": {
+  "correspondence_proved": false,
+  "distinct_states_sum": 7642008,
+  "generated_states_sum": 40360152,
+  "models": "CAINPBFTCommitSafety + CAINMCPGateAuthorization (TLA+)",
+  "runs": 13,
+  "url": "https://cainstudio.online/evidence/v2/formal/formal_model_reconciliation.json"
+ },
+ "D_tests": {
+  "claim": "1,963 of 1,978",
+  "raw_report": "https://cainstudio.online/proof/bundle/proof-fabric/TEST_MANIFEST.json",
+  "reconciliation": "1963 + 7 skipped + 8 xfailed = 1978 (exact)",
+  "status": "OPERATOR_MEASURED",
+  "url": "https://cainstudio.online/evidence/v2/tests/test_count_reconciliation.json"
+ },
+ "E_reliability": {
+  "claim_72h": "NOT_ESTABLISHED (running is not a pass; prior 72h runs failed)",
+  "one_hour_soak": "PASSED \u2014 3603.7s, real PostgreSQL/K8s/git/HTTP adapters, 0 authority/causal/certificate/event-loss/false-promotion violations (convergence-prompt24-2026-10-08)",
+  "seventy_two_hour_soak": "prior 72h claims FAILED per the operator's own E42 forensic audit; a NEW 72h soak is RUNNING (~34h of 72h, 0 divergences)",
+  "survivor_run": "reached 21.19h (soak-multiregion-survivor-2026-09-30)",
+  "url": "https://cainstudio.online/evidence/v2/soak/soak_results.json"
+ },
+ "F_enforcement": {
+  "boundary": "cain/mcp_proxy.py (MCP); non-MCP paths OUTSIDE coverage",
+  "default_mode": "NOT_ESTABLISHED from published evidence; restriction-only stages not enabled by default",
+  "historical_defect": "self-signed-token ALLOW with zero validating signatures, fixed 3ef3422",
+  "hosted_traversal": "MCP tool calls route through MCPGate; other paths do not",
+  "url": "https://cainstudio.online/evidence/v2/boundary/enforcement_boundary.md"
+ },
+ "schema": "cain42.review.technical_bundle.v1"
+}

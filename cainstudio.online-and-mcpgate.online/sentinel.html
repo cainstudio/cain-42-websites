@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Sentinel - Autonomous Trust Governance · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+:root{--bg:#090c12;--bg2:#11151f;--border:#1f2531;--text:#eef1f6;--muted:#7c8598;--accent:#5b8cff;--success:#38d39f;--warning:#f59e0b;--danger:#ef4444}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,system-ui,sans-serif;line-height:1.6;padding:24px}
+h1{font-size:1.8rem;letter-spacing:-0.02em;margin-bottom:8px}
+h2{font-size:1.2rem;color:var(--muted);margin:24px 0 12px;text-transform:uppercase;letter-spacing:0.05em}
+.badge{display:inline-block;font-size:0.7rem;padding:4px 12px;border-radius:20px;font-weight:600}
+.badge-trusted{background:#38d39f20;color:var(--success);border:1px solid var(--success)}
+.badge-degraded{background:#f59e0b20;color:var(--warning);border:1px solid var(--warning)}
+.badge-at-risk{background:#f59e0b30;color:#f59e0b;border:1px solid #f59e0b}
+.badge-contained{background:#5b8cff20;color:var(--accent);border:1px solid var(--accent)}
+.badge-quarantined{background:#ef444420;color:var(--danger);border:1px solid var(--danger)}
+.badge-unknown{background:#7c859820;color:var(--muted);border:1px solid var(--muted)}
+.badge-shadow{background:#7c859820;color:var(--muted);border:1px solid var(--muted)}
+.badge-enforcing{background:#38d39f20;color:var(--success);border:1px solid var(--success)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{font-size:0.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:12px}
+.metric{font-size:2.5rem;font-weight:700}
+.metric-label{font-size:0.8rem;color:var(--muted);margin-top:4px}
+.trust-state{text-align:center;padding:24px;font-size:3rem;font-weight:800;border-radius:12px;border:2px solid}
+.trust-explain{text-align:center;font-size:0.9rem;color:var(--muted);margin-top:8px}
+.list-item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)}
+.list-item:last-child{border-bottom:none}
+.incident-item{background:var(--bg);padding:12px;border-radius:8px;margin-bottom:8px;border-left:3px solid var(--accent)}
+.incident-item.critical{border-left-color:var(--danger)}
+.incident-item.high{border-left-color:#f59e0b}
+.incident-item.medium{border-left-color:var(--accent)}
+.api-endpoint{display:flex;align-items:center;gap:12px;padding:8px 0}
+.method{font-weight:700;padding:4px 8px;border-radius:4px;font-size:0.75rem}
+.method-get{background:#38d39f30;color:var(--success)}
+.method-post{background:#5b8cff30;color:#ff8a92}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:10px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:none;cursor:pointer}
+.btn:hover{opacity:0.9}
+.error-box{background:#ef444410;border:1px solid var(--danger);padding:16px;border-radius:8px;margin-top:16px}
+.error-box h4{color:var(--danger);margin-bottom:8px}
+.shadow-warning{background:#f59e0b10;border:1px solid var(--warning);padding:12px;border-radius:8px;margin-bottom:16px;color:var(--warning)}
+.section{margin-top:32px}
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Sentinel - Autonomous Trust Governance · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Sentinel - Autonomous Trust Governance · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<a href="/" style="color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:8px;margin-bottom:32px">
+ <span style="width:10px;height:10px;border-radius:50%;background:var(--success);box-shadow:0 0 8px var(--success)"></span>
+ CAIN Studio Platform
+</a>
+
+<div id="shadow-warning" class="shadow-warning" style="display:none">
+ SHADOW MODE: Sentinel is observing and proposing responses but NOT executing them.
+</div>
+
+<h1>CAIN Sentinel <span class="badge badge-shadow" id="mode-badge">SHADOW</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p style="color:var(--muted);margin-bottom:24px">Autonomous Trust Monitoring, Containment, Recovery & Re-Verification</p>
+
+<div class="grid">
+ <div class="card">
+  <h3>Current Trust State</h3>
+  <div class="trust-state" id="trust-state">--</div>
+  <div class="trust-explain" id="trust-explain">Loading...</div>
+ </div>
+ <div class="card">
+  <h3>Active Incidents</h3>
+  <div class="metric" id="active-incidents">--</div>
+  <div class="metric-label">Incidents requiring attention</div>
+ </div>
+ <div class="card">
+  <h3>Mode</h3>
+  <div class="metric" id="sentinel-mode">--</div>
+  <div class="metric-label">Operating mode</div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>WHAT CHANGED → WHY IT MATTERS → WHAT IS EXPOSED → WHAT SENTINEL PROPOSES</h2>
+ <div id="incidents-list">
+  <p style="color:var(--muted)">Loading incidents...</p>
+ </div>
+</div>
+
+<div class="section">
+ <h2>API Endpoints</h2>
+ <div class="card">
+  <div class="api-endpoint"><span class="method method-get">GET</span><span>/fabric/sentinel/health</span></div>
+  <div class="api-endpoint"><span class="method method-get">GET</span><span>/fabric/sentinel/status</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span>/fabric/sentinel/evaluate</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span>/fabric/sentinel/simulate</span></div>
+  <div class="api-endpoint"><span class="method method-get">GET</span><span>/fabric/sentinel/incidents</span></div>
+  <div class="api-endpoint"><span class="method method-get">GET</span><span>/fabric/sentinel/incidents/{id}</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span>/fabric/sentinel/incidents/{id}/contain</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span>/fabric/sentinel/incidents/{id}/recover</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span>/fabric/sentinel/incidents/{id}/reverify</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span>/fabric/sentinel/incidents/{id}/restore</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span>/fabric/sentinel/incidents/{id}/close</span></div>
+  <div class="api-endpoint"><span class="method method-get">GET</span><span>/fabric/sentinel/policies</span></div>
+  <div class="api-endpoint"><span class="method method-get">GET</span><span>/fabric/sentinel/trust-state</span></div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Governance Loop</h2>
+ <div class="card">
+  <p style="font-family:monospace;text-align:center;padding:16px;background:var(--bg);border-radius:8px">
+   DRIFT → IMPACT → SENTINEL → CONTROL → ENFORCEMENT → RECOVERY → RE-VERIFICATION → EVIDENCE
+  </p>
+  <p style="color:var(--muted);margin-top:12px;font-size:0.85rem;text-align:center">
+   Sentinel proposes. CAIN Control authorizes. CAIN Enforcement executes. CAIN Evidence records.
+  </p>
+ </div>
+</div>
+
+<script>
+const API = '/fabric/sentinel';
+// Each visitor gets a private sandbox in the shared demo namespace (demo-*), which needs no key and never holds customer data.
+let tenant = 'demo-sentinel_' + Date.now();
+
+async function api(method, path, data) {
+ const url = path + (path.includes('?') ? '&' : '?') + 'tenant=' + tenant;
+ const opts = { method, headers: {'Content-Type': 'application/json'} };
+ if (data) opts.body = JSON.stringify(data);
+ try {
+  const r = await fetch(url, opts);
+  return await r.json();
+ } catch(e) { return {error: e.message}; }
+}
+
+async function loadDashboard() {
+ const d = await api('GET', API + '/dashboard');
+ if (d.error) {
+  document.getElementById('trust-state').textContent = 'ERR';
+  return;
+ }
+ 
+ document.getElementById('trust-state').textContent = d.trust_state || '--';
+ document.getElementById('trust-state').className = 'trust-state badge-' + (d.trust_state || 'unknown').toLowerCase();
+ document.getElementById('trust-explain').textContent = d.trust_explanation || '';
+ document.getElementById('active-incidents').textContent = d.active_incidents || 0;
+ document.getElementById('sentinel-mode').textContent = d.mode || '--';
+ document.getElementById('mode-badge').textContent = (d.mode || 'shadow').toUpperCase();
+ document.getElementById('mode-badge').className = 'badge ' + (d.mode === 'enforcing' ? 'badge-enforcing' : 'badge-shadow');
+ document.getElementById('shadow-warning').style.display = d.mode === 'shadow' ? 'block' : 'none';
+ 
+ const incidents = d.recent_determinations || [];
+ if (incidents.length === 0) {
+  document.getElementById('incidents-list').innerHTML = '<p style="color:var(--muted)">No incidents</p>';
+ } else {
+  document.getElementById('incidents-list').innerHTML = incidents.map(inc => {
+   const severity = inc.impact_assessment?.severity || 'unknown';
+   const would = inc.would_action || inc.recommended_response || 'MONITOR';
+   return `
+    <div class="incident-item ${severity}">
+     <strong>${inc.entity_id || 'Unknown'}</strong> (${inc.entity_type || 'unknown'})
+     <br>State: ${inc.current_trust_state} → ${inc.previous_trust_state}
+     <br>Would: ${would}
+     <br>Confidence: ${(inc.confidence * 100).toFixed(0)}%
+     ${inc.fail_closed ? '<br><span style="color:var(--warning)">FAIL-CLOSED: ' + inc.fail_reason + '</span>' : ''}
+    </div>
+   `;
+  }).join('');
+ }
+}
+
+loadDashboard();
+setInterval(loadDashboard, 30000);
+</script>
+</body>
+</html>

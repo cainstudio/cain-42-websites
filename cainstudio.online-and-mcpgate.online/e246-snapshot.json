@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.e246.snapshot.v1",
+ "evolution": "E246",
+ "parent_evolution": "E244",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T02:50:45Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "G0": 0.3293970705489468,
+   "G1": 0.34420327329915745,
+   "G2": 0.3267281209968421,
+   "G3": 0.32924362181171063,
+   "compute192": 0.33133438418870276,
+   "independent192": 0.3303864080554895,
+   "greedy": 0.35372674419767647,
+   "random": 0.40540992385514185,
+   "marginal": 0.3722032330613604
+  },
+  "generations": {
+   "G0": 0.2644096859475795,
+   "G1": 0.22995959465964672,
+   "G2": 0.222084374670711,
+   "G3": 0.2158693758441496
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "hypotheses": {
+  "H1_gt_predecessor": "NOT_SUPPORTED",
+  "H2_gt_compute_matched": "NOT_SUPPORTED",
+  "H3_gt_greedy": "NOT_SUPPORTED",
+  "H4_gt_random": "SUPPORTED",
+  "H5_gt_marginal": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000187",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d85875edebb1f34026fc9c375a43288a7a66a5f93c7df0324d4c736971554443",
+ "bundle": "https://clawx.click/evidence/e246-recursive-policy-2026-11-25/",
+ "verifier_checks": "36/36",
+ "tamper": "6/6 rejected",
+ "limits": [
+  "constructed linear SCM; 7 nodes; 16 sealed worlds",
+  "selection policy only, no model calls",
+  "the predecessor is a port of the E243 causal policy family, not a bit-identical E243 model",
+  "same team wrote environment, policies and verifier; no external reviewer",
+  "negative results are published unchanged",
+  "0 model calls and $0 API; constructed linear SCM; no external reviewer"
+ ],
+ "next": "nonlinear SCMs; code-level policies; compute-matched successor test; external reviewer"
+}

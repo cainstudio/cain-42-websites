@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.ksr8x.snapshot.v1",
+ "study": "KSR-8X",
+ "class": "MODEL_COMMENTARY_NOT_EVIDENCE_NOT_EXTERNAL_REVIEW",
+ "model": "claude-haiku-4-5-20251001",
+ "cost_usd": 0.003666,
+ "tokens": [
+  596,
+  614
+ ],
+ "at": "2026-12-01T21:10:23Z",
+ "response_sha256": "71a1e36c577e644296ad8a5761d5ad8e18fbca2118d58e2a1ba0b2dc22bd32d3",
+ "ksr8_seal": "OMEGA-000001597",
+ "ksr8_verdict": "PARTIAL_OR_NOT_SUPPORTED",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "response": "1. The symbolic multigenerational lineage arm shows performance (G0\u2013G5: 0.2757\u20130.3236) indistinguishable from non-recursive restart (0.3354), flat search (0.3333), and random (0.3354) across 1440 tasks, yet the live Claude Haiku tasks (n=36) show 83.3\u201388.9% performance. This 50+ percentage-point gap between symbolic and live domains is unexplained and suggests the symbolic domains do not measure what the live tasks measure, or the live tasks are not adversarially equivalent. Without domain isomorphism proofs or task-difficulty parity metrics, the conclusion rests on comparing incomparable evidence.\n\n2. The recursive arm (G1\u2013G5 plateau at 0.3236) lost because multigenerational propagation did not accumulate task-solving machinery; instead, performance collapsed to the stationary distribution of the task ensemble by generation 1. The flat baseline (0.3333) and non-recursive restart (0.3354) both represent the null model\u2014uniform random sampling of the solution space. The testable mechanism is: recursive genealogy provides no information gain over independent trials if each generation re-samples the same generator-disjoint task distribution with no memory or weight update. Measure: run G1\u2013G5 with explicit task-overlap detection and solution-reuse logging; if overlap is zero and reuse is zero, recursion is sampling noise, not learning.\n\n3. Run a matched-pair experiment: (a) live Claude Haiku tasks (n=36, same curated specs, same 6 domains) assigned to the symbolic multigenerational engine instead of Claude; (b) symbolic tasks (1440, same 4 domains x 3 salts, same generator-disjoint Python specs) assigned to Claude Haiku via live API calls, compute-matched to n=36 equivalent tasks. Control: randomly swap task\u2013engine pairs and verify performance reversal. If live tasks remain 83%+ on Claude and symbolic tasks remain ~32% on Claude, the gap is task-side, not engine-side. If performance inverts, the gap is engine-side and the symbolic arm's null-like performance reflects the engine's incapacity, not task difficulty.\n\n4. KSR-8 must NOT claim: \"Multigenerational symbolic refinement demonstrates emergent reasoning capacity beyond random search\" or any variant implying learning, emergence, or capability accumulation, because G1\u2013G5 performance is statistically consistent with the random and flat baselines, the mechanism library is operator-declared (not independently verified), the engine source is withheld, and zero external attestations exist for the task ensemble or scoring rules."
+}

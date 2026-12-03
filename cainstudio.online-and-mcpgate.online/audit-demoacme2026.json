@@ -1,0 +1,63 @@
+{
+  "client": "Acme Bank (example)",
+  "token": "demoacme2026",
+  "generated_at": "2026-11-13T22:46:27Z",
+  "bundles": [
+    {
+      "standard": "cain42.proof-standard.v1",
+      "bundle": "/root/cain-studio-platform/clawx-site/evidence/agentic-75-products-2026-11-12/deliveries/CAIN-A75-001/signed-sample",
+      "bundle_name": "signed-sample",
+      "verifier": "verify_offline.py",
+      "files": {
+        "attestation.json": {
+          "bytes": 16131,
+          "sha256": "201b6deb1fcd2b158ed87d90131fba14d2f918e390cb7ff7352b4146aaa6ca2a"
+        },
+        "manifest.json": {
+          "bytes": 825,
+          "sha256": "042c9a6eee51e511e1654f0704218fa01e46cf8f495d54b5f4806b91efd6a82b"
+        },
+        "public_key.txt": {
+          "bytes": 45,
+          "sha256": "d2424f4b3fa58ea0b295d5caaba474c059e21d74fe5630bcccd82677b990c244"
+        },
+        "report.md": {
+          "bytes": 2943,
+          "sha256": "376accab60d08c9415db8ca1d2e68a654a755334fef9cf6246f13c43f39a1cd4"
+        },
+        "verify_offline.py": {
+          "bytes": 16126,
+          "sha256": "07572dc0add3cd199299931df0fad49ab87d4d6ef5e1bdad70f740b8bf9b2cf4"
+        }
+      },
+      "levels": {
+        "L1_integrity": true,
+        "L2_chain": false,
+        "L3_anchor": false,
+        "L4_artifact_binding": true
+      },
+      "checks": {
+        "valid_bundle": {
+          "pass": true,
+          "exit": 0,
+          "verdict": "VERIFIED",
+          "stdout": "attestation: 47e16507112fd74ed7b32e650d97f2601ec3f0280acdba99be58ebe6f453e806\nverdict:     VERIFIED_RUN\nsignature:   PASS\n\nPASS  0 failures\n",
+          "stderr": ""
+        },
+        "tampered_record_rejected": {
+          "pass": true,
+          "target": "attestation.json",
+          "exit": 1,
+          "verdict": "NOT_VERIFIED",
+          "stdout": "FAIL  cannot read attestation.json: Expecting property name enclosed in double quotes: line 2 column 1 (char 2)\n",
+          "stderr": ""
+        },
+        "manifest_hashes": {
+          "pass": true
+        }
+      },
+      "verdict": "VERIFIED",
+      "highest_level": "L1"
+    }
+  ]
+}

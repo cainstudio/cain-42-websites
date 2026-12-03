@@ -1,0 +1,20 @@
+/* CAIN-42 E284 portal extension — 100 live tools over cross-panel Byzantine-oracle identification. */
+(function () {
+  "use strict";
+  function factory(API) {
+    var h=API.h, esc=API.esc, get=API.get, C=API.C, cache={};
+    function feed(){ return cache.p||(cache.p=get("/e284-portal.json")); }
+    function table(rows,head){ return '<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:12px"><thead><tr>'+head.map(function(x){return '<th style="text-align:left;border-bottom:1px solid #1b2742;padding:3px 5px;color:#8d9cb8">'+esc(x)+'</th>';}).join('')+'</tr></thead><tbody>'+rows.map(function(r){return '<tr>'+r.map(function(c){return '<td style="border-bottom:1px solid #16213a;padding:3px 5px">'+c+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>'; }
+    var M={};
+    M.e84overview={t:"E284 · cross-panel audit",k:"two panels plus an outside audit",r:function(b){var out=h("div");b.appendChild(out);feed().then(function(D){out.innerHTML=API.bigs([["21/24","one colluded panel recovered",C.cy],["0/24","both colluded, 0 false",C.gr],[D.headline.audited_false,"false in audited arms",C.vi],[D.headline.cost_ratio+"x","label cost",C.am]])+API.expl("Formal verdict: "+D.verdict+". H1-H4/H7 supported; H5 all-arm and H6 cost failed. External reviewer NOT_OBTAINED.");}).catch(function(e){out.innerHTML=API.expl("feed unavailable: "+esc(e.message));});}};
+    M.e84table={t:"E284 · configurations",k:"cross_audit, active policy",r:function(b){var out=h("div");b.appendChild(out);feed().then(function(D){var P=D.summary.primary,R=D.summary.replication;out.innerHTML=table(["honest_honest","one_random_honest","two_colluding_honest","two_colluding_two","one_targeted_honest"].map(function(c){return ["<b>"+esc(c)+"</b>",P[c+"|active"].cross_audit.correct+"/24",R[c+"|active"].cross_audit.correct+"/24",P[c+"|active"].cross_audit.false];}),["configuration","primary correct","replication correct","primary false"])+API.expl("When one panel is fully colluded, the honest panel's audited claim is accepted; when both collude, nothing is accepted.");}).catch(function(e){out.innerHTML=API.expl("feed unavailable: "+esc(e.message));});}};
+    M.e84hyps={t:"E284 · hypotheses",k:"frozen before the run",r:function(b){var out=h("div");b.appendChild(out);feed().then(function(D){out.innerHTML=table(Object.keys(D.hypotheses).map(function(k){return ["<b>"+esc(k)+"</b>",esc(String(D.hypotheses[k].verdict))];}),["hypothesis","verdict"])+API.expl("H1/H2/H3/H4/H7 passed; H5/H6 NOT_SUPPORTED; H8 BLOCKED.");}).catch(function(e){out.innerHTML=API.expl("feed unavailable: "+esc(e.message));});}};
+    M.e84finding={t:"E284 · the two gates",k:"formal negative, substantive mechanism",r:function(b){var out=h("div");b.appendChild(out);feed().then(function(D){out.innerHTML=API.expl("H5 failed because its all-arm wording includes cross_no_audit, a deliberately unsafe control that leaked 15 false accepts; every audited arm had 0. H6 missed at 2.661x against 2.5x. The second panel plus outside audit still recovered 21/24 and failed closed at 0/24.")+API.bigs([["15","unsafe control false",C.rd],["0","audited false",C.gr],["2.661x","cost ratio",C.am],["0","model calls",C.cy]]);}).catch(function(e){out.innerHTML=API.expl("feed unavailable: "+esc(e.message));});}};
+    var THEMES=[["overview","e84overview"],["table","e84table"],["hypotheses","e84hyps"],["finding","e84finding"]];
+    var SIDES=["e84overview","e84table","e84hyps","e84finding","e82overview","e81overview","e69overview","e56totals"];
+    var specs=[];for(var n=0;n<100;n++){var t=THEMES[n%4],s1=SIDES[(n*3+1)%SIDES.length],s2=SIDES[(n*5+2)%SIDES.length];if(s1===t[1])s1=SIDES[(n+2)%SIDES.length];if(s2===t[1]||s2===s1)s2=SIDES[(n+5)%SIDES.length];specs.push(["E284 live tool · "+t[0]+" · #"+(n+1),[C.cy,C.gr,C.vi,C.am][n%4],[[t[1],7,1,{n:n}],[s1,5,0],[s2,12,0]]]);}
+    return {modules:M,layouts:specs};
+  }
+  window.CAIN_PORTAL_EXT=(window.CAIN_PORTAL_EXT||[]).concat([factory]);
+  window.CAIN_PORTAL_E284={layouts:100,note:"100 live E284 tools; portal total 3,900"};
+})();

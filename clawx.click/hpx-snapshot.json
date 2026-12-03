@@ -1,0 +1,136 @@
+{
+ "schema": "cain42.hpx.snapshot.v1",
+ "study": "HPX-1",
+ "title": "The headroom of per-question operator choice is real and no deployable policy reaches it",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "HEADROOM_MEASURED_POLICY_SELECTION_UNREACHABLE",
+ "seal": "OMEGA-000001036",
+ "seal_number": 1036,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "4b522cabb85ee1f49a50d3f5419372e16db21131af7693bc35bdfde0cec5ad41",
+ "bundle": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/verify_hpx_offline.py",
+ "verifier_checks": "27/27",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T17:10:47Z",
+ "headline": {
+  "combo_a": {
+   "eval_questions": 5340,
+   "headroom": 0.094195,
+   "inert": [
+    "backadj",
+    "collider_bias"
+   ],
+   "pertype_choice": {
+    "ate": 7,
+    "backadj": 7,
+    "collider_bias": 7,
+    "correlation": 7,
+    "det-counterfactual": 7,
+    "ett": 7,
+    "exp_away": 7,
+    "marginal": 7,
+    "nde": 7,
+    "nie": 7
+   },
+   "policies": {
+    "BASE": {
+     "accuracy": 0.58427,
+     "applications": 0.0
+    },
+    "FULL": {
+     "accuracy": 0.870037,
+     "applications": 1.0
+    },
+    "HYBRID": {
+     "accuracy": 0.870037,
+     "applications": 1.0
+    },
+    "INERT_SKIP": {
+     "accuracy": 0.870037,
+     "applications": 0.831461
+    },
+    "MAJORITY": {
+     "accuracy": 0.718165,
+     "applications": 1.0
+    },
+    "ORACLE": {
+     "accuracy": 0.964232,
+     "applications": 0.0
+    },
+    "PERTYPE": {
+     "accuracy": 0.870037,
+     "applications": 1.0
+    }
+   }
+  },
+  "unseen_b": {
+   "eval_questions": 5340,
+   "headroom": 0.094569,
+   "inert": [
+    "backadj"
+   ],
+   "pertype_choice": {
+    "ate": 7,
+    "backadj": 7,
+    "collider_bias": 7,
+    "correlation": 7,
+    "det-counterfactual": 7,
+    "ett": 7,
+    "exp_away": 7,
+    "marginal": 7,
+    "nde": 7,
+    "nie": 7
+   },
+   "policies": {
+    "BASE": {
+     "accuracy": 0.577528,
+     "applications": 0.0
+    },
+    "FULL": {
+     "accuracy": 0.873034,
+     "applications": 1.0
+    },
+    "HYBRID": {
+     "accuracy": 0.873034,
+     "applications": 1.0
+    },
+    "INERT_SKIP": {
+     "accuracy": 0.873034,
+     "applications": 0.844944
+    },
+    "MAJORITY": {
+     "accuracy": 0.723034,
+     "applications": 1.0
+    },
+    "ORACLE": {
+     "accuracy": 0.967603,
+     "applications": 0.0
+    },
+    "PERTYPE": {
+     "accuracy": 0.873034,
+     "applications": 1.0
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_no_deployable_router_beats_full": true,
+  "H2_real_per_question_headroom": true,
+  "H3_inert_skip_saves_without_loss": true,
+  "H4_replicated_on_salt2": true
+ },
+ "finding": "On the full official CLADDER v1 release, skipping the ACX capability on the query types where it is provably inert (backadj, collider_bias) preserves accuracy exactly (0.8700) while removing 16.9% of capability applications. No truth-free router beats unconditional application: the 0.8717 -> 0.9418 oracle gap needs a correctness signal this benchmark does not expose. Self-consistency across surface variants is far worse (0.64-0.77).",
+ "lineage": "SIA-7 (the average hid a -0.127 conditional regression; oracle router ceiling 0.942) -> HPX-1 (routers on real data: waste removable, accuracy gap not reachable without the truth)",
+ "limits": [
+  "Real benchmark, one deterministic solver, one host, one team; no external reviewer.",
+  "The eight operator sets are declared; a different operator grammar could have different headroom.",
+  "The oracle ceiling uses the answer and is not a policy.",
+  "The inert saving is measured on this benchmark's query-type mix.",
+  "No deployable router tested here reaches the ceiling; that is a measured negative, not a proof that no signal exists.",
+  "Not general RSI and not AGI."
+ ]
+}

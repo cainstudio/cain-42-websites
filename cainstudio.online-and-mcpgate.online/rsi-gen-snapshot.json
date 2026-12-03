@@ -1,0 +1,45 @@
+{
+ "schema": "cain42.gen.snapshot.v1",
+ "study": "RSI-GEN",
+ "title": "Phase two: a generative improver against the fixed-library saturation",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001348",
+ "seal_number": 1348,
+ "sealed": true,
+ "merkle_root": "e0f1b4880bb31f0a6dd2f0ee71fbbcde3eeeb3a818acae4488df175ec9de465b",
+ "bundle": "https://clawx.click/evidence/rsi-gen-phase2-2026-12-01/",
+ "verifier": "verify_gen_offline.py",
+ "verifier_checks": "18/18",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:31:58Z",
+ "levels": 100,
+ "results": {
+  "1d7e97c435570d8d9fe8d06d85392327": {
+   "FIXED_final": 0.7087408788155725,
+   "GEN_final": 0.7087408788155725,
+   "FIXED_d_star": 1,
+   "GEN_d_star": 1,
+   "flat": 0.1919023338231053
+  },
+  "318da80a8ae6e218b272343733030e3c": {
+   "FIXED_final": 0.706032251650943,
+   "GEN_final": 0.706032251650943,
+   "FIXED_d_star": 1,
+   "GEN_d_star": 1,
+   "flat": 0.18742791882577087
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 11,
+ "finding": "A generative phase-program improver did not accept more upgrades and did not lower the sealed gap on the sealed salts: the extra program structure did not generalise. The compute-matched flat search is about 3.7x better. The bottleneck is the evidence used to select upgrades, not the size of the upgrade library.",
+ "limits": [
+  "constructed anisotropic quadratic landscapes and coordinate descent; not a model, not a benchmark",
+  "the phase-program grammar is operator-declared (step changes, append, split, swap); the organism selects",
+  "100 levels executed; the measured value is D* and the sealed gap, not a 100-level capability claim",
+  "the compute-matched flat control spends the same total evaluations directly on the policy",
+  "one host; two committed salts; no external reviewer; no independent reproduction"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.smf.snapshot.v1",
+ "evolution": "SMF",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T15:20:55Z",
+ "verdict": "GOVERNED_MEMORY_FRONTIER_AND_AGENT_SUBSTITUTABILITY_SUPPORTED",
+ "headline": {
+  "composition_length": {
+   "0": 2,
+   "1": 4,
+   "2": 8,
+   "3": 16,
+   "4": 32,
+   "5": 64
+  },
+  "full_salt1": 72,
+  "full_salt2": 72,
+  "isolated_salt1": 1,
+  "isolated_salt2": 0,
+  "generalist_salt1": 72,
+  "depth_limited_salt1": 26,
+  "no_admission_salt1": 30,
+  "primitives_salt1": 1,
+  "churn_tasks_salt1": 14,
+  "churn_full_salt1": 14,
+  "churn_memory_loss_salt1": 8,
+  "entries": 244,
+  "eris_compounds": 12,
+  "poison_admitted": 0,
+  "model_calls": 0,
+  "transport_refused": true,
+  "logs_identical": true,
+  "remote_compute": true,
+  "churn_tasks_salt2": 18,
+  "churn_full_salt2": 18,
+  "churn_memory_loss_salt2": 9
+ },
+ "arms": {
+  "salt1": {
+   "FULL": 72,
+   "GENERALIST": 72,
+   "ISOLATED": 1,
+   "MEMORY_LOSS_CHURN": 43,
+   "DEPTH_LIMITED": 26,
+   "NO_ADMISSION": 30,
+   "PRIMITIVES": 1
+  }
+ },
+ "arms_salt2": {
+  "FULL": 72,
+  "GENERALIST": 72,
+  "ISOLATED": 0,
+  "MEMORY_LOSS_CHURN": 45,
+  "DEPTH_LIMITED": 24,
+  "NO_ADMISSION": 30,
+  "PRIMITIVES": 0
+ },
+ "hypotheses": {
+  "H1_frontier_law": "SUPPORTED",
+  "H2_shared_memory_dominance": "SUPPORTED",
+  "H3_deep_frontier": "SUPPORTED",
+  "H4_agent_substitutability": "SUPPORTED",
+  "H5_admission_load_bearing": "SUPPORTED",
+  "H6_generalist_reference": "PARITY",
+  "H7_integrity": "SUPPORTED",
+  "H8_transport": "SUPPORTED",
+  "H9_replication": "SUPPORTED",
+  "H10_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000580",
+ "seal_number": 580,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f221d023ec817e842da05217b45bf246b97f670271c8af7ede8a530705aecbc0",
+ "bundle": "https://clawx.click/evidence/smf-frontier-law-2026-11-27/",
+ "verifier_checks": "33/33",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "A constructed microcosm: 1009 values, six unary primitives, six examples per task; composition length doubles by construction of the schedule.",
+  "Agents are deterministic in-process research agents with study-derived Ed25519 keys; they are not LLM agents.",
+  "Sealed tasks are held-out recombinations of parts the organism learned; they are not arbitrary programs outside its composition family.",
+  "Only the FULL arm uses the real two-host memory; the other arms are in-process replays of the same schedule (disclosed).",
+  "The transport drill closes the SSH port (connection refused) and is not an induced network partition.",
+  "Sealed solves are computed in one process; the remote OS computes only the probe batch.",
+  "0 model calls, $0 API; external reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.blc.snapshot.v1",
+ "study": "BLC-1",
+ "title": "Re-deciding the RSD-1 docket with the block structure the original studies used",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "BLOCKED_REDECISION_SUPPORTED",
+ "seal": "OMEGA-000001055",
+ "seal_number": 1055,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "2553c361640f1a341844f4bfe6330026f565a80c182ef18b59a046b47fc52221",
+ "bundle": "https://clawx.click/evidence/blc-blocked-redecision-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/blc-blocked-redecision-2026-11-30/verify_blc_offline.py",
+ "verifier_checks": "25/25",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T17:23:14Z",
+ "summary": {
+  "blocked_over_plain_by_source": {
+   "CMP-1": 1.0,
+   "META-1": 0.3336,
+   "PRS-1": 1.0002,
+   "XGR-1": 1.0
+  },
+  "by_source": {
+   "CMP-1": {
+    "decidable_blocked": 0,
+    "decidable_plain": 0,
+    "flips": 0,
+    "n": 12
+   },
+   "META-1": {
+    "decidable_blocked": 15,
+    "decidable_plain": 6,
+    "flips": 9,
+    "n": 16
+   },
+   "PRS-1": {
+    "decidable_blocked": 4,
+    "decidable_plain": 4,
+    "flips": 0,
+    "n": 10
+   },
+   "XGR-1": {
+    "decidable_blocked": 0,
+    "decidable_plain": 0,
+    "flips": 0,
+    "n": 12
+   }
+  },
+  "contrasts": 50,
+  "decidable_blocked": 19,
+  "decidable_plain": 10,
+  "flips": 9,
+  "flips_to_confirmed": 0,
+  "flips_to_informative_null": 3,
+  "flips_to_negative": 6
+ },
+ "hypotheses": {
+  "H1_point_estimate_unchanged": true,
+  "H2_more_contrasts_become_decidable": true,
+  "H3_no_verdict_flips_to_confirmed": true,
+  "H4_blocking_reduces_se_in_a_source_and_never_hurts": true,
+  "H5_random_reblock_does_not_explain_it": true,
+  "H6_replicated_under_salt2": true
+ },
+ "finding": "RSD-1 pooled paired observations and used a plain SE. Blocking by the unit already encoded in the pair id raises decidable contrasts from 10 to 19 of 50 and resolves 9 verdicts: 6 to NEGATIVE, 3 to INFORMATIVE_NULL, 0 to CONFIRMED. Point estimates are unchanged. A random re-blocking of the same sizes does not reduce the SE. The correction makes the meta-move failure decisive; it does not rescue any claim.",
+ "lineage": "RSD-1 (decidability) -> SIA-7 (free-covariate estimator) -> BLC-1 (the RSD docket re-decided with its own block structure)",
+ "limits": [
+  "A record-level re-analysis of RSD-1's own extracted pairs; no study is re-executed.",
+  "The block is the prefix already in the pair id; no new covariate was invented, but the choice of block level is a modelling decision.",
+  "Blocking changes the variance estimator, not the point estimate; H1 checks that it does not move.",
+  "The placebo re-blocks the same values with the same block sizes and must not reduce the SE.",
+  "A decisive negative for a null result is still a negative: no underpowered contrast becomes a new positive claim.",
+  "No external reviewer; no third-party audit; not general RSI and not AGI."
+ ],
+ "superseded_by": {
+  "study": "BLV-1",
+  "seal": "OMEGA-000001064",
+  "note": "CORRECTED BY BLV-1 (OMEGA-000001064): the fixed-block variance used here under-covers when the block is a sample (0.717 coverage, 0.283 null rejection in simulation). The cluster-robust variance gives 10 -> 11 of 50 decidable and 1 verdict change, not 19 / 9. The point estimates and the no-new-positives property stand; the decidability count does not.",
+  "corrected": {
+   "decidable": "10 -> 11 of 50",
+   "flips": 1
+  }
+ }
+}

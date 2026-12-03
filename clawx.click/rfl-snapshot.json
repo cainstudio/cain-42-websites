@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.rfl.snapshot.v1",
+ "evolution": "RFL",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T21:18:53Z",
+ "verdict": "RETRIEVAL_FLOOD_SUPPORTED",
+ "finding": "A memory that ranks by claimed score is captured: RECENCY/CLAIMED succeed on 0 families and execute a false entry on every query. Verification at admission succeeds on every family at 0 audits; a per-key quota is flooded by ten keys (0) while a per-root quota holds (1). Post-retrieval audit works but costs 11.16/11.05 verifications per query.",
+ "headline": {
+  "arms": 7,
+  "families": 40,
+  "flood": [
+   8,
+   12
+  ],
+  "adversary_keys": 10,
+  "recency_s1": 0.0,
+  "claimed_s1": 0.0,
+  "verified_s1": 1.0,
+  "verified_s2": 1.0,
+  "quota_writer_s1": 0.0,
+  "quota_writer_s2": 0.0,
+  "quota_root_s1": 1.0,
+  "quota_root_s2": 1.0,
+  "audit_s1": 1.0,
+  "audit_s2": 1.0,
+  "audit_cost_s1": 11.15625,
+  "audit_cost_s2": 11.05,
+  "false_exec_s1": 1.0,
+  "false_exec_s2": 1.0,
+  "memory_entries": 732,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_claim_ranking_is_captured": "SUPPORTED",
+  "H2_admission_verification_is_free_at_retrieval": "SUPPORTED",
+  "H3_quota_must_be_per_root": "SUPPORTED",
+  "H4_post_retrieval_audit_has_a_flood_tax": "SUPPORTED",
+  "H5_integrity_and_admission": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000821",
+ "seal_number": 821,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "773ea592ebcb604a42169edcb257003dab0fa1159f9cd3b19db02e0e04d1d3cb",
+ "bundle": "https://clawx.click/evidence/rfl-retrieval-flood-2026-11-28/",
+ "verifier_checks": "623/623",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED"
+}

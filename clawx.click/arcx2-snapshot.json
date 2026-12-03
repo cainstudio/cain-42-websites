@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.arcx2.snapshot.v1",
+ "study": "ARCX-2",
+ "title": "ARC-AGI-1: object-centric representation does not beat the random-object control",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "OBJECT_CENTRIC_NOT_SUPPORTED",
+ "seal": "OMEGA-000001659",
+ "seal_number": 1659,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "39b9fb08c1c11740e00a9e344454b27157af83a9491a836ef47570734d0f875a",
+ "bundle": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/",
+ "verifier": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/verify_arcx2_offline.py",
+ "verifier_checks": "34/34",
+ "tamper": "6/6 rejected",
+ "generated_at": "2026-12-02T22:51:15Z",
+ "sealed_at": "2026-12-02T22:50:29Z",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "tasks": 400,
+ "sesoi": 0.03,
+ "means": {
+  "RAW": 0.532911,
+  "OBJ": 0.544679,
+  "RANDOM": 0.525063
+ },
+ "h1": {
+  "n": 400,
+  "mean": 0.011768,
+  "sd": 0.198953,
+  "se": 0.009948,
+  "t": 1.182991,
+  "p_one_sided": 0.11840631182468182,
+  "ci95": [
+   -0.007729,
+   0.031265
+  ],
+  "mde80": 0.027869,
+  "wins": 33,
+  "losses": 30,
+  "sesoi": 0.03,
+  "outcome": "SIGNIFICANT_BELOW_SESOI",
+  "supported": false
+ },
+ "h2": {
+  "n": 400,
+  "mean": 0.019616,
+  "sd": 0.177729,
+  "se": 0.008886,
+  "t": 2.207356,
+  "p_one_sided": 0.013644615863999373,
+  "ci95": [
+   0.002198,
+   0.037033
+  ],
+  "mde80": 0.024896,
+  "wins": 22,
+  "losses": 14,
+  "sesoi": 0.03,
+  "outcome": "SIGNIFICANT_BELOW_SESOI"
+ },
+ "h3": {
+  "n": 400,
+  "mean": 0.01,
+  "sd": 0.099623,
+  "se": 0.004981,
+  "t": 2.007561,
+  "p_one_sided": 0.022344956534658886,
+  "ci95": [
+   0.000237,
+   0.019763
+  ],
+  "mde80": 0.013955,
+  "wins": 4,
+  "losses": 0,
+  "sesoi": 0.03,
+  "outcome": "INFORMATIVE_NULL"
+ },
+ "finding": "On the 400 sealed ARC-AGI-1 evaluation tasks, object-centric decomposition moves per-cell accuracy from 0.5329 to 0.5447 (+0.0118, 95% CI [-0.0077, +0.0313], MDE 0.0279). The random-object control moves by +0.0196: the apparent gain is added primitive coverage, not object-centric semantics. Exact solve is unchanged. Below the 0.03 bar: NOT SUPPORTED.",
+ "limits": [
+  "declared depth-2 DSL, not an ARC leaderboard solver",
+  "object primitives add coverage; the RANDOM arm isolates that",
+  "cell accuracy is graded; exact solve is descriptive",
+  "deterministic engine, 0 model calls; one host",
+  "record-level verification; engine withheld; no external reviewer"
+ ]
+}

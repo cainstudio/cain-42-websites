@@ -1,0 +1,56 @@
+# MCPGate Robots.txt
+# Self-hosted deployment of CAIN Trust Fabric
+# AI Infrastructure Validated Trust Runtime for Autonomous Systems
+
+User-agent: *
+Allow: /
+
+# API endpoints - internal
+Disallow: /api/
+Allow: /api/v1/proof/
+Allow: /api/v1/decision
+Allow: /api/v1/evidence
+
+# Security and Proof paths
+Allow: /.well-known/
+Allow: /proof/
+Allow: /proof/bundle/
+Allow: /mcpgate-proof/
+Allow: /sandbox
+
+# Documentation
+Allow: /docs/
+
+# Sitemaps
+Sitemap: https://mcpgate.online/sitemap.xml
+
+# AI/ML Crawler directives
+User-agent: AIUI-Duty
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Crawler delay for respectful crawling
+Crawl-delay: 1

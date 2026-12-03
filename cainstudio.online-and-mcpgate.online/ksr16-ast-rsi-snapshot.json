@@ -1,0 +1,62 @@
+{
+  "schema": "cain42.ksr16.snapshot.v1",
+  "study": "KSR-16 Free-Form Python AST Synthesis, Repo Evolution & Formal Oracles",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T02:45:40Z",
+  "bundle": "ksr16-freeform-ast-rsi-2026-12-02",
+  "bundle_url": "https://clawx.click/evidence/ksr16-freeform-ast-rsi-2026-12-02/",
+  "paper_url": "https://clawx.click/paper.html",
+  "seal": "OMEGA-000001623",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "e993fd4774557726771a709d1d78a9287a1b8f6b8f113f92151ac12576f24459",
+  "headline": "KSR-16 Free-Form Python AST RSI (OMEGA-000001623 ALLOWED, $0 API): Free-form AST synthesis + SymPy semantic dedup (54 pruned) + Wake-Sleep library (6 helpers) scored 50W/7L vs baselines, 34W/14L vs RND_AST, 28W/19L vs 2x NR_DOUBLE across 144 held-out unseen instances (transfer 0W/0L); Real git-worktree CAIN Repo Evolution: 1/3 patches (1.597x geomean, 100% pytest + 200-input Hypothesis diff, 10/10 security refused); $0 Z3/SymPy/SciPy/Hypothesis formal oracles caught 8/8 PhD defects; 8/12 Holm-supported; Tamper 12/12 rejected.",
+  "hypotheses_supported": 8,
+  "hypotheses_total": 12,
+  "gates": {
+    "A": "SUPPORTED",
+    "B": "SUPPORTED",
+    "C": "NOT_SUPPORTED",
+    "D": "NOT_SUPPORTED",
+    "E": "SUPPORTED",
+    "F": "NOT_SUPPORTED",
+    "G": "SUPPORTED",
+    "H": "SUPPORTED",
+    "I": "SUPPORTED",
+    "J": "SUPPORTED",
+    "K": "BLOCKED",
+    "L": "PARTIAL"
+  },
+  "ast_gp_summary": {
+    "total_heldout_instances": 144,
+    "wins_vs_base": 50,
+    "losses_vs_base": 7,
+    "wins_vs_rnd": 34,
+    "losses_vs_rnd": 14,
+    "wins_vs_nr2x": 28,
+    "losses_vs_nr2x": 19,
+    "xfer_wins_vs_base": 0,
+    "xfer_losses_vs_base": 0,
+    "total_sympy_dedup_pruned": 54,
+    "invented_library_count": 6,
+    "all_bwrap_verified": true,
+    "all_static_clean": true
+  },
+  "repo_evolve_summary": {
+    "patches_tested": 3,
+    "patches_promoted": 1,
+    "geometric_mean_speedup_x": 1.597,
+    "all_pytest_passed": true,
+    "all_hypothesis_200_ok": true,
+    "all_bit_exact": true,
+    "forbidden_10_all_refused": true
+  },
+  "formal_oracles_summary": {
+    "oracles_total": 8,
+    "buggy_defects_caught": 8,
+    "all_caught": true
+  },
+  "tamper": "12/12",
+  "external_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING"
+}

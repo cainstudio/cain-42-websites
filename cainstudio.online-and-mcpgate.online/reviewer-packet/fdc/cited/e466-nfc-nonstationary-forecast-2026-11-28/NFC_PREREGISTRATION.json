@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.nfc.preregistration.v1",
+ "evolution": "NFC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-28T20:17:26Z",
+ "head_at_freeze": "e6777fe3e6dbe7b0e3cd990485902076c6644d46",
+ "title": "The forecast that will not expire: detect a regime change from the colony's own outcomes",
+ "question": "The world's family effect rotates after the finalists are chosen. Can the colony detect the change from its own signed outcomes, re-open the finalist set, and recover the decision and the calibration before the budget runs out?",
+ "design": {
+  "families": 4,
+  "depths": 3,
+  "per_cell": 5,
+  "candidates": 60,
+  "testable": 48,
+  "heldout": 12,
+  "budget": 240,
+  "change_at": 168,
+  "worlds_per_salt": 64,
+  "controls_per_salt": 32,
+  "salts": 2,
+  "arms": [
+   "static",
+   "window",
+   "detector",
+   "screen",
+   "oracle"
+  ],
+  "detect_win": 16,
+  "detect_gap": 0.22,
+  "detect_checks": 2,
+  "window": 80,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "pilot": "Thresholds were set on two non-sealed pilot salts, archived as NFC_PILOT.json."
+ },
+ "hypotheses": {
+  "H1_detection": "the detector fires in >= 90% of change worlds with median latency <= 24 experiments and <= 30% false alarms on stationary controls, on both salts",
+  "H2_recovery": "detector regret <= 0.10 and at least 0.10 below the stale static fit, on both salts",
+  "H3_recalibration": "detector held-out Brier <= 0.045 and at least 0.02 below static, on both salts",
+  "H4_the_trap": "the static fit promotes a pre-change winner in >= 80% of worlds with regret >= 0.15, on both salts",
+  "H5_budget": "no arm exceeds 240 experiments, on both salts",
+  "H6_governance": "chain, signatures, replay, tenant isolation, tamper detection, no-authority and 4 distinct PIDs pass on both salts",
+  "H7_external_review": "no external reviewer (BLOCKED)"
+ },
+ "verdict_rule": "NONSTATIONARY_FORECAST_SUPPORTED iff H1-H6 hold; otherwise NOT_SUPPORTED",
+ "salts_commitment": {
+  "salt1": "1c9e3286a60709d3ad9a5ab385d28e1e6bb5d14a38129cb3df5e2c38994056a2",
+  "salt2": "f0c4044e2bd7fc7f3c1dec6dbb8ecc5ccd2aa55ffb506cb407d022c8b26ed160"
+ },
+ "engine_sha256": {
+  "cain/nonstationary_forecast/run.py": "83d71c2764369933d42770ee3aa93005213bbeb5fce9c968a92efce6b8aada0d",
+  "cain/nonstationary_forecast/domain.py": "14aa4dcda831884b6af47f2ba6469749d1cec882d7a7d47a9230d3c47ec270bc",
+  "cain/nonstationary_forecast/memory.py": "3a5f2c03cb0dda8d9268e936fa59d812c2be472a669b729a69f15a225d75789a",
+  "cain/nonstationary_forecast/verify_nfc_offline.py": "a998aa9fde07157e07708bd42ec69be3db7865b6daa58d897daa6689e3ae873d"
+ },
+ "limits": [
+  "Constructed 60-candidate experiment microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The change is one designed family rotation at experiment 168; other change shapes are not tested.",
+  "A detected change is a change in the colony's own outcomes, not proof of an external cause.",
+  "The forecast is a signed claim, never an authorization.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

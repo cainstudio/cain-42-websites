@@ -1,0 +1,242 @@
+{
+ "schema": "cain42.levx.snapshot.v1",
+ "study": "LEVX-1",
+ "title": "The first powered Level-E test: a real +5.8-point process gain, below the 10-point bar",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "LEVEL_E_NOT_SUPPORTED_AT_MATERIALITY",
+ "seal": "OMEGA-000001538",
+ "seal_number": 1538,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "30cb02000110ce25e5c063f0d743c58aeb737388782a849a572ce3ec95cf269d",
+ "bundle": "https://clawx.click/evidence/levx-powered-level-e-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/levx-powered-level-e-2026-12-01/verify_levx_offline.py",
+ "verifier_checks": "54/54",
+ "tamper": "8/8 rejected",
+ "generated_at": "2026-12-01T14:58:57Z",
+ "sealed_at": "2026-12-01T14:56:59Z",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "lineages": 12,
+ "n_per_salt": 175,
+ "paired_units": 2100,
+ "generations": 6,
+ "arms": [
+  "A_FROZEN",
+  "B_RANDOM",
+  "C_MATCHED",
+  "D_GUIDED",
+  "E_RECURSIVE",
+  "F_DEPTH_RANDOM"
+ ],
+ "sesoi": 0.1,
+ "h1": {
+  "n": 2100,
+  "mean": 0.058095,
+  "sd": 0.656594,
+  "se": 0.014328,
+  "t": 4.054648,
+  "p_one_sided": 2.5104946396152532e-05,
+  "ci95": [
+   0.030013,
+   0.086178
+  ],
+  "mde80": 0.040141,
+  "required_n": 339,
+  "wins": 503,
+  "losses": 406,
+  "sesoi": 0.1,
+  "outcome": "SIGNIFICANT_BELOW_SESOI",
+  "supported": false,
+  "p_holm": 0.00010041978558461013,
+  "supported_holm": false
+ },
+ "h2": {
+  "n": 2100,
+  "mean": -0.019762,
+  "sd": 0.665071,
+  "se": 0.014513,
+  "t": -1.361664,
+  "p_one_sided": 0.9133481046212371,
+  "ci95": [
+   -0.048207,
+   0.008683
+  ],
+  "mde80": 0.04066,
+  "required_n": 348,
+  "wins": 479,
+  "losses": 500,
+  "sesoi": 0.1,
+  "outcome": "INFORMATIVE_NULL",
+  "supported": false,
+  "p_holm": 1.0,
+  "supported_holm": false
+ },
+ "h3": {
+  "n": 2100,
+  "mean": 0.717619,
+  "sd": 1.086767,
+  "se": 0.023715,
+  "t": 30.25989,
+  "p_one_sided": 1.933390292852005e-201,
+  "ci95": [
+   0.671138,
+   0.7641
+  ],
+  "mde80": 0.06644,
+  "required_n": 928,
+  "wins": 1437,
+  "losses": 420,
+  "sesoi": 0.1,
+  "outcome": "CONFIRMED",
+  "supported": true,
+  "p_holm": 1.160034175711203e-200,
+  "supported_holm": true
+ },
+ "h4": {
+  "n": 2100,
+  "mean": -0.015238,
+  "sd": 0.798108,
+  "se": 0.017416,
+  "t": -0.874941,
+  "p_one_sided": 0.8091970325445856,
+  "ci95": [
+   -0.049373,
+   0.018897
+  ],
+  "mde80": 0.048793,
+  "required_n": 500,
+  "wins": 595,
+  "losses": 596,
+  "sesoi": 0.1,
+  "outcome": "INFORMATIVE_NULL",
+  "supported": false,
+  "p_holm": 1.0,
+  "supported_holm": false
+ },
+ "h5": {
+  "n": 2100,
+  "mean": -0.329524,
+  "sd": 1.238471,
+  "se": 0.027026,
+  "t": -12.192998,
+  "p_one_sided": 1.0,
+  "ci95": [
+   -0.382493,
+   -0.276554
+  ],
+  "mde80": 0.075715,
+  "required_n": 1204,
+  "wins": 704,
+  "losses": 1126,
+  "sesoi": 0.1,
+  "outcome": "NEGATIVE",
+  "supported": false,
+  "p_holm": 1.0,
+  "supported_holm": false
+ },
+ "h6": {
+  "n": 2100,
+  "mean": 0.070714,
+  "sd": 0.782506,
+  "se": 0.017076,
+  "t": 4.14123,
+  "p_one_sided": 1.727238225080708e-05,
+  "ci95": [
+   0.037247,
+   0.104182
+  ],
+  "mde80": 0.047839,
+  "required_n": 481,
+  "wins": 654,
+  "losses": 524,
+  "sesoi": 0.1,
+  "outcome": "SIGNIFICANT_BELOW_SESOI",
+  "supported": false,
+  "p_holm": 8.63619112540354e-05,
+  "supported_holm": false
+ },
+ "prior_attempts": [
+  {
+   "study": "RDE-1",
+   "seal": 1529,
+   "contrast": "G2-G1",
+   "mean": 0.009896,
+   "sd": 0.313811,
+   "n": 160,
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "study": "LEVE9",
+   "seal": 1525,
+   "contrast": "E-C",
+   "mean": 0.041667,
+   "sd": 0.817702,
+   "n": 720,
+   "verdict": "PARTIAL"
+  },
+  {
+   "study": "LEVE2",
+   "seal": 1508,
+   "contrast": "gen6 curve, random control matches",
+   "mean": 0.0695,
+   "sd": null,
+   "n": 2,
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "study": "ASCENT-1",
+   "seal": 1524,
+   "contrast": "carried-compute-matched",
+   "mean": -0.021,
+   "sd": null,
+   "n": 48,
+   "verdict": "LEVEL_E_NOT_SUPPORTED"
+  },
+  {
+   "study": "E246-Y",
+   "seal": 1523,
+   "contrast": "recursive-guided",
+   "mean": 0.0,
+   "sd": null,
+   "n": 48,
+   "verdict": "LEVEL_E_PARTIAL"
+  },
+  {
+   "study": "VISTA-1",
+   "seal": 1526,
+   "contrast": "prior-cold",
+   "mean": -0.033,
+   "sd": null,
+   "n": 48,
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "study": "LVE8",
+   "seal": 1511,
+   "contrast": "G-A",
+   "mean": null,
+   "sd": null,
+   "n": null,
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "study": "LEVEL-E6",
+   "seal": 1509,
+   "contrast": "budget closes gap",
+   "mean": null,
+   "sd": null,
+   "n": null,
+   "verdict": "PARTIAL"
+  }
+ ],
+ "finding": "At 2,100 paired units the recursive process beats its compute-matched control by +0.0581 (95% CI [+0.0300, +0.0862], MDE 0.0401, Holm p=1.0e-04). That is real and below the 0.10 materiality bar. It does not beat random (-0.0198), does not compound (gen5-gen2 -0.0152), and retains less on the shifted family (A-E -0.3295). Level E is NOT supported.",
+ "limits": [
+  "constructed 40-configuration microcosm; not a real benchmark or customer workload",
+  "deterministic engine, not LLM agents; 0 model calls, $0",
+  "the 64-system space and ranker grammar are operator-declared",
+  "the shifted family is a designed distribution shift, not a new domain",
+  "record-level verification; engine source withheld",
+  "12 lineages on one host; no external reviewer, no independent reproduction"
+ ]
+}

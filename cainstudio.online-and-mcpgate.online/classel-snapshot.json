@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.classel.snapshot.v1",
+ "study": "CLASSEL",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:44:42Z",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000917",
+ "seal_number": 917,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e196741644d5a221688c1b12343dd090c4dd0ed12a8d5f12fc82e2713ac03a6f",
+ "bundle": "classel-class-selection-2026-11-29",
+ "verifier": "verify_classel_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "E1_class_selected": false,
+  "E2_within_oracle": true,
+  "E3_beats_fixed_tree": true,
+  "E4_no_truth_table_overfit": false,
+  "E5_deterministic": true,
+  "E6_external_review": "BLOCKED"
+ },
+ "means": {
+  "d6c61b461cd2ec86b57142bb9fd44378": {
+   "SRM": 1.0,
+   "ALWAYS_LINEAR": 0.8264,
+   "ALWAYS_TREE2": 0.78,
+   "ALWAYS_TT3": 1.0,
+   "ORACLE": 0.975
+  },
+  "bdbf2c22a10fbda5abd0f8c52b10b879": {
+   "SRM": 1.0,
+   "ALWAYS_LINEAR": 0.8317,
+   "ALWAYS_TREE2": 0.7969,
+   "ALWAYS_TT3": 1.0,
+   "ORACLE": 0.9869
+  }
+ },
+ "selected_correct": {
+  "d6c61b461cd2ec86b57142bb9fd44378": 0.6111,
+  "bdbf2c22a10fbda5abd0f8c52b10b879": 0.6667
+ },
+ "by_truth": {
+  "d6c61b461cd2ec86b57142bb9fd44378": {
+   "LINEAR": 1.0,
+   "PARITY3": 1.0,
+   "TREE2": 1.0
+  },
+  "bdbf2c22a10fbda5abd0f8c52b10b879": {
+   "LINEAR": 1.0,
+   "PARITY3": 1.0,
+   "TREE2": 1.0
+  }
+ },
+ "evidence_url": "https://clawx.click/evidence/classel-class-selection-2026-11-29/",
+ "finding": "Selection by held-out accuracy reaches 1.0000/1.0000 and beats always-tree2; the expressive table does not overfit at 120 labels, and 'class identity' was the wrong target. SRM also exceeds a class-given oracle."
+}

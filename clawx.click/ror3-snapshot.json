@@ -1,0 +1,215 @@
+{
+ "schema": "cain42.ror3.snapshot.v1",
+ "study": "LEVEL-E-10C",
+ "codename": "ROR-3",
+ "title": "Protocol ablation: unpaired vs paired development families",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "UNPAIRED_EFFECT_ONLY",
+ "seal": "OMEGA-000001558",
+ "seal_number": 1558,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "240cd41e3f36016877d6809e0417ee1a8ed0bc5bcf62b83bdb437e2ef8ae4eaf",
+ "bundle": "https://clawx.click/evidence/ror3-protocol-ablation-2026-12-01/",
+ "page": "/ror3.html",
+ "verifier": "https://clawx.click/evidence/ror3-protocol-ablation-2026-12-01/verify_leve10c_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T15:59:38Z",
+ "headline": "unpaired dev vs compute-matched +0.0675; paired dev vs compute-matched +0.0363; unpaired minus paired +0.0312; unpaired compounding +0.0435.",
+ "three_headline_numbers": {
+  "01_unpaired_vs_matched": {
+   "value": 0.067522,
+   "ci95": [
+    0.032477,
+    0.102567
+   ],
+   "mde80": 0.0501,
+   "p": 7.955895191420248e-05,
+   "supported": true
+  },
+  "02_paired_vs_matched": {
+   "value": 0.036272,
+   "ci95": [
+    -0.001511,
+    0.074055
+   ],
+   "mde80": 0.054014,
+   "p": 0.02994269129827862,
+   "supported": false
+  },
+  "03_unpaired_minus_paired": {
+   "value": 0.03125,
+   "ci95": [
+    -0.001535,
+    0.064035
+   ],
+   "mde80": 0.04687,
+   "p": 0.03086679898421763,
+   "supported": false
+  }
+ },
+ "hypotheses": {
+  "H1_REC_P3_gt_MATCHED": {
+   "mean": 0.036272,
+   "ci95": [
+    -0.001511,
+    0.074055
+   ],
+   "mde80": 0.054014,
+   "p": 0.02994269129827862,
+   "wins": 54,
+   "losses": 36,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H2_REC_I3_gt_MATCHED": {
+   "mean": 0.067522,
+   "ci95": [
+    0.032477,
+    0.102567
+   ],
+   "mde80": 0.0501,
+   "p": 7.955895191420248e-05,
+   "wins": 57,
+   "losses": 21,
+   "n": 128,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H3_REC_I3_gt_REC_P3": {
+   "mean": 0.03125,
+   "ci95": [
+    -0.001535,
+    0.064035
+   ],
+   "mde80": 0.04687,
+   "p": 0.03086679898421763,
+   "wins": 47,
+   "losses": 31,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H4_COMPOUND_I3_gen5_gt_gen2": {
+   "mean": 0.043527,
+   "ci95": [
+    0.01653,
+    0.070523
+   ],
+   "mde80": 0.038594,
+   "p": 0.0007885002149804425,
+   "wins": 39,
+   "losses": 14,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H5_COMPOUND_P3_gen5_gt_gen2": {
+   "mean": 0.000558,
+   "ci95": [
+    -0.017848,
+    0.018964
+   ],
+   "mde80": 0.026314,
+   "p": 0.4763083631559526,
+   "wins": 17,
+   "losses": 19,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H6_HELDOUT_I3": {
+   "mean": -0.046875,
+   "ci95": [
+    -0.073294,
+    -0.020456
+   ],
+   "mde80": 0.037768,
+   "p": 0.999747071878544,
+   "wins": 16,
+   "losses": 51,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H7_HELDOUT_P3": {
+   "mean": -0.058594,
+   "ci95": [
+    -0.089395,
+    -0.027792
+   ],
+   "mde80": 0.044034,
+   "p": 0.9999036938770014,
+   "wins": 21,
+   "losses": 61,
+   "n": 128,
+   "supported": false,
+   "supported_holm": false
+  }
+ },
+ "generation_table": {
+  "FROZEN": [
+   0.6122,
+   0.7545,
+   0.6512,
+   0.6027,
+   0.7455,
+   0.6412
+  ],
+  "MATCHED": [
+   0.611,
+   0.7411,
+   0.659,
+   0.6183,
+   0.7199,
+   0.6964
+  ],
+  "REC_P3": [
+   0.7394,
+   0.7249,
+   0.7684,
+   0.7126,
+   0.7377,
+   0.7327
+  ],
+  "REC_I3": [
+   0.7394,
+   0.7249,
+   0.7009,
+   0.7316,
+   0.7372,
+   0.764
+  ]
+ },
+ "regime_cycle": [
+  "A",
+  "B",
+  "C",
+  "A",
+  "B",
+  "C"
+ ],
+ "sesoi": 0.05,
+ "sealed_n_per_salt": 64,
+ "generations": 6,
+ "arms": [
+  "FROZEN",
+  "MATCHED",
+  "REC_P3",
+  "REC_I3"
+ ],
+ "seconds": 237.44,
+ "level_e": "see verdict",
+ "limits": [
+  "constructed conjunction-learning world",
+  "development-family design is the manipulated variable",
+  "two salts on one host",
+  "record-level verifier: statistics and balanced accuracy are recomputed from exported rows, not the secret-salt campaigns",
+  "no external review",
+  "the meta-selector remains noise-bound at 3 families per procedure"
+ ],
+ "next_hypothesis": "If the unpaired design reproduces the advantage, the ROR-1 effect is a selection-variance artifact and must not be claimed as recursive research improvement; the next test is a selector that estimates its own ranking error before promotion."
+}

@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.e333.snapshot.v1",
+ "evolution": "E333-B",
+ "frozen_label": "E333",
+ "parent_evolution": "E324",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T23:50:37Z",
+ "verdict": "NOT_SUPPORTED",
+ "designation": "E333-B",
+ "headline": {
+  "rows": 48,
+  "families_primary": 12,
+  "families_replication": 12,
+  "uniform": 0.5833,
+  "match": 0.5125,
+  "free": 0.4944,
+  "cheapest": 1.0,
+  "gain": 0.0708,
+  "strict_fraction": 0.416667,
+  "mean_uniform_cost": 17.5625,
+  "mean_free_cost": 17.375,
+  "replication_uniform": 0.5625,
+  "replication_match": 0.5167,
+  "replication_gain": 0.0458,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_cost_is_a_real_constraint": "NOT_SUPPORTED",
+  "H2_equal_cost_gain": "SUPPORTED",
+  "H3_budget_monotone": "SUPPORTED",
+  "H4_cheapest_concentration_fails": "SUPPORTED",
+  "H5_affordable_optimum": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "finding": {
+  "statement": "Auditing a certificate costs its number of rows. At the same expected verification cost as the naive uniform schedule, an exact cost-constrained minimax re-solve lowers the worst one-lie denial, and in most worlds the unconstrained optimum is already affordable at that cost. Concentrating on the cheapest certificate is a trap.",
+  "primary": {
+   "uniform": 0.583333,
+   "match": 0.5125,
+   "free": 0.494444,
+   "cheapest": 1.0,
+   "mean_gain": 0.070833
+  },
+  "replication": {
+   "uniform": 0.5625,
+   "match": 0.516667,
+   "free": 0.516667,
+   "cheapest": 1.0,
+   "mean_gain": 0.045833
+  },
+  "mean_gain_primary": 0.0708,
+  "affordable_primary": 0.75,
+  "cheapest_gap_primary": 0.4875
+ },
+ "seal": "OMEGA-000000304",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b502e3a0d9b95c42f816ba2a10acb0de653667e0a1719c67b1baddb9036ad956",
+ "bundle": "https://clawx.click/evidence/e333-audit-budget-2026-11-25/",
+ "verifier_checks": "42/42",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; E306 identification/certificate and E317 certificate generator pinned by SHA-256",
+  "captured families only; k = 4 certificates per world from one learner",
+  "cost is the certificate's row count; row-audit latency, money, rate limits and correlated row costs are not priced",
+  "the budget is an expectation: a randomised schedule is assumed implementable and the realised cost may vary around it",
+  "the attacker is modelled as a single lie row; multi-row and adaptive attackers are not priced",
+  "the free oracle (B = max cost) is the E324 schedule, computed here with the cost-constrained solver",
+  "thresholds were calibrated on E324's published rows (disclosed); E333's salts and worlds are fresh",
+  "48 rows, one host, 0 model calls, $0 API; truth is used only to select captured families and to score",
+  "external reviewer NOT OBTAINED; same team wrote worlds, certificates, LP and verifier",
+  "no third-party audit; self-generated evidence key (integrity, not identity); not general intelligence"
+ ]
+}

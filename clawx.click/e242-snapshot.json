@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.e242.snapshot.v1",
+ "evolution": "E242",
+ "parent_evolution": "E241",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T02:00:44Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "model_top": 61,
+   "model_top_2": 61,
+   "model_top_3": 61,
+   "model_top_4": 61,
+   "reference": 61,
+   "random_library": 56,
+   "primitives_d4": 62,
+   "primitives_d6_60k": 87,
+   "parameter_best": 80,
+   "e241_selector": 61
+  },
+  "primary": "model_top",
+  "primary_families": {
+   "D": 11,
+   "E": 32,
+   "F": 18
+  },
+  "selectors_valid": 24,
+  "selectors_requested": 24,
+  "spend_usd": 0.003569,
+  "calls": 7,
+  "budget_usd": 5.4,
+  "controls": {
+   "reference": 61,
+   "primitives_d4": 62,
+   "primitives_d6_60k": 87,
+   "parameter_best": 80,
+   "e241_selector": 61
+  }
+ },
+ "hypotheses": {
+  "H1_ood_gt_reference": "NOT_SUPPORTED",
+  "H2_ood_gt_primitives": "NOT_SUPPORTED",
+  "H3_ood_gt_compute_max": "NOT_SUPPORTED",
+  "H4_selector_validity": "SUPPORTED",
+  "H5_ood_gt_e241": "NOT_SUPPORTED"
+ },
+ "seal": "OMEGA-000000182",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "41d9274c689f6c09acd3bdedece3fcf99d032508333d960ca54745465f2237e5",
+ "bundle": "https://clawx.click/evidence/e242-ood-selectors-2026-11-25/",
+ "verifier_checks": "70/70",
+ "tamper": "8/8 rejected",
+ "limits": [
+  "constructed string families; D/E/F share the generator family with A/B",
+  "one model (claude-haiku-5-5), one effort setting, one run; 24 selectors",
+  "selector code withheld; SHA-256, macro libraries and witnesses published",
+  "the strongest control is depth 6 / 60,000 candidates; a win only by spending more is not a selector improvement",
+  "the verifier re-applies witnesses; it does not re-run the selector or the search",
+  "same team wrote engine, controls and verifier; no external reviewer",
+  "API cost is an estimate from token counts at published list prices, not billing",
+  "API spend $0.003569 of a $5.40 cap; estimate, not billing",
+  "selector code withheld; SHA-256, macro libraries and witnesses published"
+ ],
+ "next": "a different representation, not another family; selector + search co-evolution; second model"
+}

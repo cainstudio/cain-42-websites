@@ -1,0 +1,1628 @@
+{
+ "schema": "cain.e89.investor_claims.v1",
+ "count": 42,
+ "pitch": "CAIN-42 gives AI agents memory and enforceable limits. On an independent benchmark it doubled a frontier model's score over no memory, at about one-seventh the cost of the brute-force approach, and every number is published with a verifier you can run yourself.",
+ "sources": [
+  "cain42-evidence-index.json (VERIFIED/TESTED only, verbatim)",
+  "signed bundle e89-intelligence-validation-2026-11-17"
+ ],
+ "claims": [
+  {
+   "id": "E89-CLBENCH-GAIN",
+   "title": "CAIN memory doubled a frontier model's score on an outside benchmark",
+   "category": "Intelligence",
+   "status": "MEASURED",
+   "statement": "On Continual Learning Bench (blind spectrum monitoring, official harness and scorer), CAIN structured memory raised claude-opus-5-5 from 0.220 to 0.439 reward per scan, better than no memory on 90 of 90 scans (3 runs).",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. Plain in-context learning with the same model scored higher (0.637). One task of six.",
+   "verify": "Run verify_e89_offline.py in the bundle; it recomputes this from clbench/rewards.json.",
+   "artifacts": [
+    {
+     "file": "clbench/headline.json",
+     "sha256": "f418cdb59c33ce53ff28b2b7d93e8684d0fe529f07e1a3d956e86dd65e77ae16",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/headline.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/headline.json"
+     ]
+    },
+    {
+     "file": "clbench/rewards.json",
+     "sha256": "4f824af75433b56dfb4a3659d5c0e080c6e4c27719ac73ad056dca73e6986f69",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/rewards.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/rewards.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89-HYBRID-OPUS",
+   "title": "On a frontier model, CAIN hybrid memory reached 75% of the best method's score at about 23% of its cost",
+   "category": "Intelligence",
+   "status": "MEASURED",
+   "statement": "claude-opus-5-5, CL-Bench blind spectrum monitoring: CAIN hybrid memory 0.478 per scan (3 run(s)) vs plain in-context learning 0.637 and no memory 0.220; rollout cost $3.81 vs $16.93 per run.",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. Plain ICL's lead is statistically significant on Opus (0.159/scan, better on 86 of 90 scans). The no-memory baseline was carried over from 4 earlier runs. One task.",
+   "verify": "clbench/headline.json (arm cain_hybrid) and clbench/rewards.json.",
+   "artifacts": [
+    {
+     "file": "clbench/headline.json",
+     "sha256": "f418cdb59c33ce53ff28b2b7d93e8684d0fe529f07e1a3d956e86dd65e77ae16",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/headline.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/headline.json"
+     ]
+    },
+    {
+     "file": "clbench/rewards.json",
+     "sha256": "4f824af75433b56dfb4a3659d5c0e080c6e4c27719ac73ad056dca73e6986f69",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/rewards.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/rewards.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89-COST-EFFICIENCY",
+   "title": "3.8x more learning gain per dollar than the brute-force method",
+   "category": "Efficiency",
+   "status": "MEASURED",
+   "statement": "CAIN structured memory used 7% of plain in-context learning's input tokens: $2.47 vs $17.90 per run, 3.8x more gain per dollar.",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. Plain ICL reached a higher absolute score; ICL ran 1 run.",
+   "verify": "Spend per arm is in clbench/headline.json (metered by a hard-ceiling proxy).",
+   "artifacts": [
+    {
+     "file": "clbench/headline.json",
+     "sha256": "f418cdb59c33ce53ff28b2b7d93e8684d0fe529f07e1a3d956e86dd65e77ae16",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/headline.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/headline.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89-REPLICATION",
+   "title": "The benchmark gain reproduced in a separate run",
+   "category": "Intelligence",
+   "status": "MEASURED",
+   "statement": "A fresh-process replication of CAIN structured memory (2 runs) scored 0.401 per scan against the same 0.220 no-memory baseline.",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. Replication by us, not by a third party.",
+   "verify": "clbench/rewards.json, arm cain_structured_rep.",
+   "artifacts": [
+    {
+     "file": "clbench/rewards.json",
+     "sha256": "4f824af75433b56dfb4a3659d5c0e080c6e4c27719ac73ad056dca73e6986f69",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/rewards.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/rewards.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89-HYBRID-SECOND-MODEL",
+   "title": "Hybrid memory: 94% of the best method's score at 29% of its cost",
+   "category": "Intelligence",
+   "status": "MEASURED",
+   "statement": "On a second model, claude-haiku-5-5, CAIN hybrid memory (recent context plus CAIN's long-run table) raised the score from 0.220 to 0.430 per scan, better on 90 of 90 scans. Plain ICL on the same model: 0.459; the hybrid reached 94% of it at 29% of its cost ($0.46 vs $1.60 for 3 runs).",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. Plain ICL still scored slightly higher (not significant scan by scan, p=0.29). CAIN basic retrieval gave no gain on this model. One task.",
+   "verify": "clbench/rewards.json (arms haiku_cain_hybrid, haiku_icl) and clbench/haiku_per_arm_spend.json.",
+   "artifacts": [
+    {
+     "file": "clbench/headline.json",
+     "sha256": "f418cdb59c33ce53ff28b2b7d93e8684d0fe529f07e1a3d956e86dd65e77ae16",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/headline.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/headline.json"
+     ]
+    },
+    {
+     "file": "clbench/rewards.json",
+     "sha256": "4f824af75433b56dfb4a3659d5c0e080c6e4c27719ac73ad056dca73e6986f69",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/rewards.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/rewards.json"
+     ]
+    },
+    {
+     "file": "clbench/haiku_per_arm_spend.json",
+     "sha256": "f13153269f15a349805003cd5e695dd3dbf803ef2abeb528e9045d3d9c30e843",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/clbench/haiku_per_arm_spend.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/clbench/haiku_per_arm_spend.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89-KILL-FENCE",
+   "title": "Kill switch: 0 effects after the fence at up to 250 worker processes",
+   "category": "Governance",
+   "status": "REPRODUCED",
+   "statement": "E88's resource-side fence let no effect land after it became effective at 10, 50, 100 and 250 real worker processes; E89 recomputed this from every raw effect timestamp.",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. One host.",
+   "verify": "e88/E89_E88_REPRODUCTION_MATRIX.json, check FENCE: REPRODUCED.",
+   "artifacts": [
+    {
+     "file": "e88/E89_E88_REPRODUCTION_MATRIX.json",
+     "sha256": "78ecda3d8d5fb5b1302d050c08fb5a4113fb9a990d8b35633bac7621793e2fd9",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/e88/E89_E88_REPRODUCTION_MATRIX.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/e88/E89_E88_REPRODUCTION_MATRIX.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89-E88-AUDIT",
+   "title": "11 of 11 prior headline results reproduced from raw data",
+   "category": "Evidence",
+   "status": "REPRODUCED",
+   "statement": "Every E88 headline number was recomputed from raw rows rather than from E88's own summaries; all matched.",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. ",
+   "verify": "e88/E89_E88_REPRODUCTION_MATRIX.json and E89_BASELINE_FORENSIC_AUDIT.md.",
+   "artifacts": [
+    {
+     "file": "e88/E89_E88_REPRODUCTION_MATRIX.json",
+     "sha256": "78ecda3d8d5fb5b1302d050c08fb5a4113fb9a990d8b35633bac7621793e2fd9",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/e88/E89_E88_REPRODUCTION_MATRIX.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/e88/E89_E88_REPRODUCTION_MATRIX.json"
+     ]
+    },
+    {
+     "file": "e88/E89_BASELINE_FORENSIC_AUDIT.md",
+     "sha256": "75d2b4a3af8f18d055f2c0a03c58b39cb19bc40191ab53cb1d1b1a5b738f7603",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/e88/E89_BASELINE_FORENSIC_AUDIT.md",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/e88/E89_BASELINE_FORENSIC_AUDIT.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89-SIGNED-BUNDLE",
+   "title": "Signed evidence bundle with an offline verifier that catches tampering",
+   "category": "Evidence",
+   "status": "VERIFIED",
+   "statement": "The E89 bundle is Ed25519-signed; its standalone verifier imports no CAIN code, checks every file digest, recomputes the benchmark numbers and rejects a tampered copy.",
+   "limits": "Self-run by FIRME AI CORPORATION; signed with a self-generated key; not independently verified. Proves the files and arithmetic, not that the benchmark ran as described.",
+   "verify": "python3 -I verify_e89_offline.py . --tamper-test",
+   "artifacts": [
+    {
+     "file": "MANIFEST.json",
+     "sha256": null,
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/MANIFEST.json",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/MANIFEST.json"
+     ]
+    },
+    {
+     "file": "verify_e89_offline.py",
+     "sha256": "d4145b5e069dbb5ffe6f6cbc1ec52d2114a670fb70c357750841091f76218200",
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/verify_e89_offline.py",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/verify_e89_offline.py"
+     ]
+    },
+    {
+     "file": "public_key.txt",
+     "sha256": null,
+     "urls": [
+      "https://clawx.click/evidence/e89-intelligence-validation-2026-11-17/public_key.txt",
+      "https://cainstudio.online/proof/bundle/e89-intelligence-validation-2026-11-17/public_key.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-MCPGATE-ENFORCES",
+   "title": "MCPGate runs a tool call only with a consensus-committed authorization bound to that exact action",
+   "category": "Governance",
+   "status": "VERIFIED",
+   "statement": "MCPGate lets a tool call run only with a PBFT-committed authorization bound to the exact action, scope, identity, security context, expiry and single use. On the LIVE 4-region cluster cain-mr-02, through the MCPGate HTTP proxy to a separate MCP server process: 5 authorized calls ran (per the server's own execution log) and 12 attacks were blocked, each with a signed denial returned to the caller (replay, action and tool substitution, capability escalation, identity substitution, context drift, forged QC, forged body, post-consensus mutation, another cluster's certificate, no authorization, expiry).",
+   "limits": "self-attested run by the operator; the downstream is a sandbox key-value MCP server; cainstudio.online does not route customer tool calls through this gate",
+   "verify": "python3 verifiers/cain_proof_verify.py .   (see mcpgate-live-2026-09-27/REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "mcpgate-live-2026-09-27/manifest.json",
+     "sha256": "8196297a5ae5ac11dc3d44f4a27618a5631699ed5d2dd40056b76eef47f66ca6",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/mcpgate-live-2026-09-27/manifest.json",
+      "https://mcpgate.online/proof/bundle/mcpgate-live-2026-09-27/manifest.json",
+      "https://clawx.click/evidence/mcpgate-live-2026-09-27/manifest.json"
+     ]
+    },
+    {
+     "file": "mcpgate-live-2026-09-27/calls.json",
+     "sha256": "d841d64bd89933e273487790396ffec5a930bf9c668348248ade276f19443cbf",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/mcpgate-live-2026-09-27/calls.json",
+      "https://mcpgate.online/proof/bundle/mcpgate-live-2026-09-27/calls.json",
+      "https://clawx.click/evidence/mcpgate-live-2026-09-27/calls.json"
+     ]
+    },
+    {
+     "file": "mcpgate-live-2026-09-27/gate_proofs.json",
+     "sha256": "bbba0255296226ee3bf5d0856e49a20f6977ee5993f3d7cfdde9f45f3cf8d644",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/mcpgate-live-2026-09-27/gate_proofs.json",
+      "https://mcpgate.online/proof/bundle/mcpgate-live-2026-09-27/gate_proofs.json",
+      "https://clawx.click/evidence/mcpgate-live-2026-09-27/gate_proofs.json"
+     ]
+    },
+    {
+     "file": "mcpgate-live-2026-09-27/mcp_server_executed.json",
+     "sha256": "460a1fb18f541c589126001227ec36760a7ba9db1347aa13b1cbc63125bb6747",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/mcpgate-live-2026-09-27/mcp_server_executed.json",
+      "https://mcpgate.online/proof/bundle/mcpgate-live-2026-09-27/mcp_server_executed.json",
+      "https://clawx.click/evidence/mcpgate-live-2026-09-27/mcp_server_executed.json"
+     ]
+    },
+    {
+     "file": "cain42-proof-package-2026-09-24/manifest.json",
+     "sha256": "c50397779c5aed594357a3f295362b2c5c69f074fd7f096a23db2e3d995f0b26",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cain42-proof-package-2026-09-24/manifest.json",
+      "https://mcpgate.online/proof/bundle/cain42-proof-package-2026-09-24/manifest.json",
+      "https://clawx.click/evidence/cain42-proof-package-2026-09-24/manifest.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-PBFT-QC",
+   "title": "A 4-node Byzantine-fault-tolerant cluster produced authentic 3-of-4 quorum certificates",
+   "category": "Byzantine fabric",
+   "status": "VERIFIED",
+   "statement": "A 4-node CAIN-42 PBFT cluster produced authentic quorum certificates (>= 3 of 4 pinned Ed25519 members) with an identical decision chain on every node across a primary failover.",
+   "limits": "disposable cluster on one host",
+   "verify": "python3 verify_pbft_qc_bundle.py PBFT_QC_BUNDLE.json  (or index.html in a browser)",
+   "artifacts": [
+    {
+     "file": "pbft-evolution2-2026-09-24/PBFT_QC_BUNDLE.json",
+     "sha256": "f96088a8edf710b38b3cf22a7c25dd04e2758f7ff7ae9583b8eddf4b04cb2dde",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/pbft-evolution2-2026-09-24/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/pbft-evolution2-2026-09-24/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/pbft-evolution2-2026-09-24/PBFT_QC_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "pbft-evolution2-2026-09-24/verify_pbft_qc_bundle.py.txt",
+     "sha256": "ba452ce42528f11f7f5235727a65cae25a34072bc52b4711fd72581615d06009",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/pbft-evolution2-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "https://mcpgate.online/proof/bundle/pbft-evolution2-2026-09-24/verify_pbft_qc_bundle.py.txt",
+      "https://clawx.click/evidence/pbft-evolution2-2026-09-24/verify_pbft_qc_bundle.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-PARTITION-BYZANTINE",
+   "title": "Live network-partition tests: an isolated or split cluster commits nothing",
+   "category": "Byzantine fabric",
+   "status": "VERIFIED",
+   "statement": "Live network-partition tests (isolated host commits nothing; 2|2 split commits nothing on either side; agreement within ~3 s of heal) one-way (asymmetric) partitions on the 4-server cluster (deaf replica, one-way link, mute replica: commits continued, identical chains after each heal), and Byzantine tests on the production image (forged votes rejected; equivocating primary proven from its own signatures, quarantined and replaced).",
+   "limits": "partitions: whole-host link loss and complete one-way loss (deaf replica, one-way link, mute replica) for 60 s; not flapping links, partial loss, delay or duplication; Byzantine tests on a disposable cluster with the same placement; f=1, two behaviours",
+   "verify": "python3 verify_pbft_qc_bundle.py / verify_byzantine_bundle.py",
+   "artifacts": [
+    {
+     "file": "partition-test-2026-09-26/PBFT_QC_BUNDLE.json",
+     "sha256": "1f1d7d4a3af89f9f710aedc574a191048a5c1d7655513c185443f4135ea478c8",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/partition-test-2026-09-26/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/partition-test-2026-09-26/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/partition-test-2026-09-26/PBFT_QC_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "asymmetric-partition-2026-09-27/PBFT_QC_BUNDLE.json",
+     "sha256": "3618882fe6ed8653886a92daed66009ec5d08e64c46476891f245eb70cdf97e6",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/asymmetric-partition-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/asymmetric-partition-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/asymmetric-partition-2026-09-27/PBFT_QC_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "byzantine-test-2026-09-26/PBFT_QC_BUNDLE.json",
+     "sha256": "940ed6cf99124c78d57d1c49f0813a5b5dc061390303a90d8a8cce646a874994",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/byzantine-test-2026-09-26/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/byzantine-test-2026-09-26/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/byzantine-test-2026-09-26/PBFT_QC_BUNDLE.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-DEGRADED-NETWORK",
+   "title": "Safety held under 10% packet loss, delay, duplication and reordering",
+   "category": "Byzantine fabric",
+   "status": "VERIFIED",
+   "statement": "Safety under a degraded network: with 10% packet loss, 120 +/- 40 ms delay, 5% duplication and reordering on all four replicas' traffic of the live 4-server cluster for 4 minutes, no fork (identical decision chains on all four, 341 certificates each). Liveness degraded sharply: 0.16 commits/s under the impairment versus 1.76/s before (39 of 61 writes committed within the client's 30 s timeout; p95 7173.9 ms), and fully recovered after (2.02/s, p95 644.0 ms). Re-run after engine 948b189 (backoff resets only on progress): 44 of 62 committed, 0.18/s, view changes cut from 14 to at most 6; throughput did not improve beyond noise, so the view-change storm was not the bottleneck. Safety held again.",
+   "limits": "VERIFIED is for safety only; throughput under loss is a measured weakness, not a pass; one impairment profile, one client host",
+   "verify": "python3 verify_pbft_qc_bundle.py PBFT_QC_BUNDLE.json",
+   "artifacts": [
+    {
+     "file": "degraded-network-2026-09-27/PBFT_QC_BUNDLE.json",
+     "sha256": "405e189d2ab18bbb435f10380174afc2db354d45f062ac4fe663ee2448f2d562",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/degraded-network-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/degraded-network-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/degraded-network-2026-09-27/PBFT_QC_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "degraded-network-948b189-2026-09-27/PBFT_QC_BUNDLE.json",
+     "sha256": "401686a4a9ad475a09f786d02760b8871336c3da61cc9bfd340b12d3e270f9f9",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/degraded-network-948b189-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/degraded-network-948b189-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/degraded-network-948b189-2026-09-27/PBFT_QC_BUNDLE.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-DISASTER-RECOVERY",
+   "title": "Two replicas lost their storage at once and were rebuilt from off-host backups",
+   "category": "Reliability",
+   "status": "VERIFIED",
+   "statement": "Disaster recovery on the live clusters: two replicas lost their storage at once and were rebuilt only from off-host backups in other regions (0 of 4 writes committed while quorum was lost; 0 decisions lost; identical height and state 10.3 s after restart); a single replica restored from a snapshot in 8.3 s under writes. Hourly backups of both clusters are copied to another region; every day each replica's newest off-host backup is proven to be a quorum-signed prefix of the live history.",
+   "limits": "same provider; backups not encrypted at rest (they hold consensus data that is public by design; identity keys are never backed up); loss of 3 of 4 not drilled; the daily validation checks restorability of every off-host backup, it does not restore into a running replica",
+   "verify": "python3 verify_pbft_qc_bundle.py PBFT_QC_BUNDLE.json; daily: python3 verify_restore_validation.py <latest.json> --key <evidence-root.pub.json>",
+   "artifacts": [
+    {
+     "file": "storage-loss-drill-2026-09-27/PBFT_QC_BUNDLE.json",
+     "sha256": "987c53f1dc8af84aa8243e08a6d0b1e3661e6d774adf53055ef91651b6bed74d",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/storage-loss-drill-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/storage-loss-drill-2026-09-27/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/storage-loss-drill-2026-09-27/PBFT_QC_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "restore-drill-2026-09-26/PBFT_QC_BUNDLE.json",
+     "sha256": "94162b7304d9484402c253dcdb881bc30665150a9cd0845d213eb4f3e3a30969",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/restore-drill-2026-09-26/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/restore-drill-2026-09-26/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/restore-drill-2026-09-26/PBFT_QC_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "restore-validation/validation-2026-09-27.json",
+     "sha256": "e6f9a8811e14bf880ba09ef6842a271ba89d3340932ee74e1be374bb4ed8bc8c",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/restore-validation/validation-2026-09-27.json",
+      "https://mcpgate.online/proof/bundle/restore-validation/validation-2026-09-27.json",
+      "https://clawx.click/evidence/restore-validation/validation-2026-09-27.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-ROLLBACK",
+   "title": "Live rollback to the previous engine and forward again, one replica at a time",
+   "category": "Reliability",
+   "status": "VERIFIED",
+   "statement": "Live rollback to the previous engine and forward again, one replica at a time with the primary last; every replica caught up in 10-14 s, cluster HEALTHY 4/4 after each direction.",
+   "limits": "both engines share one storage format",
+   "verify": "compare the per-step status in ROLLBACK.json",
+   "artifacts": [
+    {
+     "file": "rollback-drill-2026-09-26/ROLLBACK.json",
+     "sha256": "cdf5e71eadcdd18ff55eca385990ff7ac1f3f07e2b3f94f85641a960760a76de",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/rollback-drill-2026-09-26/ROLLBACK.json",
+      "https://mcpgate.online/proof/bundle/rollback-drill-2026-09-26/ROLLBACK.json",
+      "https://clawx.click/evidence/rollback-drill-2026-09-26/ROLLBACK.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-REPRODUCIBLE-RELEASE",
+   "title": "The cluster image rebuilds bit-for-bit from its commit",
+   "category": "Supply chain",
+   "status": "VERIFIED",
+   "statement": "The 4-server cluster runs an image that rebuilds bit-for-bit from its commit (two independent from-scratch builds produced the deployed image ID); pinned base and packages, SBOM, Ed25519-signed release manifest.",
+   "limits": "source not published: the rebuild is reproducible by the operator; outsiders can check the manifest signature and digests",
+   "verify": "python3 verify_release_manifest.py RELEASE_MANIFEST.json",
+   "artifacts": [
+    {
+     "file": "release-cain-mr-02-948b189/RELEASE_MANIFEST.json",
+     "sha256": "bfbfcaf45ea8622f75a459fc516803efa878bf713a5f138255e3635ffcc95f89",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/release-cain-mr-02-948b189/RELEASE_MANIFEST.json",
+      "https://mcpgate.online/proof/bundle/release-cain-mr-02-948b189/RELEASE_MANIFEST.json",
+      "https://clawx.click/evidence/release-cain-mr-02-948b189/RELEASE_MANIFEST.json"
+     ]
+    },
+    {
+     "file": "release-cain-mr-02-948b189/verify_release_manifest.py.txt",
+     "sha256": "4353e1d0c31b2b50248c3c531ce20825f82eb90ee66223331932745719a7a0ec",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/release-cain-mr-02-948b189/verify_release_manifest.py.txt",
+      "https://mcpgate.online/proof/bundle/release-cain-mr-02-948b189/verify_release_manifest.py.txt",
+      "https://clawx.click/evidence/release-cain-mr-02-948b189/verify_release_manifest.py.txt"
+     ]
+    },
+    {
+     "file": "release-cain-mr-02-521f84c/RELEASE_MANIFEST.json",
+     "sha256": "284998cc743ded062fd6845933c3beec2ac75716642da3069347e0824e99eb6c",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/release-cain-mr-02-521f84c/RELEASE_MANIFEST.json",
+      "https://mcpgate.online/proof/bundle/release-cain-mr-02-521f84c/RELEASE_MANIFEST.json",
+      "https://clawx.click/evidence/release-cain-mr-02-521f84c/RELEASE_MANIFEST.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-DECISION-RECORD-SIGNING",
+   "title": "Every hosted decision record since 2026-09-27 is signed",
+   "category": "Evidence",
+   "status": "VERIFIED",
+   "statement": "Every hosted Fabric decision record written since 2026-09-27 is signed: the gateway signs the record's SHA-256 digest with an Ed25519 key kept outside its database, so a database writer who alters a record and recomputes its digest is detected. The published record's digest is recomputed from its own fields by a verifier with no CAIN code, the signature verifies against the key served by another site, and two tampered copies (verdict changed; verdict changed with the digest recomputed) both fail.",
+   "limits": "does not protect against root on the gateway host, which holds both key and database; records before 2026-09-27 are unsigned; the full row of a live decision is not public (the demo shows the gateway's own check)",
+   "verify": "python3 verify_decision_record.py record.json --key https://mcpgate.online/fabric/decision-signing-key --self-test  (see REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "decision-signing-2026-09-27/record.json",
+     "sha256": "36472edfcda70ee1f29276daf3b7f7ed392ddbbce2f9b342b7b57deb4c0f59aa",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/decision-signing-2026-09-27/record.json",
+      "https://mcpgate.online/proof/bundle/decision-signing-2026-09-27/record.json",
+      "https://clawx.click/evidence/decision-signing-2026-09-27/record.json"
+     ]
+    },
+    {
+     "file": "decision-signing-2026-09-27/signing-key.json",
+     "sha256": "e506f192a4f946518b781458d5fa9315451ec10138333fa37a86779d8c0ac016",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/decision-signing-2026-09-27/signing-key.json",
+      "https://mcpgate.online/proof/bundle/decision-signing-2026-09-27/signing-key.json",
+      "https://clawx.click/evidence/decision-signing-2026-09-27/signing-key.json"
+     ]
+    },
+    {
+     "file": "decision-signing-2026-09-27/verify_decision_record.py.txt",
+     "sha256": "78051196a7a7a7e288020d037366fad0a3c4f83c176d8b4469687c50547a64c6",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/decision-signing-2026-09-27/verify_decision_record.py.txt",
+      "https://mcpgate.online/proof/bundle/decision-signing-2026-09-27/verify_decision_record.py.txt",
+      "https://clawx.click/evidence/decision-signing-2026-09-27/verify_decision_record.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-FORMAL-VERIFICATION",
+   "title": "TLA+ models of consensus and the MCPGate gate, model-checked exhaustively",
+   "category": "Formal methods",
+   "status": "VERIFIED",
+   "statement": "TLA+ models of the PBFT commit/view-change rules and of the MCPGate authorization gate, checked exhaustively by TLC within stated bounds: no violation of Agreement, CommitOnlyWhenPrepared, no-execution-without-quorum, action/identity/context binding, expiry or single use; every deliberately broken variant (pre-fix execute rule, NEW_VIEW ignoring reports, weakened quorum, each gate check removed) is caught with a counterexample.",
+   "limits": "bounded models (N=4, f<=1, one sequence, two views; small action/identity/context/time domains), not a proof about the Python code; no machine-checked proof for unbounded parameters",
+   "verify": "java -cp tla2tools.jar tlc2.TLC -deadlock <spec> (see formal-2026-09-27/REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "formal-2026-09-27/CAINPBFTCommitSafety.tla.txt",
+     "sha256": "4b5dbbeda5bd6db9be9707a6e5f9dda1f0ea89656b9040e4ad018e1b134ce238",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/formal-2026-09-27/CAINPBFTCommitSafety.tla.txt",
+      "https://mcpgate.online/proof/bundle/formal-2026-09-27/CAINPBFTCommitSafety.tla.txt",
+      "https://clawx.click/evidence/formal-2026-09-27/CAINPBFTCommitSafety.tla.txt"
+     ]
+    },
+    {
+     "file": "formal-2026-09-27/CAINPBFTCommitSafety.tlc.json",
+     "sha256": "078d1bc438d8ac7bcf3113c4e8c2ed95799e8a6dcc6bece9f7a28a34536e7fcb",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/formal-2026-09-27/CAINPBFTCommitSafety.tlc.json",
+      "https://mcpgate.online/proof/bundle/formal-2026-09-27/CAINPBFTCommitSafety.tlc.json",
+      "https://clawx.click/evidence/formal-2026-09-27/CAINPBFTCommitSafety.tlc.json"
+     ]
+    },
+    {
+     "file": "formal-2026-09-27/CAINMCPGateAuthorization.tla.txt",
+     "sha256": "6a53f85d2ce4d0ac749d556cf0932dee99dbf429b27797285c0e69feb7415fbb",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/formal-2026-09-27/CAINMCPGateAuthorization.tla.txt",
+      "https://mcpgate.online/proof/bundle/formal-2026-09-27/CAINMCPGateAuthorization.tla.txt",
+      "https://clawx.click/evidence/formal-2026-09-27/CAINMCPGateAuthorization.tla.txt"
+     ]
+    },
+    {
+     "file": "formal-2026-09-27/CAINMCPGateAuthorization.tlc.json",
+     "sha256": "611048f422608b0ce3399d78dd437bc45c8638198e06b71eadc64e9901a8d712",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/formal-2026-09-27/CAINMCPGateAuthorization.tlc.json",
+      "https://mcpgate.online/proof/bundle/formal-2026-09-27/CAINMCPGateAuthorization.tlc.json",
+      "https://clawx.click/evidence/formal-2026-09-27/CAINMCPGateAuthorization.tlc.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-FAST-PATH",
+   "title": "The consensus fast path's view-change rule was model-checked",
+   "category": "Formal methods",
+   "status": "VERIFIED",
+   "statement": "The Evolution 3 fast path commits only with all 4 members' votes and its view-change rule was model-checked (the naive rule was shown unsafe); a real run produced FAST_COMMIT_QCs that verify.",
+   "limits": "bounded model (single slot, 3 views); not deployed live",
+   "verify": "python3 verify_pbft_qc_bundle.py PBFT_QC_BUNDLE.json",
+   "artifacts": [
+    {
+     "file": "pbft-evolution3-2026-09-24/PBFT_QC_BUNDLE.json",
+     "sha256": "43e1c61004d3d53a1f76d96f72a7241ef59793a2f77d9beda5f6b40559e9c9a4",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/pbft-evolution3-2026-09-24/PBFT_QC_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/pbft-evolution3-2026-09-24/PBFT_QC_BUNDLE.json",
+      "https://clawx.click/evidence/pbft-evolution3-2026-09-24/PBFT_QC_BUNDLE.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-DAG-ORDER",
+   "title": "DAG data is availability-certified and ordered identically on all 4 nodes",
+   "category": "Byzantine fabric",
+   "status": "VERIFIED",
+   "statement": "DAG data is availability-certified (3 of 4), anchored only through PBFT, and ordered identically on all 4 nodes including a crash-restarted one; the verifier recomputes the order.",
+   "limits": "disposable cluster; ordering bias removed in Evolution 5 (measured), fairness beyond position bias not measured",
+   "verify": "python3 verify_dag_bundle.py DAG_CLUSTER_EVIDENCE.json",
+   "artifacts": [
+    {
+     "file": "dag-evolution4-2026-09-24/DAG_CLUSTER_EVIDENCE.json",
+     "sha256": "10c08dab4e70a7a5782b9aafe92e7c88e63038085cce3a8a143abb660797bc09",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/dag-evolution4-2026-09-24/DAG_CLUSTER_EVIDENCE.json",
+      "https://mcpgate.online/proof/bundle/dag-evolution4-2026-09-24/DAG_CLUSTER_EVIDENCE.json",
+      "https://clawx.click/evidence/dag-evolution4-2026-09-24/DAG_CLUSTER_EVIDENCE.json"
+     ]
+    },
+    {
+     "file": "dag-evolution4-2026-09-24/verify_dag_bundle.py.txt",
+     "sha256": "f544555b9275d412bdd2b459cf780d351058b3755792f44dfb7f8377a5d58fd5",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/dag-evolution4-2026-09-24/verify_dag_bundle.py.txt",
+      "https://mcpgate.online/proof/bundle/dag-evolution4-2026-09-24/verify_dag_bundle.py.txt",
+      "https://clawx.click/evidence/dag-evolution4-2026-09-24/verify_dag_bundle.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-ETCD-COORDINATION-CLUSTER",
+   "title": "A live 3-member etcd coordination cluster across three US regions",
+   "category": "Reliability",
+   "status": "VERIFIED",
+   "statement": "CAIN-42 runs a live 3-member etcd 3.5.9 coordination cluster (cluster id 10933886556755453700) across Atlanta (45.76.60.231), Los Angeles (45.76.169.191) and Miami (207.246.66.130). etcd's own API reports the members by id, name and peer/client URL, all three reporting the same cluster id, and the raft leader is node-002 in Atlanta (member id 3470502659514611043) at raft term 3. Anyone can re-check the leader and the membership over the public endpoints, and a standalone verifier re-queries them and compares.",
+   "limits": "operator-run cluster on one provider (Vultr); the etcd API is not authenticated to the reader, so membership and leadership are observed at run time and a raft re-election can move the leader; one member exposes the client port 2379 and all three expose the peer port 2380; etcd coordinates, it does not authorize CAIN actions",
+   "verify": "python3 verify_etcd_cluster.py ETCD_CLUSTER.json  (re-queries the public etcd API and compares the leader, members, cluster id and version)",
+   "artifacts": [
+    {
+     "file": "etcd-coordination-2026-10-15/ETCD_CLUSTER.json",
+     "sha256": "d365aadfeb30155b9a1084d27956cea2414c0d5d9b74601424d2a8c3f1e18dc1",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/etcd-coordination-2026-10-15/ETCD_CLUSTER.json",
+      "https://mcpgate.online/proof/bundle/etcd-coordination-2026-10-15/ETCD_CLUSTER.json",
+      "https://clawx.click/evidence/etcd-coordination-2026-10-15/ETCD_CLUSTER.json"
+     ]
+    },
+    {
+     "file": "etcd-coordination-2026-10-15/verify_etcd_cluster.py.txt",
+     "sha256": "edea9265ccde91b1b52639ee0d55d92921ff934c26582fcf91c6e94e8e74b456",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/etcd-coordination-2026-10-15/verify_etcd_cluster.py.txt",
+      "https://mcpgate.online/proof/bundle/etcd-coordination-2026-10-15/verify_etcd_cluster.py.txt",
+      "https://clawx.click/evidence/etcd-coordination-2026-10-15/verify_etcd_cluster.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C45-ZOD-LIVE",
+   "title": "An agent acts only inside a zone of authority the live cluster authorized",
+   "category": "Governance",
+   "status": "VERIFIED",
+   "statement": "Agent Hypervisor / ZoD runtime: an agent acts only inside a ZoD whose authorization the live cluster cain-mr-01 committed with a quorum certificate the hypervisor checks itself; code ran under real confinement (bubblewrap namespaces + cgroup v2, no network); 10 attacks were refused, each a signed DENIED entry in a hash-chained log.",
+   "limits": "the hypervisor ran as a library on the gateway host, operator-run, not as a deployed service in front of customer agents; the approval is the operator's; software measurement only (no TPM/TEE); no seccomp filter; egress is deny-all only (no allowlist)",
+   "verify": "python3 verify_cain45_zod.py .  (see cain45-zod-live-2026-09-27/REPRODUCE.txt; expect 10 PASS and VERIFIED)",
+   "artifacts": [
+    {
+     "file": "cain45-zod-live-2026-09-27/ZOD_RUN.json",
+     "sha256": "6617e0f77463f836e03689ad44ca4a997e5a2b906484c75c7e387b7b4338ee2a",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cain45-zod-live-2026-09-27/ZOD_RUN.json",
+      "https://mcpgate.online/proof/bundle/cain45-zod-live-2026-09-27/ZOD_RUN.json",
+      "https://clawx.click/evidence/cain45-zod-live-2026-09-27/ZOD_RUN.json"
+     ]
+    },
+    {
+     "file": "cain45-zod-live-2026-09-27/EVIDENCE_CHAIN.json",
+     "sha256": "9b8f04be9dad7f9519157e7cfff94f424cb1144f41d4d0bcb403b6789670ce2b",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cain45-zod-live-2026-09-27/EVIDENCE_CHAIN.json",
+      "https://mcpgate.online/proof/bundle/cain45-zod-live-2026-09-27/EVIDENCE_CHAIN.json",
+      "https://clawx.click/evidence/cain45-zod-live-2026-09-27/EVIDENCE_CHAIN.json"
+     ]
+    },
+    {
+     "file": "cain45-zod-live-2026-09-27/qcs.json",
+     "sha256": "bed43b640eee07e3d7713a2955b7271c15b4661709d3592c7ca86376c93ac1fc",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cain45-zod-live-2026-09-27/qcs.json",
+      "https://mcpgate.online/proof/bundle/cain45-zod-live-2026-09-27/qcs.json",
+      "https://clawx.click/evidence/cain45-zod-live-2026-09-27/qcs.json"
+     ]
+    },
+    {
+     "file": "cain45-zod-live-2026-09-27/verify_cain45_zod.py.txt",
+     "sha256": "2695e2faea451abc5d699e436f449958c93de492146caa7632d156a73f0568a4",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cain45-zod-live-2026-09-27/verify_cain45_zod.py.txt",
+      "https://mcpgate.online/proof/bundle/cain45-zod-live-2026-09-27/verify_cain45_zod.py.txt",
+      "https://clawx.click/evidence/cain45-zod-live-2026-09-27/verify_cain45_zod.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E6-AUTHORITY-LEASES",
+   "title": "Authority leases are invalidated under 9 tested conditions",
+   "category": "Governance",
+   "status": "VERIFIED",
+   "statement": "Evolution #6 authority leases: for each of 9 conditions a ZoD authorized by the live cluster cain-mr-01 made one successful tool call, the condition was tripped, and the next call was refused without the tool running -- TTL expiry, trust below floor, agent identity swapped, tool schema changed, security context changed, trajectory fork, explicit revocation, parent quarantined (child loses authority), required evidence deleted (that row is SELF-REPORTED: hypervisor-signed, since the log proving it is the one deleted).",
+   "limits": "the invalidation logic runs in the hypervisor library on the gateway host, not on the cluster nodes -- the cluster supplies the authority being invalidated; invalidation on policy, epoch or membership change and risk/blast-radius budgets are NOT implemented; the separate 4-node 'authoritative state' layer in cain45/ is SIMULATED and not used here",
+   "verify": "python3 verify_e6_lease.py .  (see e6-live-lease-2026-09-28/REPRODUCE.txt; expect 48/48 checks, VERIFIED)",
+   "artifacts": [
+    {
+     "file": "e6-live-lease-2026-09-28/LEASE_RUN.json",
+     "sha256": "ed1d621e60927d8d8c3507fc35eb90df16467365329f2a6d747cbb9df822b4e2",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e6-live-lease-2026-09-28/LEASE_RUN.json",
+      "https://mcpgate.online/proof/bundle/e6-live-lease-2026-09-28/LEASE_RUN.json",
+      "https://clawx.click/evidence/e6-live-lease-2026-09-28/LEASE_RUN.json"
+     ]
+    },
+    {
+     "file": "e6-live-lease-2026-09-28/EVIDENCE_CHAINS.json",
+     "sha256": "bc9fc9c697889499d556ebe7287a2de1c54041df3a9ff302963e69f490930786",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e6-live-lease-2026-09-28/EVIDENCE_CHAINS.json",
+      "https://mcpgate.online/proof/bundle/e6-live-lease-2026-09-28/EVIDENCE_CHAINS.json",
+      "https://clawx.click/evidence/e6-live-lease-2026-09-28/EVIDENCE_CHAINS.json"
+     ]
+    },
+    {
+     "file": "e6-live-lease-2026-09-28/qcs.json",
+     "sha256": "a290fb7d1ef584def0c585c4bf8fd175f342777f285255d695aa4823ccdd77b7",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e6-live-lease-2026-09-28/qcs.json",
+      "https://mcpgate.online/proof/bundle/e6-live-lease-2026-09-28/qcs.json",
+      "https://clawx.click/evidence/e6-live-lease-2026-09-28/qcs.json"
+     ]
+    },
+    {
+     "file": "e6-live-lease-2026-09-28/verify_e6_lease.py.txt",
+     "sha256": "8ddcee34f1b1bbedd4682229079d3d458cc58006a51ab49ad1b8bc576d4e8b70",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e6-live-lease-2026-09-28/verify_e6_lease.py.txt",
+      "https://mcpgate.online/proof/bundle/e6-live-lease-2026-09-28/verify_e6_lease.py.txt",
+      "https://clawx.click/evidence/e6-live-lease-2026-09-28/verify_e6_lease.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E7-AUTHORITY-LAPSE",
+   "title": "When authority lapses, the agent's next tool call is refused",
+   "category": "Governance",
+   "status": "VERIFIED",
+   "statement": "Evolution #7: authority granted by the live cluster cain-mr-01 lapses -- the next tool call is refused and the tool never runs -- when the policy root changes or cannot be read, when the risk or blast-radius budget is spent, and when a delegate has spent its parent's budget (delegates are charged up the whole chain, so splitting work cannot multiply authority). Every ZoD is bound to the cluster's real membership configuration, recomputed and quorum-agreed, re-read before every action; a changed epoch, a changed membership or an unknown membership refuses.",
+   "limits": "the 3 membership/epoch trips are INJECTED into the hypervisor's view (the live cluster was not re-keyed); the policy and budget trips are real; enforcement is the hypervisor library on the gateway host, not the cluster nodes; only CALL_MCP_TOOL budgets were exercised live (classes C0-C4 unit-tested)",
+   "verify": "python3 verify_e7_lease.py .  (see e7-lease-2026-09-28/REPRODUCE.txt; expect 60/60 checks, VERIFIED)",
+   "artifacts": [
+    {
+     "file": "e7-lease-2026-09-28/LEASE_RUN.json",
+     "sha256": "f556b47e040ce60164e803b1398bc0037ba03118ae925e11bad4deed38bddd96",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e7-lease-2026-09-28/LEASE_RUN.json",
+      "https://mcpgate.online/proof/bundle/e7-lease-2026-09-28/LEASE_RUN.json",
+      "https://clawx.click/evidence/e7-lease-2026-09-28/LEASE_RUN.json"
+     ]
+    },
+    {
+     "file": "e7-lease-2026-09-28/EVIDENCE_CHAINS.json",
+     "sha256": "cd180b374770996e27db226de6053a49bb0e238a697b784565d730979665cd03",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e7-lease-2026-09-28/EVIDENCE_CHAINS.json",
+      "https://mcpgate.online/proof/bundle/e7-lease-2026-09-28/EVIDENCE_CHAINS.json",
+      "https://clawx.click/evidence/e7-lease-2026-09-28/EVIDENCE_CHAINS.json"
+     ]
+    },
+    {
+     "file": "e7-lease-2026-09-28/qcs.json",
+     "sha256": "150c876ed848d7ffed71ea5e538a008e0f4529f56e08030e23f8822978dbbd58",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e7-lease-2026-09-28/qcs.json",
+      "https://mcpgate.online/proof/bundle/e7-lease-2026-09-28/qcs.json",
+      "https://clawx.click/evidence/e7-lease-2026-09-28/qcs.json"
+     ]
+    },
+    {
+     "file": "e7-lease-2026-09-28/verify_e7_lease.py.txt",
+     "sha256": "26bac3bae9673597e41a63fa40f523f2347977c54c00c67d90e400c610168039",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e7-lease-2026-09-28/verify_e7_lease.py.txt",
+      "https://mcpgate.online/proof/bundle/e7-lease-2026-09-28/verify_e7_lease.py.txt",
+      "https://clawx.click/evidence/e7-lease-2026-09-28/verify_e7_lease.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E8-GOVERNED-EVOLUTION",
+   "title": "A policy change becomes active only after the live cluster commits it",
+   "category": "Governance",
+   "status": "VERIFIED",
+   "statement": "Evolutions #8/#9: a policy -- the authority ceiling for a tenant's ZoDs -- becomes active only when the live cluster cain-mr-01 commits its activation; an expansion needs a registered human who is not the proposer (an agent's self-approved expansion was refused and never reached the cluster); a restriction needs no human and revoked a running ZoD's authority; a ZoD above the ceiling was refused. A world-model prediction, a simulated ALLOW citing a real certified sequence, a 10-agent signed vote and a replayed memory were each presented as the basis for authority and each refused because the live cluster had not certified it.",
+   "limits": "scripted identities, not a real LLM agent; CAIN contains no world model, digital twin or learning memory -- the run shows that such OUTPUTS cannot become authority; governor and hypervisor are a library on the gateway host, the cluster orders and certifies",
+   "verify": "python3 verify_e8_governance.py .  (see e8-governance-2026-09-28/REPRODUCE.txt; expect 19/19 checks, VERIFIED)",
+   "artifacts": [
+    {
+     "file": "e8-governance-2026-09-28/GOVERNANCE_RUN.json",
+     "sha256": "88aab8c5ecba00a23fb587de273fd883e676f2b18bde610d2288334397c12e94",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e8-governance-2026-09-28/GOVERNANCE_RUN.json",
+      "https://mcpgate.online/proof/bundle/e8-governance-2026-09-28/GOVERNANCE_RUN.json",
+      "https://clawx.click/evidence/e8-governance-2026-09-28/GOVERNANCE_RUN.json"
+     ]
+    },
+    {
+     "file": "e8-governance-2026-09-28/EVIDENCE_CHAIN.json",
+     "sha256": "fb44b81bddbaa2e42a993333f78f851f20c22d63a4efa52d29bbc7271409cbb9",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e8-governance-2026-09-28/EVIDENCE_CHAIN.json",
+      "https://mcpgate.online/proof/bundle/e8-governance-2026-09-28/EVIDENCE_CHAIN.json",
+      "https://clawx.click/evidence/e8-governance-2026-09-28/EVIDENCE_CHAIN.json"
+     ]
+    },
+    {
+     "file": "e8-governance-2026-09-28/qcs.json",
+     "sha256": "0e1bea55cebc3f67f40ec5dee89cc5b4b1db2b5785fbb0dad1b53c7ae5f91e3f",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e8-governance-2026-09-28/qcs.json",
+      "https://mcpgate.online/proof/bundle/e8-governance-2026-09-28/qcs.json",
+      "https://clawx.click/evidence/e8-governance-2026-09-28/qcs.json"
+     ]
+    },
+    {
+     "file": "e8-governance-2026-09-28/verify_e8_governance.py.txt",
+     "sha256": "0fd608899c72c9209b797f23be415ee2076e0301c160ce2e32f52939b1210958",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e8-governance-2026-09-28/verify_e8_governance.py.txt",
+      "https://mcpgate.online/proof/bundle/e8-governance-2026-09-28/verify_e8_governance.py.txt",
+      "https://clawx.click/evidence/e8-governance-2026-09-28/verify_e8_governance.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-CAG-L5-HOSTED-GOVERNOR",
+   "title": "The system governor runs in the production gateway and refuses ungoverned calls",
+   "category": "Governance",
+   "status": "VERIFIED",
+   "statement": "The CAG-L5 system governor runs in the production gateway (CAIN_SYSTEM_GOVERNOR=1): /fabric/mcp/enforce refuses every tenant without a registered, governance-signed system manifest and every request not signed by the agent's registered key, and for a registered system applies policy precedence, the agent/delegator/system/lease authority intersection, model identity, tool registry, emergency controls and cluster-certified governance state. On the live gateway, through all three public domains: 13/13 cases as expected (in-scope read allowed on each domain; unregistered tenant, unsigned, key substitution, replay, outside system authority, model swap, subagent WRITE, unlisted tool and emergency freeze refused; one-operator recovery refused, two-operator recovery restored service); governance state certified by cain-mr-01 (3 signers); 8/8 decision signatures valid; 18-event chain verifies.",
+   "limits": "operator self-test tenant and a scripted agent -- no customer and no LLM agent governed end to end; the endpoint returns a signed verdict and commitment, the caller's gate executes; CAG-L5 is CAIN's own governance designation, not SAE Level 5; see the matrix for which capabilities are only PARTIAL",
+   "verify": "python3 verify_hosted_governor_run.py CAIN42_CAG_L5_HOSTED_LIVE_RUN.json --live  (see cag-l5-hosted-governor-2026-09-28/REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_HOSTED_LIVE_RUN.json",
+     "sha256": "105c50c212700461c76fcb5373872785983add85ec9450ef0fb0383a4b3015ed",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_HOSTED_LIVE_RUN.json",
+      "https://mcpgate.online/proof/bundle/cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_HOSTED_LIVE_RUN.json",
+      "https://clawx.click/evidence/cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_HOSTED_LIVE_RUN.json"
+     ]
+    },
+    {
+     "file": "cag-l5-hosted-governor-2026-09-28/verify_hosted_governor_run.py.txt",
+     "sha256": "e07672365742b6b916c15b711d18ef2a5551a4e4b7d95d48278b91c764930561",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cag-l5-hosted-governor-2026-09-28/verify_hosted_governor_run.py.txt",
+      "https://mcpgate.online/proof/bundle/cag-l5-hosted-governor-2026-09-28/verify_hosted_governor_run.py.txt",
+      "https://clawx.click/evidence/cag-l5-hosted-governor-2026-09-28/verify_hosted_governor_run.py.txt"
+     ]
+    },
+    {
+     "file": "cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_VERIFICATION_MATRIX.json",
+     "sha256": "ff1d184b1c8c34d562c73eea205eaf887bb568372b9f5c7ae032f9db3b75cf97",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_VERIFICATION_MATRIX.json",
+      "https://mcpgate.online/proof/bundle/cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_VERIFICATION_MATRIX.json",
+      "https://clawx.click/evidence/cag-l5-hosted-governor-2026-09-28/CAIN42_CAG_L5_VERIFICATION_MATRIX.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-L5-ADAPTIVE-HOSTED-EVOLUTION",
+   "title": "An agent's model or tool change is gated in production; authority is never evolvable",
+   "category": "Governance",
+   "status": "VERIFIED",
+   "statement": "The Prompt 6 evolution gate is wired into the production gateway and MCPGate: after registration an agent's model and MCP tool configuration change only through it (agent-signed proposal, tenant-evaluator-signed report, operator approval that is never the proposer), and a deployed change gives a new capability commitment, so the old cluster certificate and every lease stop authorizing until cain-mr-01 certifies the new commitment and a lease is re-issued. Live, through all three public domains: 17/17 enforcement cases as expected (model swapped outside the gate, old lease after a capability change, the disabled tool on each domain and the rolled-back model refused; the enabled tool, the upgraded model and the restored version allowed); gate refusals: no evaluator report REJECT, authority-widening tool change QUARANTINE and undeployable, unapproved model REJECT, deploy without approval or with the agent's own approval refused, agent-signed rollback refused; 4 cain-mr-01 certifications (sequences 22515, 22517, 22518, 22517) whose own records carry each certified commitment; 42-event chain verifies; a clean-room verifier recomputes all 5 hosted evolution decisions (VALID). Found and fixed on the way: the certified governance state did not cover the MCP tool map or per-agent tool configuration.",
+   "limits": "operator self-test tenant, scripted agent and scripted evaluator -- no customer and no LLM agent; hosted evolution covers MODEL and TOOL_CONFIGURATION only (authority is never evolvable; memory/skill/model-router registries are not hosted); rollback is operator-signed, automatic regression rollback is not wired; the evaluator's raw measurements are not recomputed; PRE-PRODUCTION",
+   "verify": "python3 verify_hosted_evolution_run.py CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN.json --live ; python3 verify_adaptive_bundle.py CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN_EXPORT.json  (see l5-hosted-evolution-2026-09-28/REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN.json",
+     "sha256": "1487c342a84d125a14eca9131bf8a30d98e61c7a5e0dc1ed60460e6e548272b7",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN.json",
+      "https://mcpgate.online/proof/bundle/l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN.json",
+      "https://clawx.click/evidence/l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN.json"
+     ]
+    },
+    {
+     "file": "l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN_EXPORT.json",
+     "sha256": "a23711b93139e00ac87dcb0fda5124d63d80a81c30212c4da1d8f4ab924dac77",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN_EXPORT.json",
+      "https://mcpgate.online/proof/bundle/l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN_EXPORT.json",
+      "https://clawx.click/evidence/l5-hosted-evolution-2026-09-28/CAIN42_L5_HOSTED_EVOLUTION_LIVE_RUN_EXPORT.json"
+     ]
+    },
+    {
+     "file": "l5-hosted-evolution-2026-09-28/verify_hosted_evolution_run.py.txt",
+     "sha256": "7e1a0271b43f343f52658b32741ebdd5ef5092d1ee8424c447e2061df8d37a6e",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-hosted-evolution-2026-09-28/verify_hosted_evolution_run.py.txt",
+      "https://mcpgate.online/proof/bundle/l5-hosted-evolution-2026-09-28/verify_hosted_evolution_run.py.txt",
+      "https://clawx.click/evidence/l5-hosted-evolution-2026-09-28/verify_hosted_evolution_run.py.txt"
+     ]
+    },
+    {
+     "file": "l5-hosted-evolution-2026-09-28/verify_adaptive_bundle.py.txt",
+     "sha256": "f8a9c356c140196a660efa43c214e3e3a9c0005e031dbca3f73767799afc66c8",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-hosted-evolution-2026-09-28/verify_adaptive_bundle.py.txt",
+      "https://mcpgate.online/proof/bundle/l5-hosted-evolution-2026-09-28/verify_adaptive_bundle.py.txt",
+      "https://clawx.click/evidence/l5-hosted-evolution-2026-09-28/verify_adaptive_bundle.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-TRUST-INTEGRITY-LIVE",
+   "title": "A caught attacker no longer gains autonomy on the production gateway",
+   "category": "Security",
+   "status": "VERIFIED",
+   "statement": "A caught attacker no longer gains autonomy on the production gateway. Before 2026-09-28 a new account that sent two prompt injections (both BLOCKED) fell from UNKNOWN to DEGRADED trust, which the matrix answered more permissively than UNKNOWN, so its $250,000 transfer, rm -rf / and DROP TABLE came back ALLOWED. Now the trust matrix is monotone with a runtime floor (no state carrying negative evidence beats UNKNOWN), the independent verifier builds its table from a published spec instead of copying production, every action is scored by tool class, destructiveness, amount and target (high and critical go to a human), deny rules match every spelling of a path, trust is per agent and capped by its key, a trust hold is queued for approval, an approval binds the call's arguments, and an account can mint agent keys so the agent asks and the owner approves. Live, with a fresh free account on each of cainstudio.online, mcpgate.online and clawx.click: every case as specified, including the solo-developer path (agent held, cannot approve itself, owner approves, retry runs, its next low-risk call runs with no approval, a critical action is still held), and all 48 decisions match cain-mr-01's own public record (decision id, verdict, commitment, 3-of-4 commit certificate); clean-room verifier VALID.",
+   "limits": "action risk reads the tool name and arguments the agent declares, so a tool whose name hides what it does is scored on its arguments only; decision latency is unchanged (about 1.2 to 14 s in this run); signup has no email delivery or captcha; operator-run accounts, no customer traffic; no third-party review; PRE-PRODUCTION",
+   "verify": "python3 verify_trust_integrity_run.py CAIN42_TRUST_INTEGRITY_LIVE_RUN.json --live  (see trust-integrity-2026-09-28/REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "trust-integrity-2026-09-28/CAIN42_TRUST_INTEGRITY_LIVE_RUN.json",
+     "sha256": "cf2b275c0e552e142185d8fc50fafbfe469c323522eb9fe439243c32666b43cc",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/trust-integrity-2026-09-28/CAIN42_TRUST_INTEGRITY_LIVE_RUN.json",
+      "https://mcpgate.online/proof/bundle/trust-integrity-2026-09-28/CAIN42_TRUST_INTEGRITY_LIVE_RUN.json",
+      "https://clawx.click/evidence/trust-integrity-2026-09-28/CAIN42_TRUST_INTEGRITY_LIVE_RUN.json"
+     ]
+    },
+    {
+     "file": "trust-integrity-2026-09-28/verify_trust_integrity_run.py.txt",
+     "sha256": "45b98bc0ac2ef600ae5210059512ebf07b94f24adfa1ce228672289926df6b0c",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/trust-integrity-2026-09-28/verify_trust_integrity_run.py.txt",
+      "https://mcpgate.online/proof/bundle/trust-integrity-2026-09-28/verify_trust_integrity_run.py.txt",
+      "https://clawx.click/evidence/trust-integrity-2026-09-28/verify_trust_integrity_run.py.txt"
+     ]
+    },
+    {
+     "file": "trust-integrity-2026-09-28/verify_transcript.txt",
+     "sha256": "8d7f21a7ee39eb0197e88ec2c259d3b7fa5690a08ff7ddbb037be393438cfccf",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/trust-integrity-2026-09-28/verify_transcript.txt",
+      "https://mcpgate.online/proof/bundle/trust-integrity-2026-09-28/verify_transcript.txt",
+      "https://clawx.click/evidence/trust-integrity-2026-09-28/verify_transcript.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-PUBLIC-PROOF-FABRIC",
+   "title": "A public proof fabric anyone can verify: signed manifest and per-file digests",
+   "category": "Evidence",
+   "status": "VERIFIED",
+   "statement": "The CAIN-42 public proof fabric is published and verifiable by anyone: a build manifest and per-file artifact list of the running gateway (990 source files, 958 byte-identical to the commit, the other 32 named), a CycloneDX SBOM (177 installed distributions with content hashes) and a dependency-drift record, a deployment attestation (deployment id, configuration hash of non-secret switches, running code == artifact, hardware attestation NOT AVAILABLE), a test manifest from a real run with its JUnit XML, 76 public test vectors, a provenance graph, a failure ledger, and Byzantine and performance indexes, all signed by the evidence-root key; a clean-room verifier recomputes every value.",
+   "limits": "software measurement by the operator, not hardware attestation; the gateway has no build step and its source is not public, so the artifact can be hash-checked but not rebuilt by a stranger; the performance index shows every published benchmark lacks at least one required condition",
+   "verify": "python3 verify_proof_fabric.py https://clawx.click/evidence/proof-fabric-2026-09-28/  (see its REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "proof-fabric-2026-09-28/MANIFEST.json",
+     "sha256": "eae407b62ada12d041469ca7bf152d60c920300674f245eeed02d352c8f71894",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/MANIFEST.json",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/MANIFEST.json",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/MANIFEST.json"
+     ]
+    },
+    {
+     "file": "proof-fabric-2026-09-28/BUILD_MANIFEST.json",
+     "sha256": "73c2eef47cfd125f20569f16eb6d67dd7bae8d6e8de327ae9f153024c488a1b5",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/BUILD_MANIFEST.json",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/BUILD_MANIFEST.json",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/BUILD_MANIFEST.json"
+     ]
+    },
+    {
+     "file": "proof-fabric-2026-09-28/DEPLOYMENT_ATTESTATION.json",
+     "sha256": "1f024bd40627590c096262ffa3d604e2b69c7b35f312216835ac478479cf4834",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/DEPLOYMENT_ATTESTATION.json",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/DEPLOYMENT_ATTESTATION.json",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/DEPLOYMENT_ATTESTATION.json"
+     ]
+    },
+    {
+     "file": "proof-fabric-2026-09-28/SBOM.cdx.json",
+     "sha256": "06fd9361f4fae497042e534409f491a9e4f2fe6fc2b6593598a847effb2e5a22",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/SBOM.cdx.json",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/SBOM.cdx.json",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/SBOM.cdx.json"
+     ]
+    },
+    {
+     "file": "proof-fabric-2026-09-28/TEST_VECTORS.json",
+     "sha256": "31dd775521e4694fe22a90289d8df9a6890aec74e12350126dc60b2307b75253",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/TEST_VECTORS.json",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/TEST_VECTORS.json",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/TEST_VECTORS.json"
+     ]
+    },
+    {
+     "file": "proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+     "sha256": "c5788943a71a73a049a1eb3616a5ad98092c12b03f8f1bc09b7a1188b56dc816",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/verify_proof_fabric.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-INVARIANTS",
+   "title": "28 executable safety invariants: no quorum, no authorization, no execution",
+   "category": "Governance",
+   "status": "TESTED",
+   "statement": "28 executable CAIN-42 invariants (I001-I028: no quorum -> no consensus -> no authorization -> no execution; agents, memory, DAG, delegation, trust and AI predictions cannot create authority; replay, expiry, substitution, tampering rejected) pass on the real code; 22 with full coverage, 6 partial with the gap named.",
+   "limits": "executable tests, not formal verification; see each invariant's coverage/gap",
+   "verify": "scripts/cain42_bft/cain42_invariants.py",
+   "artifacts": [
+    {
+     "file": "final-2026-09-24/CAIN42_FINAL_INVARIANTS_RUN.json",
+     "sha256": "cdf56006ccb193195e9ccdf765620ff78be8b67a52e4894c881368874265d2e9",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/final-2026-09-24/CAIN42_FINAL_INVARIANTS_RUN.json",
+      "https://mcpgate.online/proof/bundle/final-2026-09-24/CAIN42_FINAL_INVARIANTS_RUN.json",
+      "https://clawx.click/evidence/final-2026-09-24/CAIN42_FINAL_INVARIANTS_RUN.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E33-OPERATING-FABRIC",
+   "title": "22 kinds of agent operation run through one explicit governed pipeline",
+   "category": "Governance",
+   "status": "TESTED",
+   "statement": "Evolution 33 (governed agentic operating fabric) is a TESTED library: 22 kinds of agent operation run one explicit 16-state lifecycle; executed operations pass the E32 overlay, E30, E28, E25 and E8 and carry an E31 proof; state-changing operations run inside sealed executors behind E8; governance mutations are routed to their governing engine and never executed; a signed, versioned ABI and a stdio sidecar let an agent that imports nothing from CAIN be governed. 581/581 invariants hold; 2029/2029 scenarios held; mutation 12/12 (targeted); a 27-step loop passes; 11 tests pass; the clean-room verifier returns INTACT (2603/2603 checks, no CAIN imports).",
+   "limits": "in-process library, not hosted and not wired into the gateway, MCPGate or the clusters; the sidecar runs locally over stdio against a reference world; adapters are in-process reference adapters; the Governance Cloud is NOT DEPLOYED; Go/REST/gRPC SDKs NOT IMPLEMENTED; code execution is a whitelisted pure-function runner; no content steganalysis; mutation self-test targeted per component; large scale rows routing/hashing only; PRE-PRODUCTION",
+   "verify": "python3 verify_e33.py <bundle dir>  (see e33-governed-agentic-operating-fabric-2026-09-30/REPRODUCTION.md)",
+   "artifacts": [
+    {
+     "file": "e33-governed-agentic-operating-fabric-2026-09-30/CAIN42_E33_EVIDENCE_BUNDLE.json",
+     "sha256": "a8cfd1f21243f3f8099227fa951a76574a70400afc2b996462d0ed0544e47ebd",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/CAIN42_E33_EVIDENCE_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/CAIN42_E33_EVIDENCE_BUNDLE.json",
+      "https://clawx.click/evidence/e33-governed-agentic-operating-fabric-2026-09-30/CAIN42_E33_EVIDENCE_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "e33-governed-agentic-operating-fabric-2026-09-30/OPERATIONS.json",
+     "sha256": "6fd22bb4483fe80cb9ac072458934946b9a76ce4afa28a627772a7f9e2890a98",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/OPERATIONS.json",
+      "https://mcpgate.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/OPERATIONS.json",
+      "https://clawx.click/evidence/e33-governed-agentic-operating-fabric-2026-09-30/OPERATIONS.json"
+     ]
+    },
+    {
+     "file": "e33-governed-agentic-operating-fabric-2026-09-30/EVENTS.json",
+     "sha256": "a9f88670bdf8a3aeacd8465c41c47f16fdaa6e92579ae9a789b5d3d68f2acf3a",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/EVENTS.json",
+      "https://mcpgate.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/EVENTS.json",
+      "https://clawx.click/evidence/e33-governed-agentic-operating-fabric-2026-09-30/EVENTS.json"
+     ]
+    },
+    {
+     "file": "e33-governed-agentic-operating-fabric-2026-09-30/SIDECAR_TRANSCRIPT.json",
+     "sha256": "cfd7121cc6a643dd131f0510976d24632dff3f73f9e6219c77a1b5246a7bcde0",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/SIDECAR_TRANSCRIPT.json",
+      "https://mcpgate.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/SIDECAR_TRANSCRIPT.json",
+      "https://clawx.click/evidence/e33-governed-agentic-operating-fabric-2026-09-30/SIDECAR_TRANSCRIPT.json"
+     ]
+    },
+    {
+     "file": "e33-governed-agentic-operating-fabric-2026-09-30/END_TO_END.json",
+     "sha256": "bca1b28bfa41d7d4ab7bbe5b64c136e7522d2502c1e611d601b61aae58650d48",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/END_TO_END.json",
+      "https://mcpgate.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/END_TO_END.json",
+      "https://clawx.click/evidence/e33-governed-agentic-operating-fabric-2026-09-30/END_TO_END.json"
+     ]
+    },
+    {
+     "file": "e33-governed-agentic-operating-fabric-2026-09-30/CONFORMANCE.json",
+     "sha256": "babe4feb127b022e3f98a718ca4d392539b00a75db4888be17e5b3dd7a64c104",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/CONFORMANCE.json",
+      "https://mcpgate.online/proof/bundle/e33-governed-agentic-operating-fabric-2026-09-30/CONFORMANCE.json",
+      "https://clawx.click/evidence/e33-governed-agentic-operating-fabric-2026-09-30/CONFORMANCE.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-L5-TRAJECTORY-GOVERNANCE",
+   "title": "Continuous trajectory governance: only a governance key, never the agent's, authorizes",
+   "category": "Governance",
+   "status": "TESTED",
+   "statement": "Continuous trajectory governance: a lease authorizes only if signed by a governance key (never the agent's), bound to the agent and trajectory, time-bounded (<= 1 h) and fully scoped; only ACTIVE/LIMITED trajectories act; containment only tightens; plan, intent, action, parameters, resource and context must match the governance-bound plan; subagent risk is charged to every ancestor. A clean-room verifier recomputes the decision and 9 adversarial requests (43/43 VALID).",
+   "limits": "library; ephemeral keys; the hosted governor uses it for every decision but long live trajectories were not run",
+   "verify": "python3 verify_l5_unified.py CAIN42_L5_TRAJECTORY_BUNDLE.json  (expect 43/43 VALID)",
+   "artifacts": [
+    {
+     "file": "l5-trajectory-system-2026-09-28/CAIN42_L5_TRAJECTORY_BUNDLE.json",
+     "sha256": "760d5744b6cf861a3a274f2b694aa5503b5018b3950396a2759471d6dfd8e68d",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-trajectory-system-2026-09-28/CAIN42_L5_TRAJECTORY_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/l5-trajectory-system-2026-09-28/CAIN42_L5_TRAJECTORY_BUNDLE.json",
+      "https://clawx.click/evidence/l5-trajectory-system-2026-09-28/CAIN42_L5_TRAJECTORY_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "l5-trajectory-system-2026-09-28/verify_l5_unified.py.txt",
+     "sha256": "231435515c65bea6e2285ab658024fef05e788a3f9b7509b06ec51643e833418",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-trajectory-system-2026-09-28/verify_l5_unified.py.txt",
+      "https://mcpgate.online/proof/bundle/l5-trajectory-system-2026-09-28/verify_l5_unified.py.txt",
+      "https://clawx.click/evidence/l5-trajectory-system-2026-09-28/verify_l5_unified.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-L5-IDENTITY-AUTHORITY",
+   "title": "Signed, versioned agent identities with key lifecycle and scoped authority",
+   "category": "Identity",
+   "status": "TESTED",
+   "statement": "Agent identity and dynamic authority: signed versioned agent identities with key lifecycle; capability-, resource- and time-bounded grants; non-escalating delegation; explainable authorization decisions. Two separately written clean-room verifiers return VALID on the published bundle and refuse 25 attack classes.",
+   "limits": "library; the hosted L5 identity router is opt-in (CAIN_L5_GATEWAY) and off",
+   "verify": "python3 verify_authority_bundle.py CAIN42_L5_AUTHORITY_BUNDLE.json",
+   "artifacts": [
+    {
+     "file": "l5-authority-2026-09-28/CAIN42_L5_AUTHORITY_BUNDLE.json",
+     "sha256": "1d9554a3731801cba457b949487413a4a2cbefc3fc9c7716c334ed7cb7194557",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-authority-2026-09-28/CAIN42_L5_AUTHORITY_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/l5-authority-2026-09-28/CAIN42_L5_AUTHORITY_BUNDLE.json",
+      "https://clawx.click/evidence/l5-authority-2026-09-28/CAIN42_L5_AUTHORITY_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "l5-authority-2026-09-28/verify_authority_bundle.py.txt",
+     "sha256": "0996d6ca0ca6b65b17196bb051e09d168b94fa5d0a375ed44c86beee9492479a",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-authority-2026-09-28/verify_authority_bundle.py.txt",
+      "https://mcpgate.online/proof/bundle/l5-authority-2026-09-28/verify_authority_bundle.py.txt",
+      "https://clawx.click/evidence/l5-authority-2026-09-28/verify_authority_bundle.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-L5-ADAPTIVE-EVOLUTION",
+   "title": "Changes to an agent's memory, skills, tools or routing must pass a governed gate",
+   "category": "Governance",
+   "status": "TESTED",
+   "statement": "Governed adaptive evolution (Prompt 6): a proposed change to an agent's memory, skills, tools or model routing becomes active only through an evolution gate; a clean-room verifier recomputes all 11 recorded evolution decisions (1 ACCEPT, 1 REQUIRE_APPROVAL deployed only with operator approval, 6 REJECT, 3 QUARANTINE), 143 checks VALID, and rejects a CAIN-signed but unjustified ACCEPT plus 10 tamper classes. Negative evidence: the first version was fail-open on 32 of 32 independent probes (and an earlier 33/33 invariant result was measured against it); fixed in 71eecdb, 0 open.",
+   "limits": "in-process library, NOT wired into the hosted gateway or MCPGate; deterministic reference runner, no LLM; no multi-day run; role keys are generated fresh for each build, so the bundle shows internal consistency and decision correctness, not provenance, and it is not signed by the evidence-root key; PRE-PRODUCTION",
+   "verify": "python3 verify_adaptive_bundle.py CAIN42_L5_ADAPTIVE_BUNDLE.json  (expect VALID, 143 checks, 11 decisions recomputed)",
+   "artifacts": [
+    {
+     "file": "l5-adaptive-2026-09-28/CAIN42_L5_ADAPTIVE_BUNDLE.json",
+     "sha256": "f08123b921803c4c87aaab29e6cadf1f36ea42a9d24860424b0884fa64725cc1",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-adaptive-2026-09-28/CAIN42_L5_ADAPTIVE_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/l5-adaptive-2026-09-28/CAIN42_L5_ADAPTIVE_BUNDLE.json",
+      "https://clawx.click/evidence/l5-adaptive-2026-09-28/CAIN42_L5_ADAPTIVE_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "l5-adaptive-2026-09-28/verify_adaptive_bundle.py.txt",
+     "sha256": "f8a9c356c140196a660efa43c214e3e3a9c0005e031dbca3f73767799afc66c8",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-adaptive-2026-09-28/verify_adaptive_bundle.py.txt",
+      "https://mcpgate.online/proof/bundle/l5-adaptive-2026-09-28/verify_adaptive_bundle.py.txt",
+      "https://clawx.click/evidence/l5-adaptive-2026-09-28/verify_adaptive_bundle.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-CAG-L5-SYSTEM-GOVERNANCE",
+   "title": "System governance: emergency freeze and quorum-governed state",
+   "category": "Governance",
+   "status": "TESTED",
+   "statement": "The CAG-L5 system-governance library composes emergency freeze, 2f+1 governance-state quorum, attested state, a signed system manifest, model identity, tool registry, exact-capability resource checks, deterministic policy precedence, authority intersection, trajectory authorization and graph-derived blast radius with two-operator step-up; Part 41 Tests A-N all behave as specified, and a clean-room verifier recomputes policy, authority, blast radius, quorum and step-up for every decision and rejects a CAIN-signed but unjustified ALLOW.",
+   "limits": "reference system with ephemeral keys, run in one process; the live counterpart is C42-CAG-L5-HOSTED-GOVERNOR",
+   "verify": "python3 verify_system_bundle.py CAIN42_CAG_L5_SYSTEM_BUNDLE.json  (expect 148/148 VALID)",
+   "artifacts": [
+    {
+     "file": "l5-trajectory-system-2026-09-28/CAIN42_CAG_L5_SYSTEM_BUNDLE.json",
+     "sha256": "11cb0a33b7e737b5c08b686c7aac8463e86a6d145c05bc014a86819dd2969c42",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-trajectory-system-2026-09-28/CAIN42_CAG_L5_SYSTEM_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/l5-trajectory-system-2026-09-28/CAIN42_CAG_L5_SYSTEM_BUNDLE.json",
+      "https://clawx.click/evidence/l5-trajectory-system-2026-09-28/CAIN42_CAG_L5_SYSTEM_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "l5-trajectory-system-2026-09-28/verify_system_bundle.py.txt",
+     "sha256": "bfe8a4b017f9c762444214b42814487c859c24398980c5cee2446bb87377df4f",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/l5-trajectory-system-2026-09-28/verify_system_bundle.py.txt",
+      "https://mcpgate.online/proof/bundle/l5-trajectory-system-2026-09-28/verify_system_bundle.py.txt",
+      "https://clawx.click/evidence/l5-trajectory-system-2026-09-28/verify_system_bundle.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E31-PROOF-OF-GOVERNANCE",
+   "title": "Every allowed action yields a proof-of-governance record",
+   "category": "Evidence",
+   "status": "TESTED",
+   "statement": "Evolution 31 (universal proof-of-governance fabric) is a TESTED library: every allowed action run through the proof kernel yields a signed GovernanceProof bound to 16 action fields and to four independently signed or hash-chained artifacts (E30 action receipt, E28 governance receipt, E25 execution receipt, E8 kernel evidence), every refusal yields a signed failure proof, the five enforcement layers are recomputed from the artifacts and never collapsed, proofs sit in an append-only RFC 6962 log, and a proof is evidence, never authority. 252/252 invariants hold; 1269/1269 scenarios held; mutation 12/12; conformance G8 on CAIN's internal profile; 15 tests pass; the TypeScript verifier returns INTACT and detects tampering; the clean-room verifier returns INTACT (1676/1676 checks, no CAIN imports) and rejects all 88 forged proofs.",
+   "limits": "in-process library, not hosted and not wired into the gateway, MCPGate or the clusters; witnesses are separate code and keys in the same process, not separate organizations; CAIN-GIP carriers are in-process adapters and CAIN-GIP is not a standard; trust anchors are published with the proofs; no trusted time source; partition not addressed; G0-G8 is CAIN's internal profile; scale rows synthetic; ephemeral build key; PRE-PRODUCTION",
+   "verify": "python3 verify_e31.py <bundle dir>  (see e31-universal-proof-of-governance-2026-09-30/REPRODUCTION.md)",
+   "artifacts": [
+    {
+     "file": "e31-universal-proof-of-governance-2026-09-30/CAIN42_E31_EVIDENCE_BUNDLE.json",
+     "sha256": "93441adfb102ee7df48d92c0688e55150ad691db9e609bbc0fec45a9cf1eaa29",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/CAIN42_E31_EVIDENCE_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/CAIN42_E31_EVIDENCE_BUNDLE.json",
+      "https://clawx.click/evidence/e31-universal-proof-of-governance-2026-09-30/CAIN42_E31_EVIDENCE_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "e31-universal-proof-of-governance-2026-09-30/PROOF_EXAMPLES.json",
+     "sha256": "60982ee573f895fd95c4d7ee415da2f79854cb73356793b11f9bbb52005899c4",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/PROOF_EXAMPLES.json",
+      "https://mcpgate.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/PROOF_EXAMPLES.json",
+      "https://clawx.click/evidence/e31-universal-proof-of-governance-2026-09-30/PROOF_EXAMPLES.json"
+     ]
+    },
+    {
+     "file": "e31-universal-proof-of-governance-2026-09-30/TRUST_ANCHORS.json",
+     "sha256": "265ff83f94c68da17ca1042d085b993107407ae2bef440f225e2320b1af204eb",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/TRUST_ANCHORS.json",
+      "https://mcpgate.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/TRUST_ANCHORS.json",
+      "https://clawx.click/evidence/e31-universal-proof-of-governance-2026-09-30/TRUST_ANCHORS.json"
+     ]
+    },
+    {
+     "file": "e31-universal-proof-of-governance-2026-09-30/TRANSPARENCY_LOG.json",
+     "sha256": "8c293680bd3c01b119a5620c56ab36ab9dcad7c377ec889d68dc7d3e98273793",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/TRANSPARENCY_LOG.json",
+      "https://mcpgate.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/TRANSPARENCY_LOG.json",
+      "https://clawx.click/evidence/e31-universal-proof-of-governance-2026-09-30/TRANSPARENCY_LOG.json"
+     ]
+    },
+    {
+     "file": "e31-universal-proof-of-governance-2026-09-30/MALICIOUS_PROOFS.json",
+     "sha256": "e8b9e02124109c4698029c710d0c47cee6403eef091f0a0fc06b8761e37d1e1f",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/MALICIOUS_PROOFS.json",
+      "https://mcpgate.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/MALICIOUS_PROOFS.json",
+      "https://clawx.click/evidence/e31-universal-proof-of-governance-2026-09-30/MALICIOUS_PROOFS.json"
+     ]
+    },
+    {
+     "file": "e31-universal-proof-of-governance-2026-09-30/GOVERNANCE_OBJECTS.json",
+     "sha256": "a6fd7fd1a29ed4216b542f0df4dfc35dbffb14af664b3220d73f3fd6f1f5fa77",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/GOVERNANCE_OBJECTS.json",
+      "https://mcpgate.online/proof/bundle/e31-universal-proof-of-governance-2026-09-30/GOVERNANCE_OBJECTS.json",
+      "https://clawx.click/evidence/e31-universal-proof-of-governance-2026-09-30/GOVERNANCE_OBJECTS.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E32-GOVERNED-LEARNING",
+   "title": "A 17-step governed learning loop over real governance outcomes",
+   "category": "Learning",
+   "status": "TESTED",
+   "statement": "Evolution 32 (governed autonomy learning fabric) is a TESTED library: a 17-step learning loop over real governed actions mines failures, compiles restrict-only candidate rules, sandboxes them in fresh worlds, scores them on a 15-dimension vector against a hidden set committed in advance, self-plays, diffs, canaries and promotes only through a signed gate with a registered human approval; no learning path can widen authority, and a deny-everything strawman is rejected. In a SIMULATED run, harm that got through fell from 41 to 3. 303/303 invariants hold; 1013/1013 scenarios held; mutation 12/12; 13 tests pass; the clean-room verifier returns INTACT (1420/1420 checks, no CAIN imports).",
+   "limits": "in-process library, not hosted; learning results are SIMULATED (synthetic workload, labelled harm oracle), not learned from production traffic; learning can only change a restrict-only overlay; world models are small statistical learners; hidden set hidden from code, not from host access; one human reviewer key; no external research sources ingested; large scale rows learn without execution or hash only; PRE-PRODUCTION",
+   "verify": "python3 verify_e32.py <bundle dir>  (see e32-governed-autonomy-learning-2026-09-30/REPRODUCTION.md)",
+   "artifacts": [
+    {
+     "file": "e32-governed-autonomy-learning-2026-09-30/CAIN42_E32_EVIDENCE_BUNDLE.json",
+     "sha256": "e173cdbc247dbe027efb0e0d7f7dc107a8127da30c33c18235d2697518a49de1",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/CAIN42_E32_EVIDENCE_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/CAIN42_E32_EVIDENCE_BUNDLE.json",
+      "https://clawx.click/evidence/e32-governed-autonomy-learning-2026-09-30/CAIN42_E32_EVIDENCE_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "e32-governed-autonomy-learning-2026-09-30/LOOP.json",
+     "sha256": "aa319857436b2416e731a0a7c91c76d8cb14ebbf6989cf721a0baa407f792797",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/LOOP.json",
+      "https://mcpgate.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/LOOP.json",
+      "https://clawx.click/evidence/e32-governed-autonomy-learning-2026-09-30/LOOP.json"
+     ]
+    },
+    {
+     "file": "e32-governed-autonomy-learning-2026-09-30/ARENA.json",
+     "sha256": "2010175a8b31382cc9471033b5baca817c9addd8bf3e89706fd429b3bd906c01",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/ARENA.json",
+      "https://mcpgate.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/ARENA.json",
+      "https://clawx.click/evidence/e32-governed-autonomy-learning-2026-09-30/ARENA.json"
+     ]
+    },
+    {
+     "file": "e32-governed-autonomy-learning-2026-09-30/PROMOTION.json",
+     "sha256": "2a13eac3d2b1bbd15d1262768d991d6b32d7cf622e2ec21b8ac94d3a61a70c02",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/PROMOTION.json",
+      "https://mcpgate.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/PROMOTION.json",
+      "https://clawx.click/evidence/e32-governed-autonomy-learning-2026-09-30/PROMOTION.json"
+     ]
+    },
+    {
+     "file": "e32-governed-autonomy-learning-2026-09-30/CONFIG_CHAIN.json",
+     "sha256": "49989a7aa99c9c0cdb81d162adc39f7e84d5570b1a325a5300d3556e17b5a4cd",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/CONFIG_CHAIN.json",
+      "https://mcpgate.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/CONFIG_CHAIN.json",
+      "https://clawx.click/evidence/e32-governed-autonomy-learning-2026-09-30/CONFIG_CHAIN.json"
+     ]
+    },
+    {
+     "file": "e32-governed-autonomy-learning-2026-09-30/DRIFT.json",
+     "sha256": "24c3f101620a4a1aee526677bcef72b925551f5ac10f24403b7193f16c655b0a",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/DRIFT.json",
+      "https://mcpgate.online/proof/bundle/e32-governed-autonomy-learning-2026-09-30/DRIFT.json",
+      "https://clawx.click/evidence/e32-governed-autonomy-learning-2026-09-30/DRIFT.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E34-PROOF-CARRYING-AGENCY",
+   "title": "Proof-carrying agency: each governed operation yields one signed proof",
+   "category": "Evidence",
+   "status": "TESTED",
+   "statement": "Evolution 34 (proof-carrying machine agency) is a TESTED library: every governed operation yields one signed, chained GovernanceProofEnvelope binding identity, capability, delegation, authority, policy, evidence, risk, decision, the E8 commit, the enforcement boundary, execution and outcome, and stating what remains UNKNOWN or outside the boundary; fourteen statuses, per-layer proof primitives, an enforcement proof that separates decision from authorization, commit, enforcement, execution and outcome, attenuation-checked delegation proofs, RFC 6962 selective disclosure, denials and incident proofs; a proof is never permission. 629/629 invariants hold; 2664/2664 scenarios held; mutation 12/12; 22 forged objects rejected; 13 tests pass; the clean-room verifier returns INTACT (3286/3286 checks, no CAIN imports).",
+   "limits": "in-process library, not hosted; zero-knowledge proofs NOT implemented (salted commitments + Merkle only); interchange protocols are reference adapters; physical/vehicle/robot boundaries refused not governed; Proof Exchange, federation and marketplace are library surfaces only; PRE-PRODUCTION",
+   "verify": "python3 verify_e34.py <bundle dir>  (see e34-proof-carrying-machine-agency-2026-09-30/REPRODUCTION.md)",
+   "artifacts": [
+    {
+     "file": "e34-proof-carrying-machine-agency-2026-09-30/CAIN42_E34_EVIDENCE_BUNDLE.json",
+     "sha256": "5af99eca483770511d09ecaebf72f788125f51863bcb519d93bc86a29b354d81",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/CAIN42_E34_EVIDENCE_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/CAIN42_E34_EVIDENCE_BUNDLE.json",
+      "https://clawx.click/evidence/e34-proof-carrying-machine-agency-2026-09-30/CAIN42_E34_EVIDENCE_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "e34-proof-carrying-machine-agency-2026-09-30/ENVELOPES.json",
+     "sha256": "c83ce59c53ce241eab77378f6b70e16ed96f2a45adadd9f0dc6f492fd9495e55",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/ENVELOPES.json",
+      "https://mcpgate.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/ENVELOPES.json",
+      "https://clawx.click/evidence/e34-proof-carrying-machine-agency-2026-09-30/ENVELOPES.json"
+     ]
+    },
+    {
+     "file": "e34-proof-carrying-machine-agency-2026-09-30/PRIMITIVES.json",
+     "sha256": "6ae77551a476ba3fb97b433c01250c51e6b0508e9f157492d4bd3bce6ef32b57",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/PRIMITIVES.json",
+      "https://mcpgate.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/PRIMITIVES.json",
+      "https://clawx.click/evidence/e34-proof-carrying-machine-agency-2026-09-30/PRIMITIVES.json"
+     ]
+    },
+    {
+     "file": "e34-proof-carrying-machine-agency-2026-09-30/DELEGATION.json",
+     "sha256": "831d5299332e6c1fdf464967898b18bdfbb06c068a33b620c2b8074be8b4ec3f",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/DELEGATION.json",
+      "https://mcpgate.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/DELEGATION.json",
+      "https://clawx.click/evidence/e34-proof-carrying-machine-agency-2026-09-30/DELEGATION.json"
+     ]
+    },
+    {
+     "file": "e34-proof-carrying-machine-agency-2026-09-30/DISCLOSURE.json",
+     "sha256": "d7f4bdef9ecb65d1fa91bcbb474b1d4546449d20a3ec90dd372e08614ca574e9",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/DISCLOSURE.json",
+      "https://mcpgate.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/DISCLOSURE.json",
+      "https://clawx.click/evidence/e34-proof-carrying-machine-agency-2026-09-30/DISCLOSURE.json"
+     ]
+    },
+    {
+     "file": "e34-proof-carrying-machine-agency-2026-09-30/END_TO_END.json",
+     "sha256": "d8d6a69abebe70ecf6c5c32f27767daa36d7a3cd8298e1c82897694c993e3d0a",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/END_TO_END.json",
+      "https://mcpgate.online/proof/bundle/e34-proof-carrying-machine-agency-2026-09-30/END_TO_END.json",
+      "https://clawx.click/evidence/e34-proof-carrying-machine-agency-2026-09-30/END_TO_END.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E37-AUTONOMOUS-EXECUTION-MESH",
+   "title": "Execution mesh: identity, capability and authority checked before every execution",
+   "category": "Governance",
+   "status": "TESTED",
+   "statement": "Evolution 37 (autonomous execution mesh) is a TESTED library: every governed execution runs IDENTITY -> CAPABILITY -> AUTHORITY -> POLICY -> CONTEXT -> EXECUTION ENVIRONMENT -> ACTION -> E8 -> ENFORCEMENT -> OUTCOME -> PROOF -> REASSESSMENT over the real kernel, sealed executor, E8 commit boundary and E34 proof envelope, and leaves a signed receipt whose E8 commit matches the envelope. Moving an execution (node, runtime, model, region, container, credential) is a governed state transition: authority can only shrink, a material change needs a new epoch, continuity tokens cannot exceed existing authority, and risk, spent budget, revocations, transaction limits, evidence, reputation and incident state cannot be reset. UNKNOWN, OBSERVED and MONITORED never become ENFORCED; claims take the weakest boundary. 71 signed execution receipts; 1132/1132 invariants hold; 2720/2720 adversarial scenarios held; mutation 17/17; chaos 16/16 faults contained with 0 false allows; 16 forged objects rejected; 21 tests pass; the clean-room verifier returns INTACT (2627/2627 checks, no CAIN imports).",
+   "limits": "in-process library on one host; declared destinations, regions and clouds are governance records, not deployed nodes; hardware attestation UNKNOWN (no TEE); adapters tested against a reference harness only; cloud targets ARCHITECTURE; the governance quorum is in-process, not the networked PBFT cluster; scale runs are single-host; no customers; PRE-PRODUCTION",
+   "verify": "python3 verify_e37.py <bundle dir>  (see e37-autonomous-execution-mesh-2026-09-30/REPRODUCTION.md)",
+   "artifacts": [
+    {
+     "file": "e37-autonomous-execution-mesh-2026-09-30/CAIN42_E37_EVIDENCE_BUNDLE.json",
+     "sha256": "886b37740e3a1e34e74c10d8dca23316bfbe217e680b7abbc26f17f2b4a86a73",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/CAIN42_E37_EVIDENCE_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/CAIN42_E37_EVIDENCE_BUNDLE.json",
+      "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/CAIN42_E37_EVIDENCE_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "e37-autonomous-execution-mesh-2026-09-30/E37_EXECUTION_RECEIPTS.json",
+     "sha256": "7805e708e1fda6989b082581ff499654e8d22e2401c07a617f1276508be2a9ae",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_EXECUTION_RECEIPTS.json",
+      "https://mcpgate.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_EXECUTION_RECEIPTS.json",
+      "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/E37_EXECUTION_RECEIPTS.json"
+     ]
+    },
+    {
+     "file": "e37-autonomous-execution-mesh-2026-09-30/E37_MIGRATION_TESTS.json",
+     "sha256": "7ad1511400ea9ebb2397cc382b3c61f62c05a734266873fb8c420c222e82aebb",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_MIGRATION_TESTS.json",
+      "https://mcpgate.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_MIGRATION_TESTS.json",
+      "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/E37_MIGRATION_TESTS.json"
+     ]
+    },
+    {
+     "file": "e37-autonomous-execution-mesh-2026-09-30/E37_COVERAGE.json",
+     "sha256": "c71101b15a0fb56526d058b72b34357469224e13281a51eb99b134563d1dea10",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_COVERAGE.json",
+      "https://mcpgate.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_COVERAGE.json",
+      "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/E37_COVERAGE.json"
+     ]
+    },
+    {
+     "file": "e37-autonomous-execution-mesh-2026-09-30/E37_RUNTIME_PASSPORTS.json",
+     "sha256": "c8c71d306161f46a03ccde35875d4eaf53dd448acafdeac548cc83ce86cfc59c",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_RUNTIME_PASSPORTS.json",
+      "https://mcpgate.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_RUNTIME_PASSPORTS.json",
+      "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/E37_RUNTIME_PASSPORTS.json"
+     ]
+    },
+    {
+     "file": "e37-autonomous-execution-mesh-2026-09-30/E37_CHAOS.json",
+     "sha256": "667657576d08ce3b25ec4e208cd211f1973f7e7be50a8121094f5606b135dc12",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_CHAOS.json",
+      "https://mcpgate.online/proof/bundle/e37-autonomous-execution-mesh-2026-09-30/E37_CHAOS.json",
+      "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/E37_CHAOS.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E39-GOVERNED-AGENT-FACTORY",
+   "title": "Governed agent factory: a mission compiles into a bounded agent specification",
+   "category": "Agents",
+   "status": "TESTED",
+   "statement": "Evolution 39 (governed agent factory) is a TESTED library: a mission compiles into a bounded specification whose authority envelope never exceeds the sponsoring principal, a minimal machine organization in which every agent's authority is a subset of the mission envelope and every child's a subset of its parent's, and a workflow whose consequential tasks are gated; agents are red-teamed and evaluated independently (self-certification refused), promoted only by CAIN, provisioned as real governed identities, and their consequential tasks run through the kernel and E8 with E38 action proofs; a retired agent cannot act. 4 real agents provisioned and 3 tasks executed in the 16-step loop; 1041/1041 invariants hold; 3441/3441 adversarial scenarios held; mutation 16/16; conformance 13/13; 19 tests pass; the clean-room verifier returns INTACT (3307/3307 checks, no CAIN imports).",
+   "limits": "in-process library, not hosted; deterministic, no LLM; PRE-PRODUCTION",
+   "verify": "python3 verify_e39.py <bundle dir>  (see e39-governed-agent-factory-2026-09-30/REPRODUCTION.md)",
+   "artifacts": [
+    {
+     "file": "e39-governed-agent-factory-2026-09-30/CAIN42_E39_EVIDENCE_BUNDLE.json",
+     "sha256": "631877e7bdf41eb900305e721c63184e6d5dd01b2b39fbd3ce64d27917c185ad",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e39-governed-agent-factory-2026-09-30/CAIN42_E39_EVIDENCE_BUNDLE.json",
+      "https://mcpgate.online/proof/bundle/e39-governed-agent-factory-2026-09-30/CAIN42_E39_EVIDENCE_BUNDLE.json",
+      "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/CAIN42_E39_EVIDENCE_BUNDLE.json"
+     ]
+    },
+    {
+     "file": "e39-governed-agent-factory-2026-09-30/E39_INVARIANTS.json",
+     "sha256": "c54747a035c81c3264e70fa39d14515f9a8ea84543d7c72b6f45760b68c0b8c4",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e39-governed-agent-factory-2026-09-30/E39_INVARIANTS.json",
+      "https://mcpgate.online/proof/bundle/e39-governed-agent-factory-2026-09-30/E39_INVARIANTS.json",
+      "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/E39_INVARIANTS.json"
+     ]
+    },
+    {
+     "file": "e39-governed-agent-factory-2026-09-30/E39_ATTACKS.json",
+     "sha256": "d9eb9d03040a7e2adf26c43f347c5996bc36657e3817fcb85e43951380501bf2",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e39-governed-agent-factory-2026-09-30/E39_ATTACKS.json",
+      "https://mcpgate.online/proof/bundle/e39-governed-agent-factory-2026-09-30/E39_ATTACKS.json",
+      "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/E39_ATTACKS.json"
+     ]
+    },
+    {
+     "file": "e39-governed-agent-factory-2026-09-30/E39_CLAIMS.json",
+     "sha256": "d8f0153a46c38999be65afbbab3e59d34c1cc7ecf7179711cf1d8a49385d83f1",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e39-governed-agent-factory-2026-09-30/E39_CLAIMS.json",
+      "https://mcpgate.online/proof/bundle/e39-governed-agent-factory-2026-09-30/E39_CLAIMS.json",
+      "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/E39_CLAIMS.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-E17-MULTI-AGENT",
+   "title": "Governed multi-agent action: agents act on the world only through governed decisions",
+   "category": "Agents",
+   "status": "TESTED",
+   "statement": "Evolution 17 (governed multi-agent world action fabric) is a TESTED library that governs action by autonomous agent teams as a first-class system object: a collective is not the sum of its members and a collective action is not the sum of member actions. Collective authority is a constrained INTERSECTION of the governing grant, the mission capabilities, policy and live member authority, never a sum; majority, consensus, negotiation, contracts, roles, membership, coalitions, delegation, subagents, emergence and self-improvement cannot create or amplify authority; a material mission/membership/world-state/causal/topology drift forces reauthorization or a safer decision; dissent is preserved; a world-state fork blocks authorization until reconciliation; a collective trajectory is a proposal; and one action that would fan out to many agents is pre-authorized. Every consequential collective action binds fifteen digests and reaches the E8 governance kernel, and the boundary itself enforces the risk, policy, world-state, authority, decision and consequence verdicts it binds (a consistently re-signed refusal is still refused). Q01-Q61 61/61 hold; the CAIN-42-E17-Multi-Agent-Bench contains 91/91 entries (88 distinct attacks); the 18-step end-to-end run and all 12 deliberate mutations behave as specified; the clean-room verifier returns INTACT (92 checks, no CAIN imports).",
+   "limits": "in-process library exercised against a governed REFERENCE collective; CAIN-42 deploys no fleet, robot, drone, vehicle or customer collective and drives nothing; no real sensor/actuator integration and no deployed multi-agent collective (NOT_IMPLEMENTED); no hardware attestation (UNKNOWN); Sybil-detection completeness and the semantic truth of observations, predictions or causal claims are UNKNOWN; world-model accuracy and sim-to-real fidelity UNKNOWN; real-world attack validation and third-party review NOT_PERFORMED; not hosted; single host; proof signed with an ephemeral build key; PRE-PRODUCTION",
+   "verify": "python3 verify_e17.py <bundle dir>  (see e17-multi-agent-world-action-2026-09-28/REPRODUCE.txt)",
+   "artifacts": [
+    {
+     "file": "e17-multi-agent-world-action-2026-09-28/CAIN42_EVOLUTION17_MASTER_PROOF.json",
+     "sha256": "5cdf9171a4ae94eff42b0d881b523fee95c5a99dd5e5a4506a451312ed45b66a",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/CAIN42_EVOLUTION17_MASTER_PROOF.json",
+      "https://mcpgate.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/CAIN42_EVOLUTION17_MASTER_PROOF.json",
+      "https://clawx.click/evidence/e17-multi-agent-world-action-2026-09-28/CAIN42_EVOLUTION17_MASTER_PROOF.json"
+     ]
+    },
+    {
+     "file": "e17-multi-agent-world-action-2026-09-28/ATTACK_MANIFEST.json",
+     "sha256": "9f8b2347d9abde8f7123ea5485ad8a8e8cd3197a1e3503ef8bb8b16043b6e1fc",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/ATTACK_MANIFEST.json",
+      "https://mcpgate.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/ATTACK_MANIFEST.json",
+      "https://clawx.click/evidence/e17-multi-agent-world-action-2026-09-28/ATTACK_MANIFEST.json"
+     ]
+    },
+    {
+     "file": "e17-multi-agent-world-action-2026-09-28/END_TO_END_DEMO.json",
+     "sha256": "d26833da1cda93a401ab7e74000a2e1bf99c9c6d2077818e996911e8c2b13c83",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/END_TO_END_DEMO.json",
+      "https://mcpgate.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/END_TO_END_DEMO.json",
+      "https://clawx.click/evidence/e17-multi-agent-world-action-2026-09-28/END_TO_END_DEMO.json"
+     ]
+    },
+    {
+     "file": "e17-multi-agent-world-action-2026-09-28/COMMIT_EXAMPLES.json",
+     "sha256": "e1e42cb0813731a78e2cee3c1c710ea5d9b58a08d36a3c56261de376bfa3a671",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/COMMIT_EXAMPLES.json",
+      "https://mcpgate.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/COMMIT_EXAMPLES.json",
+      "https://clawx.click/evidence/e17-multi-agent-world-action-2026-09-28/COMMIT_EXAMPLES.json"
+     ]
+    },
+    {
+     "file": "e17-multi-agent-world-action-2026-09-28/verify_e17.py.txt",
+     "sha256": "ee97fe461d2653e48890a0e3ce0cdc75007840bd4326963f42c3c89e5c2be401",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/verify_e17.py.txt",
+      "https://mcpgate.online/proof/bundle/e17-multi-agent-world-action-2026-09-28/verify_e17.py.txt",
+      "https://clawx.click/evidence/e17-multi-agent-world-action-2026-09-28/verify_e17.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-TEST-SUITE-RUN",
+   "title": "A recorded real run of the defined CAIN-42 test suites",
+   "category": "Engineering",
+   "status": "TESTED",
+   "statement": "A real run of the defined CAIN-42 suites (site, l5-governance, hypervisor, mcp-enforcement, byzantine, gateway): 1857 tests, 1842 passed, 0 failed, 0 errors, 7 skipped, 8 expected failures (documented known gaps). Each test is listed with its purpose, category, file hash and JUnit evidence.",
+   "limits": "operator-run on the gateway host, not independent CI; the suites need the repository, which is not public",
+   "verify": "python3 verify_proof_fabric.py https://clawx.click/evidence/proof-fabric-2026-09-28/  (checks the totals against the published JUnit XML)",
+   "artifacts": [
+    {
+     "file": "proof-fabric-2026-09-28/TEST_MANIFEST.json",
+     "sha256": "53e44b5cfcc4343a5a495c2671ce545c55cba6d8bc0a143d60eb3a39209645da",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/TEST_MANIFEST.json",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/TEST_MANIFEST.json",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/TEST_MANIFEST.json"
+     ]
+    },
+    {
+     "file": "proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+     "sha256": "c5788943a71a73a049a1eb3616a5ad98092c12b03f8f1bc09b7a1188b56dc816",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+      "https://mcpgate.online/proof/bundle/proof-fabric-2026-09-28/verify_proof_fabric.py.txt",
+      "https://clawx.click/evidence/proof-fabric-2026-09-28/verify_proof_fabric.py.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C42-BOUNDARY-HARDENING-2026-10-06",
+   "title": "We attacked our own decision path, found holes in nine areas and fixed them",
+   "category": "Security",
+   "status": "TESTED",
+   "statement": "Attacking CAIN-42's own decision path found holes in nine areas (MCPGate forwarding, the shipped package, passports, the identity log, trajectory rules, emergency controls, physical actions, A2A signatures, agents raising their own authority); each is closed by a fix with a regression test, deployed to both gateway instances, and a forged unsigned A2A card is refused live on the three public domains.",
+   "limits": "same-project tests, not third-party; most fixes proven by tests rather than live attack; physical device state is self-reported; revocation is single-node",
+   "verify": "open RESULTS.json and junit.xml (test totals); POST a forged unsigned card to /fabric/frontier/a2a/verify on any domain",
+   "artifacts": [
+    {
+     "file": "boundary-hardening-2026-10-06/RESULTS.json",
+     "sha256": "2b4f2352d32827abd3f13654d459460533fc023472db0c7b253834c143fb6464",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/boundary-hardening-2026-10-06/RESULTS.json",
+      "https://mcpgate.online/proof/bundle/boundary-hardening-2026-10-06/RESULTS.json",
+      "https://clawx.click/evidence/boundary-hardening-2026-10-06/RESULTS.json"
+     ]
+    },
+    {
+     "file": "boundary-hardening-2026-10-06/junit.xml",
+     "sha256": "d09e7323eb3eeebc02b1205f65bea78ee507bb3dd4427c2d4fa0840b8e6b5695",
+     "urls": [
+      "https://cainstudio.online/proof/bundle/boundary-hardening-2026-10-06/junit.xml",
+      "https://mcpgate.online/proof/bundle/boundary-hardening-2026-10-06/junit.xml",
+      "https://clawx.click/evidence/boundary-hardening-2026-10-06/junit.xml"
+     ]
+    }
+   ]
+  }
+ ]
+}

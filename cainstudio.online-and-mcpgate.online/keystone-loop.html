@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The KEYSTONE Loop · CAIN-42 · CAIN-42 is an AGI–RSI superorganism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The KEYSTONE Loop: a deterministic detector finds a defect, a frontier model acts, an independent sandboxed prover re-tests the original and the fixed file, and the record is Ed25519-signed and hash-chained so anyone can verify it offline. Live, interactive, zero dependencies.">
+<link rel="canonical" href="https://cainstudio.online/keystone-loop.html">
+<style>
+:root{
+ --kl-bg:#07090d; --kl-panel:#0b0f16; --kl-line:#1b2333; --kl-line2:#243149;
+ --kl-text:#e8ecf3; --kl-mut:#94a0b4; --kl-dim:#6b778c;
+ --kl-cy:#22d3ee; --kl-gr:#3fb68b; --kl-am:#ffb020; --kl-rd:#ff3b4a;
+ --kl-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--kl-bg);color:var(--kl-text);
+ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+ background:radial-gradient(90% 60% at 50% -10%, rgba(34,211,238,.10), transparent 60%),
+       radial-gradient(70% 50% at 100% 10%, rgba(255,59,74,.07), transparent 60%)}
+a{color:#8ab4ff;text-decoration:none}a:hover{text-decoration:underline}
+.klp{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:44px 20px 90px}
+.klp-kicker{font:700 11px/1 var(--kl-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--kl-cy);margin:0 0 12px}
+.klp h1{font-size:clamp(32px,5.6vw,58px);line-height:1.03;letter-spacing:-.03em;margin:0 0 14px;font-weight:900}
+.klp h1 em{font-style:normal;background:linear-gradient(90deg,var(--kl-cy),#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.klp-lede{font-size:19px;color:#cbd5e5;max-width:80ch;margin:0 0 18px}
+.klp-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.klp-tag{font:700 10.5px/1 var(--kl-mono);letter-spacing:.1em;text-transform:uppercase;
+ padding:6px 10px;border-radius:999px;border:1px solid var(--kl-line2);color:var(--kl-mut)}
+.klp-tag.live{color:#7ff0ae;border-color:#3fb68b55;background:#3fb68b12}
+.klp-tag.free{color:#9fe8ff;border-color:#22d3ee55;background:#22d3ee12}
+
+/* component styles are injected by keystone-loop.js (single source) */
+
+/* ---------- page copy ---------- */
+.klp-sec{margin:44px 0 0}
+.klp-sec h2{font-size:clamp(21px,3vw,29px);letter-spacing:-.02em;margin:0 0 10px}
+.klp-sec p{color:#bcc7d8;max-width:86ch}
+.klp-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0 0}
+.klp-box{border:1px solid var(--kl-line);border-radius:12px;background:var(--kl-panel);padding:15px}
+.klp-box b{display:block;font:800 10.5px/1 var(--kl-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--kl-cy);margin-bottom:7px}
+.klp-box p{margin:0;font-size:13px;color:#b3bfd2}
+.klp-box.neg b{color:var(--kl-am)}
+.klp-code{position:relative;margin:14px 0 0}
+.klp-code pre{margin:0;background:#06080c;border:1px solid var(--kl-line);border-radius:10px;padding:14px;
+ font:12.5px/1.55 var(--kl-mono);color:#c9d6ea;overflow:auto}
+.klp-cta{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 18px}
+.klp-btn{display:inline-block;padding:10px 14px;border-radius:9px;border:1px solid var(--kl-line2);
+ background:var(--kl-panel);color:#e8eefb;font-weight:700;font-size:14px}
+.klp-btn.main{background:#14966b;border-color:#14966b;color:#fff}
+.klp-btn:hover{text-decoration:none;filter:brightness(1.08)}
+.klp-steps{margin:6px 0 0;padding-left:22px;color:#bcc7d8;font-size:14px}
+.klp-steps li{margin:0 0 9px}
+.klp-proof-headline{font-size:17px;color:#e8eefb;font-weight:600;margin:6px 0 4px}
+.klp-proof-meta{font:12px/1.5 var(--kl-mono);color:#93a2bb;margin:0 0 6px}
+.klp-proof-links{font-size:13px}
+.klp-foot{margin-top:46px;border-top:1px solid var(--kl-line);padding-top:16px;color:var(--kl-dim);font-size:12.5px}
+</style>
+
+<meta property="og:title" content="The KEYSTONE Loop · CAIN-42 · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The KEYSTONE Loop: a deterministic detector finds a defect, a frontier model acts, an independent sandboxed prover re-tests the original and the fixed file, and the record is Ed25519-signed and hash-chained so anyone can verify it offline. Live, interactive, zero dependencies.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="The KEYSTONE Loop · CAIN-42 · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The KEYSTONE Loop: a deterministic detector finds a defect, a frontier model acts, an independent sandboxed prover re-tests the original and the fixed file, and the record is Ed25519-signed and hash-chained so anyone can verify it offline. Live, interactive, zero dependencies.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<main class="klp" id="main">
+ <p class="klp-kicker">CAIN-42 · The KEYSTONE Loop</p>
+ <h1>Detect. Act. Prove. Sign. <em>Verify offline.</em></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+ <p class="klp-lede">A frontier model is a commodity. The closing loop is the moat. This page runs the loop in
+ front of you: a deterministic detector finds a defect and grades it, a model proposes a patch, an independent
+ sandboxed prover re-tests the original and the fixed file, and the result is Ed25519-signed and hash-chained so
+ anyone can check it without trusting us.</p>
+ <div class="klp-tags">
+  <span class="klp-tag live">Detector: live</span>
+  <span class="klp-tag live">Signed evidence: live ledger</span>
+  <span class="klp-tag">Verification: live</span>
+  <span class="klp-tag free">Zero dependencies</span>
+ </div>
+
+ <!-- One canonical, data-derived proof number. It is filled from /keystone/proof-status, never typed by hand. -->
+ <section class="klp-sec klp-proof" data-klp-proof aria-live="polite">
+  <h2>Current proof status</h2>
+  <p class="klp-proof-headline" data-klp-field="headline">Reading the signed ledger…</p>
+  <p class="klp-proof-meta" data-klp-field="meta"></p>
+  <p class="klp-proof-links">Machine-readable:
+   <a href="/keystone/proof-status">/keystone/proof-status</a> ·
+   <a href="/keystone/ledger/verify">whole-ledger check</a> ·
+   <a href="/keystone/bundle">auditor bundle</a>
+  </p>
+ </section>
+
+ <!-- The interactive component mounts here. -->
+ <div data-keystone-loop data-keystone-api="https://cainstudio.online"></div>
+
+ <section class="klp-sec klp-start">
+  <h2>Start with the $500 PROOFLOOP pilot</h2>
+  <p>One module, one finding, one independent acceptance test, delivered in 48 hours. You get a signed
+  record and a bundle you can verify offline, without trusting us. If we cannot produce a verified proof,
+  you get a full refund.</p>
+  <div class="klp-cta">
+   <a class="klp-btn main" href="https://buy.stripe.com/00w9AUbbxe0XbwYcWl9AB0e?client_reference_id=keystone-loop">Pay $500 &mdash; PROOFLOOP pilot</a>
+   <a class="klp-btn" href="mailto:firmeai2026@gmail.com?subject=PROOFLOOP%20pilot%20question">Ask a question first</a>
+   <a class="klp-btn" href="/evidence/falsework-sample-report/index.html">Read a sample report</a>
+   <a class="klp-btn" href="/falsework.html">Full Fabrication Audit ($1,500)</a>
+  </div>
+  <ol class="klp-steps">
+   <li><b>Send the code.</b> One module (or a repo for the $1,500 audit) and the test that proves the
+    behaviour you need. We can help write that test; it is the independent witness.</li>
+   <li><b>We run the loop.</b> FALSEWORK or the PROOFLOOP security detectors name the defect, the model proposes a fix, an independent
+    sandboxed test must fail before and pass after, the detectors re-scan the fix, and the result is signed and
+    anchored.</li>
+   <li><b>You verify it.</b> Download the bundle and run the included verifier with the published Ed25519
+    key. Change one byte and it says TAMPERED OR INVALID.</li>
+  </ol>
+ </section>
+
+ <section class="klp-sec">
+  <h2>What each stage actually guarantees</h2>
+  <div class="klp-cols">
+   <div class="klp-box"><b>01 Deterministic detector</b><p>FALSEWORK parses the code and looks for a success that
+    was given rather than established: unconditional verdicts, random numbers presented as measurements,
+    swallowed errors, placeholders shipped as real. For Python, the PROOFLOOP security detectors also look for command
+    and SQL injection, SSRF and path traversal, and the fix must clear that check too. The verdict is mechanical. No
+    model decides it.</p></div>
+   <div class="klp-box"><b>02 Frontier model acts</b><p>The model proposes a patch. It never grades its own work,
+    and its explanation is displayed as a claim, not as evidence.</p></div>
+   <div class="klp-box"><b>03 Independent sandboxed prover</b><p>Two test suites run inside bubblewrap with no
+    network: the model's tests and a reference suite written independently of the patch. The reference suite
+    must fail on the original file and pass on the fixed one.</p></div>
+   <div class="klp-box"><b>04 Ed25519 + hash chain</b><p>The record is canonical JSON, hashed with SHA-256,
+    signed with Ed25519, and linked to the previous record's hash. Change one byte and the chain breaks.</p></div>
+   <div class="klp-box"><b>05 Offline-verifiable</b><p>The auditor bundle contains the record, its predecessor
+    and a standalone verifier that imports none of our code. The pinned public key is published; the check
+    runs on your machine.</p></div>
+   <div class="klp-box neg"><b>What it does not prove</b><p>That the patch is the best patch, that the model was
+    honest, or that the reference tests cover everything. It proves the detector found a defect, the tests
+    failed before and pass after, and nobody altered the record afterwards.</p></div>
+  </div>
+ </section>
+
+ <section class="klp-sec">
+  <h2>Embed it anywhere</h2>
+  <p>This is one script and one container. No build step, no framework, no external request except the CAIN-42
+  API you point it at. It works on the main site and inside the Hugging Face Space, and the Space uses the same
+  file served from this host.</p>
+  <div class="klp-code"><pre>&lt;div data-keystone-loop data-keystone-api="https://cainstudio.online"&gt;&lt;/div&gt;
+&lt;script src="https://cainstudio.online/keystone-loop.js" defer&gt;&lt;/script&gt;</pre></div>
+ </section>
+
+ <section class="klp-sec">
+  <h2>Honest scope</h2>
+  <p>The detector is heuristic and static: it finds known fabrication shapes, not every bug. Live model fixing is
+  capped per visitor and per day, and it is switched off on some deployments — when it is off, this page says so
+  and shows the last run that was actually performed rather than inventing one. The verifier proves integrity,
+  not correctness. There is no third-party audit of KEYSTONE, and nothing on this page is a certification.</p>
+ </section>
+
+ <p class="klp-foot">The KEYSTONE Loop is part of the CAIN-42 KEYSTONE family: same five stages, a different
+ detector per product. Canonical doctrine is in <code>docs/strategy/KEYSTONE-FAMILY.md</code>.
+ Memory product: <a href="/aether33">AETHER-33</a> · <a href="/now.html">what is live now</a> ·
+ <a href="/verification-center/">verification center</a>.</p>
+</main>
+<script src="/keystone-loop.js?v=20261106" defer></script>
+</body>
+</html>

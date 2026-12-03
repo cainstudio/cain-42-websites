@@ -1,0 +1,278 @@
+{
+ "schema": "cain42.e246x.snapshot.v1",
+ "study": "E246-X",
+ "title": "Level-E: a discovered improvement-method map transfers, but the recursion does not add",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "LEVEL_E_NOT_SUPPORTED",
+ "seal": "OMEGA-000001522",
+ "seal_number": 1522,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "c3d37231adea868a934199fa74207a713c313272de312c9c62f44f980c4063ad",
+ "bundle": "e246x-meta-method-transfer-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/",
+ "verifier": "verify_e246x_offline.py",
+ "verifier_checks": "18/18",
+ "salts": 2,
+ "lineages_per_salt": 48,
+ "sealed_instances_per_salt": 240,
+ "search_budget": 72,
+ "sesoi": 0.05,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "held_means": {
+  "salt1": {
+   "A_FROZEN": 0.23444,
+   "B_RANDOM": 0.384651,
+   "C_EXHAUSTIVE": 0.326799,
+   "D_GUIDED": 0.350347,
+   "E_RECURSIVE": 0.35472
+  },
+  "salt2": {
+   "A_FROZEN": 0.275579,
+   "B_RANDOM": 0.406552,
+   "C_EXHAUSTIVE": 0.353277,
+   "D_GUIDED": 0.364982,
+   "E_RECURSIVE": 0.372915
+  }
+ },
+ "oracle": {
+  "salt1": {
+   "dev_per_instance_best_mean": 0.436462,
+   "held_per_instance_best_mean": 0.444662
+  },
+  "salt2": {
+   "dev_per_instance_best_mean": 0.434145,
+   "held_per_instance_best_mean": 0.466943
+  }
+ },
+ "primary": {
+  "salt1": {
+   "E-A": {
+    "ci95": [
+     0.111144,
+     0.129417
+    ],
+    "holm_significant": true,
+    "lb90": 0.112613,
+    "losses": 0,
+    "mde80": 0.011591,
+    "mean": 0.12028,
+    "n": 48,
+    "outcome": "CONFIRMED",
+    "p_one_sided": 0.0,
+    "sd": 0.032296,
+    "se": 0.004661,
+    "sesoi": 0.05,
+    "sign_p": 0.0,
+    "wins": 48
+   },
+   "E-B": {
+    "ci95": [
+     -0.040983,
+     -0.018879
+    ],
+    "holm_significant": false,
+    "lb90": -0.039206,
+    "losses": 39,
+    "mde80": 0.01402,
+    "mean": -0.029931,
+    "n": 48,
+    "outcome": "NEGATIVE",
+    "p_one_sided": 0.9999999447,
+    "sd": 0.039065,
+    "se": 0.005639,
+    "sesoi": 0.05,
+    "sign_p": 1.52218e-05,
+    "wins": 9
+   },
+   "E-C": {
+    "ci95": [
+     0.018784,
+     0.037057
+    ],
+    "holm_significant": true,
+    "lb90": 0.020253,
+    "losses": 11,
+    "mde80": 0.011591,
+    "mean": 0.027921,
+    "n": 48,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 1.1e-09,
+    "sd": 0.032296,
+    "se": 0.004661,
+    "sesoi": 0.05,
+    "sign_p": 0.0094753043,
+    "wins": 28
+   },
+   "E-C_shifted": {
+    "ci95": [
+     -0.021989,
+     -0.011773
+    ],
+    "lb90": -0.021168,
+    "losses": 37,
+    "mde80": 0.00648,
+    "mean": -0.016881,
+    "n": 48,
+    "outcome": "NEGATIVE",
+    "p_one_sided": 1.0,
+    "sd": 0.018056,
+    "se": 0.002606,
+    "sesoi": 0.05,
+    "sign_p": 2.8e-09,
+    "wins": 2
+   },
+   "E-D": {
+    "ci95": [
+     -0.010701,
+     0.019447
+    ],
+    "holm_significant": false,
+    "lb90": -0.008278,
+    "losses": 22,
+    "mde80": 0.019123,
+    "mean": 0.004373,
+    "n": 48,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 0.2848240142,
+    "sd": 0.053285,
+    "se": 0.007691,
+    "sesoi": 0.05,
+    "sign_p": 0.8829959121,
+    "wins": 24
+   }
+  },
+  "salt2": {
+   "E-A": {
+    "ci95": [
+     0.087082,
+     0.107589
+    ],
+    "holm_significant": true,
+    "lb90": 0.088731,
+    "losses": 1,
+    "mde80": 0.013008,
+    "mean": 0.097336,
+    "n": 48,
+    "outcome": "CONFIRMED",
+    "p_one_sided": 0.0,
+    "sd": 0.036244,
+    "se": 0.005231,
+    "sesoi": 0.05,
+    "sign_p": 0.0,
+    "wins": 47
+   },
+   "E-B": {
+    "ci95": [
+     -0.045813,
+     -0.021461
+    ],
+    "holm_significant": false,
+    "lb90": -0.043855,
+    "losses": 40,
+    "mde80": 0.015447,
+    "mean": -0.033637,
+    "n": 48,
+    "outcome": "NEGATIVE",
+    "p_one_sided": 0.9999999693,
+    "sd": 0.043041,
+    "se": 0.006212,
+    "sesoi": 0.05,
+    "sign_p": 1.0709e-06,
+    "wins": 7
+   },
+   "E-C": {
+    "ci95": [
+     0.009384,
+     0.029891
+    ],
+    "holm_significant": true,
+    "lb90": 0.011033,
+    "losses": 11,
+    "mde80": 0.013008,
+    "mean": 0.019638,
+    "n": 48,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 8.70608e-05,
+    "sd": 0.036244,
+    "se": 0.005231,
+    "sesoi": 0.05,
+    "sign_p": 0.2004884221,
+    "wins": 19
+   },
+   "E-C_shifted": {
+    "ci95": [
+     -0.01995,
+     -0.009761
+    ],
+    "lb90": -0.019131,
+    "losses": 30,
+    "mde80": 0.006463,
+    "mean": -0.014855,
+    "n": 48,
+    "outcome": "NEGATIVE",
+    "p_one_sided": 0.9999999945,
+    "sd": 0.018009,
+    "se": 0.002599,
+    "sesoi": 0.05,
+    "sign_p": 1.9e-09,
+    "wins": 0
+   },
+   "E-D": {
+    "ci95": [
+     -0.004525,
+     0.020389
+    ],
+    "holm_significant": false,
+    "lb90": -0.002522,
+    "losses": 14,
+    "mde80": 0.015803,
+    "mean": 0.007932,
+    "n": 48,
+    "outcome": "INFORMATIVE_NULL",
+    "p_one_sided": 0.1060113194,
+    "sd": 0.044034,
+    "se": 0.006356,
+    "sesoi": 0.05,
+    "sign_p": 0.3105046591,
+    "wins": 21
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_level_e_capability": {
+   "supported": false
+  },
+  "H2_beats_random": {
+   "supported": false
+  },
+  "H3_recursion_adds": {
+   "supported": false
+  },
+  "H4_beats_frozen": {
+   "supported": true
+  },
+  "H5_no_negative_transfer": {
+   "supported": true
+  },
+  "H6_inner_compounding": {
+   "supported": false
+  },
+  "H7_governance": {
+   "supported": true
+  }
+ },
+ "finding": "The discovered feature\u2192method map beats the frozen baseline (+0.120/+0.097) and the compute-matched global method (+0.028/+0.020, below the 0.05 SESOI), but random search at the same 72-sweep budget beats the recursive proposal on both salts (E\u2212B \u22120.030/\u22120.034). The improvement-of-improvement is NOT demonstrated; the map is learnable, the recursion is not additive.",
+ "limits": [
+  "constructed optimisation microcosm (8-D anisotropic quadratic, isotropic Gaussian proposals); not a customer workload and not an external benchmark",
+  "the six methods, three measurable features, six bands and two operators are declared infrastructure; the organism discovers the MAPPING, not the grammar",
+  "the held-out family is a fresh MIXTURE distribution and adds mild ruggedness; it shares the generator with the development families (near transfer, not cross-domain transfer)",
+  "the designed regularity is that the best step size depends on start distance; a world without such a regularity cannot produce this result",
+  "search cost is counted in mapping sweeps; the precomputed campaign table is shared by every arm (common random numbers), so simulation cost is not part of the contrast",
+  "48 lineages per salt account for SEARCH variance; the paired unit is a lineage, not an instance",
+  "two salts, one host, no external reviewer, no independent reproduction, no third-party audit"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T10:52:06Z"
+}

@@ -1,0 +1,448 @@
+{
+ "schema": "cain42.guides.v1",
+ "guides": [
+  {
+   "name": "A2A Guard",
+   "aliases": [
+    "^a2a (remote agent trust )?guard"
+   ],
+   "href": "/guide-a2a-guard.html"
+  },
+  {
+   "name": "Action Firewall",
+   "aliases": [
+    "^action firewall"
+   ],
+   "href": "/guide-action-firewall.html"
+  },
+  {
+   "name": "Agent Autonomy Lease",
+   "aliases": [
+    "autonomy lease"
+   ],
+   "href": "/guide-autonomy-lease.html"
+  },
+  {
+   "name": "Agent-ID",
+   "aliases": [
+    "^agent[- ]id\\b"
+   ],
+   "href": "/guide-agent-id.html"
+  },
+  {
+   "name": "ARGUS Behavioral Envelope",
+   "aliases": [
+    "argus behavio(u)?ral envelope",
+    "^argus\\b"
+   ],
+   "href": "/guide-argus-envelope.html"
+  },
+  {
+   "name": "Browser Agent Firewall",
+   "aliases": [
+    "browser agent (action )?firewall"
+   ],
+   "href": "/guide-browser-agent-firewall.html"
+  },
+  {
+   "name": "CAIN ATLAS",
+   "aliases": [
+    "^(cain )?atlas\\b"
+   ],
+   "href": "/guide-atlas.html"
+  },
+  {
+   "name": "CAIN CXL-Sentry",
+   "aliases": [
+    "cxl-sentry"
+   ],
+   "href": "/guide-cxl-sentry.html"
+  },
+  {
+   "name": "CAIN Cyber-Physical Actuation Guard",
+   "aliases": [
+    "actuation guard"
+   ],
+   "href": "/guide-actuation-guard.html"
+  },
+  {
+   "name": "CAIN Digital Twin",
+   "aliases": [
+    "digital twin"
+   ],
+   "href": "/guide-digital-twin.html"
+  },
+  {
+   "name": "CAIN Epistemic Quorum Gate",
+   "aliases": [
+    "epistemic quorum"
+   ],
+   "href": "/guide-epistemic-quorum.html"
+  },
+  {
+   "name": "CAIN ExploitGym Escape Shield",
+   "aliases": [
+    "exploitgym",
+    "escape shield"
+   ],
+   "href": "/guide-exploit-shield.html"
+  },
+  {
+   "name": "CAIN LatentGuard",
+   "aliases": [
+    "latentguard"
+   ],
+   "href": "/guide-latentguard.html"
+  },
+  {
+   "name": "CAIN MemVault",
+   "aliases": [
+    "memvault"
+   ],
+   "href": "/guide-memvault.html"
+  },
+  {
+   "name": "CAIN OpenShell",
+   "aliases": [
+    "openshell"
+   ],
+   "href": "/guide-openshell.html"
+  },
+  {
+   "name": "CAIN PathCorrection",
+   "aliases": [
+    "pathcorrection"
+   ],
+   "href": "/guide-pathcorrection.html"
+  },
+  {
+   "name": "CAIN PolicyForge",
+   "aliases": [
+    "policyforge"
+   ],
+   "href": "/guide-policyforge.html"
+  },
+  {
+   "name": "CAIN Proof-Carrying Code",
+   "aliases": [
+    "proof-carrying code",
+    "\\bpcc\\b"
+   ],
+   "href": "/guide-pcc.html"
+  },
+  {
+   "name": "CAIN RIG",
+   "aliases": [
+    "cain rig\\b"
+   ],
+   "href": "/guide-rig.html"
+  },
+  {
+   "name": "CAIN SCITT Evidence Clearinghouse",
+   "aliases": [
+    "scitt"
+   ],
+   "href": "/guide-scitt.html"
+  },
+  {
+   "name": "CAIN Speculative Fast-Forward",
+   "aliases": [
+    "speculative fast-forward",
+    "\\bsaff\\b"
+   ],
+   "href": "/guide-saff.html"
+  },
+  {
+   "name": "CAIN Steganographic Firewall",
+   "aliases": [
+    "steganographic"
+   ],
+   "href": "/guide-stego-firewall.html"
+  },
+  {
+   "name": "CAIN Swarm Cartel Detector",
+   "aliases": [
+    "swarm cartel"
+   ],
+   "href": "/guide-cartel-detector.html"
+  },
+  {
+   "name": "CAIN Swarm Guard",
+   "aliases": [
+    "cain swarm guard",
+    "^@?cain\\.guard"
+   ],
+   "href": "/guide-swarm-guard.html"
+  },
+  {
+   "name": "CAIN SwarmGossip",
+   "aliases": [
+    "swarmgossip"
+   ],
+   "href": "/guide-swarmgossip.html"
+  },
+  {
+   "name": "CAIN VIGIL",
+   "aliases": [
+    "cain vigil"
+   ],
+   "href": "/guide-vigil.html"
+  },
+  {
+   "name": "CAIN zkAgent",
+   "aliases": [
+    "zkagent"
+   ],
+   "href": "/guide-zkagent.html"
+  },
+  {
+   "name": "CAINBudget",
+   "aliases": [
+    "^cainbudget\\b"
+   ],
+   "href": "/guide-cainbudget.html"
+  },
+  {
+   "name": "CainDrift",
+   "aliases": [
+    "^caindrift\\b"
+   ],
+   "href": "/guide-caindrift.html"
+  },
+  {
+   "name": "CAINPay",
+   "aliases": [
+    "^cainpay\\b"
+   ],
+   "href": "/guide-cainpay.html"
+  },
+  {
+   "name": "Capability Lease",
+   "aliases": [
+    "^capability lease"
+   ],
+   "href": "/guide-capability-lease.html"
+  },
+  {
+   "name": "Contamination Scanner",
+   "aliases": [
+    "^contamination scanner"
+   ],
+   "href": "/guide-contamination-scanner.html"
+  },
+  {
+   "name": "Content Provenance",
+   "aliases": [
+    "^content provenance"
+   ],
+   "href": "/guide-content-provenance.html"
+  },
+  {
+   "name": "Crypto Audit",
+   "aliases": [
+    "^crypto audit"
+   ],
+   "href": "/guide-crypto-audit.html"
+  },
+  {
+   "name": "Data-Exfiltration Killswitch",
+   "aliases": [
+    "exfiltration killswitch"
+   ],
+   "href": "/guide-exfil-killswitch.html"
+  },
+  {
+   "name": "EU AI Act / ISO 42001 Evidence Notary",
+   "aliases": [
+    "iso 42001 evidence notary"
+   ],
+   "href": "/guide-evidence-notary.html"
+  },
+  {
+   "name": "EU AI Act Classifier",
+   "aliases": [
+    "eu ai act classifier"
+   ],
+   "href": "/guide-eu-ai-act-classifier.html"
+  },
+  {
+   "name": "FrontierGuard",
+   "aliases": [
+    "^frontierguard\\b"
+   ],
+   "href": "/guide-frontierguard.html"
+  },
+  {
+   "name": "LeakGuard",
+   "aliases": [
+    "^leakguard\\b"
+   ],
+   "href": "/guide-leakguard.html"
+  },
+  {
+   "name": "Lethal Trifecta Guard",
+   "aliases": [
+    "lethal trifecta"
+   ],
+   "href": "/guide-lethal-trifecta-guard.html"
+  },
+  {
+   "name": "MCP Attestor",
+   "aliases": [
+    "^mcp[- ]attestor"
+   ],
+   "href": "/guide-mcp-attestor.html"
+  },
+  {
+   "name": "MCP Security Scanner",
+   "aliases": [
+    "^mcp security scanner",
+    "tool poisoning (& |and )?rug[- ]pull",
+    "^mcpgate keystone"
+   ],
+   "href": "/guide-mcp-security-scanner.html"
+  },
+  {
+   "name": "MCPGate Boundary Appliance",
+   "aliases": [
+    "mcpgate (enforcement )?boundary appliance"
+   ],
+   "href": "/guide-mcpgate-appliance.html"
+  },
+  {
+   "name": "MCPGate Guard Stack",
+   "aliases": [
+    "guard stack"
+   ],
+   "href": "/guide-guard-stack.html"
+  },
+  {
+   "name": "MemGuard",
+   "aliases": [
+    "^memguard"
+   ],
+   "href": "/guide-memguard.html"
+  },
+  {
+   "name": "Memory Authority Firewall",
+   "aliases": [
+    "memory authority firewall",
+    "governed memory firewall"
+   ],
+   "href": "/guide-memory-authority-firewall.html"
+  },
+  {
+   "name": "MemoryMesh",
+   "aliases": [
+    "^memory\\s*mesh\\b"
+   ],
+   "href": "/guide-memorymesh.html"
+  },
+  {
+   "name": "NexusMind",
+   "aliases": [
+    "^nexus\\s*mind\\b"
+   ],
+   "href": "/guide-nexusmind.html"
+  },
+  {
+   "name": "OmegaRouter",
+   "aliases": [
+    "^omega\\s*router\\b"
+   ],
+   "href": "/guide-omegarouter.html"
+  },
+  {
+   "name": "Payment Mandate Guard",
+   "aliases": [
+    "payment mandate"
+   ],
+   "href": "/guide-payment-mandate-guard.html"
+  },
+  {
+   "name": "Physical AI & L5 Autonomy Guards",
+   "aliases": [
+    "physical ai"
+   ],
+   "href": "/guide-physical-ai-guards.html"
+  },
+  {
+   "name": "PQC Hybrid Signing",
+   "aliases": [
+    "pqc hybrid"
+   ],
+   "href": "/guide-pqc-hybrid-signing.html"
+  },
+  {
+   "name": "Self-Modification Firewall",
+   "aliases": [
+    "self[- ]modification"
+   ],
+   "href": "/guide-self-modification-firewall.html"
+  },
+  {
+   "name": "Shadow AI Scanner",
+   "aliases": [
+    "shadow ai scanner"
+   ],
+   "href": "/guide-shadow-ai-scanner.html"
+  },
+  {
+   "name": "Skill Memory Sandbox",
+   "aliases": [
+    "skill memory sandbox"
+   ],
+   "href": "/guide-skill-sandbox.html"
+  },
+  {
+   "name": "Supply-Chain Guard",
+   "aliases": [
+    "supply[- ]chain guard"
+   ],
+   "href": "/guide-supply-chain-guard.html"
+  },
+  {
+   "name": "Swarm Collusion Defense",
+   "aliases": [
+    "swarm collusion"
+   ],
+   "href": "/guide-swarm-collusion-defense.html"
+  },
+  {
+   "name": "Swarm Fleet Quarantine",
+   "aliases": [
+    "swarm fleet quarantine"
+   ],
+   "href": "/guide-fleet-quarantine.html"
+  },
+  {
+   "name": "TEE Verifier",
+   "aliases": [
+    "^tee verifier"
+   ],
+   "href": "/guide-tee-verifier.html"
+  },
+  {
+   "name": "Trust State Engine",
+   "aliases": [
+    "^trust state engine"
+   ],
+   "href": "/guide-trust-state-engine.html"
+  },
+  {
+   "name": "VeritasEngine",
+   "aliases": [
+    "^veritas\\s*engine\\b"
+   ],
+   "href": "/guide-veritasengine.html"
+  },
+  {
+   "name": "WORM Evidence Notary",
+   "aliases": [
+    "tamper-evident worm evidence notary",
+    "^worm evidence notary"
+   ],
+   "href": "/guide-worm-notary.html"
+  }
+ ]
+}

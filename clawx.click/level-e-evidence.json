@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.level_e.chain.v1",
+ "generated_at": "2026-12-01",
+ "title": "Level-E evidence docket",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "question": "Can the process that discovers improvements be improved by its own evidence, and does the improved process produce better subsequent discoveries than the original and matched controls?",
+ "summary": "Level-E chain (9 records, 7 sealed): 2 supported — LEV-E1 (one-step compounding from repairing the evaluation/promotion rule) and LEV-E2 (six generations compound by +1.68/+1.51 when the mechanism order is human-designed); 1 not proven (LEVEL-E-1, an exact tie); 3 not supported (E3 product ceiling, E4 heterogeneous policy, LVE-7 non-fixed operator); 1 not supported at the start (LEV-1); 2 unsealed (an earlier E2 protocol never run, and E5, which equals random exactly). The binding constraint has moved: the improvement process DOES compound across six generations when its structure is supplied, but discovering that order from experience is not established (LEV-E2's guided order ties random on one salt), and rewriting the acceptance rule alone does not beat a frozen rule (LVE-7, -0.104 at MDE 0.125).",
+ "records": [
+  {
+   "order": 1,
+   "study": "LEV-1",
+   "seal": "OMEGA-000000973",
+   "verdict": "NOT_SUPPORTED",
+   "result": "the original Level-E run",
+   "status": "SEALED",
+   "bundle": "https://clawx.click/evidence/lev1-level-e-2026-11-29/"
+  },
+  {
+   "order": 2,
+   "study": "LEVEL-E-1",
+   "seal": "OMEGA-000001444",
+   "verdict": "LEVEL_E_NOT_PROVEN",
+   "result": "P2 == C2 exactly; gain 0.000; MDE 0.000 — a fixed operator is a fixed point",
+   "status": "SEALED",
+   "bundle": "https://clawx.click/evidence/level-e1-improver-fixed-point-2026-12-01/"
+  },
+  {
+   "order": 3,
+   "study": "LEV-E1",
+   "seal": "OMEGA-000001484",
+   "verdict": "LEVEL_E_COMPOUNDING_SUPPORTED",
+   "result": "repairing the evaluation/promotion rule compounds: +0.38/+0.47 gen-2 held-out; 12/12",
+   "status": "SEALED",
+   "bundle": "https://clawx.click/evidence/leve-evaluation-repair-compounding-2026-12-01/"
+  },
+  {
+   "order": 4,
+   "study": "LEVEL-E3",
+   "seal": "OMEGA-000001487",
+   "verdict": "LEVEL_E_NOT_SUPPORTED",
+   "result": "product ceiling: both processes select `joint`, delta 0.0000 on both held-out families",
+   "status": "SEALED",
+   "bundle": "https://clawx.click/evidence/level-e3-meta-improvement-2026-12-01/"
+  },
+  {
+   "order": 5,
+   "study": "LEVEL-E4",
+   "seal": "OMEGA-000001496",
+   "verdict": "LEVEL_E_NOT_SUPPORTED",
+   "result": "policy beats frozen on the shifted family (+0.225/+0.250) but loses to frozen on H1 and to random; 3/6",
+   "status": "SEALED",
+   "bundle": "https://clawx.click/evidence/level-e4-heterogeneous-2026-12-01/"
+  },
+  {
+   "order": 6,
+   "study": "LEV-E2",
+   "seal": "OMEGA-000001508",
+   "verdict": "NOT_SUPPORTED",
+   "result": "six generations compound when the mechanism ORDER is human-designed: +1.68/+1.51 (H1 both salts); the experience-guided order matches it within 0.05 (H2 both) but does NOT beat random on salt 2 (H3 2.43 = 2.43); the frozen process gains 0.000",
+   "status": "SEALED",
+   "bundle": "https://clawx.click/evidence/leve2-six-generations-2026-12-01/"
+  },
+  {
+   "order": 7,
+   "study": "LVE-7",
+   "seal": "OMEGA-000001507",
+   "verdict": "PARTIAL",
+   "result": "the non-fixed (feedback-rewritten) operator did NOT beat the frozen operator: -0.104 at MDE 0.125 over 48 holdout campaigns; the falsifier holds — frozen the rule, and the difference is 0.000",
+   "status": "SEALED",
+   "bundle": "https://clawx.click/evidence/lve7-nonfixed-level-e-2026-12-01/"
+  },
+  {
+   "order": 8,
+   "study": "LEVEL-E2 (six-generation protocol)",
+   "seal": null,
+   "verdict": "PREREGISTERED_NOT_RUN",
+   "result": "an earlier E2 design was frozen and never executed; superseded by the sealed LEV-E2 above, which does run six generations",
+   "status": "UNSEALED",
+   "bundle": null
+  },
+  {
+   "order": 9,
+   "study": "LEVEL-E5",
+   "seal": null,
+   "verdict": "UNSEALED_NOT_VALID",
+   "result": "SEQ == RANDOM exactly; SEQ beats FROZEN; 3/6; no OMEGA seal, so not evidence",
+   "status": "UNSEALED",
+   "bundle": null
+  }
+ ],
+ "note": "Only OMEGA-sealed records are evidence. E5 and E2 are published for completeness as UNSEALED and are excluded from every count."
+}

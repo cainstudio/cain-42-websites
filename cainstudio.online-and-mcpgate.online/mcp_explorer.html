@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCPGate Protocol Explorer &amp; Client Integration Guide | CAIN Trust Fabric · CAIN-42 is an AGI–RSI superorganism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Interactive Streamable HTTP &amp; SSE Protocol Explorer for MCPGate Sovereign Enforcement Gateway. Test live JSON-RPC 2.0 tool calls, inspect registered tools, and copy ready-to-run configurations for Claude Desktop, Cursor, and Cline.">
+<link rel="canonical" href="https://mcpgate.online/mcp">
+<link rel="stylesheet" href="/cain_shared.css">
+<style>
+:root {
+ --bg: #07090e;
+ --panel: #0d1119;
+ --panel-elevated: #131926;
+ --border: #1e293b;
+ --border-focus: #38bdf8;
+ --text: #f1f5f9;
+ --text-muted: #94a3b8;
+ --accent: #38bdf8;
+ --accent-glow: rgba(56, 189, 248, 0.2);
+ --success: #10b981;
+ --success-glow: rgba(16, 185, 129, 0.2);
+ --danger: #ef4444;
+ --warning: #f59e0b;
+ --code-bg: #05070a;
+ --mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+ --sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif;
+ --radius: 12px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+ background: var(--bg);
+ color: var(--text);
+ font-family: var(--sans);
+ line-height: 1.55;
+ padding: 0;
+ margin: 0;
+ -webkit-font-smoothing: antialiased;
+}
+header:not(.cs-top) {
+ border-bottom: 1px solid var(--border);
+ background: rgba(13, 17, 25, 0.85);
+ backdrop-filter: blur(12px);
+ position: sticky;
+ top: 0;
+ z-index: 100;
+ padding: 16px 28px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+.brand {
+ display: flex;
+ align-items: center;
+ gap: 12px;
+ text-decoration: none;
+ color: var(--text);
+}
+.brand-badge {
+ background: linear-gradient(135deg, #0284c7, #0ea5e9);
+ color: #fff;
+ font-weight: 800;
+ font-size: 13px;
+ padding: 4px 8px;
+ border-radius: 6px;
+ letter-spacing: 0.5px;
+}
+.brand-title {
+ font-size: 17px;
+ font-weight: 700;
+ letter-spacing: -0.2px;
+}
+.nav-links {
+ display: flex;
+ gap: 18px;
+ align-items: center;
+}
+.nav-links a {
+ color: var(--text-muted);
+ text-decoration: none;
+ font-size: 14px;
+ font-weight: 500;
+ transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--accent); }
+.container {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 40px 24px 80px 24px;
+}
+.hero {
+ text-align: center;
+ margin-bottom: 48px;
+}
+.hero-tag {
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ background: rgba(56, 189, 248, 0.1);
+ border: 1px solid rgba(56, 189, 248, 0.3);
+ color: var(--accent);
+ padding: 6px 16px;
+ border-radius: 9999px;
+ font-size: 13px;
+ font-weight: 600;
+ margin-bottom: 18px;
+}
+.pulse-dot {
+ width: 8px;
+ height: 8px;
+ background: var(--success);
+ border-radius: 50%;
+ box-shadow: 0 0 10px var(--success);
+ animation: pulse 2s infinite;
+}
+@keyframes pulse {
+ 0% { transform: scale(0.95); opacity: 0.7; }
+ 50% { transform: scale(1.3); opacity: 1; }
+ 100% { transform: scale(0.95); opacity: 0.7; }
+}
+h1 {
+ font-size: 40px;
+ font-weight: 800;
+ letter-spacing: -1px;
+ margin-bottom: 14px;
+ background: linear-gradient(180deg, #fff 0%, #cbd5e1 100%);
+ -webkit-background-clip: text;
+ -webkit-text-fill-color: transparent;
+}
+.hero p {
+ color: var(--text-muted);
+ font-size: 17px;
+ max-width: 720px;
+ margin: 0 auto 24px auto;
+}
+.meta-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap: 16px;
+ margin-bottom: 36px;
+}
+.meta-card {
+ background: var(--panel);
+ border: 1px solid var(--border);
+ border-radius: var(--radius);
+ padding: 16px 20px;
+}
+.meta-label {
+ font-size: 12px;
+ color: var(--text-muted);
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ margin-bottom: 6px;
+}
+.meta-value {
+ font-family: var(--mono);
+ font-size: 14px;
+ font-weight: 600;
+ color: var(--accent);
+ word-break: break-all;
+}
+.section-title {
+ font-size: 22px;
+ font-weight: 700;
+ margin-bottom: 8px;
+ display: flex;
+ align-items: center;
+ gap: 10px;
+}
+.section-subtitle {
+ color: var(--text-muted);
+ font-size: 14px;
+ margin-bottom: 20px;
+}
+.playground-grid {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 24px;
+ margin-bottom: 56px;
+}
+@media (max-width: 900px) {
+ .playground-grid { grid-template-columns: 1fr; }
+}
+.panel {
+ background: var(--panel);
+ border: 1px solid var(--border);
+ border-radius: var(--radius);
+ padding: 24px;
+ display: flex;
+ flex-direction: column;
+}
+.preset-bar {
+ display: flex;
+ gap: 8px;
+ flex-wrap: wrap;
+ margin-bottom: 14px;
+}
+.btn-preset {
+ background: var(--panel-elevated);
+ border: 1px solid var(--border);
+ color: var(--text);
+ font-size: 13px;
+ font-weight: 500;
+ padding: 6px 12px;
+ border-radius: 6px;
+ cursor: pointer;
+ transition: all 0.2s;
+}
+.btn-preset:hover, .btn-preset.active {
+ background: rgba(56, 189, 248, 0.15);
+ border-color: var(--accent);
+ color: #fff;
+}
+textarea.code-editor {
+ width: 100%;
+ height: 280px;
+ background: var(--code-bg);
+ border: 1px solid var(--border);
+ border-radius: 8px;
+ color: #38bdf8;
+ font-family: var(--mono);
+ font-size: 13px;
+ padding: 14px;
+ resize: vertical;
+ line-height: 1.5;
+ outline: none;
+ box-sizing: border-box;
+}
+textarea.code-editor:focus {
+ border-color: var(--accent);
+ box-shadow: 0 0 0 2px var(--accent-glow);
+}
+.btn-execute {
+ margin-top: 16px;
+ background: linear-gradient(135deg, #0284c7, #0284c7);
+ color: #fff;
+ border: none;
+ font-size: 14px;
+ font-weight: 600;
+ padding: 12px 24px;
+ border-radius: 8px;
+ cursor: pointer;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 8px;
+ transition: all 0.2s;
+}
+.btn-execute:hover {
+ background: #0ea5e9;
+ box-shadow: 0 4px 14px var(--accent-glow);
+}
+.btn-execute:disabled {
+ opacity: 0.5;
+ cursor: not-allowed;
+}
+.response-container {
+ display: flex;
+ flex-direction: column;
+ height: 100%;
+}
+.response-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 12px;
+ font-size: 13px;
+ color: var(--text-muted);
+}
+.status-pill {
+ padding: 3px 10px;
+ border-radius: 9999px;
+ font-size: 12px;
+ font-weight: 600;
+ font-family: var(--mono);
+}
+.status-pill.ok {
+ background: var(--success-glow);
+ color: var(--success);
+ border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.status-pill.err {
+ background: rgba(239, 68, 68, 0.2);
+ color: var(--danger);
+ border: 1px solid rgba(239, 68, 68, 0.3);
+}
+pre.response-body {
+ flex-grow: 1;
+ background: var(--code-bg);
+ border: 1px solid var(--border);
+ border-radius: 8px;
+ padding: 14px;
+ color: #e2e8f0;
+ font-family: var(--mono);
+ font-size: 12px;
+ overflow: auto;
+ min-height: 280px;
+ max-height: 480px;
+ line-height: 1.5;
+}
+.guide-tabs {
+ display: flex;
+ border-bottom: 1px solid var(--border);
+ margin-bottom: 20px;
+ gap: 4px;
+ overflow-x: auto;
+}
+.guide-tab {
+ padding: 10px 18px;
+ font-size: 14px;
+ font-weight: 600;
+ color: var(--text-muted);
+ background: transparent;
+ border: none;
+ border-bottom: 2px solid transparent;
+ cursor: pointer;
+ white-space: nowrap;
+ transition: all 0.2s;
+}
+.guide-tab:hover { color: var(--text); }
+.guide-tab.active {
+ color: var(--accent);
+ border-bottom-color: var(--accent);
+}
+.snippet-box {
+ background: var(--code-bg);
+ border: 1px solid var(--border);
+ border-radius: var(--radius);
+ padding: 20px;
+ position: relative;
+ margin-bottom: 48px;
+}
+.snippet-copy {
+ position: absolute;
+ top: 16px;
+ right: 16px;
+ background: var(--panel-elevated);
+ border: 1px solid var(--border);
+ color: var(--text-muted);
+ font-size: 12px;
+ font-weight: 500;
+ padding: 6px 12px;
+ border-radius: 6px;
+ cursor: pointer;
+ transition: all 0.2s;
+}
+.snippet-copy:hover {
+ color: #fff;
+ border-color: var(--accent);
+}
+.snippet-content {
+ font-family: var(--mono);
+ font-size: 13px;
+ color: #38bdf8;
+ line-height: 1.6;
+ white-space: pre-wrap;
+ overflow-x: auto;
+}
+.moat-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+ gap: 20px;
+}
+.moat-card {
+ background: var(--panel);
+ border: 1px solid var(--border);
+ border-radius: var(--radius);
+ padding: 22px;
+}
+.moat-num {
+ font-size: 11px;
+ font-weight: 700;
+ text-transform: uppercase;
+ color: var(--accent);
+ letter-spacing: 1px;
+ margin-bottom: 6px;
+}
+.moat-name {
+ font-size: 16px;
+ font-weight: 700;
+ margin-bottom: 8px;
+}
+.moat-desc {
+ font-size: 13px;
+ color: var(--text-muted);
+ line-height: 1.5;
+}
+footer {
+ border-top: 1px solid var(--border);
+ padding: 32px 24px;
+ text-align: center;
+ color: var(--text-muted);
+ font-size: 13px;
+}
+footer a { color: var(--accent); text-decoration: none; }
+</style>
+
+<meta property="og:title" content="MCPGate Protocol Explorer &amp; Client Integration Guide | CAIN Trust Fabric · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Interactive Streamable HTTP &amp; SSE Protocol Explorer for MCPGate Sovereign Enforcement Gateway. Test live JSON-RPC 2.0 tool calls, inspect registered tools, and copy ready-to-run configurations for Claude Desktop, Cursor, and Cline.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="MCPGate Protocol Explorer &amp; Client Integration Guide | CAIN Trust Fabric · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Interactive Streamable HTTP &amp; SSE Protocol Explorer for MCPGate Sovereign Enforcement Gateway. Test live JSON-RPC 2.0 tool calls, inspect registered tools, and copy ready-to-run configurations for Claude Desktop, Cursor, and Cline.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+
+
+<div class="container">
+ <div class="hero">
+  <div class="hero-tag">
+   <span class="pulse-dot"></span>
+   <span>RUNTIME ENFORCEMENT ACTIVE • FAIL-CLOSED GUARANTEED</span>
+  </div>
+  <h1>MCPGate Sovereign Protocol Explorer</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Streamable HTTP & Server-Sent Events (SSE) gateway for autonomous agents. Test live JSON-RPC 2.0 tool calls, inspect registered tools, and configure your agent in under 2 minutes.</p>
+ </div>
+
+ <div class="meta-grid">
+  <div class="meta-card">
+   <div class="meta-label">Protocol Specification</div>
+   <div class="meta-value">Model Context Protocol 2024-11-05</div>
+  </div>
+  <div class="meta-card">
+   <div class="meta-label">Supported Transports</div>
+   <div class="meta-value">Streamable HTTP • SSE • stdio</div>
+  </div>
+  <div class="meta-card">
+   <div class="meta-label">Default Endpoint</div>
+   <div class="meta-value">POST /mcp</div>
+  </div>
+  <div class="meta-card">
+   <div class="meta-label">Attestation Notary</div>
+   <div class="meta-value">Ed25519 + RFC 6962 Merkle WORM</div>
+  </div>
+ </div>
+
+ <div class="section-title">
+  <span>⚡ Interactive Protocol Playground</span>
+ </div>
+ <div class="section-subtitle">Execute real JSON-RPC 2.0 calls directly against the live MCPGate enforcement kernel.</div>
+
+ <div class="playground-grid">
+  <div class="panel">
+   <div style="font-size:14px; font-weight:600; margin-bottom:10px;">Select Preset Request:</div>
+   <div class="preset-bar">
+    <button class="btn-preset active" data-cain-h="h1">tools/list</button>
+    <button class="btn-preset" data-cain-h="h2">resources/list</button>
+    <button class="btn-preset" data-cain-h="h3">prompts/list</button>
+    <button class="btn-preset" data-cain-h="h4">tools/call (pricing)</button>
+    <button class="btn-preset" data-cain-h="h5">tools/call (EU Act)</button>
+   </div>
+
+   <textarea aria-label="JSON-RPC request" id="jsonRpcInput" class="code-editor" spellcheck="false"></textarea>
+
+   <button id="btnExecute" class="btn-execute" data-cain-h="h6">
+    <span>Execute Request</span>
+   </button>
+  </div>
+
+  <div class="panel response-container">
+   <div class="response-header">
+    <span>Response Output</span>
+    <div style="display:flex; align-items:center; gap:10px;">
+     <span id="latencyBadge" style="font-family:var(--mono); font-size:12px;">0ms</span>
+     <span id="statusBadge" class="status-pill ok">READY</span>
+    </div>
+   </div>
+   <pre tabindex="0" role="region" aria-label="JSON-RPC response" id="jsonRpcOutput" class="response-body">// Click "Execute Request" or pick a preset to query MCPGate in real-time...</pre>
+  </div>
+ </div>
+
+ <div class="section-title">
+  <span>🔌 Client Connection & Configuration Guide</span>
+ </div>
+ <div class="section-subtitle">Drop MCPGate into your existing developer setup with zero code modification.</div>
+
+ <div class="guide-tabs">
+  <button class="guide-tab active" data-cain-h="h7">Claude Desktop</button>
+  <button class="guide-tab" data-cain-h="h8">Cursor IDE</button>
+  <button class="guide-tab" data-cain-h="h9">Cline / VS Code</button>
+  <button class="guide-tab" data-cain-h="h10">Python SDK (@cain.guard)</button>
+  <button class="guide-tab" data-cain-h="h11">cURL / Streamable HTTP</button>
+  <button class="guide-tab" data-cain-h="h12">Server-Sent Events (SSE)</button>
+ </div>
+
+ <div class="snippet-box">
+  <button class="snippet-copy" data-cain-h="h13">Copy Snippet</button>
+  <div id="snippetContent" class="snippet-content"></div>
+ </div>
+
+ <div class="section-title">
+  <span>🛡️ The 7-Moat MCPGate Enforcement Boundary</span>
+ </div>
+ <div class="section-subtitle">Every tool invocation is cryptographically evaluated through all 7 moats before execution.</div>
+
+ <div class="moat-grid">
+  <div class="moat-card">
+   <div class="moat-num">Moat #1</div>
+   <div class="moat-name">Evidence-Backed Trust State</div>
+   <div class="moat-desc">Trust is dynamically computed from verified execution history, never LLM confidence. Actions by untrusted agents are blocked fail-closed.</div>
+  </div>
+  <div class="moat-card">
+   <div class="moat-num">Moat #2</div>
+   <div class="moat-name">Security Context Continuity</div>
+   <div class="moat-desc">Authority tokens attenuate monotonically across subagent delegations, preventing privilege escalation and delegation laundering.</div>
+  </div>
+  <div class="moat-card">
+   <div class="moat-num">Moat #3</div>
+   <div class="moat-name">Causal Authority Graph</div>
+   <div class="moat-desc">Real-time graph checks detect orphan authority, cross-tenant leaks, and identity substitution before granting tool tokens.</div>
+  </div>
+  <div class="moat-card">
+   <div class="moat-num">Moat #4</div>
+   <div class="moat-name">Execution Provenance & Attestation</div>
+   <div class="moat-desc">Binds agent intent to tool parameters, outputs, and side-effects in an immutable RFC 6962 Merkle inclusion tree with Ed25519 signatures.</div>
+  </div>
+  <div class="moat-card">
+   <div class="moat-num">Moat #5</div>
+   <div class="moat-name">Predictive Trust & Blast Radius</div>
+   <div class="moat-desc">Simulates worst-case impact before dispatch. High blast radius actions automatically demand two-phase cryptographic quorum.</div>
+  </div>
+  <div class="moat-card">
+   <div class="moat-num">Moat #6</div>
+   <div class="moat-name">Adversarial Immunity Engine</div>
+   <div class="moat-desc">Continuous fail-closed defense blocks 120 red-team attack vectors including prompt injection, tool hijacking, and salami attacks.</div>
+  </div>
+  <div class="moat-card">
+   <div class="moat-num">Moat #7</div>
+   <div class="moat-name">Autonomous Swarm Control Loop</div>
+   <div class="moat-desc">Hardware-backed kill switch and trajectory quarantine halt compromised swarm agents in &lt;50 milliseconds.</div>
+  </div>
+ </div>
+</div>
+
+<footer>
+ <p>© 2026 FIRME AI CORPORATION • CAIN = COGNITIVE ARTIFICIAL INTELLIGENCE NETWORK • MCPGate Sovereign AI Trust Runtime</p>
+ <p style="margin-top:8px;">
+  <a href="https://mcpgate.online/">mcpgate.online</a> • 
+  <a href="https://cainstudio.online/">cainstudio.online</a> • 
+  <a href="/docs">Architecture & Formal Invariants</a> • 
+  <a href="/pricing">Enterprise Licenses</a>
+ </p>
+</footer>
+
+<script>
+const PRESETS = {
+ tools_list: {
+  jsonrpc: "2.0",
+  id: 1,
+  method: "tools/list",
+  params: {}
+ },
+ resources_list: {
+  jsonrpc: "2.0",
+  id: 2,
+  method: "resources/list",
+  params: {}
+ },
+ prompts_list: {
+  jsonrpc: "2.0",
+  id: 3,
+  method: "prompts/list",
+  params: {}
+ },
+ pricing_call: {
+  jsonrpc: "2.0",
+  id: 4,
+  method: "tools/call",
+  params: {
+   name: "get_pricing",
+   arguments: {}
+  }
+ },
+ eu_risk_call: {
+  jsonrpc: "2.0",
+  id: 5,
+  method: "tools/call",
+  params: {
+   name: "classify_eu_ai_act_risk",
+   arguments: {
+    uses_subliminal_or_manipulative_techniques: false,
+    evaluates_trustworthiness_or_social_scoring: false
+   }
+  }
+ }
+};
+
+const SNIPPETS = {
+ claude: `{
+ "mcpServers": {
+  "mcpgate": {
+   "command": "npx",
+   "args": [
+    "-y",
+    "@cain/mcp-proxy",
+    "--gateway",
+    "https://mcpgate.online/mcp",
+    "--api-key",
+    "YOUR_CAIN_API_KEY"
+   ]
+  }
+ }
+}`,
+ cursor: `{
+ "mcpServers": {
+  "mcpgate": {
+   "url": "https://mcpgate.online/mcp",
+   "headers": {
+    "Authorization": "Bearer YOUR_CAIN_API_KEY"
+   }
+  }
+ }
+}`,
+ cline: `{
+ "mcpServers": {
+  "mcpgate-sovereign": {
+   "type": "streamable-http",
+   "endpoint": "https://mcpgate.online/mcp",
+   "headers": {
+    "X-API-Key": "YOUR_CAIN_API_KEY"
+   }
+  }
+ }
+}`,
+ python: `# the Python package download was withdrawn on 2026-11-24; use the HTTP API at https://cainstudio.online/docs
+# export CAIN_API_KEY=...  (from https://cainstudio.online/console)
+import cainstudio
+
+@cainstudio.guard(tool="execute_query")
+def execute_database_query(query: str):
+  return db.execute(query) # runs only if CAIN allows this call with these arguments
+
+try:
+  rows = execute_database_query("SELECT count(*) FROM users")
+except cainstudio.ApprovalRequired as held:
+  print("Held for a human:", held)  # approve it in the console, then retry
+except cainstudio.ActionBlocked as blocked:
+  print("Blocked:", blocked)`,
+ curl: `curl -X POST https://mcpgate.online/mcp \\
+ -H "Content-Type: application/json" \\
+ -H "Accept: application/json" \\
+ -d '{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/list",
+  "params": {}
+ }'`,
+ sse: `# Open persistent Server-Sent Events stream for agent tool execution
+curl -N -H "Accept: text/event-stream" \\
+ https://mcpgate.online/mcp`
+};
+
+let currentTab = 'claude';
+
+function setPreset(name) {
+ const _ev = window.event, _el = _ev && _ev.currentTarget && _ev.currentTarget.classList ? _ev.currentTarget : null;
+ if (_el) { document.querySelectorAll('.btn-preset').forEach(b => b.classList.remove('active')); _el.classList.add('active'); }
+ const data = PRESETS[name] || PRESETS.tools_list;
+ document.getElementById('jsonRpcInput').value = JSON.stringify(data, null, 2);
+}
+
+function showTab(name) {
+ currentTab = name;
+ const _ev = window.event, _el = _ev && _ev.currentTarget && _ev.currentTarget.classList ? _ev.currentTarget : null;
+ if (_el) { document.querySelectorAll('.guide-tab').forEach(b => b.classList.remove('active')); _el.classList.add('active'); }
+ document.getElementById('snippetContent').textContent = SNIPPETS[name] || '';
+}
+
+function copySnippet() {
+ const content = document.getElementById('snippetContent').textContent;
+ navigator.clipboard.writeText(content).then(() => {
+  const btn = document.querySelector('.snippet-copy');
+  btn.textContent = 'Copied!';
+  setTimeout(() => { btn.textContent = 'Copy Snippet'; }, 2000);
+ });
+}
+
+async function executeRpc() {
+ const btn = document.getElementById('btnExecute');
+ const inputEl = document.getElementById('jsonRpcInput');
+ const outputEl = document.getElementById('jsonRpcOutput');
+ const latencyBadge = document.getElementById('latencyBadge');
+ const statusBadge = document.getElementById('statusBadge');
+
+ let payload;
+ try {
+  payload = JSON.parse(inputEl.value);
+ } catch (err) {
+  alert('Invalid JSON in request editor: ' + err.message);
+  return;
+ }
+
+ btn.disabled = true;
+ statusBadge.className = 'status-pill';
+ statusBadge.textContent = 'EXECUTING...';
+ outputEl.textContent = 'Connecting to MCPGate runtime...';
+
+ const t0 = performance.now();
+ try {
+  const res = await fetch('/mcp', {
+   method: 'POST',
+   headers: {
+    'Content-Type': 'application/json',
+    'Accept': 'application/json, text/event-stream'
+   },
+   body: JSON.stringify(payload)
+  });
+  const t1 = performance.now();
+  const duration = Math.round(t1 - t0);
+  latencyBadge.textContent = duration + 'ms';
+
+  const text = await res.text();
+  statusBadge.className = res.ok ? 'status-pill ok' : 'status-pill err';
+  statusBadge.textContent = res.status + ' ' + (res.ok ? 'OK' : 'FAIL');
+
+  try {
+   // Try formatting as JSON or streamable SSE data payload
+   if (text.startsWith('event:') || text.includes('data: ')) {
+    const lines = text.split('\n');
+    let parsedData = '';
+    for (const line of lines) {
+     if (line.startsWith('data: ')) {
+      const rawJson = line.substring(6);
+      parsedData = JSON.stringify(JSON.parse(rawJson), null, 2);
+      break;
+     }
+    }
+    outputEl.textContent = parsedData || text;
+   } else {
+    const parsed = JSON.parse(text);
+    outputEl.textContent = JSON.stringify(parsed, null, 2);
+   }
+  } catch (_) {
+   outputEl.textContent = text;
+  }
+ } catch (err) {
+  statusBadge.className = 'status-pill err';
+  statusBadge.textContent = 'NETWORK ERROR';
+  outputEl.textContent = '// Connection error: ' + err.message + '\n// Verify network connectivity to MCPGate gateway.';
+ } finally {
+  btn.disabled = false;
+ }
+}
+
+// Initialize on page load
+setPreset('tools_list');
+showTab('claude');
+// Fetch initial ping
+(async () => {
+ try {
+  const r = await fetch('/health');
+  if (r.ok) {
+   document.getElementById('statusBadge').textContent = 'GATEWAY ONLINE';
+  }
+ } catch (_) {}
+})();
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { setPreset('tools_list'); });
+ on('h2', 'click', function (event) { setPreset('resources_list'); });
+ on('h3', 'click', function (event) { setPreset('prompts_list'); });
+ on('h4', 'click', function (event) { setPreset('pricing_call'); });
+ on('h5', 'click', function (event) { setPreset('eu_risk_call'); });
+ on('h6', 'click', function (event) { executeRpc(); });
+ on('h7', 'click', function (event) { showTab('claude'); });
+ on('h8', 'click', function (event) { showTab('cursor'); });
+ on('h9', 'click', function (event) { showTab('cline'); });
+ on('h10', 'click', function (event) { showTab('python'); });
+ on('h11', 'click', function (event) { showTab('curl'); });
+ on('h12', 'click', function (event) { showTab('sse'); });
+ on('h13', 'click', function (event) { copySnippet(); });
+})();
+</script>
+</body>
+</html>

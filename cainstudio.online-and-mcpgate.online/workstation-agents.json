@@ -1,0 +1,162 @@
+{
+ "schema": "cain.workstation.agents.v1",
+ "agents": {
+  "Opportunity scout": {
+   "last_run": "2026-12-03T22:01:22Z",
+   "ok": true,
+   "summary": "220 new · 600 in feed · 14/15 agents up",
+   "every": "every 15 min"
+  },
+  "Agenda agent": {
+   "last_run": "2026-12-03T16:00:57Z",
+   "ok": true,
+   "summary": "agenda for 2026-12-03: 9 blocks",
+   "every": "daily 8:00 PT"
+  },
+  "Product self-test agent": {
+   "last_run": "2026-12-03T15:01:06Z",
+   "ok": true,
+   "summary": "7/7 products pass every check",
+   "every": "daily"
+  },
+  "HN Gig Hunter": {
+   "last_run": "2026-12-03T22:00:34Z",
+   "ok": true,
+   "summary": "5 new · 18 matched · Hacker News",
+   "every": "every 15 min"
+  },
+  "Launch Watch": {
+   "last_run": "2026-12-03T22:01:17Z",
+   "ok": true,
+   "summary": "17 new · 63 matched · Hacker News",
+   "every": "every 15 min"
+  },
+  "RemoteOK Radar": {
+   "last_run": "2026-12-03T22:01:18Z",
+   "ok": true,
+   "summary": "3 new · 3 matched · RemoteOK",
+   "every": "every 15 min"
+  },
+  "Bounty Scout": {
+   "last_run": "2026-12-03T22:01:19Z",
+   "ok": true,
+   "summary": "5 new · 19 matched · GitHub",
+   "every": "every 15 min"
+  },
+  "Help-Wanted Scout": {
+   "last_run": "2026-12-03T22:01:20Z",
+   "ok": true,
+   "summary": "8 new · 25 matched · GitHub",
+   "every": "every 15 min"
+  },
+  "ForHire Watch": {
+   "last_run": "2026-12-03T22:01:20Z",
+   "ok": false,
+   "summary": "failed · RuntimeError: HTTPError: HTTP Error 403: Blocked",
+   "every": "every 15 min"
+  },
+  "MCP Registry Watch": {
+   "last_run": "2026-12-03T22:01:20Z",
+   "ok": true,
+   "summary": "1 new · 1 matched · MCP Registry",
+   "every": "every 15 min"
+  },
+  "WWR Reader": {
+   "last_run": "2026-12-03T22:01:21Z",
+   "ok": true,
+   "summary": "0 new · 4 matched · We Work Remotely",
+   "every": "every 15 min"
+  },
+  "Jobicy Reader": {
+   "last_run": "2026-12-03T22:01:21Z",
+   "ok": true,
+   "summary": "12 new · 12 matched · Jobicy",
+   "every": "every 15 min"
+  },
+  "Himalayas Reader": {
+   "last_run": "2026-12-03T22:01:21Z",
+   "ok": true,
+   "summary": "0 new · 2 matched · Himalayas",
+   "every": "every 15 min"
+  },
+  "Product Hunt Watch": {
+   "last_run": "2026-12-03T22:01:21Z",
+   "ok": true,
+   "summary": "1 new · 50 matched · Product Hunt",
+   "every": "every 15 min"
+  },
+  "Ashby Watch": {
+   "last_run": "2026-12-03T22:01:22Z",
+   "ok": true,
+   "summary": "85 new · 300 matched · Ashby",
+   "every": "every 15 min"
+  },
+  "Greenhouse Watch": {
+   "last_run": "2026-12-03T22:01:22Z",
+   "ok": true,
+   "summary": "77 new · 300 matched · Greenhouse",
+   "every": "every 15 min"
+  },
+  "Hugging Face Pulse": {
+   "last_run": "2026-12-03T22:01:22Z",
+   "ok": true,
+   "summary": "6 new · 25 matched · Hugging Face",
+   "every": "every 15 min"
+  },
+  "Arbeitnow Reader": {
+   "last_run": "2026-12-03T22:01:22Z",
+   "ok": true,
+   "summary": "0 new · 4 matched · Arbeitnow",
+   "every": "every 15 min"
+  },
+  "Lead agent": {
+   "last_run": "2026-12-03T12:10:37Z",
+   "ok": true,
+   "summary": "11 drafts from 2409 registry servers",
+   "every": "daily"
+  },
+  "Registry scout": {
+   "last_run": "2026-12-03T22:01:23Z",
+   "ok": true,
+   "summary": "0 new companies from the MCP registry",
+   "every": "every 6 h"
+  },
+  "Feed router": {
+   "last_run": "2026-12-03T22:01:24Z",
+   "ok": true,
+   "summary": "0 product-matched signals from the live feed",
+   "every": "every 15 min"
+  },
+  "Qualifier": {
+   "last_run": "2026-12-03T22:01:24Z",
+   "ok": true,
+   "summary": "10 ranked; hottest aertun",
+   "every": "every 15 min"
+  },
+  "Drafter": {
+   "last_run": "2026-12-03T22:01:29Z",
+   "ok": true,
+   "summary": "5 first-touch drafts prepared for human review",
+   "every": "every 15 min"
+  },
+  "Pipeline": {
+   "last_run": "2026-12-03T22:01:30Z",
+   "ok": true,
+   "summary": "6560 follow-ups due",
+   "every": "hourly"
+  },
+  "Proof agent": {
+   "last_run": "2026-12-03T22:01:34Z",
+   "ok": true,
+   "summary": "7/7 products re-verified from their own bundles",
+   "every": "hourly"
+  },
+  "Cockpit": {
+   "last_run": "2026-12-03T22:01:34Z",
+   "ok": true,
+   "summary": "7273 leads · $0 pipeline · 7/7 products proven",
+   "every": "every 15 min"
+  }
+ },
+ "updated": "2026-12-03T22:01:34Z"
+}

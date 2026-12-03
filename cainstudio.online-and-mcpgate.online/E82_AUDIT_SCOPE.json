@@ -1,0 +1,63 @@
+{
+  "schema": "cain42.audit_rfp.v1",
+  "issued": "2026-11-17",
+  "issuer": "FIRME AI CORPORATION",
+  "subject": "Independent security review of the CAIN-42 governed execution boundary, evidence fabric and recovery path",
+  "status": "OPEN_NOT_ENGAGED",
+  "third_party_audit_performed": false,
+  "source_commit": "9bb134a72b0f7af68d02071adaf30b0cf1e39bab",
+  "evidence_bundle": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/CAIN42_E82_EVIDENCE_BUNDLE.zip",
+  "merkle_root": "63868034b46e901f2cec392cd25c22ab947516e594543e02155857a9c31c5ac9",
+  "in_scope": [
+    "boundary bypass to a real effect",
+    "grant forgery, replay, expiry, revocation, fencing, budget",
+    "child/delegation authority escalation",
+    "cross-tenant isolation",
+    "memory / model / reputation becoming authority",
+    "evidence modify/remove/add/reorder/truncate/re-sign",
+    "receipt vs observed effect disagreement",
+    "duplicate effects after lost ack, kill, reboot, failover",
+    "secret leakage and supply-chain provenance",
+    "bounded denial of service on the isolated replica"
+  ],
+  "out_of_scope": [
+    "model quality, benchmarks, AGI claims",
+    "cloud provider internals, host kernel, physical security",
+    "hardware attestation / TEE (none deployed)",
+    "SOC 2 / ISO 42001 / EU AI Act certification",
+    "the quarantined PBFT cluster for customer anchoring"
+  ],
+  "rules": {
+    "production_access": false,
+    "customer_data": false,
+    "destructive_tests": "isolated replica only",
+    "secret_exfiltration": false,
+    "private_report_first": true,
+    "disclosure_days": 90,
+    "safe_harbour": true
+  },
+  "deliverables": [
+    "executive summary",
+    "findings with severity and exact reproduction",
+    "fix verification and open findings",
+    "coverage statement",
+    "public summary",
+    "signed independence attestation"
+  ],
+  "budget_ranges_usd": {
+    "focused_boundary_review": [15000, 30000],
+    "full_audit_recovery_evidence": [45000, 90000],
+    "retest": [8000, 15000],
+    "note": "Indicative planning ranges, not offers."
+  },
+  "contact": "firmeai2026@gmail.com",
+  "subject_line": "E82 audit proposal",
+  "selection_criteria": [
+    "execution boundary and evidence path experience",
+    "reproducibility and sample report quality",
+    "independence and no conflict",
+    "price and timeline",
+    "willingness to publish a summary"
+  ],
+  "publication": "We publish the selected firm, the final report link and every unresolved finding."
+}

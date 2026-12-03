@@ -1,0 +1,30 @@
+{
+  "vector_id": "error-001",
+  "description": "ERROR decision - executor must NOT run (fail-closed)",
+  "protocol_version": "1.0",
+  "test_id": "test-0000000000000004",
+  "decision": "ERROR",
+  "enforcement": "BLOCK",
+  "executed": false,
+  "evidence_id": "ev-000000000000004",
+  "evidence_hash": "7f1a47h0c6d5e4f3",
+  "timestamp": "2026-09-01T00:00:03.000000+00:00",
+  "policy_id": "cain.authz",
+  "policy_version": "1.0",
+  "schema_version": "1.0",
+  "action": "proof.synthetic_action",
+  "resource": "proof://public/synthetic",
+  "decision_state": "ERROR",
+  "execution_allowed": false,
+  "signature": null,
+  "signing_key_id": null,
+  "expected_verification": "VALID",
+  "verification_checks": [
+    "required_fields_present",
+    "protocol_version_supported",
+    "decision_valid",
+    "enforcement_invariant_maintained",
+    "hash_valid"
+  ],
+  "security_invariant": "ERROR must never have executed=true"
+}

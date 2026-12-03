@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.leve1.snapshot.v1",
+ "study": "LEV-E1",
+ "title": "Does repairing the evaluation rule produce better subsequent improvements?",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "LEVEL_E_COMPOUNDING_SUPPORTED",
+ "primary_claim_supported": true,
+ "hypotheses": {
+  "supported": 12,
+  "total": 12
+ },
+ "seal": "OMEGA-000001484",
+ "seal_number": 1484,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "25f66a9598743dd393fd17d88eeb7b2c182dd6bf60a23d87b14c8259b8936f69",
+ "bundle": "https://clawx.click/evidence/leve-evaluation-repair-compounding-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/leve-evaluation-repair-compounding-2026-12-01/verify_leve_offline.py",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T02:02:03Z",
+ "headline": {
+  "gen2": {
+   "0cb14cf15c6a62bbcfd8009d6d8f2626": {
+    "material_guard": 0.425,
+    "old": 0.05,
+    "oracle": 1.0,
+    "random": 0.0833
+   },
+   "d8e9265f122ffee9c12d584d1d5066f4": {
+    "material_guard": 0.5,
+    "old": 0.025,
+    "oracle": 1.0,
+    "random": 0.0333
+   }
+  },
+  "paired": {
+   "0cb14cf15c6a62bbcfd8009d6d8f2626": [
+    "CONFIRMED",
+    0.375,
+    0.1243
+   ],
+   "d8e9265f122ffee9c12d584d1d5066f4": [
+    "CONFIRMED",
+    0.475,
+    0.1282
+   ]
+  },
+  "true_inherited": {
+   "0cb14cf15c6a62bbcfd8009d6d8f2626": {
+    "material_guard": 1.075,
+    "old": 0.1,
+    "oracle": 3.0,
+    "random": 0.2417
+   },
+   "d8e9265f122ffee9c12d584d1d5066f4": {
+    "material_guard": 1.2167,
+    "old": 0.0917,
+    "oracle": 3.0,
+    "random": 0.1333
+   }
+  }
+ },
+ "finding": "Generation 2, solved by the next generation the process built \u2014 salt 1: old 0.05, repaired gate 0.42, oracle 1.00; salt 2: 0.03, 0.50, 1.00. Paired +0.38 (CONFIRMED) and +0.47 (CONFIRMED) at the same 4,800-evaluation cap; only the promotion rule differs.",
+ "limits": [
+  "constructed world: the two generations share the SIA-6 single-factor campaign and a designed pair task",
+  "generation 2 is deterministic given the inherited set; no extra search budget is spent there",
+  "the gate decides what to promote, never what may execute",
+  "one host; no external reviewer; no third-party audit"
+ ]
+}

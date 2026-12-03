@@ -1,0 +1,2040 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard -- CAIN Studio (hosted CAIN Trust Fabric) · CAIN-42 is an AGI–RSI superorganism</title>
+
+
+
+<style>
+ :root {
+  --bg: #0a0e14; --panel: #121826; --panel-2: #0d1220; --border: #232b3d;
+  --text: #e6e9ef; --muted: #8b95a7; --accent: #5b8cff; --accent2: #ef0a22;
+  --price: #ffd166; --danger: #ff6b6b; --code-bg: #0d1220;
+ }
+ * { box-sizing: border-box; }
+ html, body { height: 100%; }
+ body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+ }
+ a { color: var(--accent); }
+ button, input, select, textarea { font-family: inherit; font-size: 0.92rem; }
+ button {
+  cursor: pointer; background: var(--accent); color: #0a0e14; border: none;
+  border-radius: 8px; padding: 10px 16px; font-weight: 600;
+ }
+ button:hover { filter: brightness(1.08); }
+ button:disabled { opacity: 0.5; cursor: not-allowed; }
+ button.secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); font-weight: 500; }
+ input[type=text], input[type=email], input[type=number], textarea, select {
+  background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
+  padding: 9px 12px; border-radius: 8px; width: 100%;
+ }
+ textarea { resize: vertical; min-height: 90px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; }
+ label { display: block; font-size: 0.82rem; color: var(--muted); margin: 12px 0 4px; }
+ label:first-child { margin-top: 0; }
+ fieldset { border: none; margin: 0; padding: 0; }
+ code, pre {
+  background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px;
+  color: var(--accent2); font-size: 0.82rem;
+ }
+ pre { padding: 14px; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+ .pill {
+  display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 0.72rem;
+  font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+ }
+ .pill.active { background: rgba(148, 163, 184, 0.15); color: var(--accent2); }
+ .pill.trialing { background: rgba(255,209,102,0.15); color: var(--price); }
+ .pill.inactive, .pill.pending { background: rgba(255,107,107,0.15); color: var(--danger); }
+ .pill.starter { background: rgba(91,140,255,0.15); color: var(--accent); }
+ .pill.locked { background: rgba(139,149,167,0.15); color: var(--muted); }
+
+ /* ---- sign-in gate ---- */
+ #gate {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+ }
+ #gate .card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+  padding: 32px; max-width: 420px; width: 100%;
+ }
+ #gate h1 { font-size: 1.3rem; margin: 0 0 8px; }
+ #gate p { color: var(--muted); font-size: 0.9rem; margin: 0 0 20px; }
+ #gate .err { color: var(--danger); font-size: 0.85rem; min-height: 1.2em; margin-top: 10px; }
+
+ /* ---- shell ---- */
+ #shell { display: none; min-height: 100vh; grid-template-columns: 260px 1fr; }
+ #shell.on { display: grid; }
+ header#topbar {
+  grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 24px; border-bottom: 1px solid var(--border); background: var(--panel);
+ }
+ header#topbar .brand { font-weight: 700; display: flex; align-items: center; gap: 8px; }
+ header#topbar .acct { display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: var(--muted); }
+ nav#sidebar {
+  border-right: 1px solid var(--border); background: var(--panel); padding: 16px 10px;
+  overflow-y: auto;
+ }
+ nav#sidebar .group-label {
+  font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+  padding: 14px 10px 6px;
+ }
+ nav#sidebar button.svc {
+  display: flex; justify-content: space-between; align-items: center; width: 100%;
+  background: transparent; color: var(--text); border: none; text-align: left;
+  padding: 9px 10px; border-radius: 8px; font-weight: 500; margin-bottom: 2px;
+ }
+ nav#sidebar button.svc:hover { background: var(--panel-2); filter: none; }
+ nav#sidebar button.svc.active { background: rgba(91,140,255,0.15); color: var(--accent); }
+ nav#sidebar button.svc .name { text-transform: capitalize; }
+ main#content { padding: 28px 32px; overflow-y: auto; }
+ main#content h2 { margin: 0 0 6px; }
+ main#content .desc { color: var(--muted); font-size: 0.9rem; margin: 0 0 24px; max-width: 640px; }
+ .panel { max-width: 720px; }
+ .row { display: flex; gap: 12px; }
+ .row > * { flex: 1; }
+ .result { margin-top: 18px; }
+ .result .status-line { font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
+ .upgrade-note {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  padding: 20px; max-width: 520px;
+ }
+ .upgrade-note a.cta {
+  display: inline-block; margin-top: 12px; text-decoration: none;
+ }
+ table.simple { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+ table.simple th, table.simple td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+ table.simple th { color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
+ .stat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin-top: 16px; }
+ .stat-tile { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+ .stat-tile .v { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+ .stat-tile .k { color: var(--muted); font-size: 0.78rem; margin-top: 2px; }
+ .explorer-endpoints { display: flex; flex-direction: column; gap: 4px; margin-bottom: 18px; }
+ .explorer-endpoints button {
+  text-align: left; background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+  font-weight: 500; font-family: ui-monospace, monospace; font-size: 0.8rem;
+ }
+ .explorer-endpoints button.active { border-color: var(--accent); color: var(--accent); }
+ .explorer-endpoints .m { display: inline-block; width: 44px; color: var(--accent2); font-weight: 700; }
+ @media (max-width: 820px) {
+  #shell.on { grid-template-columns: 1fr; }
+  nav#sidebar { display: none; }
+ }
+
+ /* ---- top tabs ---- */
+ header#topbar { flex-wrap: wrap; gap: 12px; }
+ .tabbar { display: flex; gap: 4px; }
+ .tabbar button.tab {
+  background: transparent; color: var(--muted); border: none; font-weight: 600;
+  padding: 8px 14px; border-radius: 8px; font-size: 0.88rem;
+ }
+ .tabbar button.tab:hover { background: var(--panel-2); color: var(--text); filter: none; }
+ .tabbar button.tab.active { background: rgba(91,140,255,0.15); color: var(--accent); }
+ .cmdk-hint {
+  display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 0.78rem;
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; cursor: pointer;
+  background: var(--panel-2);
+ }
+ kbd {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px;
+  font-family: ui-monospace, monospace; font-size: 0.72rem;
+ }
+ #shell.on { display: flex; flex-direction: column; grid-template-columns: none; }
+ .view { display: none; flex: 1; }
+ .view.active { display: block; padding: 28px 32px; overflow-y: auto; }
+ #mainArea.view.active { display: grid; grid-template-columns: 260px 1fr; padding: 0; }
+ #mainArea main#content { padding: 28px 32px; overflow-y: auto; }
+
+ /* ---- Home tab ---- */
+ .home-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: start; }
+ @media (max-width: 980px) { .home-grid { grid-template-columns: 1fr; } }
+ .home-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; margin-bottom: 20px;
+ }
+ .home-card h3 { margin: 0 0 4px; font-size: 1rem; }
+ .home-card .sub { color: var(--muted); font-size: 0.82rem; margin: 0 0 16px; }
+ .usage-bar-row { display: grid; grid-template-columns: 140px 1fr 50px; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 0.82rem; }
+ .usage-bar-row .name { text-transform: capitalize; color: var(--text-dim, var(--text)); }
+ .usage-bar-track { background: var(--panel-2); border-radius: 999px; height: 8px; overflow: hidden; }
+ .usage-bar-fill { background: linear-gradient(90deg, var(--accent), var(--accent2)); height: 100%; border-radius: 999px; }
+ .usage-bar-row .n { text-align: right; font-family: ui-monospace, monospace; color: var(--muted); }
+ .quick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+ .quick-tile {
+  background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+  cursor: pointer; text-align: left;
+ }
+ .quick-tile:hover { border-color: var(--accent); }
+ .quick-tile .name { font-weight: 600; font-size: 0.85rem; text-transform: capitalize; }
+ .quick-tile .badge { font-size: 0.62rem; color: var(--accent2); margin-top: 4px; display: block; }
+ .activity-row { display: grid; grid-template-columns: 1fr auto; gap: 4px; padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 0.82rem; }
+ .activity-row:last-child { border-bottom: none; }
+ .activity-row .svc { font-weight: 600; text-transform: capitalize; }
+ .activity-row .ep { color: var(--muted); font-family: ui-monospace, monospace; font-size: 0.76rem; }
+ .activity-row .t { color: var(--muted); font-size: 0.76rem; text-align: right; }
+
+ /* ---- History tab ---- */
+ .history-toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: 16px; }
+
+ /* ---- Snippets tab ---- */
+ .snippet-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 12px;
+ }
+ .snippet-card .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+ .snippet-card .hdr .name { font-weight: 600; font-size: 0.88rem; }
+ .snippet-card .hdr .actions { display: flex; gap: 6px; }
+ .snippet-card pre { margin: 0; font-size: 0.78rem; }
+ .snippet-card .lang-toggle { display: flex; gap: 4px; margin-bottom: 8px; }
+ .snippet-card .lang-toggle button { padding: 3px 10px; font-size: 0.72rem; }
+
+ /* ---- Learn tab ---- */
+ .changelog-item { display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+ .changelog-item .date { color: var(--muted); font-size: 0.76rem; font-family: ui-monospace, monospace; white-space: nowrap; padding-top: 2px; min-width: 90px; }
+ .changelog-item .body h4 { margin: 0 0 4px; font-size: 0.92rem; }
+ .changelog-item .body p { margin: 0; color: var(--muted); font-size: 0.85rem; }
+ .standard-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 14px;
+ }
+ .standard-card .name { font-weight: 700; font-size: 0.95rem; margin-bottom: 4px; }
+ .standard-card .desc { color: var(--muted); font-size: 0.85rem; margin-bottom: 12px; }
+ .standard-card a.try-it { font-size: 0.82rem; font-weight: 600; }
+
+ /* ---- Command palette ---- */
+ #cmdk-overlay {
+  display: none; position: fixed; inset: 0; background: rgba(5,7,12,0.7); z-index: 100;
+  align-items: flex-start; justify-content: center; padding-top: 12vh;
+ }
+ #cmdk-overlay.open { display: flex; }
+ #cmdk-box {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 14px; width: 100%; max-width: 560px;
+  box-shadow: 0 30px 60px -20px #000c; overflow: hidden;
+ }
+ #cmdk-input {
+  width: 100%; border: none; border-bottom: 1px solid var(--border); border-radius: 0; padding: 16px 18px;
+  font-size: 1rem; background: transparent;
+ }
+ #cmdk-input:focus { outline: none; }
+ #cmdk-results { max-height: 360px; overflow-y: auto; padding: 6px; }
+ #cmdk-results button {
+  display: block; width: 100%; text-align: left; background: transparent; color: var(--text);
+  border: none; border-radius: 8px; padding: 10px 12px; font-weight: 500; font-size: 0.88rem;
+ }
+ #cmdk-results button .grp { color: var(--muted); font-size: 0.72rem; margin-left: 8px; }
+ #cmdk-results button:hover, #cmdk-results button.sel { background: rgba(91,140,255,0.15); color: var(--accent); filter: none; }
+</style>
+<script defer src="/script.js" data-website-id="c7a8d404-75a4-41e6-9521-ee69bb954624"></script>
+{{CAIN_ICONS}}
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="Dashboard -- CAIN Studio (hosted CAIN Trust Fabric) · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Dashboard -- CAIN Studio (hosted CAIN Trust Fabric) · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+<div id="gate">
+ <div class="card">
+  <h1>Open your dashboard</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+  <p>Paste the API key you were given at checkout. It's also saved automatically in this browser once you sign in once.</p>
+  <label for="keyInput">API key</label>
+  <input type="text" id="keyInput" placeholder="e.g. 004679a02ded4da3924c8470c7dafce0" autocomplete="off">
+  <button id="gateSubmit" style="margin-top:16px;width:100%">Continue</button>
+  <div class="err" id="gateErr"></div>
+  <p style="margin-top:20px;font-size:0.82rem">No key yet? <a href="/">See plans &amp; subscribe</a>.</p>
+ </div>
+</div>
+
+<div id="shell">
+ <header id="topbar">
+  <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20">
+ <defs>
+  <linearGradient id="navHaloGrad" x1="241" y1="40" x2="135" y2="155" gradientUnits="userSpaceOnUse">
+   <stop offset="0%" stop-color="#7B2F1F"/>
+   <stop offset="50%" stop-color="#C9691F"/>
+   <stop offset="100%" stop-color="#A08C5A"/>
+  </linearGradient>
+  <linearGradient id="navSpearGrad" x1="200" y1="60" x2="320" y2="368" gradientUnits="userSpaceOnUse">
+   <stop offset="0%" stop-color="#F4F4F4"/>
+   <stop offset="30%" stop-color="#C0C0C0"/>
+   <stop offset="65%" stop-color="#8A8A8A"/>
+   <stop offset="100%" stop-color="#454545"/>
+  </linearGradient>
+  <linearGradient id="navJawGrad" x1="120" y1="335" x2="392" y2="410" gradientUnits="userSpaceOnUse">
+   <stop offset="0%" stop-color="#3A3A3A"/>
+   <stop offset="50%" stop-color="#1A1A1A"/>
+   <stop offset="100%" stop-color="#0A0A0A"/>
+  </linearGradient>
+  <linearGradient id="navSlashGrad" x1="60" y1="20" x2="452" y2="492" gradientUnits="userSpaceOnUse">
+   <stop offset="0%" stop-color="#7B2F1F"/>
+   <stop offset="50%" stop-color="#C9691F"/>
+   <stop offset="100%" stop-color="#D8D8D8"/>
+  </linearGradient>
+  <radialGradient id="navGlow" cx="55%" cy="30%" r="55%">
+   <stop offset="0%" stop-color="#A08C5A" stop-opacity="0.28"/>
+   <stop offset="100%" stop-color="#A08C5A" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="navSoften" x="-50%" y="-50%" width="200%" height="200%">
+   <feGaussianBlur stdDeviation="6"/>
+  </filter>
+ </defs>
+
+ <!-- background -->
+ <rect x="0" y="0" width="20" height="20" fill="#000000"/>
+
+ <!-- ambient glow -->
+ <circle cx="280" cy="190" r="220" fill="url(#navGlow)"/>
+
+ <!-- broken halo ring, offset upper-right, gap upper-left -->
+ <path d="M241.2,45.1 A150,150 0 1,1 135.1,151.2" fill="none" stroke="url(#navHaloGrad)" stroke-width="22" stroke-linecap="round"/>
+
+ <!-- jagged, fragmented jawbone geometry -->
+ <path d="M128,418 C150,452 190,462 235,452 C248,449 262,449 274,452 C318,462 362,450 386,414
+      L366,398 L378,378 L352,368 L360,348 L330,362 L332,338 L302,358
+      L282,336 L266,360 L246,340 L232,362 L206,344 L200,366 L172,352 L176,376 L146,368 L154,394 Z"
+    fill="url(#navJawGrad)" stroke="#5A5A5A" stroke-width="1.5" stroke-opacity="0.6"/>
+ <path d="M300,412 L330,404 L322,428 L296,432 Z" fill="url(#navJawGrad)" stroke="#5A5A5A" stroke-width="1" stroke-opacity="0.5"/>
+ <path d="M362,352 L386,340 L390,362 L368,370 Z" fill="#141414" stroke="#4A4A4A" stroke-width="1" stroke-opacity="0.5"/>
+
+ <!-- central spear -->
+ <path d="M256,60 L282,155 L267,168 L267,340 L276,352 L256,368 L236,352 L245,340 L245,168 L230,155 Z"
+    fill="url(#navSpearGrad)" stroke="#2A2A2A" stroke-width="1.5"/>
+ <line x1="256" y1="78" x2="256" y2="336" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.35"/>
+
+ <!-- soft metallic highlight on spear -->
+ <ellipse cx="238" cy="120" rx="10" ry="45" fill="#FFFFFF" opacity="0.25" filter="url(#navSoften)"/>
+
+ <!-- diagonal slash, upper-left to lower-right -->
+ <polygon points="45.9,4.9 74.1,35.1 466.1,507.1 437.9,476.9" fill="url(#navSlashGrad)" opacity="0.9"/>
+ <line x1="60" y1="20" x2="452" y2="492" stroke="#F2F2F2" stroke-width="3" stroke-opacity="0.45"/>
+</svg>CAIN Trust Fabric <span style="font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;opacity:0.75">&middot; CAIN Studio &middot; Hosted</span></div>
+  <div class="tabbar" id="tabbar">
+   <button class="tab active" data-view="homeView">Home</button>
+   <button class="tab" data-view="mainArea">Services</button>
+   <button class="tab" data-view="historyView">History</button>
+   <button class="tab" data-view="snippetsView">Snippets</button>
+   <button class="tab" data-view="evalView">My Evaluation</button>
+   <button class="tab" data-view="learnView">Learn</button>
+   <button class="tab" data-view="huggingFaceView">HF Models</button>
+   <button class="tab" data-view="promptLabView">Prompt Lab</button>
+  </div>
+  <div class="acct">
+   <span class="cmdk-hint" id="cmdkHint">Jump to&hellip; <kbd>Ctrl K</kbd></span>
+   <span id="acctPill" class="pill">--</span>
+   <span id="acctTier"></span>
+   <button class="secondary" id="keyMenuBtn" style="padding:6px 12px;font-size:0.78rem">API key</button>
+   <button class="secondary" id="signOut" style="padding:6px 12px;font-size:0.78rem">Change key</button>
+  </div>
+ </header>
+
+ <div id="homeView" class="view active"></div>
+
+ <div id="mainArea" class="view">
+  <nav id="sidebar"></nav>
+  <main id="content"></main>
+ </div>
+
+ <div id="historyView" class="view"></div>
+ <div id="evalView" class="view"></div>
+ <div id="snippetsView" class="view"></div>
+ <div id="learnView" class="view"></div>
+ <div id="huggingFaceView" class="view"></div>
+ <div id="promptLabView" class="view">
+  <div style="padding:20px;">
+    <h3>Prompt Lab</h3>
+    <textarea aria-label="Prompt text" id="promptEditor" style="width:100%;height:300px;background:var(--panel);color:var(--text);padding:10px;"></textarea>
+    <button id="savePrompt" style="margin-top:10px">Save Session</button>
+    <span id="savePromptStatus" role="status" aria-live="polite" style="margin-left:10px;color:var(--muted)"></span>
+  </div>
+ </div>
+</div>
+
+<div id="cmdk-overlay">
+ <div id="cmdk-box">
+  <input id="cmdk-input" type="text" placeholder="Jump to a service, or Home / History / Snippets / Learn&hellip;">
+  <div id="cmdk-results"></div>
+ </div>
+</div>
+
+<div id="keyMenu" style="display:none;position:fixed;inset:0;background:rgba(5,7,12,0.7);z-index:100;align-items:center;justify-content:center">
+ <div style="background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:26px 28px;max-width:440px;width:100%">
+  <h3 style="margin:0 0 6px">API key</h3>
+  <p style="color:var(--muted);font-size:0.85rem;margin:0 0 16px">Your key is only ever shown in this browser -- we don't email it or show it again after checkout.</p>
+  <label for="keyMenuValue">Current key</label>
+  <div style="display:flex;gap:8px">
+   <input type="text" id="keyMenuValue" readonly style="font-family:ui-monospace,monospace;font-size:0.8rem">
+   <button class="secondary" id="keyMenuCopy" style="white-space:nowrap">Copy</button>
+  </div>
+  <p style="color:var(--muted);font-size:0.78rem;margin:14px 0 6px">Rotating issues a brand new key and kills this one immediately. Update anywhere you've saved it before rotating.</p>
+  <div id="keyMenuStatus" style="font-size:0.82rem;color:var(--danger);min-height:1.2em;margin-bottom:8px"></div>
+  <div style="display:flex;gap:10px">
+   <button id="keyMenuRotate">Rotate key</button>
+   <button class="secondary" id="keyMenuClose">Close</button>
+  </div>
+ </div>
+</div>
+
+<script>
+const GATE = document.getElementById('gate');
+const SHELL = document.getElementById('shell');
+const CONTENT = document.getElementById('content');
+const SIDEBAR = document.getElementById('sidebar');
+const STORAGE_KEY = 'cainstudio_api_key';
+
+let apiKey = null;
+let account = null;
+let catalog = [];
+let governanceToken = null; // minted lazily, held in memory only
+
+function qs(name) {
+ return new URLSearchParams(location.search).get(name);
+}
+
+function esc(s) {
+ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+async function callService(slug, path, { method = 'GET', query = null, json = null, bearer = null } = {}) {
+ let url = '/' + slug + '/' + path.replace(/^\//, '');
+ if (query) {
+  const qp = new URLSearchParams();
+  for (const [k, v] of Object.entries(query)) {
+   if (v === undefined || v === null || v === '') continue;
+   qp.set(k, v);
+  }
+  const s = qp.toString();
+  if (s) url += '?' + s;
+ }
+ const headers = { 'X-API-Key': apiKey };
+ // blizzard-governance's /internal/mint_token (proxied via /governance/token)
+ // returns the token value with the "Bearer " prefix already included.
+ if (bearer) headers['Authorization'] = bearer;
+ let body;
+ if (json !== null) {
+  headers['Content-Type'] = 'application/json';
+  body = JSON.stringify(json);
+ }
+ const res = await fetch(url, { method, headers, body });
+ let data;
+ const text = await res.text();
+ try { data = JSON.parse(text); } catch (e) { data = text; }
+ return { ok: res.ok, status: res.status, data };
+}
+
+// ---------------- Auth / gate ----------------
+
+async function tryResolveFromSession(sessionId) {
+ try {
+  const res = await fetch('/subscribe/license/' + encodeURIComponent(sessionId));
+  if (!res.ok) return null;
+  const data = await res.json();
+  return data.api_key || null;
+ } catch (e) { return null; }
+}
+
+async function boot() {
+ let key = localStorage.getItem(STORAGE_KEY);
+ const sessionId = qs('session_id');
+ if (!key && sessionId) {
+  key = await tryResolveFromSession(sessionId);
+  if (key) localStorage.setItem(STORAGE_KEY, key);
+ }
+ if (key) {
+  const ok = await signIn(key, /*silent*/ true);
+  if (ok) return;
+ }
+ showGate();
+}
+
+function showGate(message) {
+ GATE.style.display = 'flex';
+ SHELL.classList.remove('on');
+ document.getElementById('gateErr').textContent = message || '';
+}
+
+async function signIn(key, silent = false) {
+ const res = await fetch('/subscribe/account', { headers: { 'X-API-Key': key } });
+ if (!res.ok) {
+  if (!silent) showGate('Could not verify that key. Double-check it and try again.');
+  return false;
+ }
+ const data = await res.json();
+ if (!data.active && data.status !== 'trialing' && data.status !== 'active' && data.status !== 'pending') {
+  if (!silent) showGate('This key exists but has no active subscription.');
+ }
+ apiKey = key;
+ account = data;
+ localStorage.setItem(STORAGE_KEY, key);
+ GATE.style.display = 'none';
+ SHELL.classList.add('on');
+ renderTopbar();
+ await loadCatalogAndSidebar();
+ initTabs();
+ initCommandPalette();
+ initKeyMenu();
+ loadHomeView();
+ return true;
+}
+
+function renderTopbar() {
+ const pill = document.getElementById('acctPill');
+ const statusClass = account.status === 'active' ? 'active' : (account.status === 'trialing' ? 'trialing' : 'inactive');
+ pill.className = 'pill ' + statusClass;
+ pill.textContent = account.status || 'unknown';
+ document.getElementById('acctTier').textContent = (account.tier || '').toUpperCase() + ' plan';
+}
+
+// ---------------- My Evaluation ----------------
+// Measured usage vs each plan. Read-only: nothing here changes the account.
+async function loadEvalView(declared) {
+ const root = document.getElementById('evalView');
+ root.innerHTML = '<div style="padding:20px;color:var(--muted)">Loading your evaluation...</div>';
+ const q = new URLSearchParams();
+ Object.entries(declared || {}).forEach(([k, v]) => { if (v) q.set(k, v === true ? 'true' : v); });
+ let res, data;
+ try {
+  res = await fetch('/subscribe/trial/report' + (q.toString() ? '?' + q : ''), { headers: { 'X-API-Key': apiKey } });
+  data = await res.json();
+ } catch (e) {
+  root.innerHTML = '<div style="padding:20px">Could not reach CAIN. Nothing was changed. Please retry.</div>';
+  return;
+ }
+ if (!res.ok) {
+  root.innerHTML = '<div style="padding:20px"><b>' + esc(data.error || 'Unavailable') + '</b><p>' +
+   esc(data.what_happened || data.detail || 'The report could not be generated.') + '</p><p>' + esc(data.what_to_do || '') + '</p></div>';
+  return;
+ }
+ const t = data.account.trial, m = data.measured_this_period, fit = data.plan_fit;
+ const trialLine = !t ? '' : t.active
+  ? 'Evaluation: full ' + esc(t.trial_tier) + ' limits, ' + t.days_remaining + ' day(s) left, no card on file. Then your account continues on Free.'
+  : 'Your evaluation has ended. The account is on Free; nothing was charged or deleted.';
+ const planRows = ['free', 'starter', 'full'].map(k => {
+  const p = fit.plans[k];
+  return '<tr><td>' + esc(p.name) + '</td><td>' + (p.fits ? 'Fits' : 'Does not fit') + '</td><td>' +
+   (p.fits ? '' : p.exceeded.map(e => esc(e.label) + ' (' + esc(e.basis) + ' ' + e.needed.toLocaleString() + ', includes ' + e.included.toLocaleString() + ')').join('; ')) + '</td></tr>';
+ }).join('');
+ const svc = Object.entries(m.services).slice(0, 5).map(([s, n]) => '<li>' + esc(s) + ': ' + n.toLocaleString() + ' calls</li>').join('');
+ const dv = data.declared_by_you || {};
+ root.innerHTML = '<div style="padding:20px;max-width:820px">' +
+  '<h3>My CAIN-42 evaluation</h3><p style="color:var(--muted)">' + trialLine + '</p>' +
+  '<h4>Measured this period (counted by CAIN)</h4><ul><li>Decisions: ' + m.decisions.toLocaleString() + '</li><li>Active days: ' + m.active_days +
+  '</li><li>Agents created: ' + m.agents_created + ' (revoked: ' + m.agents_revoked + ')</li>' + svc + '</ul>' +
+  '<h4>Plan fit</h4><p>' + esc(fit.summary) + '</p>' +
+  '<table style="width:100%;border-collapse:collapse"><tbody>' + planRows + '</tbody></table>' +
+  (fit.blockers.length ? '<p style="color:var(--muted)">' + fit.blockers.map(esc).join('<br>') + '</p>' : '') +
+  '<h4>Tell us what we cannot measure</h4><p style="color:var(--muted)">Not measured: ' + fit.not_measured.map(esc).join(', ') + '. Enter what you need; it is labelled as declared.</p>' +
+  '<form id="evalForm" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">' +
+  ['seats', 'retention_days', 'mcp_servers', 'workspaces'].map(n => '<label>' + n.replace('_', ' ') + '<input name="' + n + '" type="number" min="0" value="' + esc(dv[n] || '') + '"></label>').join('') +
+  '<label><input name="sso" type="checkbox"' + (dv.sso ? ' checked' : '') + '> needs SSO/RBAC</label>' +
+  '<label><input name="contractual_sla" type="checkbox"' + (dv.contractual_sla ? ' checked' : '') + '> needs contractual SLA</label>' +
+  '<button type="submit">Update plan fit</button></form>' +
+  '<p style="color:var(--muted);margin-top:14px">Prices: Free $0, Professional ' + esc(data.prices.starter) + ', Enterprise ' + esc(data.prices.full) +
+  '. This page changes nothing on your account. <a href="/pricing.html">Compare plans</a></p></div>';
+ document.getElementById('evalForm').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const f = new FormData(ev.target), out = {};
+  ['seats', 'retention_days', 'mcp_servers', 'workspaces'].forEach(n => { if (f.get(n)) out[n] = f.get(n); });
+  ['sso', 'contractual_sla'].forEach(n => { if (f.get(n)) out[n] = true; });
+  loadEvalView(out);
+ });
+}
+
+// ---------------- Tabs ----------------
+
+const VIEW_LOADERS = {
+ homeView: loadHomeView,
+ historyView: loadHistoryView,
+ evalView: loadEvalView,
+ snippetsView: loadSnippetsView,
+ learnView: loadLearnView,
+ huggingFaceView: renderHuggingFaceView, // NEW
+ promptLabView: () => {},
+};
+
+function switchTab(viewId) {
+ document.querySelectorAll('.tabbar .tab').forEach(b => b.classList.toggle('active', b.dataset.view === viewId));
+ document.querySelectorAll('#shell > .view').forEach(v => v.classList.toggle('active', v.id === viewId));
+ if (VIEW_LOADERS[viewId]) VIEW_LOADERS[viewId]();
+}
+
+// ... existing code ...
+
+function renderHuggingFaceView() {
+  const mainArea = document.getElementById('huggingFaceView');
+  mainArea.innerHTML = `
+    <div style="padding:20px;">
+      <h3>Hugging Face Model Explorer</h3>
+      <p>Browse real, live model metadata from the Hugging Face Hub API.</p>
+      <input id="hfSearch" type="text" placeholder="Search models (e.g. llama, whisper, stable-diffusion)..."
+          style="width:100%;max-width:480px;padding:8px 12px;margin-bottom:16px;border-radius:6px;border:1px solid #ccc;">
+      <div id="hfResults">Loading...</div>
+    </div>
+  `;
+  const search = document.getElementById('hfSearch');
+  let debounceTimer;
+  const load = () => loadHfModels(search.value.trim());
+  search.addEventListener('input', () => { clearTimeout(debounceTimer); debounceTimer = setTimeout(load, 350); });
+  load();
+}
+
+async function loadHfModels(query) {
+  const results = document.getElementById('hfResults');
+  results.innerHTML = 'Loading...';
+  try {
+    const url = '/api/hf/models?limit=20' + (query ? '&search=' + encodeURIComponent(query) : '');
+    const resp = await fetch(url);
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    const models = await resp.json();
+    if (!models.length) {
+      results.innerHTML = '<p>No models found.</p>';
+      return;
+    }
+    results.innerHTML = '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;">' +
+      models.map(m => `
+        <a href="${m.url}" target="_blank" rel="noopener" style="display:block;padding:14px;border:1px solid #ddd;border-radius:8px;text-decoration:none;color:inherit;">
+          <div style="font-weight:600;word-break:break-all;">${escapeHtml(m.id || '')}</div>
+          <div style="font-size:12px;color:#666;margin-top:4px;">${escapeHtml(m.pipeline_tag || 'unspecified task')}</div>
+          <div style="font-size:12px;color:#666;margin-top:4px;">&#8595; ${Number(m.downloads || 0).toLocaleString()} &nbsp; &#9829; ${Number(m.likes || 0).toLocaleString()}</div>
+          <div style="margin-top:8px;">${(m.tags || []).map(t => `<span style="display:inline-block;font-size:11px;background:#f0f0f0;border-radius:10px;padding:2px 8px;margin:2px;">${escapeHtml(t)}</span>`).join('')}</div>
+        </a>
+      `).join('') + '</div>';
+  } catch (e) {
+    results.innerHTML = '<p style="color:#c0392b;">Could not load models: ' + escapeHtml(String(e.message || e)) + '</p>';
+  }
+}
+
+function escapeHtml(s) {
+  const d = document.createElement('div');
+  d.textContent = s;
+  return d.innerHTML;
+}
+
+function initTabs() {
+ document.querySelectorAll('.tabbar .tab').forEach(b => {
+  b.addEventListener('click', () => switchTab(b.dataset.view));
+ });
+}
+
+function goToService(slug) {
+ switchTab('mainArea');
+ const meta = catalog.find(s => s.slug === slug);
+ if (meta) selectService(slug, !(account.tier === 'full' || meta.starter));
+}
+
+document.getElementById('gateSubmit').addEventListener('click', async () => {
+ const key = document.getElementById('keyInput').value.trim();
+ if (!key) { showGate('Enter a key first.'); return; }
+ await signIn(key);
+});
+document.getElementById('keyInput').addEventListener('keydown', (e) => {
+ if (e.key === 'Enter') document.getElementById('gateSubmit').click();
+});
+document.getElementById('signOut').addEventListener('click', () => {
+ localStorage.removeItem(STORAGE_KEY);
+ location.href = '/dashboard';
+});
+
+// ---------------- Sidebar / catalog ----------------
+
+// Hand-built, real UI. Every other service falls back to the generic
+// API explorer below, driven by that service's own openapi.json --
+// every one of the 63 services is usable from here, not just these six.
+const CUSTOM_TOOLS = {
+ 'legal-auditor': { label: 'Legal & Compliance Review', render: renderLegalAuditor },
+ 'compliance-engine': { label: 'Compliance Rules', render: renderComplianceEngine },
+ 'bias-detector': { label: 'Bias Detector', render: renderBiasDetector },
+ 'knowledge-graph': { label: 'Knowledge Graph', render: renderKnowledgeGraph },
+ 'observability': { label: 'Observability', render: renderObservability },
+ 'blizzard-governance': { label: 'Governance', render: renderGovernance },
+ 'guardian-scorecard': { label: 'Guardian Agent Scorecard', render: renderGuardianScorecard },
+ 'content-provenance': { label: 'Content Provenance', render: renderContentProvenance },
+ 'agent-id': { label: 'Agent Identity Tokens', render: renderAgentId },
+ 'rag-verifier': { label: 'RAG Response Verifier', render: renderRagVerifier },
+ 'experimentation-notebook': { label: 'A/B Test Analyzer', render: renderExperimentationNotebook },
+ 'agent-debugger': { label: 'Agent Session Debugger', render: renderAgentDebugger },
+};
+
+async function loadCatalogAndSidebar() {
+ const res = await fetch('/catalog');
+ const data = await res.json();
+ catalog = data.services;
+ const included = catalog.filter(s => account.tier === 'full' || s.starter);
+ const locked = catalog.filter(s => !(account.tier === 'full' || s.starter));
+
+ SIDEBAR.innerHTML = '';
+ SIDEBAR.appendChild(sidebarGroup('Your services', included, false));
+ if (locked.length) SIDEBAR.appendChild(sidebarGroup('Full plan only', locked, true));
+ SIDEBAR.appendChild(fieldGuideSidebarGroup());
+
+ const requested = qs('service');
+ const requestedMeta = requested && catalog.find(s => s.slug === requested);
+ const target = requestedMeta || included[0];
+ if (target) selectService(target.slug, !(account.tier === 'full' || target.starter));
+}
+
+function sidebarGroup(label, services, locked) {
+ const wrap = document.createElement('div');
+ const h = document.createElement('div');
+ h.className = 'group-label';
+ h.textContent = label;
+ wrap.appendChild(h);
+ for (const s of services) {
+  const b = document.createElement('button');
+  b.className = 'svc';
+  b.dataset.slug = s.slug;
+  b.innerHTML = `<span class="name">${esc(s.slug.replace(/-/g, ' '))}</span>` +
+   (locked ? '<span class="pill locked">Locked</span>' : (s.starter ? '' : '<span class="pill starter" style="background:rgba(255,209,102,.15);color:var(--price)">Full</span>'));
+  b.addEventListener('click', () => selectService(s.slug, locked));
+  wrap.appendChild(b);
+ }
+ return wrap;
+}
+
+// ---------------- Field guide ----------------
+
+const FIELD_GUIDE = [
+ {
+  title: 'Guardian Agents are now a named market category',
+  body: 'Gartner’s first Market Guide for Guardian Agents (Feb 2026) names three mandatory capabilities for supervising AI agents in production: visibility, continuous assurance, and runtime enforcement. This gateway is built around all three -- it’s not a marketing label applied after the fact.',
+  src: 'Source: Gartner Guardian Agent Market Guide, Feb 2026.',
+ },
+ {
+  title: 'Agent identity is getting a real standard',
+  body: 'NIST’s NCCoE named OAuth2.1/SPIFFE-shaped candidate standards for agent identity in Feb 2026: who authorized which agent to do what, verifiable without a round trip. The agent-id service in your sidebar implements this pattern now.',
+  src: 'Try it: select agent-id in the sidebar and mint a delegation token.',
+ },
+ {
+  title: 'EU AI Act Article 50 lands before the headline deadline',
+  body: 'Most coverage focuses on the Aug 2026 high-risk-system deadline, but Article 50’s AI-generated-content transparency obligation applies from Dec 2, 2026 -- sooner, and easy to miss if you’re only tracking the high-risk timeline.',
+  src: 'content-provenance issues/verifies Article 50 disclosure labels -- honestly scoped to not claim unlabeled-content detection.',
+ },
+ {
+  title: 'Fail-closed is a design decision, not a default',
+  body: 'Most gateways fail open when a dependency (billing, auth) is unreachable, because it’s easier to build. This gateway fails closed instead -- if it can’t verify your subscription, the request is rejected, not silently allowed through.',
+  src: 'Verified with a real test: kill billing-service and any call here still 402s, it doesn’t pass through.',
+ },
+ {
+  title: 'A real EU AI Act classifier is a rules engine, not a model call',
+  body: 'legal-auditor’s risk-tier classifier is deterministic flag-matching against Article 5 / Annex III / Article 50 -- same input always produces the same output, which is the bar a compliance screening aid actually needs to clear.',
+  src: 'Try it free, no key: mcpgate.online’s sibling console has the same classifier open at /free/eu-ai-act/classify.',
+ },
+ {
+  title: 'See how your own MCP server scores, in public',
+  body: 'The MCP Trust Leaderboard runs the same probe suite and marker-based grading behind every ProbeGate call against tools submitted by other engineers -- self-reported ownership, mechanically graded results, nothing curated. Submit your own in a couple minutes.',
+  src: 'probegate.mcpgate.online/leaderboard',
+ },
+];
+
+function fieldGuideSidebarGroup() {
+ const wrap = document.createElement('div');
+ const h = document.createElement('div');
+ h.className = 'group-label';
+ h.textContent = 'Learn';
+ wrap.appendChild(h);
+ const b = document.createElement('button');
+ b.className = 'svc';
+ b.dataset.slug = '__fieldguide__';
+ b.innerHTML = '<span class="name">AI engineering field guide</span>';
+ b.addEventListener('click', selectFieldGuide);
+ wrap.appendChild(b);
+ return wrap;
+}
+
+function selectFieldGuide() {
+ document.querySelectorAll('#sidebar button.svc').forEach(b => b.classList.toggle('active', b.dataset.slug === '__fieldguide__'));
+ CONTENT.innerHTML = '';
+ const h2 = document.createElement('h2');
+ h2.textContent = 'AI engineering field guide';
+ const desc = document.createElement('p');
+ desc.className = 'desc';
+ desc.textContent = 'Short, sourced notes on what’s actually shipping in agent security/governance right now -- not trend-report guessing about 2027.';
+ CONTENT.appendChild(h2);
+ CONTENT.appendChild(desc);
+ const panel = document.createElement('div');
+ panel.className = 'panel';
+ panel.innerHTML = FIELD_GUIDE.map(item => `
+  <div style="background:var(--panel-2);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin-bottom:14px">
+   <h3 style="margin:0 0 6px;font-size:0.95rem">${esc(item.title)}</h3>
+   <p style="margin:0;color:var(--muted);font-size:0.85rem">${esc(item.body)}</p>
+   <span style="display:block;margin-top:8px;font-size:0.76rem;color:var(--muted)">${esc(item.src)}</span>
+  </div>
+ `).join('');
+ CONTENT.appendChild(panel);
+}
+
+async function selectService(slug, locked) {
+ document.querySelectorAll('#sidebar button.svc').forEach(b => b.classList.toggle('active', b.dataset.slug === slug));
+ const meta = catalog.find(s => s.slug === slug) || { slug, description: '' };
+ CONTENT.innerHTML = '';
+ const h2 = document.createElement('h2');
+ h2.textContent = (CUSTOM_TOOLS[slug] ? CUSTOM_TOOLS[slug].label : slug.replace(/-/g, ' '));
+ const desc = document.createElement('p');
+ desc.className = 'desc';
+ desc.textContent = meta.description;
+ CONTENT.appendChild(h2);
+ CONTENT.appendChild(desc);
+
+ if (locked) {
+  const box = document.createElement('div');
+  box.className = 'upgrade-note';
+  box.innerHTML = '<p style="margin:0;color:var(--muted)">This tool is not included in your current plan. ' +
+   'See <a href="/pricing.html">what each plan includes</a>. Every new account starts with 30 days of full Enterprise limits.</p>';
+  CONTENT.appendChild(box);
+  return;
+ }
+
+ const panel = document.createElement('div');
+ panel.className = 'panel';
+ CONTENT.appendChild(panel);
+
+ if (CUSTOM_TOOLS[slug]) {
+  CUSTOM_TOOLS[slug].render(panel);
+ } else {
+  renderExplorer(panel, slug);
+ }
+}
+
+function resultBlock(container) {
+ const box = document.createElement('div');
+ box.className = 'result';
+ box.innerHTML = `<div class="status-line" style="display:none"></div><pre style="display:none"></pre>`;
+ container.appendChild(box);
+ return {
+  show(res) {
+   const statusLine = box.querySelector('.status-line');
+   const pre = box.querySelector('pre');
+   statusLine.style.display = 'block';
+   statusLine.textContent = (res.ok ? 'OK' : 'Error') + ' -- HTTP ' + res.status;
+   statusLine.style.color = res.ok ? 'var(--accent2)' : 'var(--danger)';
+   pre.style.display = 'block';
+   pre.textContent = typeof res.data === 'string' ? res.data : JSON.stringify(res.data, null, 2);
+  },
+ };
+}
+
+// ---------------- Legal & Compliance ----------------
+
+function renderLegalAuditor(root) {
+ root.innerHTML = `
+  <label>Document text</label>
+  <textarea id="la-text" rows="6" placeholder="Paste a contract, policy, or clause to check...">This agreement is governed by the laws of Delaware. The parties waive all rights to arbitration.</textarea>
+  <div class="row">
+   <div><label for="la-juris">Jurisdiction</label><input type="text" id="la-juris" value="US"></div>
+   <div><label>Document ID (optional)</label><input type="text" id="la-id" placeholder="auto-generated"></div>
+  </div>
+  <button id="la-run" style="margin-top:16px">Run compliance check</button>
+ `;
+ const out = resultBlock(root);
+ root.querySelector('#la-run').addEventListener('click', async () => {
+  const btn = root.querySelector('#la-run');
+  btn.disabled = true; btn.textContent = 'Checking...';
+  const docId = root.querySelector('#la-id').value.trim() || ('doc-' + Date.now());
+  const res = await callService('legal-auditor', '/compliance/check', {
+   query: { document_id: docId, jurisdiction: root.querySelector('#la-juris').value.trim() || 'global',
+        document_text: root.querySelector('#la-text').value },
+  });
+  out.show(res);
+  btn.disabled = false; btn.textContent = 'Run compliance check';
+ });
+}
+
+// ---------------- Compliance Rules ----------------
+
+function renderComplianceEngine(root) {
+ root.innerHTML = `
+  <div id="ce-rules" style="margin-bottom:22px"><em style="color:var(--muted)">Loading rules...</em></div>
+  <label>Text to evaluate</label>
+  <textarea id="ce-text" rows="5" placeholder="Paste text to check against your rules..."></textarea>
+  <button id="ce-run" style="margin-top:12px">Evaluate</button>
+  <details style="margin-top:24px">
+   <summary style="cursor:pointer;color:var(--muted);font-size:0.85rem">+ Add a custom rule</summary>
+   <div style="margin-top:12px">
+    <label for="ce-r-name">Name</label><input type="text" id="ce-r-name">
+    <label for="ce-r-desc">Description</label><input type="text" id="ce-r-desc">
+    <label for="ce-r-pattern">Pattern (regex or keyword)</label><input type="text" id="ce-r-pattern">
+    <div class="row">
+     <div><label for="ce-r-sev">Severity</label>
+      <select id="ce-r-sev"><option>low</option><option selected>medium</option><option>high</option></select>
+     </div>
+     <div><label for="ce-r-mode">Mode</label>
+      <select id="ce-r-mode"><option selected>forbidden</option><option>required</option></select>
+     </div>
+    </div>
+    <button class="secondary" id="ce-r-add" style="margin-top:12px">Add rule</button>
+   </div>
+  </details>
+ `;
+ const out = resultBlock(root);
+
+ async function loadRules() {
+  const res = await callService('compliance-engine', '/rules');
+  const box = root.querySelector('#ce-rules');
+  const rules = (res.data && res.data.rules) || [];
+  if (!res.ok || !rules.length) {
+   box.innerHTML = '<em style="color:var(--muted)">No rules yet -- add one below, or evaluate against the defaults.</em>';
+   return;
+  }
+  box.innerHTML = '<table class="simple"><thead><tr><th>Name</th><th>Severity</th><th>Mode</th></tr></thead><tbody>' +
+   rules.map(r => `<tr><td>${esc(r.name || r.id || '')}</td><td>${esc(r.severity||'')}</td><td>${esc(r.mode||'')}</td></tr>`).join('') +
+   '</tbody></table>';
+ }
+ loadRules();
+
+ root.querySelector('#ce-run').addEventListener('click', async () => {
+  const res = await callService('compliance-engine', '/evaluate', {
+   method: 'POST', query: { text: root.querySelector('#ce-text').value },
+  });
+  out.show(res);
+ });
+ root.querySelector('#ce-r-add').addEventListener('click', async () => {
+  const res = await callService('compliance-engine', '/add_rule', {
+   method: 'POST',
+   query: {
+    name: root.querySelector('#ce-r-name').value,
+    description: root.querySelector('#ce-r-desc').value,
+    pattern: root.querySelector('#ce-r-pattern').value,
+    severity: root.querySelector('#ce-r-sev').value,
+    mode: root.querySelector('#ce-r-mode').value,
+   },
+  });
+  out.show(res);
+  if (res.ok) loadRules();
+ });
+}
+
+// ---------------- Bias Detector ----------------
+
+const BIAS_EXAMPLE = [
+ { applicant: 'a1', gender: 'female', approved: false },
+ { applicant: 'a2', gender: 'male', approved: true },
+ { applicant: 'a3', gender: 'female', approved: false },
+ { applicant: 'a4', gender: 'male', approved: true },
+ { applicant: 'a5', gender: 'female', approved: true },
+];
+
+function renderBiasDetector(root) {
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   Checks a dataset of records for outcome disparities between a protected group and everyone else.
+   The example below is pre-filled -- press Run to see it work, then edit the fields for your own data.
+  </p>
+  <label for="bd-records">Records (JSON array of objects)</label>
+  <textarea id="bd-records" rows="7">${esc(JSON.stringify(BIAS_EXAMPLE, null, 2))}</textarea>
+  <div class="row">
+   <div><label for="bd-attr">Protected attribute (field name)</label><input type="text" id="bd-attr" value="gender"></div>
+   <div><label for="bd-outcome">Outcome field</label><input type="text" id="bd-outcome" value="approved"></div>
+  </div>
+  <div class="row">
+   <div><label for="bd-unpriv">Unprivileged value</label><input type="text" id="bd-unpriv" value="female"></div>
+   <div><label for="bd-priv">Privileged value</label><input type="text" id="bd-priv" value="male"></div>
+  </div>
+  <label style="display:flex;align-items:center;gap:8px;margin-top:14px">
+   <input type="checkbox" id="bd-favorable" checked style="width:auto"> "Favorable outcome" means the outcome field is true
+  </label>
+  <button id="bd-run" style="margin-top:14px">Run bias analysis</button>
+ `;
+ const out = resultBlock(root);
+ root.querySelector('#bd-run').addEventListener('click', async () => {
+  let records;
+  try { records = JSON.parse(root.querySelector('#bd-records').value); }
+  catch (e) { out.show({ ok: false, status: 0, data: 'Records must be valid JSON: ' + e.message }); return; }
+  const res = await callService('bias-detector', '/analyze', {
+   method: 'POST',
+   json: {
+    records,
+    protected_attribute: root.querySelector('#bd-attr').value,
+    unprivileged_value: root.querySelector('#bd-unpriv').value,
+    privileged_value: root.querySelector('#bd-priv').value,
+    outcome_field: root.querySelector('#bd-outcome').value,
+    favorable_outcome: root.querySelector('#bd-favorable').checked,
+   },
+  });
+  out.show(res);
+ });
+}
+
+// ---------------- Knowledge Graph ----------------
+
+function renderKnowledgeGraph(root) {
+ root.innerHTML = `
+  <h3 style="font-size:0.95rem">Add a fact</h3>
+  <div class="row">
+   <div><label>Type</label><input type="text" id="kg-type" placeholder="e.g. person, product, policy"></div>
+   <div><label>Name</label><input type="text" id="kg-name" placeholder="e.g. Acme Corp"></div>
+  </div>
+  <button id="kg-add" class="secondary" style="margin-top:12px">Add entity</button>
+  <div id="kg-add-result"></div>
+
+  <h3 style="font-size:0.95rem;margin-top:28px">Connect two facts</h3>
+  <div class="row">
+   <div><label for="kg-from">From ID</label><input type="text" id="kg-from"></div>
+   <div><label>Relation</label><input type="text" id="kg-rel" placeholder="e.g. owns, employs"></div>
+   <div><label for="kg-to">To ID</label><input type="text" id="kg-to"></div>
+  </div>
+  <button id="kg-connect" class="secondary" style="margin-top:12px">Connect</button>
+  <div id="kg-connect-result"></div>
+
+  <h3 style="font-size:0.95rem;margin-top:28px">Explore</h3>
+  <div class="row">
+   <div><label>Entity type</label><input type="text" id="kg-filter" placeholder="e.g. company"></div>
+  </div>
+  <button id="kg-list" class="secondary" style="margin-top:12px">List entities of this type</button>
+ `;
+ const addOut = resultBlock(root.querySelector('#kg-add-result'));
+ const connectOut = resultBlock(root.querySelector('#kg-connect-result'));
+ const listOut = resultBlock(root);
+
+ root.querySelector('#kg-add').addEventListener('click', async () => {
+  const res = await callService('knowledge-graph', '/entities', {
+   method: 'POST',
+   query: { entity_type: root.querySelector('#kg-type').value, name: root.querySelector('#kg-name').value },
+  });
+  addOut.show(res);
+ });
+ root.querySelector('#kg-connect').addEventListener('click', async () => {
+  const res = await callService('knowledge-graph', '/relationships', {
+   method: 'POST',
+   query: {
+    from_id: root.querySelector('#kg-from').value,
+    to_id: root.querySelector('#kg-to').value,
+    relation_type: root.querySelector('#kg-rel').value,
+   },
+  });
+  connectOut.show(res);
+ });
+ root.querySelector('#kg-list').addEventListener('click', async () => {
+  const type = root.querySelector('#kg-filter').value.trim();
+  if (!type) { listOut.show({ ok: false, status: 0, data: 'Entity type is required.' }); return; }
+  const res = await callService('knowledge-graph', '/entities', { query: { entity_type: type } });
+  listOut.show(res);
+ });
+}
+
+// ---------------- Observability ----------------
+
+function renderObservability(root) {
+ root.innerHTML = `<button id="obs-refresh" class="secondary">Refresh</button><div id="obs-stats" class="stat-grid"></div><div id="obs-raw"></div>`;
+ const raw = resultBlock(root.querySelector('#obs-raw'));
+
+ async function load() {
+  const res = await callService('observability', '/dashboard');
+  const stats = root.querySelector('#obs-stats');
+  stats.innerHTML = '';
+  if (res.ok && res.data && typeof res.data === 'object') {
+   for (const [k, v] of Object.entries(res.data)) {
+    if (typeof v === 'object') continue;
+    const tile = document.createElement('div');
+    tile.className = 'stat-tile';
+    tile.innerHTML = `<div class="v">${esc(String(v))}</div><div class="k">${esc(k.replace(/_/g, ' '))}</div>`;
+    stats.appendChild(tile);
+   }
+  }
+  raw.show(res);
+ }
+ root.querySelector('#obs-refresh').addEventListener('click', load);
+ load();
+}
+
+// ---------------- Governance ----------------
+
+function renderGovernance(root) {
+ root.innerHTML = `
+  <div id="gov-status" style="color:var(--muted);font-size:0.85rem;margin-bottom:16px">Getting your governance identity...</div>
+  <h3 style="font-size:0.95rem">Proposals</h3>
+  <div id="gov-list"><em style="color:var(--muted)">Loading...</em></div>
+
+  <h3 style="font-size:0.95rem;margin-top:26px">New proposal</h3>
+  <label for="gov-title">Title</label><input type="text" id="gov-title">
+  <label for="gov-desc">Description</label><textarea id="gov-desc" rows="3"></textarea>
+  <label for="gov-domain">Domain</label><input type="text" id="gov-domain" value="ai-governance">
+  <button id="gov-create" style="margin-top:12px">Create proposal</button>
+  <div id="gov-create-result"></div>
+
+  <h3 style="font-size:0.95rem;margin-top:26px">Vote</h3>
+  <div class="row">
+   <div><label for="gov-vote-id">Proposal ID</label><input type="text" id="gov-vote-id"></div>
+   <div><label for="gov-vote-choice">Vote</label><select id="gov-vote-choice"><option value="for">For</option><option value="against">Against</option></select></div>
+  </div>
+  <button id="gov-vote" style="margin-top:12px">Cast vote</button>
+  <div id="gov-vote-result"></div>
+ `;
+ const createOut = resultBlock(root.querySelector('#gov-create-result'));
+ const voteOut = resultBlock(root.querySelector('#gov-vote-result'));
+
+ async function ensureToken() {
+  if (governanceToken) return governanceToken;
+  // /governance/token is mounted at the gateway root, not under a service
+  // slug (it bridges platform-level auth to blizzard-governance's own
+  // per-user JWT), so this bypasses callService and hits it directly.
+  const direct = await fetch('/governance/token', {
+   method: 'POST',
+   headers: { 'X-API-Key': apiKey, 'Content-Type': 'application/json' },
+   body: JSON.stringify({ user_id: account.email || apiKey, roles: ['member'] }),
+  });
+  const data = await direct.json().catch(() => ({}));
+  if (direct.ok && data.token) {
+   governanceToken = data.token;
+   root.querySelector('#gov-status').textContent = 'Signed in to governance as ' + (account.email || 'you') + '.';
+  } else {
+   root.querySelector('#gov-status').textContent = 'Could not establish a governance identity -- proposals are viewable, but creating/voting will fail.';
+  }
+  return governanceToken;
+ }
+
+ async function loadProposals() {
+  const res = await callService('blizzard-governance', '/proposals');
+  const list = root.querySelector('#gov-list');
+  const proposals = (res.data && res.data.proposals) || [];
+  if (!res.ok || !proposals.length) {
+   list.innerHTML = '<em style="color:var(--muted)">No proposals yet.</em>';
+   return;
+  }
+  list.innerHTML = '<table class="simple"><thead><tr><th>ID</th><th>Title</th><th>Status</th><th>Domain</th></tr></thead><tbody>' +
+   proposals.map(p => `<tr><td style="font-family:ui-monospace,monospace;font-size:0.78rem">${esc(p.id)}</td><td>${esc(p.title)}</td><td>${esc(p.status)}</td><td>${esc(p.domain)}</td></tr>`).join('') +
+   '</tbody></table>';
+ }
+
+ ensureToken();
+ loadProposals();
+
+ root.querySelector('#gov-create').addEventListener('click', async () => {
+  const token = await ensureToken();
+  const res = await callService('blizzard-governance', '/proposals', {
+   method: 'POST', bearer: token,
+   json: {
+    title: root.querySelector('#gov-title').value,
+    description: root.querySelector('#gov-desc').value,
+    domain: root.querySelector('#gov-domain').value,
+    proposer_id: account.email || apiKey,
+   },
+  });
+  createOut.show(res);
+  if (res.ok) loadProposals();
+ });
+ root.querySelector('#gov-vote').addEventListener('click', async () => {
+  const token = await ensureToken();
+  const id = root.querySelector('#gov-vote-id').value.trim();
+  const res = await callService('blizzard-governance', '/proposals/' + encodeURIComponent(id) + '/vote', {
+   method: 'POST', bearer: token,
+   json: { voter_id: account.email || apiKey, vote: root.querySelector('#gov-vote-choice').value },
+  });
+  voteOut.show(res);
+ });
+}
+
+// ---------------- Guardian Agent Scorecard ----------------
+
+const GUARDIAN_FLAGS = [
+ ['logs_every_agent_action', 'Logs every agent action'],
+ ['per_agent_identity_tracking', 'Per-agent identity tracking (not a shared credential)'],
+ ['centralized_audit_trail', 'Centralized audit trail'],
+ ['real_time_dashboard', 'Real-time activity dashboard'],
+ ['periodic_policy_reevaluation', 'Periodic policy re-evaluation'],
+ ['automated_drift_detection', 'Automated drift detection'],
+ ['automated_red_team_testing', 'Automated red-team testing'],
+ ['incident_response_plan', 'Documented incident response plan'],
+ ['fail_closed_on_auth_failure', 'Fails closed on auth/billing fault'],
+ ['real_time_revocation', 'Real-time access revocation'],
+ ['per_call_authorization', 'Per-call authorization (not just per-session)'],
+ ['sandboxed_execution', 'Sandboxed tool/action execution'],
+];
+
+function renderGuardianScorecard(root) {
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   Check what your own agent setup actually has in place. Scored against Gartner's Guardian Agent
+   capabilities (visibility, continuous assurance, runtime enforcement) -- a real score from your
+   answers, not a model guess.
+  </p>
+  <div id="gs-checks" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:6px;margin:14px 0"></div>
+  <button id="gs-run">Score my setup</button>
+ `;
+ root.querySelector('#gs-checks').innerHTML = GUARDIAN_FLAGS.map(([key, label]) =>
+  `<label style="display:flex;align-items:flex-start;gap:8px;margin:0"><input type="checkbox" data-flag="${key}" style="width:auto;margin-top:3px"> ${esc(label)}</label>`
+ ).join('');
+ const out = resultBlock(root);
+ root.querySelector('#gs-run').addEventListener('click', async () => {
+  const body = {};
+  root.querySelectorAll('#gs-checks input[type=checkbox]').forEach(cb => { body[cb.dataset.flag] = cb.checked; });
+  const res = await callService('guardian-scorecard', '/v1/score', { method: 'POST', json: body });
+  out.show(res);
+ });
+}
+
+// ---------------- Content Provenance ----------------
+
+function renderContentProvenance(root) {
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   Issue a signed disclosure manifest for AI-generated content (EU AI Act Article 50), then verify it
+   round-trips against the original content.
+  </p>
+  <label for="cp-content">Content</label>
+  <textarea id="cp-content" rows="4">This paragraph was written by a language model as a demo.</textarea>
+  <div class="row">
+   <div><label for="cp-generator">Generator (your app/product name)</label><input type="text" id="cp-generator" value="my-app"></div>
+   <div><label for="cp-model">Model</label><input type="text" id="cp-model" value="my-model-v1"></div>
+  </div>
+  <button id="cp-issue" style="margin-top:14px">Issue manifest</button>
+  <div id="cp-issue-result"></div>
+  <div id="cp-verify-block" style="display:none;margin-top:20px;padding-top:16px;border-top:1px solid var(--border)">
+   <label for="cp-manifest">Manifest (auto-filled from above)</label>
+   <textarea id="cp-manifest" rows="3" readonly></textarea>
+   <button id="cp-verify" class="secondary" style="margin-top:10px">Verify this manifest</button>
+   <div id="cp-verify-result"></div>
+  </div>
+ `;
+ const issueOut = resultBlock(root.querySelector('#cp-issue-result'));
+ const verifyOut = resultBlock(root.querySelector('#cp-verify-result'));
+ let lastContent = '';
+ root.querySelector('#cp-issue').addEventListener('click', async () => {
+  lastContent = root.querySelector('#cp-content').value;
+  const res = await callService('content-provenance', '/v1/manifests', {
+   method: 'POST',
+   json: { content: lastContent, generator: root.querySelector('#cp-generator').value, model: root.querySelector('#cp-model').value },
+  });
+  issueOut.show(res);
+  if (res.ok && res.data && res.data.manifest) {
+   root.querySelector('#cp-manifest').value = res.data.manifest;
+   root.querySelector('#cp-verify-block').style.display = 'block';
+  }
+ });
+ root.querySelector('#cp-verify').addEventListener('click', async () => {
+  const res = await callService('content-provenance', '/v1/manifests/verify', {
+   method: 'POST',
+   json: { manifest: root.querySelector('#cp-manifest').value, content: lastContent },
+  });
+  verifyOut.show(res);
+ });
+}
+
+// ---------------- Agent Identity (agent-id) ----------------
+
+function renderAgentId(root) {
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   Mint a signed, short-lived delegation token for an agent, then verify it -- the OAuth2.1/SPIFFE-shaped
+   pattern NIST's NCCoE named for agent identity.
+  </p>
+  <div class="row">
+   <div><label for="aid-principal">Principal (who is authorizing)</label><input type="text" id="aid-principal" value="user-123"></div>
+   <div><label for="aid-agent">Agent ID</label><input type="text" id="aid-agent" value="agent-abc"></div>
+  </div>
+  <label for="aid-scopes">Scopes (comma-separated)</label>
+  <input type="text" id="aid-scopes" value="read:files, write:tickets">
+  <button id="aid-mint" style="margin-top:14px">Mint token</button>
+  <div id="aid-mint-result"></div>
+  <div id="aid-verify-block" style="display:none;margin-top:20px;padding-top:16px;border-top:1px solid var(--border)">
+   <label for="aid-token">Token (auto-filled from above)</label>
+   <textarea id="aid-token" rows="3" readonly></textarea>
+   <button id="aid-verify" class="secondary" style="margin-top:10px">Verify this token</button>
+   <div id="aid-verify-result"></div>
+  </div>
+ `;
+ const mintOut = resultBlock(root.querySelector('#aid-mint-result'));
+ const verifyOut = resultBlock(root.querySelector('#aid-verify-result'));
+ root.querySelector('#aid-mint').addEventListener('click', async () => {
+  const scopes = root.querySelector('#aid-scopes').value.split(',').map(s => s.trim()).filter(Boolean);
+  const res = await callService('agent-id', '/v1/tokens', {
+   method: 'POST',
+   json: { principal: root.querySelector('#aid-principal').value, agent_id: root.querySelector('#aid-agent').value, scopes },
+  });
+  mintOut.show(res);
+  if (res.ok && res.data && res.data.token) {
+   root.querySelector('#aid-token').value = res.data.token;
+   root.querySelector('#aid-verify-block').style.display = 'block';
+  }
+ });
+ root.querySelector('#aid-verify').addEventListener('click', async () => {
+  const res = await callService('agent-id', '/v1/tokens/verify', {
+   method: 'POST',
+   json: { token: root.querySelector('#aid-token').value },
+  });
+  verifyOut.show(res);
+ });
+}
+
+// ---------------- RAG Verifier ----------------
+
+function renderRagVerifier(root) {
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   Checks a RAG response for source hygiene and completeness -- the example is pre-filled to show a
+   response that gets flagged, edit it to test your own.
+  </p>
+  <label for="rv-content">Response content</label>
+  <textarea id="rv-content" rows="3">The Eiffel Tower is located in Paris, France.</textarea>
+  <label for="rv-source-type">Source type</label>
+  <input type="text" id="rv-source-type" value="web">
+  <label for="rv-sources">Sources (comma-separated source IDs)</label>
+  <input type="text" id="rv-sources" value="wikipedia">
+  <button id="rv-run" style="margin-top:14px">Verify response</button>
+ `;
+ const out = resultBlock(root);
+ root.querySelector('#rv-run').addEventListener('click', async () => {
+  const sources = root.querySelector('#rv-sources').value.split(',').map(s => s.trim()).filter(Boolean);
+  const res = await callService('rag-verifier', '/verify', {
+   method: 'POST',
+   json: { content: root.querySelector('#rv-content').value, source_type: root.querySelector('#rv-source-type').value, sources },
+  });
+  out.show(res);
+ });
+}
+
+// ---------------- Experimentation Notebook (A/B test analyzer) ----------------
+
+function renderExperimentationNotebook(root) {
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   Real two-proportion z-test significance testing -- the same math a stats-literate reviewer would
+   run by hand, not an approximation.
+  </p>
+  <label for="en-name">Experiment name</label>
+  <input type="text" id="en-name" value="checkout-button-color">
+  <div class="row">
+   <div><label for="en-c-conv">Control conversions</label><input type="number" id="en-c-conv" value="50"></div>
+   <div><label for="en-c-total">Control total</label><input type="number" id="en-c-total" value="1000"></div>
+  </div>
+  <div class="row">
+   <div><label for="en-t-conv">Treatment conversions</label><input type="number" id="en-t-conv" value="65"></div>
+   <div><label for="en-t-total">Treatment total</label><input type="number" id="en-t-total" value="1000"></div>
+  </div>
+  <button id="en-run" style="margin-top:14px">Analyze</button>
+ `;
+ const out = resultBlock(root);
+ root.querySelector('#en-run').addEventListener('click', async () => {
+  const res = await callService('experimentation-notebook', '/experiments/analyze', {
+   method: 'POST',
+   query: {
+    name: root.querySelector('#en-name').value,
+    control_conversions: root.querySelector('#en-c-conv').value,
+    control_total: root.querySelector('#en-c-total').value,
+    treatment_conversions: root.querySelector('#en-t-conv').value,
+    treatment_total: root.querySelector('#en-t-total').value,
+   },
+  });
+  out.show(res);
+ });
+}
+
+// ---------------- Agent Debugger ----------------
+
+function renderAgentDebugger(root) {
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   Register an agent, start a debug session, log a real action, then pull the session report -- the
+   full real workflow, not a mocked trace.
+  </p>
+  <label for="ad-agent">Agent ID</label>
+  <input type="text" id="ad-agent" value="agent-demo">
+  <button id="ad-register" class="secondary" style="margin-top:10px">1. Register agent</button>
+  <div id="ad-register-result"></div>
+  <div id="ad-session-block" style="display:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+   <button id="ad-start">2. Start debug session</button>
+   <div id="ad-start-result"></div>
+  </div>
+  <div id="ad-action-block" style="display:none;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+   <div class="row">
+    <div><label for="ad-action-type">Action type</label><input type="text" id="ad-action-type" value="tool_call"></div>
+    <div><label for="ad-duration">Duration (ms)</label><input type="number" id="ad-duration" value="120"></div>
+   </div>
+   <label for="ad-params">Parameters (JSON)</label>
+   <textarea id="ad-params" rows="3">{"tool": "search", "query": "example"}</textarea>
+   <button id="ad-log-action" class="secondary" style="margin-top:10px">3. Log this action</button>
+   <div id="ad-action-result"></div>
+   <button id="ad-end-report" style="margin-top:14px">4. End session &amp; get report</button>
+   <div id="ad-report-result"></div>
+  </div>
+ `;
+ let sessionId = null;
+ const registerOut = resultBlock(root.querySelector('#ad-register-result'));
+ const startOut = resultBlock(root.querySelector('#ad-start-result'));
+ const actionOut = resultBlock(root.querySelector('#ad-action-result'));
+ const reportOut = resultBlock(root.querySelector('#ad-report-result'));
+
+ root.querySelector('#ad-register').addEventListener('click', async () => {
+  const agentId = root.querySelector('#ad-agent').value;
+  const res = await callService('agent-debugger', '/agents/register', { method: 'POST', query: { agent_id: agentId }, json: {} });
+  registerOut.show(res);
+  if (res.ok) root.querySelector('#ad-session-block').style.display = 'block';
+ });
+ root.querySelector('#ad-start').addEventListener('click', async () => {
+  const agentId = root.querySelector('#ad-agent').value;
+  const res = await callService('agent-debugger', '/sessions/start', { method: 'POST', query: { agent_id: agentId, debug_level: 'verbose' } });
+  startOut.show(res);
+  if (res.ok && res.data && res.data.session_id) {
+   sessionId = res.data.session_id;
+   root.querySelector('#ad-action-block').style.display = 'block';
+  }
+ });
+ root.querySelector('#ad-log-action').addEventListener('click', async () => {
+  if (!sessionId) return;
+  let params;
+  try { params = JSON.parse(root.querySelector('#ad-params').value || '{}'); }
+  catch (e) { actionOut.show({ ok: false, status: 0, data: 'Parameters must be valid JSON: ' + e.message }); return; }
+  const res = await callService('agent-debugger', `/sessions/${sessionId}/actions`, {
+   method: 'POST',
+   json: {
+    agent_id: root.querySelector('#ad-agent').value,
+    action_type: root.querySelector('#ad-action-type').value,
+    parameters: params,
+    result: 'ok',
+    duration_ms: Number(root.querySelector('#ad-duration').value) || 0,
+   },
+  });
+  actionOut.show(res);
+ });
+ root.querySelector('#ad-end-report').addEventListener('click', async () => {
+  if (!sessionId) return;
+  await callService('agent-debugger', `/sessions/${sessionId}/end`, { method: 'POST' });
+  const res = await callService('agent-debugger', `/sessions/${sessionId}/report`, { method: 'GET' });
+  reportOut.show(res);
+ });
+}
+
+// ---------------- Generic API explorer (every non-custom service) ----------------
+
+async function renderExplorer(root, slug) {
+ root.innerHTML = '<em style="color:var(--muted)">Loading available operations...</em>';
+ let spec;
+ try {
+  const res = await fetch('/' + slug + '/openapi.json', { headers: { 'X-API-Key': apiKey } });
+  spec = await res.json();
+ } catch (e) {
+  root.innerHTML = '<p style="color:var(--danger)">Could not load this service\'s API description.</p>';
+  return;
+ }
+ const ops = [];
+ for (const [path, methods] of Object.entries(spec.paths || {})) {
+  if (/health|ready|metrics|^\/$/.test(path)) continue;
+  for (const [method, m] of Object.entries(methods)) {
+   if (!['get', 'post', 'put', 'patch', 'delete'].includes(method)) continue;
+   ops.push({ method: method.toUpperCase(), path, params: m.parameters || [], hasBody: !!m.requestBody, summary: m.summary || '' });
+  }
+ }
+ if (!ops.length) {
+  root.innerHTML = '<p style="color:var(--muted)">This service has no operations beyond health checks right now.</p>';
+  return;
+ }
+
+ root.innerHTML = `
+  <p style="color:var(--muted);font-size:0.85rem;margin-top:-10px">
+   This tool doesn't have a custom form yet, so here's every operation this service supports, read directly
+   from its own API description -- pick one, fill in the fields, and run it.
+  </p>
+  <div class="explorer-endpoints" id="exp-list"></div>
+  <div id="exp-form"></div>
+ `;
+ const list = root.querySelector('#exp-list');
+ const form = root.querySelector('#exp-form');
+
+ ops.forEach((op, i) => {
+  const b = document.createElement('button');
+  b.innerHTML = `<span class="m">${op.method}</span>${esc(op.path)}`;
+  b.addEventListener('click', () => {
+   list.querySelectorAll('button').forEach(x => x.classList.remove('active'));
+   b.classList.add('active');
+   renderOpForm(form, slug, op);
+  });
+  list.appendChild(b);
+  if (i === 0) { b.classList.add('active'); renderOpForm(form, slug, op); }
+ });
+}
+
+function renderOpForm(form, slug, op) {
+ const pathParams = [...op.path.matchAll(/\{([^}]+)\}/g)].map(m => m[1]);
+ const queryParams = op.params.filter(p => p.in === 'query');
+
+ let html = '';
+ if (op.summary) html += `<p style="color:var(--muted);font-size:0.85rem">${esc(op.summary)}</p>`;
+ for (const p of pathParams) {
+  html += `<label>${esc(p)} <span style="color:var(--danger)">*</span></label><input type="text" data-path="${esc(p)}" aria-label="${esc(p)}">`;
+ }
+ for (const p of queryParams) {
+  const required = op.params.find(x => x.name === p.name && x.required);
+  html += `<label>${esc(p.name)}${required ? ' <span style="color:var(--danger)">*</span>' : ' (optional)'}</label><input type="text" data-query="${esc(p.name)}" aria-label="${esc(p.name)}">`;
+ }
+ if (op.hasBody) {
+  html += `<label for="exp-body">Request body (JSON)</label><textarea rows="6" id="exp-body">{}</textarea>`;
+ }
+ html += `<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">` +
+  `<button id="exp-run">Run</button>` +
+  `<button id="exp-copy-curl" type="button" class="secondary">Copy as curl</button>` +
+  `<button id="exp-copy-python" type="button" class="secondary">Copy as Python</button>` +
+  `<button id="exp-save" type="button" class="secondary">Save snippet</button>` +
+  `</div>`;
+ form.innerHTML = html;
+
+ function resolveCall() {
+  let path = op.path;
+  for (const p of pathParams) {
+   const v = form.querySelector(`[data-path="${p}"]`).value;
+   path = path.replace('{' + p + '}', encodeURIComponent(v));
+  }
+  const query = {};
+  for (const p of queryParams) {
+   query[p.name] = form.querySelector(`[data-query="${p.name}"]`).value;
+  }
+  let json = null;
+  if (op.hasBody) {
+   json = JSON.parse(form.querySelector('#exp-body').value || '{}');
+  }
+  return { path, query, json };
+ }
+
+ function flashCopied(btn) {
+  const prev = btn.textContent;
+  btn.textContent = 'Copied';
+  setTimeout(() => { btn.textContent = prev; }, 1500);
+ }
+
+ const out = resultBlock(form);
+ form.querySelector('#exp-run').addEventListener('click', async () => {
+  let call;
+  try { call = resolveCall(); }
+  catch (e) { out.show({ ok: false, status: 0, data: 'Body must be valid JSON: ' + e.message }); return; }
+  const res = await callService(slug, call.path, { method: op.method, query: call.query, json: call.json });
+  out.show(res);
+ });
+ form.querySelector('#exp-copy-curl').addEventListener('click', (ev) => {
+  let call;
+  try { call = resolveCall(); }
+  catch (e) { out.show({ ok: false, status: 0, data: 'Body must be valid JSON: ' + e.message }); return; }
+  navigator.clipboard.writeText(buildCurlSnippet(slug, op.method, call.path, call.query, call.json))
+   .then(() => flashCopied(ev.currentTarget));
+ });
+ form.querySelector('#exp-copy-python').addEventListener('click', (ev) => {
+  let call;
+  try { call = resolveCall(); }
+  catch (e) { out.show({ ok: false, status: 0, data: 'Body must be valid JSON: ' + e.message }); return; }
+  navigator.clipboard.writeText(buildPythonSnippet(slug, op.method, call.path, call.query, call.json))
+   .then(() => flashCopied(ev.currentTarget));
+ });
+ form.querySelector('#exp-save').addEventListener('click', (ev) => {
+  let call;
+  try { call = resolveCall(); }
+  catch (e) { out.show({ ok: false, status: 0, data: 'Body must be valid JSON: ' + e.message }); return; }
+  saveSnippet(slug, op.method, call.path, call.query, call.json);
+  const btn = ev.currentTarget;
+  btn.textContent = 'Saved';
+  setTimeout(() => { btn.textContent = 'Save snippet'; }, 1500);
+ });
+}
+
+// Builds the exact runnable equivalent of what "Run" just called, so an
+// engineer can lift a working request straight from the explorer into
+// their own code instead of only being able to test it in-browser. Uses
+// $CAIN_API_KEY / os.environ, not the literal key value, so a
+// pasted snippet is safe to paste into a shared terminal or chat.
+function buildCurlSnippet(slug, method, path, query, json) {
+ let url = 'https://cainstudio.online/' + slug + '/' + path.replace(/^\//, '');
+ const qp = new URLSearchParams();
+ for (const [k, v] of Object.entries(query || {})) {
+  if (v !== undefined && v !== null && v !== '') qp.set(k, v);
+ }
+ const qs = qp.toString();
+ if (qs) url += '?' + qs;
+ let cmd = `curl -X ${method} "${url}" \\\n -H "X-API-Key: $CAIN_API_KEY"`;
+ if (json !== null) {
+  cmd += ` \\\n -H "Content-Type: application/json" \\\n -d '${JSON.stringify(json)}'`;
+ }
+ return cmd;
+}
+
+function buildPythonSnippet(slug, method, path, query, json) {
+ let url = 'https://cainstudio.online/' + slug + '/' + path.replace(/^\//, '');
+ const lines = ['import os', 'import requests', ''];
+ const headerLine = json !== null
+  ? '  headers={"X-API-Key": os.environ["CAIN_API_KEY"], "Content-Type": "application/json"},'
+  : '  headers={"X-API-Key": os.environ["CAIN_API_KEY"]},';
+ lines.push(`resp = requests.request(`, `  "${method}", "${url}",`, headerLine);
+ const hasQuery = query && Object.values(query).some(v => v !== undefined && v !== null && v !== '');
+ if (hasQuery) lines.push(`  params=${JSON.stringify(query)},`);
+ if (json !== null) lines.push(`  json=${JSON.stringify(json)},`);
+ lines.push(')');
+ lines.push('print(resp.status_code, resp.json())');
+ return lines.join('\n');
+}
+
+// ---------------- Home tab ----------------
+
+async function loadHomeView() {
+ const root = document.getElementById('homeView');
+ root.innerHTML = `
+  <div class="home-grid">
+   <div>
+    <div class="home-card">
+     <h3>Usage this billing period</h3>
+     <p class="sub">Real call counts recorded by billing-service, grouped by service.</p>
+     <div id="homeUsageBars"><p style="color:var(--muted)">Loading&hellip;</p></div>
+    </div>
+    <div class="home-card">
+     <h3>Recent activity</h3>
+     <p class="sub">Your last calls across every service, newest first.</p>
+     <div id="homeActivity"><p style="color:var(--muted)">Loading&hellip;</p></div>
+    </div>
+    <div class="home-card">
+     <h3>Quick launch</h3>
+     <p class="sub">Jump straight into any of your available services.</p>
+     <div class="quick-grid" id="homeQuickGrid"></div>
+    </div>
+   </div>
+   <div>
+    <div class="home-card">
+     <h3>Plan</h3>
+     <div class="stat-tile"><div class="v">${esc((account.tier || '').toUpperCase())}</div><div class="k">${esc(account.status || '')}</div></div>
+     <button class="secondary" id="homeChangePlan" style="margin-top:12px;width:100%">Change plan</button>
+    </div>
+    <div class="home-card">
+     <h3>Estimated metered cost</h3>
+     <p class="sub">Computed live from your recorded usage &times; the published rate card.</p>
+     <div id="homeCostEstimate"><p style="color:var(--muted)">Loading&hellip;</p></div>
+     <button class="secondary" id="homeGenInvoice" style="margin-top:12px;width:100%">Generate invoice</button>
+     <div id="homeInvoiceStatus" style="font-size:0.8rem;color:var(--muted);margin-top:8px"></div>
+    </div>
+    <div class="home-card">
+     <h3>mcpgate.online access</h3>
+     <p class="sub">Your active subscription unlocks a free license on every mcpgate.online product
+      (ToolWarden, HubGate, QuorumSeal, and the rest of the trust &amp; ops suite) &mdash; one click,
+      no separate purchase.</p>
+     <div id="homeCrossPlatform"></div>
+     <button id="homeClaimMcpgate" style="margin-top:12px;width:100%">Claim mcpgate.online access</button>
+     <div id="homeCrossPlatformStatus" style="font-size:0.8rem;color:var(--muted);margin-top:8px"></div>
+    </div>
+   </div>
+  </div>
+ `;
+
+ document.getElementById('homeClaimMcpgate').addEventListener('click', async () => {
+  const btn = document.getElementById('homeClaimMcpgate');
+  const status = document.getElementById('homeCrossPlatformStatus');
+  btn.disabled = true;
+  status.textContent = 'Granting licenses on all mcpgate.online products…';
+  try {
+   const res = await fetch('/crossplatform/grant/to-mcpgate/all', { method: 'POST', headers: { 'X-API-Key': apiKey } });
+   const data = await res.json();
+   if (!res.ok) {
+    status.textContent = data.detail || 'Could not claim mcpgate.online access.';
+    btn.disabled = false;
+    return;
+   }
+   const failedNames = (data.results || []).filter(r => !r.granted).map(r => r.product);
+   status.innerHTML = `Granted ${data.granted_count}/${data.granted_count + data.failed_count} products.`
+    + (failedNames.length ? ` Couldn't reach: ${esc(failedNames.join(', '))} -- try again shortly.` : ' Check your email for each license key, or visit any mcpgate.online product’s success page with your email.');
+   btn.textContent = 'Re-claim / refresh licenses';
+   btn.disabled = false;
+  } catch (e) {
+   status.textContent = 'Something went wrong -- try again shortly.';
+   btn.disabled = false;
+  }
+ });
+
+ // Wired here rather than as an onclick= attribute: inline event handlers are
+ // blocked by the nonce-based Content-Security-Policy, and a nonce cannot
+ // whitelist them. This was the last one on the site.
+ document.getElementById('homeChangePlan').addEventListener('click', () => {
+  location.href = '/#pricing';
+ });
+
+ document.getElementById('homeGenInvoice').addEventListener('click', async () => {
+  const status = document.getElementById('homeInvoiceStatus');
+  status.textContent = 'Generating…';
+  try {
+   const res = await fetch('/subscribe/invoices/generate', { method: 'POST', headers: { 'X-API-Key': apiKey } });
+   const data = await res.json();
+   status.textContent = res.ok
+    ? `Invoice ${data.invoice_id} — $${data.total_usd.toFixed(2)}. See it any time via History.`
+    : (data.detail || 'No usage recorded yet -- nothing to invoice.');
+  } catch (e) {
+   status.textContent = 'Something went wrong.';
+  }
+ });
+
+ try {
+  const [usageRes, activityRes, pricingRes] = await Promise.all([
+   fetch('/subscribe/usage/summary', { headers: { 'X-API-Key': apiKey } }),
+   fetch('/subscribe/usage?limit=8', { headers: { 'X-API-Key': apiKey } }),
+   fetch('/pricing'),
+  ]);
+  if (!usageRes.ok || !activityRes.ok) throw new Error('usage unavailable');  // never draw an error as "no calls"
+  const usage = (await usageRes.json()).usage || {};
+  const activity = (await activityRes.json()).events || [];
+  const pricing = await pricingRes.json();
+  renderHomeUsageBars(usage);
+  renderHomeActivity(activity);
+  renderHomeCostEstimate(usage, pricing);
+ } catch (e) {
+  document.getElementById('homeUsageBars').innerHTML = '<p style="color:var(--muted)">Could not load usage.</p>';
+ }
+ renderHomeQuickGrid();
+}
+
+function renderHomeUsageBars(usage) {
+ const root = document.getElementById('homeUsageBars');
+ const entries = Object.entries(usage).sort((a, b) => b[1] - a[1]);
+ if (!entries.length) {
+  root.innerHTML = '<p style="color:var(--muted);font-size:0.85rem">No calls recorded yet -- try a service from the Services tab.</p>';
+  return;
+ }
+ const max = entries[0][1];
+ root.innerHTML = entries.slice(0, 10).map(([slug, n]) => `
+  <div class="usage-bar-row">
+   <span class="name">${esc(slug.replace(/-/g, ' '))}</span>
+   <span class="usage-bar-track"><span class="usage-bar-fill" style="width:${Math.max(4, n / max * 100)}%"></span></span>
+   <span class="n">${n}</span>
+  </div>`).join('');
+}
+
+function timeAgo(iso) {
+ const s = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+ if (s < 60) return Math.floor(s) + 's ago';
+ if (s < 3600) return Math.floor(s / 60) + 'm ago';
+ if (s < 86400) return Math.floor(s / 3600) + 'h ago';
+ return Math.floor(s / 86400) + 'd ago';
+}
+
+function renderHomeActivity(events) {
+ const root = document.getElementById('homeActivity');
+ if (!events.length) {
+  root.innerHTML = '<p style="color:var(--muted);font-size:0.85rem">Nothing yet.</p>';
+  return;
+ }
+ root.innerHTML = events.map(e => `
+  <div class="activity-row">
+   <div><span class="svc">${esc(e.service.replace(/-/g, ' '))}</span> <span class="ep">${esc(e.endpoint)}</span></div>
+   <div class="t">${timeAgo(e.created_at)}</div>
+  </div>`).join('');
+}
+
+function renderHomeCostEstimate(usage, pricing) {
+ const root = document.getElementById('homeCostEstimate');
+ const rates = Object.fromEntries((pricing.metered_services || []).map(m => [m.slug, m.rate_per_1000_calls_usd]));
+ let total = 0;
+ const lines = [];
+ for (const [slug, n] of Object.entries(usage)) {
+  const rate = rates[slug];
+  if (rate === undefined) continue; // flat-rate under the subscription, no metered cost
+  const cost = (n / 1000) * rate;
+  total += cost;
+  lines.push(`<div style="display:flex;justify-content:space-between;font-size:0.82rem;padding:4px 0">` +
+   `<span style="text-transform:capitalize;color:var(--muted)">${esc(slug.replace(/-/g, ' '))}</span><span>$${cost.toFixed(4)}</span></div>`);
+ }
+ root.innerHTML = `<div class="stat-tile" style="margin-bottom:10px"><div class="v">$${total.toFixed(2)}</div>` +
+  `<div class="k">this period, on top of your subscription</div></div>` + lines.join('');
+}
+
+function renderHomeQuickGrid() {
+ const root = document.getElementById('homeQuickGrid');
+ const included = catalog.filter(s => account.tier === 'full' || s.starter);
+ root.innerHTML = included.map(s => `
+  <button class="quick-tile" data-slug="${s.slug}">
+   <div class="name">${esc(s.slug.replace(/-/g, ' '))}</div>
+   ${s.starter ? '<span class="badge">STARTER</span>' : ''}
+  </button>`).join('');
+ root.querySelectorAll('.quick-tile').forEach(b => b.addEventListener('click', () => goToService(b.dataset.slug)));
+}
+
+// ---------------- History tab ----------------
+
+async function loadHistoryView() {
+ const root = document.getElementById('historyView');
+ root.innerHTML = `
+  <h2>Activity history</h2>
+  <p class="desc">Every recorded call against your key, newest first, paged 200 at a time; use Load all for full history.</p>
+  <div class="history-toolbar"><button class="secondary" id="historyRefresh">Refresh</button></div>
+  <table class="simple">
+   <thead><tr><th>Service</th><th>Endpoint</th><th>When</th></tr></thead>
+   <tbody id="historyBody"><tr><td colspan="3" style="color:var(--muted)">Loading&hellip;</td></tr></tbody>
+  </table>
+ `;
+ document.getElementById('historyRefresh').addEventListener('click', fetchHistory);
+ await fetchHistory();
+}
+
+async function fetchHistory() {
+ const body = document.getElementById('historyBody');
+ try {
+  const res = await fetch('/subscribe/usage?limit=200', { headers: { 'X-API-Key': apiKey } });
+  if (!res.ok) throw new Error('history unavailable');
+  const data = await res.json();
+  const events = data.events || [];
+  if (!events.length) {
+   body.innerHTML = '<tr><td colspan="3" style="color:var(--muted)">No calls recorded yet.</td></tr>';
+   return;
+  }
+  body.innerHTML = events.map(e => `<tr>` +
+   `<td style="text-transform:capitalize">${esc(e.service.replace(/-/g, ' '))}</td>` +
+   `<td style="font-family:ui-monospace,monospace;font-size:0.78rem">${esc(e.endpoint)}</td>` +
+   `<td style="color:var(--muted)">${esc(new Date(e.created_at).toLocaleString())}</td></tr>`).join('');
+ } catch (e) {
+  body.innerHTML = '<tr><td colspan="3" style="color:var(--danger)">Could not load history.</td></tr>';
+ }
+}
+
+// ---------------- Snippets tab ----------------
+
+const SNIPPETS_KEY = 'cainstudio_snippets';
+
+function getSnippets() {
+ try { return JSON.parse(localStorage.getItem(SNIPPETS_KEY) || '[]'); } catch (e) { return []; }
+}
+function setSnippets(list) { localStorage.setItem(SNIPPETS_KEY, JSON.stringify(list)); }
+
+function saveSnippet(slug, method, path, query, json) {
+ const list = getSnippets();
+ list.unshift({
+  id: 'snip_' + Date.now(),
+  name: `${method} /${slug}${path}`,
+  slug, method, path, query, json,
+  savedAt: new Date().toISOString(),
+ });
+ setSnippets(list.slice(0, 100));
+}
+
+function deleteSnippet(id) {
+ setSnippets(getSnippets().filter(s => s.id !== id));
+ loadSnippetsView();
+}
+
+function loadSnippetsView() {
+ const root = document.getElementById('snippetsView');
+ const list = getSnippets();
+ const header = `
+  <h2>Saved snippets</h2>
+  <p class="desc">Requests you saved from the Services explorer -- copy as curl or Python, or re-run them right here. Stored only in this browser.</p>
+ `;
+ if (!list.length) {
+  root.innerHTML = header + '<p style="color:var(--muted)">No snippets saved yet. Open a service in the Services tab, build a request in the explorer, and hit &ldquo;Save snippet.&rdquo;</p>';
+  return;
+ }
+ root.innerHTML = header + list.map(s => `
+  <div class="snippet-card">
+   <div class="hdr">
+    <span class="name">${esc(s.name)}</span>
+    <div class="actions">
+     <button class="secondary run-snip" data-id="${s.id}" style="padding:5px 10px;font-size:0.76rem">Run</button>
+     <button class="secondary del-snip" data-id="${s.id}" style="padding:5px 10px;font-size:0.76rem">Delete</button>
+    </div>
+   </div>
+   <div class="lang-toggle">
+    <button class="secondary lang-btn active" data-id="${s.id}" data-lang="curl" style="padding:3px 10px">curl</button>
+    <button class="secondary lang-btn" data-id="${s.id}" data-lang="python" style="padding:3px 10px">Python</button>
+   </div>
+   <pre id="snip-code-${s.id}">${esc(buildCurlSnippet(s.slug, s.method, s.path, s.query, s.json))}</pre>
+   <div id="snip-result-${s.id}"></div>
+  </div>`).join('');
+
+ root.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => {
+  const id = b.dataset.id;
+  const snip = list.find(s => s.id === id);
+  root.querySelectorAll(`.lang-btn[data-id="${id}"]`).forEach(x => x.classList.toggle('active', x === b));
+  document.getElementById('snip-code-' + id).textContent = b.dataset.lang === 'curl'
+   ? buildCurlSnippet(snip.slug, snip.method, snip.path, snip.query, snip.json)
+   : buildPythonSnippet(snip.slug, snip.method, snip.path, snip.query, snip.json);
+ }));
+ root.querySelectorAll('.run-snip').forEach(b => b.addEventListener('click', async () => {
+  const snip = list.find(s => s.id === b.dataset.id);
+  const container = document.getElementById('snip-result-' + snip.id);
+  container.innerHTML = '';
+  const out = resultBlock(container);
+  const res = await callService(snip.slug, snip.path, { method: snip.method, query: snip.query, json: snip.json });
+  out.show(res);
+ }));
+ root.querySelectorAll('.del-snip').forEach(b => b.addEventListener('click', () => deleteSnippet(b.dataset.id)));
+}
+
+// ---------------- Learn tab ----------------
+
+// Real, dated entries for capability additions to this platform -- not
+// fabricated blog filler. Add a new line here whenever something real
+// ships; don't invent activity that didn't happen.
+const CHANGELOG = [
+ { date: '2026-08-08', title: 'Public rate card', body: 'Per-call metered pricing is now served live at /pricing instead of only being described in marketing copy.' },
+ { date: '2026-08-08', title: 'Free EU AI Act risk classifier', body: 'Run the real deterministic classifier with no API key -- a few free runs per day per IP, then subscribe for unlimited.' },
+ { date: '2026-08-08', title: 'Per-service pages', body: 'Every service now has its own page at /service/{slug} with a live worked example generated from that service’s own OpenAPI spec.' },
+ { date: '2026-08-08', title: 'Copy as curl / Python', body: 'The dashboard’s API explorer can generate a ready-to-run curl or Python snippet for any request you just tested.' },
+ { date: '2026-08-08', title: 'Dashboard command center', body: 'Home tab with real usage/cost tracking, request history, saved snippets, and self-service API key rotation.' },
+];
+
+// Standards the platform's own services already implement against --
+// linked to the real tool that checks/implements each one, not a blog post.
+const STANDARDS = [
+ { name: 'EU AI Act — Article 5 prohibited practices & Annex III high-risk domains', slug: 'legal-auditor',
+  desc: 'legal-auditor’s risk classifier screens declared system characteristics against Article 5 (prohibited) and Annex III (high-risk) triggers, deterministically.' },
+ { name: 'EU AI Act — Article 50 transparency for AI-generated content', slug: 'content-provenance',
+  desc: 'content-provenance issues and verifies signed disclosure manifests for AI-generated content, matching the Article 50 labeling requirement.' },
+ { name: 'Gartner Guardian Agents (Feb 2026) — visibility, continuous assurance, runtime enforcement', slug: 'guardian-scorecard',
+  desc: 'guardian-scorecard scores your own setup against these three named capabilities with a concrete gap list, not a model guess.' },
+ { name: 'NIST NCCoE agent-identity candidate standards (OAuth2.1/SPIFFE-shaped, Feb 2026)', slug: 'agent-id',
+  desc: 'agent-id issues signed, short-lived delegation tokens matching this emerging shape for verifying which agent was authorized to do what.' },
+];
+
+function loadLearnView() {
+ const root = document.getElementById('learnView');
+ root.innerHTML = `
+  <h2>What&rsquo;s new</h2>
+  <p class="desc">A real changelog of capability additions to this platform.</p>
+  <div id="changelogList"></div>
+  <h2 style="margin-top:36px">Standards this platform implements against</h2>
+  <p class="desc">2026&ndash;2028 AI-engineering standards, made concrete: each one below is a real, running tool you can try right now, not a reading list.</p>
+  <div id="standardsList"></div>
+ `;
+ document.getElementById('changelogList').innerHTML = CHANGELOG.map(c => `
+  <div class="changelog-item"><div class="date">${c.date}</div><div class="body"><h4>${esc(c.title)}</h4><p>${esc(c.body)}</p></div></div>
+ `).join('');
+ const stdRoot = document.getElementById('standardsList');
+ stdRoot.innerHTML = STANDARDS.map(s => `
+  <div class="standard-card">
+   <div class="name">${esc(s.name)}</div>
+   <div class="desc">${esc(s.desc)}</div>
+   <a class="try-it" href="#" data-slug="${s.slug}">Try it now &rarr;</a>
+  </div>
+ `).join('');
+ stdRoot.querySelectorAll('.try-it').forEach(a => a.addEventListener('click', (e) => {
+  e.preventDefault();
+  goToService(a.dataset.slug);
+ }));
+}
+
+// ---------------- Command palette ----------------
+
+let cmdkItems = [];
+let cmdkSel = 0;
+
+function buildCmdkIndex() {
+ const items = [
+  { label: 'Home', group: 'Go to', action: () => switchTab('homeView') },
+  { label: 'History', group: 'Go to', action: () => switchTab('historyView') },
+  { label: 'Snippets', group: 'Go to', action: () => switchTab('snippetsView') },
+  { label: 'Learn', group: 'Go to', action: () => switchTab('learnView') },
+ ];
+ for (const s of catalog) {
+  items.push({
+   label: s.slug.replace(/-/g, ' '),
+   group: s.starter ? 'Service · starter' : 'Service · full plan',
+   action: () => goToService(s.slug),
+  });
+ }
+ return items;
+}
+
+function initCommandPalette() {
+ const overlay = document.getElementById('cmdk-overlay');
+ const input = document.getElementById('cmdk-input');
+ document.getElementById('cmdkHint').addEventListener('click', openCmdk);
+ document.addEventListener('keydown', (e) => {
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+   e.preventDefault();
+   overlay.classList.contains('open') ? closeCmdk() : openCmdk();
+  } else if (e.key === 'Escape' && overlay.classList.contains('open')) {
+   closeCmdk();
+  }
+ });
+ overlay.addEventListener('click', (e) => { if (e.target === overlay) closeCmdk(); });
+ input.addEventListener('input', () => renderCmdkResults(input.value));
+ input.addEventListener('keydown', (e) => {
+  const rows = Array.from(document.querySelectorAll('#cmdk-results button'));
+  if (e.key === 'ArrowDown') { e.preventDefault(); cmdkSel = Math.min(cmdkSel + 1, rows.length - 1); highlightCmdkSel(rows); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); cmdkSel = Math.max(cmdkSel - 1, 0); highlightCmdkSel(rows); }
+  else if (e.key === 'Enter') { e.preventDefault(); rows[cmdkSel] && rows[cmdkSel].click(); }
+ });
+}
+
+function openCmdk() {
+ cmdkItems = buildCmdkIndex();
+ document.getElementById('cmdk-overlay').classList.add('open');
+ const input = document.getElementById('cmdk-input');
+ input.value = '';
+ renderCmdkResults('');
+ setTimeout(() => input.focus(), 0);
+}
+function closeCmdk() {
+ document.getElementById('cmdk-overlay').classList.remove('open');
+}
+
+function renderCmdkResults(query) {
+ cmdkSel = 0;
+ const q = query.trim().toLowerCase();
+ const filtered = q ? cmdkItems.filter(i => i.label.toLowerCase().includes(q)) : cmdkItems;
+ const root = document.getElementById('cmdk-results');
+ if (!filtered.length) {
+  root.innerHTML = '<p style="color:var(--muted);padding:14px;font-size:0.85rem">No matches.</p>';
+  return;
+ }
+ root.innerHTML = filtered.slice(0, 30).map((item, i) => `
+  <button data-idx="${i}" class="${i === 0 ? 'sel' : ''}" style="text-transform:capitalize">${esc(item.label)}<span class="grp">${esc(item.group)}</span></button>
+ `).join('');
+ root.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => { filtered[i].action(); closeCmdk(); }));
+}
+
+function highlightCmdkSel(rows) {
+ rows.forEach((r, i) => r.classList.toggle('sel', i === cmdkSel));
+ if (rows[cmdkSel]) rows[cmdkSel].scrollIntoView({ block: 'nearest' });
+}
+
+// ---------------- API key management ----------------
+
+function initKeyMenu() {
+ const menu = document.getElementById('keyMenu');
+ document.getElementById('keyMenuBtn').addEventListener('click', () => {
+  document.getElementById('keyMenuValue').value = apiKey;
+  document.getElementById('keyMenuStatus').textContent = '';
+  menu.style.display = 'flex';
+ });
+ document.getElementById('keyMenuClose').addEventListener('click', () => { menu.style.display = 'none'; });
+ document.getElementById('keyMenuCopy').addEventListener('click', () => {
+  navigator.clipboard.writeText(apiKey);
+  const btn = document.getElementById('keyMenuCopy');
+  const prev = btn.textContent;
+  btn.textContent = 'Copied';
+  setTimeout(() => { btn.textContent = prev; }, 1200);
+ });
+ document.getElementById('keyMenuRotate').addEventListener('click', async () => {
+  const status = document.getElementById('keyMenuStatus');
+  status.style.color = 'var(--muted)';
+  status.textContent = 'Rotating…';
+  try {
+   const res = await fetch('/subscribe/rotate-key', { method: 'POST', headers: { 'X-API-Key': apiKey } });
+   const data = await res.json();
+   if (!res.ok) {
+    status.style.color = 'var(--danger)';
+    status.textContent = data.detail || 'Could not rotate key.';
+    return;
+   }
+   apiKey = data.new_api_key;
+   localStorage.setItem(STORAGE_KEY, apiKey);
+   document.getElementById('keyMenuValue').value = apiKey;
+   status.style.color = 'var(--accent2)';
+   status.textContent = 'Rotated. Your old key no longer works -- update it anywhere you saved it.';
+  } catch (e) {
+   status.style.color = 'var(--danger)';
+   status.textContent = 'Something went wrong.';
+  }
+ });
+}
+
+boot();
+</script>
+{{CAIN_FOOTER}}
+<script>
+(function(){
+ var K='cain_prompt_lab_draft', ed=document.getElementById('promptEditor'),
+   st=document.getElementById('savePromptStatus'), btn=document.getElementById('savePrompt');
+ if(!ed||!btn)return;
+ try{var v=localStorage.getItem(K); if(v)ed.value=v;}catch(e){}
+ btn.addEventListener('click',function(){
+  try{localStorage.setItem(K,ed.value); st.textContent='Saved in this browser at '+new Date().toLocaleTimeString()+'. Not synced to your account.';}
+  catch(e){st.textContent='Could not save: browser storage is blocked.';}
+ });
+})();
+</script>
+</body>
+</html>

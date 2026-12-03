@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.e397m.snapshot.v1",
+ "evolution": "E397-M",
+ "parent_evolution": "E380-M/E394-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": [
+  "record_id",
+  "status",
+  "amount",
+  "timestamp"
+ ],
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:36:54Z",
+ "verdict": "CLIENT_ENFORCED_SCOPE_SUPPORTED",
+ "headline": {
+  "records": 40,
+  "views": 240,
+  "honest_accepted": 40,
+  "over_serve_rejected": 40,
+  "under_serve_rejected": 40,
+  "grant_refused": 120,
+  "served_payload_views": 40,
+  "accepted_payload_views": 0,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "verdict": "CLIENT_ENFORCED_SCOPE_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_honest_accepted": "SUPPORTED",
+  "H2_over_serve_detected": "SUPPORTED",
+  "H3_under_serve_detected": "SUPPORTED",
+  "H4_grant_checks": "SUPPORTED",
+  "H5_no_leak_accepted": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "law": "a scope is a control only when the client enforces it: verify the grant, reject fields outside it, require completeness, and verify the proofs before accepting a view",
+ "fields": [
+  "record_id",
+  "status",
+  "amount",
+  "payload",
+  "timestamp"
+ ],
+ "seal": "OMEGA-000000459",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "be1235930059f9fec09945a0866308af17bd8c72ac692d03aaa43262e88da7b0",
+ "bundle": "https://clawx.click/evidence/e397m-client-enforced-scope-2026-11-26/",
+ "verifier_checks": "20/20",
+ "tamper": "14/14 rejected"
+}

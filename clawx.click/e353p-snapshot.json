@@ -1,0 +1,88 @@
+{
+ "schema": "cain42.e353p.snapshot.v1",
+ "evolution": "E353-P",
+ "parent_evolution": "E352-Q",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T12:11:02Z",
+ "verdict": "SIGNED_RECOVERY_POLICY",
+ "headline": {
+  "parity": {
+   "matched": 8,
+   "cells": 8
+  },
+  "ok": {
+   "cells": 8,
+   "first_three": 8,
+   "fourth_refused": 8,
+   "policy_hash": 8
+  },
+  "tampered": {
+   "refused": 8,
+   "cells": 8
+  },
+  "one": {
+   "refused": 8,
+   "cells": 8
+  },
+  "expired": {
+   "refused": 8,
+   "cells": 8
+  },
+  "missing": {
+   "refused": 8,
+   "cells": 8
+  },
+  "no_policy": {
+   "accepted": 8,
+   "cells": 8
+  }
+ },
+ "replication": {
+  "ok": {
+   "cells": 4,
+   "first_three": 4,
+   "fourth_refused": 4,
+   "policy_hash": 4
+  },
+  "tampered": {
+   "refused": 4,
+   "cells": 4
+  },
+  "expired": {
+   "refused": 4,
+   "cells": 4
+  },
+  "no_policy": {
+   "accepted": 4,
+   "cells": 4
+  }
+ },
+ "hypotheses": {
+  "H1_signed_policy_enforces": "SUPPORTED",
+  "H2_tampered_refused": "SUPPORTED",
+  "H3_one_approver_refused": "SUPPORTED",
+  "H4_expired_refused": "SUPPORTED",
+  "H5_missing_refused": "SUPPORTED",
+  "H6_no_policy_defaults": "SUPPORTED",
+  "H7_parity": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "production_change": "opt-in signed policy; default unchanged",
+ "seal": "OMEGA-000000365",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "305eced36924896bf03f4f99a650731e5610671ee3530261ef606bf86ce3b570",
+ "bundle": "https://clawx.click/evidence/e353p-signed-policy-2026-11-26/",
+ "verifier_checks": "40/40",
+ "tamper": "20/20 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; E306/E334 and production paths are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "The policy signatures use study-generated Ed25519 approver keys; real identity/KMS is not solved.",
+  "The policy values (3 lifetime, max 300 s) are policy, not proofs of the right policy.",
+  "A signed policy bounds the issuer's check; it does not prevent an operator from replacing the file with another validly signed policy (by the same approvers).",
+  "The lift records the policy hash; the ledger chain does not yet include it.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

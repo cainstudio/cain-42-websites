@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.k3o.snapshot.v1",
+ "study": "K3-ORACLE-BUDGET",
+ "title": "The k=3 target is learnable; the bottleneck is identification",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "K3_TARGET_LEARNABLE",
+ "seal": "OMEGA-000001349",
+ "seal_number": 1349,
+ "sealed": true,
+ "merkle_root": "c03409bc226473055ca0e1225b937fd98ff6fb25472167431b03b8f93d6a4183",
+ "bundle": "https://clawx.click/evidence/rsi-k3-oracle-budget-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rsi-k3-oracle-budget-2026-12-01/verify_k3o_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "sealed_by_budget": {
+  "160": 0.8685661764705882,
+  "480": 0.9838662790697674,
+  "960": 1.0,
+  "1920": 1.0
+ },
+ "interpretation": "with the true blocks k=3 reaches 1.000 at 960 labels; the k=3 failure at 160 labels is partition identifiability, not the AND target",
+ "limits": [
+  "constructed 15-bit families; two salts \u00d7 4 worlds",
+  "oracle partition (true blocks given) \u2014 an upper bound, not a solution",
+  "no external reviewer"
+ ]
+}

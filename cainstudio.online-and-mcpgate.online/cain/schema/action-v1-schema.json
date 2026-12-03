@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cainstudio.online/cain/schema/action/v1/schema.json",
+  "title": "CAIN Action Protocol v1.0",
+  "description": "Canonical representation of an intended consequential action",
+  "version": "1.0",
+  "type": "object",
+  "required": ["protocol_version", "request_id", "timestamp", "actor", "action", "resource"],
+  
+  "properties": {
+    "protocol_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Protocol version identifier"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^req-[a-zA-Z0-9_-]+$",
+      "description": "Unique request identifier"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO8601 timestamp when action was proposed"
+    },
+    "actor": {
+      "type": "object",
+      "required": ["id", "type"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Actor identifier"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["agent", "user", "service", "system"],
+          "description": "Actor type"
+        },
+        "identity": {
+          "type": "string",
+          "description": "Decentralized identity (optional)"
+        },
+        "metadata": {
+          "type": "object",
+          "description": "Additional actor metadata"
+        }
+      }
+    },
+    "action": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9._-]+$",
+          "description": "Action name (e.g., file.write, http.get)"
+        },
+        "namespace": {
+          "type": "string",
+          "description": "Action namespace"
+        },
+        "arguments": {
+          "type": "object",
+          "description": "Action arguments"
+        }
+      }
+    },
+    "resource": {
+      "type": "string",
+      "pattern": "^[a-z]+://",
+      "description": "Target resource URI"
+    },
+    "requested_effect": {
+      "type": "string",
+      "enum": ["durable", "ephemeral", "atomic", "idempotent"],
+      "description": "Intended effect of the action"
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "session_id": {"type": "string"},
+        "task_id": {"type": "string"},
+        "workflow_id": {"type": "string"},
+        "source": {"type": "string"}
+      }
+    },
+    "plan": {
+      "type": "string",
+      "description": "Human-readable plan description"
+    },
+    "tool": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "type": {"type": "string"},
+        "endpoint": {"type": "string", "format": "uri"}
+      }
+    },
+    "risk_metadata": {
+      "type": "object",
+      "properties": {
+        "data_classification": {
+          "type": "string",
+          "enum": ["public", "internal", "confidential", "restricted"]
+        },
+        "blast_radius": {
+          "type": "string",
+          "enum": ["minimal", "limited", "significant", "critical"]
+        },
+        "reversibility": {
+          "type": "string",
+          "enum": ["full", "partial", "none"]
+        }
+      }
+    },
+    "authorization_context": {
+      "type": "object",
+      "properties": {
+        "tenant_id": {"type": "string"},
+        "workspace_id": {"type": "string"},
+        "user_id": {"type": "string"},
+        "roles": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

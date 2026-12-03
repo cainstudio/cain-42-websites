@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.blv.snapshot.v1",
+ "study": "BLV-1",
+ "title": "Which blocked variance is valid, and what survives in the RSD docket",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "BLOCKED_VARIANCE_CORRECTED",
+ "seal": "OMEGA-000001064",
+ "seal_number": 1064,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "04d517d46c35baaba975ce18a4ff1ea5ff74c99e15bbfb5215c3a3cfbc79f5ef",
+ "bundle": "https://clawx.click/evidence/blv-blocked-variance-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/blv-blocked-variance-2026-11-30/verify_blv_offline.py",
+ "verifier_checks": "25/25",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T17:43:46Z",
+ "summary": {
+  "decidable_fixed": 19,
+  "decidable_plain": 10,
+  "decidable_robust": 11,
+  "flips_fixed": 9,
+  "flips_robust": 1,
+  "robust_flips": [
+   [
+    "META-1/G4_vs_G1_cumulative/pooled",
+    "UNDERPOWERED",
+    "NEGATIVE"
+   ]
+  ]
+ },
+ "hypotheses": {
+  "A1_unbiased": true,
+  "A2_plain_ignores_clustering": true,
+  "A3_fixed_block_variance_too_small": true,
+  "A4_robust_calibrated": true,
+  "A5_robust_is_the_only_calibrated_arm": true,
+  "A6_replicated_on_salt2": true,
+  "B1_robust_is_less_decidable_than_fixed": true,
+  "B2_robust_resolves_at_most_two": true,
+  "B3_robust_makes_no_new_positive": true
+ },
+ "finding": "BLC-1 used a pooled within-block variance, which under-covers when the block is a sample. In a simulated clustered world it covers 0.717 and rejects 0.283 under the null; the cluster-robust variance (t, J-1 df) covers 0.953 and rejects 0.047. Re-deciding the docket with it gives 10 -> 11 of 50 decidable (not 19) and 1 verdict change (not 9). BLC-1's point estimates and its no-new-positives property stand; its decidability count does not.",
+ "lineage": "RSD-1 (decidability) -> SIA-7 (free-covariate estimator) -> BLV-1 (the RSD docket re-decided with its own block structure)",
+ "limits": [
+  "Simulated Gaussian block world with a known block structure.",
+  "The docket is a record-level re-analysis of RSD-1's extracted pairs; no study is re-executed.",
+  "The block is the unit in the pair id. Fixed-effects variance assumes the observed blocks are the population; the cluster-robust variance assumes they are a sample. The docket's claims are about the programme, so the robust variance is the appropriate one.",
+  "Post-hoc partition shopping is exploratory and not gated.",
+  "No external reviewer; not general RSI and not AGI."
+ ]
+}

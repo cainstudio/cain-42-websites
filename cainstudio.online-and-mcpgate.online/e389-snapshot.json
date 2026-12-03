@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.e389.snapshot.v1",
+ "evolution": "E389",
+ "parent_evolution": "E388",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T20:02:10Z",
+ "verdict": "CORRELATED_FAILURE_LIMIT_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "records": 32,
+  "f": 2,
+  "margin": {
+   "MAJ4": -1,
+   "MAJ7": 1,
+   "BFT7": 0,
+   "MAJ10": 2,
+   "BFT10": 1,
+   "ALL10": -2
+  },
+  "availability_p05": {
+   "MAJ4": {
+    "0.00": 0.0,
+    "0.25": 0.0,
+    "0.50": 0.0,
+    "0.75": 0.0,
+    "1.00": 0.0
+   },
+   "MAJ7": {
+    "0.00": 0.9774074999999997,
+    "0.25": 0.7330556249999999,
+    "0.50": 0.4887037499999998,
+    "0.75": 0.2443518749999999,
+    "1.00": 0.0
+   },
+   "BFT7": {
+    "0.00": 0.7737809374999998,
+    "0.25": 0.5803357031249998,
+    "0.50": 0.3868904687499999,
+    "0.75": 0.19344523437499994,
+    "1.00": 0.0
+   },
+   "MAJ10": {
+    "0.00": 0.9942117820703121,
+    "0.25": 0.745658836552734,
+    "0.50": 0.49710589103515607,
+    "0.75": 0.24855294551757803,
+    "1.00": 0.0
+   },
+   "BFT10": {
+    "0.00": 0.942755349726562,
+    "0.25": 0.7070665122949217,
+    "0.50": 0.471377674863281,
+    "0.75": 0.2356888374316405,
+    "1.00": 0.0
+   },
+   "ALL10": {
+    "0.00": 0.0,
+    "0.25": 0.0,
+    "0.50": 0.0,
+    "0.75": 0.0,
+    "1.00": 0.0
+   }
+  },
+  "selected": "MAJ10",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED"
+ },
+ "hypotheses": {
+  "H1_independent_limit_reproduced": "SUPPORTED",
+  "H2_correlation_formula": "SUPPORTED",
+  "H3_majority_gap_shrinks": "SUPPORTED",
+  "H4_common_mode_kills_all": "SUPPORTED",
+  "H5_safety_unchanged_liveness_collapses": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "With correlated failures, availability is (1-rho) times the independent availability: a common-mode event takes every honest witness at once. Safety (Q-1 colluders) is unchanged, but the liveness margin (n-f-Q) is only usable under independence; at rho=1 no policy is available and the majority's advantage over 2f+1 is zero.",
+ "seal": "OMEGA-000000463",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e80cda2d606dc1f9c474ab68a04ced98cb9e04be4be6ffd019564bbc7dc8442f",
+ "bundle": "https://clawx.click/evidence/e389-correlated-failures-2026-11-26/",
+ "verifier_checks": "3156/3156",
+ "tamper": "19/19 rejected",
+ "external_review": "NOT_OBTAINED"
+}

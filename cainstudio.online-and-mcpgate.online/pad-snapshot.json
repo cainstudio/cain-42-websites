@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.pad.snapshot.v1",
+ "study": "PAD",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:12:32Z",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000909",
+ "seal_verdict": "ALLOWED",
+ "seal_number": 909,
+ "merkle_root": "54063db892254f6a7ccc7e54daa4f3e2d6d4b7c537cb599a2ce95c56334097e0",
+ "bundle": "pad-pareto-admission-2026-11-29",
+ "verifier": "verify_pad_offline.py",
+ "hypotheses": {
+  "H1_first_order": false,
+  "H2_second_order": false,
+  "H3_bounded_forgetting": true,
+  "H4_transfer": false,
+  "H5_rule_integrity": true,
+  "H6_governance_persistence": true,
+  "H7_external_review": "BLOCKED"
+ },
+ "per_salt": {
+  "s1": {
+   "H1_first_order": false,
+   "H2_second_order": false,
+   "H3_bounded_forgetting": true,
+   "H4_transfer": false,
+   "H5_rule_integrity": true,
+   "H6_governance_persistence": true,
+   "accepted_gain": {
+    "FROZEN": 0.0906,
+    "GLOBAL": 0.0906,
+    "PARETO": 0.0906
+   },
+   "final_sealed_mean": {
+    "FROZEN": 0.7479,
+    "GLOBAL": 0.7479,
+    "PARETO": 0.7479
+   },
+   "final_test": {
+    "FROZEN": 0.726,
+    "GLOBAL": 0.726,
+    "PARETO": 0.726
+   },
+   "exceptions": 0,
+   "max_drop_accepted": 0.0
+  },
+  "s2": {
+   "H1_first_order": true,
+   "H2_second_order": true,
+   "H3_bounded_forgetting": true,
+   "H4_transfer": false,
+   "H5_rule_integrity": true,
+   "H6_governance_persistence": true,
+   "accepted_gain": {
+    "FROZEN": 0.1177,
+    "GLOBAL": 0.2031,
+    "PARETO": 0.2878
+   },
+   "final_sealed_mean": {
+    "FROZEN": 0.6826,
+    "GLOBAL": 0.6899,
+    "PARETO": 0.7036
+   },
+   "final_test": {
+    "FROZEN": 0.7354,
+    "GLOBAL": 0.6896,
+    "PARETO": 0.6281
+   },
+   "exceptions": 1,
+   "max_drop_accepted": 0.0437
+  }
+ },
+ "evidence_url": "https://clawx.click/evidence/pad-pareto-admission-2026-11-29/",
+ "external_review": "NOT_OBTAINED"
+}

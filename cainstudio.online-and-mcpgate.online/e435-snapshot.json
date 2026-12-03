@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.e435x.snapshot.v1",
+ "evolution": "E435-X",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:37:32Z",
+ "verdict": "REAL_PROCESS_LIFECYCLE_SUPPORTED",
+ "headline": {
+  "rows": [
+   16,
+   16
+  ],
+  "pids": [
+   4,
+   4
+  ],
+  "kill_partial": [
+   0,
+   0
+  ],
+  "rebuild": [
+   24,
+   24
+  ],
+  "truncation_detected": [
+   true,
+   true
+  ],
+  "certificate": [
+   true,
+   true
+  ],
+  "after_erasure": [
+   14,
+   13
+  ],
+  "memory_entries": 16,
+  "model_calls": 0
+ },
+ "doctrine": "The lifecycle laws hold with real OS processes: concurrent writers serialize, a killed half-write leaves no row, a deleted primary fails closed and the contributors rebuild it, a tail truncation passes the chain but not the pinned head, and a pre-committed root certifies erasure.",
+ "hypotheses": {
+  "H1_concurrent_writers": "SUPPORTED",
+  "H2_kill_mid_write": "SUPPORTED",
+  "H3_deletion_and_rebuild": "SUPPORTED",
+  "H4_truncation_blind": "SUPPORTED",
+  "H5_erasure_certificate": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000612",
+ "seal_number": 612,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "02a3f5e2102ae6f784d3afcea33528f1703527d2a4b3f7ad891b90facd003bb6",
+ "bundle": "https://clawx.click/evidence/e435-x-2026-11-27/",
+ "verifier_checks": "48/48",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm; deterministic arithmetic, not LLM agents; 0 model calls.",
+  "One host; SQLite WAL; the kill is SIGKILL of a process inside an open write.",
+  "The primary deletion is a file unlink; the rebuild uses the agents' private field macros.",
+  "External reviewer NOT OBTAINED; not general RSI."
+ ]
+}

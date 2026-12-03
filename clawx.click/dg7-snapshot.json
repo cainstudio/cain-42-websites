@@ -1,0 +1,199 @@
+{
+ "schema": "cain42.dg7.snapshot.v1",
+ "study": "DG7",
+ "title": "Decision-grade discovery: stop buying precision where the verdict is closed",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "DECISION_GRADE_DISCOVERY_SUPPORTED",
+ "seal": "OMEGA-000001029",
+ "seal_number": 1029,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "277d2c02257e267c8e4d6c7dde5184bea2f1d15fb3f23884059367f4266e0b57",
+ "bundle": "https://clawx.click/evidence/dg7-decision-grade-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/dg7-decision-grade-2026-11-30/verify_dg7_offline.py",
+ "verifier_checks": "{\n \"checks\": 31,\n \"passed\": 31,\n \"failed\": [],\n \"verdict\": \"DECISION_GRADE_DISCOVERY_SUPPORTED\"\n}",
+ "tamper": "see DG7_TAMPER_RESULTS.json",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T16:00:40Z",
+ "headline": {
+  "mean_true": {
+   "af0def17ebd3ae551ed6131cd4759dad": {
+    "cv4800": 2.0896,
+    "cv9600": 2.5542,
+    "decide": 2.6208,
+    "decide_raw": 1.8167,
+    "halving4800": 1.0625
+   },
+   "fb5232cb8652734cd4835a59dce169b5": {
+    "cv4800": 2.1375,
+    "cv9600": 2.55,
+    "decide": 2.6479,
+    "decide_raw": 1.8562,
+    "halving4800": 1.0938
+   }
+  },
+  "mean_budget": {
+   "af0def17ebd3ae551ed6131cd4759dad": {
+    "cv4800": 4800.0,
+    "cv9600": 9590.0,
+    "decide": 4265.55,
+    "decide_raw": 8471.84,
+    "halving4800": 4800.0
+   },
+   "fb5232cb8652734cd4835a59dce169b5": {
+    "cv4800": 4800.0,
+    "cv9600": 9590.0,
+    "decide": 4317.71,
+    "decide_raw": 8597.75,
+    "halving4800": 4800.0
+   }
+  },
+  "null_false": {
+   "af0def17ebd3ae551ed6131cd4759dad": {
+    "cv4800": 0.0,
+    "cv9600": 0.0,
+    "decide": 0.0042,
+    "decide_raw": 0.025,
+    "halving4800": 0.0583
+   },
+   "fb5232cb8652734cd4835a59dce169b5": {
+    "cv4800": 0.0,
+    "cv9600": 0.0,
+    "decide": 0.0,
+    "decide_raw": 0.0542,
+    "halving4800": 0.0458
+   }
+  },
+  "noshock": {
+   "af0def17ebd3ae551ed6131cd4759dad": {
+    "cv4800": 1.9125,
+    "cv9600": 2.725,
+    "decide": 2.4125,
+    "decide_raw": 2.45,
+    "halving4800": 1.725
+   },
+   "fb5232cb8652734cd4835a59dce169b5": {
+    "cv4800": 1.9,
+    "cv9600": 2.5375,
+    "decide": 2.475,
+    "decide_raw": 2.525,
+    "halving4800": 1.9875
+   }
+  },
+  "by_loading": {
+   "af0def17ebd3ae551ed6131cd4759dad": {
+    "homog": {
+     "cv4800": 2.1375,
+     "cv9600": 2.5562,
+     "decide": 2.6375,
+     "decide_raw": 1.8875,
+     "halving4800": 1.1187
+    },
+    "mild": {
+     "cv4800": 2.1187,
+     "cv9600": 2.5688,
+     "decide": 2.5687,
+     "decide_raw": 1.825,
+     "halving4800": 1.1438
+    },
+    "strong": {
+     "cv4800": 2.0125,
+     "cv9600": 2.5375,
+     "decide": 2.6562,
+     "decide_raw": 1.7375,
+     "halving4800": 0.925
+    }
+   },
+   "fb5232cb8652734cd4835a59dce169b5": {
+    "homog": {
+     "cv4800": 2.1437,
+     "cv9600": 2.6313,
+     "decide": 2.6562,
+     "decide_raw": 2.0938,
+     "halving4800": 1.2063
+    },
+    "mild": {
+     "cv4800": 2.175,
+     "cv9600": 2.4875,
+     "decide": 2.6688,
+     "decide_raw": 1.85,
+     "halving4800": 1.0938
+    },
+    "strong": {
+     "cv4800": 2.0938,
+     "cv9600": 2.5312,
+     "decide": 2.6188,
+     "decide_raw": 1.625,
+     "halving4800": 0.9813
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_decide_promotes_more_true_than_halving": true,
+  "H2_decide_reaches_the_two_x_result_at_under_sixty_percent_of_its_cost": true,
+  "H3_no_inflation_of_false_promotions": true,
+  "H4_no_harm_under_strong_loadings": true,
+  "H5_control_variate_is_load_bearing": true,
+  "H6_no_harm_without_a_shock": true,
+  "H7_cap_and_determinism_respected": true,
+  "H8_replication_of_the_primary_decision": true
+ },
+ "hypotheses_supported": 8,
+ "hypotheses_total": 8,
+ "decidability": {
+  "af0def17ebd3ae551ed6131cd4759dad|decide_vs_cv4800": [
+   "CONFIRMED",
+   0.5312,
+   0.1287,
+   480
+  ],
+  "af0def17ebd3ae551ed6131cd4759dad|decide_vs_halving": [
+   "CONFIRMED",
+   1.5583,
+   0.1289,
+   480
+  ],
+  "af0def17ebd3ae551ed6131cd4759dad|decide_vs_raw_strong": [
+   "CONFIRMED",
+   0.9187,
+   0.2151,
+   160
+  ],
+  "fb5232cb8652734cd4835a59dce169b5|decide_vs_cv4800": [
+   "CONFIRMED",
+   0.5104,
+   0.1217,
+   480
+  ],
+  "fb5232cb8652734cd4835a59dce169b5|decide_vs_halving": [
+   "CONFIRMED",
+   1.5542,
+   0.1328,
+   480
+  ],
+  "fb5232cb8652734cd4835a59dce169b5|decide_vs_raw_strong": [
+   "CONFIRMED",
+   0.9938,
+   0.2215,
+   160
+  ]
+ },
+ "governance": {
+  "entries": 101,
+  "chain_ok": true,
+  "duplicate_refused": true,
+  "no_authority": true,
+  "tamper_detected": true
+ },
+ "finding": "Decision-grade discovery. DECIDE promotes 2.62 / 2.65 true candidates per sparse world against 2.09 / 2.14 for the fixed 4,800 policy and 2.55 / 2.55 for the fixed 9,600 policy, while spending 4266 / 4318 evaluations (44.4% / 45.0% of the cap). Paired vs halving: +1.56 / +1.55. The regression estimator is load-bearing: the raw-mean stopping control promotes 1.82 / 1.86.",
+ "lineage": "RSD-1 (80% underpowered) -> SIA-1 (allocation frontier) -> SIA-2/SIA-3 (sparse cost) -> SIA-5 (paired method) -> SIA-6 (regression under unequal loadings) -> DG7 (precision-targeted stopping)",
+ "limits": [
+  "simulated linear loading model; effects and loadings drawn from declared ranges",
+  "the decide gate is Bonferroni over eight looks, so it is conservative; other alpha-spending shapes are not tested",
+  "reference panel is the bottom four of the screening ranking; a hostile panel is not modelled",
+  "a candidate promoted at an early look is not re-audited; optional stopping is controlled by the corrected gate, not by a second experiment",
+  "SIA-5 and SIA-6 engines imported unchanged for their arms; one host; no external reviewer"
+ ]
+}

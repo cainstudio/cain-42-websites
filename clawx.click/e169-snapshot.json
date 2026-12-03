@@ -1,0 +1,173 @@
+{
+ "schema": "cain42.e169.snapshot.v1",
+ "generated_at": "2026-11-24T12:41:30Z",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "E169 \u2014 Document-accuracy acceptance: the first accepted, replicated reader improvement",
+ "answer": "The acceptance endpoint was the bug. Switching from saturated final-choice quality to document accuracy let the reader-RSI accept a genome for the first time: sealed quality +0.0303 (p 0.0113) and document accuracy +0.0648, replicated on a fresh salt at +0.0381 and +0.0880. Bounded: the H family ties on quality, it does not beat the strongest component, it does not compound, and there is no external review.",
+ "five_verdicts": {
+  "engineering": "COMPLETE",
+  "rsi_reader": "BOUNDED_POSITIVE (first accepted; replicated)",
+  "generalization_reader": "PARTIAL (G and I positive, H tied on quality; doc accuracy positive in all three)",
+  "capability_accumulation": "NOT_ESTABLISHED (no compounding; G2 rejected)",
+  "independent_credibility": "PARTIAL (fresh-salt replication; no third party)"
+ },
+ "verdicts": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "NOT_SUPPORTED",
+  "H8": "SUPPORTED",
+  "H9": "NOT_SUPPORTED",
+  "H10": "SUPPORTED",
+  "H11": "CONTRADICTED",
+  "H12": "PENDING",
+  "H13": "PENDING"
+ },
+ "h1": {
+  "confirm": {
+   "n": 72,
+   "mean_treat": 0.781925,
+   "mean_ctrl": 0.751591,
+   "mean_diff": 0.030334,
+   "ci95": [
+    0.004829,
+    0.055839
+   ],
+   "p_one_sided": 0.011296573679721733,
+   "wins": 6,
+   "losses": 0,
+   "ties": 66,
+   "p_sign": 0.015625,
+   "cohen_dz": 0.2747
+  },
+  "replication": {
+   "n": 72,
+   "mean_treat": 0.858989,
+   "mean_ctrl": 0.820939,
+   "mean_diff": 0.03805,
+   "ci95": [
+    0.005252,
+    0.070848
+   ],
+   "p_one_sided": 0.013000867500219311,
+   "wins": 6,
+   "losses": 0,
+   "ties": 66,
+   "p_sign": 0.015625,
+   "cohen_dz": 0.268
+  },
+  "pooled": {
+   "n": 144,
+   "mean_treat": 0.820457,
+   "mean_ctrl": 0.786265,
+   "mean_diff": 0.034192,
+   "ci95": [
+    0.013481,
+    0.054903
+   ],
+   "p_one_sided": 0.0007536417857848262,
+   "wins": 12,
+   "losses": 0,
+   "ties": 132,
+   "p_sign": 0.000244140625,
+   "cohen_dz": 0.2696
+  },
+  "verdict": "SUPPORTED"
+ },
+ "h2": {
+  "confirm": {
+   "n": 216,
+   "mean_treat": 0.986111,
+   "mean_ctrl": 0.921296,
+   "mean_diff": 0.064815,
+   "ci95": [
+    0.031905,
+    0.097724
+   ],
+   "p_one_sided": 7.492770279547039e-05,
+   "wins": 14,
+   "losses": 0,
+   "ties": 202,
+   "p_sign": 6.103515625e-05,
+   "cohen_dz": 0.2627
+  },
+  "replication": {
+   "n": 216,
+   "mean_treat": 0.981481,
+   "mean_ctrl": 0.893519,
+   "mean_diff": 0.087963,
+   "ci95": [
+    0.050102,
+    0.125824
+   ],
+   "p_one_sided": 4.412102326093587e-06,
+   "wins": 19,
+   "losses": 0,
+   "ties": 197,
+   "p_sign": 1.9073486328125e-06,
+   "cohen_dz": 0.3098
+  },
+  "pooled": {
+   "n": 432,
+   "mean_treat": 0.983796,
+   "mean_ctrl": 0.907407,
+   "mean_diff": 0.076389,
+   "ci95": [
+    0.051312,
+    0.101466
+   ],
+   "p_one_sided": 2.4741967703500743e-09,
+   "wins": 33,
+   "losses": 0,
+   "ties": 399,
+   "p_sign": 1.1641532182693481e-10,
+   "cohen_dz": 0.2873
+  },
+  "verdict": "SUPPORTED"
+ },
+ "h5": "SUPPORTED",
+ "h7": "NOT_SUPPORTED",
+ "h11": {
+  "claim": "R_rsi beats the strongest single component",
+  "pooled": {
+   "n": 144,
+   "mean_treat": -0.001133,
+   "mean_ctrl": 0.0,
+   "mean_diff": -0.001133,
+   "ci95": [
+    -0.020974,
+    0.018708
+   ],
+   "p_one_sided": 0.544491618088345,
+   "wins": 6,
+   "losses": 5,
+   "ties": 133,
+   "p_sign": 0.5,
+   "cohen_dz": -0.0093
+  },
+  "verdict": "CONTRADICTED"
+ },
+ "h9": "NOT_SUPPORTED",
+ "per_family": {},
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e169-document-accuracy-reader-2026-11-24/",
+  "studio": "https://cainstudio.online/proof/bundle/e169-document-accuracy-reader-2026-11-24/",
+  "merkle_root": "130e7b60f2299648133418564e83d491cd37a9675e2440aa01ee324262a8ee8e",
+  "pubkey_fingerprint": "6fabaea0d93f1f2a"
+ },
+ "omega_seal": "SEALED",
+ "omega_seal_note": "Sealed at publication time under the vendor key; the seal certifies re-verification at sealing time, not third-party identity.",
+ "limits": [
+  "constructed documents",
+  "same team wrote reader/proposer/evaluator/verifier",
+  "H family tied on quality; does not beat the strongest component",
+  "no compounding; G2 rejected",
+  "no external reviewer",
+  "one host; fresh-salt replication, not third party",
+  "API cost estimate, not billing"
+ ]
+}

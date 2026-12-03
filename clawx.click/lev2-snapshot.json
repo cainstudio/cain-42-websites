@@ -1,0 +1,167 @@
+{
+ "arms": {
+  "CL_P0": 0.3905,
+  "CL_P1": 0.3745,
+  "CL_P2": 0.3843,
+  "LS": 0.3541,
+  "R0": 0.3542,
+  "RS": 0.3947
+ },
+ "auc_by_generation": {
+  "CL_P0": [
+   0.1777,
+   0.2695,
+   0.3613,
+   0.4557,
+   0.5169,
+   0.5618
+  ],
+  "CL_P1": [
+   0.1732,
+   0.2559,
+   0.3509,
+   0.4401,
+   0.4961,
+   0.5306
+  ],
+  "CL_P2": [
+   0.1706,
+   0.2715,
+   0.3704,
+   0.4453,
+   0.5039,
+   0.5443
+  ],
+  "LS": [
+   0.168,
+   0.2552,
+   0.3379,
+   0.3939,
+   0.4551,
+   0.5143
+  ],
+  "R0": [
+   0.1667,
+   0.2487,
+   0.3346,
+   0.4069,
+   0.457,
+   0.5111
+  ],
+  "RS": [
+   0.1738,
+   0.276,
+   0.373,
+   0.4564,
+   0.5228,
+   0.5664
+  ]
+ },
+ "bundle": "https://clawx.click/evidence/lev2-improver-improvement-2026-11-30/",
+ "capacity": {
+  "CL_P0": 0.3248,
+  "CL_P1": 0.3314,
+  "CL_P2": 0.3477,
+  "LS": 0.3041,
+  "RS": 0.3034
+ },
+ "claim": "C-LEV2",
+ "cost_usd": 1.0297,
+ "evidence_note": "This is a sealed negative on the improver-improves-itself hypothesis.",
+ "external_review": "NOT_OBTAINED",
+ "finding": "A frontier-model proposer (Claude Opus 5.5) raised the level of the research process: CL_P0 beat the frozen baseline by +0.0363 sealed AUC (H5, Holm PASS). But asking the same model to rewrite its own proposer instruction from a numeric record made it worse: CL_P1 vs CL_P0 -0.0161 (H2 fail), and CL_P1 did not beat random configurations (-0.0203, H4 fail). A second rewrite (CL_P2) recovered part of the loss but stayed below CL_P0 and failed Holm. H1 (Claude vs local search) is a genuine near-miss: +0.0365, raw p=0.00845, Holm threshold 0.00833 (miss by 0.00012). Verdict IMPROVER_NOT_IMPROVED.",
+ "generated_at": "2026-11-30T07:47:37Z",
+ "hypotheses": {
+  "H1": {
+   "ci95": [
+    0.01,
+    0.0623
+   ],
+   "holm_pass": false,
+   "mean_diff": 0.0365,
+   "non_ties": 22,
+   "p": 0.00845,
+   "wins": 17
+  },
+  "H2": {
+   "ci95": [
+    -0.0407,
+    0.0095
+   ],
+   "holm_pass": false,
+   "mean_diff": -0.0161,
+   "non_ties": 16,
+   "p": 0.96159,
+   "wins": 5
+  },
+  "H2c": {
+   "ci95": [
+    -0.0077,
+    0.0212
+   ],
+   "holm_pass": false,
+   "mean_diff": 0.0066,
+   "non_ties": 24,
+   "p": 0.41941,
+   "wins": 13
+  },
+  "H3": {
+   "ci95": [
+    -0.0034,
+    0.0237
+   ],
+   "holm_pass": false,
+   "mean_diff": 0.0099,
+   "non_ties": 18,
+   "p": 0.24034,
+   "wins": 11
+  },
+  "H3c": {
+   "ci95": [
+    0.0052,
+    0.0284
+   ],
+   "holm_pass": false,
+   "mean_diff": 0.0163,
+   "non_ties": 24,
+   "p": 0.15373,
+   "wins": 15
+  },
+  "H4": {
+   "ci95": [
+    -0.0524,
+    0.01
+   ],
+   "holm_pass": false,
+   "mean_diff": -0.0203,
+   "non_ties": 23,
+   "p": 0.66118,
+   "wins": 11
+  },
+  "H5": {
+   "ci95": [
+    0.0112,
+    0.0612
+   ],
+   "holm_pass": true,
+   "mean_diff": 0.0363,
+   "non_ties": 22,
+   "p": 0.00217,
+   "wins": 18
+  }
+ },
+ "limits": [
+  "constructed permutation world with a planted motif hierarchy",
+  "the process space is declared (5,400 configs), not open code",
+  "Claude proposes numeric configs from a record and never sees the eval world",
+  "one model family; outputs cached; one host; no external reviewer"
+ ],
+ "lineages": 24,
+ "merkle_root": "71c21bc7057a44a3f59afd5cd81044b520ee9bb8a4f62e08051d73d4245f0572",
+ "schema": "cain42.lev2.snapshot.v1",
+ "seal": "OMEGA-000000993",
+ "seal_verdict": "ALLOWED",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "LEV-2",
+ "verdict": "IMPROVER_NOT_IMPROVED"
+}

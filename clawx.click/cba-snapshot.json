@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.cba.snapshot.v1",
+ "evolution": "CBA",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T20:28:47Z",
+ "verdict": "NOT_SUPPORTED",
+ "finding": "A fixed 96-row confirmation pool: spreading it over eight candidates inflates the claim by +0.207 / +0.160 against +0.046 / +0.068 for top two (H1 SUPPORTED). TOP1 is honest (+0.004 / +0.005) but two candidates at 48 rows each are not (+0.046 / +0.068, H2 NOT_SUPPORTED), and on one salt spreading to six or eight recovered a better rule (H3 NOT_SUPPORTED). Two or three still beat one on true accuracy (H4 SUPPORTED). The sealed verdict is NOT_SUPPORTED.",
+ "headline": {
+  "arms": 6,
+  "worlds": 24,
+  "budget": 576,
+  "top1_over_s1": 0.004232,
+  "top1_over_s2": 0.004666,
+  "top2_over_s1": 0.046007,
+  "top2_over_s2": 0.068034,
+  "top8_over_s1": 0.206706,
+  "top8_over_s2": 0.160373,
+  "top1_true_s1": 0.766601,
+  "top1_true_s2": 0.749674,
+  "top3_true_s1": 0.803385,
+  "top3_true_s2": 0.763672,
+  "oracle_s1": 0.849609,
+  "oracle_s2": 0.843099,
+  "memory_entries": 732,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_spreading_inflates_the_claim": "SUPPORTED",
+  "H2_concentration_is_honest": "NOT_SUPPORTED",
+  "H3_spreading_buys_no_capability": "NOT_SUPPORTED",
+  "H4_two_or_three_beats_one": "SUPPORTED",
+  "H5_integrity_and_no_authority": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000813",
+ "seal_number": 813,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2f0a8566097d5a4dab73811b504523728347ce76334d2cce564f350cff66bc08",
+ "bundle": "https://clawx.click/evidence/cba-confirmation-allocation-2026-11-28/",
+ "verifier_checks": "280/280",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED"
+}

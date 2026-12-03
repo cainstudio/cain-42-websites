@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN Impact - Causal Impact Intelligence · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+:root{--bg:#090c12;--bg2:#11151f;--border:#1f2531;--text:#eef1f6;--muted:#7c8598;--accent:#5b8cff;--success:#38d39f;--warning:#f59e0b;--danger:#ef4444}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,system-ui,sans-serif;line-height:1.6;padding:0 24px 24px}
+.cs-top{margin-bottom:24px!important}
+h1{font-size:1.8rem;letter-spacing:-0.02em;margin-bottom:8px}
+h2{font-size:1.2rem;color:var(--muted);margin:24px 0 12px;text-transform:uppercase;letter-spacing:0.05em}
+.badge{display:inline-block;font-size:0.7rem;padding:4px 12px;border-radius:20px;font-weight:600}
+.badge-critical{background:#ef444420;color:var(--danger);border:1px solid var(--danger)}
+.badge-high{background:#f59e0b20;color:var(--warning);border:1px solid var(--warning)}
+.badge-medium{background:#5b8cff20;color:var(--accent);border:1px solid var(--accent)}
+.badge-low{background:#38d39f20;color:var(--success);border:1px solid var(--success)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h3{font-size:0.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:12px}
+.metric{font-size:2rem;font-weight:700}
+.metric-label{font-size:0.8rem;color:var(--muted);margin-top:4px}
+.list-item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)}
+.list-item:last-child{border-bottom:none}
+.entity-tag{display:inline-block;background:var(--border);padding:2px 8px;border-radius:4px;font-size:0.75rem;margin:2px}
+.explain-box{background:var(--bg2);border-left:4px solid var(--accent);padding:16px;border-radius:0 8px 8px 0;margin-top:16px}
+.explain-box h4{color:var(--accent);margin-bottom:8px}
+.explain-box ol{padding-left:20px}
+.explain-box li{margin:6px 0}
+.causal-chain{font-family:monospace;font-size:0.85rem;background:var(--bg);padding:12px;border-radius:8px;margin-top:8px}
+.chain-step{padding:4px 0}
+.chain-arrow{color:var(--accent)}
+.json-output{background:var(--bg);padding:16px;border-radius:8px;font-family:monospace;font-size:0.8rem;overflow-x:auto;white-space:pre}
+.api-endpoint{display:flex;align-items:center;gap:12px;padding:8px 0}
+.method{font-weight:700;padding:4px 8px;border-radius:4px;font-size:0.75rem}
+.method-get{background:#38d39f30;color:var(--success)}
+.method-post{background:#5b8cff30;color:#ff8a92}
+.path{font-family:monospace}
+.status-200{color:var(--success);margin-left:auto}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:10px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:none;cursor:pointer}
+.btn:hover{opacity:0.9}
+.impact-score{font-size:3rem;font-weight:800;text-align:center;padding:20px}
+.impact-label{text-align:center;font-size:0.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em}
+.section{margin-top:32px}
+.error{color:var(--danger);padding:8px 12px;background:#ef444410;border-radius:6px;margin:8px 0}
+.success{color:var(--success);padding:8px 12px;background:#38d39f10;border-radius:6px;margin:8px 0}
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="CAIN Impact - Causal Impact Intelligence · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN Impact - Causal Impact Intelligence · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+<h1>CAIN Impact <span class="badge badge-high">BETA</span></h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p style="color:var(--muted);margin-bottom:24px">Causal Impact, Blast-Radius & Consequence Intelligence for Autonomous AI Systems</p>
+
+<div class="grid">
+ <div class="card">
+  <h3>Impact Score</h3>
+  <div class="impact-score" id="impact-score">--</div>
+  <div class="impact-label">Overall Impact</div>
+ </div>
+ <div class="card">
+  <h3>Open Incidents</h3>
+  <div class="metric" id="open-incidents">--</div>
+  <div class="metric-label">Active impact analysis</div>
+ </div>
+ <div class="card">
+  <h3>Blast Radius</h3>
+  <div class="metric" id="blast-radius">--</div>
+  <div class="metric-label">Entities affected</div>
+ </div>
+ <div class="card">
+  <h3>Authority Exposure</h3>
+  <div class="metric" id="auth-exposure">--</div>
+  <div class="metric-label">Permissions exposed</div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Impact Breakdown</h2>
+ <div class="grid">
+  <div class="card">
+   <h3>Affected Agents</h3>
+   <div id="affected-agents">--</div>
+  </div>
+  <div class="card">
+   <h3>Affected Tools</h3>
+   <div id="affected-tools">--</div>
+  </div>
+  <div class="card">
+   <h3>Affected Skills</h3>
+   <div id="affected-skills">--</div>
+  </div>
+  <div class="card">
+   <h3>Affected Policies</h3>
+   <div id="affected-policies">--</div>
+  </div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>WHY This Impact Level?</h2>
+ <div class="explain-box" id="explain-box">
+  <h4>Root Cause Analysis</h4>
+  <ol id="explain-steps">
+   <li>Loading impact data...</li>
+  </ol>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Causal Chain</h2>
+ <div class="card">
+  <div class="causal-chain" id="causal-chain">
+   <div class="chain-step">Select an incident to trace causal propagation</div>
+  </div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>Simulate What-If</h2>
+ <div class="card">
+  <div style="margin-bottom:16px">
+   <label for="scenario" style="display:block;margin-bottom:4px;font-size:0.85rem;color:var(--muted)">Scenario</label>
+   <select id="scenario" style="width:100%;padding:8px 12px;background:var(--bg);border:1px solid var(--border);border-radius:6px;color:var(--text)">
+    <option value="remove">Remove Entity</option>
+    <option value="disable">Disable Entity</option>
+    <option value="change">Change Entity</option>
+    <option value="deploy">Deploy New Version</option>
+   </select>
+  </div>
+  <div style="margin-bottom:16px">
+   <label style="display:block;margin-bottom:4px;font-size:0.85rem;color:var(--muted)">Entity ID</label>
+   <input type="text" id="entity-id" placeholder="e.g., tool:v1, skill:v2" style="width:100%;padding:8px 12px;background:var(--bg);border:1px solid var(--border);border-radius:6px;color:var(--text)">
+  </div>
+  <button class="btn" data-cain-h="h1">Run Simulation</button>
+  <div id="sim-result" style="margin-top:16px"></div>
+ </div>
+</div>
+
+<div class="section">
+ <h2>API Endpoints</h2>
+ <div class="card">
+  <div class="api-endpoint"><span class="method method-get">GET</span><span class="path">/fabric/impact/health</span><span class="status-200">LIVE</span></div>
+  <div class="api-endpoint"><span class="method method-get">GET</span><span class="path">/fabric/impact/status</span><span class="status-200">LIVE</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span class="path">/fabric/impact/analyze</span><span class="status-200">LIVE</span></div>
+  <div class="api-endpoint"><span class="method method-get">GET</span><span class="path">/fabric/impact/incidents</span><span class="status-200">LIVE</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span class="path">/fabric/impact/simulate</span><span class="status-200">LIVE</span></div>
+  <div class="api-endpoint"><span class="method method-post">POST</span><span class="path">/fabric/impact/compare</span><span class="status-200">LIVE</span></div>
+ </div>
+</div>
+
+<script>
+const API = '/fabric/impact';
+// Each visitor gets a private sandbox in the shared demo namespace (demo-*), which needs no key and never holds customer data.
+let tenant = 'demo-impact_' + Date.now();
+
+async function api(method, path, data) {
+ const url = path + (path.includes('?') ? '&' : '?') + 'tenant=' + tenant;
+ const opts = { method, headers: {'Content-Type': 'application/json'} };
+ if (data) opts.body = JSON.stringify(data);
+ try {
+  const r = await fetch(url, opts);
+  return await r.json();
+ } catch(e) { return {error: e.message}; }
+}
+
+async function loadStatus() {
+ const d = await api('GET', API + '/status');
+ if (d.error) {
+  document.getElementById('impact-score').textContent = 'ERR';
+  document.getElementById('open-incidents').textContent = 'ERR';
+  return;
+ }
+ document.getElementById('open-incidents').textContent = d.incidents_open || 0;
+ document.getElementById('blast-radius').textContent = '--';
+ document.getElementById('auth-exposure').textContent = '--';
+ document.getElementById('impact-score').textContent = '--';
+}
+
+async function runSimulation() {
+ const scenario = document.getElementById('scenario').value;
+ const entity = document.getElementById('entity-id').value;
+ if (!entity) {
+  document.getElementById('sim-result').innerHTML = '<div class="error">Enter an entity ID</div>';
+  return;
+ }
+ const d = await api('POST', API + '/simulate', {
+  scenario, entity, entity_type: 'tool', parameters: {}
+ });
+ if (d.error) {
+  document.getElementById('sim-result').innerHTML = '<div class="error">' + d.error + '</div>';
+  return;
+ }
+ let html = '<div class="success">';
+ html += '<strong>Scenario:</strong> ' + d.scenario + '<br>';
+ html += '<strong>Affected:</strong> ' + d.affected_entities.length + ' entities<br>';
+ html += '<strong>Confidence:</strong> ' + (d.confidence || 0).toFixed(2) + '<br>';
+ html += '<strong>Assumptions:</strong> ' + (d.assumptions || []).length + '<br>';
+ html += '<strong>Unknowns:</strong> ' + (d.unknowns || []).length;
+ html += '</div>';
+ if (d.unknowns && d.unknowns.length) {
+  html += '<ul style="margin-top:8px;font-size:0.85rem;color:var(--muted)">';
+  d.unknowns.forEach(u => html += '<li>' + u + '</li>');
+  html += '</ul>';
+ }
+ document.getElementById('sim-result').innerHTML = html;
+}
+
+loadStatus();
+</script>
+<script>
+/* cain: handlers moved out of inline attributes (scripts/ops/unline_handlers.py) */
+(function () {
+ function on(id, type, fn) {
+  document.querySelectorAll('[data-cain-h="' + id + '"]').forEach(function (el) {
+   el.addEventListener(type, function (event) { if (fn.call(el, event) === false) event.preventDefault(); });
+  });
+ }
+ on('h1', 'click', function (event) { runSimulation(); });
+})();
+</script>
+</body>
+</html>

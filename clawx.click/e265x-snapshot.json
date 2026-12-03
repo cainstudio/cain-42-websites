@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e265x.snapshot.v1",
+ "evolution": "E265-X",
+ "parent_evolution": "E263",
+ "parallel_to": "E265 (beam grammar)",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T13:18:12Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "primary_exact": 47,
+  "primary_total": 48,
+  "secondary_exact": 47,
+  "secondary_total": 48,
+  "replication_primary": 48,
+  "replication_secondary": 42,
+  "greedy_primary": 40,
+  "greedy_secondary": 39,
+  "mcnemar_p": 0.01953125,
+  "accuracy_diff": {
+   "mean": 0.008229166666666668,
+   "ci95": [
+    0.001666666666666668,
+    0.015624999999999993
+   ]
+  },
+  "e264_collapsed_terms": 39,
+  "e264_terms": 72,
+  "sealed_worlds": 192,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_primary_exact": "SUPPORTED",
+  "H2_beats_accuracy_greedy": "SUPPORTED",
+  "H3_secondary_exact": "SUPPORTED",
+  "H4_replication": "SUPPORTED",
+  "H5_consistency_mechanism": "NOT_SUPPORTED",
+  "H6_e264_forensic": "SUPPORTED",
+  "H7_checkpoint_resume": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000221",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9ba221f4c259ff38867731e8eebdf67e8cd12777f4a1b2c23782e9726bfee236",
+ "bundle": "https://clawx.click/evidence/e265-exact-structure-2026-11-25/",
+ "verifier_checks": "71/71",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed noise-free DNF; the inductive bias (an exact consistent rule exists) is true by construction",
+  "development exposes only 8 features / 2-literal terms; sealed uses 12 features / 3-4 literal terms",
+  "48 sealed worlds per set per salt; 192 sealed worlds total",
+  "external reviewer NOT OBTAINED; same team wrote worlds, arms and verifier",
+  "no third-party audit; no model call; no API spend",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

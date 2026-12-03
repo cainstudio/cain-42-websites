@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.ace3.snapshot.v1",
+ "study": "ACE-3",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:43:33Z",
+ "verdict": "SUPPORTED",
+ "seal": "OMEGA-000000916",
+ "seal_number": 916,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "b90e4b0fe0d3a4428276c69470126d0e5117ed033ab7a306f40ecaecebb3ef15",
+ "bundle": "ace3-split-majority-2026-11-29",
+ "verifier_checks": "22/22",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "means": {
+  "ace3salt1": {
+   "EXACT": 0.0328,
+   "SPLIT": 0.1391,
+   "ENSEMBLE": 0.075,
+   "SPLIT_MAJORITY": 0.4297
+  },
+  "ace3salt2": {
+   "EXACT": 0.0281,
+   "SPLIT": 0.0766,
+   "ENSEMBLE": 0.0625,
+   "SPLIT_MAJORITY": 0.3094
+  }
+ },
+ "H1": {
+  "ace3salt1": true,
+  "ace3salt2": true
+ },
+ "H2": {
+  "ace3salt1": true,
+  "ace3salt2": true
+ },
+ "limits": "constructed mixed worlds; record-level verification; no external reviewer"
+}

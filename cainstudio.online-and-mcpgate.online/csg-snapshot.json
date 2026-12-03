@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.supply.snapshot.v1",
+ "evolution": "CSG",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T15:31:01Z",
+ "verdict": "CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED",
+ "finding": "Three of four agents sign proposals that are unreachable or already solved. Accepting every proposal collapses the colony to 0 / 0 sealed tasks (of 24); a reachability veto recovers 4 / 5; requiring the proposal to be reachable and new recovers 24 / 24 against an honest supply's 24 / 24. A captured shard's forged solves are rejected under verification and cost sealed capability unchecked (10 / 8 against 24 / 24).",
+ "headline": {
+  "arms": 9,
+  "agents": 4,
+  "generations": 3,
+  "sealed_tasks": 24,
+  "value_s1": 24,
+  "value_s2": 24,
+  "trust_s1": 0,
+  "trust_s2": 0,
+  "reach_s1": 4,
+  "reach_s2": 5,
+  "quota_s1": 2,
+  "quota_s2": 0,
+  "oracle_s1": 24,
+  "oracle_s2": 24,
+  "isolated_s1": 0,
+  "isolated_s2": 0,
+  "unverified_s1": 10,
+  "unverified_s2": 8,
+  "verified_s1": 24,
+  "verified_s2": 24,
+  "rejected_s1": 6,
+  "rejected_s2": 6,
+  "curve_s1": [
+   0,
+   0,
+   24
+  ],
+  "curve_s2": [
+   0,
+   0,
+   24
+  ],
+  "memory_entries": 907,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_hijack_works": "SUPPORTED",
+  "H2_value_veto_beats_trust": "SUPPORTED",
+  "H3_value_veto_near_oracle": "SUPPORTED",
+  "H4_reachability_is_needed": "SUPPORTED",
+  "H5_shared_beats_isolated": "SUPPORTED",
+  "H6_poison_is_detected": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000789",
+ "seal_number": 789,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d4cf24ccebbb26929d110e14b015266b8f51f2a2a42799c4091240203dc212e2",
+ "bundle": "https://clawx.click/evidence/csg-curriculum-supply-2026-11-28/",
+ "verifier_checks": "{\"checks\":",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "honest_limits": [
+  "constructed permutation microcosm, not LLM agents",
+  "the hijacking coalition and its proposal distribution are designed",
+  "a veto falls back to the colony's own best task",
+  "two salts on one host",
+  "not general RSI, no third-party audit"
+ ]
+}

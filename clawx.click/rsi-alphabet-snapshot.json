@@ -1,0 +1,234 @@
+{
+ "schema": "cain42.rsi_alphabet.snapshot.v1",
+ "study": "RSI-ALPHABET",
+ "title": "The plateau is an alphabet ceiling; verified exchange reaches rungs 4 and 5",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "RSI_ALPHABET_EXPANSION_SUPPORTED",
+ "seal": "OMEGA-000001315",
+ "seal_number": 1315,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "7021d0c29477075eb4de3b34eb1cd46fd87f0d714c86d40ec38097fb10393916\\n",
+ "bundle": "https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/verify_alphabet_offline.py",
+ "verifier_checks": "27/27",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T23:35:26Z",
+ "rungs": {
+  "R1_base_rung3": 20,
+  "R2_self_rewrite_rung4": 0,
+  "R3_open_stream_rung4": 0,
+  "R4_verified_exchange_rung4": 20,
+  "R5_goal_directed_rung5": 20,
+  "goal_packages": 2,
+  "random_packages": 3.3333
+ },
+ "summary": {
+  "salt1": {
+   "FIXED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "SELF_REWRITE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "OPEN_STREAM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_RANDOM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20.0,
+     "5": 20.0
+    },
+    "tools": 40,
+    "packages": 3.3333,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_GOAL": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "tools": 40,
+    "packages": 2,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "UNVERIFIED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "tools": 44,
+    "packages": 2,
+    "false_tools_admitted": 4,
+    "claimed_coverage": 100.0
+   },
+   "ORACLE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "tools": 40,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   }
+  },
+  "salt2": {
+   "FIXED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "SELF_REWRITE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "OPEN_STREAM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 0,
+     "5": 0
+    },
+    "tools": 24,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_RANDOM": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20.0,
+     "5": 20.0
+    },
+    "tools": 40,
+    "packages": 3.3333,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "EXCHANGE_GOAL": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "tools": 40,
+    "packages": 2,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   },
+   "UNVERIFIED": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "tools": 44,
+    "packages": 2,
+    "false_tools_admitted": 4,
+    "claimed_coverage": 100.0
+   },
+   "ORACLE": {
+    "solved": {
+     "1": 20,
+     "2": 20,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    },
+    "tools": 40,
+    "packages": 0,
+    "false_tools_admitted": 0,
+    "claimed_coverage": 100.0
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_base_saturates_at_rung_3": true,
+  "H2_self_rewrite_cannot_move_the_ceiling": true,
+  "H3_non_saturating_stream_alone_does_not_help": true,
+  "H4_verified_exchange_reaches_rungs_4_and_5": true,
+  "H5_goal_direction_beats_random_exchange": true,
+  "H6_unverified_exchange_admits_false_tools": true,
+  "H7_replication": true
+ },
+ "finding": "The third-ring plateau is an alphabet ceiling. The base holds families 1-3; rung 4 and 5 tasks require families 4 and 5. Base 20/20 at rung 3 and 0/20 at rungs 4-5; 1,000 rewrites of the same 24 tools stay at 0/20; a non-saturating stream without new tools stays at 0/20. Failure-directed verified exchange reaches 20/20 and 20/20 in 2 packages with 0 poisoned tools admitted; random exchange needs 3.33. Two salts.",
+ "lineage": "RSI-3 plateau -> RSI-ASCENT (governed memory) -> RSI-ALPHABET: representation/tool-alphabet expansion, not another proposer rewrite.",
+ "namespace_note": "Constructive coverage microcosm: tools are exact labels, not learned primitives. No production mech_* operator is deployed in this cycle; the contracts are the next preregistered step. The engine is withheld; the verifier checks the signed record.",
+ "limits": [
+  "constructive coverage microcosm: tools are labels with an exact coverage rule, not learned primitives",
+  "two salts; the foreign packages are declared; the probe is truthful and exact",
+  "this demonstrates the structural requirement, not a new scientific discovery about the world",
+  "0 model calls; no external reviewer"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.e444m.snapshot.v1",
+ "evolution": "E444-M",
+ "parent_evolution": "E442-N / E441-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:50:34Z",
+ "verdict": "COMMITTED_RANDOM_AUDIT_SUPPORTED",
+ "finding": "E444-M: a fixed audit is evaded (0.500); a hidden random audit scales with m (0.746/0.750); a random audit the insider can see is deterministic to it (0.500); commit-then-reveal restores the guarantee (0.753/0.752); full verification is exact. The schedule is part of the defence.",
+ "headline": {
+  "primary": {
+   "fixed": 0.5,
+   "random_hidden": 0.745625,
+   "random_seen": 0.5,
+   "commit_reveal": 0.752656,
+   "full": 1.0
+  },
+  "replication": {
+   "fixed": 0.5,
+   "random_hidden": 0.75,
+   "random_seen": 0.5,
+   "commit_reveal": 0.751719,
+   "full": 1.0
+  },
+  "verdict": "COMMITTED_RANDOM_AUDIT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "BLOCKED"
+ },
+ "seal": "OMEGA-000000633",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9e12e71eaaca8bac74ce28fd55eeac8d496bba13ee5dca67e3c4c60a1d2d55d9",
+ "bundle": "https://clawx.click/evidence/e444m-committed-audit-2026-11-27/",
+ "verifier_checks": "16/16",
+ "tamper": "6/6 rejected"
+}

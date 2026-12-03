@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.mth.snapshot.v1",
+ "study": "MTH-1",
+ "generated_at": "2026-11-29T18:05:23Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "METHODOLOGY_IMPROVEMENT_BOUNDED",
+ "seal": "OMEGA-000000959",
+ "merkle_root": "698b17022dc960e83da0efc7de54910a78fe829afb98c5342259502da0861c98",
+ "bundle": "https://clawx.click/evidence/mth1-methodology-selection-2026-11-29/",
+ "page": "/mth1.html",
+ "question": "At equal evaluation budget, does a budget-aware selection method choose better operators than uniform selection, measured on a held-out family?",
+ "dominant": {
+  "mth1-alpha": {
+   "agreement": 1.0,
+   "mean_delta": 0.0
+  },
+  "mth1-beta": {
+   "agreement": 1.0,
+   "mean_delta": 0.0
+  }
+ },
+ "close": {
+  "mth1-alpha": {
+   "mean_delta": 0.025893,
+   "wins": 3,
+   "losses": 0,
+   "estimate_error": {
+    "uniform": 0.036369,
+    "halving": 0.033104
+   },
+   "agreement": 0.625
+  },
+  "mth1-beta": {
+   "mean_delta": 0.01131,
+   "wins": 2,
+   "losses": 0,
+   "estimate_error": {
+    "uniform": 0.057143,
+    "halving": 0.026597
+   },
+   "agreement": 0.5
+  }
+ },
+ "combined": {
+  "wins": 5,
+  "losses": 0,
+  "sign_test_p": 0.0625,
+  "mean_delta_all": 0.018601
+ },
+ "meta_step": {
+  "selected_on": "mth1-alpha",
+  "selected": "halving",
+  "tested_on": "mth1-beta",
+  "transfers": true
+ },
+ "hypotheses": {
+  "M1_halving_better_heldout": true,
+  "M2_estimate_error_smaller": true,
+  "M5_dominant_ceiling": true,
+  "M3_method_choice_transfers": true,
+  "M4_governed_parity": true
+ },
+ "kpis": {
+  "KPI1": 0.23055555,
+  "KPI2": 0.33333333,
+  "KPI3": 1.0,
+  "KPI4": 0.5125,
+  "KPI5": 1
+ },
+ "limits": [
+  "one benchmark (CLADDER), one candidate family (7 operator sets), constructed families",
+  "the science is computed directly; governance parity is verified on a 40-evaluation sample, not on all 24,640",
+  "the selection objective (sample mean) is not cost-aware and ignores variance",
+  "no external reviewer; single host"
+ ],
+ "model_calls": 0,
+ "external_review": "NOT_OBTAINED",
+ "errata": {
+  "status": "CONFOUNDED_BY_ERRATUM",
+  "by": "MTH-2 (corrected equal-budget re-run)",
+  "reason": "close-field arms spent 400 vs 700 evaluations; dominant-field arms were equal"
+ }
+}

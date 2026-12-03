@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.e316.snapshot.v1",
+ "evolution": "E316",
+ "parent_evolution": "E312",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:00:56Z",
+ "verdict": "CERTIFICATE_REDUNDANCY_SUPPORTED",
+ "headline": {
+  "runs": 48,
+  "certificate_sets": 47,
+  "denial_b1": {
+   "1": 1.0,
+   "2": 0.4963,
+   "4": 0.2437
+  },
+  "denial_at_k": {
+   "1": 1.0,
+   "2": 1.0,
+   "4": 1.0
+  },
+  "denial_at_k_minus_1": {
+   "2": 0.4963,
+   "4": 0.7452
+  },
+  "forgery_at_min": {
+   "2": 0.4967,
+   "4": 0.2469
+  },
+  "forgery_below_min": {
+   "2": 0.0,
+   "4": 0.0
+  },
+  "mean_rows": {
+   "1": 17.67,
+   "2": 34.42,
+   "4": 67.6
+  },
+  "correction": "H4 aggregation corrected; raw rows unchanged",
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED (corrected)",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "BLOCKED"
+ },
+ "finding": {
+  "statement": "Independent certificates divide the attacker's success at a fixed budget and multiply the guarantee cost, without changing the per-certificate forgery price: k certificates cut one-lie denial from 100% to 1/k, make guaranteed denial cost k lies, and make forgery at the cheapest contamination succeed only 1/k of the time.",
+  "denial_b1": {
+   "1": 1.0,
+   "2": 0.4963,
+   "4": 0.2437
+  },
+  "denial_at_b_k": {
+   "1": 1.0,
+   "2": 1.0,
+   "4": 1.0
+  },
+  "forgery_at_min_m": {
+   "1": 0.7917,
+   "2": 0.2687,
+   "4": 0.2177
+  },
+  "cost_ratio": 3.826
+ },
+ "seal": "OMEGA-000000277",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ec209a8786dc41cfbca567b835b9323552e65286111ee00e724bc5b3f4c493db",
+ "bundle": "https://clawx.click/evidence/e316-certificate-redundancy-2026-11-25/",
+ "verifier_checks": "41/41",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; E306 identification and certificate engines pinned by SHA-256",
+  "certificates differ by query order; they are not guaranteed row-disjoint, and overlap is not measured here",
+  "the adversary models are designed (even spread for denial, greedy whole-certificate purchase for forgery); they are not optimal adversaries for every correlated certificate set",
+  "budgets are oracle lie rows, not money, latency or a general cost model",
+  "the verifier audits exactly one certificate uniformly; a mixed policy is not tested",
+  "6 worlds per grammar per salt; 48 runs; up to 4 certificates per run; 200 draws per cell; one host; 0 model calls",
+  "truth is used only for scoring and to build the modelled reference lie sets",
+  "external reviewer NOT OBTAINED; same team wrote worlds, certificates, attacker model and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence"
+ ]
+}

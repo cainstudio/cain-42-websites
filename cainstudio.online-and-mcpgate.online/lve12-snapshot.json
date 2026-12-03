@@ -1,0 +1,250 @@
+{
+ "schema": "cain42.lve12.snapshot.v1",
+ "study": "LVE-12",
+ "title": "Frontier-gated acquisition: a labelled frontier repairs the justification failure",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001571",
+ "seal_number": 1571,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "059a0ac04b80a3fe57f8af5cbdfd52ebc587f18e9906554de0134e31d64069a3",
+ "bundle": "https://clawx.click/evidence/lve12-frontier-acquisition-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/lve12-frontier-acquisition-2026-12-01/verify_lve12_offline.py",
+ "verifier_checks": "21/21 from a clean copy",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T16:15:29Z",
+ "design": {
+  "generations": 6,
+  "lineages": 12,
+  "worlds_per_lineage": 12,
+  "salts": 2,
+  "paired_units": 288,
+  "sesoi": 0.05,
+  "mde80": 0.011177,
+  "unit": "world",
+  "successor_types": [
+   9,
+   10,
+   11
+  ]
+ },
+ "means": {
+  "lve12-salt-6233dc5f3935": {
+   "0": {
+    "A": 0.559787,
+    "BEXT": 0.559787,
+    "GATE": 0.559787,
+    "FRONT": 0.559787,
+    "ORACLE": 0.559787
+   },
+   "1": {
+    "A": 0.559787,
+    "BEXT": 0.612522,
+    "GATE": 0.649523,
+    "FRONT": 0.654867,
+    "ORACLE": 0.694634
+   },
+   "2": {
+    "A": 0.559787,
+    "BEXT": 0.699788,
+    "GATE": 0.717665,
+    "FRONT": 0.729357,
+    "ORACLE": 0.719238
+   },
+   "3": {
+    "A": 0.559787,
+    "BEXT": 0.738064,
+    "GATE": 0.717665,
+    "FRONT": 0.736437,
+    "ORACLE": 0.738607
+   },
+   "4": {
+    "A": 0.559787,
+    "BEXT": 0.749186,
+    "GATE": 0.717665,
+    "FRONT": 0.744331,
+    "ORACLE": 0.737766
+   },
+   "5": {
+    "A": 0.559787,
+    "BEXT": 0.741509,
+    "GATE": 0.717665,
+    "FRONT": 0.751194,
+    "ORACLE": 0.744927
+   }
+  },
+  "lve12-salt-879484f86875": {
+   "0": {
+    "A": 0.556776,
+    "BEXT": 0.556776,
+    "GATE": 0.556776,
+    "FRONT": 0.556776,
+    "ORACLE": 0.556776
+   },
+   "1": {
+    "A": 0.556776,
+    "BEXT": 0.646512,
+    "GATE": 0.651259,
+    "FRONT": 0.651259,
+    "ORACLE": 0.691054
+   },
+   "2": {
+    "A": 0.556776,
+    "BEXT": 0.731988,
+    "GATE": 0.717529,
+    "FRONT": 0.720296,
+    "ORACLE": 0.716743
+   },
+   "3": {
+    "A": 0.556776,
+    "BEXT": 0.753092,
+    "GATE": 0.7229,
+    "FRONT": 0.728407,
+    "ORACLE": 0.738715
+   },
+   "4": {
+    "A": 0.556776,
+    "BEXT": 0.755887,
+    "GATE": 0.7229,
+    "FRONT": 0.752631,
+    "ORACLE": 0.751302
+   },
+   "5": {
+    "A": 0.556776,
+    "BEXT": 0.782905,
+    "GATE": 0.7229,
+    "FRONT": 0.763916,
+    "ORACLE": 0.758301
+   }
+  }
+ },
+ "contrasts": {
+  "FRONT-GATE|gen5": {
+   "n": 288,
+   "mean": 0.037272,
+   "sd": 0.067703,
+   "se": 0.003989,
+   "t": 9.3427,
+   "p": 0.0,
+   "ci95": [
+    0.029453,
+    0.045091
+   ],
+   "mde80": 0.011177,
+   "wins": 162,
+   "losses": 57,
+   "outcome": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "FRONT-BEXT|gen5": {
+   "n": 288,
+   "mean": -0.004652,
+   "sd": 0.06554,
+   "se": 0.003862,
+   "t": -1.2046,
+   "p": 0.2283473,
+   "ci95": [
+    -0.012222,
+    0.002917
+   ],
+   "mde80": 0.01082,
+   "wins": 76,
+   "losses": 81,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "FRONT-A|gen5": {
+   "n": 288,
+   "mean": 0.199273,
+   "sd": 0.134066,
+   "se": 0.0079,
+   "t": 25.2246,
+   "p": 0.0,
+   "ci95": [
+    0.183789,
+    0.214757
+   ],
+   "mde80": 0.022132,
+   "wins": 270,
+   "losses": 13,
+   "outcome": "CONFIRMED"
+  },
+  "FRONT-ORACLE|gen5": {
+   "n": 288,
+   "mean": 0.005941,
+   "sd": 0.076576,
+   "se": 0.004512,
+   "t": 1.3166,
+   "p": 0.1879804,
+   "ci95": [
+    -0.002903,
+    0.014785
+   ],
+   "mde80": 0.012642,
+   "wins": 84,
+   "losses": 70,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "GATE-A|gen5": {
+   "n": 288,
+   "mean": 0.162001,
+   "sd": 0.105824,
+   "se": 0.006236,
+   "t": 25.9794,
+   "p": 0.0,
+   "ci95": [
+    0.149779,
+    0.174223
+   ],
+   "mde80": 0.01747,
+   "wins": 245,
+   "losses": 16,
+   "outcome": "CONFIRMED"
+  }
+ },
+ "hypotheses": {
+  "H1_frontier_repairs": false,
+  "H2_beats_random": false,
+  "H3_beats_frozen": true,
+  "H4_adopts_primitive": false,
+  "H5_near_oracle": true,
+  "H6_cost_bound": true
+ },
+ "hypotheses_supported": 3,
+ "hypotheses_total": 6,
+ "cardinality_adoption_rate": 0.15,
+ "meta_cost": {
+  "GATE": 2112,
+  "FRONT": 2532.4,
+  "ORACLE": 2672.8
+ },
+ "adopted_ops": {
+  "GATE": [
+   "cardinality",
+   "or2",
+   "xor2"
+  ],
+  "FRONT": [
+   "cardinality",
+   "maj5",
+   "or2",
+   "parity3",
+   "residual",
+   "xor2"
+  ],
+  "ORACLE": [
+   "cardinality",
+   "maj5",
+   "or2",
+   "parity3",
+   "residual",
+   "xor2"
+  ]
+ },
+ "finding": "A labelled frontier repairs the direction of the justification failure: FRONT beats the known-type gate by +0.0373 (MDE 0.0112), below the 0.05 materiality gate, and lands statistically indistinguishable from the oracle (+0.0059). It does not beat random (-0.0047) by the required margin, and the primitive was adopted in only 15% of lineage-generations. The frontier check is a real but immaterial repair; random already reaches the same ceiling.",
+ "limits": [
+  "constructed boolean families; the frontier worlds are reserved but come from the same generator",
+  "the cardinality primitive is declared by the operator",
+  "the frontier check is charged, but the successor budget is held at 96 rows for every arm, so the total differs (reported)",
+  "near transfer only; one host; two salts; no external reviewer"
+ ]
+}

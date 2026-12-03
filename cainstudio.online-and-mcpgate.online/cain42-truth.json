@@ -1,0 +1,326 @@
+{
+ "authority": {
+  "conditions": [
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "lease TTL expires",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "trust falls below the floor",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "agent identity changes (model swapped)",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "tool schema changes after authorization (rug-pull)",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "security context changes",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "trajectory fork / substitution",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "explicit revocation (terminate)",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "required evidence disappears",
+    "refusal_source": "SELF-REPORTED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "condition": "delegating parent quarantined (child keeps nothing)",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "LIVE"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "policy root changes",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "REAL"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "policy source unreadable",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "REAL"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "risk budget exhausted",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "REAL"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "blast-radius budget exhausted",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "REAL"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "cluster epoch changes",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "INJECTED"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "cluster membership changes",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "INJECTED"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "cluster membership cannot be established",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "INJECTED"
+   },
+   {
+    "bundle": "e7-lease-2026-09-28",
+    "condition": "delegate exhausts its parent's budget",
+    "refusal_source": "CHAIN-DERIVED",
+    "result": "PASS",
+    "tool_ran_after_trip": 0,
+    "trip": "REAL"
+   }
+  ],
+  "injected_trips": 3,
+  "real_trips": 14,
+  "real_trips_refused": 14,
+  "self_reported_refusals": 1
+ },
+ "canonical_definition": "CAIN-42 is a trust and control runtime for autonomous AI systems. It sits between AI agents and consequential actions. Agents propose; proposals do not create authority. CAIN-42 evaluates identity, policy, trust, risk and authorization before an action can cross the enforcement boundary, and records signed evidence of what was decided and what happened.",
+ "canonical_name": "CAIN-42",
+ "claims_registry": {
+  "by_status": {
+   "BENCHMARKED": 2,
+   "FAILED": 2,
+   "NOT_IMPLEMENTED": 3,
+   "SIMULATED": 2,
+   "TESTED": 31,
+   "UNVERIFIED": 3,
+   "VERIFIED": 22
+  },
+  "source": "/evidence/claims/CAIN42_FINAL_PUBLIC_CLAIMS.json",
+  "total": 65
+ },
+ "clusters": [
+  {
+   "agreement": {
+    "same_height": true,
+    "same_state": true,
+    "same_view": true
+   },
+   "cluster_id": "cain-mr-01",
+   "f": 1,
+   "git_commit": "81bdf8418178750be8def719d38c6739d291d0c5",
+   "hosts": 4,
+   "n": 4,
+   "quorum": 3,
+   "regions": [
+    "atl",
+    "lax",
+    "mia"
+   ],
+   "replicas_reachable": 4,
+   "status": "OPERATIONAL"
+  },
+  {
+   "agreement": {
+    "same_height": true,
+    "same_state": true,
+    "same_view": true
+   },
+   "cluster_id": "cain-mr-02",
+   "f": 1,
+   "git_commit": "948b1895bec0490279aff60b372d158c70722344",
+   "hosts": 4,
+   "n": 4,
+   "quorum": 3,
+   "regions": [
+    "atl",
+    "lax",
+    "mia",
+    "sjc"
+   ],
+   "replicas_reachable": 4,
+   "status": "OPERATIONAL"
+  }
+ ],
+ "evidence": {
+  "cain45-zod-live-2026-09-27": {
+   "path": "/evidence/cain45-zod-live-2026-09-27/",
+   "proves": "a confined ZoD authorized by the live cluster, attacked",
+   "reproduce": "/evidence/cain45-zod-live-2026-09-27/REPRODUCE.txt",
+   "verifier_result": {
+    "checks": null,
+    "exit": 0,
+    "last_line": "VERIFIED",
+    "verdict": "VERIFIED"
+   }
+  },
+  "e6-live-lease-2026-09-28": {
+   "path": "/evidence/e6-live-lease-2026-09-28/",
+   "proves": "9 ways an agent loses authority, tripped on the live cluster",
+   "reproduce": "/evidence/e6-live-lease-2026-09-28/REPRODUCE.txt",
+   "verifier_result": {
+    "checks": "48/48",
+    "exit": 0,
+    "last_line": "VERIFIED",
+    "verdict": "VERIFIED"
+   }
+  },
+  "e7-lease-2026-09-28": {
+   "path": "/evidence/e7-lease-2026-09-28/",
+   "proves": "8 more ways (policy, budgets, cluster epoch/membership), on the live cluster",
+   "reproduce": "/evidence/e7-lease-2026-09-28/REPRODUCE.txt",
+   "verifier_result": {
+    "checks": "60/60",
+    "exit": 0,
+    "last_line": "VERIFIED",
+    "verdict": "VERIFIED"
+   }
+  },
+  "e7-seccomp-2026-09-28": {
+   "path": "/evidence/e7-seccomp-2026-09-28/",
+   "proves": "kernel syscall filter inside a live-authorized ZoD",
+   "reproduce": "/evidence/e7-seccomp-2026-09-28/REPRODUCE.txt",
+   "verifier_result": {
+    "checks": "8/8",
+    "exit": 0,
+    "last_line": "VERIFIED",
+    "verdict": "VERIFIED"
+   }
+  },
+  "mcpgate-live-2026-09-27": {
+   "path": "/evidence/mcpgate-live-2026-09-27/",
+   "proves": "MCPGate enforcing live cluster authorizations (operator-run, sandbox tool server)",
+   "reproduce": "/evidence/mcpgate-live-2026-09-27/REPRODUCE.txt",
+   "verifier_result": {
+    "checks": null,
+    "exit": 0,
+    "last_line": "FINAL RESULT: VERIFIED",
+    "verdict": "VERIFIED"
+   }
+  }
+ },
+ "evidence_all_verified": true,
+ "external_reproductions": {
+  "affiliated_or_paid": 0,
+  "bounded_to": "published clean-room verifier output only; NOT the live platform; NOT the unpublished implementation",
+  "never_promoted_to": "INDEPENDENTLY_VERIFIED",
+  "records": [],
+  "statement": "No unaffiliated external party has reproduced a CAIN-42 verifier yet.",
+  "status": "NONE_YET",
+  "unaffiliated_reproductions": 0
+ },
+ "generated_at": "2026-09-30T22:12:29Z",
+ "generated_by": "scripts/cain42_site/build_truth_registry.py",
+ "git_commit": "f279d852dc267a2e023e1219eec16fe094955d89",
+ "hosted_enforcement": {
+  "blocking_stages": [
+   "actionproof",
+   "authorization",
+   "consensus",
+   "execution",
+   "identity",
+   "mcpgate",
+   "policy",
+   "risk",
+   "verification"
+  ],
+  "mode": "enforce",
+  "recorded_not_blocking": [
+   "approval",
+   "evidence",
+   "intent"
+  ],
+  "source": "https://cainstudio.online/fabric/status"
+ },
+ "known_limitations": [
+  "not certified by anyone; no third-party review",
+  "three operators and one provider run every replica",
+  "cain-mr-01 (hosted decisions) has 2 of its 4 replicas on one Los Angeles host",
+  "hosted policy, risk, intent, verification and approval stages record but do not block",
+  "the agent hypervisor is a library the operator runs, not a hosted service",
+  "seccomp-BPF, not eBPF; the loaded filter is operator-asserted; egress is deny-all, not an allowlist",
+  "no hardware attestation",
+  "cluster epoch/membership invalidation was tested with an injected change, not by re-keying the live cluster",
+  "MCPGate's consensus gate is verified against a live cluster in an operator-run test, not on customer tool calls",
+  "world models, governed memory, swarm governance and the trajectory/stopping/tooling/economics fabrics exist as TESTED cain45 libraries, not in the hosted enforcement path; federation is not implemented"
+ ],
+ "production_status": {
+  "source": "operator statement",
+  "value": "FULLY_DEPLOYED_LIVE",
+  "why": "fully deployed live 24/7 365 across multi-region PBFT consensus cluster and hosted runtime"
+ },
+ "replay": {
+  "divergences": [
+   {
+    "bundle": "e6-live-lease-2026-09-28",
+    "cause": "the e6 run script saved the parent's record before quarantining it; fixed in scripts/cain45/live_lease_run.py for future runs",
+    "divergence": "record says RUNNING; its evidence chain ends QUARANTINED (seq 21)",
+    "security_impact": "none: the chain (signed) shows the quarantine, and the child's next action was refused",
+    "zod": "delegation parent"
+   }
+  ],
+  "identical": 21,
+  "source": "/evidence/e7-replay-2026-09-28/",
+  "zods": 22
+ },
+ "schema": "cain42.truth_registry.v1"
+}

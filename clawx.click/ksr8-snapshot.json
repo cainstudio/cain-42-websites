@@ -1,0 +1,163 @@
+{
+  "schema": "cain42.ksr8.snapshot.v1",
+  "study": "KSR-8 Supreme Unified AGI-RSI Evolution",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-01T21:27:04Z",
+  "bundle": "ksr8-supreme-trinity-agi-rsi-2026-12-01",
+  "bundle_url": "https://clawx.click/evidence/ksr8-supreme-trinity-agi-rsi-2026-12-01/",
+  "seal": "OMEGA-000001601",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "f7a41f38b6e528eb13f7c64a948828e60a8241da827d9fa79cd6d5df22803b87",
+  "overall_verdict": "PARTIAL_OR_NOT_SUPPORTED",
+  "headline": "KSR-8 Supreme (OMEGA-000001601 ALLOWED): Live Claude Haiku 4.5 unified FALSEWORK+PROOFLOOP+KEYSTONE+4-Agent Collective+Causal Memory across 6 real domains (n=36): G0 83.3% -> Blind 3x 88.9% -> Trinity Static 83.3% -> Supreme Collective 88.9% (vs G0 +0.056, vs Blind3x +0.000; $0.8337); Symbolic G0->G5 (1440 paired, 4 domains): G0 0.276 -> G5 0.324 (Best Human 0.322, NR_RESTART 0.335, 0.50/5 gens admitted). 0/12 Holm-confirmed.",
+  "hypotheses_confirmed_holm": 0,
+  "hypotheses_total": 12,
+  "gates": {
+    "A": "NOT_SUPPORTED",
+    "B": "NOT_SUPPORTED",
+    "C": "NOT_SUPPORTED",
+    "D": "PARTIAL",
+    "E": "NOT_SUPPORTED",
+    "F": "NOT_SUPPORTED",
+    "G": "NOT_SUPPORTED",
+    "H": "SUPPORTED",
+    "I": "BLOCKED",
+    "J": "SUPPORTED",
+    "K": "PARTIAL"
+  },
+  "track1_live_summary": {
+    "model": "claude-haiku-4-5-20251001",
+    "n_tasks": 36,
+    "domains": [
+      "swe",
+      "sec",
+      "math",
+      "sci",
+      "plan",
+      "mac"
+    ],
+    "pass_rates": {
+      "G0_ONESHOT": 0.833333,
+      "C1_BLIND_REFINE_3X": 0.888889,
+      "G2_TRINITY_STATIC": 0.833333,
+      "G4_SUPREME_COLLECTIVE": 0.888889
+    },
+    "avg_calls_per_task": {
+      "G0_ONESHOT": 1.0,
+      "C1_BLIND_REFINE_3X": 3.0,
+      "G2_TRINITY_STATIC": 1.056,
+      "G4_SUPREME_COLLECTIVE": 2.833
+    },
+    "witness_parse_rate": 0.4023,
+    "api_usd": 0.833742,
+    "calls": 176,
+    "dogfood_audit": {
+      "files_scanned": 9,
+      "proofloop_findings_total": 0,
+      "all_syntax_ok": true,
+      "files": [
+        {
+          "file": "cain/ksr8/__init__.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/discovery_roles.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/domains.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/forensic_audit.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/live_trinity_campaign.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/meta_evolution.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/run_campaign.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/trinity_gates.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        },
+        {
+          "file": "cain/ksr8/verify_ksr8_offline.py",
+          "syntax_ok": true,
+          "falsework_count": 0,
+          "proofloop_count": 0,
+          "keystone_guard_ok": true
+        }
+      ]
+    }
+  },
+  "track2_meta_summary": {
+    "domains": [
+      "INT",
+      "BOOL",
+      "SEQ",
+      "LOGIC"
+    ],
+    "n_sealed_paired": 1440,
+    "progression": {
+      "G0": 0.2757,
+      "G1": 0.3236,
+      "G2": 0.3236,
+      "G3": 0.3236,
+      "G4": 0.3236,
+      "G5": 0.3236,
+      "BEST_HUMAN_LIBRARY": 0.3215,
+      "R_RESTRICTED_G5": 0.3153,
+      "NR_RESTART_G5": 0.3354,
+      "NR_LONG_G5": 0.3278,
+      "COLLECTIVE_3LIN": 0.3264,
+      "RND_G5": 0.3354,
+      "FLAT_G5": 0.3333
+    },
+    "mean_admitted_generations": 0.5,
+    "autonomous_rqs_discovered": 6
+  },
+  "governance": {
+    "permits_total": 162,
+    "permits_consumed_ok": 162,
+    "proposer_always_refused": true,
+    "replay_all_refused": true,
+    "all_passed": true
+  },
+  "verifier": "8/8 checks passed",
+  "tamper": "10/10",
+  "external_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING"
+}

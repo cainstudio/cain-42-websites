@@ -1,0 +1,18 @@
+/* "USE CAIN-42 FREE TODAY" side tab for homepages without the Academy (mcpgate.online, clawx.click), matching its look. */
+.c42-freetab{position:fixed;right:0;top:50%;z-index:9985;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;
+padding:12px 8px;background:#14040a;border:1px solid #ff2a3d;border-right:0;border-radius:12px 0 0 12px;color:#fff;text-decoration:none;
+font:800 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;box-shadow:0 0 6px #ff2a3d,0 0 16px rgba(255,10,34,.55);
+animation:c42ft-neon 2.4s ease-in-out infinite}
+.c42-freetab span{writing-mode:vertical-rl;transform:rotate(180deg);text-shadow:0 0 6px #ff2a3d,0 0 14px #ff2a3d}
+.c42-freetab img{filter:drop-shadow(0 0 6px #ff2a3d);animation:c42ft-spin 10s linear infinite}
+.c42-freetab:hover{padding-right:14px;background:#2a050c}
+@keyframes c42ft-neon{50%{box-shadow:0 0 4px #ff2a3d,0 0 11px #ff2a3d,0 0 26px rgba(255,10,34,.6),0 0 54px rgba(255,10,34,.3)}}
+@keyframes c42ft-spin{to{transform:rotate(360deg)}}
+@media(max-width:640px){.c42-freetab{padding:10px 6px;font-size:9.5px}}
+@media(prefers-reduced-motion:reduce){.c42-freetab,.c42-freetab img{animation:none}}
+
+/* Smaller side tab (owner request 2026-11-22): about half the previous size. */
+.c42-freetab{gap:4px;padding:7px 4px;font-size:6.5px;border-radius:8px 0 0 8px;box-shadow:0 0 4px #ff2a3d,0 0 10px rgba(255,10,34,.55)}
+.c42-freetab img{width:10px;height:10px}
+.c42-freetab:hover{padding-right:7px}
+@media(max-width:640px){.c42-freetab{padding:6px 3px;font-size:5.5px}}

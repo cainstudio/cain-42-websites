@@ -1,0 +1,33 @@
+{
+ "created_at": "2026-11-30T01:01:52Z",
+ "id": "CAP-TRAFFIC-ERROR-V1",
+ "metric": {
+  "baseline_best_single": 0.0522,
+  "baseline_majority": 0.0539,
+  "day": "2026-11-29",
+  "n": 5000,
+  "name": "average_precision",
+  "value": 0.073234
+ },
+ "name": "HTTP error predictor (status >= 400) from request shape",
+ "provenance": {
+  "features_selected_on": "2026-11-28",
+  "parent": "P-16",
+  "study": "P-17"
+ },
+ "rule": {
+  "features": [
+   "php",
+   "afternoon",
+   "wp",
+   "post",
+   "morning",
+   "dot"
+  ],
+  "note": "predict positive when >= 2 of 6 boolean indicators hold",
+  "threshold": 2,
+  "type": "count"
+ },
+ "sample_sha256": "99e8627f115350839c5120297d50b2b7494f2cc318daf7429549f07af8187a13",
+ "schema": "cain42.capability.v1"
+}

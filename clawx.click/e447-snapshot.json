@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.e447r.snapshot.v1",
+ "evolution": "E447-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T20:19:48Z",
+ "verdict": "REVIEWER_KIT_READY",
+ "headline": {
+  "kit": "ready",
+  "bundle": "E445-M",
+  "bundle_files": 27,
+  "tamper": "rejected",
+  "attestation": "verified",
+  "attestation_tamper": "rejected",
+  "external_review": "AWAITING_EXTERNAL_REVIEWER",
+  "model_calls": 0
+ },
+ "doctrine": "The reviewer kit is ready. It verifies a sealed bundle without importing CAIN code, rejects a one-byte tamper, and verifies a signed external attestation. No external reviewer has signed yet; no external verdict is claimed.",
+ "hypotheses": {
+  "H1_kit_verifies_bundle": "SUPPORTED",
+  "H2_tamper_rejected": "SUPPORTED",
+  "H3_attestation_verifies": "SUPPORTED",
+  "H4_tampered_attestation_rejected": "SUPPORTED",
+  "H5_no_external_verdict": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000660",
+ "seal_number": 660,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "7743e383b846eab5bff243de611a2986f59c5a4b03f416d2f492cc0870b776d8",
+ "bundle": "https://clawx.click/evidence/e447-r-2026-11-27/",
+ "verifier_checks": "39/39",
+ "tamper": "7/7 rejected",
+ "external_review": "AWAITING_EXTERNAL_REVIEWER",
+ "limits": [
+  "The kit self-test uses a study key; it is not an external review.",
+  "The target is one sealed bundle (E445-M), not the whole corpus.",
+  "A signature proves the reviewer signed this attestation; it does not prove the reviewer is qualified.",
+  "External reviewer NOT OBTAINED; not general RSI."
+ ]
+}

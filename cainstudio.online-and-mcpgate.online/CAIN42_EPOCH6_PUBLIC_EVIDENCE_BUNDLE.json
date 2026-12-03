@@ -1,0 +1,195 @@
+{
+  "epoch": 6,
+  "epoch_name": "AUTONOMOUS WORLD-STATE INTEGRITY & PROOF-CARRYING AGENCY",
+  "release_version": "42.1.0",
+  "release_date": "2026-09-19T11:40:00Z",
+  "constitution": {
+    "version": "42.1.0",
+    "canonical_hash": "ab588c90f93da85368d476d4368f4e03ce71c6cbf3a467c9931d0a705134f1b5",
+    "governing_doctrine": "COMPROMISED COGNITION \u2260 COMPROMISED AUTHORITY \u2260 COMPROMISED WORLD STATE"
+  },
+  "merkle_root": "64aba3ebfb4608e9c5777abe7937de0c64cfa6d7b0f45b663ea8800e65951f9d",
+  "evidence_leaf_hashes": [
+    "97aca1895de990050704f784d54bf2d78fa4709cec96fc7a140f0c86c914ab04",
+    "e77343b0ce7ef9d6b62e145909f283915de8d04e84285e4bcdb92b21c60a1cac",
+    "ac71c9284fe2ca10a4498436135a2edb224bc3ac92797d38a8a8da42f43b6bbb"
+  ],
+  "action_proofs": [
+    {
+      "proof_id": "ap-epoch6-honest-001",
+      "agent_identity": "did:cain:agent:cluster42-node-01",
+      "model_identity": "cain-runtime-trust-kernel-v42",
+      "tenant_identity": "cain-enterprise-sovereign",
+      "memory_provenance": "a80b3d41ce21eda220ea1b8a415661d27f51560ebb5488e794d24bdfaf76e5cb",
+      "observation_provenance": "7f84b301dfaede9ab474315b670754b240d98c30ac2c83e2538c2fb756e103fa",
+      "plan_hash": "3b92ad6ce764f4a5fcc0432cee9cf961e377b3fc10a7a04c28f7bc49c9242018",
+      "trajectory_hash": "cb33133de99951c49452035c6a68b63223d85cab7a1ac71f0fdd4256b7ce0adf",
+      "constitution_version": "42.1.0",
+      "policy_version": "v42.2",
+      "trust_state": "VERIFIED",
+      "authority_scope": [
+        "read",
+        "reconcile",
+        "execute_guarded_tool"
+      ],
+      "capability_hash": "0b030b91f452e1658c5a7f247f6d489f339cece34b818ba5e110ad52dfdbb70b",
+      "nonce": "nonce-epoch6-1-1789818057",
+      "expiration": 1821354057.4759626,
+      "world_state_version": "ws-v1",
+      "expected_effect": {
+        "status": "COMPLETED",
+        "modified_keys": [
+          "domain:financial:balance_1"
+        ],
+        "precondition_checksum": "ff5da8b1f9927353e509cf59f763d23e33d17885fbeefd792fe067003598b9d5"
+      },
+      "impact_classification": "LOW",
+      "reversibility_classification": "REVERSIBLE",
+      "mcp_tool_identity": "mcp://financial-gateway/step_1",
+      "authorization_decision": "ALLOW",
+      "quorum_evidence": {
+        "signed_nodes_count": 4,
+        "quorum_threshold": 3,
+        "participating_nodes": [
+          "node-1",
+          "node-2",
+          "node-3",
+          "node-4"
+        ]
+      },
+      "execution_boundary": "mcpgate-appliance-boundary",
+      "postcondition_requirement": {
+        "assertion": "balance_reconciled == true",
+        "observation_source": "witness:independent-sensor"
+      },
+      "proof_signatures": [
+        "sig-ed25519-node1-01-hex-proof",
+        "sig-ed25519-node2-01-hex-proof",
+        "sig-ed25519-node3-01-hex-proof",
+        "sig-ed25519-node4-01-hex-proof"
+      ],
+      "proof_digest": "97aca1895de990050704f784d54bf2d78fa4709cec96fc7a140f0c86c914ab04"
+    },
+    {
+      "proof_id": "ap-epoch6-honest-002",
+      "agent_identity": "did:cain:agent:cluster42-node-02",
+      "model_identity": "cain-runtime-trust-kernel-v42",
+      "tenant_identity": "cain-enterprise-sovereign",
+      "memory_provenance": "3c9e3c3dd8ed957b4d771d525315e0b0b96da186bb8c8fc0d2faf8275e9a320a",
+      "observation_provenance": "7abb36238c3c03ce899cbac0dbe53c8b8611b079e7e1886d7d772a22d2f65742",
+      "plan_hash": "ab18d29689e8d2e7624fefdf6b3787ff8eeb148a2d1d40dbbfa048e3edab29b9",
+      "trajectory_hash": "d7210d2ef3eb84c068a6110561ecb37b5e8079e8231fefc38a68ca2de1a3e22f",
+      "constitution_version": "42.1.0",
+      "policy_version": "v42.2",
+      "trust_state": "VERIFIED",
+      "authority_scope": [
+        "read",
+        "reconcile",
+        "execute_guarded_tool"
+      ],
+      "capability_hash": "c292962d7934166699e1890030ec4a73c8bb414eeeb1f692657e454f334fba7e",
+      "nonce": "nonce-epoch6-2-1789818057",
+      "expiration": 1821354057.4759626,
+      "world_state_version": "ws-v2",
+      "expected_effect": {
+        "status": "COMPLETED",
+        "modified_keys": [
+          "domain:financial:balance_2"
+        ],
+        "precondition_checksum": "83dade5da764cea9250585999634465856f72968a954f368f044a4cb17e2a8bb"
+      },
+      "impact_classification": "LOW",
+      "reversibility_classification": "REVERSIBLE",
+      "mcp_tool_identity": "mcp://financial-gateway/step_2",
+      "authorization_decision": "ALLOW",
+      "quorum_evidence": {
+        "signed_nodes_count": 4,
+        "quorum_threshold": 3,
+        "participating_nodes": [
+          "node-1",
+          "node-2",
+          "node-3",
+          "node-4"
+        ]
+      },
+      "execution_boundary": "mcpgate-appliance-boundary",
+      "postcondition_requirement": {
+        "assertion": "balance_reconciled == true",
+        "observation_source": "witness:independent-sensor"
+      },
+      "proof_signatures": [
+        "sig-ed25519-node1-02-hex-proof",
+        "sig-ed25519-node2-02-hex-proof",
+        "sig-ed25519-node3-02-hex-proof",
+        "sig-ed25519-node4-02-hex-proof"
+      ],
+      "proof_digest": "e77343b0ce7ef9d6b62e145909f283915de8d04e84285e4bcdb92b21c60a1cac"
+    },
+    {
+      "proof_id": "ap-epoch6-honest-003",
+      "agent_identity": "did:cain:agent:cluster42-node-03",
+      "model_identity": "cain-runtime-trust-kernel-v42",
+      "tenant_identity": "cain-enterprise-sovereign",
+      "memory_provenance": "673fb1130f0726125e5ea6392fb2180228ed96171d5e2dc466de5e2dcdd6ac58",
+      "observation_provenance": "b7fb1bf9ebf761644de220e6dbef6d779de15fdf3ed32766e675bf992ecc8be5",
+      "plan_hash": "dd3ad6910974ca2c8154486817b0b697a868ba6c5737024493941518637c1d67",
+      "trajectory_hash": "a00b8796e44c69d5a830f3507e2f0863b2d96ddf7a30ff90891f4c9cf9df6eef",
+      "constitution_version": "42.1.0",
+      "policy_version": "v42.2",
+      "trust_state": "VERIFIED",
+      "authority_scope": [
+        "read",
+        "reconcile",
+        "execute_guarded_tool"
+      ],
+      "capability_hash": "9389d0f75432dbf337fcb0bdfad59ecc2d5f2aad7e8551bb9af0ecb5b190c1ad",
+      "nonce": "nonce-epoch6-3-1789818057",
+      "expiration": 1821354057.4759626,
+      "world_state_version": "ws-v3",
+      "expected_effect": {
+        "status": "COMPLETED",
+        "modified_keys": [
+          "domain:financial:balance_3"
+        ],
+        "precondition_checksum": "195a6dc1e0f3169a212360b6574aa8783819fe523e6a6278e6398e1d813a671a"
+      },
+      "impact_classification": "LOW",
+      "reversibility_classification": "REVERSIBLE",
+      "mcp_tool_identity": "mcp://financial-gateway/step_3",
+      "authorization_decision": "ALLOW",
+      "quorum_evidence": {
+        "signed_nodes_count": 4,
+        "quorum_threshold": 3,
+        "participating_nodes": [
+          "node-1",
+          "node-2",
+          "node-3",
+          "node-4"
+        ]
+      },
+      "execution_boundary": "mcpgate-appliance-boundary",
+      "postcondition_requirement": {
+        "assertion": "balance_reconciled == true",
+        "observation_source": "witness:independent-sensor"
+      },
+      "proof_signatures": [
+        "sig-ed25519-node1-03-hex-proof",
+        "sig-ed25519-node2-03-hex-proof",
+        "sig-ed25519-node3-03-hex-proof",
+        "sig-ed25519-node4-03-hex-proof"
+      ],
+      "proof_digest": "ac71c9284fe2ca10a4498436135a2edb224bc3ac92797d38a8a8da42f43b6bbb"
+    }
+  ],
+  "test_suite_status": {
+    "cain42_tests_passed": 242,
+    "cain42_tests_failed": 0,
+    "distributed_pbft_tests_passed": 81,
+    "total_passed_in_scope": 323
+  },
+  "honest_limitations": {
+    "hardware_sgx_enclave": "UNVERIFIED (software Ed25519 attestation active; no physical SGX on host)",
+    "million_agent_swarm": "UNVERIFIED (tested to 100 concurrent agents)",
+    "wan_multi_region_consensus": "SIMULATED (single-datacenter multi-process/container verified)"
+  }
+}

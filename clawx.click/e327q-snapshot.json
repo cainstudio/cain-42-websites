@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.e327q.snapshot.v1",
+ "evolution": "E327-Q",
+ "parent_evolution": "E324",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T22:07:56Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "runs": 48,
+  "mean_gap": {
+   "2": 0.1458,
+   "4": 0.0208,
+   "8": 0.0104,
+   "16": 0.0052,
+   "32": 0.0026
+  },
+  "first_within_0_02": {
+   "2": 15,
+   "4": 5,
+   "8": 0,
+   "16": 0,
+   "32": 2
+  },
+  "never_within_0_02": 2,
+  "H1_fraction": 0.8333,
+  "H3_fraction": 0.375,
+  "H4_corrected": "SUPPORTED",
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_M16_within_0_01": "NOT_SUPPORTED",
+  "H2_M4_within_0_05": "SUPPORTED",
+  "H3_M2_coarse_costs": "NOT_SUPPORTED",
+  "H4_monotone_in_M": "NOT_SUPPORTED",
+  "H5_cheap_implementation": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "finding": {
+  "statement": "The minimax audit distribution is implementable at a small denominator. At M=16 the gap to the fractional optimum is within 0.01 in most families; M=4 is within 0.05 in most; M=2 is coarse and costly; the quantized value is monotone in M.",
+  "mean_gap_M16": 0.0052,
+  "mean_gap_M4": 0.0208,
+  "mean_gap_M2": 0.1458,
+  "first_within_0_02_dist": {
+   "2": 15,
+   "4": 5,
+   "8": 0,
+   "16": 0,
+   "32": 2
+  },
+  "none_within_0_02": 2
+ },
+ "seal": "OMEGA-000000296",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9193e1eb2c93ca27a0dc81578df54dab879c2cc2faed012f59e6bd6f90adbe4d",
+ "bundle": "https://clawx.click/evidence/e327q-quantized-audit-2026-11-25/",
+ "verifier_checks": "40/40",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; E306/E317/E324 engines pinned by SHA-256",
+  "quantization is over certificates, not rows; a periodic schedule is assumed to be implementable without error",
+  "the grid is fixed at 2/4/8/16/32; intermediate denominators are not tested",
+  "the attacker is assumed to know the scheduled distribution, as in E324",
+  "the price is measured against the LP optimum on the stored row sets; no label or latency cost is added",
+  "48 runs, k=4; one host; 0 model calls",
+  "truth is used only for scoring",
+  "external reviewer NOT OBTAINED; same team wrote worlds, certificates, quantizer and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence"
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "schema": "cain42.e244.portal.v1",
+ "generated_at": "2026-11-25T02:22:18Z",
+ "verdict": "NOT_SUPPORTED",
+ "policies": [
+  {
+   "name": "dedup_length_sorted",
+   "sha256": "b6ed58b8e5c5752069600a7a8be76fd35c066584c17d9891f9866c44ad34a8dc",
+   "val_rate": 0.533333,
+   "ok": true
+  },
+  {
+   "name": "longest_first",
+   "sha256": "ea67bd60a93a173e78347cf631f881df81db2eb3f36b6068b7ec5c7db6346fd5",
+   "val_rate": 0.533333,
+   "ok": true
+  },
+  {
+   "name": "seeded_rotation",
+   "sha256": "1fb3af6b3398255d3f5eb19ed6c24d8917a36b831be8965bafb4b131208ba56d",
+   "val_rate": 0.533333,
+   "ok": true
+  },
+  {
+   "name": "trimmed_solution_coverage",
+   "sha256": "219167aa4be79c845d768849d61de2fcca22ca397f271e82045abefb59770fae",
+   "val_rate": 0.533333,
+   "ok": true
+  },
+  {
+   "name": "shortest_first",
+   "sha256": "ff7ae51ea2b2b2d5a054615b3dc01510c7e1b8e67e01be48ea5c9073b69c2e9b",
+   "val_rate": 0.5,
+   "ok": true
+  },
+  {
+   "name": "coverage_greedy",
+   "sha256": "e39595b4dd8a723b3508d1d066ce7c3021bee8e3a9ba61e920ce7d77a93edf29",
+   "val_rate": 0.4,
+   "ok": true
+  },
+  {
+   "name": "adjacent_prim_pairs",
+   "sha256": "60e7d6fd817fede7c96999b8d95bbc9e88f93dc7da6241a5d61a837d50b23263",
+   "val_rate": 0.366667,
+   "ok": true
+  },
+  {
+   "name": "seeded_rotation_pairs",
+   "sha256": "3408508005ce2661c927d3ea2bfe13f025070f982bdedfa715b597be6e723db5",
+   "val_rate": 0.233333,
+   "ok": true
+  },
+  {
+   "name": "coverage_prims",
+   "sha256": "0926fbc98320bb6ee21f6d9141faa2719841bbc04d939088dad351e4c7746e2b",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "coverage_prims",
+   "sha256": "049a36356e4fd42393ef7d85547f7655dc8be001f113183004de7225d7086848",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "longest_first",
+   "sha256": "5ca723659b3c896af32efaa8452bd9ed814aae78eb153b0572ef4014bb0f4493",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "longest_first",
+   "sha256": "5ca723659b3c896af32efaa8452bd9ed814aae78eb153b0572ef4014bb0f4493",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "longest_first",
+   "sha256": "5ca723659b3c896af32efaa8452bd9ed814aae78eb153b0572ef4014bb0f4493",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "longest_unique_macros",
+   "sha256": "f77eabd63a612141ba44a3faa5400c23bb54105bebe3147d1480775b352ed256",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "seeded_rotation",
+   "sha256": "f9324d76823e145d016f90b3cb2708ce0269af3f52c6bd89d107b7d6a8202bd7",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "seeded_rotation",
+   "sha256": "af133585d3c0d0652ad730ab86d1cc561f0dec23b6cee38d50702bd897b470cb",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "seeded_sample",
+   "sha256": "f5b79e8a0773e6ca1a60f7613f2f93ce60428252e05f6c1840914838049f7d5e",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "shortest_first",
+   "sha256": "0926a5035c285bc2535f1c2ca5b1d7d8a9d22836889f611d0dfc9e429222a68b",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "shortest_first",
+   "sha256": "0926a5035c285bc2535f1c2ca5b1d7d8a9d22836889f611d0dfc9e429222a68b",
+   "val_rate": null,
+   "ok": false
+  },
+  {
+   "name": "shortest_first",
+   "sha256": "0926a5035c285bc2535f1c2ca5b1d7d8a9d22836889f611d0dfc9e429222a68b",
+   "val_rate": null,
+   "ok": false
+  }
+ ],
+ "sealed": {
+  "model_top": {
+   "solved": 10,
+   "policy": "dedup_length_sorted"
+  },
+  "model_top_2": {
+   "solved": 8,
+   "policy": "longest_first"
+  },
+  "model_top_3": {
+   "solved": 8,
+   "policy": "seeded_rotation"
+  },
+  "model_top_4": {
+   "solved": 8,
+   "policy": "trimmed_solution_coverage"
+  },
+  "reference": {
+   "solved": 8,
+   "policy": "reference"
+  },
+  "fixed": {
+   "solved": 8,
+   "policy": "human fixed"
+  },
+  "primitives_d4": {
+   "solved": 11,
+   "policy": "none"
+  },
+  "primitives_d6_60k": {
+   "solved": 12,
+   "policy": "none"
+  },
+  "random_policy": {
+   "solved": 9,
+   "policy": "random"
+  }
+ },
+ "hypotheses": {
+  "H1_model_gt_reference": {
+   "verdict": "NOT_SUPPORTED",
+   "other": "reference"
+  },
+  "H2_model_gt_primitives": {
+   "verdict": "NOT_SUPPORTED",
+   "other": "primitives_d4"
+  },
+  "H3_model_gt_compute_max": {
+   "verdict": "NOT_SUPPORTED",
+   "other": "primitives_d6_60k"
+  },
+  "H5_model_gt_fixed": {
+   "verdict": "NOT_SUPPORTED",
+   "other": "fixed"
+  },
+  "H4_policy_validity": {
+   "verdict": "NOT_SUPPORTED",
+   "valid": 8,
+   "requested": 20,
+   "accepted": 20,
+   "invalid": [
+    {
+     "name": "coverage_prims",
+     "why": "forbidden attribute update",
+     "code_sha256": "6ecdf81749a84f592549fcb507e81b19775930c9546b5cda6a921ea6f2dfd2e8"
+    }
+   ]
+  }
+ },
+ "model": {
+  "name": "claude-haiku-5-5",
+  "calls": 11,
+  "spent_usd": 0.009541,
+  "reserved_usd": 0.0,
+  "budget_usd": 5.2,
+  "ledger": "E244_API_LEDGER.jsonl",
+  "cost_basis": "estimate from token counts at published list prices"
+ },
+ "ledger": [
+  {
+   "role": "proposer",
+   "task": "policies-0",
+   "status": "OK",
+   "usd": 0.000491,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1055,
+    "output": 772,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:19:52Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-1",
+   "status": "OK",
+   "usd": 0.001342,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1055,
+    "output": 2472,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:20:02Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-2",
+   "status": "OK",
+   "usd": 0.001231,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1055,
+    "output": 2250,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:20:10Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-3",
+   "status": "OK",
+   "usd": 0.001172,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1055,
+    "output": 2132,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:20:18Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-4",
+   "status": "OK",
+   "usd": 0.001239,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1055,
+    "output": 2266,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:20:26Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-0",
+   "status": "OK",
+   "usd": 0.000605,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1185,
+    "output": 973,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:21:23Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-0",
+   "status": "OK",
+   "usd": 0.000619,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1185,
+    "output": 1001,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:21:27Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-1",
+   "status": "OK",
+   "usd": 0.00113,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1185,
+    "output": 2024,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:21:35Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-2",
+   "status": "OK",
+   "usd": 0.00089,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1185,
+    "output": 1543,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:21:41Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-3",
+   "status": "OK",
+   "usd": 0.000589,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1185,
+    "output": 941,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:21:45Z"
+  },
+  {
+   "role": "proposer",
+   "task": "policies-4",
+   "status": "OK",
+   "usd": 0.000233,
+   "usage": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "input": 1185,
+    "output": 229,
+    "web_search_requests": 0
+   },
+   "ts": "2026-11-25T02:21:47Z"
+  }
+ ],
+ "limits": [
+  "constructed integer domain; 30 sealed tasks",
+  "one model, one run; 20 policies",
+  "DGP is the E186 generator; the policy chooses macros/search only",
+  "code withheld; witnesses published",
+  "same team; no external reviewer",
+  "API cost is an estimate, not billing"
+ ]
+}

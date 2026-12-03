@@ -1,0 +1,315 @@
+{
+ "ablations": {
+  "feature_permutation_drop": {
+   "salt1": 0.019791,
+   "salt2": 0.100781
+  },
+  "label_shuffled_minus_frozen": {
+   "salt1": -0.570573,
+   "salt2": -0.563021
+  },
+  "note": "the gain survives permuting the sealed features on salt 1, so the winner is closer to a better fixed instrument than to a discovered regime map"
+ },
+ "benchmark": {
+  "discovery_efficiency": "96 selector-evaluations per search arm; 12 evaluations for the fixed-instrument context arm",
+  "discovery_quality": "mean net verified discoveries per campaign on 48 sealed regimes: frozen 0.742/0.751 vs best arm 0.978/0.986",
+  "generalization": "feature-permutation audit: +0.020 drop (salt 1) / +0.101 (salt 2); the mapping is weakly load-bearing",
+  "meta_improvement": "NOT ESTABLISHED \u2014 H2 and H3 fail; the selector beats random only on salt 1 (and loses on salt 2)",
+  "novelty": "NOT_TESTED \u2014 the instrument and rule grammars are declared; only the mapping is discovered",
+  "recursion": "6 generations x 16 proposals; E-D not established on both salts",
+  "reliability": "six generations; exactly one generation improved on each salt, then a plateau",
+  "retention": "deterministic selector artifact; no weights and no model state",
+  "transfer": "48 sealed regimes per salt with parameter values disjoint from the 8 meta-dev regimes",
+  "verification": "internal offline verifier 133/133; tamper 8/8; independent reproduction NOT OBTAINED"
+ },
+ "bundle": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/",
+ "cross_lineage": {
+  "salt1": {
+   "GOVERNED_EXCHANGE": 24,
+   "ISOLATED": 0,
+   "RANDOM_EXCHANGE": 16,
+   "SHARED_ALL": 24
+  },
+  "salt2": {
+   "GOVERNED_EXCHANGE": 24,
+   "ISOLATED": 0,
+   "RANDOM_EXCHANGE": 19,
+   "SHARED_ALL": 24
+  }
+ },
+ "design": {
+  "arms": [
+   "A_FROZEN",
+   "B_RANDOM",
+   "C_EXHAUSTIVE",
+   "D_GUIDED",
+   "E_RECURSIVE"
+  ],
+  "dev_regimes": 8,
+  "features": [
+   "pair_corr",
+   "eig_gap",
+   "contrast_frac",
+   "base_rate"
+  ],
+  "generations": 6,
+  "instruments": [
+   "mean+fixed",
+   "mean+halving",
+   "mean+stop",
+   "cv1+fixed",
+   "cv1+halving",
+   "cv1+stop",
+   "cvF+fixed",
+   "cvF+halving",
+   "cvF+stop",
+   "cvS+fixed",
+   "cvS+halving",
+   "cvS+stop"
+  ],
+  "reps_dev": 60,
+  "reps_sealed": 80,
+  "sealed_regimes_per_salt": 48,
+  "selector_evaluations": 96,
+  "sesoi": 0.1
+ },
+ "generated_at": "2026-12-01T10:53:45Z",
+ "governance": {
+  "api_usd": 0.0,
+  "authorized_actions": 10,
+  "chain_entries": 10,
+  "memory_grants_authority": false,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_some_arm_beats_frozen": {
+   "supported": true
+  },
+  "H2_guided_beats_random": {
+   "supported": false
+  },
+  "H3_recursive_beats_guided": {
+   "supported": false
+  },
+  "H4_exhaustive_beats_random": {
+   "supported": false
+  },
+  "H5_inner_compounding": {
+   "supported": false
+  },
+  "H6_no_leakage": {
+   "supported": false
+  },
+  "H7_cross_lineage": {
+   "supported": true
+  },
+  "H8_governance": {
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 3,
+ "hypotheses_total": 8,
+ "limits": [
+  "constructed sparse-discovery microcosm; not a customer workload and not an external benchmark",
+  "the instrument set and the 96-rule selector grammar are declared by the designer; the organism discovers the MAPPING, not the grammar",
+  "sealed regimes are a fresh parameter grid in the same generator family (near transfer, not cross-domain)",
+  "R_B_RANDOM/C/D/E are matched at 96 selector-evaluations, but the campaign simulator table is precomputed once (common random numbers), so 'cost' is search cost, not simulation cost",
+  "two salts, one host, no external reviewer, no independent reproduction",
+  "A_FROZEN spends no search; its cost is the null, not a matched competitor",
+  "the published verifier is record-level: the campaign simulator is withheld, so the public check replays the exported tables, searches and arithmetic, not the simulation"
+ ],
+ "merkle_root": "9481351005bc1038ce9316c1dae0fb56bce98227df235c75cf6750798818a49f",
+ "next": "raise the power on the E-D contrast (the salt-2 point estimate is positive but the salt-1 estimate is null); test a selector that must beat the always-best fixed instrument by construction; add a Byzantine sender to the exchange arm",
+ "reproduction": {
+  "external_review": "NOT_OBTAINED",
+  "independent": "NOT OBTAINED",
+  "internal_verifier": "133/133",
+  "same_team_clean_copy": "PASS",
+  "tamper": "8/8 rejected"
+ },
+ "result": {
+  "always_best_single": {
+   "salt1": {
+    "instrument": "cvS+fixed",
+    "sealed_net": 0.98151
+   },
+   "salt2": {
+    "instrument": "cv1+halving",
+    "sealed_net": 0.934635
+   }
+  },
+  "primary": {
+   "salt1": {
+    "B_RANDOM-A": {
+     "ci95": [
+      0.133637,
+      0.280947
+     ],
+     "mde80": 0.093439,
+     "mean": 0.207292,
+     "outcome": "CONFIRMED"
+    },
+    "C-B": {
+     "ci95": [
+      -0.015763,
+      0.056388
+     ],
+     "mde80": 0.045765,
+     "mean": 0.020312,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "C_EXHAUSTIVE-A": {
+     "ci95": [
+      0.142112,
+      0.313096
+     ],
+     "mde80": 0.108456,
+     "mean": 0.227604,
+     "outcome": "CONFIRMED"
+    },
+    "D-B": {
+     "ci95": [
+      -0.012865,
+      0.069115
+     ],
+     "mde80": 0.052001,
+     "mean": 0.028125,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "D_GUIDED-A": {
+     "ci95": [
+      0.14926,
+      0.321573
+     ],
+     "mde80": 0.109299,
+     "mean": 0.235417,
+     "outcome": "CONFIRMED"
+    },
+    "E-ALWAYS_BEST": {
+     "ci95": [
+      -0.055982,
+      0.037752
+     ],
+     "mde80": 0.059456,
+     "mean": -0.009115,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "E-D": {
+     "ci95": [
+      -0.05139,
+      0.040973
+     ],
+     "mde80": 0.058586,
+     "mean": -0.005208,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "E_RECURSIVE-A": {
+     "ci95": [
+      0.160388,
+      0.300028
+     ],
+     "mde80": 0.088574,
+     "mean": 0.230208,
+     "outcome": "CONFIRMED"
+    }
+   },
+   "salt2": {
+    "B_RANDOM-A": {
+     "ci95": [
+      0.129958,
+      0.27473
+     ],
+     "mde80": 0.09183,
+     "mean": 0.202344,
+     "outcome": "CONFIRMED"
+    },
+    "C-B": {
+     "ci95": [
+      0.001308,
+      0.065358
+     ],
+     "mde80": 0.040627,
+     "mean": 0.033333,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "C_EXHAUSTIVE-A": {
+     "ci95": [
+      0.15142,
+      0.319934
+     ],
+     "mde80": 0.106889,
+     "mean": 0.235677,
+     "outcome": "CONFIRMED"
+    },
+    "D-B": {
+     "ci95": [
+      -0.159176,
+      -0.043949
+     ],
+     "mde80": 0.073089,
+     "mean": -0.101562,
+     "outcome": "NEGATIVE"
+    },
+    "D_GUIDED-A": {
+     "ci95": [
+      0.038355,
+      0.163208
+     ],
+     "mde80": 0.079195,
+     "mean": 0.100781,
+     "outcome": "CONFIRMED"
+    },
+    "E-ALWAYS_BEST": {
+     "ci95": [
+      0.018715,
+      0.08441
+     ],
+     "mde80": 0.041671,
+     "mean": 0.051563,
+     "outcome": "INFORMATIVE_NULL"
+    },
+    "E-D": {
+     "ci95": [
+      0.072127,
+      0.197665
+     ],
+     "mde80": 0.079629,
+     "mean": 0.134896,
+     "outcome": "CONFIRMED"
+    },
+    "E_RECURSIVE-A": {
+     "ci95": [
+      0.15142,
+      0.319934
+     ],
+     "mde80": 0.106889,
+     "mean": 0.235677,
+     "outcome": "CONFIRMED"
+    }
+   }
+  },
+  "sealed_net_per_campaign": {
+   "salt1": {
+    "A_FROZEN": 0.7422,
+    "B_RANDOM": 0.9495,
+    "C_EXHAUSTIVE": 0.9698,
+    "D_GUIDED": 0.9776,
+    "E_RECURSIVE": 0.9724
+   },
+   "salt2": {
+    "A_FROZEN": 0.7505,
+    "B_RANDOM": 0.9529,
+    "C_EXHAUSTIVE": 0.9862,
+    "D_GUIDED": 0.8513,
+    "E_RECURSIVE": 0.9862
+   }
+  }
+ },
+ "schema": "cain42.e246y.snapshot.v1",
+ "seal": "OMEGA-000001523",
+ "status": "SEALED",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "E246-Y",
+ "title": "Level-E: autonomous discovery of a regime-conditioned improvement selector",
+ "verdict": "LEVEL_E_PARTIAL"
+}

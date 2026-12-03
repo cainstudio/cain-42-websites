@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.rbc.snapshot.v1",
+ "evolution": "RBC",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T21:53:31Z",
+ "verdict": "ROBUST_CONFORMAL_SUPPORTED",
+ "headline": {
+  "coverage": {
+   "standard": [
+    0.9557291666666666,
+    0.953125
+   ],
+   "inflated": [
+    1.0,
+    1.0
+   ],
+   "trimmed": [
+    0.9557291666666666,
+    0.953125
+   ],
+   "oracle": [
+    1.0,
+    1.0
+   ]
+  },
+  "width": {
+   "standard": [
+    0.3377922939550457,
+    0.3743865744238707
+   ],
+   "inflated": [
+    1.8,
+    1.8
+   ],
+   "trimmed": [
+    0.3377922939550457,
+    0.3743865744238707
+   ],
+   "oracle": [
+    0.3344713866918656,
+    0.38313037001183703
+   ]
+  },
+  "entries": [
+   241,
+   241
+  ],
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_inflation_breaks": "SUPPORTED",
+  "H2_trim_restores": "SUPPORTED",
+  "H3_clean_control": "SUPPORTED",
+  "H4_budget": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000829",
+ "seal_number": 829,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/rbc-robust-conformal-2026-11-29/",
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "The adversary inflates the six largest calibration residuals to a fixed 0.90; other corruptions are not tested.",
+  "Trimming drops the largest half of the 12 residuals and takes the maximum of the rest; other robust rules are not tested.",
+  "Coverage is scored against the known truth for 12 test candidates.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

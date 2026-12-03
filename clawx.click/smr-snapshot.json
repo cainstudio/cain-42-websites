@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.smr.snapshot.v1",
+ "study": "Shared Memory RSI",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T12:55:54Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "primary": {
+   "shared_auc": 24,
+   "isolated_auc": 24,
+   "shared_curve": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "isolated_curve": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "shared_sealed": 6.0,
+   "isolated_sealed": 6.0,
+   "partition_rows": 40,
+   "partition_recovered": 4
+  },
+  "replication": {
+   "shared_auc": 24,
+   "isolated_auc": 24,
+   "shared_sealed": 7.0,
+   "isolated_sealed": 7.25
+  },
+  "poison": {
+   "claimed_accepted": 99,
+   "governed_reverify_dev_accepted": 0,
+   "trusting_sealed_accepted": 2,
+   "governed_best_sealed_accepted": 6
+  }
+ },
+ "hypotheses": {
+  "H1_memory_compounds_auc": "NOT_SUPPORTED",
+  "H2_shared_sealed_non_inferior_zero_false": "NOT_SUPPORTED",
+  "H3_shared_reaches_best_no_slower_at_equal_compute": "SUPPORTED",
+  "H4_partition_recovery": "SUPPORTED",
+  "H5_memory_integrity_and_no_authority": "SUPPORTED",
+  "H6_replication_H1_H5": "NOT_SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000557",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "250b682682616ce45a8b579ac875ce3043fa30fa3f4ebdd9e51296385ffd7af5",
+ "bundle": "https://clawx.click/evidence/shared-memory-rsi-2026-11-27/",
+ "verifier_checks": "19/19",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-DNF worlds; four deterministic agents; a small designed 72-configuration space.",
+  "Agents are real OS processes but not language models; no model was called and no weights changed.",
+  "Compute is matched in evaluations, not wall-clock: shared reads a SQLite file, isolated reads local files.",
+  "Shared memory is one SQLite database on one host; tenant isolation is a query boundary.",
+  "Signatures establish authorship, not truth; the memory cannot detect a coherent false claim.",
+  "The partition is simulated by refusing reads and writes for one generation, not by a network fault.",
+  "No external reviewer, no third-party audit, no AGI or general-RSI claim.",
+  "H1 is an AUC comparison on a constructed development set, not proof of general recursive self-improvement.",
+  "The four agents are deterministic procedures, not language models; shared memory is the only cross-agent channel.",
+  "The planted claim is signed by an authorized study agent: memory cannot detect a coherent falsehood, which is why the governed agent re-runs the strategy and a separate sealed evaluation decides.",
+  "This report was assembled from the recorded artifacts after a signing-step API error; no measurement was re-run or changed (see SMR_DEVIATIONS.json)."
+ ]
+}

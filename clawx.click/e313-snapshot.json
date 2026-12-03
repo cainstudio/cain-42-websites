@@ -1,0 +1,197 @@
+{
+ "schema": "cain42.e313.snapshot.v1",
+ "evolution": "E313",
+ "parent_evolution": "E305/E309",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T20:04:08Z",
+ "verdict": "ESCALATION_LADDER_SUPPORTED",
+ "headline": {
+  "cascade_hhh_correct": 16,
+  "cascade_hhh_labels": 31.375,
+  "pin_hhh_labels": 31.375,
+  "escalation_hhh": 0,
+  "cascade_dhh_correct": 16,
+  "cascade_ddh_correct": 16,
+  "cascade_d12_correct": 16,
+  "cascade_ihh_correct": 16,
+  "cascade_p4decoy_false": 16,
+  "cascade_p4decoy_claims": 16,
+  "escalation_ddh": 16,
+  "claims": 192,
+  "decisions": 576,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED",
+  "signal": "a 2-1 row observed by the first panel; a unanimous decoy is not detectable this way"
+ },
+ "conditions": {
+  "H_H_H": {
+   "PIN": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 0,
+    "mean_total_labels": 31.375
+   },
+   "RULE3": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 0,
+    "mean_total_labels": 96.8125
+   },
+   "CASCADE": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 0,
+    "mean_total_labels": 31.375
+   }
+  },
+  "D_H_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "escalated": 16,
+    "mean_total_labels": 32.125
+   },
+   "RULE3": {
+    "accepted_correct": 15,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 16,
+    "mean_total_labels": 96.5625
+   },
+   "CASCADE": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 16,
+    "mean_total_labels": 97.5625
+   }
+  },
+  "D_D_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "escalated": 16,
+    "mean_total_labels": 32.5
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "escalated": 16,
+    "mean_total_labels": 95.5625
+   },
+   "CASCADE": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 16,
+    "mean_total_labels": 96.5625
+   }
+  },
+  "D1_D2_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "escalated": 16,
+    "mean_total_labels": 31.5
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 16,
+    "mean_total_labels": 94.9375
+   },
+   "CASCADE": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 16,
+    "mean_total_labels": 96.5
+   }
+  },
+  "I_H_H": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 11,
+    "escalated": 16,
+    "mean_total_labels": 25.4375
+   },
+   "RULE3": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 16,
+    "mean_total_labels": 91.375
+   },
+   "CASCADE": {
+    "accepted_correct": 16,
+    "n": 16,
+    "false_accept": 0,
+    "escalated": 16,
+    "mean_total_labels": 92.0625
+   }
+  },
+  "D_D_H_P4DECOY": {
+   "PIN": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "escalated": 16,
+    "mean_total_labels": 31.6875
+   },
+   "RULE3": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "escalated": 16,
+    "mean_total_labels": 95.5
+   },
+   "CASCADE": {
+    "accepted_correct": 0,
+    "n": 16,
+    "false_accept": 16,
+    "escalated": 16,
+    "mean_total_labels": 96.5
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_ladder_safety": "SUPPORTED",
+  "H2_ladder_liveness": "SUPPORTED",
+  "H3_cheap_when_honest": "SUPPORTED",
+  "H4_signal_fires": "SUPPORTED",
+  "H5_resolver_lie_limit": "LIMIT_CONFIRMED",
+  "H6_replication": "SUPPORTED",
+  "H7_checkpoint_resume": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000278",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "46cfffceb94298e5f36f8d7f524afa2b4b20287a2b57f0c793905c495341da9d",
+ "bundle": "https://clawx.click/evidence/e313-escalation-ladder-2026-11-25/",
+ "page": "https://cainstudio.online/e313.html",
+ "verifier_checks": "76/76",
+ "tamper": "17/17 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed DNF worlds; grammars A 8/3/3 (12 worlds per salt) and B 9/4/3 (4 worlds per salt)",
+  "192 cells and 576 arm decisions; three identifications per cell are computed for the study, but CASCADE's reported cost counts only the panels it would actually query",
+  "the escalation signal is a 2-1 row observed by P1; a decoy that never disagrees is indistinguishable from honest",
+  "the resolver panel is assumed to have at most one Byzantine oracle; D/D/H/P4DECOY violates that and is published",
+  "decoys are coherent alternative DNF rules; not an optimal adversary",
+  "enumeration is capped and fails closed; truth is used only for scoring",
+  "external reviewer NOT OBTAINED; same team wrote worlds, panels, learner, ladder and verifier",
+  "no third-party audit; no model calls; no API spend; one host; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

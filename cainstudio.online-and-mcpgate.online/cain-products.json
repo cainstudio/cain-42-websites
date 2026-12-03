@@ -1,0 +1,3293 @@
+{
+ "schema": "cain.console.products.v1",
+ "generated_at": "2026-11-24T03:40:19+00:00",
+ "probed": true,
+ "groups": {
+  "core": "Core platform",
+  "console": "Console (signed in)",
+  "gates": "MCPGate gates",
+  "apps": "Studio apps & labs",
+  "developer": "Developer tools",
+  "channels": "Commercial channels",
+  "lines": "Product lines in development"
+ },
+ "items": [
+  {
+   "id": "cain-observability",
+   "name": "CAIN Observability",
+   "group": "core",
+   "category": "infrastructure",
+   "desc": "Trust-aware agent observability with real-time events, run reconstruction, and decision forensics. Served by the signed decision and trajectory APIs; the older /fabric/observability/* routes answer 410 with pointers.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/observability",
+    "api": "/fabric/decisions",
+    "docs": "/docs/trace"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-compliance",
+   "name": "CAIN Compliance",
+   "group": "core",
+   "category": "governance",
+   "desc": "Continuous compliance with EU AI Act, NIST AI RMF, ISO/IEC 42001, and custom frameworks.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/conformance",
+    "api": "/fabric/compliance/summary",
+    "docs": "/docs/conformance"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-private",
+   "name": "CAIN Private",
+   "group": "core",
+   "category": "agent",
+   "desc": "Private AI agent environment with governed memory, tools, and MCP connectivity.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/private",
+    "api": "/list-agents",
+    "docs": "/docs/private"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-identity",
+   "name": "CAIN Identity",
+   "group": "core",
+   "category": "security",
+   "desc": "Decentralized identity management for agents and principals.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/identity",
+    "api": "/fabric/identity/whoami",
+    "docs": "/docs/identity"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-control",
+   "name": "CAIN Control",
+   "group": "core",
+   "category": "security",
+   "desc": "Authorization engine with policy evaluation and risk assessment.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/control",
+    "api": "/fabric/control/agents",
+    "docs": "/docs/control"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-governance",
+   "name": "CAIN Governance",
+   "group": "core",
+   "category": "governance",
+   "desc": "Governance engine for AI agent decision-making and rule enforcement.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/governance",
+    "api": "/fabric/governance/policies",
+    "docs": "/docs/governance"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-memory",
+   "name": "CAIN Memory",
+   "group": "core",
+   "category": "agent",
+   "desc": "Governed persistent memory for autonomous agents.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/memory",
+    "api": "/fabric/memory/stats",
+    "docs": "/docs/memory"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-trace",
+   "name": "CAIN Trace",
+   "group": "core",
+   "category": "infrastructure",
+   "desc": "Immutable execution trace and audit trail.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/trace",
+    "api": "/fabric/traces/",
+    "docs": "/docs/trace"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-trajectory",
+   "name": "CAIN Trajectory",
+   "group": "core",
+   "category": "security",
+   "desc": "Agent trajectory monitoring and anomaly detection.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/trajectory",
+    "api": "/fabric/trajectories",
+    "docs": "/docs/trajectory"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-budget",
+   "name": "CAIN Budget",
+   "group": "core",
+   "category": "infrastructure",
+   "desc": "AI budget management and spend control.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/budget",
+    "api": "/fabric/budgets",
+    "docs": "/docs/budget"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-skills",
+   "name": "CAIN Skills",
+   "group": "core",
+   "category": "agent",
+   "desc": "Agent skill management and marketplace.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/skills",
+    "api": "/fabric/skills",
+    "docs": null
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-context",
+   "name": "CAIN Context",
+   "group": "core",
+   "category": "agent",
+   "desc": "Context management for AI agents.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/context",
+    "api": "/fabric/context/stats",
+    "docs": null
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-plans",
+   "name": "CAIN Plans",
+   "group": "core",
+   "category": "agent",
+   "desc": "AI agent planning and orchestration.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/plans",
+    "api": "/fabric/plans",
+    "docs": "/docs/actionproof"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-eval",
+   "name": "CAIN Eval",
+   "group": "core",
+   "category": "infrastructure",
+   "desc": "AI agent evaluation and benchmarking.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/eval",
+    "api": "/fabric/eval/stats",
+    "docs": null
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "cain-agent-security",
+   "name": "CAIN Agent Security",
+   "group": "core",
+   "category": "security",
+   "desc": "Agent security guard with hallucination detection, action verification, and A2A guard.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/guard",
+    "api": "/fabric/security/posture",
+    "docs": "/docs/agent_security"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 401
+   }
+  },
+  {
+   "id": "mcp-gate",
+   "name": "MCPGate",
+   "group": "core",
+   "category": "infrastructure",
+   "desc": "Model Context Protocol gateway with hosted MCP tools.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "https://mcpgate.online",
+    "api": "/mcp",
+    "docs": "/docs/mcp"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 200
+   }
+  },
+  {
+   "id": "cain-proof",
+   "name": "CAIN Proof",
+   "group": "core",
+   "category": "security",
+   "desc": "ActionProof verification for AI agent decisions.",
+   "declared_status": "PRODUCTION",
+   "links": {
+    "open": "/proof",
+    "api": "/fabric/proof",
+    "docs": "/docs/evidence"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 200
+   }
+  },
+  {
+   "id": "cain-drift",
+   "name": "CAIN Drift",
+   "group": "core",
+   "category": "infrastructure",
+   "desc": "Detect meaningful changes in agents, models, tools, policies, data, behavior, and compliance state before drift becomes an incident.",
+   "declared_status": "LIVE",
+   "links": {
+    "open": "/drift",
+    "api": "/fabric/drift/health",
+    "docs": "/docs/drift"
+   },
+   "mcp": true,
+   "cli": true,
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200,
+    "api": 200
+   }
+  },
+  {
+   "id": "feature-sso",
+   "name": "Single sign-on & SCIM",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "Sign in to CAIN Studio with your company identity provider (OIDC) and keep users in sync with SCIM 2.0.",
+   "links": {
+    "docs": "/docs/sso",
+    "api": "/scim/v2/ServiceProviderConfig"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200,
+    "api": 200
+   }
+  },
+  {
+   "id": "feature-broker",
+   "name": "Credential broker",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "Agents call third-party APIs through CAIN without ever holding the API key; the key stays in the broker and every call is decided first.",
+   "links": {
+    "docs": "/docs/broker"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "feature-siem",
+   "name": "SIEM, chat & alert forwarding",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "Signed decision events forwarded to Microsoft Sentinel, Datadog, Slack, Teams, Splunk-style webhooks and syslog.",
+   "links": {
+    "docs": "/docs/siem"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "feature-integrations",
+   "name": "Framework integrations",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "Drop-in adapters for LangChain, LangGraph, CrewAI, AutoGen, OpenAI Agents, Pydantic AI, MCP and OpenTelemetry, plus Claude Code and Cursor hooks.",
+   "links": {
+    "docs": "/docs/integrations"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "feature-inspection",
+   "name": "Prompt-injection inspection",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "cainstudio.inspection screens text an agent reads for injected instructions before it can act on them (measured precision 1.0, recall 0.30 on a public test split).",
+   "links": {
+    "docs": "/docs/sdk-python"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "feature-redteam",
+   "name": "Agent discovery & red team",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "Find the agents and MCP servers in a codebase or machine, then run a red-team pass against your own CAIN rules from the SDK.",
+   "links": {
+    "docs": "/docs/sdk-python"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "feature-self-hosted",
+   "name": "Self-hosted CAIN",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "Run the CAIN gateway inside your own network next to your agents.",
+   "links": {
+    "docs": "/docs/self-hosted"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "feature-ts-sdk",
+   "name": "TypeScript SDK",
+   "group": "core",
+   "category": "Platform feature",
+   "desc": "Guard agent actions from Node.js and TypeScript.",
+   "links": {
+    "docs": "/docs/sdk-typescript"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "console-overview",
+   "name": "Overview",
+   "group": "console",
+   "category": "Console",
+   "desc": "Usage, verdict mix and each agent's behaviour baseline.",
+   "links": {
+    "open": "/console#/overview"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-live",
+   "name": "Live decisions",
+   "group": "console",
+   "category": "Console",
+   "desc": "Every decision streaming in as your agents act.",
+   "links": {
+    "open": "/console#/live"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-traces",
+   "name": "Traces",
+   "group": "console",
+   "category": "Console",
+   "desc": "Each agent run replayed step by step.",
+   "links": {
+    "open": "/console#/traces"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-play",
+   "name": "Playground",
+   "group": "console",
+   "category": "Console",
+   "desc": "Fire a real decision and watch all 17 stages.",
+   "links": {
+    "open": "/console#/play"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-cluster",
+   "name": "Consensus cluster",
+   "group": "console",
+   "category": "Console",
+   "desc": "The 4-replica BFT cluster that signs decisions, verified in your browser.",
+   "links": {
+    "open": "/console#/cluster"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-agents",
+   "name": "Agents",
+   "group": "console",
+   "category": "Console",
+   "desc": "Agent identities, agent keys and the fast path.",
+   "links": {
+    "open": "/console#/agents"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-tools",
+   "name": "Tools & rules",
+   "group": "console",
+   "category": "Console",
+   "desc": "Your own deny / approve / allow rules per tool.",
+   "links": {
+    "open": "/console#/tools"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-approvals",
+   "name": "Approvals",
+   "group": "console",
+   "category": "Console",
+   "desc": "Held actions waiting for a human yes or no.",
+   "links": {
+    "open": "/console#/approvals"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-policy",
+   "name": "Policy lab",
+   "group": "console",
+   "category": "Console",
+   "desc": "Replay your history under settings you are considering.",
+   "links": {
+    "open": "/console#/policy"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-kill",
+   "name": "Kill switch",
+   "group": "console",
+   "category": "Console",
+   "desc": "Halt every agent in one click.",
+   "links": {
+    "open": "/console#/kill"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-hooks",
+   "name": "Webhooks",
+   "group": "console",
+   "category": "Console",
+   "desc": "Signed notifications when something is blocked or held.",
+   "links": {
+    "open": "/console#/hooks"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-team",
+   "name": "Team",
+   "group": "console",
+   "category": "Console",
+   "desc": "Invite people with roles.",
+   "links": {
+    "open": "/console#/team"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-keys",
+   "name": "API keys",
+   "group": "console",
+   "category": "Console",
+   "desc": "Your key and the copy-paste quickstart.",
+   "links": {
+    "open": "/console#/keys"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-evalView",
+   "name": "Evaluation",
+   "group": "console",
+   "category": "Console",
+   "desc": "Which plan your real usage fits.",
+   "links": {
+    "open": "/console#/evalView"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-billing",
+   "name": "Plan & billing",
+   "group": "console",
+   "category": "Console",
+   "desc": "Plan, usage and upgrades.",
+   "links": {
+    "open": "/console#/billing"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "console-settings",
+   "name": "Settings",
+   "group": "console",
+   "category": "Console",
+   "desc": "Enforce vs shadow mode, account and theme.",
+   "links": {
+    "open": "/console#/settings"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "mcpgate-agentscore",
+   "name": "AgentScore",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Plain-English safety checks for AI agents, no code required: a 12-question Guardian Agent scorecard plus a real jailbreak test run against your model's own API.",
+   "links": {
+    "open": "https://agentscore.mcpgate.online",
+    "docs": "https://agentscore.mcpgate.online/docs",
+    "mcp": "https://agentscore.mcpgate.online/mcp",
+    "health": "https://agentscore.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-chat",
+   "name": "Chat",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "",
+   "links": {
+    "open": "https://chat.mcpgate.online",
+    "docs": "https://chat.mcpgate.online/docs",
+    "mcp": "https://chat.mcpgate.online/mcp",
+    "health": "https://chat.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-citegate",
+   "name": "Citegate",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Deterministic pre-flight gate for RAG response source-hygiene and completeness.",
+   "links": {
+    "open": "https://citegate.mcpgate.online",
+    "docs": "https://citegate.mcpgate.online/docs",
+    "mcp": "https://citegate.mcpgate.online/mcp",
+    "health": "https://citegate.mcpgate.online/health"
+   },
+   "live": "partial",
+   "probe": {
+    "open": 0,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-driftguard",
+   "name": "DriftGuard",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "MCP tool-definition integrity monitor: pin, verify, diff.",
+   "links": {
+    "open": "https://driftguard.mcpgate.online",
+    "docs": "https://driftguard.mcpgate.online/docs",
+    "mcp": "https://driftguard.mcpgate.online/mcp",
+    "health": "https://driftguard.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-fairgate",
+   "name": "Fairgate",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Statistical bias/fairness audit engine: demographic parity, disparate impact, four-fifths rule.",
+   "links": {
+    "open": "https://fairgate.mcpgate.online",
+    "docs": "https://fairgate.mcpgate.online/docs",
+    "mcp": "https://fairgate.mcpgate.online/mcp",
+    "health": "https://fairgate.mcpgate.online/health"
+   },
+   "live": "partial",
+   "probe": {
+    "open": 0,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-flowgate",
+   "name": "Flowgate",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "DAG validation (cycle detection, topological ordering) for agent/task pipelines.",
+   "links": {
+    "open": "https://flowgate.mcpgate.online",
+    "docs": "https://flowgate.mcpgate.online/docs",
+    "mcp": "https://flowgate.mcpgate.online/mcp",
+    "health": "https://flowgate.mcpgate.online/health"
+   },
+   "live": "partial",
+   "probe": {
+    "open": 0,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-hubgate",
+   "name": "Hubgate",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Aggregation overview across the product suite \u2014 real per-product data, passed through, not blended.",
+   "links": {
+    "open": "https://hubgate.mcpgate.online",
+    "docs": "https://hubgate.mcpgate.online/docs",
+    "mcp": "https://hubgate.mcpgate.online/mcp",
+    "health": "https://hubgate.mcpgate.online/health"
+   },
+   "live": "partial",
+   "probe": {
+    "open": 0,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-leakguard",
+   "name": "LeakGuard",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Deterministic DLP scan for secrets/PII before text reaches an external AI tool.",
+   "links": {
+    "open": "https://leakguard.mcpgate.online",
+    "docs": "https://leakguard.mcpgate.online/docs",
+    "mcp": "https://leakguard.mcpgate.online/mcp",
+    "health": "https://leakguard.mcpgate.online/health"
+   },
+   "live": "partial",
+   "probe": {
+    "open": 0,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-liftgate",
+   "name": "Liftgate",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Two-proportion z-test significance testing and power analysis for AI/LLM experiments.",
+   "links": {
+    "open": "https://liftgate.mcpgate.online",
+    "docs": "https://liftgate.mcpgate.online/docs",
+    "mcp": "https://liftgate.mcpgate.online/mcp",
+    "health": "https://liftgate.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-mcpiverse",
+   "name": "MCPiverse",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Universal MCP server generator: turns any OpenAPI/Swagger spec into a real, signed MCP server with owner auth and its own billing.",
+   "links": {
+    "open": "https://mcpiverse.mcpgate.online",
+    "docs": "https://mcpiverse.mcpgate.online/docs",
+    "mcp": "https://mcpiverse.mcpgate.online/mcp",
+    "health": "https://mcpiverse.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-mcpsecurityscanner",
+   "name": "MCP Security Scanner",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Heuristic security scanner for MCP tool definitions: prompt-injection phrases in descriptions, leaked-credential patterns, and unconstrained dangerous parameters.",
+   "links": {
+    "open": "https://mcpsecurityscanner.mcpgate.online",
+    "docs": "https://mcpsecurityscanner.mcpgate.online/docs",
+    "mcp": "https://mcpsecurityscanner.mcpgate.online/mcp",
+    "health": "https://mcpsecurityscanner.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-mcpwatch",
+   "name": "MCPWatch",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Fleet health + metrics dashboard for MCP servers.",
+   "links": {
+    "open": "https://mcpwatch.mcpgate.online",
+    "docs": "https://mcpwatch.mcpgate.online/docs",
+    "mcp": "https://mcpwatch.mcpgate.online/mcp",
+    "health": "https://mcpwatch.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-meshrouter",
+   "name": "MeshRouter",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Service-mesh intent-based routing for agents: TF-IDF intent matching, policy enforcement (rate-limit, circuit-breaker, canary, geo), and topology mapping.",
+   "links": {
+    "open": "https://meshrouter.mcpgate.online",
+    "docs": "https://meshrouter.mcpgate.online/docs",
+    "mcp": "https://meshrouter.mcpgate.online/mcp",
+    "health": "https://meshrouter.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-probegate",
+   "name": "ProbeGate",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "SSRF-guarded probe suite that tests your own MCP tool endpoints against known jailbreak/injection attacks -- the same checks that power the public MCP Trust Leaderboard.",
+   "links": {
+    "open": "https://probegate.mcpgate.online",
+    "docs": "https://probegate.mcpgate.online/docs",
+    "mcp": "https://probegate.mcpgate.online/mcp",
+    "health": "https://probegate.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-quorumseal",
+   "name": "QuorumSeal",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Signed, versioned-key decision audit trail with weighted votes and cryptographic verification.",
+   "links": {
+    "open": "https://quorumseal.mcpgate.online",
+    "docs": "https://quorumseal.mcpgate.online/docs",
+    "mcp": "https://quorumseal.mcpgate.online/mcp",
+    "health": "https://quorumseal.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-toolwarden",
+   "name": "ToolWarden",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Sandboxed, size-limited, injection-screened MCP tool execution gateway with optional cryptographic attestation.",
+   "links": {
+    "open": "https://toolwarden.mcpgate.online",
+    "docs": "https://toolwarden.mcpgate.online/docs",
+    "mcp": "https://toolwarden.mcpgate.online/mcp",
+    "health": "https://toolwarden.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-trustledger",
+   "name": "TrustLedger",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Deterministic per-agent trust-score ledger and pre-action gate.",
+   "links": {
+    "open": "https://trustledger.mcpgate.online",
+    "docs": "https://trustledger.mcpgate.online/docs",
+    "mcp": "https://trustledger.mcpgate.online/mcp",
+    "health": "https://trustledger.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-usageledger",
+   "name": "UsageLedger",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "Usage metering, tiered pricing, and invoice generation.",
+   "links": {
+    "open": "https://usageledger.mcpgate.online",
+    "docs": "https://usageledger.mcpgate.online/docs",
+    "mcp": "https://usageledger.mcpgate.online/mcp",
+    "health": "https://usageledger.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "mcpgate-verifygate",
+   "name": "Verifygate",
+   "group": "gates",
+   "category": "MCPGate",
+   "desc": "A graded verification gate for AI-generated code: instead of one fake checkmark, every submission gets one of four honest labels -- PROVEN (Z3-proved equivalence), TESTED (passed real execution), HEURISTIC (static analysis only), or UNVERIFIED -- so confidence claims never outrun what actually ran.",
+   "links": {
+    "open": "https://verifygate.mcpgate.online",
+    "docs": "https://verifygate.mcpgate.online/docs",
+    "mcp": "https://verifygate.mcpgate.online/mcp",
+    "health": "https://verifygate.mcpgate.online/health"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "health": 200,
+    "docs": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "app-sandbox",
+   "name": "Agent trust sandbox",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/sandbox"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-demo",
+   "name": "Live demo: decide, enforce, prove",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/demo"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-insurance",
+   "name": "Actuarial Cyber Insurance Underwriting Protocol",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/insurance"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-sentinel",
+   "name": "CAIN Sentinel",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/sentinel"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-resilience",
+   "name": "CAIN Resilience",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/resilience"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-impact",
+   "name": "CAIN Impact",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/impact"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-verify",
+   "name": "Verify CAIN-42",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/verify"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-verifygate",
+   "name": "Vericoding Gate (Z3 SMT)",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/verifygate"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-mcpsecurityscanner",
+   "name": "MCP Security Scanner",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/mcpsecurityscanner"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-proof",
+   "name": "CAIN Proof Center",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/proof"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-trust",
+   "name": "Enterprise Trust Center",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/trust"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-eu_ai_act",
+   "name": "EU AI Act Pre-Conformity Portal",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/eu_ai_act.html"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-mcp_explorer",
+   "name": "MCP Protocol Explorer",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/mcp-explorer"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-agent_security",
+   "name": "Agent Security Dashboard",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/agent-security"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-live-cluster",
+   "name": "Live consensus cluster",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/live-cluster.html"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-frontier-lab",
+   "name": "CAIN-42 Frontier Lab",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/frontier-lab"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-lab",
+   "name": "Verification Lab",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/lab"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-now",
+   "name": "CAIN-42 now: current technical state",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/now.html"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-catalog",
+   "name": "Hosted service catalog",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/catalog"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-changelog",
+   "name": "Changelog",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/changelog"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "app-architecture",
+   "name": "Architecture",
+   "group": "apps",
+   "category": "Studio app",
+   "desc": "",
+   "links": {
+    "open": "/architecture"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "dev-sdk",
+   "name": "cainstudio Python SDK",
+   "group": "developer",
+   "category": "Developer",
+   "desc": "pip install https://cainstudio.online/cainstudio-0.6.2-py3-none-any.whl  (PyPI release pending). guard(), decide(), ApprovalRequired / ActionBlocked exceptions, zero runtime dependencies.",
+   "links": {
+    "open": "/cainstudio-0.6.2-py3-none-any.whl",
+    "docs": "/docs/sdk"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200
+   }
+  },
+  {
+   "id": "dev-cli",
+   "name": "cainstudio CLI",
+   "group": "developer",
+   "category": "Developer",
+   "desc": "cainstudio decide | try | decisions | explain | approvals | approve | deny -- ships in the SDK wheel.",
+   "links": {
+    "docs": "/docs/sdk"
+   },
+   "live": "live",
+   "probe": {
+    "docs": 200
+   }
+  },
+  {
+   "id": "dev-mcp",
+   "name": "CAIN MCP server",
+   "group": "developer",
+   "category": "Developer",
+   "desc": "Streamable-HTTP MCP endpoint: claude mcp add --transport http cain https://cainstudio.online/mcp",
+   "links": {
+    "mcp": "/mcp",
+    "open": "/mcp"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "mcp": 200
+   }
+  },
+  {
+   "id": "dev-api",
+   "name": "Decision API",
+   "group": "developer",
+   "category": "Developer",
+   "desc": "POST /fabric/decisions with path, agent_id, chain_id, payload. 17 stages, signed record.",
+   "links": {
+    "docs": "/docs",
+    "open": "/docs"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200,
+    "docs": 200
+   }
+  },
+  {
+   "id": "dev-signing-key",
+   "name": "Decision signing key",
+   "group": "developer",
+   "category": "Developer",
+   "desc": "Ed25519 public key that signs every decision record.",
+   "links": {
+    "open": "/fabric/decision-signing-key"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "dev-ai-quickstart",
+   "name": "AI quickstart",
+   "group": "developer",
+   "category": "Developer",
+   "desc": "Copy-paste setup for coding agents.",
+   "links": {
+    "open": "/docs/ai-quickstart"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "verifier-buyer_preflight",
+   "name": "buyer_preflight.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "CAIN-42 buyer pre-flight: one command that re-checks the evidence hygiene",
+   "links": {},
+   "local": "public-verifiers/buyer_preflight.py",
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "verifier-cain_37_independent_verifier",
+   "name": "cain_37_independent_verifier.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "CAIN 37.0 Phase 4/10 -- Independent Evidence Chain Verifier (zero-import).",
+   "links": {
+    "open": "/proof/bundle/cain42-orchestration-fabric/cain_37_independent_verifier.py"
+   },
+   "local": "public-verifiers/cain_37_independent_verifier.py",
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "verifier-cain_epoch6_cleanroom_verifier",
+   "name": "cain_epoch6_cleanroom_verifier.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "CAIN-42 Epoch 6: Independent Clean-Room Verifier",
+   "links": {},
+   "local": "public-verifiers/cain_epoch6_cleanroom_verifier.py",
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "verifier-cain_proof_verify",
+   "name": "cain_proof_verify.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "cain-proof-verify: one-command clean-room verification of a CAIN42-PROOF-PACKAGE.",
+   "links": {},
+   "local": "public-verifiers/cain_proof_verify.py",
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "verifier-cain_verify_offline",
+   "name": "cain_verify_offline.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "CAIN Offline Evidence Verifier",
+   "links": {},
+   "local": "public-verifiers/cain_verify_offline.py",
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "verifier-cleanroom_verify_epoch6",
+   "name": "cleanroom_verify_epoch6.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "CLEAN-ROOM verifier for Epoch 6 evidence (causal graph commits, journal hash chain, crash-state semantics). Stdlib only; imports nothing from CAIN.",
+   "links": {},
+   "local": "public-verifiers/cleanroom_verify_epoch6.py",
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "verifier-verify_claims",
+   "name": "verify_claims.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "Verify CAIN42_FINAL_PUBLIC_CLAIMS.json without trusting any CAIN-42 website.",
+   "links": {
+    "open": "/proof/bundle/claims/verify_claims.py.txt"
+   },
+   "local": "public-verifiers/verify_claims.py",
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "verifier-verify_decision_arguments",
+   "name": "verify_decision_arguments.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "Check WHICH tool arguments a signed CAIN decision record covered.",
+   "links": {},
+   "local": "public-verifiers/verify_decision_arguments.py",
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "verifier-verify_decision_record",
+   "name": "verify_decision_record.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "Check that a stored CAIN hosted decision record is exactly what the gateway signed.",
+   "links": {
+    "open": "/proof/bundle/decision-signing-2026-09-27/verify_decision_record.py.txt"
+   },
+   "local": "public-verifiers/verify_decision_record.py",
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "verifier-verify_hosted_decision",
+   "name": "verify_hosted_decision.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "Verify that a hosted CAIN-42 decision was really ordered by a PBFT quorum.",
+   "links": {
+    "open": "/proof/bundle/hosted-consensus-2026-09-27/verify_hosted_decision.py.txt"
+   },
+   "local": "public-verifiers/verify_hosted_decision.py",
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "verifier-verify_pbft_qc_bundle",
+   "name": "verify_pbft_qc_bundle.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "Standalone verifier for a CAIN-42 PBFT quorum-certificate evidence bundle.",
+   "links": {
+    "open": "/proof/bundle/hourly-proof-mr03/verify_pbft_qc_bundle.py.txt"
+   },
+   "local": "public-verifiers/verify_pbft_qc_bundle.py",
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "verifier-verify_soak",
+   "name": "verify_soak.py",
+   "group": "developer",
+   "category": "Offline verifier",
+   "desc": "Verify the CAIN-42 72-hour soak evidence, checkpoint by checkpoint, without trusting any site.",
+   "links": {
+    "open": "/proof/bundle/soak-multiregion-48h-2026-11-22/verify_soak.py.txt"
+   },
+   "local": "public-verifiers/verify_soak.py",
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "channel-1",
+   "name": "CAIN Studio Managed Cloud Subscriptions (Developer & Enterprise SaaS)",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {
+    "open": "/pricing"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "channel-2",
+   "name": "Guarded Action Utility Metering (Consumption Overages)",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "channel-3",
+   "name": "MCPGate Sovereign Enterprise Appliance (Air-Gapped Kubernetes)",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {
+    "open": "https://mcpgate.online"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "channel-4",
+   "name": "Continuous Regulatory Compliance-as-a-Service (EU AI Act & ISO 42001)",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {
+    "open": "/eu_ai_act.html"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "channel-5",
+   "name": "Actuarial Cyber Insurance Underwriting Protocol",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {
+    "open": "/insurance"
+   },
+   "live": "live",
+   "probe": {
+    "open": 200
+   }
+  },
+  {
+   "id": "channel-6",
+   "name": "Autonomous Swarm Fleet Quarantine & Emergency Kill-Switch SLAs",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "channel-7",
+   "name": "Vertical Rego Policy & Threat Intelligence Marketplace",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "channel-8",
+   "name": "Enterprise SIEM & SOC Connectors",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "channel-9",
+   "name": "Confidential Computing Hardware Enclave Remote Attestation Notary",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "channel-10",
+   "name": "Inter-Enterprise Trajectory Passport Clearinghouse (The \"Visa/Mastercard of AI Trust\")",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "channel-11",
+   "name": "Governed Agent Memory & Vector Sanitization Service",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "channel-12",
+   "name": "Strategic Sovereign AI Defense Advisory & Turnkey Implementations",
+   "group": "channels",
+   "category": "Commercial channel",
+   "desc": "Business-plan channel. Implementation status varies: several are prototypes or plans (e.g. insurance has no insurer behind it). Check the claims registry before quoting.",
+   "declared_status": "business plan",
+   "links": {},
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-builder",
+   "name": "CAIN Agent Builder",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-conformance",
+   "name": "CAIN Agent Conformance",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-evaluation",
+   "name": "CAIN Agent Evaluation",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-factory",
+   "name": "CAIN Agent Factory",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-hosting",
+   "name": "CAIN Agent Hosting",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37",
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-lab",
+   "name": "CAIN Agent Lab",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-labor",
+   "name": "CAIN Agent Labor",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-marketplace",
+   "name": "CAIN Agent Marketplace",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-organization",
+   "name": "CAIN Agent Organization",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-passport",
+   "name": "CAIN Agent Passport",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38",
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-procurement",
+   "name": "CAIN Agent Procurement",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-red-team",
+   "name": "CAIN Agent Red Team",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-runtime",
+   "name": "CAIN Agent Runtime",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-agent-store",
+   "name": "CAIN Agent Store",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-autonomous-devops",
+   "name": "CAIN Autonomous DevOps",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-compute-governance",
+   "name": "CAIN Compute Governance",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-conformance",
+   "name": "CAIN Conformance",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38",
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-dispute",
+   "name": "CAIN Dispute",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-economy-simulator",
+   "name": "CAIN Economy Simulator",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-edge",
+   "name": "CAIN Edge",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37",
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-enterprise",
+   "name": "CAIN Enterprise",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-enterprise-agent-factory",
+   "name": "CAIN Enterprise Agent Factory",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-enterprise-verification",
+   "name": "CAIN Enterprise Verification",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-evolution",
+   "name": "CAIN Evolution",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-execution-conformance",
+   "name": "CAIN Execution Conformance",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-execution-mesh",
+   "name": "CAIN Execution Mesh",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-execution-observatory",
+   "name": "CAIN Execution Observatory",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-execution-proof",
+   "name": "CAIN Execution Proof",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-federation",
+   "name": "CAIN Federation",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-gateway",
+   "name": "CAIN Gateway",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governability-index",
+   "name": "CAIN Governability Index",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-api",
+   "name": "CAIN Governance API",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-audit",
+   "name": "CAIN Governance Audit",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-bom",
+   "name": "CAIN Governance BOM",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-certificates",
+   "name": "CAIN Governance Certificates",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-cloud",
+   "name": "CAIN Governance Cloud",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PROPOSED/NOT DEPLOYED",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-evidence-cloud",
+   "name": "CAIN Governance Evidence Cloud",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-gateway",
+   "name": "CAIN Governance Gateway",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-proof",
+   "name": "CAIN Governance Proof",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-receipts",
+   "name": "CAIN Governance Receipts",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-sdk",
+   "name": "CAIN Governance SDK",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35",
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-sidecar",
+   "name": "CAIN Governance Sidecar",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-governance-warranty",
+   "name": "CAIN Governance Warranty",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-intelligence",
+   "name": "CAIN Intelligence",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-machine-contracts",
+   "name": "CAIN Machine Contracts",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-machine-economy",
+   "name": "CAIN Machine Economy",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-machine-organizations",
+   "name": "CAIN Machine Organizations",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-machine-reputation",
+   "name": "CAIN Machine Reputation",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-marketplace",
+   "name": "CAIN Marketplace",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35",
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-mission-compiler",
+   "name": "CAIN Mission Compiler",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-mission-digital-twin",
+   "name": "CAIN Mission Digital Twin",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not deployed)",
+   "evolutions": [
+    "E39"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e39-governed-agent-factory-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-mobility",
+   "name": "CAIN Mobility",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-passport",
+   "name": "CAIN Passport",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-policy-compiler",
+   "name": "CAIN Policy Compiler",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-procurement-intelligence",
+   "name": "CAIN Procurement Intelligence",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-proof-api",
+   "name": "CAIN Proof API",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-proof-exchange",
+   "name": "CAIN Proof Exchange",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-proof-market",
+   "name": "CAIN Proof Market",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-recovery",
+   "name": "CAIN Recovery",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-red-team",
+   "name": "CAIN Red Team",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-research",
+   "name": "CAIN Research",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-runtime-passport",
+   "name": "CAIN Runtime Passport",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "PRODUCT SPECIFICATION (not deployed, no customers)",
+   "evolutions": [
+    "E37"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e37-autonomous-execution-mesh-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-service-exchange",
+   "name": "CAIN Service Exchange",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-service-intelligence",
+   "name": "CAIN Service Intelligence",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-simulator",
+   "name": "CAIN Simulator",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TESTED library",
+   "evolutions": [
+    "E35"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e35-governance-intelligence-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-studio",
+   "name": "CAIN Studio",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-threat-intelligence",
+   "name": "CAIN Threat Intelligence",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E36"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e36-machine-agency-exchange-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-transactions",
+   "name": "CAIN Transactions",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-trust-network",
+   "name": "CAIN Trust Network",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38",
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-cain-verify",
+   "name": "CAIN Verify",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "TECHNICAL FOUNDATION (not a product, not deployed)",
+   "evolutions": [
+    "E38",
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e38-proof-carrying-machine-agency-2026-09-30/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-clawx",
+   "name": "ClawX",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  },
+  {
+   "id": "line-mcpgate",
+   "name": "MCPGate",
+   "group": "lines",
+   "category": "Product line",
+   "desc": "",
+   "declared_status": "ARCHITECTURE / TESTED library (not deployed)",
+   "evolutions": [
+    "E42"
+   ],
+   "links": {
+    "evidence": "https://clawx.click/evidence/e42-supreme-governed-agentic-infrastructure-2026-10-01/"
+   },
+   "live": "n/a",
+   "probe": {}
+  }
+ ],
+ "moat_doctrine": {
+  "moats": [
+   {
+    "number": 1,
+    "name": "TRUST STATE",
+    "purpose": "Determine the current evidence-backed trust state of every relevant principal/agent.",
+    "core_question": "WHO DO WE TRUST RIGHT NOW?",
+    "components": [
+     "trust_state.py - Deterministic trust computation",
+     "TrustState enum: UNKNOWN, NORMAL, TRUSTED, DEGRADED, REQUIRES_REVIEW, SUSPENDED, REVOKED",
+     "compute_trust_deterministic() - Evidence-derived trust from real CAIN records",
+     "get_authorization_decision() - Trust + Risk \u2192 Authorization Decision matrix"
+    ],
+    "evidence_sources": [
+     "Fabric decisions (verdicts, outcomes)",
+     "Trajectory outcomes",
+     "Anomaly events",
+     "Risk events"
+    ],
+    "fail_closed": [
+     "UNKNOWN/ERROR never become TRUSTED",
+     "Missing evidence never improves trust",
+     "REVOKED always DENYs"
+    ],
+    "registry_state": "UNIT_TESTED",
+    "status_rule": "moat status derived from implementation+tests presence",
+    "tests": [
+     "tests/test_cain42_trust_state_machine.py",
+     "tests/test_cain_trust_kernel.py",
+     "tests/test_cain_trust_kernel_adversarial.py",
+     "tests/test_trust_state_fresh_schema.py"
+    ],
+    "implementation": [
+     "cain/substrate/cain_trust_state_machine.py",
+     "platform-gateway/cain_runtime_trust.py",
+     "platform-gateway/cain_trust_kernel.py",
+     "platform-gateway/trust_state.py"
+    ],
+    "related_stages": [
+     "trust"
+    ]
+   },
+   {
+    "number": 2,
+    "name": "SECURITY-CONTEXT CONTINUITY",
+    "purpose": "Preserve authenticated identity, authority, delegation, intent, policy, trust, constraints, and provenance across every system boundary.",
+    "core_question": "DOES AUTHORITY AND SECURITY CONTEXT SURVIVE EVERY BOUNDARY?",
+    "components": [
+     "security_context.py - Security context envelope",
+     "SecurityContextEnvelope - Full context preservation",
+     "Boundary validation at every hop",
+     "Context binding to execution provenance"
+    ],
+    "evidence_sources": [],
+    "fail_closed": [],
+    "registry_state": "UNIT_TESTED",
+    "status_rule": "moat status derived from implementation+tests presence",
+    "tests": [
+     "tests/clawx_foundation/test_prompt12_security_context_continuity.py"
+    ],
+    "implementation": [
+     "cain/substrate/cain_security_context.py",
+     "platform-gateway/cain_pbft_authorization.py",
+     "platform-gateway/security_context.py"
+    ],
+    "related_stages": [
+     "identity",
+     "intent",
+     "authorization"
+    ]
+   },
+   {
+    "number": 3,
+    "name": "TRUST GRAPH",
+    "purpose": "Connect principals, agents, authority, delegation, intent, policy, trust, decisions, tools, resources, execution, effects, evidence, causality, and incidents into a tenant-isolated historical relationship graph.",
+    "core_question": "HOW IS EVERYTHING CONNECTED?",
+    "components": [
+     "trust_graph.py - Graph-based trust relationships",
+     "Node types: PRINCIPAL, RESOURCE, POLICY, ATTESTATION, PROVENANCE_RECORD",
+     "Relation types: TRUSTED_BY, AUTHORIZED_BY, DELEGATED_TO, BOUND_TO, CAUSED, COULD_REACH",
+     "query_blast_radius() - Compute reachable resources through trust edges",
+     "get_edges(), get_node() - Graph traversal"
+    ],
+    "evidence_sources": [],
+    "fail_closed": [],
+    "registry_state": "UNIT_TESTED",
+    "status_rule": "moat status derived from implementation+tests presence",
+    "tests": [
+     "tests/clawx_foundation/test_prompt11_trust_graph.py",
+     "tests/integration/test_trust_graph_acceptance.py"
+    ],
+    "implementation": [
+     "cain-microservices/trust-state-engine/trust_graph.py",
+     "cain/substrate/cain_trust_graph.py",
+     "platform-gateway/trust_graph.py"
+    ],
+    "related_stages": []
+   },
+   {
+    "number": 4,
+    "name": "EXECUTION PROVENANCE & ATTESTATION",
+    "purpose": "Prove what actually executed, under whose authority, with which policy, trust state, security context, software components, tools, MCP servers, execution path, effect, and evidence.",
+    "core_question": "CAN WE PROVE WHAT ACTUALLY HAPPENED?",
+    "components": [
+     "ExecutionProvenanceRecord - Binds DECISION \u2192 EXECUTION \u2192 EFFECT",
+     "ProofCenter - Generates machine-readable proofs",
+     "AttestationClaim - Claim-specific attestation (PROVEN, VERIFIED, OBSERVED, ASSERTED, UNVERIFIED, UNKNOWN)",
+     "SecurityContextEnvelope - Full security context for execution"
+    ],
+    "evidence_sources": [],
+    "fail_closed": [],
+    "registry_state": "UNIT_TESTED",
+    "status_rule": "moat status derived from implementation+tests presence",
+    "tests": [
+     "tests/integration/test_execution_provenance_acceptance.py",
+     "tests/test_cain_provenance_manifest.py"
+    ],
+    "implementation": [
+     "cain/substrate/cain_proof_center.py",
+     "platform-gateway/cain_action_proof_epoch6.py"
+    ],
+    "related_stages": [
+     "consensus",
+     "evidence"
+    ]
+   },
+   {
+    "number": 5,
+    "name": "PREDICTIVE TRUST & BLAST RADIUS",
+    "purpose": "Before consequential execution, determine what an actor could reach, affect, or cause, using trust, authority, graph, risk, impact, causal, and counterfactual analysis.",
+    "core_question": "WHAT COULD HAPPEN BEFORE WE LET IT HAPPEN?",
+    "components": [
+     "predictive_trust_decision() - Pre-authorization predictive analysis",
+     "Counterfactual scenarios (deny, constrain, approve)",
+     "Causal dependency analysis (OBSERVED, VERIFIED, MODELED, INFERRED, UNKNOWN)",
+     "Policy-governed blast-radius thresholds"
+    ],
+    "evidence_sources": [],
+    "fail_closed": [],
+    "registry_state": "UNIT_TESTED",
+    "status_rule": "moat status derived from implementation+tests presence",
+    "tests": [
+     "tests/clawx_foundation/test_prompt14_predictive_risk.py",
+     "tests/test_cain45_governance.py"
+    ],
+    "implementation": [
+     "cain45/l5/consequence_governance.py",
+     "cain45/world_model.py"
+    ],
+    "related_stages": [
+     "risk",
+     "verification",
+     "actionproof"
+    ]
+   },
+   {
+    "number": 6,
+    "name": "ADVERSARIAL TRUST ENGINE",
+    "purpose": "Continuously attack CAIN's own trust assumptions in controlled environments to discover authority escalation, context attacks, replay, graph poisoning, provenance failure, MCP/tool substitution, cross-tenant attacks, trust manipulation, and other failures.",
+    "core_question": "CAN CAIN BREAK ITS OWN TRUST GUARANTEES, DETECT THE FAILURE, AND CONTAIN IT?",
+    "components": [
+     "adversarial_engine.py - Continuous attack testing",
+     "60+ deterministic attack types across 14 categories",
+     "Attack chaining with multi-step scenarios",
+     "Trust signal emission on verified violations",
+     "Predictive blast-radius comparison"
+    ],
+    "evidence_sources": [],
+    "fail_closed": [],
+    "registry_state": "UNIT_TESTED",
+    "status_rule": "moat status derived from implementation+tests presence",
+    "tests": [
+     "tests/clawx_foundation/test_prompt15_adversarial_trust_engine.py",
+     "tests/test_cain42_adversarial_security.py"
+    ],
+    "implementation": [
+     "cain/substrate/adversarial_engine.py",
+     "platform-gateway/adversarial_engine.py"
+    ],
+    "related_stages": [
+     "risk",
+     "egress",
+     "toolargs",
+     "artifacts"
+    ]
+   },
+   {
+    "number": 7,
+    "name": "AUTONOMOUS TRUST CONTROL LOOP",
+    "purpose": "Connect verified evidence, trust state, prediction, decisions, enforcement, execution, outcomes, adversarial results, and future trust into a governed continuous feedback loop.",
+    "core_question": "CAN VERIFIED EXPERIENCE CONTINUOUSLY CHANGE FUTURE TRUST AND DECISIONS?",
+    "components": [
+     "cain_sentinel.py - Autonomous monitoring and response",
+     "cain_sentinel_api.py - REST API for sentinel operations",
+     "Incident lifecycle management",
+     "Recovery and re-verification workflows",
+     "Integration with all other moats"
+    ],
+    "evidence_sources": [],
+    "fail_closed": [
+     "Unknown/error must NEVER become TRUSTED",
+     "Missing Impact must NEVER become TRUSTED",
+     "Missing evidence must NEVER become TRUSTED",
+     "Verification failure must NEVER become TRUSTED",
+     "Authorization failure must NEVER become TRUSTED",
+     "Stale baseline must NEVER become TRUSTED",
+     "Unknown identity must NEVER become TRUSTED",
+     "Unknown policy must NEVER become TRUSTED",
+     "Ambiguous recovery must NEVER become TRUSTED",
+     "Unavailable Control service must NEVER become TRUSTED",
+     "Unknown/error must NEVER become ALLOW"
+    ],
+    "registry_state": "UNIT_TESTED",
+    "status_rule": "moat status derived from implementation+tests presence",
+    "tests": [
+     "tests/test_cain42_l5_adaptive.py",
+     "tests/test_cain45_stopping.py"
+    ],
+    "implementation": [
+     "cain/substrate/cain_sentinel.py",
+     "cain45/l5/adaptive_governance.py"
+    ],
+    "related_stages": [
+     "approval",
+     "enforcement",
+     "execution",
+     "outcome"
+    ]
+   }
+  ],
+  "evolutions": [
+   {
+    "id": "EVO-1",
+    "name": "PBFT base hardening (commit certificates, sequence contiguity, primary re-drive)",
+    "state": "ADVERSARIAL_TESTED"
+   },
+   {
+    "id": "EVO-2",
+    "name": "Progress layer: pacemaker, leader health, request fairness, censorship",
+    "state": "IMPLEMENTED"
+   },
+   {
+    "id": "EVO-3",
+    "name": "Byzantine resilience (equivocation proofs, fail-closed)",
+    "state": "LIVE_VERIFIED"
+   },
+   {
+    "id": "EVO-4",
+    "name": "DAG layer / ordering",
+    "state": "INTEGRATION_TESTED"
+   },
+   {
+    "id": "EVO-5",
+    "name": "Ordering fairness / anti-censorship",
+    "state": "ADVERSARIAL_TESTED"
+   },
+   {
+    "id": "EVO-6",
+    "name": "Authority leases / fast-path conditions",
+    "state": "LIVE_VERIFIED"
+   },
+   {
+    "id": "EVO-7",
+    "name": "Predictive consequence governance / fail-closed execution",
+    "state": "LIVE_VERIFIED"
+   },
+   {
+    "id": "EVO-8",
+    "name": "Mandatory agent governance kernel",
+    "state": "LIVE_VERIFIED"
+   },
+   {
+    "id": "EVO-9",
+    "name": "Universal Agent Passport, provenance & capability supply chain",
+    "state": "INTEGRATION_TESTED"
+   },
+   {
+    "id": "EVO-10",
+    "name": "Collective agent governance fabric",
+    "state": "INTEGRATION_TESTED"
+   },
+   {
+    "id": "EVO-11",
+    "name": "Intent integrity & agent communication governance",
+    "state": "ADVERSARIAL_TESTED"
+   },
+   {
+    "id": "EVO-12",
+    "name": "Perception, evidence & reality governance",
+    "state": "ADVERSARIAL_TESTED"
+   },
+   {
+    "id": "EVO-13",
+    "name": "Governed cognition & decision integrity",
+    "state": "LIVE_VERIFIED"
+   },
+   {
+    "id": "EVO-14",
+    "name": "Governed capability, skill & tool supply-chain",
+    "state": "LIVE_VERIFIED"
+   },
+   {
+    "id": "EVO-15",
+    "name": "Spatial + physical autonomous intelligence (reference only)",
+    "state": "ADVERSARIAL_TESTED"
+   }
+  ],
+  "trust_loop": [
+   "WHO",
+   "AUTHORITY",
+   "INTENT",
+   "SECURITY CONTEXT",
+   "POLICY",
+   "RISK",
+   "TRUST",
+   "PREDICTION",
+   "DECISION",
+   "ENFORCEMENT",
+   "EXECUTION",
+   "EFFECT",
+   "EVIDENCE",
+   "CAUSALITY",
+   "COUNTERFACTUAL",
+   "OUTCOME",
+   "TRUST UPDATE",
+   "NEXT DECISION"
+  ],
+  "principles": [
+   "NO AUTHORIZATION -> NO EXECUTION",
+   "UNKNOWN/ERROR never become ALLOW or TRUSTED",
+   "Every moat enforces its own boundaries; no single moat grants authorization",
+   "Evidence is never deleted, only superseded",
+   "Trust state is evidence-derived, never LLM-opinion-derived"
+  ]
+ },
+ "note": "Built by scripts/console/build_products.py from repo sources; 'live' means the URL answered when this file was built. The hosted service catalog is read live from /catalog."
+}

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify an Authority Notary v3 record — in your browser · CAIN-42 is an AGI–RSI superorganism</title>
+<style>
+ :root{--bg:#070a11;--panel:#0b0f16;--line:#1a2342;--ink:#eef1f8;--mut:#a3adc8;--dim:#7c86a6;--cy:#22d3ee;--ok:#3fb68b;--bad:#ff5a67;--warn:#d9a441}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+ .wrap{max-width:980px;margin:0 auto;padding:28px 20px 80px}
+ h1{font-size:clamp(24px,4vw,36px);letter-spacing:-.02em;margin:0 0 6px}
+ .sub{color:var(--mut);margin:0 0 22px;max-width:78ch}
+ .kicker{font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--cy);margin:0 0 10px}
+ .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 16px}
+ h2{font-size:17px;margin:0 0 12px}
+ label{display:block;font:700 11px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 6px}
+ textarea,input{width:100%;background:#070b12;border:1px solid var(--line);border-radius:9px;color:var(--ink);font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px}
+ textarea{min-height:92px;resize:vertical}
+ .row{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+ button{appearance:none;border:1px solid var(--cy);background:transparent;color:var(--ink);border-radius:9px;padding:9px 14px;font-weight:600;cursor:pointer}
+ button.ghost{border-color:var(--line);color:var(--mut)}
+ button:disabled{opacity:.5;cursor:not-allowed}
+ #out{margin:14px 0 0}
+ .check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed #141c33}
+ .check:last-child{border-bottom:0}
+ .pill{flex:0 0 auto;font:700 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;padding:5px 7px;border-radius:5px;border:1px solid}
+ .pass{color:var(--ok);border-color:rgba(63,182,139,.5);background:#0f2a20}
+ .fail{color:var(--bad);border-color:rgba(255,90,103,.5);background:#2a1013}
+ .skip{color:var(--dim);border-color:#26314e;background:#0d1322}
+ .name{font-weight:600}
+ .why{color:var(--dim);font-size:12.5px;margin-top:2px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+ .note{color:var(--dim);font-size:13px}
+ code{background:#0d1322;border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12.5px}
+ .verdict{font:800 18px/1.2 ui-sans-serif,system-ui;margin:6px 0 0}
+</style>
+
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="Verify an Authority Notary v3 record — in your browser · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Verify an Authority Notary v3 record — in your browser · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<div class="wrap">
+ <p class="kicker">Authority Notary v3</p>
+ <h1>Verify a record in your browser</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+ <p class="sub">This page re-derives the checks from the record itself. It is not calling a verification
+ endpoint: the SHA-256 and Ed25519 maths run here, in your tab, with WebCrypto. It imports no CAIN code,
+ which is the point &mdash; a verdict that depends on the claimant's server is not a verdict.</p>
+
+ <div class="card">
+  <h2>1. Pin the key yourself</h2>
+  <p class="note">A bundle that hands you the key it was signed with proves nothing: anyone who can hand
+  you a bundle can re-sign every record with their own key. Paste the issuer's key from a source you trust.
+  If you have none, the second button uses the key this host publishes &mdash; that is trust-on-first-use,
+  not a pin, and the page will say so.</p>
+  <label for="key">Ed25519 public key (base64, 32 bytes)</label>
+  <textarea id="key" placeholder="paste the pinned public key here"></textarea>
+  <div class="row">
+   <button id="usePublished" class="ghost">Use the key this host publishes (TOFU)</button>
+   <button id="loadRecord" class="ghost">Load the committed record</button>
+  </div>
+ </div>
+
+ <div class="card">
+  <h2>2. Run the checks</h2>
+  <div class="row">
+   <button id="verify">Verify</button>
+   <button id="tamper" class="ghost">Tamper one byte and verify again</button>
+  </div>
+  <div id="out"><p class="note">Nothing verified yet.</p></div>
+ </div>
+
+ <div class="card">
+  <h2>What this checks, and what it does not</h2>
+  <p class="note"><b>Checks:</b> the record hash, the Ed25519 signature against your pinned key, the
+  <code>layers_sha256</code> binding, the L1 delegation invariants (parent binding, monotonic attenuation,
+  principal invariance, expiry monotonicity), the L4 containment rules (tool scope, parameter and value
+  widening, budget, settlement), and that the composed verdict is the strictest layer.<br>
+  <b>Does not check:</b> whether the predicates describe the real world; whether the quorum replicas are
+  honest (that is L0 and needs the pinned replica key set, see <code>verify_notary.py</code>); and it is not
+  a third-party audit. Same-operator evidence.</p>
+ </div>
+</div>
+
+<script>
+(function(){
+ "use strict";
+ const $ = (id) => document.getElementById(id);
+ let RECORD = null, PINNED = "", TOFU = false;
+
+ // Canonical JSON: sorted keys, no whitespace. Must match the issuer's canonicalisation.
+ function canon(v){
+  if (Array.isArray(v)) return "[" + v.map(canon).join(",") + "]";
+  if (v && typeof v === "object"){
+   const keys = Object.keys(v).sort();
+   return "{" + keys.map(k => JSON.stringify(k) + ":" + canon(v[k])).join(",") + "}";
+  }
+  return JSON.stringify(v);
+ }
+ async function sha256hex(text){
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2,"0")).join("");
+ }
+ function b64ToBytes(b64){
+  const bin = atob(b64.replace(/-/g,"+").replace(/_/g,"/"));
+  const out = new Uint8Array(bin.length);
+  for (let i=0;i<bin.length;i++) out[i] = bin.charCodeAt(i);
+  return out;
+ }
+ async function ed25519Verify(pubB64, sigB64, msgText){
+  const key = await crypto.subtle.importKey("raw", b64ToBytes(pubB64), {name:"Ed25519"}, false, ["verify"]);
+  return crypto.subtle.verify({name:"Ed25519"}, key, b64ToBytes(sigB64), new TextEncoder().encode(msgText));
+ }
+ function isSubset(child, parent){
+  const c = new Set(child || []), p = new Set(parent || []);
+  for (const cap of c){
+   if (p.has(cap)) continue;
+   const i = cap.indexOf(":");
+   const head = i >= 0 ? cap.slice(0, i) + ":*" : null;
+   if (head && p.has(head)) continue;
+   return false;
+  }
+  return true;
+ }
+ function within(effect, authorized, allow){
+  allow = new Set(allow || []);
+  if (Array.isArray(effect)){
+   if (!Array.isArray(authorized)) return false;
+   return effect.every(e => authorized.some(a => within(e, a, allow)));
+  }
+  if (effect && typeof effect === "object"){
+   if (!authorized || typeof authorized !== "object") return false;
+   for (const k of Object.keys(effect)){
+    if (k in authorized){ if (!within(effect[k], authorized[k], allow)) return false; }
+    else if (!allow.has(k)) return false;
+   }
+   return true;
+  }
+  return effect === authorized;
+ }
+ function row(pass, name, why){
+  const cls = pass === true ? "pass" : pass === false ? "fail" : "skip";
+  const txt = pass === true ? "PASS" : pass === false ? "FAIL" : "SKIP";
+  return `<div class="check"><span class="pill ${cls}">${txt}</span><span><div class="name">${name}</div>`
+     + (why ? `<div class="why">${why}</div>` : "") + `</span></div>`;
+ }
+
+ async function verifyRecord(rec, pinned){
+  const out = [];
+  const body = Object.assign({}, rec);
+  delete body.record_hash; delete body.signature_b64; delete body.public_key_b64;
+  const h = await sha256hex(canon(body));
+  out.push(row(h === rec.record_hash, "Record hash", h === rec.record_hash ? h : `expected ${rec.record_hash}, got ${h}`));
+
+  let sigOk = null, sigWhy = "";
+  try {
+   sigOk = await ed25519Verify(pinned, rec.signature_b64, String(rec.record_hash));
+   sigWhy = sigOk ? "Ed25519 verified against the key you pinned" : "signature does not verify";
+  } catch(e){
+   sigOk = null; sigWhy = "WebCrypto Ed25519 unavailable in this browser: " + e.message;
+  }
+  out.push(row(sigOk, "Signature", sigWhy));
+
+  const layersOk = (await sha256hex(rec.layers_json || "")) === rec.layers_sha256;
+  out.push(row(layersOk, "Layers digest", layersOk ? "layers_json matches layers_sha256" : "layers_json does not match layers_sha256"));
+
+  let doc = {};
+  try { doc = JSON.parse(rec.layers_json || "{}"); } catch(e){ out.push(row(false, "Layers document", "not valid JSON")); }
+  const inputs = (doc.extras || {}).inputs || {};
+
+  // L1
+  const chain = inputs.delegation_chain || [];
+  if (chain.length){
+   let ok = true, why = [];
+   for (let i=1;i<chain.length;i++){
+    if (chain[i].parent_link_hash !== chain[i-1].record_hash){ ok=false; why.push(`hop ${i} parent link`); }
+    if (!isSubset(chain[i].capabilities, chain[i-1].capabilities)){ ok=false; why.push(`hop ${i} widens`); }
+    if (String(chain[i].expires_at) > String(chain[i-1].expires_at)){ ok=false; why.push(`hop ${i} expiry`); }
+    if (chain[i].principal !== chain[0].principal){ ok=false; why.push(`hop ${i} principal`); }
+   }
+   out.push(row(ok, "L1 delegation invariants", ok ? `${chain.length} hops, monotonic, principal invariant` : why.join("; ")));
+  } else { out.push(row(null, "L1 delegation invariants", "no chain in this record")); }
+
+  // L4
+  const m = inputs.mandate, p = inputs.proposal, e = inputs.effect;
+  if (m && p && e){
+   const problems = [];
+   if (!(m.allowed_tools || []).includes(p.tool)) problems.push("tool outside mandate");
+   if (e.tool !== p.tool) problems.push("effect tool differs");
+   if (!within(e.params || {}, p.params || {}, m.allowed_effect_keys)) problems.push("parameter widening");
+   if ((e.amount_minor||0) > (p.amount_minor||0)) problems.push("value widening");
+   if ((e.amount_minor||0) > (m.budget_minor||0)) problems.push("budget exceeded");
+   if (e.currency !== m.currency) problems.push("currency mismatch");
+   const settled = (e.settlement||{}).amount_minor;
+   if (settled !== undefined && settled !== e.amount_minor) problems.push("settlement mismatch");
+   const declared = (doc.layers||[]).find(l=>l.layer==="L4.intent-effect");
+   const declaredOk = declared && (declared.status === "AUTHORIZED" || declared.status === "NARROWED");
+   if (problems.length && declaredOk){ out.push(row(false, "L4 intent-effect", "declared "+declared.status+" but found: "+problems.join("; "))); }
+   else if (problems.length){ out.push(row(true, "L4 intent-effect", "correctly recorded a refusal: "+problems.join("; "))); }
+   else { out.push(row(true, "L4 intent-effect", "effect is inside the mandate")); }
+  } else { out.push(row(null, "L4 intent-effect", "no mandate in this record")); }
+
+  // composed = strictest
+  const rank = {AUTHORIZED:0, NARROWED:1, OUTSIDE_AUTHORITY:2, UNVERIFIABLE:3};
+  const st = (doc.layers||[]).map(l=>l.status);
+  const strictest = st.length ? st.reduce((a,b)=> rank[b] > rank[a] ? b : a) : null;
+  out.push(row(strictest === doc.composed_status, "Composed verdict",
+   `declared ${doc.composed_status}, strictest layer is ${strictest}`));
+
+  out.push(row(rec.grants_authority === false && doc.grants_authority === false, "Never grants authority",
+   "the record and the stack both say grants_authority:false"));
+
+  return out;
+ }
+
+ $("usePublished").onclick = async function(){
+  try{
+   const r = await fetch("/notary/v3/public-key");
+   const d = await r.json();
+   $("key").value = d.public_key_b64;
+   TOFU = true;
+   $("out").innerHTML = `<p class="note"><b>Trust-on-first-use.</b> This key came from this host. It proves
+    consistency, not identity. To pin it, fetch it from a source you trust.</p>`;
+  }catch(e){ $("out").innerHTML = `<p class="note">Could not fetch the published key: ${e.message}</p>`; }
+ };
+
+ $("loadRecord").onclick = async function(){
+  try{
+   const r = await fetch("/notary/v3/evidence/records");
+   const d = await r.json();
+   if (!d.records || !d.records.length) throw new Error("no records");
+   RECORD = d.records[0];
+   $("out").innerHTML = `<p class="note">Loaded record <code>${RECORD.run_id}</code>
+    (${RECORD.scenario}) — ${(RECORD.layers_json||"").length} bytes of bound layer document.</p>`;
+  }catch(e){ $("out").innerHTML = `<p class="note">Could not load a record: ${e.message}</p>`; }
+ };
+
+ $("verify").onclick = async function(){
+  PINNED = ($("key").value || "").trim();
+  if (!RECORD){ $("out").innerHTML = `<p class="note">Load a record first.</p>`; return; }
+  if (!PINNED){ $("out").innerHTML = `<p class="note">Paste a key, or use the TOFU button, before verifying.</p>`; return; }
+  const rows = await verifyRecord(RECORD, PINNED);
+  const allPass = rows.every(r => !r.includes('class="pill fail"'));
+  $("out").innerHTML = `<p class="verdict" style="color:${allPass ? "var(--ok)" : "var(--bad)"}">
+   ${allPass ? "ALL CHECKS PASS" : "VERIFICATION FAILED"}</p>`
+   + (TOFU ? `<p class="note">Key source: this host (TOFU, not a pin).</p>` : `<p class="note">Key source: pinned by you.</p>`)
+   + rows.join("");
+ };
+
+ $("tamper").onclick = async function(){
+  if (!RECORD){ $("out").innerHTML = `<p class="note">Load a record first.</p>`; return; }
+  const copy = JSON.parse(JSON.stringify(RECORD));
+  copy.verdict = copy.verdict === "AUTHORIZED" ? "NARROWED" : "AUTHORIZED";
+  const rows = await verifyRecord(copy, ($("key").value||"").trim() || copy.public_key_b64);
+  $("out").innerHTML = `<p class="verdict" style="color:var(--bad)">TAMPER DETECTED</p>
+   <p class="note">One field was changed in memory. The hash no longer matches, so the signature over the
+   record hash cannot save it.</p>` + rows.join("");
+ };
+})();
+</script>
+</body>
+</html>

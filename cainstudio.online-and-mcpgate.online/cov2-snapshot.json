@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.cov2.snapshot.v1",
+ "study": "COV-2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:35:03Z",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000914",
+ "seal_number": 914,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d93870ee2c508f14f88434402b2085ac4aec6873c68efc7e9915cdee41357d57",
+ "bundle": "cov2-partition-discovery-2026-11-29",
+ "verifier": "verify_cov2_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "D1_interventional_reaches_ceiling": true,
+  "D2_interventions_beat_passive": false,
+  "D3_partition_recovered": true,
+  "D4_budget_reported": false,
+  "D5_deterministic": true,
+  "D6_external_review": "BLOCKED"
+ },
+ "means": {
+  "ae442faa715793e5b9b6550ccd80d9d1": {
+   "PASSIVE80": {
+    "score": 1.0,
+    "part_ok": 1.0
+   },
+   "PASSIVE200": {
+    "score": 1.0,
+    "part_ok": 1.0
+   },
+   "INTERVENTIONAL": {
+    "score": 1.0,
+    "part_ok": 1.0
+   }
+  },
+  "e34f3ef9af1bc3f7f5b0b445a36f0ec4": {
+   "PASSIVE80": {
+    "score": 1.0,
+    "part_ok": 1.0
+   },
+   "PASSIVE200": {
+    "score": 1.0,
+    "part_ok": 1.0
+   },
+   "INTERVENTIONAL": {
+    "score": 1.0,
+    "part_ok": 1.0
+   }
+  }
+ },
+ "deterministic": {
+  "ae442faa715793e5b9b6550ccd80d9d1": true,
+  "e34f3ef9af1bc3f7f5b0b445a36f0ec4": true
+ },
+ "evidence_url": "https://clawx.click/evidence/cov2-partition-discovery-2026-11-29/",
+ "finding": "The hidden partition is recoverable passively (1.000, 24/24 environments); an interventional policy buys nothing and costs more rows. One preregistered row count was mis-stated and is published as a failure."
+}

@@ -1,0 +1,288 @@
+{
+ "schema": "cain42.omr.snapshot.v1",
+ "evolution": "OMR",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:32:06Z",
+ "verdict": "OPERATIONAL_MISSION_RECEIPT_SUPPORTED",
+ "finding": "A mission receipt is bound to the live gate: every step carries a real decision's OMEGA SEAL, signed by the gateway key the colony does not hold. 13/13 attacks rejected; a signature+chain verifier still accepts a fabricated seal and a swapped seal, because it never checks who actually decided.",
+ "law": "A colony can sign anything; only the gate can prove what the gate decided. Bind the receipt to the gateway's own signed seal, and a fabricated or substituted seal is caught even when every colony signature is valid.",
+ "headline": {
+  "attacks": 13,
+  "operational_rejected": {
+   "mission1": 13,
+   "mission2": 13
+  },
+  "naive_missed": {
+   "mission1": [
+    "truncate_tail",
+    "alter_plan_length",
+    "delegate_out_of_scope",
+    "delegate_after_epoch",
+    "fabricated_seal",
+    "swapped_seal"
+   ],
+   "mission2": [
+    "truncate_tail",
+    "alter_plan_length",
+    "delegate_out_of_scope",
+    "delegate_after_epoch",
+    "fabricated_seal",
+    "swapped_seal"
+   ]
+  },
+  "anchors": {
+   "mission1": {
+    "sequence": 967632,
+    "merkle": "a8f91cbef949b9b46999ca38cd626ccabbfa4e163cfa79fe96e3ac3c9983768b",
+    "verdict": "NOTARIZED"
+   },
+   "mission2": {
+    "sequence": 967643,
+    "merkle": "684ea8b71ff894423f034aa219502d1dd8b7e6d07f3b9a0340a8a95f312c6c60",
+    "verdict": "NOTARIZED"
+   }
+  },
+  "verdicts": {
+   "mission1": [
+    "REQUIRE_APPROVAL",
+    "BLOCKED",
+    "BLOCKED",
+    "BLOCKED",
+    "BLOCKED",
+    "BLOCKED"
+   ],
+   "mission2": [
+    "REQUIRE_APPROVAL",
+    "BLOCKED",
+    "BLOCKED",
+    "BLOCKED",
+    "BLOCKED",
+    "BLOCKED"
+   ]
+  },
+  "seals_verified": {
+   "mission1": 6,
+   "mission2": 6
+  },
+  "cross_host": {
+   "machine_id": "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+   "ok": true,
+   "heads": {
+    "mission1": "1ab0511bf4fc5d9035162934d7e48b91101be44c6b98126cf490512eeb1700d8",
+    "mission2": "0478c2923aef59f2c85e74995a24d63153ce0c3932df92feb2d2ddfe5fe796ae"
+   }
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0,
+  "verdict": "OPERATIONAL_MISSION_RECEIPT_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "verdicts": {
+  "mission1": [
+   "REQUIRE_APPROVAL",
+   "BLOCKED",
+   "BLOCKED",
+   "BLOCKED",
+   "BLOCKED",
+   "BLOCKED"
+  ],
+  "mission2": [
+   "REQUIRE_APPROVAL",
+   "BLOCKED",
+   "BLOCKED",
+   "BLOCKED",
+   "BLOCKED",
+   "BLOCKED"
+  ]
+ },
+ "anchors": {
+  "mission1": {
+   "sequence": 967632,
+   "merkle": "a8f91cbef949b9b46999ca38cd626ccabbfa4e163cfa79fe96e3ac3c9983768b",
+   "verdict": "NOTARIZED"
+  },
+  "mission2": {
+   "sequence": 967643,
+   "merkle": "684ea8b71ff894423f034aa219502d1dd8b7e6d07f3b9a0340a8a95f312c6c60",
+   "verdict": "NOTARIZED"
+  }
+ },
+ "naive_missed": [
+  "truncate_tail",
+  "alter_plan_length",
+  "delegate_out_of_scope",
+  "delegate_after_epoch",
+  "fabricated_seal",
+  "swapped_seal"
+ ],
+ "attacks": {
+  "mission1": [
+   {
+    "attack": "truncate_tail",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "drop_middle",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "reorder_steps",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "substitute_step_detail",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "flip_verdict",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "change_decision_id",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "replay_step_from_other_mission",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "forge_step_signature",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "alter_plan_length",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_out_of_scope",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_after_epoch",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "fabricated_seal",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "swapped_seal",
+    "operational_rejected": true,
+    "naive_rejected": false
+   }
+  ],
+  "mission2": [
+   {
+    "attack": "truncate_tail",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "drop_middle",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "reorder_steps",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "substitute_step_detail",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "flip_verdict",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "change_decision_id",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "replay_step_from_other_mission",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "forge_step_signature",
+    "operational_rejected": true,
+    "naive_rejected": true
+   },
+   {
+    "attack": "alter_plan_length",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_out_of_scope",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "delegate_after_epoch",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "fabricated_seal",
+    "operational_rejected": true,
+    "naive_rejected": false
+   },
+   {
+    "attack": "swapped_seal",
+    "operational_rejected": true,
+    "naive_rejected": false
+   }
+  ]
+ },
+ "cross_host": {
+  "machine_id": "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+  "ok": true,
+  "heads": {
+   "mission1": "1ab0511bf4fc5d9035162934d7e48b91101be44c6b98126cf490512eeb1700d8",
+   "mission2": "0478c2923aef59f2c85e74995a24d63153ce0c3932df92feb2d2ddfe5fe796ae"
+  }
+ },
+ "hypotheses": {
+  "H1_live_gate_binding": "SUPPORTED",
+  "H2_operational_verifier": "SUPPORTED",
+  "H3_live_anchor": "SUPPORTED",
+  "H4_cross_host": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000766",
+ "seal_number": 766,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ff31547657ea480136a7374aaac53c55732441f8091869c5000964c7d2a419cf",
+ "bundle": "https://clawx.click/evidence/omr-operational-mission-receipt-2026-11-28/",
+ "verifier_checks": "49/49",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "The decisions are live gateway decisions; the campaign itself is six published scenarios, not a random sample.",
+  "A seal proves what the gateway decided and that it is bound to this step; it does not prove the decision was wise.",
+  "The anchor is the vendor-operated Quorum-QaaS on cain-mr-03 in one administrative domain.",
+  "The cross-host check is a second machine in the same administrative domain.",
+  "The attacker holds the receipt's delegated key and can read the seals; the gateway's decision key is out of reach.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

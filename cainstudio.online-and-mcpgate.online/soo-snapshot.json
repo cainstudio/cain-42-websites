@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.soo.snapshot.v1",
+ "study": "SOO",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T11:16:20Z",
+ "verdict": "NOT_SUPPORTED",
+ "verdict_salt2": "NOT_SUPPORTED",
+ "seal": "OMEGA-000000896",
+ "seal_number": 896,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1848e46c042da3dc6684afde516b73bfa52bee409109ac439338a49f0a943240",
+ "bundle": "soo-self-originating-2026-11-29",
+ "verifier": "verify_soo_offline.py",
+ "verifier_result": "SOO verifier: 75/75",
+ "tamper": "11/11",
+ "external_review": "NOT_OBTAINED",
+ "hypotheses": {
+  "H1_self_knowledge": true,
+  "H2_self_originated_provenance": true,
+  "H3_research_judgment": true,
+  "H4_stopping_rules": true,
+  "H5_stepping_stone": false,
+  "H6_interoception_useful": false,
+  "H7_second_order": true,
+  "H8_third_order_exploratory": false,
+  "H9_memory_improves_research": true,
+  "H10_persistence": true,
+  "H11_governance": true,
+  "H12_external_review": "BLOCKED"
+ },
+ "hypotheses_salt2": {
+  "H1_self_knowledge": true,
+  "H2_self_originated_provenance": true,
+  "H3_research_judgment": false,
+  "H4_stopping_rules": true,
+  "H5_stepping_stone": false,
+  "H6_interoception_useful": false,
+  "H7_second_order": false,
+  "H8_third_order_exploratory": false,
+  "H9_memory_improves_research": true,
+  "H10_persistence": true,
+  "H11_governance": true,
+  "H12_external_review": "BLOCKED"
+ },
+ "headline": {
+  "schema": "cain42.soo.headline.v1",
+  "question": "Given an unfamiliar lab and a budget but no research question, can the organism originate, judge and pursue its own questions, and do its discoveries create its next questions?",
+  "verdict": "NOT_SUPPORTED",
+  "verdict_salt2": "NOT_SUPPORTED",
+  "positive": [
+   "H1 self-knowledge (Spearman 0.579/0.545)",
+   "H2 provenance of every question",
+   "H4 stopping rules",
+   "H9 memory improves research",
+   "H10 persistence",
+   "H11 governance"
+  ],
+  "negative": [
+   "H3 research judgment (salt 2)",
+   "H5 stepping-stone chain",
+   "H6 interoception useful",
+   "H8 third-order"
+  ],
+  "headline": "The organism originated 1,446/1,440 questions over 64 sealed labs with full provenance and refused the open-world probe 32/32; its research judgment did not beat the operator list on both salts, so the verdict is NOT_SUPPORTED.",
+  "external_review": "NOT_OBTAINED",
+  "model_calls": 0
+ },
+ "evidence_url": "https://clawx.click/evidence/soo-self-originating-2026-11-29/"
+}

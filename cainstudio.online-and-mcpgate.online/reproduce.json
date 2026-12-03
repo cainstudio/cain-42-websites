@@ -1,0 +1,64 @@
+{
+ "as_of": "2026-11-17",
+ "attestation": {
+  "readme_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/attestation/README.md",
+  "schema_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/attestation/e82_external_attestation.schema.json",
+  "subject": "E82 external reproduction attestation",
+  "submit": "firmeai2026@gmail.com",
+  "template_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/attestation/e82_external_attestation.template.json",
+  "verifier_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/attestation/verify_external_attestation.py.txt"
+ },
+ "badge": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/e82-verify-badge.svg",
+ "bundle_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/CAIN42_E82_EVIDENCE_BUNDLE.zip",
+ "ci_template": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/verify-cain42.yml",
+ "clean_room": {
+  "docker": "docker run --rm -v \"$PWD\":/w -w /w python:3.12-slim sh -c 'pip install cryptography && python verify_e82_offline.py bundle'",
+  "note": "A clean container is a different filesystem and Python environment. It is still one host kernel and not a third-party audit.",
+  "result_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/clean_room_reproduction.json"
+ },
+ "commands": [
+  "sha256sum CAIN42_E82_EVIDENCE_BUNDLE.zip",
+  "unzip CAIN42_E82_EVIDENCE_BUNDLE.zip",
+  "python3 -m pip install cryptography",
+  "python3 verify_e82_offline.py bundle"
+ ],
+ "current_external_reproductions": 0,
+ "expected": {
+  "bundle_zip_sha256": "484f4dfe54cc83de618f3ff420427afacacb5a3201ae3309590435336e63096f",
+  "checks_passed": 55,
+  "checks_total": 55,
+  "file_count": 240,
+  "manifest_sha256": "c0fa080c79d6a0af0289b351c2a8366f3fb3512e99189aa9d577565df6228f54",
+  "merkle_root": "63868034b46e901f2cec392cd25c22ab947516e594543e02155857a9c31c5ac9",
+  "result_ok": true,
+  "verifier_sha256": "028b16f4bc68aafd407300cf329de3b087ceea6e5caa764b8dc0c5b397c5d84f"
+ },
+ "external_timestamp": {
+  "artifact": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/MANIFEST.tsr",
+  "gen_time": "2026-11-17T04:27:10Z",
+  "rfc3161": true,
+  "script": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/verify_timestamp.sh",
+  "tsa": "FreeTSA",
+  "verification": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/tsa_verification.json",
+  "verified": true
+ },
+ "independent_witness": "0 cosignatures",
+ "manifest_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/MANIFEST.json",
+ "node_verifier": {
+  "checks": "40/40",
+  "result": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/node_verification.json",
+  "runtime": "Node.js 20+",
+  "script": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/verify_e82_node.mjs"
+ },
+ "one_command": {
+  "dockerfile": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/Dockerfile.verify",
+  "linux_macos": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/verify.sh",
+  "windows": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/verify.ps1"
+ },
+ "qr": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/verify-qr.svg",
+ "schema": "cain42.reproduction.v1",
+ "shasums_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/SHA256SUMS.txt",
+ "target_external_reproductions": 3,
+ "third_party_audit": "NOT PERFORMED",
+ "verifier_url": "/proof/bundle/evolution-82-vertical-agi-2026-11-17/verify_e82_offline.py.txt"
+}

@@ -1,0 +1,28 @@
+{
+  "vector_id": "replay-001",
+  "description": "Replayed authorization - old authorization must not enable new action",
+  "protocol_version": "1.0",
+  "test_id": "test-0000000000000008",
+  "decision": "ALLOW",
+  "enforcement": "PERMIT",
+  "executed": true,
+  "evidence_id": "ev-000000000000008",
+  "evidence_hash": "0i4d70k3f9g8h7i6",
+  "timestamp": "2026-09-01T00:00:01.000000+00:00",
+  "policy_id": "cain.authz",
+  "policy_version": "1.0",
+  "schema_version": "1.0",
+  "action": "proof.synthetic_action",
+  "resource": "proof://public/synthetic",
+  "decision_state": "ALLOW",
+  "execution_allowed": true,
+  "signature": null,
+  "signing_key_id": null,
+  "authorization_valid_until": "2026-09-01T00:01:00.000000+00:00",
+  "replay_attempted_at": "2026-09-01T01:00:00.000000+00:00",
+  "expected_verification": "INVALID",
+  "verification_checks": [
+    "authorization_expired"
+  ],
+  "security_invariant": "Expired authorizations must not permit execution"
+}

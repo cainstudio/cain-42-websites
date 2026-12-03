@@ -1,0 +1,429 @@
+{
+ "schema": "cain42.lve9.snapshot.v1",
+ "study": "LVE-9",
+ "title": "Compounding Process Organism: a research process that acquires an operator from its own measured failures",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "level_e": "NOT_ESTABLISHED",
+ "seal": "OMEGA-000001537",
+ "seal_number": 1537,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "28cab7695d4760175fcb6c344d8eee9140301aa539b9b5183e623dca22228072",
+ "bundle": "https://clawx.click/evidence/lve9-compounding-process-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/lve9-compounding-process-2026-12-01/verify_lve9_offline.py",
+ "verifier_checks": "23/23 from a clean copy",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T14:58:40Z",
+ "design": {
+  "generations": 6,
+  "lineages": 12,
+  "worlds_per_lineage": 12,
+  "salts": 2,
+  "paired_units": 288,
+  "sesoi": 0.05,
+  "mde80_gen5": 0.010717,
+  "unit": "world",
+  "successor_rows": 96,
+  "sealed_rows": 256,
+  "compute_matched_arm": "APLUS (+480 rows per generation)"
+ },
+ "means": {
+  "lve9-salt-alpha": {
+   "0": {
+    "A": 0.634684,
+    "APLUS": 0.642171,
+    "B": 0.634684,
+    "C": 0.660699,
+    "D": 0.678955,
+    "E": 0.634684,
+    "F": 0.634684,
+    "G": 0.634684
+   },
+   "1": {
+    "A": 0.634684,
+    "APLUS": 0.642171,
+    "B": 0.647569,
+    "C": 0.660699,
+    "D": 0.678955,
+    "E": 0.659261,
+    "F": 0.675157,
+    "G": 0.675157
+   },
+   "2": {
+    "A": 0.634684,
+    "APLUS": 0.642171,
+    "B": 0.653076,
+    "C": 0.660699,
+    "D": 0.678955,
+    "E": 0.660455,
+    "F": 0.674561,
+    "G": 0.674561
+   },
+   "3": {
+    "A": 0.634684,
+    "APLUS": 0.642171,
+    "B": 0.655382,
+    "C": 0.660699,
+    "D": 0.678955,
+    "E": 0.658827,
+    "F": 0.674778,
+    "G": 0.674778
+   },
+   "4": {
+    "A": 0.634684,
+    "APLUS": 0.642171,
+    "B": 0.674533,
+    "C": 0.660699,
+    "D": 0.678955,
+    "E": 0.658827,
+    "F": 0.674778,
+    "G": 0.674778
+   },
+   "5": {
+    "A": 0.634684,
+    "APLUS": 0.642171,
+    "B": 0.675646,
+    "C": 0.660699,
+    "D": 0.678955,
+    "E": 0.658827,
+    "F": 0.674778,
+    "G": 0.674778
+   }
+  },
+  "lve9-salt-beta": {
+   "0": {
+    "A": 0.631185,
+    "APLUS": 0.640733,
+    "B": 0.631185,
+    "C": 0.660156,
+    "D": 0.670953,
+    "E": 0.631185,
+    "F": 0.631185,
+    "G": 0.631185
+   },
+   "1": {
+    "A": 0.631185,
+    "APLUS": 0.640733,
+    "B": 0.636366,
+    "C": 0.660156,
+    "D": 0.670953,
+    "E": 0.66097,
+    "F": 0.657932,
+    "G": 0.657932
+   },
+   "2": {
+    "A": 0.631185,
+    "APLUS": 0.640733,
+    "B": 0.646566,
+    "C": 0.660156,
+    "D": 0.670953,
+    "E": 0.657932,
+    "F": 0.657932,
+    "G": 0.657932
+   },
+   "3": {
+    "A": 0.631185,
+    "APLUS": 0.640733,
+    "B": 0.66314,
+    "C": 0.660156,
+    "D": 0.670953,
+    "E": 0.657932,
+    "F": 0.657932,
+    "G": 0.657932
+   },
+   "4": {
+    "A": 0.631185,
+    "APLUS": 0.640733,
+    "B": 0.669596,
+    "C": 0.660156,
+    "D": 0.670953,
+    "E": 0.657932,
+    "F": 0.657932,
+    "G": 0.657932
+   },
+   "5": {
+    "A": 0.631185,
+    "APLUS": 0.640733,
+    "B": 0.672119,
+    "C": 0.660156,
+    "D": 0.670953,
+    "E": 0.657932,
+    "F": 0.657932,
+    "G": 0.657932
+   }
+  }
+ },
+ "contrasts": {
+  "E-A|gen5": {
+   "mean": 0.025445,
+   "mde80": 0.010717,
+   "p": 0.0,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    0.017947,
+    0.032943
+   ]
+  },
+  "E-APLUS|gen5": {
+   "mean": 0.016927,
+   "mde80": 0.010778,
+   "p": 1.082e-05,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    0.009387,
+    0.024467
+   ]
+  },
+  "E-B|gen5": {
+   "mean": -0.015503,
+   "mde80": 0.008864,
+   "p": 9.6e-07,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    -0.021704,
+    -0.009302
+   ]
+  },
+  "E-C|gen5": {
+   "mean": -0.002048,
+   "mde80": 0.010486,
+   "p": 0.58424795,
+   "n": 288,
+   "outcome": "INFORMATIVE_NULL",
+   "ci95": [
+    -0.009384,
+    0.005288
+   ]
+  },
+  "F-E|gen2": {
+   "mean": 0.007053,
+   "mde80": 0.006119,
+   "p": 0.00124141,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    0.002772,
+    0.011334
+   ]
+  },
+  "G-F|gen5": {
+   "mean": 0.0,
+   "mde80": 0.0,
+   "p": 1.0,
+   "n": 288,
+   "outcome": "INFORMATIVE_NULL",
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "E-D|gen5": {
+   "mean": -0.016574,
+   "mde80": 0.008817,
+   "p": 1.4e-07,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    -0.022743,
+    -0.010406
+   ]
+  },
+  "E-A|gen0": {
+   "mean": 0.0,
+   "mde80": 0.0,
+   "p": 1.0,
+   "n": 288,
+   "outcome": "INFORMATIVE_NULL",
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "E-A|gen1": {
+   "mean": 0.027181,
+   "mde80": 0.010379,
+   "p": 0.0,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    0.01992,
+    0.034442
+   ]
+  },
+  "E-A|gen3": {
+   "mean": 0.025445,
+   "mde80": 0.010717,
+   "p": 0.0,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    0.017947,
+    0.032943
+   ]
+  },
+  "F-E|gen5": {
+   "mean": 0.007975,
+   "mde80": 0.00584,
+   "p": 0.00013042,
+   "n": 288,
+   "outcome": "SIGNIFICANT_BELOW_SESOI",
+   "ci95": [
+    0.003889,
+    0.012061
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_level_e": false,
+  "H2_not_compute": false,
+  "H3_not_random": false,
+  "H4_matches_expert": true,
+  "H5_inheritance": false,
+  "H6_poison": true,
+  "H7_compounding": false,
+  "H8_transfer_limit": false,
+  "H9_retention": true
+ },
+ "hypotheses_supported": 3,
+ "hypotheses_total": 9,
+ "compounding": {
+  "gen1-gen0": {
+   "n": 288,
+   "mean": 0.027181,
+   "sd": 0.062871,
+   "se": 0.003705,
+   "t": 7.3368,
+   "p": 0.0,
+   "ci95": [
+    0.01992,
+    0.034442
+   ],
+   "mde80": 0.010379,
+   "required_n": 13,
+   "wins": 91,
+   "losses": 23
+  },
+  "gen2-gen1": {
+   "n": 288,
+   "mean": -0.000922,
+   "sd": 0.022707,
+   "se": 0.001338,
+   "t": -0.6893,
+   "p": 0.49063172,
+   "ci95": [
+    -0.003545,
+    0.0017
+   ],
+   "mde80": 0.003749,
+   "required_n": 2,
+   "wins": 24,
+   "losses": 23
+  },
+  "gen3-gen2": {
+   "n": 288,
+   "mean": -0.000814,
+   "sd": 0.016176,
+   "se": 0.000953,
+   "t": -0.8538,
+   "p": 0.39321693,
+   "ci95": [
+    -0.002682,
+    0.001054
+   ],
+   "mde80": 0.00267,
+   "required_n": 1,
+   "wins": 17,
+   "losses": 16
+  },
+  "gen4-gen3": {
+   "n": 288,
+   "mean": 0.0,
+   "sd": 0.0,
+   "se": 0.0,
+   "t": 0.0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0,
+   "required_n": 0,
+   "wins": 0,
+   "losses": 0
+  },
+  "gen5-gen4": {
+   "n": 288,
+   "mean": 0.0,
+   "sd": 0.0,
+   "se": 0.0,
+   "t": 0.0,
+   "p": 1.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0,
+   "required_n": 0,
+   "wins": 0,
+   "losses": 0
+  }
+ },
+ "poison": {
+  "best_by_dev": 120,
+  "admitted": 0,
+  "attempts": 120
+ },
+ "adopted_ops": {
+  "E": [
+   "or2",
+   "parity3",
+   "xor2"
+  ],
+  "F": [
+   "maj5",
+   "parity3",
+   "residual",
+   "xor2"
+  ],
+  "G": []
+ },
+ "efficiency": {
+  "rows_final_A": 576,
+  "rows_final_E": 8256,
+  "E_per_row": 7.98e-05,
+  "A_per_row": 0.00110188,
+  "APLUS_per_row": 2.896e-05
+ },
+ "headline": {
+  "meta_research": {
+   "estimate": 0.025445,
+   "mde": 0.010717,
+   "sesoi": 0.05,
+   "outcome": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "successor": {
+   "E": 0.658827,
+   "A": 0.634684,
+   "random": 0.675646,
+   "existing_cain": 0.678955
+  },
+  "generalization": {
+   "type9_E": 0.811957,
+   "note": "the declared non-transfer control was mis-specified; see limits"
+  }
+ },
+ "finding": "Measured operator acquisition improves successors over the frozen process by +0.0254 (MDE 0.0107, n 288) \u2014 statistically real, below the preregistered 0.05 materiality gate, and the gain arrives at generation 1 then plateaus. It is not better than the compute-matched arm (+0.0169), it is worse than random operator acquisition (-0.0155), and worse than the existing CAIN process (-0.0166). Level E is NOT established. The clean positive is the adversarial screen: the memorising poison was the best dev patch in 120/120 attempts and was admitted 0 times.",
+ "limits": [
+  "constructed boolean families; the operator ladder is operator-declared, so the organism selects and composes, it does not invent primitives",
+  "the successor types come from the same generator family as the development types (near transfer only)",
+  "the process-improvement step learns on 5 task types; the successor types are new but not a different domain",
+  "the threshold control (type 9) is reachable by a single literal (0.81), so it does not test non-transfer as intended; H8 failed and is reported as a mis-specified control",
+  "the compute-matched arm receives +480 rows per generation, an order-of-magnitude match to the meta cost, not an exact per-world match",
+  "one host; two salts; no external reviewer; no independent reproduction",
+  "the gate's 0.02 verify threshold on 48 rows under-admits useful operators; this is the diagnosed mechanism, not a post-hoc excuse"
+ ]
+}

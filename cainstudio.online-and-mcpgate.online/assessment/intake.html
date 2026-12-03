@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start an engagement — CAIN-42</title>
+<meta name="description" content="Intake for a fixed-price CAIN-42 agent or MCP security engagement. This form composes an email in your client; it does not submit to a server.">
+<link rel="stylesheet" href="assets/site.css">
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="index.html"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></a>
+ <nav class="top"><a href="index.html#offers">Offers</a><a href="trust.html">Verify</a><a href="mailto:firmeai2026@gmail.com">Email</a></nav>
+</div></header>
+<main><div class="wrap">
+
+<section style="padding-top:48px">
+ <p class="eyebrow">Intake</p>
+ <h1 style="max-width:24ch">Tell us what is blocked.</h1>
+ <p class="lede">This page does not submit to a server. It composes an email in your own mail client, so nothing is sent until you press send. We reply with a written scope within one business day. If you already know you want the $500 assessment, you can <a href="https://buy.stripe.com/28E4gAcfBcWTbwYe0p9AB0d" rel="noopener">pay securely now</a> and send this intake with the payment reference.</p>
+ <div class="callout warn" style="margin-top:18px">
+  <p class="small" style="margin:0"><strong>Do not paste secrets, credentials, customer data or production tokens.</strong> Tool names and schemas are enough. If a sample is needed, we will ask for a redacted one under a written scope.</p>
+  <p class="small" style="margin:10px 0 0">Read the <a href="intake/SAFE_INTAKE.md">safe intake guide</a> and replace every secret value before you send anything, keeping the schema shape. We run a redactor again on receipt; if it finds a live secret we stop, delete it and ask you to rotate it. Email is not encrypted by CAIN; agree on a channel first if your policy requires it.</p>
+ </div>
+</section>
+
+<section>
+ <form id="intake" novalidate>
+  <div class="row">
+   <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+   <div><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+  </div>
+  <div class="row">
+   <div><label for="company">Company</label><input id="company" name="company" autocomplete="organization" required></div>
+   <div><label for="role">Your role</label><input id="role" name="role" placeholder="e.g. CTO, security lead, founder"></div>
+  </div>
+  <label for="offer">Which offer?</label>
+  <select id="offer" name="offer">
+   <option value="agent-mcp-security-assessment">$500 — Focused AI Agent / MCP Security Assessment</option>
+   <option value="agent-security-governance-review">$1,500 — Agent Security &amp; Governance Review</option>
+   <option value="mcpgate-assessment-remediation">$2,500 — MCPGate Assessment &amp; Remediation</option>
+   <option value="enterprise-agent-governance">$5,000+ — Enterprise Agent Governance (scoping call)</option>
+   <option value="not-sure">Not sure — help me choose</option>
+  </select>
+
+  <label for="surface">What does the agent do, and which tools can it call?</label>
+  <textarea id="surface" name="surface" placeholder="One or two sentences. Tool names are more useful than a product description." required></textarea>
+
+  <div class="row">
+   <div><label for="tools">Approximate number of tools</label>
+    <select id="tools" name="tools"><option>1–5</option><option>6–20</option><option>21–50</option><option>51+</option><option>Unknown</option></select>
+   </div>
+   <div><label for="deadline">When do you need it?</label>
+    <select id="deadline" name="deadline"><option>This week</option><option>Within two weeks</option><option>This month</option><option>No fixed date</option></select>
+   </div>
+  </div>
+
+  <label for="blocked">What decision is blocked?</label>
+  <textarea id="blocked" name="blocked" placeholder="e.g. an enterprise security review, a pilot go-live, an insurer question, an internal approval."></textarea>
+
+  <label for="existing">What exists today?</label>
+  <textarea id="existing" name="existing" placeholder="Logs, a proxy, a policy, an approval process, nothing yet. Honest is fine."></textarea>
+
+  <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;margin-top:18px">
+   <input type="checkbox" id="authz" name="authz" style="width:auto;margin-top:4px" required>
+   <span class="small">I am authorized to share this material, and I have not included secrets, credentials or personal data.</span>
+  </label>
+
+  <div class="cta-row" style="margin-top:20px">
+   <button class="btn primary" type="submit">Compose the email</button>
+   <a class="btn ghost" id="direct" href="mailto:firmeai2026@gmail.com?subject=CAIN-42%20engagement">Email directly instead</a>
+  </div>
+  <p class="small" id="status" style="margin-top:12px">Nothing has been sent.</p>
+ </form>
+</section>
+
+<section style="border-bottom:0">
+ <h2>What happens next</h2>
+ <ol>
+  <li>We read the email and reply within one business day with questions or a written scope.</li>
+  <li>You approve the scope. For the $500 assessment you can <a href="https://buy.stripe.com/28E4gAcfBcWTbwYe0p9AB0d" rel="noopener">pay securely</a>; for larger engagements we send an invoice. If the scope does not fit, we refund in full before work starts.</li>
+  <li>Work starts when the payment clears and the redacted tool definitions arrive.</li>
+  <li>You receive the artifact and verify it yourself. If it does not verify, we fix it or refund.</li>
+ </ol>
+ <p class="small">No newsletter, no sequence, no automated follow-up. If we cannot help, we will say so and, where we can, point you to someone who can.</p>
+</section>
+
+</div></main>
+<footer class="site"><div class="wrap"><p>FIRME AI CORPORATION · <a href="index.html">CAIN-42</a> · <a href="trust.html">Verification &amp; limitations</a></p></div></footer>
+
+<script>
+(function(){
+ var form = document.getElementById('intake');
+ var status = document.getElementById('status');
+ var params = new URLSearchParams(location.search);
+ var wanted = params.get('offer');
+ if (wanted) {
+  var sel = document.getElementById('offer');
+  for (var i=0;i<sel.options.length;i++) if (sel.options[i].value === wanted) sel.selectedIndex = i;
+ }
+ form.addEventListener('submit', function(e){
+  e.preventDefault();
+  if (!form.reportValidity()) { status.textContent = 'Fill the required fields first. Nothing has been sent.'; return; }
+  if (!document.getElementById('authz').checked) { status.textContent = 'Confirm the authorization checkbox first. Nothing has been sent.'; return; }
+  var v = function(id){ var el=document.getElementById(id); return el ? el.value.trim() : ''; };
+  var subject = 'CAIN-42 engagement: ' + v('offer') + ' — ' + v('company');
+  var body = [
+   'Name: ' + v('name'),
+   'Work email: ' + v('email'),
+   'Company: ' + v('company'),
+   'Role: ' + v('role'),
+   'Offer: ' + v('offer'),
+   'Tools (approx): ' + v('tools'),
+   'Timeline: ' + v('deadline'),
+   '',
+   'What the agent does / tools it can call:',
+   v('surface'),
+   '',
+   'What decision is blocked:',
+   v('blocked'),
+   '',
+   'What exists today:',
+   v('existing'),
+   '',
+   'I confirm I am authorized to share this material and have included no secrets, credentials or personal data.'
+  ].join('\n');
+  var href = 'mailto:firmeai2026@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  status.textContent = 'Opening your email client. Nothing is sent until you press send there.';
+  window.location.href = href;
+ });
+})();
+</script>
+</body>
+</html>

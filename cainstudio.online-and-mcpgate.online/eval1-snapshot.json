@@ -1,0 +1,143 @@
+{
+ "best_arm": "SCREEN_CONFIRM",
+ "design": {
+  "arms": [
+   "CTD",
+   "HALVING",
+   "ORACLE",
+   "RANDOM_ALLOC",
+   "SCREEN_CONFIRM",
+   "UNIFORM"
+  ],
+  "budget": 288,
+  "n_sealed": 1031,
+  "pilot_sd": 0.916397,
+  "planned_mde80": 0.079969,
+  "policies": 12,
+  "salts": 2,
+  "sesoi": 0.1
+ },
+ "external_review": "NOT_OBTAINED",
+ "finding": "At a fixed 288-campaign budget, no allocation beat uniform: the best arm was SCREEN_CONFIRM at +0.010 (p 0.23), below the 0.10 SESOI. 8.3x the compute (ORACLE, 2400 campaigns) reached only 1.207 / 1.242 against uniform 1.161 / 1.215. Neither allocation nor evidence volume is the lever, which refutes GROW-1's proposed next step.",
+ "generated_at": "2026-12-01T15:25:47Z",
+ "hypotheses": {
+  "H1_halving_gt_uniform": {
+   "ci95": [
+    -0.05069,
+    0.008498
+   ],
+   "mde80": 0.042307,
+   "mean": -0.021096,
+   "p_holm": 1.0,
+   "p_one_sided": 0.9188237824226443,
+   "supported": false
+  },
+  "H2_ctd_gt_uniform": {
+   "ci95": [
+    -0.070737,
+    -0.020437
+   ],
+   "mde80": 0.035954,
+   "mean": -0.045587,
+   "p_holm": 1.0,
+   "p_one_sided": 0.999809370874455,
+   "supported": false
+  },
+  "H3_ctd_gt_halving": {
+   "ci95": [
+    -0.05562,
+    0.006639
+   ],
+   "mde80": 0.044503,
+   "mean": -0.024491,
+   "p_holm": 1.0,
+   "p_one_sided": 0.9384638935460257,
+   "supported": false
+  },
+  "H4_best_gt_uniform": {
+   "ci95": [
+    -0.01667,
+    0.037039
+   ],
+   "mde80": 0.038391,
+   "mean": 0.010184,
+   "p_holm": 0.9145864961482618,
+   "p_one_sided": 0.22864662403706545,
+   "supported": false
+  }
+ },
+ "level_e": "NOT ESTABLISHED",
+ "limits": [
+  "constructed sparse-discovery microcosm; not real-world transfer",
+  "the 12 policies are operator-declared; one policy set only",
+  "ORACLE is not budget-matched (it is a selection-quality reference)",
+  "deterministic agents, not LLM agents; 0 model calls",
+  "two salts on one host; no external reviewer; NOT OMEGA-sealed",
+  "v1 contained two engine bugs (ORACLE never stored its evaluations; CTD's standard error was wrong and it stopped after one batch); v1 is preserved unsealed under artifacts/eval1/v1"
+ ],
+ "model_calls": 0,
+ "per_salt": {
+  "51d2bc6278c08955bf36a720d7d998e2": {
+   "CTD": 1.0694,
+   "HALVING": 1.1809,
+   "ORACLE": 1.2066,
+   "RANDOM_ALLOC": 0.9918,
+   "SCREEN_CONFIRM": 1.1809,
+   "UNIFORM": 1.1605
+  },
+  "fd1ec55c35250ab4f32cb7002547b0f1": {
+   "CTD": 1.2148,
+   "HALVING": 1.1523,
+   "ORACLE": 1.2415,
+   "RANDOM_ALLOC": 1.0412,
+   "SCREEN_CONFIRM": 1.2148,
+   "UNIFORM": 1.2148
+  }
+ },
+ "schema": "cain42.eval1.snapshot.v1",
+ "seal": "NOT_SEALED",
+ "sealed": false,
+ "selection": {
+  "51d2bc6278c08955bf36a720d7d998e2": {
+   "CTD": "b01_uniform6",
+   "HALVING": "b03_screen6",
+   "ORACLE": "b06_lowthresh",
+   "RANDOM_ALLOC": "b04_tight8",
+   "SCREEN_CONFIRM": "b03_screen6",
+   "UNIFORM": "b08_lcb"
+  },
+  "fd1ec55c35250ab4f32cb7002547b0f1": {
+   "CTD": "b06_lowthresh",
+   "HALVING": "b02_screen4",
+   "ORACLE": "b05_wide16",
+   "RANDOM_ALLOC": "b07_highthresh",
+   "SCREEN_CONFIRM": "b06_lowthresh",
+   "UNIFORM": "b06_lowthresh"
+  }
+ },
+ "spent": {
+  "51d2bc6278c08955bf36a720d7d998e2": {
+   "CTD": 288,
+   "HALVING": 288,
+   "ORACLE": 2400,
+   "RANDOM_ALLOC": 288,
+   "SCREEN_CONFIRM": 288,
+   "UNIFORM": 288
+  },
+  "fd1ec55c35250ab4f32cb7002547b0f1": {
+   "CTD": 288,
+   "HALVING": 288,
+   "ORACLE": 2400,
+   "RANDOM_ALLOC": 288,
+   "SCREEN_CONFIRM": 288,
+   "UNIFORM": 288
+  }
+ },
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "EVAL-1",
+ "tamper": "8/8 rejected",
+ "title": "Evidence allocation at a fixed total campaign budget",
+ "verdict": "INFORMATIVE_NULL",
+ "verifier": "https://clawx.click/evidence/eval1-evidence-allocation-2026-12-01/EVAL1_VERIFY.py",
+ "verifier_checks": "52/52"
+}

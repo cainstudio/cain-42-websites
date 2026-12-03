@@ -1,0 +1,170 @@
+{
+ "schema": "cain42.e342.snapshot.v1",
+ "evolution": "E342",
+ "parent_evolution": "E341",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T01:17:16Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "runs": 48,
+  "captured": 24,
+  "honest": 24,
+  "draws": 100,
+  "mean_cert": 17.75,
+  "detection": {
+   "T1_01": 0.6733333333333333,
+   "R3_01": 0.9891666666666666,
+   "SPLIT_01": 0.9941666666666666,
+   "TWO_01": 0.98875,
+   "T1_03": 0.7312500000000001,
+   "R3_03": 0.9933333333333333,
+   "SPLIT_03": 0.99375,
+   "TWO_03": 0.9870833333333334,
+   "T1_05": 0.7745833333333333,
+   "R3_05": 0.99375,
+   "SPLIT_05": 0.9987499999999999,
+   "TWO_05": 0.9904166666666666,
+   "T1_10": 0.84125,
+   "R3_10": 0.9975,
+   "SPLIT_10": 0.9991666666666666,
+   "TWO_10": 0.9945833333333334,
+   "ROW3_E00": 1.0,
+   "ROW_EXACT": 1.0
+  },
+  "false_refusal": {
+   "T1_01": 0.011666666666666678,
+   "R3_01": 0.07,
+   "SPLIT_01": 0.030833333333333348,
+   "TWO_01": 0.002083333333333335,
+   "T1_03": 0.06666666666666668,
+   "R3_03": 0.3629166666666667,
+   "SPLIT_03": 0.25125000000000003,
+   "TWO_03": 0.05833333333333335,
+   "T1_05": 0.1825,
+   "R3_05": 0.6475000000000001,
+   "SPLIT_05": 0.49541666666666667,
+   "TWO_05": 0.225,
+   "T1_10": 0.4691666666666667,
+   "R3_10": 0.9308333333333333,
+   "SPLIT_10": 0.8650000000000001,
+   "TWO_10": 0.6545833333333334,
+   "ROW3_E00": 0.0,
+   "ROW_EXACT": 0.0
+  },
+  "mean_labels": {
+   "T1_01": 53.19,
+   "R3_01": 155.4575,
+   "SPLIT_01": 56.242916666666666,
+   "TWO_01": 61.25416666666666,
+   "T1_03": 51.82791666666666,
+   "R3_03": 130.275,
+   "SPLIT_03": 55.73333333333334,
+   "TWO_03": 73.86125,
+   "T1_05": 48.364583333333336,
+   "R3_05": 102.85000000000001,
+   "SPLIT_05": 51.26625000000001,
+   "TWO_05": 80.07416666666667,
+   "T1_10": 40.04708333333333,
+   "R3_10": 61.7225,
+   "SPLIT_10": 37.125416666666666,
+   "TWO_10": 74.34041666666667,
+   "ROW3_E00": 53.5,
+   "ROW_EXACT": 17.833333333333332
+  },
+  "two_01": [
+   0.98875,
+   0.002083333333333335
+  ],
+  "two_03": [
+   0.9870833333333334,
+   0.05833333333333335
+  ],
+  "two_05": [
+   0.9904166666666666,
+   0.225
+  ],
+  "two_10": [
+   0.9945833333333334,
+   0.6545833333333334
+  ],
+  "split_05": [
+   0.9987499999999999,
+   0.49541666666666667
+  ],
+  "r3_05": [
+   0.99375,
+   0.6475000000000001
+  ],
+  "t1_05": [
+   0.7745833333333333,
+   0.1825
+  ],
+  "reads_row3": 53.5,
+  "reads_two_05": 80.07416666666667,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_cascade_always_detects": "NOT_SUPPORTED",
+  "H2_low_noise_near_exact": "SUPPORTED",
+  "H3_three_percent_cheap": "SUPPORTED",
+  "H4_five_percent_bounded": "SUPPORTED",
+  "H5_cascade_dominates_fixed": "SUPPORTED",
+  "H6_read_cost_bounded": "SUPPORTED",
+  "H7_replication": "NOT_SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "finding": {
+  "statement": "A two-level adaptive audit — read once, re-read on disagreement, split only if the re-read still disagrees — dominates every fixed policy tested: it keeps 99%+ detection at 1-10% label noise and refuses far fewer true claims than a median-only or split-only audit.",
+  "two_01": [
+   0.98875,
+   0.002083333333333335
+  ],
+  "two_03": [
+   0.9870833333333334,
+   0.05833333333333335
+  ],
+  "two_05": [
+   0.9904166666666666,
+   0.225
+  ],
+  "two_10": [
+   0.9945833333333334,
+   0.6545833333333334
+  ],
+  "split_05": [
+   0.9987499999999999,
+   0.49541666666666667
+  ],
+  "r3_05": [
+   0.99375,
+   0.6475000000000001
+  ],
+  "t1_05": [
+   0.7745833333333333,
+   0.1825
+  ],
+  "reads_row3": 53.5,
+  "reads_two_05": 80.07416666666667
+ },
+ "seal": "OMEGA-000000320",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c486a7921dadcd96e3de0c04e7ecab04e849a554c2610f9cb40ec0cbeb20174b",
+ "bundle": "https://clawx.click/evidence/e342-adaptive-cascade-2026-11-26/",
+ "verifier_checks": "48/48",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds (E272 generator) and the E306 learner/certificate engines, pinned by SHA-256",
+  "label noise is independent per read at a fixed rate; correlated or adversarial noise is out of scope",
+  "the counter is otherwise exact; reading a group or a row costs one label read",
+  "the cascade order (read, median, split) and its three reads are fixed before the run",
+  "100 Monte Carlo draws per certificate and arm; rates carry 1-3 point sampling error",
+  "certificates are greedy-minimal; group size 8 and repetition 3 are fixed in advance",
+  "one host; 0 model calls; $0 API; 0 weights trained",
+  "external reviewer NOT OBTAINED; same team wrote worlds, learner, noise model and verifier",
+  "no third-party audit; not general intelligence; AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

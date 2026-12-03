@@ -1,0 +1,120 @@
+{
+ "schema": "cain42.e370.snapshot.v1",
+ "evolution": "E370",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T15:09:55Z",
+ "verdict": "DOCTRINE_V2_VERIFIED",
+ "claim": "CAIN-42 is an AGI–RSI superorganism",
+ "scope": "governed collective correctness under Byzantine error at matched label cost, conditional on independence at every layer (data, audit, anchor) and an independent audit quorum; it does not support general research superiority (E155/E79/E157 negative)",
+ "headline": {
+  "support": 11,
+  "verified": 11,
+  "seals_match": 11,
+  "conditions": 7,
+  "conditions_cited": 7
+ },
+ "conditions": [
+  {
+   "id": "C1",
+   "condition": "quorum: n > 2m honest members",
+   "evidence": [
+    "E356",
+    "E359",
+    "E360"
+   ],
+   "falsifier": "a colony with n <= 2m that is correct under collusion"
+  },
+  {
+   "id": "C2",
+   "condition": "cost: >= 20 rows; more budget does not fix a lost quorum",
+   "evidence": [
+    "E360",
+    "E361"
+   ],
+   "falsifier": "a lost quorum repaired by budget alone"
+  },
+  {
+   "id": "C3",
+   "condition": "targeting: boundary-row liars obey the same law",
+   "evidence": [
+    "E362"
+   ],
+   "falsifier": "a targeted liar that breaks n > 2m at the same majority"
+  },
+  {
+   "id": "C4",
+   "condition": "audit: the accepting audit needs its own independent majority",
+   "evidence": [
+    "E363"
+   ],
+   "falsifier": "a two-colluder audit that still accepts true claims without cost"
+  },
+  {
+   "id": "C5",
+   "condition": "drift: class-complete certificate; rotating sweep covers the outside",
+   "evidence": [
+    "E353",
+    "E350"
+   ],
+   "falsifier": "an out-of-class drift that survives a full rotation"
+  },
+  {
+   "id": "C6",
+   "condition": "scope: collective correctness under Byzantine error, superorganism capability not supported by E155 (sealed, preregistered)",
+   "evidence": [
+    "E155",
+    "E79",
+    "E157"
+   ],
+   "falsifier": "a general research task where the single beats the colony at matched cost"
+  },
+  {
+   "id": "C7",
+   "condition": "independence at every layer: data, audit and anchor honest majorities must fail independently",
+   "evidence": [
+    "E366",
+    "E367",
+    "E368"
+   ],
+   "falsifier": "a correlated honest channel that leaves the colony correct at 5% or more"
+  }
+ ],
+ "negatives": [
+  {
+   "evidence": "E155",
+   "bundle": "e155-superorganism-test-2026-11-23",
+   "seal": "OMEGA-000000099",
+   "seal_verdict": "ALLOWED",
+   "status": "OMEGA_ALLOWED"
+  },
+  {
+   "evidence": "E79",
+   "bundle": "e79-collective-intelligence-2026-11-15",
+   "seal": null,
+   "seal_verdict": null,
+   "status": "PRE_OMEGA_MANIFESTED"
+  },
+  {
+   "evidence": "E157",
+   "bundle": "e157-research-organism-2026-11-23",
+   "seal": "OMEGA-000000088",
+   "seal_verdict": "ALLOWED",
+   "status": "OMEGA_ALLOWED"
+  }
+ ],
+ "hypotheses": {
+  "H1_support_reverifies": "SUPPORTED",
+  "H2_seals_match": "SUPPORTED",
+  "H3_conditions_cited": "SUPPORTED",
+  "H4_scope_present": "SUPPORTED",
+  "H5_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000397",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ebbe3ba5885dd7f0523cf4c64e6bf0d1829b4128d8e1da54c2918320e3265f69",
+ "bundle": "https://clawx.click/evidence/e370-superorganism-doctrine-v2-2026-11-26/",
+ "verifier_checks": "20/20",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED"
+}

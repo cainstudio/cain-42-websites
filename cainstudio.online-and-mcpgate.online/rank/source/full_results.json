@@ -1,0 +1,40 @@
+{
+ "schema": "cain.e124.swebench_full.v1",
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "scaffold": "cain-70b-e124",
+ "dataset": "SWE-bench_Verified",
+ "rows": 500,
+ "resolved": 0,
+ "n": 500,
+ "rate": 0.0,
+ "resolved_ids": [],
+ "logistic": {
+  "a": -21.20289477074732,
+  "b": 1.2537995236271474e-13,
+  "p50_minutes": null
+ },
+ "buckets": {
+  "15 min - 1 hour": {
+   "n": 261,
+   "resolved": 0
+  },
+  "1-4 hours": {
+   "n": 42,
+   "resolved": 0
+  },
+  "<15 min fix": {
+   "n": 194,
+   "resolved": 0
+  },
+  ">4 hours": {
+   "n": 3,
+   "resolved": 0
+  }
+ },
+ "note": "SWE-bench Verified; human minutes from difficulty buckets; not HCAST/RE-Bench",
+ "limits": [
+  "one attempt per task",
+  "open 70B via HF inference",
+  "SWE-bench not METR HCAST"
+ ]
+}

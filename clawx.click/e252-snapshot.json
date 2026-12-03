@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.e252.snapshot.v1",
+ "evolution": "E252",
+ "parent_evolutions": [
+  "E145",
+  "E146",
+  "E248",
+  "E251"
+ ],
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T11:41:42Z",
+ "verdict": "PARTIAL",
+ "headline_text": "Corrected acceptance cut false promotions and compounded over G0, but the naive rule still ended higher.",
+ "headline": {
+  "main": {
+   "G0": 0.7246484375,
+   "NAIVE": 0.808333995,
+   "SPLIT": 0.7893495825,
+   "RANDSEARCH": 0.7903193325
+  },
+  "replication": {
+   "G0": 0.731453125,
+   "NAIVE": 0.8288994125000001,
+   "SPLIT": 0.8087753775000001,
+   "RANDSEARCH": 0.805058585
+  },
+  "false_promotions": {
+   "SPLIT": "2/20",
+   "NAIVE": "29/93"
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "hypotheses": {
+  "H1_split_gt_G0": "SUPPORTED",
+  "H3_split_gt_naive": "NOT_SUPPORTED",
+  "H6_split_gt_randsearch": "NOT_SUPPORTED",
+  "H2_fewer_false_promotions": "SUPPORTED",
+  "H4_compounding": "SUPPORTED",
+  "H5_replication": "SUPPORTED"
+ },
+ "seal": "OMEGA-000000204",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "383af59fc6e021f4696503c0d2be99ad6474115923beaf22ae86791591909519",
+ "bundle": "https://clawx.click/evidence/e252-winners-curse-2026-11-25/",
+ "verifier_checks": "36/36",
+ "tamper": "11/11 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed rule-identification domain written by the same team",
+  "the proposer mutates a human-designed 5-gene configuration; it writes no code",
+  "sample-splitting against the winner's curse is a known statistical remedy; E252 tests whether it works inside this organism's loop, not a new statistical method",
+  "one host; same team wrote engine, tasks and verifier; no external reviewer",
+  "engine source withheld (IP rule); public verification is record-level",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

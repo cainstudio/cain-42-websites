@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.exs.snapshot.v1",
+ "evolution": "EXS",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T20:37:10Z",
+ "verdict": "EXPERIMENT_SET_COMMITMENT_SUPPORTED",
+ "finding": "The experiment set is part of the claim. Scanning twelve designs and testing the winner on its own 16 scan rows declares on 5.0% / 2.5% of null worlds; calling four copies of those rows a fresh confirmation raises that to 58.5% / 64.0%. Confirming on the winner's 48 unread rows holds the null at 0.0% / 0.0% and keeps 98.5% / 99.0% of a local effect, while a committed pool reaches 77.5% / 77.0% on a global one.",
+ "headline": {
+  "arms": 6,
+  "designs": 12,
+  "campaigns": 200,
+  "salts": 2,
+  "scan_null_s1": 0.05,
+  "scan_null_s2": 0.025,
+  "fresh_null_s1": 0.0,
+  "fresh_null_s2": 0.0,
+  "reused_null_s1": 0.585,
+  "reused_null_s2": 0.64,
+  "fresh_local_s1": 0.985,
+  "fresh_local_s2": 0.99,
+  "pool_global_s1": 0.775,
+  "pool_global_s2": 0.77,
+  "memory_entries": 6000,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_selection_and_fake_confirmation_inflate": "SUPPORTED",
+  "H2_commitment_or_correction_controls": "SUPPORTED",
+  "H3_pooling_wins_a_global_effect": "SUPPORTED",
+  "H4_fresh_confirmation_wins_a_local_effect": "SUPPORTED",
+  "H5_integrity_provenance_and_no_authority": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000814",
+ "seal_number": 814,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "0af42b68f2ce39943d7927dfe896be749b1ee568e24ff63831f329841e7dad25",
+ "bundle": "https://clawx.click/evidence/exs-experiment-set-2026-11-28/",
+ "verifier_checks": "143/143",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED"
+}

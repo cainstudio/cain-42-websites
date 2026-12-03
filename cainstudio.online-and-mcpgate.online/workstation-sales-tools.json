@@ -1,0 +1,730 @@
+{
+ "schema": "cain.workstation.sales.v1",
+ "built": "2026-12-03T15:01:13Z",
+ "title": "CAIN-42 Sales Office",
+ "seller": "FIRME AI CORPORATION",
+ "note": "A small team's sales office. No invented customers, no fake logos, no revenue claims. Every script is a starting point; the buyer's own words beat any template.",
+ "quota": {
+  "weekly_goal_usd": 1500,
+  "monthly_goal_usd": 6000,
+  "commission_rate": 0.1,
+  "avg_deal_usd": 2500,
+  "close_rate": 0.25,
+  "weekly_emails": 100,
+  "weekly_calls": 2,
+  "weekly_proposals": 2,
+  "weekly_deliveries": 1,
+  "note": "Planning numbers. Set your own; the dashboard computes from them."
+ },
+ "personas": [
+  {
+   "name": "The shipping founder",
+   "who": "Seed/Series A founder who just launched an agent or MCP product",
+   "pain": "A buyer or investor asked “can you prove this works?” and the answer is a demo, not evidence.",
+   "trigger": "Launch post, funding announcement, new MCP listing, hiring a security engineer.",
+   "opener": "Saw the launch. Before the next buyer asks, here is the one-page finding I would send them.",
+   "offer": "Fabrication Audit or MCP Review",
+   "objection": "We are pre-revenue.",
+   "answer": "Then the $1,500 tier, and I will show the sample first."
+  },
+  {
+   "name": "The platform security lead",
+   "who": "Security engineer at a company connecting third-party MCP servers",
+   "pain": "Unknown tool inventories, over-permissioned servers, no per-action evidence.",
+   "trigger": "MCP rollout, enterprise customer security review, incident in the news.",
+   "opener": "Your team is connecting MCP servers. I can show you exactly what each tool can do before you approve it.",
+   "offer": "MCP Enterprise Review + Trust Desk",
+   "objection": "We have a scanner.",
+   "answer": "Keep it; this is the signed proof layer and the re-scan."
+  },
+  {
+   "name": "The diligence investor",
+   "who": "Investor or acquirer doing technical diligence on an AI company",
+   "pain": "The company's claims and its code do not match, and the deal clock is running.",
+   "trigger": "Term sheet, acquisition, follow-on round.",
+   "opener": "I grade claims against code deterministically and give you a signed memo before the IC meeting.",
+   "offer": "Diligence Audit",
+   "objection": "We have a technical advisor.",
+   "answer": "Use both. The advisor gives judgment; this gives a reproducible artifact."
+  },
+  {
+   "name": "The agency owner",
+   "who": "Agency shipping AI features for clients",
+   "pain": "Clients ask for proof, the agency has no security bench, and one bad agent can end the account.",
+   "trigger": "New AI retainer, client security questionnaire, a defect that embarrassed them.",
+   "opener": "You sell the build; I can be the proof layer behind it, white-label.",
+   "offer": "White-label + Fix + Prove",
+   "objection": "We can hire someone.",
+   "answer": "Hire for the program; license the verifier you do not want to build."
+  },
+  {
+   "name": "The compliance owner",
+   "who": "GRC or compliance lead at a company deploying agents",
+   "pain": "The control set covers models, not agent actions, and the auditor is asking.",
+   "trigger": "ISO 42001, SOC 2, EU AI Act readiness, enterprise procurement.",
+   "opener": "I produce the agent-action evidence your auditor will ask for, with a verifier that imports no vendor code.",
+   "offer": "Signed Evidence Pack",
+   "objection": "Our platform exports logs.",
+   "answer": "Logs are not proof. This is signed, timestamped and independently verifiable."
+  },
+  {
+   "name": "The solo builder",
+   "who": "Indie developer with a useful agent or MCP server",
+   "pain": "No distribution, no trust signal, no time to write security docs.",
+   "trigger": "Product Hunt launch, MCP Registry listing, first enterprise reply.",
+   "opener": "Your server is useful. The missing piece is a signed review buyers can check in ten seconds.",
+   "offer": "MCP Registry Listing Review",
+   "objection": "I have no budget.",
+   "answer": "Start with the free scan; the paid badge is for the enterprise reply."
+  }
+ ],
+ "scripts": {
+  "cold_call": {
+   "title": "Cold call — 45 seconds",
+   "body": "Hi {name}, this is [your name] with FIRME AI CORPORATION. I will be brief: I review AI agents and MCP servers before buyers connect them. I ran the public scan on {company} and found {finding}. Can I send you the one-page finding? … Good. What is the best email? … I will send it in the next ten minutes. If it is useful, the paid work is the fix and a re-scan, fixed at {price}. Fair?",
+   "tips": [
+    "Ask for the email, not a meeting.",
+    "Name one specific finding.",
+    "Do not pitch the platform.",
+    "End with a yes/no question."
+   ]
+  },
+  "voicemail": {
+   "title": "Voicemail — 20 seconds",
+   "body": "Hi {name}, [your name], FIRME AI CORPORATION. I ran the public scan on {company} and found one issue worth ten minutes. I am sending the one-page finding to your email. If it is useful, reply with “send the fix.” Again, Vicente, cainstudio.online.",
+   "tips": [
+    "Say the finding, not the company history.",
+    "One call to action.",
+    "Repeat your name and site slowly."
+   ]
+  },
+  "discovery": {
+   "title": "Discovery call — 8 questions",
+   "body": "1. What agent or MCP server is closest to a buyer right now?\n2. What did the last buyer ask you to prove?\n3. What happens today when the agent does something it should not?\n4. Who signs off on connecting a new tool?\n5. What evidence do you already have, and who made it?\n6. What would make this a bad engagement for you?\n7. What is the deadline driving this?\n8. If the finding is real, who else needs to see it?",
+   "tips": [
+    "Listen 70%.",
+    "Write the buyer's exact words.",
+    "Do not quote before question 5."
+   ]
+  },
+  "demo": {
+   "title": "Demo — 6 minutes, live",
+   "body": "1. Open /mcpgate-keystone. 2. Paste one of their public tools. 3. Run the real scan. 4. Read the finding out loud. 5. Explain the fix and the re-scan. 6. Show the signed record and the offline verifier. Stop. Ask: “Is this the kind of proof your buyer wants?”",
+   "tips": [
+    "Use their tool, not a sample.",
+    "Never narrate the UI.",
+    "If the scan is clean, say so and show the no-findings report."
+   ]
+  },
+  "followup": {
+   "title": "Follow-up — day 4",
+   "body": "Hi {name} — following up on the finding I sent. One question: is the risk real enough to fix this quarter, or is it a next-year problem? If it is next year, I will close the loop and check back in January. If it is this quarter, I can hold a delivery slot for {date}.",
+   "tips": [
+    "Give a clean exit.",
+    "Offer a specific date.",
+    "No guilt, no “just bumping”."
+   ]
+  },
+  "close": {
+   "title": "Close — the five lines",
+   "body": "Scope: {scope}.\nPrice: {price}, fixed.\nDelivery: {date}.\nProof: the artifact passes its own verifier or it is not delivered.\nNext step: I send the agreement and the payment link today; you send the repo/tools.json. Which email should I use?",
+   "tips": [
+    "Say the price once, then stop.",
+    "Ask for the next step, not the signature.",
+    "Never discount without removing scope."
+   ]
+  }
+ },
+ "sequences": [
+  {
+   "name": "MCP publisher — 3 touches",
+   "offer": "MCP Review",
+   "steps": [
+    {
+     "day": 0,
+     "subject": "A finding on {company}'s MCP tool surface",
+     "body": "Hi {name},\n\nI ran the public deterministic scan on {company}. One tool is worth a look: {finding}.\n\nI review MCP tool surfaces before buyers connect them: schemas, auth, destructive actions, secrets. Fixed scope, $2,500. The deliverable is a signed report and a re-scan that proves the fix.\n\nWant the one-page finding first?\n\n— Vicente"
+    },
+    {
+     "day": 4,
+     "subject": "Re: A finding on {company}'s MCP tool surface",
+     "body": "Hi {name} — is the risk real enough to fix this quarter, or a next-year problem? Either answer is useful. If this quarter, I can hold a slot."
+    },
+    {
+     "day": 10,
+     "subject": "Closing the loop",
+     "body": "Hi {name} — I will close the loop here. The free scan stays public, and the finding is yours whenever you want it. If a buyer asks for proof later, reply “scan” and I will re-run it."
+    }
+   ]
+  },
+  {
+   "name": "AI startup — diligence angle",
+   "offer": "Fabrication Audit",
+   "steps": [
+    {
+     "day": 0,
+     "subject": "{company}: the claim-vs-code question before the next round",
+     "body": "Hi {name},\n\nInvestors are asking harder technical questions this year. I grade what a repo actually ships — REAL / PARTIAL / STUB / UNKNOWN — and deliver a signed bundle a buyer can verify offline.\n\nStandard is $1,500, 48 hours. I can send a sample finding on a public repo first.\n\n— Vicente"
+    },
+    {
+     "day": 4,
+     "subject": "Re: {company}: claim vs code",
+     "body": "Hi {name} — one question: what would your next buyer or investor ask you to prove? I will tell you whether the current artifact answers it."
+    },
+    {
+     "day": 10,
+     "subject": "A sample you can keep",
+     "body": "Hi {name} — here is the sample finding I mentioned. No ask. If it is useful, reply and I will run the same on {company}."
+    }
+   ]
+  },
+  {
+   "name": "Agency — white-label proof",
+   "offer": "White-label",
+   "steps": [
+    {
+     "day": 0,
+     "subject": "The proof layer behind your AI builds",
+     "body": "Hi {name},\n\nYou ship the agent; your client asks for proof. I can be the white-label verification layer: signed findings, fixes and a re-scan under your brand.\n\nWorth a 15-minute call to see if it fits your next retainer?\n\n— Vicente"
+    },
+    {
+     "day": 4,
+     "subject": "Re: proof layer for {company}",
+     "body": "Hi {name} — one concrete example: I can grade one client repo this week and you can show the artifact to the client before deciding."
+    },
+    {
+     "day": 10,
+     "subject": "One client, one artifact",
+     "body": "Hi {name} — last note. Pick one client and I will produce one signed artifact at cost. If it helps you close, we talk about the white-label."
+    }
+   ]
+  }
+ ],
+ "competitors": [
+  {
+   "name": "AI security scanners",
+   "type": "Scanner / ASPM",
+   "strength": "Broad discovery, dashboards, enterprise integrations.",
+   "difference": "They report findings. CAIN-42 closes the loop: deterministic grade, independent test, signed record, offline verifier.",
+   "walk_away": "If the buyer only wants inventory and has no need for evidence, sell them a scanner or walk away."
+  },
+  {
+   "name": "AI governance platforms",
+   "type": "GRC / policy",
+   "strength": "Policy libraries, control mapping, enterprise workflow.",
+   "difference": "CAIN-42 is the runtime evidence layer, not a policy library. It proves the action happened and who authorized it.",
+   "walk_away": "If the buyer needs ISO certification, they need an auditor and a GRC platform, not us."
+  },
+  {
+   "name": "Big consultancies",
+   "type": "Advisory / red team",
+   "strength": "Brand, procurement access, large teams.",
+   "difference": "Fixed price, 48-hour first artifact, and a verifier the buyer can run without trusting us.",
+   "walk_away": "If the deal requires a brand logo on the cover for the board, partner with a consultancy rather than fight them."
+  },
+  {
+   "name": "Freelance AI developers",
+   "type": "Build / fix",
+   "strength": "Cheap, fast, flexible.",
+   "difference": "We do not just fix; we prove the fix with an independent test and a signed record.",
+   "walk_away": "If the buyer only wants cheap code and does not care about proof, they are not our buyer."
+  },
+  {
+   "name": "Open-source scanners",
+   "type": "Free tooling",
+   "strength": "Free, transparent, community-driven.",
+   "difference": "Free tools find; the paid work is the fix, the re-scan and the artifact a buyer accepts.",
+   "walk_away": "If the buyer will only ever use free tools, sell a one-time fix, not a platform."
+  }
+ ],
+ "security": [
+  {
+   "q": "Do you store our source code?",
+   "a": "Only inside the engagement workspace, and only for the duration of the engagement. The sandbox has no network and no ambient secrets. Delete-on-request is available in writing.",
+   "evidence": "Sandbox policy: keystone/sandbox.py"
+  },
+  {
+   "q": "Do you train models on our data?",
+   "a": "No. Client code and documents are never used for training. Model calls are scoped to the engagement and passed as data, not instructions.",
+   "evidence": "KEYSTONE pipeline"
+  },
+  {
+   "q": "How do you prove the artifact was not altered?",
+   "a": "Every record is canonical-JSON hashed and Ed25519-signed, then chained. The verifier imports no CAIN code and recomputes the hash and signature offline.",
+   "evidence": "verify_governance.py / verify_operator.py"
+  },
+  {
+   "q": "Who can access the engagement data?",
+   "a": "The founder and the named delivery person on the engagement. No offshore team, no subcontractor without written approval.",
+   "evidence": "Engagement letter"
+  },
+  {
+   "q": "What is your incident process?",
+   "a": "Contain, preserve evidence, notify in writing within 24 hours, and provide the signed reconstruction. The client decides on external disclosure.",
+   "evidence": "Incident runbook"
+  },
+  {
+   "q": "Are you SOC 2 / ISO 27001 certified?",
+   "a": "No. We do not claim a certification we do not hold. We provide signed evidence for the specific controls in scope, and we will work with your auditor's checklist.",
+   "evidence": "Honest status"
+  },
+  {
+   "q": "Can you work air-gapped?",
+   "a": "Yes, for the deterministic scan and the verifier. The model-assisted fix needs an approved model endpoint or a local model.",
+   "evidence": "Offline verifier + local model path"
+  },
+  {
+   "q": "What happens if the fix fails?",
+   "a": "It is not delivered and you do not pay. The engagement rule is that a deliverable must pass its own verification.",
+   "evidence": "Delivery QA"
+  }
+ ],
+ "contract_checklist": [
+  "Scope names the exact repo, tools.json or artifact.",
+  "Price, currency and payment terms are written.",
+  "Delivery date and acceptance test are written.",
+  "Client responsibilities (access, contact, review window) are written.",
+  "Data handling: storage, deletion, no training, named access.",
+  "IP: client keeps its code; CAIN keeps its engine and generic know-how.",
+  "Confidentiality: mutual, 2 years, standard carve-outs.",
+  "Liability capped at fees paid; no consequential damages.",
+  "Change control: new scope = new written order.",
+  "Termination: either side, with payment for work performed.",
+  "Evidence: what is delivered, how it is verified, retention period.",
+  "Signature block: name, title, entity, date."
+ ],
+ "playbook": [
+  {
+   "when": "Before 8:30",
+   "what": "Read the overnight feed and agent receipts. Pick the three accounts you will touch."
+  },
+  {
+   "when": "8:30–10:30",
+   "what": "Send 10–20 personal emails. No building. No “improving the site.”"
+  },
+  {
+   "when": "10:30–11:30",
+   "what": "Bid on 5 live gigs. Use the pitch buttons; personalize the first line."
+  },
+  {
+   "when": "11:30–12:00",
+   "what": "Follow-ups due. Day 4 and day 10. Give a clean exit."
+  },
+  {
+   "when": "13:00–16:00",
+   "what": "Deliver paid work, or double outreach if the queue is empty."
+  },
+  {
+   "when": "16:00–17:00",
+   "what": "One opportunity-of-the-day first step. Log it."
+  },
+  {
+   "when": "17:00–17:45",
+   "what": "Publish one proof post: a real finding, anonymized."
+  },
+  {
+   "when": "17:45–18:00",
+   "what": "Log the scoreboard, payments and next actions."
+  }
+ ],
+ "apps": [
+  {
+   "name": "Gmail / Google Workspace",
+   "cat": "Email",
+   "why": "Send the drafts; calendar booking.",
+   "url": "https://mail.google.com/",
+   "status": "wire",
+   "key": "GOOGLE_OAUTH"
+  },
+  {
+   "name": "Outlook / Microsoft 365",
+   "cat": "Email",
+   "why": "Second mailbox and calendar.",
+   "url": "https://outlook.com/",
+   "status": "wire",
+   "key": "AZURE_CLIENT_ID"
+  },
+  {
+   "name": "Instantly",
+   "cat": "Email",
+   "why": "Cold email sending and warmup.",
+   "url": "https://instantly.ai/",
+   "status": "wire",
+   "key": "INSTANTLY_API_KEY"
+  },
+  {
+   "name": "Smartlead",
+   "cat": "Email",
+   "why": "Alternative sending infrastructure.",
+   "url": "https://www.smartlead.ai/",
+   "status": "wire",
+   "key": "SMARTLEAD_API_KEY"
+  },
+  {
+   "name": "Apollo",
+   "cat": "Prospecting",
+   "why": "Find buyers and verified emails.",
+   "url": "https://www.apollo.io/",
+   "status": "wire",
+   "key": "APOLLO_API_KEY"
+  },
+  {
+   "name": "Clay",
+   "cat": "Prospecting",
+   "why": "Enrichment and personalized first lines.",
+   "url": "https://www.clay.com/",
+   "status": "wire",
+   "key": "CLAY_API_KEY"
+  },
+  {
+   "name": "Hunter",
+   "cat": "Prospecting",
+   "why": "Verify email addresses.",
+   "url": "https://hunter.io/",
+   "status": "wire",
+   "key": "HUNTER_API_KEY"
+  },
+  {
+   "name": "LinkedIn Sales Navigator",
+   "cat": "Prospecting",
+   "why": "Buyer research and warm paths.",
+   "url": "https://business.linkedin.com/sales-solutions/sales-navigator",
+   "status": "wire",
+   "key": "manual, respect terms"
+  },
+  {
+   "name": "ZoomInfo",
+   "cat": "Prospecting",
+   "why": "Firmographics and contacts at scale.",
+   "url": "https://www.zoominfo.com/",
+   "status": "wire",
+   "key": "ZOOMINFO_API_KEY"
+  },
+  {
+   "name": "HubSpot",
+   "cat": "CRM",
+   "why": "Pipeline, sequences, deal stages.",
+   "url": "https://www.hubspot.com/",
+   "status": "wire",
+   "key": "HUBSPOT_TOKEN"
+  },
+  {
+   "name": "Pipedrive",
+   "cat": "CRM",
+   "why": "Lightweight pipeline for a solo seller.",
+   "url": "https://www.pipedrive.com/",
+   "status": "wire",
+   "key": "PIPEDRIVE_API_TOKEN"
+  },
+  {
+   "name": "Attio",
+   "cat": "CRM",
+   "why": "Modern CRM with a clean API.",
+   "url": "https://attio.com/",
+   "status": "wire",
+   "key": "ATTIO_API_KEY"
+  },
+  {
+   "name": "Close",
+   "cat": "CRM",
+   "why": "Calling and email built into the CRM.",
+   "url": "https://close.com/",
+   "status": "wire",
+   "key": "CLOSE_API_KEY"
+  },
+  {
+   "name": "Salesforce",
+   "cat": "CRM",
+   "why": "Enterprise path when a client insists.",
+   "url": "https://www.salesforce.com/",
+   "status": "wire",
+   "key": "SF_CLIENT_ID"
+  },
+  {
+   "name": "Cal.com",
+   "cat": "Scheduling",
+   "why": "Self-hostable booking link.",
+   "url": "https://cal.com/",
+   "status": "wire",
+   "key": "CALCOM_API_KEY"
+  },
+  {
+   "name": "Calendly",
+   "cat": "Scheduling",
+   "why": "Buyers already know it.",
+   "url": "https://calendly.com/",
+   "status": "wire",
+   "key": "CALENDLY_TOKEN"
+  },
+  {
+   "name": "Zoom",
+   "cat": "Meetings",
+   "why": "Calls and screen-share demos.",
+   "url": "https://zoom.us/",
+   "status": "wire",
+   "key": "ZOOM_OAUTH"
+  },
+  {
+   "name": "Google Meet",
+   "cat": "Meetings",
+   "why": "Zero-friction fallback.",
+   "url": "https://meet.google.com/",
+   "status": "live",
+   "key": "Google account"
+  },
+  {
+   "name": "Loom",
+   "cat": "Async",
+   "why": "Send a 3-minute finding instead of a meeting.",
+   "url": "https://www.loom.com/",
+   "status": "wire",
+   "key": "LOOM_API_KEY"
+  },
+  {
+   "name": "Gong / Chorus",
+   "cat": "Call intelligence",
+   "why": "Record calls and extract objections.",
+   "url": "https://www.gong.io/",
+   "status": "wire",
+   "key": "GONG_API_KEY"
+  },
+  {
+   "name": "Fathom",
+   "cat": "Call intelligence",
+   "why": "Free call notes and follow-up email.",
+   "url": "https://fathom.video/",
+   "status": "wire",
+   "key": "FATHOM_API_KEY"
+  },
+  {
+   "name": "Granola",
+   "cat": "Call intelligence",
+   "why": "Clean notes from your own laptop.",
+   "url": "https://www.granola.ai/",
+   "status": "wire",
+   "key": "local app"
+  },
+  {
+   "name": "Otter",
+   "cat": "Call intelligence",
+   "why": "Transcripts and action items.",
+   "url": "https://otter.ai/",
+   "status": "wire",
+   "key": "OTTER_API_KEY"
+  },
+  {
+   "name": "Stripe",
+   "cat": "Money",
+   "why": "Payment links and subscriptions.",
+   "url": "https://stripe.com/",
+   "status": "wire",
+   "key": "STRIPE_SECRET_KEY"
+  },
+  {
+   "name": "Lemon Squeezy",
+   "cat": "Money",
+   "why": "Merchant of record for digital products.",
+   "url": "https://www.lemonsqueezy.com/",
+   "status": "wire",
+   "key": "LEMONSQUEEZY_API_KEY"
+  },
+  {
+   "name": "QuickBooks",
+   "cat": "Money",
+   "why": "Invoices and bookkeeping.",
+   "url": "https://quickbooks.intuit.com/",
+   "status": "wire",
+   "key": "QB_CLIENT_ID"
+  },
+  {
+   "name": "Wise",
+   "cat": "Money",
+   "why": "International client payments.",
+   "url": "https://wise.com/",
+   "status": "wire",
+   "key": "manual"
+  },
+  {
+   "name": "DocuSign",
+   "cat": "Contracts",
+   "why": "Signed engagement letters.",
+   "url": "https://www.docusign.com/",
+   "status": "wire",
+   "key": "DOCUSIGN_TOKEN"
+  },
+  {
+   "name": "PandaDoc",
+   "cat": "Contracts",
+   "why": "Proposals and signatures in one flow.",
+   "url": "https://www.pandadoc.com/",
+   "status": "wire",
+   "key": "PANDADOC_API_KEY"
+  },
+  {
+   "name": "Dropbox Sign",
+   "cat": "Contracts",
+   "why": "Simple e-signature fallback.",
+   "url": "https://sign.dropbox.com/",
+   "status": "wire",
+   "key": "DROPBOX_SIGN_API_KEY"
+  },
+  {
+   "name": "Notion",
+   "cat": "Workspace",
+   "why": "Proposals, runbooks, account notes.",
+   "url": "https://www.notion.so/",
+   "status": "wire",
+   "key": "NOTION_TOKEN"
+  },
+  {
+   "name": "Slack",
+   "cat": "Workspace",
+   "why": "Deal alerts and delivery updates.",
+   "url": "https://slack.com/",
+   "status": "wire",
+   "key": "SLACK_BOT_TOKEN"
+  },
+  {
+   "name": "Discord",
+   "cat": "Community",
+   "why": "Builder community and support.",
+   "url": "https://discord.com/",
+   "status": "wire",
+   "key": "DISCORD_BOT_TOKEN"
+  },
+  {
+   "name": "Canva",
+   "cat": "Assets",
+   "why": "One-pagers and proof cards.",
+   "url": "https://www.canva.com/",
+   "status": "wire",
+   "key": "CANVA_API_KEY"
+  },
+  {
+   "name": "Figma",
+   "cat": "Assets",
+   "why": "Clean diagrams of the trust loop.",
+   "url": "https://www.figma.com/",
+   "status": "wire",
+   "key": "FIGMA_TOKEN"
+  },
+  {
+   "name": "Zapier",
+   "cat": "Automation",
+   "why": "Glue without code.",
+   "url": "https://zapier.com/",
+   "status": "wire",
+   "key": "ZAPIER_WEBHOOK_URL"
+  },
+  {
+   "name": "Make",
+   "cat": "Automation",
+   "why": "Visual client workflows.",
+   "url": "https://www.make.com/",
+   "status": "wire",
+   "key": "MAKE_API_KEY"
+  },
+  {
+   "name": "n8n",
+   "cat": "Automation",
+   "why": "Self-hosted automation on this box.",
+   "url": "https://n8n.io/",
+   "status": "live",
+   "key": "N8N_API_KEY"
+  },
+  {
+   "name": "Twilio",
+   "cat": "Phone",
+   "why": "SMS and call tracking.",
+   "url": "https://www.twilio.com/",
+   "status": "wire",
+   "key": "TWILIO_AUTH_TOKEN"
+  },
+  {
+   "name": "WhatsApp Business",
+   "cat": "Phone",
+   "why": "Where SMB buyers reply.",
+   "url": "https://business.whatsapp.com/",
+   "status": "wire",
+   "key": "META_APP_SECRET"
+  },
+  {
+   "name": "Google Sheets",
+   "cat": "Data",
+   "why": "Quick lead lists and commission math.",
+   "url": "https://sheets.google.com/",
+   "status": "live",
+   "key": "Google account"
+  },
+  {
+   "name": "Airtable",
+   "cat": "Data",
+   "why": "Pipeline and content calendar.",
+   "url": "https://airtable.com/",
+   "status": "wire",
+   "key": "AIRTABLE_TOKEN"
+  }
+ ],
+ "icon_map": {
+  "Gmail / Google Workspace": "gmail",
+  "Outlook / Microsoft 365": "microsoftoutlook",
+  "Instantly": "",
+  "Smartlead": "",
+  "Apollo": "",
+  "Clay": "",
+  "Hunter": "",
+  "LinkedIn Sales Navigator": "linkedin",
+  "ZoomInfo": "",
+  "HubSpot": "hubspot",
+  "Pipedrive": "",
+  "Attio": "",
+  "Close": "",
+  "Salesforce": "salesforce",
+  "Cal.com": "",
+  "Calendly": "calendly",
+  "Zoom": "zoom",
+  "Google Meet": "googlemeet",
+  "Loom": "loom",
+  "Gong / Chorus": "",
+  "Fathom": "",
+  "Granola": "",
+  "Otter": "",
+  "Stripe": "stripe",
+  "Lemon Squeezy": "",
+  "QuickBooks": "quickbooks",
+  "Wise": "wise",
+  "DocuSign": "docusign",
+  "PandaDoc": "",
+  "Dropbox Sign": "dropbox",
+  "Notion": "notion",
+  "Slack": "slack",
+  "Discord": "discord",
+  "Canva": "canva",
+  "Figma": "figma",
+  "Zapier": "zapier",
+  "Make": "make",
+  "n8n": "n8n",
+  "Twilio": "twilio",
+  "WhatsApp Business": "whatsapp",
+  "Google Sheets": "googlesheets",
+  "Airtable": "airtable"
+ },
+ "payment_guardrails": [
+  "50% deposit on fixed audits above $2,500; balance on delivery.",
+  "Retainers billed monthly in advance, month-to-month after the first two months.",
+  "No discount without removing scope. Never discount the proof.",
+  "Payment link or invoice before the repository/tools.json is opened.",
+  "If a deliverable fails its own verification: no balance, and the failure is documented.",
+  "Refunds: only for undelivered scope, prorated. Delivered evidence is not refundable."
+ ],
+ "stats": {
+  "personas": 6,
+  "scripts": 6,
+  "sequences": 3,
+  "competitors": 5,
+  "security_answers": 8,
+  "contract_items": 12,
+  "apps": 42,
+  "apps_live": 3
+ }
+}

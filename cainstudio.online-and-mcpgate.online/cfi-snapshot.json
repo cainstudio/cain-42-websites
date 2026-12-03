@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.cfi.snapshot.v1",
+ "evolution": "CFI",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T20:58:06Z",
+ "verdict": "CONFORMAL_FORECAST_SUPPORTED",
+ "headline": {
+  "coverage": [
+   0.96875,
+   0.9505208333333334
+  ],
+  "coverage_normal": [
+   0.640625,
+   0.6145833333333334
+  ],
+  "width": [
+   0.38060731816184257,
+   0.3737316481976335
+  ],
+  "q90": [
+   0.19030365908092128,
+   0.18686582409881675
+  ],
+  "promoted_p": [
+   0.5928801322558039,
+   0.5750168594824776
+  ],
+  "point_p": [
+   0.5928801322558039,
+   0.5750168594824776
+  ],
+  "abstain": [
+   0.0,
+   0.0
+  ],
+  "entries": [
+   241,
+   241
+  ],
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_coverage": "SUPPORTED",
+  "H2_sharpness": "SUPPORTED",
+  "H3_gate": "SUPPORTED",
+  "H4_budget": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000818",
+ "seal_number": 818,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/cfi-conformal-forecast-2026-11-29/",
+ "limits": [
+  "Constructed 60-candidate microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "Split conformal on 12 calibration candidates; coverage is marginal over exchangeable test candidates, not per-candidate.",
+  "The fixed-width normal interval is a designed overconfident baseline, not a fitted predictive interval.",
+  "Two salts on one host; 0 model calls; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

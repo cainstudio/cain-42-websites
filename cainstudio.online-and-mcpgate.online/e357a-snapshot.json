@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.e357a.snapshot.v1",
+ "evolution": "E357-A",
+ "parent_evolution": "E355-A",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T12:57:28Z",
+ "verdict": "ANCHOR_BEFORE_ACCEPT",
+ "headline": {
+  "sequences": [
+   804521,
+   804528,
+   804535
+  ],
+  "down_reason": "ANCHOR_FAILED URLError",
+  "unanchored": true,
+  "entries": 4
+ },
+ "hypotheses": {
+  "H1_anchored_lifts_accepted": "SUPPORTED",
+  "H2_receipts_verify_offline": "SUPPORTED",
+  "H3_anchor_down_fails_closed": "SUPPORTED",
+  "H4_unanchored_opt_out": "SUPPORTED",
+  "H5_ledger_chain": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000372",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b58a07252b49daeb457a37bae6ffc7da225fb18f86ea976d4451b3d06206936b",
+ "bundle": "https://clawx.click/evidence/e357a-anchor-before-accept-2026-11-26/",
+ "verifier_checks": "23/23",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live study: the QaaS cluster was reachable at run time; the receipts are verifiable offline.",
+  "The production gate trusts the QaaS response (HTTPS + verdict + digest); the study re-verifies the receipt offline.",
+  "The cluster is cain-mr-03, quarantined for customer anchoring; this is a study anchor, not a customer anchor or a safety claim.",
+  "A per-lift anchor adds the live quorum co-signing latency to every accepted lift; no latency SLA is claimed.",
+  "The API key is read from .env and is never written to the report or bundle.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

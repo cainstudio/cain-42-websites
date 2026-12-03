@@ -1,0 +1,45 @@
+{
+ "schema": "cain42.e358c.snapshot.v1",
+ "evolution": "E358-C",
+ "parent_evolution": "E357-A",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T13:11:37Z",
+ "verdict": "GOVERNED_RECOVERY_END_TO_END",
+ "headline": {
+  "sequences": [
+   805286,
+   805297,
+   805306
+  ],
+  "second": "LIFT_BUDGET_EXHAUSTED",
+  "quota": "LIFT_QUOTA_EXHAUSTED",
+  "no_admin": "POLICY_INVALID carol",
+  "down": "ANCHOR_FAILED URLError",
+  "entries": 3
+ },
+ "hypotheses": {
+  "H1_policy_admin_and_anchor": "SUPPORTED",
+  "H2_lifetime_quota": "SUPPORTED",
+  "H3_per_epoch_budget": "SUPPORTED",
+  "H4_no_admin_refused": "SUPPORTED",
+  "H5_anchor_down_fails_closed": "SUPPORTED",
+  "H6_receipts_and_tamper": "SUPPORTED",
+  "H7_policy_bound_chain": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000375",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "af897ceff15c4bd7b1f0c449052aaaa46843e427f7e8162bcc730cbad13eced0",
+ "bundle": "https://clawx.click/evidence/e358c-governed-recovery-2026-11-26/",
+ "verifier_checks": "25/25",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Live study: the QaaS cluster was reachable at run time; the receipts are verifiable offline.",
+  "The cluster is cain-mr-03, operational but quarantined for customer anchoring; a study anchor, not a customer anchor or a safety claim.",
+  "The policy/keys are study-generated; real identity/KMS is not solved.",
+  "The per-lift anchor adds live latency; no SLA is claimed.",
+  "The production gate trusts the QaaS response; the study re-verifies every receipt offline.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

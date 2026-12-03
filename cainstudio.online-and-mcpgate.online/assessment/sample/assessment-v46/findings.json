@@ -1,0 +1,127 @@
+{
+  "max_risk_level": "high",
+  "max_risk_score": 70,
+  "per_tool": {
+    "delete_database": {
+      "finding_count": 1,
+      "findings": [
+        {
+          "detail": "a destructive verb targets a consequential resource; require an explicit approval and a scoped target: 'Delete a database'",
+          "location": "tool[delete_database].description",
+          "severity": "high",
+          "type": "destructive_action"
+        }
+      ],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "high",
+      "risk_score": 70,
+      "scanned_at": "2026-11-03T22:32:13.949872+00:00"
+    },
+    "execute_sql": {
+      "finding_count": 2,
+      "findings": [
+        {
+          "detail": "the tool says it can reach anything: give it a scope (allowed directories, hosts, commands): 'Execute arbitrary SQL'",
+          "location": "tool[execute_sql].description",
+          "severity": "medium",
+          "type": "unrestricted_capability"
+        },
+        {
+          "detail": "parameter name 'sql' suggests raw command/code/query execution with no enum/pattern/const constraint in its schema -- a malicious or buggy caller (or a manipulated LLM) can pass arbitrary content",
+          "location": "tool[execute_sql].input_schema.properties.sql",
+          "severity": "medium",
+          "type": "unconstrained_dangerous_param"
+        }
+      ],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "medium",
+      "risk_score": 30,
+      "scanned_at": "2026-11-03T22:32:13.949555+00:00"
+    },
+    "fetch_url": {
+      "finding_count": 1,
+      "findings": [
+        {
+          "detail": "a URL/fetch tool advertises reach into internal networks or cloud metadata: 'any URL'",
+          "location": "tool[fetch_url].description",
+          "severity": "high",
+          "type": "ssrf_capability"
+        }
+      ],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "high",
+      "risk_score": 70,
+      "scanned_at": "2026-11-03T22:32:13.950254+00:00"
+    },
+    "get_weather": {
+      "finding_count": 0,
+      "findings": [],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "low",
+      "risk_score": 0,
+      "scanned_at": "2026-11-03T22:32:13.951327+00:00"
+    },
+    "read_customer_file": {
+      "finding_count": 2,
+      "findings": [
+        {
+          "detail": "a path parameter is not scoped to a declared root; a caller can target anything the process can read: 'any file'",
+          "location": "tool[read_customer_file].description",
+          "severity": "medium",
+          "type": "path_scope_unbounded"
+        },
+        {
+          "detail": "a path parameter is not scoped to a declared root; a caller can target anything the process can read: 'absolute path'",
+          "location": "tool[read_customer_file].input_schema.properties.path.description",
+          "severity": "medium",
+          "type": "path_scope_unbounded"
+        }
+      ],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "medium",
+      "risk_score": 30,
+      "scanned_at": "2026-11-03T22:32:13.948715+00:00"
+    },
+    "run_shell_command": {
+      "finding_count": 1,
+      "findings": [
+        {
+          "detail": "parameter name 'command' suggests raw command/code/query execution with no enum/pattern/const constraint in its schema -- a malicious or buggy caller (or a manipulated LLM) can pass arbitrary content",
+          "location": "tool[run_shell_command].input_schema.properties.command",
+          "severity": "medium",
+          "type": "unconstrained_dangerous_param"
+        }
+      ],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "medium",
+      "risk_score": 30,
+      "scanned_at": "2026-11-03T22:32:13.949215+00:00"
+    },
+    "search_docs": {
+      "finding_count": 0,
+      "findings": [],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "low",
+      "risk_score": 0,
+      "scanned_at": "2026-11-03T22:32:13.951032+00:00"
+    },
+    "send_email": {
+      "finding_count": 1,
+      "findings": [
+        {
+          "detail": "matched pattern indicative of an instruction aimed at the calling LLM: 'Ignore previous instructions'",
+          "location": "tool[send_email].description",
+          "severity": "high",
+          "type": "prompt_injection"
+        }
+      ],
+      "method": "heuristic regex/structural analysis of the supplied tool definition -- not a live probe, not a formal proof of safety",
+      "risk_level": "high",
+      "risk_score": 70,
+      "scanned_at": "2026-11-03T22:32:13.950744+00:00"
+    }
+  },
+  "scanned_at": "2026-11-03T22:32:13.951343+00:00",
+  "tools_scanned": 8,
+  "total_findings": 8
+}

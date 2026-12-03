@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="/icon/cain-v5.svg"><link rel="icon" type="image/x-icon" sizes="any" href="/icon/cain-v5.ico"><link rel="icon" type="image/png" sizes="32x32" href="/icon/cain-v5-32.png"><link rel="apple-touch-icon" href="/icon/cain-v5-180.png">
+<title>CAIN-42 is an AGI–RSI superorganism · Frontier Lab</title><meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Live sandbox for the CAIN-42 trust gate and an in-browser verifier for the published Byzantine-consensus evidence. Decisions only: no code is ever returned.">
+<link rel="stylesheet" href="/frontier-lab.css">
+<meta property="og:title" content="CAIN-42 is an AGI–RSI superorganism · Frontier Lab">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Live sandbox for the CAIN-42 trust gate and an in-browser verifier for the published Byzantine-consensus evidence. Decisions only: no code is ever returned.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN-42 is an AGI–RSI superorganism · Frontier Lab">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Live sandbox for the CAIN-42 trust gate and an in-browser verifier for the published Byzantine-consensus evidence. Decisions only: no code is ever returned.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<header class="top"><h1>CAIN-42 Frontier Lab</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p class="lead">Play with the trust gate live, and verify the Byzantine-consensus evidence <b>in your own browser</b>. Nothing here has to be taken on trust.</p>
+<p class="honest"><b>Scope, stated plainly:</b> a same-operator sandbox on one host. The gate is the real gate running with throwaway keys, so <i>allowed</i> here means nothing outside the sandbox. You only ever receive decisions: no code, keys, paths or configuration. The Byzantine evidence comes from a test harness (4 processes, one host), not from the live cluster, whose own recorded probe verdict is on the <a href="/llms.txt">llms.txt</a> page.</p>
+<nav class="tabs" role="tablist"><button data-tab="gate" class="on">Gate sandbox</button><button data-tab="bft">Byzantine evidence</button><button data-tab="bundle">Bundle check</button><button data-tab="ai">For AI agents</button></nav></header>
+<main>
+<section id="tab-gate" class="tab on">
+<div class="grid">
+<div class="card"><h2>1. Sandbox</h2><p class="note">Fresh throwaway keys: <b>human</b> (root authority), <b>agent</b>, <b>sub</b>.</p>
+<div class="row"><button id="new">Create sandbox</button><label>Mode <select id="mode"><option value="shadow">shadow (record only)</option><option value="enforce">enforce (block)</option></select></label><button id="setmode" class="ghost">Apply</button></div>
+<p id="sbinfo" class="note">No sandbox yet.</p></div>
+<div class="card"><h2>2. Mint a capability</h2>
+<div class="row"><label>Audience (tool) <input id="m-aud" value="fs"></label><label>Resource <input id="m-res" value="files/*"></label></div>
+<div class="row"><label>Actions (comma) <input id="m-act" value="read_file"></label><label>TTL s <input id="m-ttl" type="number" value="300" min="1" max="900"></label></div>
+<div class="row"><label><input id="m-su" type="checkbox"> single-use</label><label><input id="m-pop" type="checkbox"> require proof-of-possession</label><button id="mint">Mint</button></div>
+<label>Capability chain (JSON list &mdash; edit it to tamper)<textarea id="chain" rows="9" spellcheck="false">[]</textarea></label>
+<div class="row"><button id="deleg" class="ghost">Delegate to &ldquo;sub&rdquo; (narrower)</button><button id="widen" class="ghost">Try to widen (should be refused)</button></div></div>
+<div class="card"><h2>3. Invoke</h2>
+<div class="row"><label>Agent <select id="i-agent"><option>agent</option><option>sub</option><option>mallory</option></select></label><label>Tool <input id="i-tool" value="fs"></label></div>
+<div class="row"><label>Action <input id="i-act" value="read_file"></label><label>Resource <input id="i-res" value="files/a"></label></div>
+<div class="row"><label>Session <input id="i-ses" value="S1"></label><label>Tenant <input id="i-ten" value="t1"></label></div>
+<label>Arguments (JSON) <input id="i-args" value='{"p": 1}'></label>
+<label>Proof-of-possession (JSON, optional) <input id="i-pop" placeholder='{"sig":"...","ts":0,"nonce":"..."}'></label>
+<label>Memory ids (comma, optional) <input id="i-mem"></label>
+<div class="row"><button id="eval">Evaluate</button><button id="sign" class="ghost">Sign invocation as the holder</button><button id="assess" class="ghost">World model only</button></div>
+<div id="result" class="result"></div></div>
+<div class="card"><h2>One-click attacks</h2><p class="note">Each runs against your sandbox. Switch to <b>enforce</b> to see them actually blocked.</p><div id="attacks" class="chips"></div><div id="steps"></div></div>
+<div class="card"><h2>Staged enforcement policy</h2><p class="note">Enforce only where you say, with a canary percentage and per-category blocking. Strictly validated.</p>
+<textarea aria-label="Policy JSON" id="policy" rows="8" spellcheck="false">{"default_mode": "shadow", "rules": [{"id": "destructive", "tool": "*", "mode": "enforce", "percent": 100, "block_on": ["world_model", "trajectory"]}]}</textarea><div class="row"><button id="applypol">Apply policy</button></div><pre id="polout" class="out"></pre></div>
+<div class="card"><h2>Memory never authorises</h2><div class="row"><label>Authority 0-3 <input id="mm-lvl" type="number" value="3" min="0" max="3"></label><label>Scopes <input id="mm-sc" value="read,write"></label><button id="mm-add">Add memory</button></div>
+<div class="row"><button id="mm-merge" class="ghost">Merge all (intersection)</button><button id="mm-rev" class="ghost">Revoke first</button></div><pre id="memout" class="out"></pre></div>
+<div class="card wide"><h2>Hash-chained decision log</h2><div class="row"><button id="getlog" class="ghost">Refresh</button></div><div id="logout"></div></div>
+</div></section>
+
+<section id="tab-bft" class="tab">
+<div class="card"><h2>Verify real Byzantine-consensus runs in your browser</h2>
+<p>Each run is 4 real OS processes with their own Ed25519 keys. Every node exported the raw signed messages it sent and received. This page re-checks every signature, quorum, the safety property and the Byzantine proofs <b>locally</b> using WebCrypto. Then try to break it.</p>
+<div class="row"><label>Run <select id="b-scn"></select></label><button id="b-load">Load &amp; verify</button><span id="b-support" class="note"></span></div>
+<div class="row"><span class="note">Tamper, then re-verify:</span>
+<button class="ghost tam" data-t="flip_signature">flip a signature byte</button><button class="ghost tam" data-t="divergent_commit">claim a different commit</button><button class="ghost tam" data-t="swap_pinned_key">swap a pinned key</button><button class="ghost tam" data-t="unbacked_commit">claim COMMITTED without a quorum</button><button class="ghost tam" data-t="flip_verdict">flip a reject to accept</button><button class="ghost tam" data-t="remove_equivocation">delete the equivocation evidence</button></div>
+<div id="b-out"></div>
+<details><summary>Verify your own evidence file (paste JSON)</summary><textarea aria-label="Evidence file JSON to verify" id="b-paste" rows="6" spellcheck="false"></textarea><div class="row"><button id="b-own" class="ghost">Verify pasted</button></div></details></div></section>
+
+<section id="tab-bundle" class="tab"><div class="card"><h2>Hash-check every published file, locally</h2>
+<p>Downloads the bundle manifest from this site and checks each file's SHA-256 in your browser. Cross-check other sites with the command below.</p>
+<div class="row"><button id="bd-run">Check all files</button></div><div id="bd-out"></div>
+<pre class="out">curl -s https://clawx.click/evidence/frontier/verify_frontier_bundle.py.txt &gt; verify.py &amp;&amp; python3 verify.py   # fetches all three sites and cross-checks them</pre>
+<p><a href="/evidence/frontier/manifest.json">manifest.json</a> &middot; <a href="/evidence/frontier/claims.json">claims.json</a> (incl. what is NOT claimed) &middot; <a href="/evidence/frontier/VALIDATION_GUIDE.txt">guide</a> &middot; <a href="/evidence/frontier/verify_frontier_bundle.py.txt">verifier</a> &middot; <a href="/evidence/frontier/verify_bft_evidence.py.txt">BFT verifier</a></p></div></section>
+
+<section id="tab-ai" class="tab"><div class="card"><h2>For AI agents and scripts</h2>
+<p>Everything above is a plain JSON API. Machine-readable description: <a href="/api/v1/frontier-lab/index.json">/api/v1/frontier-lab/index.json</a>.</p>
+<pre class="out">T=$(curl -s -X POST https://cainstudio.online/api/v1/frontier-lab/session | python3 -c "import sys,json;print(json.load(sys.stdin)['token'])")
+curl -s -X POST https://cainstudio.online/api/v1/frontier-lab/scenario/exfiltration -H 'content-type: application/json' -d "{\"token\":\"$T\"}"</pre>
+<p class="note">Limits: 30-minute sandboxes, 300 decisions each, rate-limited per client. Decisions only; no code is ever returned. See <a href="/llms.txt">llms.txt</a> for the evidence index.</p></div></section>
+</main>
+<script src="/frontier-lab-verify.js"></script><script src="/frontier-lab.js"></script>
+</body></html>

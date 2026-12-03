@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.e344p.snapshot.v1",
+ "evolution": "E344-P",
+ "parent_evolution": "E343-G",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T03:42:30Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "xparity": {
+   "matched": 8,
+   "cells": 8,
+   "executed_total": 904,
+   "duplicate_permits": 0,
+   "nonce_delta_ok": 8
+  },
+  "xreplay": {
+   "refused": 8,
+   "cells": 8,
+   "accepted": 0,
+   "typed": 8,
+   "nonce_delta_total": 0
+  },
+  "xkill": {
+   "killed": 8,
+   "cells": 8,
+   "post_fence_total": 135,
+   "claims": 0,
+   "still_authorized": 0,
+   "nonce_delta_ok": 8
+  },
+  "xbudget": {
+   "over_cap": 0,
+   "claims": 0,
+   "both_fail_closed": 8,
+   "typed_both": 8,
+   "executed_total": 449,
+   "cap_total": 449,
+   "nonce_delta_ok": 8,
+   "cells": 8
+  },
+  "ledger": {
+   "duplicates": 0,
+   "all_deltas_ok": true,
+   "consumed_total": 1536
+  }
+ },
+ "replication": {
+  "xparity": 4,
+  "xreplay": 4,
+  "xkill": 4,
+  "xbudget_claims": 0
+ },
+ "hypotheses": {
+  "H1_cross_process_parity": "SUPPORTED",
+  "H2_cross_process_replay_refused": "SUPPORTED",
+  "H3_cross_process_kill_zero_post_fence": "NOT_SUPPORTED",
+  "H4_shared_budget_fails_closed": "SUPPORTED",
+  "H5_shared_ledger_integrity": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "production_change": "opt-in shared JIT replay store; default unchanged",
+ "seal": "OMEGA-000000334",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9e4025acf74c51039b830d3afc8299772a5da80a0fffd84aa62c2f85d603fc52",
+ "bundle": "https://clawx.click/evidence/e344p-cross-process-2026-11-26/",
+ "verifier_checks": "34/34",
+ "tamper": "22/22 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256, and the production interceptor/JIT issuer are the hardened paths measured here.",
+  "Two OS processes on one host share SQLite ledgers; this is not a multi-host or network boundary, and SQLite is single-writer (WAL) rather than a distributed store.",
+  "The shared JIT replay store is opt-in (CAIN_JIT_NONCE_DB); default in-process behaviour is unchanged.",
+  "Tokens are signed with a study-provided shared HMAC key so the second process can verify the first process's signature; key management is not solved.",
+  "The kill supervisor is a separate OS process on the same host; the quarantine store is already shared.",
+  "The budget slot is claimed before the action, so a refused action can consume a slot; the headline counts executed reads, and the slot total never exceeds the cap.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Containment is eventually consistent across processes: the supervisor's quarantine was visible immediately in 5/8 cells and lagged in 3/8 (6, 55 and 74 post-fence reads; 135 total). The long-lived worker's cached containment view updated after the pipeline had already finished. A per-read shared epoch check or push revocation is the next step."
+ ]
+}

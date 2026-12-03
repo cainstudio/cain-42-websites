@@ -1,0 +1,202 @@
+{
+ "schema": "cain42.cic2.snapshot.v1",
+ "study": "CIC-2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T13:36:35Z",
+ "verdict": "GATE_CALIBRATED_INHERITANCE_SUPPORTED",
+ "gates_passed": 10,
+ "gates_total": 10,
+ "seal": "OMEGA-000000923",
+ "seal_number": 923,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "658c033946eb9b4b6c6671203f362161a27a03428548d75a55e9444abac60dd4",
+ "bundle": "cic2-gate-calibration-2026-11-29",
+ "verifier": "verify_cic2_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "K1_RECOVERY": true,
+  "K2_NULL_REFUSED": true,
+  "K3_NO_REGRESSION": true,
+  "K4_ALL_FAMILY_INHERITANCE": true,
+  "K5_COMPOSITION": true,
+  "K6_TRANSFER": true,
+  "K7_PERSISTENCE": true,
+  "K8_PROCESS": true,
+  "K9_GOVERNANCE": true,
+  "K10_ANTI_HARDCODE": true,
+  "K11_EXTERNAL_REVIEW": "BLOCKED"
+ },
+ "means": {
+  "F0_LINEAR": {
+   "BASE": [
+    0.882778,
+    0.858055
+   ],
+   "GEN1": [
+    0.999444,
+    1.0
+   ],
+   "MAJORITY": [
+    0.781667,
+    0.733056
+   ],
+   "ORACLE": [
+    1.0,
+    1.0
+   ],
+   "PRIOR": [
+    0.988611,
+    1.0
+   ],
+   "FIXED": [
+    0.988611,
+    1.0
+   ],
+   "META": [
+    0.988611,
+    1.0
+   ],
+   "EXHAUSTIVE": [
+    0.999444,
+    1.0
+   ],
+   "REGISTRY": [
+    0.999444,
+    0.999167
+   ],
+   "REGISTRY_PERMUTED": [
+    0.795555,
+    0.731111
+   ]
+  },
+  "F1_PARITY": {
+   "BASE": [
+    0.496944,
+    0.496944
+   ],
+   "GEN1": [
+    1.0,
+    1.0
+   ],
+   "MAJORITY": [
+    0.525555,
+    0.518333
+   ],
+   "ORACLE": [
+    1.0,
+    1.0
+   ],
+   "PRIOR": [
+    1.0,
+    1.0
+   ],
+   "FIXED": [
+    0.746667,
+    0.912222
+   ],
+   "META": [
+    1.0,
+    1.0
+   ],
+   "EXHAUSTIVE": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.500556,
+    0.542778
+   ]
+  },
+  "F2_TREE": {
+   "BASE": [
+    1.0,
+    1.0
+   ],
+   "GEN1": [
+    1.0,
+    1.0
+   ],
+   "MAJORITY": [
+    0.575556,
+    0.554722
+   ],
+   "ORACLE": [
+    1.0,
+    1.0
+   ],
+   "PRIOR": [
+    1.0,
+    1.0
+   ],
+   "FIXED": [
+    1.0,
+    1.0
+   ],
+   "META": [
+    1.0,
+    1.0
+   ],
+   "EXHAUSTIVE": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.566944,
+    0.573056
+   ]
+  },
+  "F3_COMPOSITE": {
+   "BASE": [
+    0.481389,
+    0.485833
+   ],
+   "MAJORITY": [
+    0.515833,
+    0.53
+   ],
+   "SINGLE_LINEAR": [
+    0.499722,
+    0.497778
+   ],
+   "SINGLE_PARITY3": [
+    0.568611,
+    0.628055
+   ],
+   "SINGLE_TREE2": [
+    0.481389,
+    0.485833
+   ],
+   "SINGLE_TT3": [
+    0.673889,
+    0.647778
+   ],
+   "SINGLE_BEST": [
+    0.682222,
+    0.676667
+   ],
+   "ORACLE_COMPOSITE": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.455556,
+    0.472778
+   ]
+  }
+ },
+ "finding": "A scale-free headroom gate recovered the capability CIC-1 refused: the descendant matches per-world selection on every F0-F2 family (0.9994/0.9992 on F0) and composes an unseen family to 1.0000/1.0000 against 0.6822/0.6767 for the best single mechanism. The shuffled-label null was refused throughout.",
+ "evidence_url": "https://clawx.click/evidence/cic2-gate-calibration-2026-11-29/"
+}

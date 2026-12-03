@@ -1,0 +1,73 @@
+{
+ "ablations": {
+  "a": {
+   "drop_d4": [
+    "d2"
+   ],
+   "drop_d8": [
+    "d2",
+    "d4"
+   ],
+   "drop_mix6": [
+    "d2",
+    "d4",
+    "d8",
+    "d12"
+   ]
+  },
+  "b": {
+   "drop_d4": [
+    "d2"
+   ],
+   "drop_d8": [
+    "d2",
+    "d4"
+   ],
+   "drop_mix6": [
+    "d2",
+    "d4",
+    "d8",
+    "d12"
+   ]
+  }
+ },
+ "chain": [
+  [
+   "d2",
+   "d4",
+   "d8",
+   "d12",
+   "mix6",
+   "mix12"
+  ],
+  [
+   "d2",
+   "d4",
+   "d8",
+   "d12",
+   "mix6",
+   "mix12"
+  ]
+ ],
+ "hypotheses": {
+  "H1_chain": true,
+  "H2_causal": true
+ },
+ "limitations": [
+  "constructed chain family",
+  "proof-step model, not wall clock",
+  "0 model calls",
+  "no external reviewer",
+  "unsealed bundle"
+ ],
+ "merkle_root": "5bf493b1094e9c729c67fd409f86fffd799eaa31ba4d40043dd947b2c4f07624",
+ "schema": "cain42.ilp5.snapshot.v1",
+ "sealed": false,
+ "solved": {
+  "a": 72,
+  "b": 72
+ },
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "ILP-5",
+ "verdict": "ILP5_LOOP_SUPPORTED"
+}

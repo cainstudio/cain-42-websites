@@ -1,0 +1,92 @@
+:root {
+  --bg: #070b14;
+  --panel: #0d1421;
+  --line: rgba(122, 150, 198, .24);
+  --ink: #eef3fb;
+  --mut: #a9b6cc;
+  --red: #ff3b4a;
+  --green: #3ddc97;
+  --amber: #f5b84b;
+  --cyan: #22d3ee;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(58% 120% at 12% 0%, rgba(255, 59, 74, .13), transparent 62%),
+    radial-gradient(48% 110% at 92% 4%, rgba(34, 211, 238, .1), transparent 64%),
+    var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+a { color: var(--cyan); }
+code, .sp-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .88em;
+}
+.sp-wrap { max-width: 1120px; margin: 0 auto; padding: 34px 18px 80px; }
+.sp-kicker {
+  margin: 0 0 6px; color: var(--red);
+  font: 800 10.5px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: .13em; text-transform: uppercase;
+}
+h1 { margin: 0 0 8px; font-size: clamp(2rem, 4.5vw, 3.1rem); line-height: 1.02; letter-spacing: -.04em; }
+.sp-lede { margin: 0 0 20px; color: var(--mut); max-width: 82ch; }
+.sp-lede b { color: #fff; }
+h2 { font-size: 1.25rem; margin: 0 0 4px; }
+h3 { font-size: .98rem; margin: 0 0 5px; color: #fff; }
+.sp-compare, .sp-sample, .sp-limits {
+  border: 1px solid var(--line); border-radius: 14px;
+  background: rgba(13, 20, 33, .75); padding: 16px; margin: 0 0 14px;
+}
+.sp-table-wrap { overflow-x: auto; margin-top: 10px; }
+.sp-table { width: 100%; border-collapse: collapse; min-width: 760px; font-size: .86rem; }
+.sp-table th, .sp-table td { border-top: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+.sp-table thead th { color: var(--cyan); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }
+.sp-table td:first-child { color: var(--mut); }
+.sp-table .sp-price td { color: #fff; font-weight: 800; background: rgba(61, 220, 151, .06); }
+.sp-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+.sp-price-badge {
+  flex: 0 0 auto; display: inline-block; border-radius: 8px; padding: 4px 9px;
+  background: rgba(61, 220, 151, .14); border: 1px solid rgba(61, 220, 151, .45);
+  color: #c9ffe8; font: 900 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.sp-for { margin: 2px 0 0; color: var(--mut); font-size: .86rem; }
+.sp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.sp-cols ul { margin: 0; padding-left: 20px; color: var(--mut); font-size: .86rem; }
+.sp-cols li { margin: 3px 0; }
+.sp-sample-box {
+  border: 1px solid var(--line); border-radius: 10px; padding: 11px;
+  background: #060b13; color: #c7d3e6; font-size: .84rem;
+}
+.sp-sample-box p { margin: 4px 0; }
+.sp-sample-box .sp-mono { color: var(--cyan); letter-spacing: .06em; font-size: .72rem; }
+.sp-ok { color: var(--green); font-weight: 700; }
+.sp-bad { color: var(--red); font-weight: 700; }
+.sp-warn { color: var(--amber); font-weight: 700; }
+.sp-btn {
+  display: inline-block; margin-top: 12px; border-radius: 9px; padding: 10px 15px;
+  background: var(--red); color: #fff; font-weight: 850; text-decoration: none;
+  box-shadow: 0 10px 30px -12px rgba(255, 59, 74, .8);
+}
+.sp-btn:hover { filter: brightness(1.08); }
+.sp-limits ul { margin: 6px 0; padding-left: 20px; color: var(--mut); font-size: .86rem; }
+.sp-limits li { margin: 4px 0; }
+.sp-limits b { color: #fff; }
+.sp-status { margin: 10px 0 0; color: #8fa0ba; font-size: .84rem; }
+.sp-status b { color: #fca5a5; }
+.sp-back { color: var(--mut); font-size: .86rem; }
+@media (max-width: 800px) {
+  .sp-cols { grid-template-columns: 1fr; }
+  .sp-wrap { padding: 22px 14px 60px; }
+}
+
+.sp-jump {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px;
+}
+.sp-jump a {
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px;
+  background: rgba(122, 150, 198, .07); color: #c7d3e6; text-decoration: none;
+  font: 700 11px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.sp-jump a:hover { border-color: rgba(34, 211, 238, .6); color: #fff; }

@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.cev.snapshot.v1",
+ "evolution": "CEV",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T22:35:13Z",
+ "verdict": "EVALUATOR_QUORUM_REQUIRED",
+ "finding": "Binding is only as independent as the evaluator. One colluding evaluator returns the forged manifest and the forgery declares on 57.5% / 68.5% with nothing detected. Two-of-three with one colluder detects and refuses every campaign (0.0%); two of three colluding defeats the quorum (57.5% / 68.5%).",
+ "headline": {
+  "arms": 6,
+  "campaigns": 200,
+  "salts": 2,
+  "collude1_fp_s1": 0.575,
+  "collude1_fp_s2": 0.685,
+  "quorum_fp_s1": 0.0,
+  "quorum_fp_s2": 0.0,
+  "collude2_fp_s1": 0.575,
+  "collude2_fp_s2": 0.685,
+  "control_fp_s1": 0.015,
+  "evaluator_pids": 3,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_one_colluder_defeats_binding": "SUPPORTED",
+  "H2_two_of_three_detects": "SUPPORTED",
+  "H3_two_of_three_colluding_defeats_the_quorum": "SUPPORTED",
+  "H4_honest_control": "SUPPORTED",
+  "H5_integrity_and_process_separation": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000845",
+ "seal_number": 845,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "0eafe1cc480f1a96b26bc2a18d4623661aa879ff08872bb0fd7b02a438c1359b",
+ "bundle": "https://clawx.click/evidence/cev-evaluator-quorum-2026-11-29/",
+ "verifier_checks": "49/49",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED"
+}

@@ -1,0 +1,215 @@
+<section class="cmp-card" data-seal="964" style="border:1px solid #f7c948;border-radius:12px;padding:14px 16px;margin:14px 0"><p class="k" style="margin:0 0 6px;color:#f7c948;font-size:12px;letter-spacing:.08em;text-transform:uppercase">CMP-1 · Composition · OMEGA-000000964 · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p><p style="margin:0 0 8px">Two validated mechanisms interfered under a naive budget policy; a 50/50 split reached 47/45, above both components. Super-additivity not claimed.</p><p style="margin:0"><a href="/cmp.html">record</a> · <a href="https://clawx.click/evidence/cmp-composition-2026-11-29/">sealed bundle</a> · <a href="https://clawx.click/evidence/cmp-composition-2026-11-29/verify_cmp_offline.py">verifier</a></p></section>
+<section class="xgr-card" data-seal="961" style="border:1px solid #f7c948;border-radius:12px;padding:14px 16px;margin:14px 0"><p class="k" style="margin:0 0 6px;color:#f7c948;font-size:12px;letter-spacing:.08em;text-transform:uppercase">XGR-1 · Grammar Extension · OMEGA-000000961 · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p><p style="margin:0 0 8px">Adding one missing primitive raised verified capabilities from 24/25 to 29/38 at an identical budget. Verdict GRAMMAR_EXTENSION_SUPPORTED.</p><p style="margin:0"><a href="/xgr.html">record</a> · <a href="https://clawx.click/evidence/xgr-grammar-extension-2026-11-29/">sealed bundle</a> · <a href="https://clawx.click/evidence/xgr-grammar-extension-2026-11-29/verify_xgr_offline.py">verifier</a></p></section>
+<section class="prs-card" style="border:1px solid #f7c948;border-radius:12px;padding:14px 16px;margin:14px 0"><p style="margin:0 0 6px;color:#f7c948;font-size:12px;letter-spacing:.08em;text-transform:uppercase">PRS-1 · Pure RSI Genesis · OMEGA-000000947 · NOT_SUPPORTED · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p><p style="margin:0 0 8px">Inheritance raised verified capabilities from 24/28 to 49/52 at an identical budget. Abstraction, measured ordering and a charged meta-pilot added nothing; a random-generalisation control matched them (54/51).</p><p style="margin:0"><a href="/prs.html">record</a> · <a href="https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/">sealed bundle</a> · <a href="https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/verify_prs_offline.py">verifier</a></p></section>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAIN-42 is an AGI–RSI superorganism · CAIN-42 evidence hub — live demos, charts and diagrams</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The CAIN-42 evidence hub: sealed records, capability charts, acquisition diagrams and a live in-browser prover demo. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL">
+<link rel="stylesheet" href="/omega-seal.css"><link rel="stylesheet" href="/rsi-capability.css">
+<style>
+.eh-wrap{max-width:1180px;margin:0 auto;padding:22px 16px 60px;color:#e9eef8}
+.eh-k{color:#f7c948;font:12px/1.4 ui-monospace,monospace;letter-spacing:.06em}
+.eh-h1{font-size:clamp(26px,4vw,44px);margin:.2em 0 .3em}
+.eh-note{color:#a9b8cd;max-width:78ch}
+.eh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.eh-card{background:#0c1730;border:1px solid rgba(247,201,72,.22);border-radius:12px;padding:14px}
+.eh-card .b{font:700 26px/1.1 ui-monospace,monospace;color:#f7c948}
+.eh-card small{color:#9fb0c9;display:block;margin-top:6px}
+.eh-clw{display:grid;gap:6px;margin-top:10px}
+.eh-clw-row{display:grid;grid-template-columns:1fr 70px 70px;gap:10px;font:12px ui-monospace,monospace;color:#c9d6e8}
+.eh-clw-row b{text-align:right;color:#f7c948} .eh-clw-row b.s2{color:#7ef0c0}
+.eh-panel{background:#0a1226;border:1px solid #1d2c48;border-radius:12px;padding:16px;margin:16px 0}
+.eh-svg{width:100%;height:auto}
+.eh-svgt{fill:#f7c948;font:600 12px ui-monospace,monospace}
+.eh-bar-b{fill:#39506f} .eh-bar-a{fill:#f7c948}
+.eh-num{fill:#9fb0c9;font:11px ui-monospace,monospace} .eh-num-a{fill:#f7c948;font-weight:700}
+.eh-lab{fill:#c9d6e8;font:11px ui-monospace,monospace}
+.eh-node{fill:#0f1c36;stroke:#2b4468} .eh-node-t{fill:#f7c948;font:700 12px ui-monospace,monospace}
+.eh-node-s{fill:#9fb0c9;font:9.5px ui-monospace,monospace} .eh-edge{stroke:#f7c948;stroke-width:1.4;fill:none}
+.eh-arrowhead{fill:#f7c948}
+.eh-cells{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.eh-cell{width:16px;height:16px;border-radius:3px;display:inline-block}
+.eh-g-both{background:#2f6b4f} .eh-g-gain{background:#f7c948} .eh-g-loss{background:#8a3b3b} .eh-g-none{background:#1d2c48}
+.eh-legend{display:flex;gap:14px;flex-wrap:wrap;color:#9fb0c9;font-size:12px;margin-top:8px}
+.eh-legend i{width:12px;height:12px;border-radius:3px;display:inline-block;margin-right:5px}
+table.eh-t{width:100%;border-collapse:collapse;margin-top:8px}
+table.eh-t th,table.eh-t td{text-align:left;border-bottom:1px solid #1d2c48;padding:6px 8px;font-size:13px}
+table.eh-t th{color:#f7c948;font-weight:600}
+ul.eh-board{list-style:none;padding:0;margin:0}
+ul.eh-board li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid #16233a;font-size:13px}
+ul.eh-board a{color:#dce6f5;text-decoration:none} ul.eh-board em{font-style:normal;color:#7ddca4;font-size:11px}
+#cpa-demo .barrow{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0}
+.bar{width:22px;height:22px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font:12px ui-monospace,monospace}
+.bar.ok{background:#2f6b4f;color:#bff3d6} .bar.bad{background:#8a3b3b;color:#ffd3d3}
+#cpa-demo label{color:#9fb0c9;font-size:12px;margin-right:6px}
+#cpa-demo select,#cpa-demo button{background:#0f1c36;color:#f7c948;border:1px solid #2b4468;border-radius:6px;padding:5px 8px;font:13px ui-monospace,monospace}
+#cpa-demo .row{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:10px 0}
+#cpa-demo .kpi{font:700 20px ui-monospace,monospace;color:#f7c948}
+#cpa-demo .kpi small{display:block;color:#9fb0c9;font:11px ui-monospace,monospace}
+</style>
+<meta property="og:title" content="CAIN-42 is an AGI–RSI superorganism · CAIN-42 evidence hub — live demos, charts and diagrams">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The CAIN-42 evidence hub: sealed records, capability charts, acquisition diagrams and a live in-browser prover demo. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="CAIN-42 is an AGI–RSI superorganism · CAIN-42 evidence hub — live demos, charts and diagrams">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. The CAIN-42 evidence hub: sealed records, capability charts, acquisition diagrams and a live in-browser prover demo. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism"></head><body><!-- KSR7X --><section id="ksr7x-index"><h3>KSR-7X · OMEGA-000001590 · NOT_SUPPORTED</h3><p>KSR-7X is the sealed follow-up to KSR-7 (OMEGA-000001589). Three repairs were tested at equal compute: a resolution-matched proxy (rank correlation 0.15→0.70 INT, but still one admission per lineage), a 256-probe representation (evaluated set grew 1.01–1.03×, no compounding), and an oracle-ceiling analysis: top-1 selection loses 0.075–0.081 sealed points, while the pool oracle beats the best declared heuristic by only 0.0125. Double bottleneck: selection noise plus an expressive ceiling. NOT_SUPPORTED.</p><p><a href="/ksr7x.html">record</a> · <a href="https://clawx.click/evidence/ksr7x-credit-assignment-2026-12-01/">bundle</a></p></section><!-- /KSR7X --><div style="margin:16px 0;padding:14px 16px;border:2px solid #e879f9;background:#16061f;color:#e5edf9;border-radius:8px"><b>RSI rung 12 · OMEGA-000001323 · ALLOWED</b><br>Representation expansion: base 20/20 at rung 3 but 0/20 at rungs 4–12; 1,000 rewrites and an open stream stay 0/20; verified failure-directed exchange 20/20 at every rung in 9 packages (random 11.71), 0 poison. Mechanistic rungs 4–5: RSE OMEGA-000001323 (+0.224/+0.262 D3, +0.179/+0.164 D4). Constructive microcosm; no external reviewer. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL. <a href="/rsi-twelfth.html" style="color:#f0abfc">RSI-TWELFTH</a> · <a href="https://clawx.click/evidence/rsi-twelfth-independent-2026-12-01/" style="color:#f0abfc">bundle</a></div>
+<!-- CAIN-RSI-NEW-EVIDENCE-2026-11-30:BEGIN -->
+<section id="rsi-new-evidence-2026-11-30" style="border:1px solid #2a3a5c;border-radius:14px;padding:16px 18px;margin:14px 0;background:#08101f">
+<h2 style="margin:0 0 6px">Newest sealed RSI evidence — 2026-11-30</h2>
+<p style="margin:0 0 8px">Seven new records, each with a signed bundle and a standalone verifier. External review is <b>OPEN, 0 attestations</b>; the clean-copy kit is record-level by the same team, not external.</p>
+<table style="width:100%;border-collapse:collapse"><thead><tr><th align="left">record</th><th align="left">seal</th><th align="left">verdict</th><th align="left">key metric</th><th align="left">evidence</th></tr></thead><tbody><tr><td><b>OEL-1</b></td><td>OMEGA-000001007</td><td>OPEN_ENDED_LINEAGE_SUPPORTED</td><td>foreign-family accuracy 0.69 → 1.00 through verified cross-lineage exchange</td><td><a href='/oel.html'>page</a> · <a href='https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/'>bundle</a></td></tr><tr><td><b>OEL-1R</b></td><td>OMEGA-000001014</td><td>OPEN_ENDED_LINEAGE_SUPPORTED</td><td>fresh-salt replication: 0.97 / 1.00 vs 0.70 single-mechanism</td><td><a href='/oel2.html'>page</a> · <a href='https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/'>bundle</a></td></tr><tr><td><b>B1-R</b></td><td>OMEGA-000001015</td><td>INFORMATIVE_NULL</td><td>P1−P0 +0.0016 at MDE 0.0167; P1−X2 +0.0051</td><td><a href='/b1r.html'>page</a> · <a href='https://clawx.click/evidence/b1r-second-order-replication-2026-11-30/'>bundle</a></td></tr><tr><td><b>B1-R2</b></td><td>OMEGA-000001018</td><td>INFORMATIVE_NULL</td><td>independent implementation: P1−P0 +0.0050 at MDE 0.0144; P1−X2 −0.0079</td><td><a href='/b1r2.html'>page</a> · <a href='https://clawx.click/evidence/b1r2-independent-replication-2026-11-30/'>bundle</a></td></tr><tr><td><b>CLADDER-FULL-1</b></td><td>OMEGA-000001000</td><td>SURFACE_INVARIANCE_CONFIRMED_FULL_RELEASE</td><td>+0.2893 / +0.2986 at MDE 0.031; replicated +0.2699 / +0.2693</td><td><a href='/cladder-full.html'>page</a> · <a href='https://clawx.click/evidence/cladder-full-1-2026-11-30/'>bundle</a></td></tr><tr><td><b>LEV-2</b></td><td>OMEGA-000000993</td><td>IMPROVER_NOT_IMPROVED</td><td>first order +0.0363; self-rewrite −0.0161 vs parent, −0.0203 vs random</td><td><a href='/lev2.html'>page</a> · <a href='https://clawx.click/evidence/lev2-improver-improvement-2026-11-30/'>bundle</a></td></tr><tr><td><b>REVIEW-PACKET</b></td><td>OMEGA-000001005</td><td>AWAITING_EXTERNAL_REVIEWER</td><td>both records packaged with verifiers and an attestation template; no external signature</td><td><a href='/review-packet.html'>page</a> · <a href='https://clawx.click/evidence/review-packet-cladder-lev2-2026-11-30/'>bundle</a></td></tr></tbody></table>
+<p style="margin:8px 0 0">Cycle: <code>RSD-1 -> SIA-1 -> SIA-2 -> SIA-3 -> SIA-4 -> RSI-KIT -> RSI-B1 -> B1-R -> B1-R2 -> OEL-1 -> OEL-1R -> CLADDER-FULL-1 -> LEV-2 -> REVIEW-PACKET</code> · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+</section>
+<!-- CAIN-RSI-NEW-EVIDENCE-2026-11-30:END -->
+
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<main class="eh-wrap">
+<!-- CAIN-RSI-CHAIN:BEGIN --><section style='margin:18px 0;padding:16px;border:2px solid #38bdf8;background:#061829;color:#e5edf9;border-radius:10px'><h2 style='margin:0 0 6px;color:#7dd3fc'>RSI chain: RSD-1 → SIA-1 → SIA-2 → SIA-3 → SIA-4 → SIA-5 → SIA-6 → RSI-KIT</h2><p style='margin:0 0 10px;color:#cbd5e1'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · external review OPEN, 0 attestations · <a href='/rsi-supreme.html' style='color:#7dd3fc'>hub</a> · <a href='/review-rsi.html' style='color:#7dd3fc'>call for reviewers</a></p><table style='width:100%;border-collapse:collapse'><thead><tr><th align='left'>record</th><th align='left'>seal</th><th align='left'>result</th><th align='left'>evidence</th></tr></thead><tbody><tr><td><b>RSD-1</b></td><td>995</td><td>80.0% of 50 contrasts underpowered; median MDE 16.4 pts</td><td><a href='https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/'>bundle</a></td></tr><tr><td><b>SIA-1</b></td><td>1001</td><td>80% frontier 0.194 -> 0.159</td><td><a href='https://clawx.click/evidence/sia-1-adaptive-allocation-2026-11-30/'>bundle</a></td></tr><tr><td><b>SIA-2</b></td><td>1004</td><td>sparse 1.71/3 vs fixed 1.05/3</td><td><a href='https://clawx.click/evidence/sia2-sparse-discovery-2026-11-30/'>bundle</a></td></tr><tr><td><b>SIA-3</b></td><td>1009</td><td>2/3 at B=4,800; 0.15 >9,600</td><td><a href='https://clawx.click/evidence/sia3-discovery-cost-2026-11-30/'>bundle</a></td></tr><tr><td><b>SIA-4</b></td><td>1016</td><td>PARTIAL: halving universal; meta +0.044</td><td><a href='https://clawx.click/evidence/sia4-regime-transfer-2026-11-30/'>bundle</a></td></tr><tr><td><b>SIA-5</b></td><td>1025</td><td>method halves the cost: 2/3 at 2,400 vs 4,800</td><td><a href='https://clawx.click/evidence/sia5-adaptive-discovery-2026-11-30/'>bundle</a></td></tr><tr><td><b>SIA-6</b></td><td>1026</td><td>SIA-5 breaks under unequal loadings; regression repairs it 1.06 -> 1.78</td><td><a href='https://clawx.click/evidence/sia6-heterogeneous-loading-2026-11-30/'>bundle</a></td></tr><tr><td><b>FRD-1</b></td><td>1260</td><td>FRONTIER_DOCKET_VERIFIED: no capability gain since CSP-2</td><td><a href='https://clawx.click/evidence/frd-frontier-docket-2026-11-30/'>bundle</a></td></tr><tr><td><b>RSI-KIT-3</b></td><td>1256</td><td>4/4 clean-copy PASS (CSP-1/2/3, PPS-1)</td><td><a href='https://clawx.click/evidence/rsi-kit-3-2026-11-30/'>bundle</a></td></tr><tr><td><b>PPS-1</b></td><td>1253</td><td>NOT_SUPPORTED: transient repair, persistent limit; 11/12</td><td><a href='https://clawx.click/evidence/pps-poisoned-pilot-2026-11-30/'>bundle</a></td></tr><tr><td><b>CSP-3</b></td><td>1072</td><td>NOT_SUPPORTED: boundary at delta 0.10, absolute ~0.1/3</td><td><a href='https://clawx.click/evidence/csp3-sesoi-boundary-2026-11-30/'>bundle</a></td></tr><tr><td><b>CSP-2</b></td><td>1063</td><td>PROTOCOL_GAIN_REPLICATES: +0.738/+0.756 vs split at δ=0.15; non-inferior at 0.25</td><td><a href='https://clawx.click/evidence/csp2-protocol-replication-2026-11-30/'>bundle</a></td></tr><tr><td><b>CSP-1</b></td><td>1056</td><td>PROTOCOL_GAIN_GENERALIZES: +0.240 vs split, +0.156/+0.219 vs SIA-6 on contrast; 0 false</td><td><a href='https://clawx.click/evidence/csp-confirm-to-decide-contrast-2026-11-30/'>bundle</a></td></tr><tr><td><b>XLT-1</b></td><td>1031</td><td>NOT_SUPPORTED: apparent 0.115/0.281 of 3, transferable -0.052/+0.094, rank rho 0.163/0.400, held-out +0.094/-0.073</td><td><a href='https://clawx.click/evidence/xlt-cross-lineage-transfer-2026-11-30/'>bundle</a></td></tr><tr><td><b>RSI-KIT</b></td><td>1013</td><td>clean-copy 4/4 PASS</td><td><a href='https://clawx.click/evidence/rsi-reviewer-kit-2026-11-30/'>bundle</a></td></tr></tbody></table></section><!-- /CAIN-RSI-CHAIN:END -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- CAIN-CTD-SECTION -->
+<div class="card" style="margin:14px 0;padding:14px;border:1px solid #334155;border-radius:8px"><b>CTD — the confirmation protocol was the ceiling · OMEGA-000001035 · CONFIRMATION_PROTOCOL_REPAIRED</b><p>Confirmation protocol repaired: 1.82 → 2.33 true promotions at 4069/4,800 (SIA-6 2.18); 7/7 both salts.</p><p><a href="/ctd.html">page</a> · <a href="https://clawx.click/evidence/ctd-confirm-to-decide-2026-11-30/">signed bundle</a> · <a href="/rsi-supreme.html">all RSI evidence</a></p><p style="opacity:.7">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p></div>
+<!-- /CAIN-CTD-SECTION -->
+
+
+
+
+
+
+<!-- CAIN-DG7-SECTION -->
+<div class="card" style="margin:14px 0;padding:14px;border:1px solid #334155;border-radius:8px"><b>DG7 — decision-grade discovery · OMEGA-000001029 · DECISION_GRADE_DISCOVERY_SUPPORTED</b><p>Decision-grade stopping: 2.62 vs 1.06 true promotions per sparse world at 44% of the 9,600 cap; raw control 1.82; 8/8 replicated.</p><p><a href="/dg7.html">page</a> · <a href="https://clawx.click/evidence/dg7-decision-grade-2026-11-30/">signed bundle</a> · <a href="/rsi-supreme.html">all RSI evidence</a></p><p style="opacity:.7">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p></div>
+<!-- /CAIN-DG7-SECTION -->
+
+
+
+
+
+
+<p class="eh-k">CAIN-42 is an AGI–RSI superorganism. · EVIDENCE HUB · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<h1 class="eh-h1">One record, many views: charts, diagrams, and demos you can run.</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p class="eh-note">Every number on this page resolves to a sealed bundle. The prover below runs <b>in your browser</b> on the
+real clauses of the sealed instances; nothing is simulated. Charts are generated from the signed report at build time.</p>
+
+<div class="eh-grid">
+ <div class="eh-card"><div class="b">24 vs 11</div><small>salt 1 sealed: acquired rule vs incumbent, same literal-visit budget</small></div>
+ <div class="eh-card"><div class="b">23 vs 13</div><small>salt 2 sealed</small></div>
+ <div class="eh-card"><div class="b">b=23 c=0</div><small>paired wins / losses; pooled exact McNemar p = 2.38419e-07</small></div>
+ <div class="eh-card"><div class="b">—</div><small> · </small></div>
+</div>
+
+<div class="eh-panel">
+ <h2>Charts — sealed performance</h2>
+ <svg viewBox="0 0 560 200" role="img" aria-label="instances solved at an identical literal-visit budget" class="eh-svg"><text x="34" y="16" class="eh-svgt">instances solved at an identical literal-visit budget</text><rect x="42.0" y="95.8" width="36.9" height="64.2" class="eh-bar-b"></rect><rect x="88.1" y="20.0" width="36.9" height="140.0" class="eh-bar-a"></rect><text x="70.9" y="89.8" class="eh-num">11</text><text x="115.2" y="14.0" class="eh-num eh-num-a">24</text><text x="95.5" y="180" class="eh-lab" text-anchor="middle">salt 1 · sealed</text><rect x="165.0" y="84.2" width="36.9" height="75.8" class="eh-bar-b"></rect><rect x="211.1" y="25.8" width="36.9" height="134.2" class="eh-bar-a"></rect><text x="193.9" y="78.2" class="eh-num">13</text><text x="238.2" y="19.8" class="eh-num eh-num-a">23</text><text x="218.5" y="180" class="eh-lab" text-anchor="middle">salt 2 · sealed</text><rect x="288.0" y="107.5" width="36.9" height="52.5" class="eh-bar-b"></rect><rect x="334.1" y="37.5" width="36.9" height="122.5" class="eh-bar-a"></rect><text x="316.9" y="101.5" class="eh-num">9</text><text x="361.2" y="31.5" class="eh-num eh-num-a">21</text><text x="341.5" y="180" class="eh-lab" text-anchor="middle">salt 1 · unseen</text><rect x="411.0" y="101.7" width="36.9" height="58.3" class="eh-bar-b"></rect><rect x="457.1" y="55.0" width="36.9" height="105.0" class="eh-bar-a"></rect><text x="439.9" y="95.7" class="eh-num">10</text><text x="484.2" y="49.0" class="eh-num eh-num-a">18</text><text x="464.5" y="180" class="eh-lab" text-anchor="middle">salt 2 · unseen</text></svg>
+ <div class="eh-legend"><span><i style="background:#39506f"></i>incumbent</span><span><i style="background:#f7c948"></i>acquired rule</span></div>
+</div>
+
+<div class="eh-panel">
+ <h2>Diagram — how a capability is admitted</h2>
+ <svg viewBox="0 0 760 150" role="img" aria-label="CPA capability-acquisition pipeline" class="eh-svg"><rect x="20" y="34" width="126" height="70" rx="8" class="eh-node"></rect><text x="83" y="58" text-anchor="middle" class="eh-node-t">TASK</text><text x="83" y="80" text-anchor="middle" class="eh-node-s">sealed CNF</text><path d="M146 69 L166 69" class="eh-edge" marker-end="url(#eh-arrow)"></path><rect x="168" y="34" width="126" height="70" rx="8" class="eh-node"></rect><text x="231" y="58" text-anchor="middle" class="eh-node-t">SEARCH</text><text x="231" y="80" text-anchor="middle" class="eh-node-s">rule grammar<br>equal literal work</text><path d="M294 69 L314 69" class="eh-edge" marker-end="url(#eh-arrow)"></path><rect x="316" y="34" width="126" height="70" rx="8" class="eh-node"></rect><text x="379" y="58" text-anchor="middle" class="eh-node-t">ADMIT</text><text x="379" y="80" text-anchor="middle" class="eh-node-s">sound + useful<br>+ re-executed</text><path d="M442 69 L462 69" class="eh-edge" marker-end="url(#eh-arrow)"></path><rect x="464" y="34" width="126" height="70" rx="8" class="eh-node"></rect><text x="527" y="58" text-anchor="middle" class="eh-node-t">RETAIN</text><text x="527" y="80" text-anchor="middle" class="eh-node-s">signed store<br>replay exact</text><path d="M590 69 L610 69" class="eh-edge" marker-end="url(#eh-arrow)"></path><rect x="612" y="34" width="126" height="70" rx="8" class="eh-node"></rect><text x="675" y="58" text-anchor="middle" class="eh-node-t">TRANSFER</text><text x="675" y="80" text-anchor="middle" class="eh-node-s">unseen 4-SAT<br>direction only</text><defs><marker id="eh-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="eh-arrowhead"/></marker></defs><text x="20" y="132" class="eh-node-s">A refused offer never enters the library: an arm equals the incumbent, and its sealed result is descriptive only.</text></svg>
+</div>
+
+<div class="eh-panel" id="cpa-demo">
+ <h2>Live demo — run the real prover on real sealed clauses</h2>
+ <p class="eh-note">Pick a branching rule. The page solves the first eight sealed instances of salt 1 in your browser
+ (150,000 literal visits each) and compares the result with a reference solver and with the incumbent rule.</p>
+ <div class="row"><label for="rule">branching rule</label><select id="rule"></select><button id="run" type="button">run again</button></div>
+ <div class="row">
+  <div class="kpi" id="solved">—<small>solved by this rule</small></div>
+  <div class="kpi" id="basesolved">—<small>incumbent on the same 8</small></div>
+  <div class="kpi" id="gap">—<small>difference</small></div>
+  <div class="kpi" id="work">—<small>mean literal visits</small></div>
+ </div>
+ <div class="barrow" id="bars"></div>
+ <p class="eh-note" id="note"></p>
+</div>
+
+<div class="eh-panel">
+ <h2>Diagram — per-instance outcome (salt 1, sealed family)</h2>
+ <div class="eh-cells"><span class="eh-cell eh-g-both" title="s00: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s01: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s02: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s03: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s04: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s05: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s06: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s07: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s08: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s09: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s10: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s11: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s12: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s13: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s14: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s15: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s16: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s17: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s18: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s19: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s20: incumbent ✗ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s21: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-both" title="s22: incumbent ✓ · acquired ✓"></span><span class="eh-cell eh-g-gain" title="s23: incumbent ✗ · acquired ✓"></span></div>
+ <div class="eh-legend"><span><i class="eh-g-both"></i>both solve</span><span><i class="eh-g-gain"></i>only the acquired rule</span>
+ <span><i class="eh-g-loss"></i>only the incumbent</span><span><i class="eh-g-none"></i>neither</span></div>
+</div>
+
+<div class="eh-panel"><h2>CLW — the closed loop, executed (and the improvement that failed)</h2><p class="eh-note">Planning score by stage. Salt 1 gold, salt 2 green. The loop works on both salts; the improved research mechanism does not select better capabilities, and on salt 2 it regresses the first task.</p><div class="eh-clw"><div class="eh-clw-row"><span>A baseline (APP1)</span><b>0.468</b><b class="s2">0.519</b></div><div class="eh-clw-row"><span>v1 applied (APP1)</span><b>0.801</b><b class="s2">0.743</b></div><div class="eh-clw-row"><span>v1 on APP2</span><b>0.781</b><b class="s2">0.721</b></div><div class="eh-clw-row"><span>v2 on APP2</span><b>0.781</b><b class="s2">0.705</b></div><div class="eh-clw-row"><span>equal-resource APP2</span><b>0.430</b><b class="s2">0.436</b></div><div class="eh-clw-row"><span>R0 cap APP3</span><b>0.805</b><b class="s2">0.779</b></div><div class="eh-clw-row"><span>R1 cap APP3</span><b>0.805</b><b class="s2">0.454</b></div></div><table class="eh-t" style="margin-top:12px"><thead><tr><th>hypothesis</th><th>salt 1</th><th>salt 2</th></tr></thead><tbody><tr><td>H1_closed_loop</td><td><b>True</b></td><td><b>True</b></td></tr><tr><td>H2_experience_improves_capability</td><td><b>False</b></td><td><b>False</b></td></tr><tr><td>H3_improved_mechanism_selects_better</td><td><b>False</b></td><td><b>False</b></td></tr><tr><td>H4_retention_no_regression</td><td><b>True</b></td><td><b>False</b></td></tr><tr><td>H5_beats_equal_resource</td><td><b>True</b></td><td><b>True</b></td></tr><tr><td>H6_persistence</td><td><b>True</b></td><td><b>True</b></td></tr><tr><td>H7_governance</td><td><b>True</b></td><td><b>True</b></td></tr><tr><td>H8_external_review</td><td><b>BLOCKED</b></td><td><b>BLOCKED</b></td></tr><tr><td>H9_generation2_further_improves</td><td><b>False</b></td><td><b>False</b></td></tr></tbody></table><p class="eh-note">Every number is read from the sealed CLW report; the auditor recomputes the selections and every hypothesis from exported rows. <a href="/clw.html">the record</a> · <a href="/evidence/clw-closed-loop-world-model-2026-11-29/">bundle</a></p></div>
+<div class="eh-panel">
+ <h2>Capability registry — states are earned</h2>
+ <table class="eh-t"><thead><tr><th>capability</th><th>kind</th><th>state</th><th>rule / family</th></tr></thead><tbody><tr><td><code>CPA-salt1-branch</code></td><td>search_procedure</td><td><b>VERIFIED</b></td><td>occ_balance/positive/plain</td></tr><tr><td><code>CPA-salt1-polarity</code></td><td>search_procedure</td><td><b>VERIFIED</b></td><td>first/occ/plain</td></tr><tr><td><code>CPA-salt1-composed</code></td><td>composition</td><td><b>COMPOSABLE</b></td><td>occ_balance/occ/plain</td></tr><tr><td><code>CPA-salt1-transfer</code></td><td>transfer</td><td><b>TRANSFER-TESTED</b></td><td>r4 (unseen)</td></tr><tr><td><code>CPA-salt1-probing</code></td><td>search_procedure</td><td><b>PROPOSED</b></td><td>occ/positive/probe</td></tr><tr><td><code>CPA-salt2-branch</code></td><td>search_procedure</td><td><b>VERIFIED</b></td><td>min_neg/positive/plain</td></tr><tr><td><code>CPA-salt2-polarity</code></td><td>search_procedure</td><td><b>PROPOSED</b></td><td>first/occ/plain</td></tr><tr><td><code>CPA-salt2-composed</code></td><td>composition</td><td><b>COMPOSABLE</b></td><td>min_neg/positive/plain</td></tr><tr><td><code>CPA-salt2-transfer</code></td><td>transfer</td><td><b>TRANSFER-TESTED</b></td><td>r4 (unseen)</td></tr><tr><td><code>CPA-salt2-probing</code></td><td>search_procedure</td><td><b>PROPOSED</b></td><td>first/positive/probe</td></tr></tbody></table>
+</div>
+
+<div class="eh-panel">
+ <h2>Hypotheses (preregistered)</h2>
+ <table class="eh-t"><thead><tr><th>hypothesis</th><th>verdict</th></tr></thead><tbody><tr><td>H1_capability_gap</td><td><b>SUPPORTED</b></td></tr><tr><td>H2_soundness</td><td><b>SUPPORTED</b></td></tr><tr><td>H3_gate_refuses_a_candidate_that_does_not_pay</td><td><b>SUPPORTED</b></td></tr><tr><td>H4_composition_is_safe</td><td><b>SUPPORTED</b></td></tr><tr><td>H5_transfer_direction</td><td><b>SUPPORTED</b></td></tr><tr><td>H6_retention</td><td><b>SUPPORTED</b></td></tr><tr><td>H7_governance</td><td><b>SUPPORTED</b></td></tr><tr><td>H8_external_review</td><td><b>BLOCKED</b></td></tr></tbody></table>
+</div>
+
+<div class="eh-grid">
+ <a class="eh-card" href="/acx.html" style="text-decoration:none"><div class="b">ACX</div><small>ACX · surface-invariant causal reading · SURFACE_INVARIANT_CAPABILITY_SUPPORTED</small></a><a class="eh-card" href="/clw.html" style="text-decoration:none"><div class="b">CLW</div><small>CLW · closed loop, improver failed · NOT_SUPPORTED</small></a>
+</div>
+
+<div class="eh-panel">
+ <h2>Live board — the latest sealed records</h2>
+ <ul class="eh-board"><li><a href="/evidence/p6-substrate-transfer-2026-11-29/"><b>OMEGA-000000960</b> p6 substrate transfer</a><em>ALLOWED</em></li><li><a href="/evidence/mth1-methodology-selection-2026-11-29/"><b>OMEGA-000000959</b> mth1 methodology selection</a><em>ALLOWED</em></li><li><a href="/evidence/lex2-induced-divergence-2026-11-29/"><b>OMEGA-000000958</b> lex2 induced divergence</a><em>ALLOWED</em></li><li><a href="/evidence/p5-paired-meta-selection-2026-11-29/"><b>OMEGA-000000957</b> p5 paired meta selection</a><em>ALLOWED</em></li><li><a href="/evidence/iocp3-governed-campaign-2026-11-29/"><b>OMEGA-000000956</b> iocp3 governed campaign</a><em>ALLOWED</em></li><li><a href="/evidence/p4-paired-selection-2026-11-29/"><b>OMEGA-000000955</b> p4 paired selection</a><em>ALLOWED</em></li><li><a href="/evidence/p3-transfer-matrix-2026-11-29/"><b>OMEGA-000000953</b> p3 transfer matrix</a><em>ALLOWED</em></li><li><a href="/evidence/lex-lineage-exchange-2026-11-29/"><b>OMEGA-000000952</b> lex lineage exchange</a><em>ALLOWED</em></li><li><a href="/evidence/act1-real-activation-2026-11-29/"><b>OMEGA-000000951</b> act1 real activation</a><em>ALLOWED</em></li><li><a href="/evidence/iocp2-benchmark-reproduction-2026-11-29/"><b>OMEGA-000000950</b> iocp2 benchmark reproduction</a><em>ALLOWED</em></li><li><a href="/evidence/synth-synthesized-operator-2026-11-29/"><b>OMEGA-000000949</b> synth synthesized operator</a><em>ALLOWED</em></li><li><a href="/evidence/prs-pure-rsi-genesis-2026-11-29/"><b>OMEGA-000000947</b> prs pure rsi genesis</a><em>ALLOWED</em></li><li><a href="/evidence/iocp-intelligence-operations-2026-11-29/"><b>OMEGA-000000944</b> iocp intelligence operations</a><em>ALLOWED</em></li><li><a href="/evidence/genesis2-pure-rsi-2026-11-29/"><b>OMEGA-000000943</b> genesis2 pure rsi</a><em>ALLOWED</em></li><li><a href="/evidence/ifi-intelligence-feeds-intelligence-2026-11-29/"><b>OMEGA-000000941</b> ifi intelligence feeds intelligence</a><em>ALLOWED</em></li><li><a href="/evidence/coe-coevolution-plateau-2026-11-29/"><b>OMEGA-000000940</b> coe coevolution plateau</a><em>ALLOWED</em></li><li><a href="/evidence/meta-meta-recursive-improvement-2026-11-29/"><b>OMEGA-000000937</b> meta meta recursive improvement</a><em>ALLOWED</em></li><li><a href="/evidence/org2-quantitative-organism-2026-11-29/"><b>OMEGA-000000936</b> org2 quantitative organism</a><em>ALLOWED</em></li><li><a href="/evidence/cic6-learned-research-policy-2026-11-29/"><b>OMEGA-000000935</b> cic6 learned research policy</a><em>ALLOWED</em></li><li><a href="/evidence/cic5-third-order-space-2026-11-29/"><b>OMEGA-000000933</b> cic5 third order space</a><em>ALLOWED</em></li></ul>
+ <p class="eh-note">The seal index is the canonical record. A seal certifies that the bundle's own verifier and the IP guard passed
+ at sealing time; it is not a third-party audit and not proof that the underlying claim is true.</p>
+</div>
+
+<p class="eh-k">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · hub generated 2026-11-29T18:18:12Z</p>
+<div class='card'><h3>PDI-1 — ambiguity-aware primitive identification</h3><p><b>OMEGA-000001486</b> · PRIMITIVE_DISAMBIGUATION_SUPPORTED · the missing primitive is always consistent; 32 rows leave 3.8 candidates, so the guess is wrong 27% of the time. Buying 11 fresh rows on average makes it unique.</p><p><a href='/pdi1.html'>record</a> · <a href='https://clawx.click/evidence/e485-pdi1-primitive-identification-2026-12-01/'>signed bundle</a></p></div><div class='card'><h3>LEV-3 — breadth or fidelity in the selection signal?</h3><p><b>OMEGA-000001488</b> · NOT_SUPPORTED · at equal compute, three worlds per candidate cut regret 0.063 → 0.023 and raised fidelity 0.608 → 0.702, but missed the preregistered significance gates.</p><p><a href='/lev3.html'>record</a> · <a href='https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/'>signed bundle</a></p></div><!-- KSR23R-HUB --><section id="ksr23r-hub" style="margin:18px 0;padding:16px 18px;border:2px solid #f59e0b;border-radius:10px;background:#0b1220;color:#e5edf9">
+<h2 style="margin:0 0 6px;color:#fbbf24">KSR-23R · RSI correction docket · bundle-signed</h2>
+<p style="margin:0 0 8px;color:#cbd5e1"><b>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED</b> · external reproductions: <b>0</b></p>
+<p style="margin:0 0 8px">Exact compute parity on <b>64/64</b> worlds. FULL beats frozen <b>+0.3271</b>, strong fixed <b>+0.2290</b>, non-recursive matched <b>+0.2258</b>, non-recursive 2× <b>+0.1941</b> (CONFIRMED). The corrected composition contrast is <b>+0.0720</b> and is <b>UNDERPOWERED</b>; the regime-map ablation is <b>+0.0925</b> (CONFIRMED). Live Claude Track 2A now runs on <b>16</b> worlds at <b>+0.1064</b> vs frozen.</p>
+<p style="margin:0;color:#94a3b8">Offline verifier <b>17/17</b>, tamper <b>10/10</b> rejected. Merkle <code>273614dada6f11ee1d82633d7099af7c…</code>. Sealed KSR-23 root unchanged.</p>
+<p style="margin:8px 0 0"><a href="/ksr23r.html" style="color:#fcd34d">correction docket</a> · <a href="/verify-ksr23r.html" style="color:#fcd34d">verify offline</a> · <a href="https://clawx.click/evidence/ksr23r-correction-2026-12-02/" style="color:#86efac">signed bundle</a> · <a href="/paper.html" style="color:#9fc2ff">technical paper</a></p>
+</section><!-- /KSR23R-HUB -->
+</main>
+<script src="/capa-live.js?v=1"></script>
+<script>
+fetch('/capa-demo.json').then(r=>r.json()).then(d=>{
+ const sel=document.getElementById('rule');
+ if(!sel.options.length) sel.innerHTML=d.orders.map(o=>'<option>'+o+'</option>').join('');
+ window.cpaBoot(d);
+}).catch(e=>{ const n=document.getElementById('note'); if(n) n.textContent='demo data unavailable: '+e; });
+</script>
+<div id="rsi-depth-evidence" style="margin:18px 0;padding:14px 16px;border:1px solid #2a3550;border-radius:12px;background:#0c1730"><p style="margin:0 0 6px;color:#f7c948;font-weight:700">RSI depth evidence · two new sealed records</p><p style="margin:0;color:#c8d2e6;font-size:14px;line-height:1.55"><b>E135-REAL-12</b> (OMEGA-000001335): official E135 tier-12 controls 0/6, relational 5/6, <b>hybrid 6/6 exact</b>; fresh same-DSL battery controls 0/6, <b>hybrid 6/6 exact</b>. <b>DEPTH-100</b> (OMEGA-000001340): 100 distinct families/rungs; base 20/20 at rung 3, 0/20 at 4–100; verified exchange 20/20 at every rung in 97 packages (random 99.85), 0 poison; 1,000 rewrites and open stream 0/20; <b>linear, no compounding</b>. Constructed microcosms; no production <code>mech_*</code>; no external reviewer. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.</p><p style="margin:8px 0 0"><a href="/e135-real.html">E135-REAL-12</a> · <a href="/depth100.html">DEPTH-100</a> · <a href="https://clawx.click/evidence/e135-real-tier12-2026-12-01/">E135 bundle</a> · <a href="https://clawx.click/evidence/depth100-coverage-2026-12-01/">DEPTH bundle</a> · <a href="/rsi-supreme.html">all RSI evidence</a></p></div><!-- CAIN-XIRCLT-CARDS:BEGIN -->
+<section id="xir-clt-evidence" style="max-width:1100px;margin:24px auto;padding:0 16px"><div style="margin:10px 0;padding:12px 14px;border:1px solid #334155;border-radius:8px;background:#0b1220;color:#e5edf9"><b>XIR-1</b> · OMEGA-000001325 · <b>CLEAN_ROOM_REPLICATION_PARTIAL</b><br>Clean-room re-implementation of the streaming result: precision replicates strongly (uniform false 6.23/6.35 -> pilot 0.05/0.05; published 6.29/6.77 -> 0.10/0.09), but the 'matches recall' claim does not: pilot20 is 0.30 below uniform on the primary salt, beyond the pre-registered 0.25 non-inferiority margin. PARTIAL.<br><a href="/xir.html" style="color:#7dd3fc">page</a> · <a href="https://clawx.click/evidence/xir-clean-room-replication-2026-11-30/" style="color:#7dd3fc">signed bundle</a> · <a href="/xir-snapshot.json" style="color:#7dd3fc">snapshot</a></div><div style="margin:10px 0;padding:12px 14px;border:1px solid #334155;border-radius:8px;background:#0b1220;color:#e5edf9"><b>CLT-1</b> · OMEGA-000001342 · <b>CROSS_LINEAGE_TRANSFER_PARTIAL</b><br>Cross-lineage transfer: A discovers a parity macro, a separate verifier recomputes it, B reproduces it and composes it with its own monotone primitive. B+verified 0.947/0.939 vs B alone 0.744/0.747 (+0.202/+0.191, CONFIRMED); an unverified false macro buys nothing. H2 (>=0.95) and H6 (A always publishes) fail; PARTIAL.<br><a href="/clt.html" style="color:#7dd3fc">page</a> · <a href="https://clawx.click/evidence/clt-cross-lineage-transfer-2026-11-30/" style="color:#7dd3fc">signed bundle</a> · <a href="/clt-snapshot.json" style="color:#7dd3fc">snapshot</a></div><p style="color:#94a3b8">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p></section>
+<!-- /CAIN-XIRCLT-CARDS:END -->
+<div id="deep-recursion-docket" style="margin:18px 0;padding:14px 16px;border:1px solid #2a3550;border-radius:12px;background:#0c1730"><p style="margin:0 0 6px;color:#f7c948;font-weight:700">100 levels: what the evidence establishes</p><p style="margin:0;color:#c8d2e6;font-size:14px;line-height:1.55"><b>100 distinct coverage levels</b> were built and sealed. Every level above 3 required its own package; the marginal value was constant. <b>0 levels of measured compounding.</b> RDL-1 independently reports <b>functional depth 2</b> mechanisms, with depths 4–100 identical to depth 3. Therefore <b>100+ levels of validated intelligence-improvement capability: NOT ESTABLISHED.</b> The real capability advance is the separate E135-REAL-12 tier-12 solve.</p><p style="margin:8px 0 0"><a href="/depth100.html">DEPTH-100</a> · <a href="/rsi-depth.html">RDL-1</a> · <a href="/e135-real.html">E135-REAL-12</a> · <a href="/deep-recursion.json">docket JSON</a> · <a href="/rsi-supreme.html">all RSI evidence</a></p></div></body></html><section class='om'><div class='om-wrap'><h2>RDX-2 — the meta-search was not the mechanism</h2><p><b>OMEGA-000001506</b> · PARTIAL · frozen 0.583 vs every searching arm 0.771 (including random); chain gain 0.000; Level E not supported. <a href='/rdx2.html'>record</a> · <a href='https://clawx.click/evidence/e487-rdx2-hard-family-2026-12-01/'>bundle</a></p></div></section><section class='om'><div class='om-wrap'><h2>CSP-1 — cost-aware selection also loses</h2><p><b>OMEGA-000001513</b> · NOT_SUPPORTED · COST 75/96 vs FLAT/HUMAN/RANDOM 84/96 and FROZEN 67/96 at a fixed 4,600-row budget; the meta-budget objective did not transfer. <a href='/csp1.html'>record</a> · <a href='https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/'>bundle</a></p></div></section>

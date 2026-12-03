@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e376m.snapshot.v1",
+ "evolution": "E376-M",
+ "parent_evolution": "E375",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T17:27:24Z",
+ "verdict": "MINIMAX_ROW_ALLOCATION_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "mean_certificate_rows": 6.416666666666667,
+  "k_values": [
+   64,
+   128
+  ],
+  "budget": 32,
+  "uniform_latency": {
+   "64": 2.0,
+   "128": 4.0
+  },
+  "skew_latency": {
+   "64": 3.0,
+   "128": 7.0
+  },
+  "random_latency": {
+   "64": 12.0,
+   "128": 26.0
+  },
+  "top_only_skew_latency": {
+   "64": 1.0,
+   "128": 1.0
+  },
+  "top_only_uniform_latency": {
+   "64": 2.0,
+   "128": 4.0
+  },
+  "selected": "UNIFORM",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "uniform": 2.0
+ },
+ "hypotheses": {
+  "H1_uniform_bound": "SUPPORTED",
+  "H2_skew_is_exploitable": "SUPPORTED",
+  "H3_skew_wins_when_restricted": "SUPPORTED",
+  "H4_random_has_no_bound": "SUPPORTED",
+  "H5_cost_equal": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "The worst-case detection bound of a row allocation is set by the minimum per-row coverage rate, not the average. At a fixed budget, uniform coverage maximises that minimum (the minimax allocation); a skew creates a neglected row the adversary can choose, and the bound rises to the skew period. Prioritisation wins only when the adversary is restricted to the prioritised rows.",
+ "seal": "OMEGA-000000426",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6394e3460c1f1467a146261121ed06394dcac842c6f5032e1c87d6450aef66ad",
+ "bundle": "https://clawx.click/evidence/e376m-minimax-allocation-2026-11-26/",
+ "verifier_checks": "2491/2491",
+ "tamper": "23/23 rejected",
+ "external_review": "NOT_OBTAINED"
+}

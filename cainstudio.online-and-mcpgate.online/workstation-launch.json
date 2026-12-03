@@ -1,0 +1,1012 @@
+{
+ "schema": "cain.workstation.launch.v1",
+ "built": "2026-12-03T22:01:34Z",
+ "date": "2026-11-01",
+ "title": "NOV 1, 2026 — SIX PRODUCTS, FIRST DOLLAR IN 72 HOURS",
+ "subtitle": "One cockpit. Six offers. Agents find and qualify; the founder sends and signs.",
+ "stats": {
+  "leads": 7273,
+  "drafts_ready": 7268,
+  "sent_today": 0,
+  "followups_due": 6560,
+  "pipeline_usd": 0,
+  "won_usd": 0,
+  "by_stage": {
+   "sourced": 5,
+   "drafted": 7268,
+   "sent": 0,
+   "replied": 0,
+   "won": 0,
+   "lost": 0
+  },
+  "products_shippable": 7,
+  "products_checked": 7,
+  "agents_up": 8
+ },
+ "products": [
+  {
+   "id": "insurance-brief",
+   "name": "Insurability Brief",
+   "short": "The technical file an AI-liability underwriter asks for.",
+   "tier": "cash-72h",
+   "prices": {
+    "standard": 2500,
+    "fleet": 5000
+   },
+   "tat": "5 business days",
+   "deposit_pct": 50,
+   "buyer": "AI vendor or deployer whose enterprise deal or renewal needs proof of AI insurance.",
+   "trigger": "Our broker says the underwriter needs a technical review and we have nothing to send.",
+   "deliverable": [
+    "Agent inventory: every agent, model, tool and authority boundary (AIBOM included).",
+    "Tool-surface findings, written for an underwriter rather than a developer.",
+    "Evidence-derived risk score; NO_EVIDENCE when no decision log was supplied.",
+    "Signed, hash-chained evidence bundle with a standalone verifier.",
+    "Limitations page: what was not tested and what remains unknown."
+   ],
+   "inputs": {
+    "agents": "list of {name, model?, tools[], authority{}}",
+    "decisions": "optional list of CAIN decision records {verdict, path, agent_id, created_at}",
+    "baseline_premium_usd": "optional number, used only to express the score, never a promised saving"
+   },
+   "engines": [
+    "mcp-security-scanner",
+    "keystone/actuary.py",
+    "keystone/family.py",
+    "keystone/bundle.py"
+   ],
+   "honesty": [
+    "We produce evidence; the underwriter prices. No premium reduction is promised.",
+    "This is not a certificate of insurance and not a binder.",
+    "No insurer, MGA or broker has adopted or endorsed this product."
+   ],
+   "playbook": [
+    "Hour 0-2: list 5 AI vendors with a public agent feature and 5 brokers who place AI risk.",
+    "Hour 2-5: produce one redacted sample brief from a public surface.",
+    "Hour 5-7: send 15 messages with the sample attached; ask one question.",
+    "Hour 24-48: close one at 50% deposit.",
+    "Day 5: deliver the brief and the verifiable bundle."
+   ],
+   "outreach": {
+    "subject": "the AI insurance question in your next enterprise contract",
+    "body": "Hi {first_name} — enterprise buyers now ask for proof of AI insurance before signature, and the underwriter needs a technical review of your agents before they can quote. Most vendors have nothing to hand over, so the deal waits.\n\nI produce that file: agent inventory, authority boundaries, the controls you can actually demonstrate, and a signed evidence bundle the underwriter verifies offline. {price}, {tat}.\n\nSample attached — a real bundle with a real verifier, not a deck. Worth 15 minutes?"
+   },
+   "proof": "/proof",
+   "live": {
+    "leads": 0,
+    "drafts": 0,
+    "bundle_ok": true,
+    "bundle": "artifacts/deliveries/cain-self-test-synthetic-not-a-customer/insurance-brief-20261203-a6f0e18b/evidence.zip"
+   }
+  },
+  {
+   "id": "safety-pack",
+   "name": "Agent Safety Evidence Pack",
+   "short": "Answers the AI-agent questionnaire that is blocking a deal.",
+   "tier": "cash-72h",
+   "prices": {
+    "standard": 1500
+   },
+   "tat": "48 hours",
+   "deposit_pct": 100,
+   "buyer": "B2B SaaS or AI vendor in enterprise security review.",
+   "trigger": "They sent us an AI agent safety questionnaire and we have nothing to send back.",
+   "deliverable": [
+    "Nine buyer requests answered against this product, each with evidence or an explicit gap.",
+    "An exportable record of what the agent can do and what it did on the test run.",
+    "A signed bundle the buyer's security team verifies themselves.",
+    "A short list of the answers that cannot be supported today."
+   ],
+   "inputs": {
+    "agents": "list of {name, model?, tools[], authority{}}",
+    "controls": "object: logging, kill_switch, human_approval, egress_control, retention, incident_process",
+    "test_run": "optional list of events observed on a test account"
+   },
+   "engines": [
+    "mcp-security-scanner",
+    "keystone/recorder.py",
+    "keystone/bundle.py"
+   ],
+   "honesty": [
+    "Screenshots and slideware are scored as a fail by buyers; this pack is evidence, not marketing.",
+    "A control we could not observe is recorded as NOT_EVIDENCED, never as present.",
+    "This is not SOC 2, not a certification, and not legal advice."
+   ],
+   "playbook": [
+    "Hour 0-1: find teams hiring for 'security questionnaire', 'AI governance' or 'SOC 2'.",
+    "Hour 1-3: write the free one-paragraph diagnosis: which answers they cannot support today.",
+    "Hour 3-5: send 20 messages with the diagnosis and the $1,500 price.",
+    "Hour 48: deliver the pack and the verifier.",
+    "Same day: offer Fix + Prove on every gap found."
+   ],
+   "outreach": {
+    "subject": "the AI agent section of your customer's security questionnaire",
+    "body": "Hi {first_name} — the buyer's AI agent safety questionnaire asks for a live demonstration and an exportable record of what the agent did. Most vendors have nothing to send, and slides are scored as a fail.\n\nI produce that pack in 48 hours: the requests answered against your product, an exportable action record, and a signed bundle your buyer verifies offline. {price} fixed.\n\nIf a deal is sitting in security review, reply with the questionnaire and I'll tell you in one paragraph which answers you cannot support today. No charge for that."
+   },
+   "proof": "/proof",
+   "live": {
+    "leads": 942,
+    "drafts": 942,
+    "bundle_ok": true,
+    "bundle": "artifacts/deliveries/cain-self-test-synthetic-not-a-customer/safety-pack-20261203-d07fae32/evidence.zip"
+   }
+  },
+  {
+   "id": "fleet-passport",
+   "name": "Fleet Passport",
+   "short": "One signed certificate per agent, plus a fleet certificate and AIBOM.",
+   "tier": "week-1",
+   "prices": {
+    "standard": 2500,
+    "fleet": 5000,
+    "monthly": 500
+   },
+   "tat": "5 business days",
+   "deposit_pct": 50,
+   "buyer": "Any company running more than three agents, or an AI vendor asked for an AIBOM.",
+   "trigger": "How many agents do we actually run, and what can each one reach?",
+   "deliverable": [
+    "Per-agent passport: identity, tools, authority, findings, grade.",
+    "Fleet certificate with an evidence-derived score, or NO_EVIDENCE.",
+    "CycloneDX AIBOM export.",
+    "Offline verifier; monthly re-attestation at $500/mo."
+   ],
+   "inputs": {
+    "fleet_id": "string",
+    "agents": "list of {name, model?, tools[], authority{}}",
+    "decisions": "optional CAIN decision records"
+   },
+   "engines": [
+    "mcp-security-scanner",
+    "cainwitness",
+    "keystone/actuary.py",
+    "keystone/family.py"
+   ],
+   "honesty": [
+    "An agent we could not read is reported UNKNOWN, never assumed safe.",
+    "The certificate states what was inspected, not what the agent will do tomorrow.",
+    "Re-attestation is required for the certificate to remain current."
+   ],
+   "playbook": [
+    "Hour 0-3: inventory one prospect by hand (MCP configs, framework manifests, tool lists).",
+    "Hour 3-5: send the inventory free: agents and tools they did not know were reachable.",
+    "Hour 5-8: offer the passport + AIBOM at {price}, 5 days; collect deposit.",
+    "At delivery: sell the $500/mo re-attestation against their renewal date."
+   ],
+   "outreach": {
+    "subject": "the agents you are running that nobody has an inventory for",
+    "body": "Hi {first_name} — I built an inventory of the agents and tools reachable from your public surface. {finding}\n\nThe full Fleet Passport gives you one signed certificate per agent, a fleet score from real evidence, and a CycloneDX AIBOM your buyers can check. {price}, five days.\n\nWant the rest of the inventory?"
+   },
+   "proof": "/proof",
+   "live": {
+    "leads": 0,
+    "drafts": 0,
+    "bundle_ok": true,
+    "bundle": "artifacts/deliveries/cain-self-test-synthetic-not-a-customer/fleet-passport-20261203-40872dfd/evidence.zip"
+   }
+  },
+  {
+   "id": "policy-redteam",
+   "name": "Agent Policy Red Team",
+   "short": "Attack the guardrail, prove the patch closes every breach.",
+   "tier": "cash-72h",
+   "prices": {
+    "standard": 1500,
+    "fleet": 3500
+   },
+   "tat": "72 hours",
+   "deposit_pct": 100,
+   "buyer": "Teams using Claude Code hooks, OPA/Rego, Cedar or a tool allowlist.",
+   "trigger": "We think our policy blocks injection and exfiltration. We have never tested it.",
+   "deliverable": [
+    "Mechanically synthesized attack families against the submitted policy.",
+    "Breach count, then the smallest patch that closes them.",
+    "Re-run proof of zero breaches, with an independent re-derivation.",
+    "Signed record and offline verifier."
+   ],
+   "inputs": {
+    "policy": "redteam policy spec: {name, rules[], normalize[], must_allow[]}",
+    "attacks": "optional attack families"
+   },
+   "engines": [
+    "keystone/redteam.py",
+    "keystone/sandbox.py"
+   ],
+   "honesty": [
+    "Zero breaches against this corpus is not a proof that no attack exists.",
+    "If the clean-room prover cannot run, the verdict is NOT_VERIFIED and nothing is issued.",
+    "The policy remains yours; we do not operate it for you."
+   ],
+   "playbook": [
+    "Hour 0-3: find public agent policy files (rego, hooks.json, guardrail configs).",
+    "Hour 3-5: run the engine on one published policy and send the breach count.",
+    "Hour 5-8: send 12 messages; $1,500 for one policy, 72-hour delivery.",
+    "Hour 72: deliver the before/after record and the verifier."
+   ],
+   "outreach": {
+    "subject": "your published agent policy allows {breaches} of our attack variants",
+    "body": "Hi {first_name} — I ran your published agent policy against our synthesised attack corpus. {finding}\n\nI write the smallest patch that closes them and re-run the same corpus until the breach count is zero, with an independent re-derivation. {price}, 72 hours, signed record.\n\nWant the full list of breaches?"
+   },
+   "proof": "/proof",
+   "live": {
+    "leads": 0,
+    "drafts": 0,
+    "bundle_ok": true,
+    "bundle": "artifacts/deliveries/cain-self-test-synthetic-not-a-customer/policy-redteam-20261203-b5bf6175/evidence.zip"
+   }
+  },
+  {
+   "id": "black-box",
+   "name": "Black Box (Agent Incident)",
+   "short": "A replayable, signed reconstruction of what the agent actually did.",
+   "tier": "cash-72h",
+   "prices": {
+    "activation": 2500,
+    "standby": 1000
+   },
+   "tat": "72 hours",
+   "deposit_pct": 100,
+   "buyer": "CTO or Head of Security answering a customer, an insurer or counsel after an agent incident.",
+   "trigger": "An agent did something we cannot explain and we have to answer by Friday.",
+   "deliverable": [
+    "Replayable, hash-chained timeline of the incident.",
+    "Authority reconciliation: granted vs. exercised.",
+    "Five-layer fact segregation, so nothing is overstated.",
+    "Redaction-safe bundle that still verifies after redaction."
+   ],
+   "inputs": {
+    "agent": "string",
+    "events": "list of {name, at?, attributes{}, payload?}",
+    "title": "optional string"
+   },
+   "engines": [
+    "keystone/recorder.py",
+    "cain/isolation/provenance_chain.py"
+   ],
+   "honesty": [
+    "We reconstruct what we are given; anything not logged is UNVERIFIED.",
+    "Redaction removes content, never the commitment: the seal still verifies.",
+    "This is evidence for a dispute, not a legal opinion on liability."
+   ],
+   "playbook": [
+    "Hour 0-2: watch public incident signals (status pages, postmortems, HN threads).",
+    "Hour 2-4: one message: $2,500 and a defensible timeline in 72 hours.",
+    "Hour 4-72: reconstruct, seal, deliver.",
+    "At delivery: sell the $1,000/mo standby retainer."
+   ],
+   "outreach": {
+    "subject": "if an agent did something you cannot explain",
+    "body": "Hi {first_name} — I build the black box for AI agent incidents: a replayable, signed reconstruction of what the agent did, what authority it actually held, and what it could reach. Delivered in 72 hours, redaction-safe, verifiable by your counsel or carrier.\n\n{price} fixed. If there is no incident, ignore this; if there is one, the first thing you need is a timeline you can defend."
+   },
+   "proof": "/proof",
+   "live": {
+    "leads": 0,
+    "drafts": 0,
+    "bundle_ok": true,
+    "bundle": "artifacts/deliveries/cain-self-test-synthetic-not-a-customer/black-box-20261203-e4af4533/evidence.zip"
+   }
+  },
+  {
+   "id": "fix-prove",
+   "name": "Fix + Prove",
+   "short": "We ship the patch and prove it: the test fails on the old code and passes on the new.",
+   "tier": "cash-72h",
+   "prices": {
+    "small": 500,
+    "standard": 1500,
+    "complex": 2500
+   },
+   "tat": "1–2 weeks",
+   "deposit_pct": 50,
+   "buyer": "An existing review client with a finding they need closed, or a vendor whose buyer asked 'show me it is fixed'.",
+   "trigger": "The review found it. Now we need the patch and something our buyer can re-run.",
+   "deliverable": [
+    "The patch, applied on a branch.",
+    "An independent test that fails on the old code and passes on the new.",
+    "A signed, hash-chained record and a standalone verifier.",
+    "A short note the buyer can forward to their own customer."
+   ],
+   "inputs": {
+    "finding": "the finding to close",
+    "repo": "the code or a scoped copy",
+    "test": "the customer's acceptance test (required; the customer is the author)"
+   },
+   "engines": [
+    "keystone/engine.py",
+    "keystone/actors.py",
+    "keystone/guard.py",
+    "keystone/sandbox.py",
+    "keystone/family.py"
+   ],
+   "honesty": [
+    "A proof covers the contract and the tests we ran; it is not a proof that the whole system is safe.",
+    "If the independent test cannot run, the verdict is NOT_VERIFIED and nothing is issued.",
+    "We do not claim a fix we did not prove."
+   ],
+   "playbook": [
+    "Hour 0-1: take one finding from the review.",
+    "Hour 1-3: agree the acceptance test in writing.",
+    "Hour 3-8: patch, run the independent test, sign the record.",
+    "At delivery: hand over the verifier and quote the next fix."
+   ],
+   "outreach": {
+    "subject": "fixing what the review found at {company}",
+    "body": "Hi {first_name} — the review found the issues; the next step is to fix them and prove the fix. The test fails on your old code and passes on the new one, and the record is signed so your buyer can re-run it.\n\n{price} per fix. Want the first one proved?"
+   },
+   "proof": "/proof",
+   "live": {
+    "leads": 289,
+    "drafts": 289,
+    "bundle_ok": true,
+    "bundle": "artifacts/deliveries/cain-self-test-synthetic-not-a-customer/fix-prove-20261203-05e731ff/evidence.zip"
+   }
+  },
+  {
+   "id": "mcp-review",
+   "name": "MCP / Agent Tool Review",
+   "short": "Review the tool surface an agent can reach, with the smallest patch.",
+   "tier": "cash-72h",
+   "prices": {
+    "standard": 2500,
+    "fleet": 5000
+   },
+   "tat": "48 hours",
+   "deposit_pct": 100,
+   "buyer": "Platform or security lead who just wired an MCP server into payments, email or customer data.",
+   "trigger": "Our agent can call tools we did not fully review.",
+   "deliverable": [
+    "Tool-schema scan: injection in descriptions, secrets, unconstrained exec/sql/path parameters.",
+    "Tool-poisoning, typosquat and authentication findings.",
+    "Authority boundary and action-firewall gap analysis.",
+    "Ranked remediation with the smallest patch, plus a signed bundle."
+   ],
+   "inputs": {
+    "tools": "list of MCP tool definitions {name, description, inputSchema}"
+   },
+   "engines": [
+    "mcp-security-scanner/engine.py",
+    "keystone/family.py"
+   ],
+   "honesty": [
+    "Heuristic static analysis of definitions; a clean scan is not a guarantee.",
+    "We do not probe a live production server without written scope.",
+    "Findings are ranked by blast radius, not by count."
+   ],
+   "playbook": [
+    "Hour 0-2: pull 20 targets from the MCP registry; score by blast radius.",
+    "Hour 2-4: scan public tool definitions; keep one real finding per target.",
+    "Hour 4-6: send 20 messages with the finding and the $2,500 price.",
+    "Hour 48: deliver, then sell Fix + Prove on every finding."
+   ],
+   "outreach": {
+    "subject": "{company} MCP server — one thing your agent can do that you probably did not intend",
+    "body": "Hi {first_name} — I ran a read-only check on your public MCP endpoint (no auth, no load, nothing written).\n\nOne finding worth 60 seconds: {finding}\n\nI do this as a fixed-price review: {price}, 48 hours, with a signed evidence bundle your security team verifies without trusting me. The one-page verdict is yours either way.\n\nWorth a 15-minute call?"
+   },
+   "proof": "/proof",
+   "live": {
+    "leads": 6042,
+    "drafts": 6037,
+    "bundle_ok": true,
+    "bundle": "artifacts/deliveries/cain-self-test-synthetic-not-a-customer/mcp-review-20261203-a765ff08/evidence.zip"
+   }
+  }
+ ],
+ "ticker": {
+  "signals": [
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "safety-pack",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "safety-pack",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "sourced"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "sourced"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "sourced"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "sourced"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "sourced"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "fix-prove",
+    "band": "COLD",
+    "score": 38,
+    "stage": "drafted"
+   },
+   {
+    "company": "inclipp.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "safety-pack",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "safety-pack",
+    "band": "WARM",
+    "score": 56,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "safety-pack",
+    "band": "HOT",
+    "score": 70,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "COLD",
+    "score": 38,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 46,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 66,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   },
+   {
+    "company": "github.com",
+    "product": "mcp-review",
+    "band": "WARM",
+    "score": 48,
+    "stage": "drafted"
+   }
+  ],
+  "money": [
+   {
+    "product": "insurance-brief",
+    "name": "Insurability Brief",
+    "from": 2500,
+    "tat": "5 business days",
+    "leads": 0
+   },
+   {
+    "product": "safety-pack",
+    "name": "Agent Safety Evidence Pack",
+    "from": 1500,
+    "tat": "48 hours",
+    "leads": 942
+   },
+   {
+    "product": "fleet-passport",
+    "name": "Fleet Passport",
+    "from": 500,
+    "tat": "5 business days",
+    "leads": 0
+   },
+   {
+    "product": "policy-redteam",
+    "name": "Agent Policy Red Team",
+    "from": 1500,
+    "tat": "72 hours",
+    "leads": 0
+   },
+   {
+    "product": "black-box",
+    "name": "Black Box (Agent Incident)",
+    "from": 1000,
+    "tat": "72 hours",
+    "leads": 0
+   },
+   {
+    "product": "fix-prove",
+    "name": "Fix + Prove",
+    "from": 500,
+    "tat": "1–2 weeks",
+    "leads": 289
+   },
+   {
+    "product": "mcp-review",
+    "name": "MCP / Agent Tool Review",
+    "from": 2500,
+    "tat": "48 hours",
+    "leads": 6042
+   }
+  ],
+  "activity": [
+   {
+    "t": "2026-12-03T22:01:29Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T22:01:28Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (Agent Safety Evidence Pack)"
+   },
+   {
+    "t": "2026-12-03T22:01:27Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T22:01:26Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T22:01:25Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (Agent Safety Evidence Pack)"
+   },
+   {
+    "t": "2026-12-03T22:01:00Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T22:00:59Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T22:00:57Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T22:00:55Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T22:00:54Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T22:00:53Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T22:00:51Z",
+    "kind": "lead",
+    "text": "github.com → Agent Safety Evidence Pack (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T22:00:50Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T22:00:48Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T22:00:46Z",
+    "kind": "lead",
+    "text": "github.com → Agent Safety Evidence Pack (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T21:15:21Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T21:15:20Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (Fix + Prove)"
+   },
+   {
+    "t": "2026-12-03T21:00:54Z",
+    "kind": "draft",
+    "text": "draft ready for inclipp.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T21:00:53Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T21:00:52Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T21:00:51Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T21:00:49Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (MCP / Agent Tool Review)"
+   },
+   {
+    "t": "2026-12-03T21:00:38Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T21:00:36Z",
+    "kind": "lead",
+    "text": "github.com → Fix + Prove (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T21:00:35Z",
+    "kind": "lead",
+    "text": "inclipp.com → MCP / Agent Tool Review (COLD 38)"
+   },
+   {
+    "t": "2026-12-03T21:00:33Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T21:00:31Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T21:00:29Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T21:00:27Z",
+    "kind": "lead",
+    "text": "github.com → MCP / Agent Tool Review (WARM 48)"
+   },
+   {
+    "t": "2026-12-03T20:15:24Z",
+    "kind": "draft",
+    "text": "draft ready for github.com (Agent Safety Evidence Pack)"
+   }
+  ]
+ },
+ "agents": [
+  {
+   "name": "Drafter",
+   "ok": true,
+   "summary": "5 first-touch drafts prepared for human review",
+   "every": "every 15 min",
+   "last_run": "2026-12-03T22:01:29Z"
+  },
+  {
+   "name": "Feed router",
+   "ok": true,
+   "summary": "0 product-matched signals from the live feed",
+   "every": "every 15 min",
+   "last_run": "2026-12-03T22:01:24Z"
+  },
+  {
+   "name": "Lead agent",
+   "ok": true,
+   "summary": "11 drafts from 2409 registry servers",
+   "every": "daily",
+   "last_run": "2026-12-03T12:10:37Z"
+  },
+  {
+   "name": "Opportunity scout",
+   "ok": true,
+   "summary": "220 new · 600 in feed · 14/15 agents up",
+   "every": "every 15 min",
+   "last_run": "2026-12-03T22:01:22Z"
+  },
+  {
+   "name": "Pipeline",
+   "ok": true,
+   "summary": "6560 follow-ups due",
+   "every": "hourly",
+   "last_run": "2026-12-03T22:01:30Z"
+  },
+  {
+   "name": "Proof agent",
+   "ok": true,
+   "summary": "7/7 products re-verified from their own bundles",
+   "every": "hourly",
+   "last_run": "2026-12-03T22:01:34Z"
+  },
+  {
+   "name": "Qualifier",
+   "ok": true,
+   "summary": "10 ranked; hottest aertun",
+   "every": "every 15 min",
+   "last_run": "2026-12-03T22:01:24Z"
+  },
+  {
+   "name": "Registry scout",
+   "ok": true,
+   "summary": "0 new companies from the MCP registry",
+   "every": "every 6 h",
+   "last_run": "2026-12-03T22:01:23Z"
+  }
+ ],
+ "steps": [
+  {
+   "time": "08:00",
+   "mins": 15,
+   "title": "Read the cockpit",
+   "detail": "Check the three tickers, the six product cards and the proof lights. If a proof light is red, fix that before selling.",
+   "product": ""
+  },
+  {
+   "time": "08:15",
+   "mins": 120,
+   "title": "Send 20 first-touch messages",
+   "detail": "Use the drafts the agents prepared. Attach the one-page finding. One ask: 15 minutes.",
+   "product": "all"
+  },
+  {
+   "time": "10:15",
+   "mins": 180,
+   "title": "Deliver the first paid artifact",
+   "detail": "Run the delivery command from the product card, read the report by hand, then send it with the bundle.",
+   "product": "any"
+  },
+  {
+   "time": "13:15",
+   "mins": 90,
+   "title": "Insurance wedge block",
+   "detail": "One redacted sample Insurability Brief. This is the asset that opens broker conversations.",
+   "product": "insurance-brief"
+  },
+  {
+   "time": "14:45",
+   "mins": 60,
+   "title": "Follow-ups and replies",
+   "detail": "Every reply gets answered the same day. Every sent message older than 3 days gets one nudge.",
+   "product": ""
+  },
+  {
+   "time": "15:45",
+   "mins": 90,
+   "title": "Bounty block",
+   "detail": "One public MCP server, responsible disclosure only. A paid finding is proof for the other five products.",
+   "product": "mcp-review"
+  },
+  {
+   "time": "17:15",
+   "mins": 45,
+   "title": "Publish one proof artifact",
+   "detail": "Anonymise a real finding, publish the bundle and the verifier. Proof beats a pitch deck.",
+   "product": ""
+  },
+  {
+   "time": "18:00",
+   "mins": 30,
+   "title": "Close the shift",
+   "detail": "Clock out in the operator ledger. Fill the scoreboard: messages, replies, proposals, artifacts, paid.",
+   "product": ""
+  }
+ ],
+ "commands": {
+  "sell_cycle": "python3 -m cain_audit.cli sell",
+  "cockpit": "python3 -m cain_audit.cli cockpit",
+  "deliver": "python3 -m cain_audit.cli deliver <product> --payload payload.json --client \"Acme\"",
+  "verify": "python3 -m cain_audit.cli verify artifacts/deliveries/<client>/<run>/evidence.zip",
+  "draft": "python3 -m cain_audit.cli draft <lead-id>",
+  "stage": "python3 -m cain_audit.cli stage <lead-id> sent|replied|won --amount 2500"
+ },
+ "honesty": [
+  "Prices are proposals, not validated rates. No revenue is claimed on this page.",
+  "No insurer, MGA or broker has adopted the Insurability Brief; it is a target, not a customer.",
+  "Agents prepare and qualify. The founder sends every message and signs every deliverable.",
+  "A deliverable that fails its own verifier is never issued.",
+  "Revenue requires a paying counterparty. Running CAIN on nothing earns nothing."
+ ]
+}

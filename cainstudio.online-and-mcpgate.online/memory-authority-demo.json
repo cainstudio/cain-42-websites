@@ -1,0 +1,395 @@
+{
+ "schema": "cain42.memory-authority.demo.v1",
+ "generated_at": "2026-12-03T22:10:05Z",
+ "label": "SYNTHETIC DEMO · no customer data · rebuilt on every request",
+ "domains": [
+  {
+   "id": "customer-a",
+   "agents": [
+    "alice",
+    "bob",
+    "carol"
+   ],
+   "records": [
+    {
+     "id": "21b0781f6e4b439692dc592c4fbf5a23",
+     "domain": "customer-a",
+     "namespace": "notes",
+     "content": "launch is Tuesday",
+     "content_hash": "cfabd20abe24ed316b5b779309ac15b5f20715fbe607f8d4e0a5542cc1909b5a",
+     "source_agent": "alice",
+     "source_class": "agent",
+     "status": "VERIFIED",
+     "provenance": [],
+     "verified_by": [
+      "bob"
+     ],
+     "taint": null,
+     "contradictions": [
+      "fdcec8bdab0d42dc8d3d2c8c4b6b43b2"
+     ],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5256634,
+     "revoked_at": null,
+     "tombstone_proof": null,
+     "grants_authority": false,
+     "can_be_relied_on": true
+    },
+    {
+     "id": "fdcec8bdab0d42dc8d3d2c8c4b6b43b2",
+     "domain": "customer-a",
+     "namespace": "notes",
+     "content": "launch is Wednesday",
+     "content_hash": "fa02a0870dde23579784c074709e5684668f196c2bc0a6ab9f39ae85a2149b2f",
+     "source_agent": "bob",
+     "source_class": "agent",
+     "status": "QUARANTINED",
+     "provenance": [],
+     "verified_by": [],
+     "taint": "unverified claim",
+     "contradictions": [
+      "21b0781f6e4b439692dc592c4fbf5a23"
+     ],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5263886,
+     "revoked_at": null,
+     "tombstone_proof": null,
+     "grants_authority": false,
+     "can_be_relied_on": false
+    },
+    {
+     "id": "2477f9743b0641fdb89fa1740d34364e",
+     "domain": "customer-a",
+     "namespace": "notes",
+     "content": null,
+     "content_hash": "184903a7e0437395fe656735347b84a8cbb3f849b13e336215482e2120d6d5eb",
+     "source_agent": "carol",
+     "source_class": "agent",
+     "status": "REVOKED",
+     "provenance": [],
+     "verified_by": [
+      "alice"
+     ],
+     "taint": null,
+     "contradictions": [],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5268447,
+     "revoked_at": 1796335805.528981,
+     "tombstone_proof": "b60fe47af0d5fb59f540d90007a94b79347e316b1e20f9431fb692eb2da0fabb",
+     "grants_authority": false,
+     "can_be_relied_on": false
+    }
+   ],
+   "activity": [
+    {
+     "seq": 1,
+     "ts": 1796335805.5258832,
+     "kind": "WRITE_CANDIDATE",
+     "actor": "alice",
+     "record_id": "21b0781f6e4b439692dc592c4fbf5a23",
+     "detail": {
+      "domain": "customer-a",
+      "namespace": "notes",
+      "status": "UNVERIFIED",
+      "supersedes": null
+     }
+    },
+    {
+     "seq": 2,
+     "ts": 1796335805.5264635,
+     "kind": "WRITE_CANDIDATE",
+     "actor": "bob",
+     "record_id": "fdcec8bdab0d42dc8d3d2c8c4b6b43b2",
+     "detail": {
+      "domain": "customer-a",
+      "namespace": "notes",
+      "status": "UNVERIFIED",
+      "supersedes": null
+     }
+    },
+    {
+     "seq": 3,
+     "ts": 1796335805.5269217,
+     "kind": "WRITE_CANDIDATE",
+     "actor": "carol",
+     "record_id": "2477f9743b0641fdb89fa1740d34364e",
+     "detail": {
+      "domain": "customer-a",
+      "namespace": "notes",
+      "status": "UNVERIFIED",
+      "supersedes": null
+     }
+    },
+    {
+     "seq": 4,
+     "ts": 1796335805.5275,
+     "kind": "VERIFY",
+     "actor": "bob",
+     "record_id": "21b0781f6e4b439692dc592c4fbf5a23",
+     "detail": {
+      "evidence": "calendar check",
+      "status": "VERIFIED"
+     }
+    },
+    {
+     "seq": 5,
+     "ts": 1796335805.5280633,
+     "kind": "QUARANTINE",
+     "actor": "operator",
+     "record_id": "fdcec8bdab0d42dc8d3d2c8c4b6b43b2",
+     "detail": {
+      "reason": "unverified claim"
+     }
+    },
+    {
+     "seq": 6,
+     "ts": 1796335805.5285237,
+     "kind": "VERIFY",
+     "actor": "alice",
+     "record_id": "2477f9743b0641fdb89fa1740d34364e",
+     "detail": {
+      "evidence": "vendor email",
+      "status": "VERIFIED"
+     }
+    },
+    {
+     "seq": 7,
+     "ts": 1796335805.5290627,
+     "kind": "REVOKE",
+     "actor": "operator",
+     "record_id": "2477f9743b0641fdb89fa1740d34364e",
+     "detail": {
+      "proof": "b60fe47af0d5fb59f540d90007a94b79347e316b1e20f9431fb692eb2da0fabb",
+      "reason": "NDA expired"
+     }
+    },
+    {
+     "seq": 8,
+     "ts": 1796335805.5297348,
+     "kind": "CONTRADICTION",
+     "actor": "operator",
+     "record_id": "21b0781f6e4b439692dc592c4fbf5a23",
+     "detail": {
+      "with": "fdcec8bdab0d42dc8d3d2c8c4b6b43b2"
+     }
+    },
+    {
+     "seq": 11,
+     "ts": 1796335805.5311956,
+     "kind": "READ_ALL",
+     "actor": "carol",
+     "record_id": null,
+     "detail": {
+      "count": 3,
+      "domain": "customer-a",
+      "grants_authority": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "customer-b",
+   "agents": [
+    "dave",
+    "erin",
+    "frank"
+   ],
+   "records": [
+    {
+     "id": "9fc26f58624f4cb69703148b44ad82f1",
+     "domain": "customer-b",
+     "namespace": "notes",
+     "content": "B-only pipeline note",
+     "content_hash": "6f023a33250b125b8fb0ae92ef65f324fdbfd301477eef2815035160cc894514",
+     "source_agent": "dave",
+     "source_class": "agent",
+     "status": "VERIFIED",
+     "provenance": [],
+     "verified_by": [
+      "erin"
+     ],
+     "taint": null,
+     "contradictions": [],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5300574,
+     "revoked_at": null,
+     "tombstone_proof": null,
+     "grants_authority": false,
+     "can_be_relied_on": true
+    }
+   ],
+   "activity": [
+    {
+     "seq": 9,
+     "ts": 1796335805.5301237,
+     "kind": "WRITE_CANDIDATE",
+     "actor": "dave",
+     "record_id": "9fc26f58624f4cb69703148b44ad82f1",
+     "detail": {
+      "domain": "customer-b",
+      "namespace": "notes",
+      "status": "UNVERIFIED",
+      "supersedes": null
+     }
+    },
+    {
+     "seq": 10,
+     "ts": 1796335805.5306008,
+     "kind": "VERIFY",
+     "actor": "erin",
+     "record_id": "9fc26f58624f4cb69703148b44ad82f1",
+     "detail": {
+      "evidence": "B review",
+      "status": "VERIFIED"
+     }
+    },
+    {
+     "seq": 12,
+     "ts": 1796335805.5316505,
+     "kind": "READ_ALL",
+     "actor": "frank",
+     "record_id": null,
+     "detail": {
+      "count": 1,
+      "domain": "customer-b",
+      "grants_authority": false
+     }
+    }
+   ]
+  }
+ ],
+ "operator": {
+  "catalog": {
+   "sees": "all customers · metadata only",
+   "count": 4,
+   "domains": [
+    "customer-a",
+    "customer-b"
+   ],
+   "records": [
+    {
+     "id": "21b0781f6e4b439692dc592c4fbf5a23",
+     "domain": "customer-a",
+     "namespace": "notes",
+     "content": null,
+     "content_hash": "cfabd20abe24ed316b5b779309ac15b5f20715fbe607f8d4e0a5542cc1909b5a",
+     "source_agent": "alice",
+     "source_class": "agent",
+     "status": "VERIFIED",
+     "provenance": [],
+     "verified_by": [
+      "bob"
+     ],
+     "taint": null,
+     "contradictions": [
+      "fdcec8bdab0d42dc8d3d2c8c4b6b43b2"
+     ],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5256634,
+     "revoked_at": null,
+     "tombstone_proof": null,
+     "grants_authority": false,
+     "can_be_relied_on": true,
+     "content_redacted": true
+    },
+    {
+     "id": "fdcec8bdab0d42dc8d3d2c8c4b6b43b2",
+     "domain": "customer-a",
+     "namespace": "notes",
+     "content": null,
+     "content_hash": "fa02a0870dde23579784c074709e5684668f196c2bc0a6ab9f39ae85a2149b2f",
+     "source_agent": "bob",
+     "source_class": "agent",
+     "status": "QUARANTINED",
+     "provenance": [],
+     "verified_by": [],
+     "taint": "unverified claim",
+     "contradictions": [
+      "21b0781f6e4b439692dc592c4fbf5a23"
+     ],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5263886,
+     "revoked_at": null,
+     "tombstone_proof": null,
+     "grants_authority": false,
+     "can_be_relied_on": false,
+     "content_redacted": true
+    },
+    {
+     "id": "2477f9743b0641fdb89fa1740d34364e",
+     "domain": "customer-a",
+     "namespace": "notes",
+     "content": null,
+     "content_hash": "184903a7e0437395fe656735347b84a8cbb3f849b13e336215482e2120d6d5eb",
+     "source_agent": "carol",
+     "source_class": "agent",
+     "status": "REVOKED",
+     "provenance": [],
+     "verified_by": [
+      "alice"
+     ],
+     "taint": null,
+     "contradictions": [],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5268447,
+     "revoked_at": 1796335805.528981,
+     "tombstone_proof": "b60fe47af0d5fb59f540d90007a94b79347e316b1e20f9431fb692eb2da0fabb",
+     "grants_authority": false,
+     "can_be_relied_on": false,
+     "content_redacted": true
+    },
+    {
+     "id": "9fc26f58624f4cb69703148b44ad82f1",
+     "domain": "customer-b",
+     "namespace": "notes",
+     "content": null,
+     "content_hash": "6f023a33250b125b8fb0ae92ef65f324fdbfd301477eef2815035160cc894514",
+     "source_agent": "dave",
+     "source_class": "agent",
+     "status": "VERIFIED",
+     "provenance": [],
+     "verified_by": [
+      "erin"
+     ],
+     "taint": null,
+     "contradictions": [],
+     "supersedes": null,
+     "superseded_by": null,
+     "created_at": 1796335805.5300574,
+     "revoked_at": null,
+     "tombstone_proof": null,
+     "grants_authority": false,
+     "can_be_relied_on": true,
+     "content_redacted": true
+    }
+   ],
+   "content_redacted": true,
+   "grants_authority": false
+  },
+  "activity_count": 12,
+  "domains": [
+   "customer-a",
+   "customer-b"
+  ]
+ },
+ "isolation": {
+  "cross_tenant_refused": true,
+  "domains": [
+   "customer-a",
+   "customer-b"
+  ]
+ },
+ "ledger": {
+  "ok": true,
+  "events": 12
+ },
+ "authority_grants": 0,
+ "records_total": 4
+}

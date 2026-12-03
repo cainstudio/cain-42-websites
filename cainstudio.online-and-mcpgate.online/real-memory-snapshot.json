@@ -1,0 +1,35 @@
+{
+ "schema": "cain42.rma.snapshot.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "GOVERNED_MEMORY_CONTENT_BOUNDARY_REMOVED",
+ "generated_at": "2026-11-28T23:33:22Z",
+ "finding": "Four agents each read only their own shard of 240 real scikit-learn files (4,971,689 bytes) through the production MCPGate interceptor with single-use JIT capabilities, writing real AST facts into one signed, hash-chained memory. On 48 real cross-shard queries \u2014 a symbol defined in one shard and used in another \u2014 isolated agents solved 0/48; agents sharing the one governed memory solved 48/48. A single agent reading all 240 files also solved 48/48, so the memory removes the content boundary but does not raise the ceiling.",
+ "headline": {
+  "files": 240,
+  "bytes": 4971689,
+  "shards": 4,
+  "queries": 48,
+  "isolated": 0,
+  "shared": 48,
+  "all_content": 48,
+  "entries": 480,
+  "queries_available": 309,
+  "shard_sizes": {
+   "0": 59,
+   "1": 77,
+   "2": 56,
+   "3": 48
+  }
+ },
+ "seal": "OMEGA-000000865",
+ "seal_number": 865,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4a48132a2734cf05cb64e9caba07ee180c3fdf7f27df5f6bcde257649a0a4f2f",
+ "verifier": "verify_rma_offline.py",
+ "verifier_checks": "21/21",
+ "tamper": "4/4 rejected",
+ "external_review": "NOT_OBTAINED",
+ "evidence": "https://clawx.click/evidence/real-memory-multi-agent-2026-11-29/",
+ "model_calls": 0,
+ "api_cost_usd": 0.0
+}

@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.rsn.snapshot.v1",
+ "bundle": "e477-rsn-resolution-2026-11-29",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "question": "Does the protected gate fail because its evidence is too small (resolution) or because its signal does not predict fresh performance (shift)?",
+ "verifier": "verify_rsn_offline.py: exit 0, 0 failures (record level)",
+ "by_R": {
+  "salt1": {
+   "8": {
+    "r": 0.598032,
+    "false_promote": 0.0,
+    "regret": 0.003621,
+    "promoted": 1.0,
+    "pairs": 48
+   },
+   "16": {
+    "r": 0.62303,
+    "false_promote": 0.0,
+    "regret": 0.003621,
+    "promoted": 1.0,
+    "pairs": 48
+   },
+   "32": {
+    "r": 0.71272,
+    "false_promote": 0.0,
+    "regret": 0.003621,
+    "promoted": 1.0,
+    "pairs": 48
+   },
+   "64": {
+    "r": 0.704128,
+    "false_promote": 0.0,
+    "regret": 0.003621,
+    "promoted": 1.0,
+    "pairs": 48
+   }
+  },
+  "salt2": {
+   "8": {
+    "r": -0.121152,
+    "false_promote": 0.0,
+    "regret": 0.006673,
+    "promoted": 1.0,
+    "pairs": 48
+   },
+   "16": {
+    "r": 0.292105,
+    "false_promote": 0.0,
+    "regret": 0.007324,
+    "promoted": 1.0,
+    "pairs": 48
+   },
+   "32": {
+    "r": 0.409018,
+    "false_promote": 0.0,
+    "regret": 0.007324,
+    "promoted": 1.0,
+    "pairs": 48
+   },
+   "64": {
+    "r": 0.520002,
+    "false_promote": 0.0,
+    "regret": 0.007324,
+    "promoted": 1.0,
+    "pairs": 48
+   }
+  }
+ },
+ "checks": {
+  "H2_r_increases": true,
+  "H3_fp_halves": true,
+  "H4_regret_falls": false,
+  "H6_sign_agrees": true
+ },
+ "limits": [
+  "Constructed boolean-rule microcosm; two families only (A familiar, B structural shift).",
+  "Protected and final tasks come from the same generators, so this is near transfer.",
+  "The ten policies and four strategies are operator-authored (E476, unchanged).",
+  "One generation; no model calls; one host; same team wrote engine, tasks and verifier.",
+  "Record-level verifier; no external reviewer."
+ ],
+ "model_calls": 0,
+ "evidence": "/evidence/e477-rsn-resolution-2026-11-29/",
+ "omega_seal": "OMEGA-000000907",
+ "seal_verdict": "ALLOWED"
+}

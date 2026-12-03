@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.lev3.snapshot.v1",
+ "study": "LEV3",
+ "title": "LEV-3 — breadth or fidelity in the selection signal?",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001488",
+ "seal_number": 1488,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "2bde9cae19b448a1ebb7a950feef671fca6e19d088d0ca8f476f12ac4f56268f",
+ "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+ "bundle_url": "https://clawx.click/evidence/e486-lev3-selection-fidelity-2026-12-01/",
+ "verifier": "verify_lev3_offline.py",
+ "verifier_checks": "26/26",
+ "model_calls": 0,
+ "result": {
+  "WIDE": 0.3995,
+  "DEEP": 0.4074,
+  "DEEPER": 0.3876,
+  "WIDE6": 0.3887,
+  "regret_WIDE": 0.0626,
+  "regret_DEEP": 0.0231,
+  "fid_one": 0.6079,
+  "fid_three": 0.7015,
+  "H1_p": 0.714206,
+  "H2_p": 0.089783,
+  "H4_p": 0.066249
+ },
+ "finding": "Forty sealed lineages tested whether a research process should score 18 candidates on one meta world (WIDE) or 6 on three (DEEP). DEEP had lower oracle regret (0.023 vs 0.063) and better rank fidelity (0.702 vs 0.608) but H1 p=0.714, H2 p=0.090, H4 p=0.066; DEEPER (3×6) was worse, so there is an optimum in the middle. Level E remains NOT PROVEN.",
+ "limits": [
+  "Constructed permutation world with a planted motif hierarchy; not an external benchmark.",
+  "Candidates are uniform random configurations, not learner proposals.",
+  "Meta worlds and the eval world share a generator family; selection noise, not shift.",
+  "One compute level (18 world-evaluations).",
+  "Record-level verifier (recomputes choices/statistics from recorded scores, not the solver).",
+  "Same team; no external reviewer; self-generated key."
+ ],
+ "replication": "40 cold committed lineages; preregistered before the run; verifier 26/26.",
+ "lineage": "LEV-2 weak-judge diagnostic → LEV-3 breadth-vs-fidelity → published negative; Level E remains unproven.",
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-12-01T02:14:47Z"
+}

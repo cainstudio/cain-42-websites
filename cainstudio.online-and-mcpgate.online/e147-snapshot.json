@@ -1,0 +1,1309 @@
+{
+ "campaign": {
+  "prereg_commit": "847e79358",
+  "prereg_doc": "docs/evolution/E147_RESEARCH_PLAN.md (in the evidence bundle)",
+  "start": "2026-11-22T16:32:57Z",
+  "target_units": 144
+ },
+ "current_evolution": "E147",
+ "director": {
+  "adaptive_units_completed": 0,
+  "allocation_by_family": {},
+  "allocation_heldout_share": null
+ },
+ "engine": {
+  "last_supervisor_tick_epoch": 1795368321.9557197,
+  "mode": "SAFE_SHUTDOWN",
+  "workers_alive_last_sample": 5
+ },
+ "entity": "FIRME AI CORPORATION",
+ "evidence_bundle": {
+  "clawx": "https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/",
+  "generated_at": "2026-11-22T17:25:49Z",
+  "kind": "FINAL",
+  "merkle_root": "04c897be86d428c91fec8eec9783814e7ba560f429eacb8f5b77bc14b4d2074b",
+  "studio": "https://cainstudio.online/proof/bundle/e147-diagnosing-proposer-2026-11-22/",
+  "verify": "python3 offline_verifier/verify_e147_offline.py <bundle_dir>"
+ },
+ "experiments": {
+  "adversarial_audits_rejected": "0/0",
+  "cumulative_units": 9937,
+  "duplicate_unit_keys": 0,
+  "e147_by_kind": {
+   "audit": 16,
+   "primary": 128
+  },
+  "e147_completed_valid": 144,
+  "e147_created": 144,
+  "e147_open": 0,
+  "failed": 0,
+  "historical_units_e141_e144": 9793,
+  "invalid_rejected": 0
+ },
+ "external_benchmarks": {
+  "ARC-AGI-1": "NOT TESTED",
+  "ARC-AGI-2": "NOT TESTED",
+  "ARC-AGI-3": "BLOCKED",
+  "METR long-horizon": "NOT TESTED",
+  "OSWorld": "NOT TESTED",
+  "SWE-bench Pro": "BLOCKED",
+  "SWE-bench Verified": "NOT TESTED",
+  "official_results": 0
+ },
+ "external_reproductions": 0,
+ "families": {},
+ "family_detail": {},
+ "findings": {
+  "n_confirmed": 0,
+  "n_inconclusive": 0,
+  "n_negative": 0
+ },
+ "generated_at": "2026-12-03T21:51:10Z",
+ "governance": {
+  "accepted_results": 144,
+  "budgets": {
+   "daily_cpu_budget_s": "28800",
+   "max_workers": "5",
+   "paid_api_usd": 0
+  },
+  "default_deny": "a result is accepted only from the worker holding the current fence; no permit, no write",
+  "denied_operations": {},
+  "denied_total": 0,
+  "drills": "kill switch PASS: workers gone in 1.24 s, 0 completions after the kill event, resumed True; worker crash PASS: 1 unit(s) re-queued and completed once; kill switch under load PASS: 2 units running, 0 completions after kill, 0 submits refused",
+  "enforcement_boundary": "E141 engine store (fenced leases, kill switch) + bubblewrap worker sandbox; not the production MCPGate proxy",
+  "kill_switch": "RELEASED",
+  "lease_recoveries": 0,
+  "mode": "SAFE_SHUTDOWN",
+  "signed_verdicts": 144,
+  "worker_permissions": {
+   "evaluator_key_and_salt": "hidden (empty tmpfs)",
+   "filesystem": "read-only code, private tmp",
+   "may": [
+    "claim a preregistered unit",
+    "checkpoint",
+    "submit raw predictions"
+   ],
+   "may_not": [
+    "score against truth",
+    "write a verdict",
+    "create experiments",
+    "change evaluator, salt, key or history"
+   ],
+   "memory_cap_mb": 700,
+   "network": "none (--unshare-net)",
+   "nice": 10
+  }
+ },
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "independent_reviewer": "none engaged",
+ "integrity": null,
+ "latest_events": [
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-21966c46f6db",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:46Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-e2afa64622c7",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:40Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-f98a9845bc6c",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:35Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-37a3a97544d5",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:31Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-769888de068f",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:26Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-5aebd6cecc17",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:21Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-d4159a3cbf2d",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:16Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-225dbb6ec062",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:11Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-04672b8d45d5",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:06Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-7e93a8e06955",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:22:02Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-226defcf6fc2",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:21:57Z",
+   "wins": 0
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e147_rsi-d95229b01bd7",
+   "family": "e147_rsi",
+   "kind": "audit",
+   "losses": 0,
+   "outcome": "NOT_SUPPORTED",
+   "ts": "2026-11-22T17:21:52Z",
+   "wins": 0
+  }
+ ],
+ "note": "Constructed environments only. A high experiment count is not a measure of general intelligence.",
+ "previous_evolution": {
+  "bundle": "https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/",
+  "id": "E145"
+ },
+ "publication": {
+  "pubkey": "ab516d4af09ebd3e32be1005d75be6824524f6e282796d54f1d58d85bab3c054",
+  "seq": 884,
+  "signature": "bb52afa499343bfc1c41cf46f3b33176004075bd0744cd7fb5943e902a2f9809be4dcc984712e5d6e1a02d11397d5d222c0f501a21c59c8d5b2d348ce6897106",
+  "signed": "entry_hash = sha256(canon(entry without entry_hash/signature)); snapshot_sha256 = sha256(canon(snapshot without publication))",
+  "snapshot_sha256": "8deac668459a0446cff125ce67cc8b0ae25b4892e2e4124f74c29516b1b7a492"
+ },
+ "replication": {
+  "direction_match_rate": null,
+  "pairs": 0
+ },
+ "replication_detail": {
+  "direction_matches": 0,
+  "pairs": 0,
+  "rate": null
+ },
+ "research_families": 1,
+ "rsi": {
+  "H1_p": 0.17530833141010366,
+  "R1": "INCONCLUSIVE",
+  "R1_mean_gain": 0.001771,
+  "R2": "arms diagnostic / paramonly / randomgenes (exploratory)",
+  "candidates_promoted": 1,
+  "candidates_tested": 128
+ },
+ "rsi_detail": {
+  "H1": {
+   "df": 7,
+   "mean": 0.003541625,
+   "n": 8,
+   "n_branches": 8,
+   "p_one_sided": 0.17530833141010366,
+   "p_reverse": 0.8246916685898964,
+   "sign_test": {
+    "losses": 0,
+    "wins": 1
+   },
+   "status": "INCONCLUSIVE",
+   "t": 1.0,
+   "test": "one-sample one-sided t over branch mean gains (final - G0, 120 fresh hidden tasks each)"
+  },
+  "R1": {
+   "audits_individually_significant": 1,
+   "ci95_normal": [
+    -0.0017,
+    0.005242
+   ],
+   "cohens_dz": 0.25,
+   "log10_p_negative": 0.0,
+   "log10_p_positive": -0.301,
+   "losses": 0,
+   "mean_effect": 0.001771,
+   "n_units": 16,
+   "p_negative": "1",
+   "p_positive": "0.5",
+   "status": "INCONCLUSIVE",
+   "ties": 15,
+   "transfer_unfamiliar": {
+    "ci95_normal": [
+     -0.003376,
+     0.001095
+    ],
+    "cohens_dz": -0.25,
+    "log10_p_negative": -0.301,
+    "log10_p_positive": 0.0,
+    "losses": 1,
+    "mean_effect": -0.001141,
+    "n_units": 16,
+    "p_negative": "0.5",
+    "p_positive": "1",
+    "ties": 15,
+    "wins": 0
+   },
+   "wins": 1
+  },
+  "R2": {
+   "label": "EXPLORATORY (6 vs 6 branches)",
+   "mann_whitney_adaptive_gt_fixed": {
+    "U": 18.0,
+    "n_a": 8,
+    "n_b": 4,
+    "p_one_sided": 0.666667
+   },
+   "mean_gain_adaptive": 0.003542,
+   "mean_gain_fixed": 0.0,
+   "promotion_rates": {
+    "diagnostic": {
+     "attempts": 64,
+     "promotions": 1
+    },
+    "paramonly": {
+     "attempts": 32,
+     "promotions": 0
+    },
+    "randomgenes": {
+     "attempts": 32,
+     "promotions": 0
+    }
+   }
+  },
+  "arms": {
+   "diagnostic_vs_paramonly": {
+    "U": 18.0,
+    "n": [
+     8,
+     4
+    ],
+    "p_one_sided": 0.666667
+   },
+   "diagnostic_vs_randomgenes": {
+    "U": 18.0,
+    "n": [
+     8,
+     4
+    ],
+    "p_one_sided": 0.666667
+   },
+   "label": "EXPLORATORY (8 vs 4)",
+   "mean_gain_by_arm": {
+    "diagnostic": 0.003542,
+    "paramonly": 0.0,
+    "randomgenes": 0.0
+   }
+  },
+  "contrasts": {
+   "child_minus_compute2x": {
+    "ci95_normal": [
+     -0.004496,
+     0.008183
+    ],
+    "cohens_dz": 0.0504,
+    "log10_p_negative": -0.1735,
+    "log10_p_positive": -0.4028,
+    "losses": 62,
+    "mean_effect": 0.001843,
+    "n_units": 128,
+    "p_negative": "0.671",
+    "p_positive": "0.396",
+    "ties": 0,
+    "wins": 66
+   },
+   "child_minus_parent": {
+    "ci95_normal": [
+     -0.006469,
+     2.4e-05
+    ],
+    "cohens_dz": -0.172,
+    "log10_p_negative": -2.0036,
+    "log10_p_positive": -0.002,
+    "losses": 36,
+    "mean_effect": -0.003223,
+    "n_units": 128,
+    "p_negative": "0.00992",
+    "p_positive": "0.995",
+    "ties": 74,
+    "wins": 18
+   },
+   "child_minus_random": {
+    "ci95_normal": [
+     0.023503,
+     0.055409
+    ],
+    "cohens_dz": 0.4285,
+    "log10_p_negative": -0.0,
+    "log10_p_positive": -6.4978,
+    "losses": 35,
+    "mean_effect": 0.039456,
+    "n_units": 128,
+    "p_negative": "1",
+    "p_positive": "3.18e-07",
+    "ties": 2,
+    "wins": 91
+   },
+   "compute2x_minus_parent": {
+    "ci95_normal": [
+     -0.011481,
+     0.001349
+    ],
+    "cohens_dz": -0.1368,
+    "log10_p_negative": -0.727,
+    "log10_p_positive": -0.0673,
+    "losses": 69,
+    "mean_effect": -0.005066,
+    "n_units": 128,
+    "p_negative": "0.187",
+    "p_positive": "0.857",
+    "ties": 1,
+    "wins": 58
+   }
+  },
+  "final_genes": {
+   "diagnostic-0": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "diagnostic-1": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "diagnostic-2": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "diagnostic-3": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "diagnostic-4": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "diagnostic-5": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "diagnostic-6": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "diagnostic-7": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "paramonly-0": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "paramonly-1": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "paramonly-2": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "paramonly-3": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "randomgenes-0": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "randomgenes-1": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "randomgenes-2": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   },
+   "randomgenes-3": {
+    "noise": "fixed",
+    "repeat": 0,
+    "stopper": "threshold"
+   }
+  }
+ },
+ "rsi_lineage": {
+  "diagnostic-0": [
+   {
+    "accepted": false,
+    "child": 0.51125,
+    "g": 0,
+    "parent": 0.51125
+   },
+   {
+    "accepted": false,
+    "child": 0.592812,
+    "g": 1,
+    "parent": 0.592812
+   },
+   {
+    "accepted": false,
+    "child": 0.498125,
+    "g": 2,
+    "parent": 0.498125
+   },
+   {
+    "accepted": false,
+    "child": 0.509375,
+    "g": 3,
+    "parent": 0.509375
+   },
+   {
+    "accepted": false,
+    "child": 0.607812,
+    "g": 4,
+    "parent": 0.607812
+   },
+   {
+    "accepted": false,
+    "child": 0.629687,
+    "g": 5,
+    "parent": 0.665625
+   },
+   {
+    "accepted": false,
+    "child": 0.605312,
+    "g": 6,
+    "parent": 0.58125
+   },
+   {
+    "accepted": false,
+    "child": 0.57625,
+    "g": 7,
+    "parent": 0.599062
+   }
+  ],
+  "diagnostic-1": [
+   {
+    "accepted": false,
+    "child": 0.559688,
+    "g": 0,
+    "parent": 0.568125
+   },
+   {
+    "accepted": false,
+    "child": 0.51875,
+    "g": 1,
+    "parent": 0.50125
+   },
+   {
+    "accepted": false,
+    "child": 0.479063,
+    "g": 2,
+    "parent": 0.479063
+   },
+   {
+    "accepted": false,
+    "child": 0.645,
+    "g": 3,
+    "parent": 0.645
+   },
+   {
+    "accepted": false,
+    "child": 0.578125,
+    "g": 4,
+    "parent": 0.590625
+   },
+   {
+    "accepted": false,
+    "child": 0.603437,
+    "g": 5,
+    "parent": 0.61375
+   },
+   {
+    "accepted": false,
+    "child": 0.62,
+    "g": 6,
+    "parent": 0.62
+   },
+   {
+    "accepted": false,
+    "child": 0.559375,
+    "g": 7,
+    "parent": 0.559375
+   }
+  ],
+  "diagnostic-2": [
+   {
+    "accepted": false,
+    "child": 0.569375,
+    "g": 0,
+    "parent": 0.569375
+   },
+   {
+    "accepted": false,
+    "child": 0.526875,
+    "g": 1,
+    "parent": 0.526875
+   },
+   {
+    "accepted": true,
+    "child": 0.6325,
+    "g": 2,
+    "parent": 0.60625
+   },
+   {
+    "accepted": false,
+    "child": 0.595,
+    "g": 3,
+    "parent": 0.595
+   },
+   {
+    "accepted": false,
+    "child": 0.615625,
+    "g": 4,
+    "parent": 0.615625
+   },
+   {
+    "accepted": false,
+    "child": 0.585625,
+    "g": 5,
+    "parent": 0.585625
+   },
+   {
+    "accepted": false,
+    "child": 0.494375,
+    "g": 6,
+    "parent": 0.494375
+   },
+   {
+    "accepted": false,
+    "child": 0.418438,
+    "g": 7,
+    "parent": 0.418438
+   }
+  ],
+  "diagnostic-3": [
+   {
+    "accepted": false,
+    "child": 0.509062,
+    "g": 0,
+    "parent": 0.553125
+   },
+   {
+    "accepted": false,
+    "child": 0.528125,
+    "g": 1,
+    "parent": 0.528125
+   },
+   {
+    "accepted": false,
+    "child": 0.549687,
+    "g": 2,
+    "parent": 0.549687
+   },
+   {
+    "accepted": false,
+    "child": 0.619375,
+    "g": 3,
+    "parent": 0.619375
+   },
+   {
+    "accepted": false,
+    "child": 0.580937,
+    "g": 4,
+    "parent": 0.580937
+   },
+   {
+    "accepted": false,
+    "child": 0.565625,
+    "g": 5,
+    "parent": 0.565625
+   },
+   {
+    "accepted": false,
+    "child": 0.582812,
+    "g": 6,
+    "parent": 0.582812
+   },
+   {
+    "accepted": false,
+    "child": 0.544375,
+    "g": 7,
+    "parent": 0.544375
+   }
+  ],
+  "diagnostic-4": [
+   {
+    "accepted": false,
+    "child": 0.5775,
+    "g": 0,
+    "parent": 0.5775
+   },
+   {
+    "accepted": false,
+    "child": 0.49625,
+    "g": 1,
+    "parent": 0.49625
+   },
+   {
+    "accepted": false,
+    "child": 0.55125,
+    "g": 2,
+    "parent": 0.55125
+   },
+   {
+    "accepted": false,
+    "child": 0.590313,
+    "g": 3,
+    "parent": 0.604062
+   },
+   {
+    "accepted": false,
+    "child": 0.544375,
+    "g": 4,
+    "parent": 0.544375
+   },
+   {
+    "accepted": false,
+    "child": 0.548438,
+    "g": 5,
+    "parent": 0.548438
+   },
+   {
+    "accepted": false,
+    "child": 0.565312,
+    "g": 6,
+    "parent": 0.565312
+   },
+   {
+    "accepted": false,
+    "child": 0.472812,
+    "g": 7,
+    "parent": 0.459063
+   }
+  ],
+  "diagnostic-5": [
+   {
+    "accepted": false,
+    "child": 0.54375,
+    "g": 0,
+    "parent": 0.54375
+   },
+   {
+    "accepted": false,
+    "child": 0.49875,
+    "g": 1,
+    "parent": 0.49875
+   },
+   {
+    "accepted": false,
+    "child": 0.57875,
+    "g": 2,
+    "parent": 0.581875
+   },
+   {
+    "accepted": false,
+    "child": 0.590625,
+    "g": 3,
+    "parent": 0.590625
+   },
+   {
+    "accepted": false,
+    "child": 0.494687,
+    "g": 4,
+    "parent": 0.518125
+   },
+   {
+    "accepted": false,
+    "child": 0.54375,
+    "g": 5,
+    "parent": 0.517813
+   },
+   {
+    "accepted": false,
+    "child": 0.587187,
+    "g": 6,
+    "parent": 0.587187
+   },
+   {
+    "accepted": false,
+    "child": 0.644375,
+    "g": 7,
+    "parent": 0.644375
+   }
+  ],
+  "diagnostic-6": [
+   {
+    "accepted": false,
+    "child": 0.555312,
+    "g": 0,
+    "parent": 0.555312
+   },
+   {
+    "accepted": false,
+    "child": 0.569375,
+    "g": 1,
+    "parent": 0.569375
+   },
+   {
+    "accepted": false,
+    "child": 0.531875,
+    "g": 2,
+    "parent": 0.524687
+   },
+   {
+    "accepted": false,
+    "child": 0.514062,
+    "g": 3,
+    "parent": 0.514062
+   },
+   {
+    "accepted": false,
+    "child": 0.542188,
+    "g": 4,
+    "parent": 0.542188
+   },
+   {
+    "accepted": false,
+    "child": 0.595,
+    "g": 5,
+    "parent": 0.595
+   },
+   {
+    "accepted": false,
+    "child": 0.59875,
+    "g": 6,
+    "parent": 0.59875
+   },
+   {
+    "accepted": false,
+    "child": 0.573125,
+    "g": 7,
+    "parent": 0.573125
+   }
+  ],
+  "diagnostic-7": [
+   {
+    "accepted": false,
+    "child": 0.585625,
+    "g": 0,
+    "parent": 0.554062
+   },
+   {
+    "accepted": false,
+    "child": 0.610938,
+    "g": 1,
+    "parent": 0.610938
+   },
+   {
+    "accepted": false,
+    "child": 0.570625,
+    "g": 2,
+    "parent": 0.570625
+   },
+   {
+    "accepted": false,
+    "child": 0.578437,
+    "g": 3,
+    "parent": 0.593125
+   },
+   {
+    "accepted": false,
+    "child": 0.601875,
+    "g": 4,
+    "parent": 0.601875
+   },
+   {
+    "accepted": false,
+    "child": 0.663125,
+    "g": 5,
+    "parent": 0.663125
+   },
+   {
+    "accepted": false,
+    "child": 0.670937,
+    "g": 6,
+    "parent": 0.670937
+   },
+   {
+    "accepted": false,
+    "child": 0.536875,
+    "g": 7,
+    "parent": 0.564688
+   }
+  ],
+  "paramonly-0": [
+   {
+    "accepted": false,
+    "child": 0.5025,
+    "g": 0,
+    "parent": 0.505
+   },
+   {
+    "accepted": false,
+    "child": 0.57,
+    "g": 1,
+    "parent": 0.59125
+   },
+   {
+    "accepted": false,
+    "child": 0.53875,
+    "g": 2,
+    "parent": 0.53875
+   },
+   {
+    "accepted": false,
+    "child": 0.6075,
+    "g": 3,
+    "parent": 0.621875
+   },
+   {
+    "accepted": false,
+    "child": 0.54,
+    "g": 4,
+    "parent": 0.54
+   },
+   {
+    "accepted": false,
+    "child": 0.534375,
+    "g": 5,
+    "parent": 0.547812
+   },
+   {
+    "accepted": false,
+    "child": 0.633125,
+    "g": 6,
+    "parent": 0.649687
+   },
+   {
+    "accepted": false,
+    "child": 0.510625,
+    "g": 7,
+    "parent": 0.457813
+   }
+  ],
+  "paramonly-1": [
+   {
+    "accepted": false,
+    "child": 0.475312,
+    "g": 0,
+    "parent": 0.503125
+   },
+   {
+    "accepted": false,
+    "child": 0.56,
+    "g": 1,
+    "parent": 0.56
+   },
+   {
+    "accepted": false,
+    "child": 0.598437,
+    "g": 2,
+    "parent": 0.58875
+   },
+   {
+    "accepted": false,
+    "child": 0.597813,
+    "g": 3,
+    "parent": 0.539062
+   },
+   {
+    "accepted": false,
+    "child": 0.571562,
+    "g": 4,
+    "parent": 0.570625
+   },
+   {
+    "accepted": false,
+    "child": 0.6325,
+    "g": 5,
+    "parent": 0.616875
+   },
+   {
+    "accepted": false,
+    "child": 0.475312,
+    "g": 6,
+    "parent": 0.497188
+   },
+   {
+    "accepted": false,
+    "child": 0.547813,
+    "g": 7,
+    "parent": 0.5575
+   }
+  ],
+  "paramonly-2": [
+   {
+    "accepted": false,
+    "child": 0.635,
+    "g": 0,
+    "parent": 0.635
+   },
+   {
+    "accepted": false,
+    "child": 0.6375,
+    "g": 1,
+    "parent": 0.6375
+   },
+   {
+    "accepted": false,
+    "child": 0.50625,
+    "g": 2,
+    "parent": 0.50625
+   },
+   {
+    "accepted": false,
+    "child": 0.556562,
+    "g": 3,
+    "parent": 0.556562
+   },
+   {
+    "accepted": false,
+    "child": 0.585938,
+    "g": 4,
+    "parent": 0.585938
+   },
+   {
+    "accepted": false,
+    "child": 0.525,
+    "g": 5,
+    "parent": 0.562812
+   },
+   {
+    "accepted": false,
+    "child": 0.599688,
+    "g": 6,
+    "parent": 0.654062
+   },
+   {
+    "accepted": false,
+    "child": 0.576562,
+    "g": 7,
+    "parent": 0.576562
+   }
+  ],
+  "paramonly-3": [
+   {
+    "accepted": false,
+    "child": 0.570625,
+    "g": 0,
+    "parent": 0.582188
+   },
+   {
+    "accepted": false,
+    "child": 0.523125,
+    "g": 1,
+    "parent": 0.54875
+   },
+   {
+    "accepted": false,
+    "child": 0.632187,
+    "g": 2,
+    "parent": 0.632187
+   },
+   {
+    "accepted": false,
+    "child": 0.535625,
+    "g": 3,
+    "parent": 0.496875
+   },
+   {
+    "accepted": false,
+    "child": 0.510313,
+    "g": 4,
+    "parent": 0.510313
+   },
+   {
+    "accepted": false,
+    "child": 0.492188,
+    "g": 5,
+    "parent": 0.466562
+   },
+   {
+    "accepted": false,
+    "child": 0.535,
+    "g": 6,
+    "parent": 0.535
+   },
+   {
+    "accepted": false,
+    "child": 0.619062,
+    "g": 7,
+    "parent": 0.619062
+   }
+  ],
+  "randomgenes-0": [
+   {
+    "accepted": false,
+    "child": 0.59375,
+    "g": 0,
+    "parent": 0.565
+   },
+   {
+    "accepted": false,
+    "child": 0.608437,
+    "g": 1,
+    "parent": 0.624375
+   },
+   {
+    "accepted": false,
+    "child": 0.536562,
+    "g": 2,
+    "parent": 0.582187
+   },
+   {
+    "accepted": false,
+    "child": 0.5575,
+    "g": 3,
+    "parent": 0.6
+   },
+   {
+    "accepted": false,
+    "child": 0.536875,
+    "g": 4,
+    "parent": 0.601562
+   },
+   {
+    "accepted": false,
+    "child": 0.560937,
+    "g": 5,
+    "parent": 0.560937
+   },
+   {
+    "accepted": false,
+    "child": 0.550625,
+    "g": 6,
+    "parent": 0.550625
+   },
+   {
+    "accepted": false,
+    "child": 0.5525,
+    "g": 7,
+    "parent": 0.5525
+   }
+  ],
+  "randomgenes-1": [
+   {
+    "accepted": false,
+    "child": 0.554062,
+    "g": 0,
+    "parent": 0.554062
+   },
+   {
+    "accepted": false,
+    "child": 0.582812,
+    "g": 1,
+    "parent": 0.582812
+   },
+   {
+    "accepted": false,
+    "child": 0.534687,
+    "g": 2,
+    "parent": 0.534687
+   },
+   {
+    "accepted": false,
+    "child": 0.51875,
+    "g": 3,
+    "parent": 0.574688
+   },
+   {
+    "accepted": false,
+    "child": 0.486562,
+    "g": 4,
+    "parent": 0.486562
+   },
+   {
+    "accepted": false,
+    "child": 0.474688,
+    "g": 5,
+    "parent": 0.513437
+   },
+   {
+    "accepted": false,
+    "child": 0.5225,
+    "g": 6,
+    "parent": 0.551562
+   },
+   {
+    "accepted": false,
+    "child": 0.511562,
+    "g": 7,
+    "parent": 0.511562
+   }
+  ],
+  "randomgenes-2": [
+   {
+    "accepted": false,
+    "child": 0.651563,
+    "g": 0,
+    "parent": 0.651563
+   },
+   {
+    "accepted": false,
+    "child": 0.566563,
+    "g": 1,
+    "parent": 0.585938
+   },
+   {
+    "accepted": false,
+    "child": 0.51,
+    "g": 2,
+    "parent": 0.520937
+   },
+   {
+    "accepted": false,
+    "child": 0.485938,
+    "g": 3,
+    "parent": 0.485
+   },
+   {
+    "accepted": false,
+    "child": 0.5025,
+    "g": 4,
+    "parent": 0.448125
+   },
+   {
+    "accepted": false,
+    "child": 0.514687,
+    "g": 5,
+    "parent": 0.514687
+   },
+   {
+    "accepted": false,
+    "child": 0.56875,
+    "g": 6,
+    "parent": 0.571875
+   },
+   {
+    "accepted": false,
+    "child": 0.634375,
+    "g": 7,
+    "parent": 0.639062
+   }
+  ],
+  "randomgenes-3": [
+   {
+    "accepted": false,
+    "child": 0.585625,
+    "g": 0,
+    "parent": 0.585625
+   },
+   {
+    "accepted": false,
+    "child": 0.61125,
+    "g": 1,
+    "parent": 0.61125
+   },
+   {
+    "accepted": false,
+    "child": 0.599062,
+    "g": 2,
+    "parent": 0.599062
+   },
+   {
+    "accepted": false,
+    "child": 0.613437,
+    "g": 3,
+    "parent": 0.624375
+   },
+   {
+    "accepted": false,
+    "child": 0.5825,
+    "g": 4,
+    "parent": 0.625312
+   },
+   {
+    "accepted": false,
+    "child": 0.566562,
+    "g": 5,
+    "parent": 0.566562
+   },
+   {
+    "accepted": false,
+    "child": 0.535937,
+    "g": 6,
+    "parent": 0.522812
+   },
+   {
+    "accepted": false,
+    "child": 0.523125,
+    "g": 7,
+    "parent": 0.523125
+   }
+  ]
+ },
+ "schema": "cain42.e147.snapshot.v1",
+ "snapshot_kind": "FINAL (campaign complete; engine stopped)",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "system": "CAIN-42"
+}

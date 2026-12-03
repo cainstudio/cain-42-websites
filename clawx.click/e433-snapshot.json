@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.e433e.snapshot.v1",
+ "evolution": "E433-E",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:16:50Z",
+ "verdict": "ERASURE_PROOF_BOUNDARY_SUPPORTED",
+ "headline": {
+  "keep": [
+   24,
+   24
+  ],
+  "tombstone": [
+   17,
+   13
+  ],
+  "tail_chain_proof": [
+   true,
+   true
+  ],
+  "middle_chain_proof": [
+   false,
+   false
+  ],
+  "mutation_chain_proof": [
+   false,
+   false
+  ],
+  "certificate": [
+   true,
+   true
+  ],
+  "memory_entries": 16,
+  "model_calls": 0
+ },
+ "doctrine": "Erase only what you committed to first. A tombstone keeps the content and the chain; a hard delete breaks the chain; mutating a payload is indistinguishable from tampering; commit-then-delete keeps a verifiable certificate of the erased set but cannot keep the content.",
+ "hypotheses": {
+  "H1_keep": "SUPPORTED",
+  "H2_tombstone": "SUPPORTED",
+  "H3_truncation_blind": "SUPPORTED",
+  "H4_middle_and_mutation": "SUPPORTED",
+  "H5_commit_delete": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000609",
+ "seal_number": 609,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9d9e0d8989d8235feacaa7b1ef5dc06d15adc715aa8fca91cdb293b4903efa2c",
+ "bundle": "https://clawx.click/evidence/e433-e-2026-11-27/",
+ "verifier_checks": "44/44",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm; deterministic arithmetic, not LLM agents; 0 model calls.",
+  "Erasure is a SQL delete or payload mutation, not a disk wipe.",
+  "The pre-commitment root is a SHA-256 over the stored entry hashes, held in the report.",
+  "One host; two salts; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

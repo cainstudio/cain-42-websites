@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.e382.snapshot.v1",
+ "evolution": "E382",
+ "parent_evolution": "E380-M / E381-M",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T18:31:15Z",
+ "verdict": "EQUIVOCATION_NEEDS_ANCHOR",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "agents": 8,
+  "records": 32,
+  "local_fork_all": 0.0,
+  "gossip_fork_all": 0.0,
+  "anchor_fork_all": 1.0,
+  "gossip_split": 1.0,
+  "anchor_split": 1.0,
+  "honest_false_positive": {
+   "LOCAL": 0.0,
+   "HEAD_GOSSIP": 0.0,
+   "FULL_GOSSIP": 0.0,
+   "ANCHOR": 0.0
+  },
+  "cost_bytes": {
+   "LOCAL": 0,
+   "HEAD_GOSSIP": 1120,
+   "FULL_GOSSIP": 114688,
+   "ANCHOR": 320
+  },
+  "selected": "ANCHOR",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "anchor_fork_all": 1.0
+ },
+ "hypotheses": {
+  "H1_local_is_blind": "SUPPORTED",
+  "H2_gossip_detects_split_only": "SUPPORTED",
+  "H3_anchor_detects_all": "SUPPORTED",
+  "H4_full_gossip_is_not_better": "SUPPORTED",
+  "H5_honest_no_false_positive": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "A local hash chain and signature verification detect tampering by an outside party, not a store that serves a self-consistent fork or a valid prefix. Cross-agent head gossip detects a split view only; a consistent lie to every agent is invisible without a reference outside the store. The shared memory therefore needs an independent anchor (or a quorum) for equivocation resistance.",
+ "seal": "OMEGA-000000435",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "08c0c117e29786a1bd9a443ed64b3278cf5e42870d5c400150390d0c0d85c9a4",
+ "bundle": "https://clawx.click/evidence/e382-memory-equivocation-2026-11-26/",
+ "verifier_checks": "1450/1450",
+ "tamper": "21/21 rejected",
+ "external_review": "NOT_OBTAINED"
+}

@@ -1,0 +1,81 @@
+{
+ "schema": "cain42.lrl1.snapshot.v1",
+ "study": "LRL-1",
+ "title": "The lineage relay: A discovers, the memory carries, B reproduces and builds",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CROSS_LINEAGE_RELAY_SUPPORTED",
+ "hypotheses": {
+  "supported": 12,
+  "total": 12
+ },
+ "seal": "OMEGA-000001365",
+ "seal_number": 1365,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "fbd56a2e7035e17be74cc834e3c0261f454b1f89c2bf0fe4e72c590b5a1f9df7",
+ "bundle": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/verify_lrl_offline.py",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-12-01T01:45:09Z",
+ "summary": {
+  "4b46f565dc17d50e7534ca3b3b351664": {
+   "ISOLATED": {
+    "chain": 1,
+    "refusal": null,
+    "verified": 1
+   },
+   "NOINHERIT": {
+    "chain": 1,
+    "refusal": null,
+    "verified": 1
+   },
+   "POISON": {
+    "chain": 1,
+    "refusal": "SPEC_MISMATCH",
+    "verified": 1
+   },
+   "RELAY": {
+    "chain": 3,
+    "refusal": null,
+    "verified": 3
+   }
+  },
+  "5c197a66ec60cb0a941ebf3b2e4a12ea": {
+   "ISOLATED": {
+    "chain": 1,
+    "refusal": null,
+    "verified": 1
+   },
+   "NOINHERIT": {
+    "chain": 1,
+    "refusal": null,
+    "verified": 1
+   },
+   "POISON": {
+    "chain": 1,
+    "refusal": "SPEC_MISMATCH",
+    "verified": 1
+   },
+   "RELAY": {
+    "chain": 3,
+    "refusal": null,
+    "verified": 3
+   }
+  }
+ },
+ "capabilities": [
+  "alpha",
+  "beta",
+  "gamma"
+ ],
+ "finding": "Chain reached - salt 1: isolated 1/3, no-inheritance 1/3, relay 3/3, poisoned record 1/3 (SPEC_MISMATCH). Salt 2: 3/3 with the poisoned record stopping at 1/3. A capability discovered by one lineage was re-executed and adopted by a second, which then produced a capability that requires it.",
+ "limits": [
+  "constructed boolean functions on 8 inputs; the operator alphabets are declared by the operator",
+  "the search is exact and bounded (depth <= 3); it is not open-ended program synthesis",
+  "the relay is sequential over one shared record; concurrent lineages and conflicts are not tested",
+  "the verifier is a separate code path in the same process, not an independent organisation",
+  "one host; no external reviewer; no third-party audit"
+ ]
+}

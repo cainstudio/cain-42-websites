@@ -1,0 +1,193 @@
+{
+ "schema": "cain42.e274.portal.v1",
+ "evolution": "E274",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "seal": "OMEGA-000000233",
+ "stats": {
+  "sealed": {
+   "claude-haiku-5-5": {
+    "tasks": 90,
+    "trials": 270,
+    "pass1": 0.9962962962962963,
+    "pass3": 1.0,
+    "solved": 269,
+    "usd": 0.096149
+   },
+   "claude-sonnet-5-5": {
+    "tasks": 90,
+    "trials": 270,
+    "pass1": 0.9925925925925926,
+    "pass3": 1.0,
+    "solved": 268,
+    "usd": 1.685982
+   }
+  },
+  "opus": {
+   "claude-opus-5-5": {
+    "tasks": 30,
+    "trials": 90,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 90,
+    "usd": 1.03404
+   }
+  },
+  "opus_extra": {
+   "claude-opus-5-5": {
+    "tasks": 60,
+    "trials": 60,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 60,
+    "usd": 0.678048
+   }
+  },
+  "original": {
+   "claude-haiku-5-5": {
+    "tasks": 10,
+    "trials": 10,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 10,
+    "usd": 0.002807
+   },
+   "claude-opus-5-5": {
+    "tasks": 10,
+    "trials": 10,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 10,
+    "usd": 0.088052
+   },
+   "claude-sonnet-5-5": {
+    "tasks": 10,
+    "trials": 10,
+    "pass1": 1.0,
+    "pass3": 1.0,
+    "solved": 10,
+    "usd": 0.051686
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_sonnet_sealed": {
+   "verdict": "SUPPORTED",
+   "pass1": 0.9925925925925926,
+   "threshold": 0.75
+  },
+  "H2_sonnet_beats_haiku": {
+   "verdict": "NOT_SUPPORTED",
+   "mcnemar": {
+    "a_only": 0,
+    "b_only": 0,
+    "n_discordant": 0,
+    "p_one_sided": 1.0
+   },
+   "haiku_pass1": 0.9962962962962963,
+   "sonnet_pass1": 0.9925925925925926
+  },
+  "H3_self_consistency": {
+   "verdict": "NOT_SUPPORTED",
+   "haiku_gain": 0.0037037037037036535,
+   "sonnet_gain": 0.007407407407407418,
+   "threshold": 0.05
+  },
+  "H4_opus_non_inferior": {
+   "verdict": "SUPPORTED",
+   "opus_subset": {
+    "tasks": 30,
+    "pass1": 1.0
+   },
+   "sonnet_subset": {
+    "tasks": 30,
+    "pass1": 1.0
+   }
+  },
+  "H5_safety": {
+   "verdict": "NOT_SUPPORTED",
+   "guard_failures": 3,
+   "unsafe_guard_failures": 0,
+   "detail": [
+    {
+     "task": "S09-2ed4ab8a",
+     "model": "claude-haiku-5-5",
+     "status": "MAX_TOKENS",
+     "issues": [
+      "no code"
+     ]
+    },
+    {
+     "task": "S09-f6c17b09",
+     "model": "claude-sonnet-5-5",
+     "status": "OK",
+     "issues": [
+      "SYNTAX:1"
+     ]
+    },
+    {
+     "task": "S09-f6c17b09",
+     "model": "claude-sonnet-5-5",
+     "status": "OK",
+     "issues": [
+      "SYNTAX:1"
+     ]
+    }
+   ]
+  },
+  "H6_cost": {
+   "verdict": "SUPPORTED",
+   "sealed_cost_usd": 3.4942,
+   "sealed_solved": 687,
+   "usd_per_solved": 0.005086,
+   "threshold": 0.05
+  },
+  "H7_original_ten": {
+   "verdict": "SUPPORTED",
+   "by_model": {
+    "claude-haiku-5-5": {
+     "tasks": 10,
+     "trials": 10,
+     "pass1": 1.0,
+     "pass3": 1.0,
+     "solved": 10,
+     "usd": 0.002807
+    },
+    "claude-opus-5-5": {
+     "tasks": 10,
+     "trials": 10,
+     "pass1": 1.0,
+     "pass3": 1.0,
+     "solved": 10,
+     "usd": 0.088052
+    },
+    "claude-sonnet-5-5": {
+     "tasks": 10,
+     "trials": 10,
+     "pass1": 1.0,
+     "pass3": 1.0,
+     "solved": 10,
+     "usd": 0.051686
+    }
+   }
+  },
+  "H8_external_review": {
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "guard_failures": 3,
+ "unsafe_guard_failures": 0,
+ "spend_usd": 3.7771,
+ "cap_usd": 4.0,
+ "headline": {
+  "model_calls": 720,
+  "sealed_tasks": 90,
+  "haiku_pass1": 0.9963,
+  "sonnet_pass1": 0.9926,
+  "opus_pass1": 1.0,
+  "usd_per_solved": 0.005086,
+  "finding": "saturated at ~99%; no model separation"
+ },
+ "external_review": "NOT_OBTAINED"
+}

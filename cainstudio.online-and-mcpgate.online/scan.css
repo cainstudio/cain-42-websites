@@ -1,0 +1,90 @@
+:root {
+  --bg: #070b14;
+  --panel: #0d1421;
+  --line: rgba(122, 150, 198, .24);
+  --ink: #eef3fb;
+  --mut: #a9b6cc;
+  --red: #ff3b4a;
+  --green: #3ddc97;
+  --amber: #f5b84b;
+  --cyan: #22d3ee;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(58% 120% at 12% 0%, rgba(255, 59, 74, .16), transparent 62%),
+    radial-gradient(48% 110% at 92% 4%, rgba(34, 211, 238, .12), transparent 64%),
+    var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+a { color: var(--cyan); }
+.scan-wrap { max-width: 860px; margin: 0 auto; padding: 34px 18px 80px; }
+.scan-kicker {
+  margin: 0 0 6px; color: var(--red);
+  font: 800 10.5px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: .13em; text-transform: uppercase;
+}
+h1 { margin: 0 0 6px; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.02; letter-spacing: -.04em; }
+.scan-lede { margin: 0 0 18px; color: var(--mut); max-width: 68ch; }
+.scan-lede b { color: #fff; }
+.scan-card {
+  border: 1px solid var(--line); border-radius: 14px;
+  background: linear-gradient(180deg, rgba(18, 27, 44, .96), rgba(8, 14, 24, .99));
+  padding: 14px; margin: 0 0 14px;
+}
+.scan-samples { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.scan-samples button {
+  border: 1px solid var(--line); background: rgba(122, 150, 198, .07);
+  color: #c7d3e6; border-radius: 999px; padding: 4px 9px;
+  font: 700 10.5px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  cursor: pointer;
+}
+.scan-samples button:hover { border-color: rgba(34, 211, 238, .6); }
+.scan-code {
+  width: 100%; min-height: 160px; resize: vertical;
+  border: 1px solid var(--line); border-radius: 9px;
+  background: #060b13; color: #dbe6f7; padding: 10px 11px;
+  font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.scan-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 10px 0 0; }
+.scan-btn {
+  border: 0; border-radius: 9px; background: var(--red); color: #fff;
+  padding: 10px 15px; font: inherit; font-weight: 850; cursor: pointer;
+  box-shadow: 0 10px 30px -12px rgba(255, 59, 74, .8);
+}
+.scan-btn:hover { filter: brightness(1.08); }
+.scan-btn.alt { background: transparent; color: var(--ink); border: 1px solid var(--line); box-shadow: none; }
+.scan-btn:disabled { opacity: .55; cursor: default; }
+.scan-status { color: #8fa0ba; font-size: .82rem; }
+.scan-result { margin: 10px 0 0; border-top: 1px dashed rgba(122, 150, 198, .22); padding-top: 10px; font-size: .88rem; }
+.scan-grade {
+  display: inline-block; font: 900 11px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: .06em; border-radius: 6px; padding: 1px 8px; margin-right: 6px;
+}
+.scan-grade.ok { color: #c9ffe8; background: rgba(61, 220, 151, .14); border: 1px solid rgba(61, 220, 151, .4); }
+.scan-grade.warn { color: #ffe6b8; background: rgba(245, 184, 75, .15); border: 1px solid rgba(245, 184, 75, .42); }
+.scan-grade.bad { color: #ffd7da; background: rgba(255, 59, 74, .18); border: 1px solid rgba(255, 59, 74, .45); }
+.scan-find { border-top: 1px dashed rgba(122, 150, 198, .16); padding: 7px 0 0; margin: 7px 0 0; }
+.scan-find b { color: #fff; }
+.scan-find code, .scan-result code {
+  font: 11.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: #ffd7da; background: rgba(255, 59, 74, .1); border-radius: 4px; padding: 1px 4px;
+}
+.scan-checks { list-style: none; margin: 6px 0 0; padding: 0; }
+.scan-checks li { padding: 3px 0; border-top: 1px dashed rgba(122, 150, 198, .14); }
+.scan-ok { color: var(--green); }
+.scan-bad { color: var(--red); }
+.scan-h2 { margin: 0 0 4px; font-size: 1.1rem; }
+.scan-muted { margin: 0; color: var(--mut); font-size: .86rem; }
+.scan-next ol { margin: 8px 0; padding-left: 20px; color: var(--mut); }
+.scan-next li { margin: 3px 0; }
+.scan-next b { color: #fff; }
+.scan-link { font-weight: 700; }
+.scan-foot { color: #8fa0ba; font-size: .78rem; line-height: 1.5; }
+.scan-foot b { color: #c7d3e6; }
+@media (max-width: 560px) {
+  .scan-wrap { padding: 22px 14px 60px; }
+  .scan-actions { align-items: flex-start; }
+}

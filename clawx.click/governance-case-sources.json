@@ -1,0 +1,372 @@
+{
+ "schema": "cain42.governance-case.sources.v1",
+ "reviewed": "2026-11-15",
+ "note": "Third-party sources. None mentions or endorses CAIN-42. Summaries restate publisher descriptions.",
+ "sources": [
+  {
+   "id": "gonDrT3y4h0",
+   "title": "Policy-Checked, Attributable, Revocable, Provable AI Agent Authorization",
+   "url": "https://www.youtube.com/watch?v=gonDrT3y4h0",
+   "speaker": "Speaker names not confirmed in this review",
+   "publisher": "LF Decentralized Trust",
+   "publicationDate": "2026-10-02",
+   "sourceType": "Open-source project talk",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "auth",
+    "evidence"
+   ],
+   "sourceSummary": "Introduces Caracal, an open-source AI authorization project in the LF Decentralized Trust mentorship program. The publisher's description says it covers why API-key and identity models fall short for agents, what authority means for autonomous systems, and an architecture for policy-based authorization, attribution, revocation and auditability.",
+   "cainRelationship": "It makes the same separation CAIN-42 is built on: what an agent is able to do is a different question from what it holds authority to do, and the second must be answered outside the model.",
+   "cainApplication": "MCPGate refuses a governed tools/call that does not carry a signed, short-lived capability token bound to that call's parameters and usable once. A changed argument or a replayed token is refused.",
+   "implementationStatus": "Implemented; public evidence limited",
+   "implementationEvidence": [
+    "https://mcpgate.online/#playground",
+    "https://mcpgate.online/#where"
+   ],
+   "limitations": "Caracal is a separate project. Its talk does not mention, validate or endorse CAIN-42.",
+   "timestamps": []
+  },
+  {
+   "id": "fKIchBrNFZ4",
+   "title": "Trust and Guardrails Governing Autonomous AI Agents on Azure",
+   "url": "https://www.youtube.com/watch?v=fKIchBrNFZ4",
+   "speaker": "Nicholas Chang",
+   "publisher": "Nicholas Chang (individual channel)",
+   "publicationDate": "2026-10-24",
+   "sourceType": "Independent technical presentation",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "auth"
+   ],
+   "sourceSummary": "Per the publisher's description: authorization changes once software interprets intent and acts for a user. Agents should have their own identities and narrowly scoped permissions, and policy such as spending limits and approval thresholds should live in a dedicated layer between the agent's proposed action and execution, not inside a prompt.",
+   "cainRelationship": "That dedicated layer between proposal and execution is the position CAIN-42 occupies.",
+   "cainApplication": "CAIN decisions are made per proposed action. Only ALLOW is executable; REQUIRE_APPROVAL pauses for a person; unknown or error states are denied. Budget and spending envelopes exist in the AOS mission runtime, which is a reference implementation.",
+   "implementationStatus": "Implemented; public evidence limited",
+   "implementationEvidence": [
+    "https://mcpgate.online/#playground",
+    "https://cainstudio.online/agentic-75"
+   ],
+   "limitations": "This is an individual's presentation about building on Azure. It is not presented here as official Microsoft policy.",
+   "timestamps": []
+  },
+  {
+   "id": "n7qQ_wXq9dw",
+   "title": "How to Build Audit-Ready Governance for Autonomous AI Agents | Okta",
+   "url": "https://www.youtube.com/watch?v=n7qQ_wXq9dw",
+   "speaker": "Okta speakers (The AI Identity Summit)",
+   "publisher": "Okta",
+   "publicationDate": "2026-07-16",
+   "sourceType": "Vendor presentation",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "auth",
+    "evidence"
+   ],
+   "sourceSummary": "Per the publisher's description: a masterclass on keeping a traceable, verifiable audit trail as autonomous systems act for an enterprise, moving from static security snapshots to continuously enforced identity controls, with clear ownership and accountability.",
+   "cainRelationship": "Attributable actions and permission management across an agent's whole lifecycle, including the ability to stop it, are core CAIN-42 requirements.",
+   "cainApplication": "Every MCPGate decision is tied to an agent identity and written to a hash-chained, signed record. Revocation is checked mid-flight at the boundary, and a fleet quarantine (kill switch) stops further authorized actions by an agent or swarm.",
+   "implementationStatus": "Implemented; public evidence limited",
+   "implementationEvidence": [
+    "https://clawx.click/",
+    "https://clawx.click/#offline"
+   ],
+   "limitations": "\"Audit-ready\" is the vendor's phrase, not an independent compliance finding, for Okta or for CAIN-42. A kill switch stops future governed actions; it does not undo completed ones.",
+   "timestamps": []
+  },
+  {
+   "id": "FJp2zJwT5n8",
+   "title": "Agentic Identity: Securing MCP Servers with Kong AI Gateway",
+   "url": "https://www.youtube.com/watch?v=FJp2zJwT5n8",
+   "speaker": "Andrew, product manager at Kong (as named by the publisher)",
+   "publisher": "Kong",
+   "publicationDate": "2026-11-05",
+   "sourceType": "Vendor presentation and demonstration",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "auth"
+   ],
+   "sourceSummary": "Per the publisher's description: agents should stop carrying every credential themselves and route actions through a governed gateway. Covers monitoring MCP traffic, inbound identity, outbound credential translation, token vaulting and fine-grained authorization policy at the gateway.",
+   "cainRelationship": "A gateway placed between agents and MCP tools, acting as both network and identity perimeter, is the architectural position of MCPGate.",
+   "cainApplication": "MCPGate is a JSON-RPC proxy (stdio and HTTP) between an agent and its MCP servers. A tools/call that is unknown, malformed or unauthorized gets a JSON-RPC error and is not forwarded to the server.",
+   "implementationStatus": "Implemented; public evidence limited",
+   "implementationEvidence": [
+    "https://mcpgate.online/#where",
+    "https://mcpgate.online/#playground"
+   ],
+   "limitations": "A gateway governs only the calls routed through it. Tools reached with other credentials or by another path are outside its control, for Kong's gateway and for MCPGate alike.",
+   "timestamps": [
+    {
+     "at": "5:59",
+     "seconds": 359,
+     "label": "Gateway identity perimeter"
+    },
+    {
+     "at": "8:17",
+     "seconds": 497,
+     "label": "MCP governance ladder"
+    },
+    {
+     "at": "23:25",
+     "seconds": 1405,
+     "label": "Gateway authorization models"
+    }
+   ]
+  },
+  {
+   "id": "2vENWxqX1V4",
+   "title": "Trust Is the Next Bottleneck: Why the Agentic Economy Needs Confidential Computing",
+   "url": "https://www.youtube.com/watch?v=2vENWxqX1V4",
+   "speaker": "Pawan Khandavilli, Microsoft",
+   "publisher": "The Linux Foundation",
+   "publicationDate": "2026-07-17",
+   "sourceType": "Conference talk",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "evidence"
+   ],
+   "sourceSummary": "Per the publisher's abstract: agents can authenticate but cannot yet prove what actually ran. OAuth handles authorization, not runtime integrity; prompt-level governance shapes intent, not enforceable policy. The talk applies hardware attestation and measured execution to agent trust and names four gaps, including measured policy-as-code and portable attestation evidence.",
+   "cainRelationship": "CAIN-42 shares the goal of substantiating execution claims with evidence that a relying party can check, instead of only recording an identity.",
+   "cainApplication": "CAIN-42 today produces software-signed, hash-chained records with offline verifiers. Hardware-backed attestation is on the roadmap: an appraisal engine exists in code, and no trusted-execution hardware is deployed.",
+   "implementationStatus": "Planned",
+   "implementationEvidence": [
+    "https://clawx.click/#offline"
+   ],
+   "limitations": "Signed application records are not hardware attestation. CAIN-42 does not claim hardware-attested execution.",
+   "timestamps": []
+  },
+  {
+   "id": "mDADdgWOkXo",
+   "title": "The Authorization Gap: Securing Autonomous AI at Runtime",
+   "url": "https://www.youtube.com/watch?v=mDADdgWOkXo",
+   "speaker": "EnforceAuth",
+   "publisher": "EnforceAuth",
+   "publicationDate": "2026-05-20",
+   "sourceType": "Vendor product presentation",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "auth"
+   ],
+   "sourceSummary": "Per the publisher's description: the central question for AI security moves from \"who are you?\" to \"what are you allowed to do right now?\", answered by runtime authorization enforcement with policy-as-code and auditability for agents, machine identities and MCP tools.",
+   "cainRelationship": "Per-action authorization during ongoing agent activity, rather than a one-time login check, is how CAIN-42 treats authority.",
+   "cainApplication": "Each governed call is decided at the moment it is proposed. The proxy fails closed: a gate error, an unknown trust state or an unavailable replay store refuses the call.",
+   "implementationStatus": "Implemented; public evidence limited",
+   "implementationEvidence": [
+    "https://mcpgate.online/#playground"
+   ],
+   "limitations": "Latency, scale and \"immutable\" audit figures in this video are the vendor's own claims about its own product. They are not repeated here and say nothing about CAIN-42.",
+   "timestamps": []
+  },
+  {
+   "id": "9QebvrrY3KY",
+   "title": "Claude for Long-Horizon Tasks",
+   "url": "https://www.youtube.com/watch?v=9QebvrrY3KY",
+   "speaker": "Lance Martin, Anthropic",
+   "publisher": "AI Engineer",
+   "publicationDate": "2026-07-22",
+   "sourceType": "Conference talk",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "long"
+   ],
+   "sourceSummary": "Per the publisher's description: lessons on building agent harnesses for reliable and secure long-horizon work, including decoupling the brain and hands, self-verification, self-learning, and designing harnesses that evolve.",
+   "cainRelationship": "Separating the reasoning model from the environment where actions run is where an authorization boundary naturally sits. The talk covers the harness; CAIN-42 covers who may act through it.",
+   "cainApplication": "The CAIN AOS mission runtime journals each step, writes an execution intent before an effect, and requires independent verification before a mission is accepted. It is a reference implementation and is not deployed.",
+   "implementationStatus": "Demonstration only",
+   "implementationEvidence": [
+    "https://cainstudio.online/agentic-75"
+   ],
+   "limitations": "Session persistence is not authorization enforcement, and this talk is about Anthropic's platform, not CAIN-42.",
+   "timestamps": []
+  },
+  {
+   "id": "mR-WAvEPRwE",
+   "title": "Anthropic Workshop: Build Agents That Run for Hours",
+   "url": "https://www.youtube.com/watch?v=mR-WAvEPRwE",
+   "speaker": "Ash Prabaker and Andrew Wilson",
+   "publisher": "AI Engineer",
+   "publicationDate": "2026-05-18",
+   "sourceType": "Workshop",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "long"
+   ],
+   "sourceSummary": "Per the publisher's description: why self-evaluation is a trap and adversarial evaluator agents work better, why structured handoffs beat context compaction for coherence drift, decomposing work into testable contracts, and reading traces as the main debugging loop.",
+   "cainRelationship": "If an agent runs for hours, its permissions and stop controls have to stay meaningful for hours. The workshop's point that a producer should not grade itself matches CAIN-42's rule that a producer never verifies its own work.",
+   "cainApplication": "In the CAIN workforce fabric a result is accepted only after a different agent re-checks it. Published endurance evidence is scoped: one continuous one-hour mission (252 of 252 tasks verified) and 1,018 aggregate worker-hours across concurrent workers.",
+   "implementationStatus": "Implemented and publicly evidenced",
+   "implementationEvidence": [
+    "https://clawx.click/evidence/e72-2026-11-14/"
+   ],
+   "limitations": "Hours of demonstrated operation in a workshop do not establish multi-day endurance, and CAIN-42 has not demonstrated a multi-day mission.",
+   "timestamps": [
+    {
+     "at": "2:29",
+     "seconds": 149,
+     "label": "Challenges: context, planning and judgment"
+    },
+    {
+     "at": "17:28",
+     "seconds": 1048,
+     "label": "State-of-the-art harness patterns"
+    },
+    {
+     "at": "25:04",
+     "seconds": 1504,
+     "label": "The generator-evaluator contract"
+    }
+   ]
+  },
+  {
+   "id": "ys6YQ2yfBpM",
+   "title": "Your Old Prompts Are Making Claude Worse",
+   "url": "https://www.youtube.com/watch?v=ys6YQ2yfBpM",
+   "speaker": "Lance Martin, Anthropic",
+   "publisher": "AI Engineer",
+   "publicationDate": "2026-11-06",
+   "sourceType": "Conference talk",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "long"
+   ],
+   "sourceSummary": "Per the publisher's description: auditing prompts for outdated habits, using the prompt cache, designing evals a model can climb, and how a managed-agent harness that separates brain from hands keeps days-long agents reliable and secure.",
+   "cainRelationship": "Reliable autonomy is a system-engineering problem as well as a prompt-writing one. Prompts still matter; they guide the agent.",
+   "cainApplication": "CAIN-42 keeps security-critical authorization out of the prompt: a model, a memory or a plan may propose an action, and none of them can authorize one.",
+   "implementationStatus": "Implemented; public evidence limited",
+   "implementationEvidence": [
+    "https://cainstudio.online/agentic-75"
+   ],
+   "limitations": "The talk does not say prompts are unnecessary, and neither does CAIN-42. Cost and benchmark figures in the talk are Anthropic's own.",
+   "timestamps": [
+    {
+     "at": "1:32",
+     "seconds": 92,
+     "label": "Audit your prompts"
+    },
+    {
+     "at": "18:53",
+     "seconds": 1133,
+     "label": "Harnesses for days-long agents"
+    },
+    {
+     "at": "20:21",
+     "seconds": 1221,
+     "label": "Managed agents: separating brain from hands"
+    }
+   ]
+  },
+  {
+   "id": "yG-5rIJoh_8",
+   "title": "Multi-Agent Patterns: Agent Swarms",
+   "url": "https://www.youtube.com/watch?v=yG-5rIJoh_8",
+   "speaker": "AWS Developers (Strands Agents course, chapter 12)",
+   "publisher": "AWS Developers",
+   "publicationDate": "2026-07-14",
+   "sourceType": "Course lesson and demonstration",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "swarm"
+   ],
+   "sourceSummary": "Per the publisher's description: in a swarm, agents share a workspace, each with its own tools, prompt and specialization. They hand off to each other dynamically and no single agent is permanently in charge.",
+   "cainRelationship": "When leadership moves between agents, authority has to stay explicit at every handoff. That is the delegation problem CAIN-42 addresses.",
+   "cainApplication": "In the CAIN workforce fabric a worker acts only under a signed grant attenuated from its mission, plus a single-use ticket for one task. A child cannot exceed its parent's envelope, and registering a worker grants nothing.",
+   "implementationStatus": "Implemented and publicly evidenced",
+   "implementationEvidence": [
+    "https://clawx.click/evidence/e72-2026-11-14/"
+   ],
+   "limitations": "Swarm coordination does not by itself demonstrate security, correctness or general intelligence.",
+   "timestamps": [
+    {
+     "at": "1:30",
+     "seconds": 90,
+     "label": "Configuration and safety"
+    },
+    {
+     "at": "2:48",
+     "seconds": 168,
+     "label": "Execution and shared state"
+    }
+   ]
+  },
+  {
+   "id": "v7IJ8JNUNQ8",
+   "title": "Meet Kimi K2.6 Agent Swarm",
+   "url": "https://www.youtube.com/watch?v=v7IJ8JNUNQ8",
+   "speaker": "Kimi AI",
+   "publisher": "Kimi AI (Moonshot AI)",
+   "publicationDate": "2026-04-22",
+   "sourceType": "Product demonstration",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "swarm"
+   ],
+   "sourceSummary": "A product demonstration of the Kimi K2.6 Agent Swarm. The publisher advertises up to 300 sub-agents and 4,000 coordinated steps; those are the publisher's figures.",
+   "cainRelationship": "Hundreds of sub-agents taking thousands of steps make bounded authority and per-agent attribution a practical necessity.",
+   "cainApplication": "CAIN-42 has run 1,000 real worker processes on one host, each with its own generated Ed25519 identity and every result independently re-checked. Those workers ran deterministic tools, not model reasoning.",
+   "implementationStatus": "Implemented and publicly evidenced",
+   "implementationEvidence": [
+    "https://clawx.click/evidence/e72-2026-11-14/"
+   ],
+   "limitations": "Advertised scale is not evidence of reliability, and CAIN-42's worker count is not a claim about model intelligence.",
+   "timestamps": []
+  },
+  {
+   "id": "9WCTYK-iHb0",
+   "title": "Visa Intelligent Commerce: Building Trust for the Future of Agentic Commerce",
+   "url": "https://www.youtube.com/watch?v=9WCTYK-iHb0",
+   "speaker": "Visa",
+   "publisher": "Visa",
+   "publicationDate": "2026-05-27",
+   "sourceType": "Vendor presentation",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "commerce"
+   ],
+   "sourceSummary": "Per the publisher's description: as agents search, compare and transact for consumers, trust has to come first. Consumers need confidence the agent stays within their instructions; merchants and issuers need visibility into intent, identity and authorization; consumer control is preserved through clear authorization and secure credential handling.",
+   "cainRelationship": "An agent being able to start a payment is different from holding authority to make it. That is the capability-versus-authority distinction applied to money.",
+   "cainApplication": "CAIN-42 ships wallet-mandate and checkout-mandate review engines that check a supplied mandate record against published rules and sign the result.",
+   "implementationStatus": "Implemented; public evidence limited",
+   "implementationEvidence": [
+    "https://cainstudio.online/agentic-products"
+   ],
+   "limitations": "CAIN-42 has no integration, approval or partnership with Visa, and its mandate engines review records; they do not process payments.",
+   "timestamps": []
+  },
+  {
+   "id": "rF1EsryCAwc",
+   "title": "Jensen Huang's Keynote Highlights at NVIDIA GTC Berlin 2026",
+   "url": "https://www.youtube.com/watch?v=rF1EsryCAwc",
+   "speaker": "Jensen Huang, NVIDIA",
+   "publisher": "NVIDIA",
+   "publicationDate": "2026-10-25",
+   "sourceType": "Keynote highlights",
+   "verificationStatus": "metadata and publisher description verified",
+   "verifiedAt": "2026-11-15",
+   "categories": [
+    "commerce",
+    "swarm"
+   ],
+   "sourceSummary": "Per the publisher's description: how AI factories are evolving to run agents and why physical AI is the next frontier, with announcements across AI infrastructure, safe agents, open models, enterprise AI, healthcare, mobility and robotics.",
+   "cainRelationship": "Execution governance is one component of a much larger agent stack that runs from chips to robots.",
+   "cainApplication": "CAIN-42's physical-systems work is simulation only. No hardware is governed today, and physical deployment is on the roadmap.",
+   "implementationStatus": "Planned",
+   "implementationEvidence": [
+    "https://cainstudio.online/agentic-75"
+   ],
+   "limitations": "A keynote vision does not establish CAIN-42's suitability for safety-critical physical deployment.",
+   "timestamps": []
+  }
+ ]
+}

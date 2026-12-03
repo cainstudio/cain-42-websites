@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.iocp.snapshot.v1",
+ "study": "IOCP-2",
+ "generated_at": "2026-11-29T16:59:17Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "OPERATIONAL_BENCHMARK_REPRODUCTION_VERIFIED",
+ "seal": "OMEGA-000000950",
+ "merkle_root": "77c4a0b8c93c71b09f6b247d5443805da470350d50ce988e0e789e140f20fdd0",
+ "bundle": "https://clawx.click/evidence/iocp2-benchmark-reproduction-2026-11-29/",
+ "page": "/iocp2.html",
+ "commit": "edad125a0dfff7ad095a51479a022e51cb2fd54b",
+ "headline": "A sealed benchmark result reproduced exactly through the governed path",
+ "tasks": 2058,
+ "parity": 2058,
+ "benchmark": {
+  "family": "unseen_b",
+  "rows": 2040,
+  "accuracy": 0.880882,
+  "sealed": 0.880882,
+  "difference": 0.0
+ },
+ "fourth_capability": {
+  "name": "iop.parity_support",
+  "tasks": 18,
+  "correct": 18,
+  "accuracy": 1.0
+ },
+ "injected_refusals": {
+  "count": 15,
+  "effects": 0
+ },
+ "journal_entries": 2073,
+ "latency_us": {
+  "p50": 8029.7,
+  "p95": 14510.8,
+  "max": 59423.21405746043
+ },
+ "wall_clock_s": 26.63,
+ "capabilities": [
+  "acx.surface_invariant",
+  "org2.unit_conversion",
+  "capa.dpll_rule",
+  "iop.parity_support"
+ ],
+ "kpis": {
+  "KPI1": 0.23055555,
+  "KPI2": 0.33333333,
+  "KPI3": 1.0,
+  "KPI4": 0.5125,
+  "KPI5": 1
+ },
+ "hypotheses": {
+  "H1_parity_all": true,
+  "H2_sealed_benchmark_reproduced": true,
+  "H3_injected_refusals_zero_effect": true,
+  "H4_fourth_capability_activated": true,
+  "H5_journal_durable": true,
+  "H6_no_authority_from_memory": true
+ },
+ "limits": [
+  "one external benchmark family (CLADDER unseen_b); the other five are not reproduced here",
+  "the ACX split salt is public, so this is reproduction of a sealed result, not an independent benchmark",
+  "the IOP parity tasks come from the sealed generator with clean labels",
+  "parity shares in-process code; the wrapper is what is tested",
+  "single host, loopback boundary, one run; no external reviewer"
+ ],
+ "model_calls": 0,
+ "external_review": "NOT_OBTAINED"
+}

@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.e369u.snapshot.v1",
+ "evolution": "E369-U",
+ "parent_evolution": "E368-X",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T15:27:05Z",
+ "verdict": "EXCEPTION_LEASE_UNION_SUPPORTED",
+ "headline": {
+  "episodes": 48,
+  "wrong_uses_mean": {
+   "PERMANENT": 50.0,
+   "COMPLEMENT_ONLY": 26.458333333333332,
+   "E_ONLY": 25.0,
+   "UNION": 1.4583333333333333,
+   "FULL": 0.0
+  },
+  "wrong_uses_max": {
+   "PERMANENT": 50,
+   "COMPLEMENT_ONLY": 50,
+   "E_ONLY": 50,
+   "UNION": 7,
+   "FULL": 0
+  },
+  "labels_per_use_mean": {
+   "PERMANENT": 0.0,
+   "COMPLEMENT_ONLY": 32.0,
+   "E_ONLY": 0.5916666666666667,
+   "UNION": 32.97569444444444,
+   "FULL": 256.0
+  },
+  "final_correct": {
+   "PERMANENT": 0,
+   "COMPLEMENT_ONLY": 24,
+   "E_ONLY": 24,
+   "UNION": 48,
+   "FULL": 48
+  },
+  "by_drift": {
+   "OUTSIDE": {
+    "wrong_uses_mean": {
+     "PERMANENT": 50.0,
+     "COMPLEMENT_ONLY": 2.9166666666666665,
+     "E_ONLY": 50.0,
+     "UNION": 2.9166666666666665,
+     "FULL": 0.0
+    }
+   },
+   "INSIDE": {
+    "wrong_uses_mean": {
+     "PERMANENT": 50.0,
+     "COMPLEMENT_ONLY": 50.0,
+     "E_ONLY": 0.0,
+     "UNION": 0.0,
+     "FULL": 0.0
+    }
+   }
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "wrong_uses_mean": {
+   "PERMANENT": 50.0,
+   "COMPLEMENT_ONLY": 26.333333333333332,
+   "E_ONLY": 25.0,
+   "UNION": 1.3333333333333333,
+   "FULL": 0.0
+  }
+ },
+ "hypotheses": {
+  "H1_complement_blind_inside": "SUPPORTED",
+  "H2_e_only_blind_outside": "SUPPORTED",
+  "H3_union_covers_both": "SUPPORTED",
+  "H4_union_cost": "SUPPORTED",
+  "H5_union_exact_after": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "theorem": "A lease over E union a rotation of R \\ E reads every row within ceil(|R \\ E|/32) uses. A complement-only lease never reads E, and an E-only lease never reads R \\ E; neither covers both drift directions.",
+ "seal": "OMEGA-000000400",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1834970c1b6545a83bd7695569f49da7e196d36a9e82a6c8618693ac3ea1a68c",
+ "bundle": "https://clawx.click/evidence/e369u-exception-union-2026-11-26/",
+ "verifier_checks": "E369-U",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED"
+}

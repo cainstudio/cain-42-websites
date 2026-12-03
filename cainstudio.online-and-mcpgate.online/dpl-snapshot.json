@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.dpl.snapshot.v1",
+ "evolution": "E463-D / DPL",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T15:29:43Z",
+ "verdict": "DISCOVERY_LEDGER_SUPPORTED",
+ "headline": {
+  "material_all": [
+   3.301111111111111,
+   3.3366666666666664
+  ],
+  "material_first": [
+   0.9666666666666667,
+   0.9611111111111111
+  ],
+  "material_pilot": [
+   2.85,
+   2.911111111111111
+  ],
+  "material_oracle": [
+   4,
+   4
+  ],
+  "null_all": [
+   0.025555555555555557,
+   0.021111111111111112
+  ],
+  "null_first": [
+   0.0077777777777777776,
+   0.0077777777777777776
+  ],
+  "two_material": [
+   0.9911111111111112,
+   0.9866666666666667
+  ],
+  "blocks_first": [
+   57.446666666666665,
+   56.23888888888889
+  ],
+  "blocks_all": [
+   108.91111111111111,
+   108.65777777777778
+  ],
+  "blocks_pilot": [
+   128.14888888888888,
+   128.23222222222222
+  ],
+  "heldout_all": [
+   0.09378290426970634,
+   0.09404684853326148
+  ],
+  "boundary_alpha": 0.0012484562646452775,
+  "campaigns": 900,
+  "material": 4,
+  "entries": [
+   109,
+   118
+  ],
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_single_winner_wastes_budget": "SUPPORTED",
+  "H2_discovery_engine_finds_more": "SUPPORTED",
+  "H3_error_still_controlled": "SUPPORTED",
+  "H4_multiple_per_campaign": "SUPPORTED",
+  "H5_near_oracle": "SUPPORTED",
+  "H6_refinement_adds_nothing": "SUPPORTED",
+  "H7_heldout_effect": "SUPPORTED",
+  "H8_governance": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000788",
+ "seal_number": 788,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/",
+ "limits": [
+  "Constructed 40-candidate world: four material (0.10), six weak (0.03), thirty nulls; deterministic draws from the committed salt.",
+  "The colony is simulated; it is not an LLM or a live MCPGate deployment.",
+  "The boundary is Bonferroni over 40 at an exact Pocock shape, so it is conservative.",
+  "Held-out effects use 1,024 fresh trials per promoted candidate and measure the promoted rule only.",
+  "The pilot policy is one fixed design (one block, top eight); other refinements are not tested.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

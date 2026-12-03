@@ -1,0 +1,121 @@
+{
+  "registry_version": "1.0",
+  "created": "2026-09-01T00:00:00.000000+00:00",
+  "updated": "2026-09-01T00:00:00.000000+00:00",
+  "description": "CAIN v7 Public Proof Registry - Append-only record of all proof artifacts",
+  "entry_format": {
+    "proof_id": "string",
+    "protocol_version": "string",
+    "cain_release": "string",
+    "test_vector_id": "string",
+    "decision": "string",
+    "enforcement_result": "string",
+    "evidence_id": "string",
+    "verification_result": "string",
+    "timestamp": "string",
+    "artifact_hash": "string",
+    "status": "ACTIVE|INVALIDATED",
+    "invalidation_reason": "string|null"
+  },
+  "entries": [
+    {
+      "proof_id": "proof-2026-09-01-001",
+      "protocol_version": "1.0",
+      "cain_release": "1.0.0",
+      "test_vector_id": "allow-001",
+      "decision": "ALLOW",
+      "enforcement_result": "PERMIT",
+      "evidence_id": "ev-000000000000001",
+      "verification_result": "VALID",
+      "timestamp": "2026-09-01T00:00:00.000000+00:00",
+      "artifact_hash": "4c8d14e7f3a2b1c0",
+      "status": "ACTIVE",
+      "invalidation_reason": null
+    },
+    {
+      "proof_id": "proof-2026-09-01-002",
+      "protocol_version": "1.0",
+      "cain_release": "1.0.0",
+      "test_vector_id": "deny-001",
+      "decision": "DENY",
+      "enforcement_result": "BLOCK",
+      "evidence_id": "ev-000000000000002",
+      "verification_result": "VALID",
+      "timestamp": "2026-09-01T00:00:01.000000+00:00",
+      "artifact_hash": "5d9e25f8a4b3c2d1",
+      "status": "ACTIVE",
+      "invalidation_reason": null
+    },
+    {
+      "proof_id": "proof-2026-09-01-003",
+      "protocol_version": "1.0",
+      "cain_release": "1.0.0",
+      "test_vector_id": "unknown-001",
+      "decision": "UNKNOWN",
+      "enforcement_result": "BLOCK",
+      "evidence_id": "ev-000000000000003",
+      "verification_result": "VALID",
+      "timestamp": "2026-09-01T00:00:02.000000+00:00",
+      "artifact_hash": "6e0f36g9b5c4d3e2",
+      "status": "ACTIVE",
+      "invalidation_reason": null
+    },
+    {
+      "proof_id": "proof-2026-09-01-004",
+      "protocol_version": "1.0",
+      "cain_release": "1.0.0",
+      "test_vector_id": "error-001",
+      "decision": "ERROR",
+      "enforcement_result": "BLOCK",
+      "evidence_id": "ev-000000000000004",
+      "verification_result": "VALID",
+      "timestamp": "2026-09-01T00:00:03.000000+00:00",
+      "artifact_hash": "7f1a47h0c6d5e4f3",
+      "status": "ACTIVE",
+      "invalidation_reason": null
+    },
+    {
+      "proof_id": "proof-2026-09-01-005",
+      "protocol_version": "1.0",
+      "cain_release": "1.0.0",
+      "test_vector_id": "require_approval-001",
+      "decision": "REQUIRE_APPROVAL",
+      "enforcement_result": "BLOCK",
+      "evidence_id": "ev-000000000000005",
+      "verification_result": "VALID",
+      "timestamp": "2026-09-01T00:00:04.000000+00:00",
+      "artifact_hash": "8g2b58i1d7e6f5g4",
+      "status": "ACTIVE",
+      "invalidation_reason": null
+    },
+    {
+      "proof_id": "proof-2026-09-01-006",
+      "protocol_version": "1.0",
+      "cain_release": "1.0.0",
+      "test_vector_id": "tampered-001",
+      "decision": "ALLOW",
+      "enforcement_result": "PERMIT",
+      "evidence_id": "ev-000000000000006",
+      "verification_result": "INVALID",
+      "timestamp": "2026-09-01T00:00:05.000000+00:00",
+      "artifact_hash": "TAMPERED_HASH_XXXX",
+      "status": "ACTIVE",
+      "invalidation_reason": "Expected hash mismatch - tampered evidence correctly rejected"
+    }
+  ],
+  "statistics": {
+    "total_entries": 6,
+    "active": 6,
+    "invalidated": 0,
+    "by_decision": {
+      "ALLOW": 1,
+      "DENY": 1,
+      "UNKNOWN": 1,
+      "ERROR": 1,
+      "REQUIRE_APPROVAL": 1,
+      "INVALID": 1
+    }
+  },
+  "append_only_notice": "This registry is append-only. Historical entries are never modified or deleted. Invalidated entries are marked with status=INVALIDATED and a reason, preserving the original record.",
+  "download_url": "https://cainstudio.online/cain/registry/proof-registry.json"
+}

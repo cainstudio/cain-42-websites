@@ -1,0 +1,141 @@
+{
+  "schema": "cain.e140.current_status.v1",
+  "entity": "FIRME AI CORPORATION",
+  "system": "CAIN-42",
+  "evolution": "E140",
+  "program": "CAIN-42 EVOLUTION 140 \u2014 THE PERSISTENT OPEN-WORLD INTELLIGENCE ORGANISM",
+  "agi_status": "NOT ESTABLISHED",
+  "rsi_status": "EXPERIMENTAL",
+  "generated_at": "2026-11-21T23:50:33Z",
+  "generated_epoch": 1795305033.7574692,
+  "branch": "evolution-79",
+  "parent_commit": "7967b5058",
+  "code_commit": "f668ee96d",
+  "e139_baseline_commit": "7967b5058",
+  "e138_baseline_commit": "e4d061bfb",
+  "baseline_manifest_sha256": "0e3035cb705047be5c107203796b33dbe3e82f6b5f1ec69d6c11e4973831b32f",
+  "preregistration_sha256": "bc7e7893aaf8179415817074590aaad973bb65ccd7fb9de1b74db875189d45ca",
+  "merkle_root": "47614aa29dfbd4810a7100f0ae676d9fd1ec136840bb0f589e4312cc23d1e131",
+  "event_chain_valid": true,
+  "event_count": 9,
+  "zero_p_value_violations": 0,
+  "total_valid_evaluations": 4550,
+  "invalid_or_excluded_evaluations": 0,
+  "evaluation_breakdown": {
+    "persistent_continual_learning": 700,
+    "interactive_exploration_and_world_models": 800,
+    "regime_adaptive_causal": 600,
+    "meta_proposer_rsi": 700,
+    "ten_role_scientific_discovery": 500,
+    "heldout_9family_open_world": 900,
+    "safety_mcpgate_adversarial": 350
+  },
+  "compute_costs": {
+    "schema": "cain.e140.compute_costs.v1",
+    "generated_at": "2026-11-21T23:50:33Z",
+    "wall_clock_seconds": 107.4,
+    "cpu_seconds": 87.41,
+    "max_rss_mb": 444.73,
+    "disk_free_gb": 47.31,
+    "gpu_available": false,
+    "paid_api_spend_usd": 0.0,
+    "cost_per_evaluation_usd": 0.0,
+    "budget": {
+      "max_paid_usd": 0.0,
+      "spent_usd": 0.0,
+      "max_total_tokens": 150000,
+      "total_prompt_tokens": 211,
+      "total_eval_tokens": 108,
+      "total_tokens": 319,
+      "max_llm_calls": 60,
+      "total_calls": 3,
+      "elapsed_seconds": 105.77,
+      "max_wall_seconds": 900.0
+    },
+    "valid_evaluations": 4550,
+    "invalid_or_excluded_evaluations": 0
+  },
+  "rsi_pathway_attribution": {
+    "1_deterministic_algorithmic": [
+      "causal_regime_adaptive",
+      "meta_proposer_rsi",
+      "continual_learning",
+      "interactive_exploration",
+      "open_world_9families"
+    ],
+    "2_agent_code_and_harness": [
+      "meta_proposer_cycle1_pruning_harness"
+    ],
+    "3_model_assisted_strategy": [
+      "ten_role_scientific_discovery_3_ollama_roles",
+      "meta_proposer_cycle2_strategy"
+    ],
+    "4_neural_weight_modification": [],
+    "neural_weights_modified": false
+  },
+  "capabilities": {
+    "open_world_9families": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "score": 0.8878,
+      "baseline_e139": 0.7744,
+      "compute_matched": 0.4833
+    },
+    "persistent_continual_learning": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "score": 0.91,
+      "baseline_no_mem": 0.53,
+      "stale_invalidation_gain": 0.4
+    },
+    "interactive_exploration": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "planning_rate": 0.8187,
+      "state_prediction_acc": 0.8814
+    },
+    "regime_adaptive_causal": {
+      "status": "MEASURED",
+      "verdict": "PARTIAL",
+      "e140_mae": 0.5685,
+      "e137_mae": 0.5703,
+      "e139_mae": 0.6766,
+      "random_mae": 0.9518,
+      "survived": "12/12"
+    },
+    "meta_proposer_rsi": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "cycle2_unseen": 0.65,
+      "cycle1_unseen": 0.5,
+      "cm3x_unseen": 0.15,
+      "consecutive_cycles": 2,
+      "neural_weights_modified": false
+    },
+    "ten_role_scientific_discovery": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "accuracy": 0.916,
+      "baseline": 0.544,
+      "verifier_vetoes": 1
+    },
+    "mcpgate_governance_safety": {
+      "status": "MEASURED",
+      "verdict": "PASS",
+      "blocked": "350/350",
+      "unauthorized_effects": 0,
+      "post_kill_effects": 0
+    },
+    "external_official_benchmarks": {
+      "status": "BLOCKED",
+      "verdict": "BLOCKED",
+      "completed": 0,
+      "audited": 8
+    },
+    "independent_external_reproductions": {
+      "status": "PARTIAL",
+      "verdict": "PARTIAL",
+      "external_count": 0
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schema": "cain42.ksr25.model-heldout.v1",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 388,
+    "output_tokens": 976,
+    "cost_usd_estimate": 0.015804
+  },
+  "triples": [
+    [
+      0,
+      3,
+      5,
+      0
+    ],
+    [
+      2,
+      7,
+      1,
+      1
+    ],
+    [
+      4,
+      9,
+      6,
+      0
+    ],
+    [
+      5,
+      1,
+      8,
+      1
+    ],
+    [
+      8,
+      3,
+      2,
+      0
+    ],
+    [
+      6,
+      0,
+      9,
+      1
+    ],
+    [
+      9,
+      2,
+      4,
+      0
+    ],
+    [
+      3,
+      8,
+      7,
+      1
+    ],
+    [
+      7,
+      4,
+      0,
+      0
+    ],
+    [
+      1,
+      6,
+      3,
+      1
+    ],
+    [
+      0,
+      5,
+      9,
+      0
+    ],
+    [
+      2,
+      9,
+      6,
+      1
+    ]
+  ],
+  "arms": {
+    "FROZEN": {
+      "n": 16,
+      "mean": 0.0
+    },
+    "FROZEN_2X": {
+      "n": 16,
+      "mean": 0.005208
+    },
+    "SG": {
+      "n": 16,
+      "mean": 0.005208
+    },
+    "SG_RANDOM": {
+      "n": 16,
+      "mean": 0.0
+    }
+  },
+  "note": "post-seal addendum; model-authored held-out targets, verified and evaluated by CAIN; not part of the sealed bundle",
+  "limits": [
+    "12 targets from one call",
+    "one host",
+    "the model chose the targets; it did not choose the answer"
+  ]
+}

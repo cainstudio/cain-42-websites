@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.level_e.packet.snapshot.v1",
+ "packet": "level-e-reviewer-packet-2026-12-01",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "review_status": "AWAITING_EXTERNAL_REVIEWER",
+ "attestations": 0,
+ "seal": "OMEGA-000001563",
+ "seal_number": 1563,
+ "merkle_root": "abf72be08a3dcff754b671c62e089d44da925742206153ef32a7babafd3a8af8",
+ "bundle": "https://clawx.click/evidence/level-e-reviewer-packet-2026-12-01/",
+ "claims": {
+  "C1_LEVX1": {
+   "bundle": "levx-powered-level-e-2026-12-01",
+   "seal": "OMEGA-000001538",
+   "result": "E-C +0.0581, SESOI 0.10, not material"
+  },
+  "C2_LER1": {
+   "bundle": "ler1-level-e-replication-2026-12-01",
+   "seal": "OMEGA-000001534",
+   "result": "supplied +7.50/+6.83; discovery -2.42/-3.00"
+  },
+  "C3_LER2": {
+   "bundle": "ler2-cost-of-discovery-2026-12-01",
+   "seal": "OMEGA-000001539",
+   "result": "selection 0.88 max; 2.07 vs 2.73 true per 10k"
+  }
+ },
+ "model_calls": 0,
+ "generated_at": "2026-12-03T22:13:36Z"
+}

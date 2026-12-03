@@ -1,0 +1,27 @@
+body{background:#050a14;color:#e8eef9;margin:0}
+.vr-wrap{max-width:1160px;margin:0 auto;padding:28px 18px 60px;font:15px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+.vr-kicker{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#93c5fd;margin:0 0 10px}
+.vr-wrap h1{font-size:clamp(26px,4vw,44px);line-height:1.12;margin:0 0 16px;color:#f8fafc}
+.vr-wrap h2{margin:30px 0 10px;color:#a7f3d0;font-size:22px}
+.vr-note{color:#cbd5e1;max-width:980px}
+.vr-static{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.vr-card{background:linear-gradient(180deg,#0b1629,#0a1220);border:1px solid #1e3a5f;border-radius:14px;padding:16px;color:#cbd5e1}
+.vr-big{font-size:26px;font-weight:800;color:#34d399;line-height:1.15;margin-bottom:8px}
+.vr-button{margin:10px 0 14px;padding:10px 16px;border-radius:10px;border:1px solid #34d399;background:#052e1c;color:#a7f3d0;font-weight:800;font-size:15px;cursor:pointer}
+.vr-button:hover{background:#064e30}
+.vr-status{color:#fde68a;font-weight:700;margin:8px 0}
+.vr-pass{color:#34d399}
+.vr-failtext{color:#fca5a5}
+.vr-results{list-style:none;padding:0;margin:10px 0 20px;display:grid;gap:6px}
+.vr-results li{padding:8px 10px;border-radius:8px;border:1px solid #1e3a5f;background:#081221;font-size:13px}
+.vr-results li.vr-ok{border-color:#14532d}
+.vr-results li.vr-fail{border-color:#7f1d1d}
+.vr-results b{color:#f8fafc}
+.vr-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:13px}
+.vr-table th,.vr-table td{border-bottom:1px solid #1e3a5f;padding:8px 7px;text-align:left;vertical-align:top}
+.vr-table th{color:#93c5fd;font-weight:700}
+.vr-badge{display:inline-block;padding:2px 7px;border-radius:999px;font-size:10.5px;background:#052e1c;color:#34d399;border:1px solid #34d399}
+.vr-links{margin:18px 0;padding:14px;border:1px solid #1e3a5f;border-radius:12px;background:#081221;color:#cbd5e1}
+.vr-links a{color:#86efac}
+.vr-scope{color:#94a3b8;font-size:12.5px;border-top:1px solid #1e3a5f;padding-top:12px}
+code{color:#fde68a}

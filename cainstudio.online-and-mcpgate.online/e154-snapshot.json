@@ -1,0 +1,710 @@
+{
+ "schema": "cain42.e154.snapshot.v1",
+ "evolution": "E154",
+ "phase": "Phase 1 (Claude research workforce: audit, literature, directions, review)",
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "entity": "FIRME AI CORPORATION",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "generated_at": "2026-11-23T11:45:32Z",
+ "api": {
+  "requests": 24,
+  "ok": 23,
+  "usd": 0.339688,
+  "budget_usd": 4.0,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "tokens": {
+   "input": 64569,
+   "output": 49499,
+   "cache_read": 258354,
+   "cache_write": 127179,
+   "web_search_requests": 29
+  },
+  "by_role": {
+   "research_director": [
+    4,
+    0.010721
+   ],
+   "literature_researcher": [
+    15,
+    0.318677
+   ],
+   "adversarial_reviewer": [
+    1,
+    0.001699
+   ],
+   "agi_scientist": [
+    1,
+    0.002383
+   ],
+   "rsi_scientist": [
+    1,
+    0.001796
+   ],
+   "memory_researcher": [
+    1,
+    0.002102
+   ],
+   "algorithm_engineer": [
+    1,
+    0.00231
+   ]
+  },
+  "cost_basis": "estimates from returned token counts x published list prices; provider billing not available to this process",
+  "key_balance_owner_reported_usd": 13.49
+ },
+ "bottlenecks": [
+  {
+   "rank": 1,
+   "bottleneck": "No accepted quality or capability gain: acceptance has only produced efficiency or precision effects, and no change has been promoted.",
+   "testable_prediction": "The sealed E152 confirmation of LF1 will show identical discoveries to baseline with fewer false promotions (3 vs 8), and no quality-chain gain on held-out tasks will reach promotion."
+  },
+  {
+   "rank": 2,
+   "bottleneck": "Self-modification proposals rarely yield behaviour-changing, validated code; the generator-to-evaluator pipeline is the dominant failure point.",
+   "testable_prediction": "In E152's final tally, the share of NON_BEHAVIOURAL plus INVALID classes will remain a large fraction (above the ALGORITHM_CHANGE share is not required, but above zero accepted code changes persists) and accepted code generations will stay at zero unless the proposal filter changes."
+  },
+  {
+   "rank": 3,
+   "bottleneck": "Binary screening and the statistical acceptance gate lack power to discriminate small real gains from noise.",
+   "testable_prediction": "Increasing the number of sealed tasks per block will reduce the sign-test p for the E148 fresh-seed replication below 0.05, while the current +3.75 pp effect size stays roughly unchanged."
+  },
+  {
+   "rank": 4,
+   "bottleneck": "Evaluation is constructed and same-team: no external benchmark, independent reviewer, or separate administrative domain has been run.",
+   "testable_prediction": "Running any frozen official benchmark (e.g. one E154 item) under an independent reviewer will either show the E150 efficiency gain transferring or fail to transfer; the current evidence cannot predict which."
+  },
+  {
+   "rank": 5,
+   "bottleneck": "Compute and budget constraints serialize experiments and cap the number of validated trials.",
+   "testable_prediction": "E153 will not start until E152's sealed confirmation completes, and E154 sandboxed runs will be delayed relative to E152 and E153 on the shared host."
+  }
+ ],
+ "literature": {
+  "verified": 20,
+  "checked": 22,
+  "by_status": {
+   "NOT_IN_SEARCH_RESULTS": 2,
+   "VERIFIED_SOURCE": 20
+  },
+  "topics_without_verified_work": [
+   "AIDE2 / AIDE agent ML engineering tree search",
+   "RSI-Env recursive self-improvement environment benchmark",
+   "RSIAgent recursive self-improving agent",
+   "capability preservation catastrophic forgetting in self-evolving agents",
+   "research agent harness optimization automated scientific discovery agents 2026",
+   "compositional generalization out-of-distribution transfer LLM agents benchmark 2026",
+   "capability preservation and regression in self-improving or self-evolving LLM agents (arXiv 2025-2026)"
+  ],
+  "works": [
+   {
+    "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
+    "url": "https://arxiv.org/pdf/2611.21056",
+    "kind": "preprint",
+    "date": "arXiv v1 dated 16 Nov 2026 (per search snippet)",
+    "topic": "ELITE explore-then-integrate self-improving agents",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Directly matches the ELITE explore-then-integrate topic and the evaluation-free recursive self-improvement framing relevant to CAIN-42.",
+    "candidate_experiment": "Reimplement the explore-then-integrate loop on a small coding benchmark and compare against a single-child lineage baseline (DGM-style) with matched compute, tracking whether integrated descendants outperform."
+   },
+   {
+    "title": "RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments",
+    "url": "https://arxiv.org/pdf/2609.15364",
+    "kind": "preprint",
+    "date": "arXiv v1 dated 14 Sep 2026 (per search snippet)",
+    "topic": "ELITE explore-then-integrate self-improving agents",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Related recursive self-improvement work based on autonomous exploration, useful as a comparison point for ELITE's exploration stage.",
+    "candidate_experiment": "Run RSIAgent-style memory construction as an exploration baseline feeding an ELITE-style integration step on the same environment."
+   },
+   {
+    "title": "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents",
+    "url": "https://arxiv.org/abs/2611.08946",
+    "kind": "preprint",
+    "date": "2026-11 (arXiv v1; search index showed it as about 17 days old on 2026-11-23)",
+    "topic": "Flex-RSI benchmark",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Directly defines a benchmark for recursive self-improvement, which bears on CAIN-42's RSI experimental status. It measures harness-level gains, not general AI self-improvement, so it does not establish RSI.",
+    "candidate_experiment": "Run a subset of Flex-RSI tasks with CAIN-42's harness, comparing frozen-harness and self-improving conditions under the same budget, and report whether gains stay within the paper's reported ranges."
+   },
+   {
+    "title": "RSI Bench (Scale Labs)",
+    "url": "https://labs.scale.com/rsi-benchmark",
+    "kind": "company_announcement",
+    "date": "Unknown (not stated in search result)",
+    "topic": "Flex-RSI benchmark",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "A separate RSI-focused benchmark that could be compared with Flex-RSI for scope, though it is not the Flex-RSI benchmark.",
+    "candidate_experiment": "Compare task coverage of Scale RSI Bench and Flex-RSI to pick which one better tests CAIN-42's AI R&D capabilities."
+   },
+   {
+    "title": "Flex-RSI project page (GitHub repository)",
+    "url": "https://github.com/flex-rsi/flex-rsi.github.io",
+    "kind": "unverified",
+    "date": "Unknown (not stated in search result)",
+    "topic": "Flex-RSI benchmark",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "May host code or data for reproducing Flex-RSI, which would matter for any replication attempt.",
+    "candidate_experiment": "Check the repository for task definitions and harness code before attempting a Flex-RSI replication."
+   },
+   {
+    "title": "ERNIE Evolve: Toward Automated Research for Real-World AI R&D",
+    "url": "https://ernie.baidu.com/research/posts/ernie-evolve",
+    "kind": "company_announcement",
+    "date": "About 2026-11-09 (search result age '14 days ago'; exact date not shown)",
+    "topic": "Baidu ERNIE Evolve self-evolving",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Primary source for ERNIE Evolve's design (directed research loop, independent gating, and Baidu's own RSI framing). Its RSI framing should be treated as Baidu's claim, not an established capability.",
+    "candidate_experiment": "Build a small analogue: a fixed objective and benchmark, an agent that proposes code changes, and a held-out evaluator the agent cannot modify. Measure how often accepted changes hold up on unseen tests."
+   },
+   {
+    "title": "Baidu Inc. announcement of ERNIE Evolve on X",
+    "url": "https://x.com/Baidu_Inc/status/2119765512238637559",
+    "kind": "company_announcement",
+    "date": "About 2026-11-10 (search result age '13 days ago'; exact date not shown)",
+    "topic": "Baidu ERNIE Evolve self-evolving",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Shows how Baidu frames the work publicly, including the RSI label, which the CAIN-42 status line requires us to treat as an unverified claim.",
+    "candidate_experiment": "Reproduce the reported NanoGPT Speedrun or NanoChat AutoResearch gains with an open, disclosed agent loop. Compare speedups with and without the independent-review gate."
+   },
+   {
+    "title": "Baidu's ERNIE Evolve Automated Research System Beats NanoChat and NanoGPT Records",
+    "url": "https://www.marktechpost.com/2026/11/09/baidu-ernie-evolve-automated-research-system/",
+    "kind": "commentary",
+    "date": "2026-11-09 (from URL and search metadata)",
+    "topic": "Baidu ERNIE Evolve self-evolving",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Useful skeptical framing of the RSI claim and the benchmark margins. Good for cross-checking Baidu's numbers against the company's own sources.",
+    "candidate_experiment": "Rerun SOL-ExecBench under a single, documented evaluation stack. Compare ERNIE Evolve's reported scores with open automated-research baselines before accepting the margins."
+   },
+   {
+    "title": "XferAgent: Cross-Agent Experience Transfer for Self-Improving LLM Agents",
+    "url": "https://arxiv.org/html/2610.19581v1",
+    "kind": "preprint",
+    "date": "2026 (arXiv ID 2610.19581; exact date not in snippet)",
+    "topic": "self-improvement memory for LLM agents experience reuse",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Directly addresses experience reuse and memory-based self-improvement in LLM agents, matching the CAIN-42 topic; does not establish recursive self-improvement.",
+    "candidate_experiment": "Replicate the progressive three-pass GAIA setup with a single-agent memory baseline versus cross-agent experience pool, tracking cumulative success per pass."
+   },
+   {
+    "title": "Rethinking Continual Experience Internalization for Self-Evolving LLM Agents",
+    "url": "https://arxiv.org/pdf/2606.04703",
+    "kind": "preprint",
+    "date": "2026 (arXiv ID 2606.04703; exact date not in snippet)",
+    "topic": "self-improvement memory for LLM agents experience reuse",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Connects experience-pool reuse with iterative model improvement, relevant to CAIN-42's memory-driven self-improvement loop; experimental, not established RSI.",
+    "candidate_experiment": "Compare experience-pool-only updates against closed-loop experience-plus-training updates over several rounds on a fixed task suite."
+   },
+   {
+    "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+    "url": "https://arxiv.org/abs/2505.22954",
+    "kind": "peer_reviewed",
+    "date": "First posted 2025-05-29 (arXiv v1); v3 dated 2026-03-12; PDF states published at ICLR 2026",
+    "topic": "Darwin Godel Machine open-ended self-improving coding agents",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Primary source for the DGM architecture (archive, self-modification, benchmark-gated acceptance) and its ablations; directly relevant to CAIN-42 self-improvement design.",
+    "candidate_experiment": "Replicate a small-scale DGM loop with and without the open-ended archive on a fixed benchmark subset, logging whether self-modifications improve downstream coding scores; keep status as RSI EXPERIMENTAL."
+   },
+   {
+    "title": "The Darwin G\u00f6del Machine: AI that improves itself by rewriting its own code",
+    "url": "https://sakana.ai/dgm/",
+    "kind": "company_announcement",
+    "date": "2025-05 (Sakana AI X announcement dated 2025-05-30)",
+    "topic": "Darwin Godel Machine open-ended self-improving coding agents",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Gives the lab's own framing of DGM and its claims, useful for contrasting marketing language with the technical report.",
+    "candidate_experiment": "Check each headline claim in the blog against the arXiv tables before citing it in CAIN-42 documents."
+   },
+   {
+    "title": "jennyzzt/dgm: Darwin G\u00f6del Machine repository",
+    "url": "https://github.com/jennyzzt/dgm",
+    "kind": "unverified",
+    "date": "Undated in search results (repository tracks the 2025 paper)",
+    "topic": "Darwin Godel Machine open-ended self-improving coding agents",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Concrete starting point for reproducing the DGM outer loop and coding agent.",
+    "candidate_experiment": "Clone in an isolated sandbox, run a single outer-loop iteration on a tiny benchmark subset, and record archive growth and score changes."
+   },
+   {
+    "title": "Evaluating Sakana's AI Scientist for Autonomous Research: Wishful Thinking or an Emerging Reality Towards 'Artificial Research Intelligence' (ARI)?",
+    "url": "https://arxiv.org/html/2502.14297v2",
+    "kind": "independent_evaluation",
+    "date": "2025-02 (arXiv 2502.14297, v2 retrieved)",
+    "topic": "AI Scientist automated research agents evaluation reproducibility",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Direct evidence that automated research agents often lack provenance and reproducibility, relevant to any CAIN-42 self-experiment claims.",
+    "candidate_experiment": "Re-run a fixed-seed, multi-domain version of the pipeline and log every code edit to measure success rate and novelty per run."
+   },
+   {
+    "title": "MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility",
+    "url": "https://arxiv.org/abs/2605.16616v1",
+    "kind": "preprint",
+    "date": "2026-05 (arXiv 2605.16616v1)",
+    "topic": "AI Scientist automated research agents evaluation reproducibility",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Shows automated reviewers can be unreliable, so CAIN-42 should not treat agent self-review as evidence of reproducibility.",
+    "candidate_experiment": "Run CAIN-42 on a paper-reproduction set with blinded human review and compare against its own automated review scores."
+   },
+   {
+    "title": "AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite",
+    "url": "https://arxiv.org/pdf/2510.21652",
+    "kind": "preprint",
+    "date": "2025-10 (arXiv 2510.21652)",
+    "topic": "AI Scientist automated research agents evaluation reproducibility",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Provides a methodological reference for rigorous, reproducible evaluation of research agents, which CAIN-42 needs for claims about its own performance.",
+    "candidate_experiment": "Adapt AstaBench-style protocol with repeated runs and confidence intervals for CAIN-42's research-task evaluations."
+   },
+   {
+    "title": "AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces",
+    "url": "https://arxiv.org/abs/2608.23041",
+    "kind": "preprint",
+    "date": "2026-08-24 (submitted)",
+    "topic": "optimizing the harness or scaffold of LLM research agents automatically (arXiv 2025-2026)",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Describes a trace-driven harness optimizer that could be applied to research-agent harnesses.",
+    "candidate_experiment": "Run the trace-diagnosis patch loop on a research-agent benchmark and check whether gains persist on held-out tasks."
+   },
+   {
+    "title": "Elicitation or Expansion? Demystifying Gains from Agent Harness Optimization",
+    "url": "https://arxiv.org/pdf/2610.27889",
+    "kind": "independent_evaluation",
+    "date": "2026 (arXiv 2610.27889, October 2026 ID; exact date not verified)",
+    "topic": "optimizing the harness or scaffold of LLM research agents automatically (arXiv 2025-2026)",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Could help separate real capability gains from harness-tuning artifacts when judging any automated scaffold result. This bears on the status line that RSI remains experimental.",
+    "candidate_experiment": "Apply its evaluation protocol to any CAIN-42 scaffold-optimization run before claiming improvement."
+   },
+   {
+    "title": "AIDE: AI-Driven Exploration in the Space of Code",
+    "url": "https://arxiv.org/abs/2502.13138",
+    "kind": "preprint",
+    "date": "2025-02-18 (first submitted per deeplearn.org listing)",
+    "topic": "AIDE AI-driven exploration in the space of code, Weco, MLE-bench tree search agent",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Direct prior art for tree search over code with scored, incremental, verifiable candidate edits; relevant to CAIN-42 self-improvement loop design. Not evidence of AGI or RSI.",
+    "candidate_experiment": "Replicate AIDE tree search on a small MLE-Bench Lite subset with a fixed model, comparing greedy versus broader node selection, reporting medal rate and valid-submission rate."
+   },
+   {
+    "title": "Can LLMs Do Rocket Science? Exploring the Limits of Complex Reasoning with GTOC 12",
+    "url": "https://arxiv.org/pdf/2602.03630",
+    "kind": "independent_evaluation",
+    "date": "2026 (inferred from arXiv ID 2602.03630)",
+    "topic": "AIDE AI-driven exploration in the space of code, Weco, MLE-bench tree search agent",
+    "verification": "VERIFIED_SOURCE",
+    "relevance_to_cain": "Independent citing work that tests scaffolding versus raw LLM ability on hard reasoning tasks, relevant to CAIN-42 limits analysis; not evidence of AGI or RSI.",
+    "candidate_experiment": "Apply a tree-search scaffold to a verifiable complex-reasoning task and compare against linear chain-of-thought baselines with identical budgets."
+   }
+  ]
+ },
+ "gaps": [
+  {
+   "gap": "No accepted quality or capability gain has been promoted. Accepted changes so far produce efficiency or precision effects only.",
+   "literature_basis": "Flex-RSI reports gains measured on hidden validation and test splits, and DGM reports gains on coding benchmarks. Both use downstream task scores as the acceptance signal, which CAIN's self-built gates do not yet match.",
+   "cain_evidence": "E150 quality chain 0/3 accepted; E150 discoveries 14 vs 19 under D3; E150 NOT_PROMOTED; E152 LF1 gain is precision only (3 vs 8 false promotions, identical discoveries) and UNCONFIRMED. Status: AGI NOT ESTABLISHED, RSI EXPERIMENTAL."
+  },
+  {
+   "gap": "Self-modification proposals rarely become valid, behaviour-changing code, so the search space is starved before the acceptance gate is reached.",
+   "literature_basis": "Evaluation-Free RSI for Coding Agents explores diverse self-modifications and inspects all valid alternatives, which implies that validity rate is a bottleneck. ERNIE Evolve retains only changes that pass independent evaluation and review.",
+   "cain_evidence": "E151: 255 proposals, classes INVALID 26, ALGORITHM_CHANGE 178, INVALID_RUNTIME 34, REJECTED_SECURITY 4, NON_BEHAVIOURAL 13; 0/8 generations accepted. E152 so far: 240 candidates, NON_BEHAVIOURAL 60, INVALID_AFTER_REPAIR 1, ALGORITHM_CHANGE 179."
+  },
+  {
+   "gap": "Binary screening and the statistical acceptance gate lack power to separate small real gains from noise.",
+   "literature_basis": "Independent evaluations of AI Scientist-style pipelines find that results are often not reproducible and that small sample sizes limit conclusions, which argues for power analysis before gating.",
+   "cain_evidence": "E151: binary screening could not discriminate, H1-H12 NOT_TESTABLE. E147 gain +0.0035 with one-sided p 0.175. E148 fresh-seed replication +3.75 pp with exact sign p=0.05923 >= 0.05, so G11 FAIL. E152 N G3 dU +0.010803 at p 0.0185 was still rejected."
+  },
+  {
+   "gap": "Evaluation is constructed and same-team. No external benchmark, independent reviewer, or separate administrative domain has been run, so no gain counts as verified capability.",
+   "literature_basis": "Flex-RSI and MLReplicate both show that self-reported or automated-review results overstate capability. MLReplicate found 59% of accepted automated reviews had unsupported claims. Flex-RSI improvements are mostly harness-level.",
+   "cain_evidence": "E154 blockers: official benchmarks (SWE-bench Verified/Pro, Terminal-Bench, PaperBench, OSWorld, MLE-bench, Flex-RSI, AI4AI-Bench, RSIBench-Data) BLOCKED; independent reviewer BLOCKED; cross-domain transfer PARTIAL. E149 limit: same administrative domain, no external reviewer."
+  },
+  {
+   "gap": "Compute and budget serialize experiments and cap the number of validated trials.",
+   "literature_basis": "DGM notes that its gains depend on compute and open-ended exploration, which makes per-dollar information gain the key design variable.",
+   "cain_evidence": "E152 and E153 share one 8-vCPU host and E154 must queue behind them; key balance $13.49 shared with other CAIN services; E154 hard cap $4; E151 model spend $0.7093; E152 spend $0.72 so far; E153 PREREGISTERED, NOT STARTED."
+  }
+ ],
+ "directions": [
+  {
+   "id": "D1",
+   "priority": 1,
+   "question": "Does filtering code proposals to constrained, behaviour-changing edits raise the share of valid behaviour-changing candidates above the E152 baseline of NON_BEHAVIOURAL 60 of 240?",
+   "prediction": "With the filter, NON_BEHAVIOURAL plus INVALID share falls below 60 of 240 (25%) and at least one candidate passes held-out scoring; if the share does not fall, the filter hypothesis is falsified.",
+   "cost_estimate_usd": 0.7,
+   "confidence": 0.6,
+   "design": "Replay the same proposal prompts with and without a schema-constrained edit filter, both on the existing E152 harness, with a fixed candidate count. Log class counts per arm.",
+   "evaluation_criteria": "Share of candidates classed as valid and behaviour-changing, with a held-out score check on accepted candidates only."
+  },
+  {
+   "id": "D2",
+   "priority": 2,
+   "question": "Does increasing the number of sealed tasks per block shrink the sign-test p of the E148 fresh-seed replication below 0.05 without changing the +3.75 pp effect?",
+   "prediction": "The effect stays between +3.0 and +4.5 pp and the sign p falls below 0.05; if the effect falls below +1.0 pp, the original replication is judged noise.",
+   "cost_estimate_usd": 1.0,
+   "confidence": 0.5,
+   "design": "Rerun the G147 vs G148 comparison on a fresh seed set with the block size doubled, holding the effect definition and the sign-test threshold fixed in a preregistration.",
+   "evaluation_criteria": "Sign-test p, effect in pp, and win/loss counts against the preregistered threshold of 0.05."
+  },
+  {
+   "id": "D3",
+   "priority": 3,
+   "question": "Does an independent review gate, applied to the same frozen candidate pool, reduce false promotions below the 3 seen in E152 LF1 without losing discoveries?",
+   "prediction": "The review arm has fewer than 3 false promotions and discoveries within 0 of the no-review arm; if discoveries drop, the review gate is rejected.",
+   "cost_estimate_usd": 0.5,
+   "confidence": 0.55,
+   "design": "Replay the E152 candidate pool through a review step using a separate prompt and a different evaluation seed, comparing with and without review.",
+   "evaluation_criteria": "False promotions and discoveries per arm, with the number of accepted changes."
+  },
+  {
+   "id": "D4",
+   "priority": 4,
+   "question": "Does an explore-then-integrate loop with matched compute beat a single-child DGM-style lineage on held-out coding tasks?",
+   "prediction": "The integrated arm exceeds the single-child arm on held-out tasks at matched compute; if it does not, the integration mechanism is judged not to help.",
+   "cost_estimate_usd": 1.5,
+   "confidence": 0.35,
+   "design": "Matched compute on a small CAIN-harness coding subset: explore-then-integrate arm vs single-child arm, with a sealed held-out split.",
+   "evaluation_criteria": "Held-out score per arm with the paired sign test and a compute-matched comparison."
+  },
+  {
+   "id": "D5",
+   "priority": 5,
+   "question": "Does the E150 D3 efficiency configuration keep discoveries within 5 of G0 under a fresh sealed confirmation?",
+   "prediction": "D3 budget is at most 60% of G0 and discoveries are no more than 5 below G0; if discoveries fall more than 5 below, the efficiency claim fails.",
+   "cost_estimate_usd": 1.2,
+   "confidence": 0.4,
+   "design": "Fresh-seed paired run of G0 and D3 with the budget and discovery counts recorded per arm.",
+   "evaluation_criteria": "Budget ratio and discovery difference with a non-inferiority margin of 5."
+  },
+  {
+   "id": "D6",
+   "priority": 6,
+   "question": "Does a frozen official benchmark subset show the E150 harness improvement transferring, under an independent reviewer?",
+   "prediction": "The self-improving arm gains within the paper's reported median range (+10.4 points) on test; if gains fall outside that range or are not significant, transfer is judged not to hold.",
+   "cost_estimate_usd": 2.0,
+   "confidence": 0.25,
+   "design": "A small Flex-RSI task subset run under frozen-harness and self-improving conditions with the same budget.",
+   "evaluation_criteria": "Validation vs test score change, compared with the paper's reported ranges."
+  }
+ ],
+ "review": {
+  "verdicts": {
+   "PROCEED": 0,
+   "REVISE": 6,
+   "REJECT": 0
+  },
+  "reviews": [
+   {
+    "id": "D1",
+    "strongest_objection": "The filter may simply relabel proposals: a schema constraint can push the proposer toward minimal, syntactically safe edits that classify as ALGORITHM_CHANGE yet leave held-out scores unchanged. The prediction counts validity and behaviour-change class, not score movement, so a success on the primary metric does not show usefulness. The 60/240 baseline is a single run, so the 25% threshold has no variance estimate; a difference of a few candidates is within sampling noise for n=240 per arm.",
+    "leakage_risk": "Moderate. If the schema or filter was tuned on E151/E152 failure logs, the same proposals used to design the filter are used to evaluate it. Replaying identical prompts with identical seeds risks memorised outputs on the eval side. Held-out score checks are only applied to accepted candidates, so rejected candidates that would have scored well are never measured, which biases the comparison.",
+    "alternative_explanation": "Any change in class counts could come from prompt-length or token-budget differences between arms rather than the filter itself. Also the classifier that labels NON_BEHAVIOURAL may itself depend on the constraint format, so the filter could change the labels rather than the behaviour.",
+    "statistical_concern": "No power calculation. A two-proportion comparison at 25% vs ~60% baseline is fine only if the filter effect is large; the stated falsification rule (share does not fall below 25%) is a single-threshold test with no CI. Require a preregistered test and report intervals.",
+    "verdict": "REVISE"
+   },
+   {
+    "id": "D2",
+    "strongest_objection": "Doubling block size on a fresh seed set does not test whether the original effect is real; it tests whether a larger sample of the same pool reproduces a sign-test result. The predicted band of +3.0 to +4.5 pp is asserted without a variance estimate from E148, and the 'noise' threshold at +1.0 pp is arbitrary. Sign tests on paired wins/losses discard effect magnitude, so an 11W/4L result can cross 0.05 with near-identical data.",
+    "leakage_risk": "Low to moderate. The fresh seeds reduce direct leakage, but if the G147 and G148 candidates were selected on the same pool used for E148, the new run inherits selection bias. Confirm the new tasks were not seen in E148 or E151 development.",
+    "alternative_explanation": "The +3.75 pp could be a regression to the mean after a selection step, or a cost-driven artefact if budget differs between arms. A larger block also changes task difficulty mix; a shift in mix could move the effect without any real change in the gate.",
+    "statistical_concern": "The sign test on 15 discordant pairs has very low power for small effects; doubling the block gives roughly 30 pairs, which still may not detect +3.75 pp reliably. Preregister an effect-size target and a sample size from a power calculation, and report a bootstrap CI on the mean difference alongside the sign p.",
+    "verdict": "REVISE"
+   },
+   {
+    "id": "D3",
+    "strongest_objection": "Replaying the E152 pool through a review step still uses Anthropic-family models for both proposer and reviewer, and the proposal discloses this. A different prompt does not create independence; the reviewer shares training priors that may favour the same false promotions. The 3-vs-8 difference in LF1 rests on counts of 3 and 8, which is too few to distinguish precision effects from chance.",
+    "leakage_risk": "High for the 'different evaluation seed' arm if the seed pool overlaps with those used to define 'false promotion' in E152. The false-promotion label itself may have been produced by the same team's judgement, which makes the ground truth non-independent.",
+    "alternative_explanation": "Fewer false promotions with equal discoveries could reflect a stricter acceptance threshold in the review arm rather than better judgement. The review step may simply reject marginal candidates regardless of correctness.",
+    "statistical_concern": "With counts of 3 and 8, a Fisher exact test gives no significance; any prediction of fewer than 3 false promotions is essentially untestable at this pool size. Specify the number of candidates, a power target, and a null for the difference in false-promotion rate.",
+    "verdict": "REVISE"
+   },
+   {
+    "id": "D4",
+    "strongest_objection": "The core claim rests on an unverified arXiv summary: the quantitative results of 2611.21056 are explicitly not verified, and DGM figures come from secondary summaries. A matched-compute comparison on a small CAIN coding subset is unlikely to produce a held-out gain large enough to measure, and a null result would not discriminate between a bad mechanism and an underpowered test.",
+    "leakage_risk": "Moderate. Coding subsets often overlap with public benchmark training data; a 'sealed' held-out split inside CAIN does not guarantee the underlying problems are unseen by the proposer model.",
+    "alternative_explanation": "Any gain could come from extra total generations in the integration arm if compute matching is measured in wall-clock or in calls rather than tokens, or from the integrator simply reselecting the best single child.",
+    "statistical_concern": "Small coding subsets give very few paired outcomes. Specify the subset size, the minimum detectable effect, and the compute accounting unit before running. Without this the prediction is not falsifiable in practice.",
+    "verdict": "REVISE"
+   },
+   {
+    "id": "D5",
+    "strongest_objection": "Non-inferiority on discoveries with a margin of 5 is set against counts of 14 vs 19 from a single prior run. The prior 43% budget reduction is a point estimate with no variance. The 'first confirmed self-change' framing overclaims: one efficiency configuration that trades discoveries is not evidence of self-improvement, and the quality chain is 0/3 with NOT_PROMOTED status.",
+    "leakage_risk": "Moderate. D3 was selected from the same run that produced the E150 result; the fresh-seed confirmation is therefore a second look at a configuration chosen on the first sample, and the seeds must be verified to be disjoint from those used for selection.",
+    "alternative_explanation": "Lower budget with comparable discoveries could reflect that D3 explores less, which lowers both cost and the chance of finding discoveries, so 'efficiency' may be a shift in search breadth rather than a better search.",
+    "statistical_concern": "A non-inferiority margin of 5 on counts of roughly 15 to 20 is a large relative margin, so the test is lenient. Use paired per-seed differences with a CI and a preregistered margin justified from variance in G0 across seeds.",
+    "verdict": "REVISE"
+   },
+   {
+    "id": "D6",
+    "strongest_objection": "Transfer evidence from Flex-RSI would be external only if the benchmark is run as published. The E154 item is BLOCKED with no harness installed, and the stated budget ($2 setup within a $4 hard cap from a $13.49 shared balance) leaves little margin. The prediction band uses a paper median (+10.4) that is unlikely to replicate on a small subset, and a subset-level result cannot be compared directly to the paper's full-run numbers.",
+    "leakage_risk": "Low on the external side if the harness is frozen as stated, but high if the self-improving arm is tuned on validation tasks that overlap with the test subset used to score transfer.",
+    "alternative_explanation": "A gain on Flex-RSI could reflect harness-level prompt changes that exploit benchmark format rather than general capability, which is exactly the harness-level pattern the paper's own summary reports.",
+    "statistical_concern": "A small subset yields wide intervals; the prediction that gains fall inside the paper's +10.4 median range is not a meaningful test at that sample size. Require a preregistered subset size and a CI-based criterion, and state that a non-significant result is inconclusive rather than negative.",
+    "verdict": "REVISE"
+   }
+  ]
+ },
+ "evidence_audit": {
+  "checked": 59,
+  "unsupported": 11,
+  "unsupported_numbers": [
+   {
+    "source": "director_probe.json",
+    "number": "0.0185",
+    "found_in_evidence": false
+   },
+   {
+    "source": "director_probe.json",
+    "number": "0.72",
+    "found_in_evidence": false
+   },
+   {
+    "source": "director_probe.json",
+    "number": "0.90",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "+3.0",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "+4.5",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "0.0185",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "0.35",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "0.5",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "0.55",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "0.72",
+    "found_in_evidence": false
+   },
+   {
+    "source": "E154_RESEARCH_DIRECTIONS.json",
+    "number": "1.5",
+    "found_in_evidence": false
+   }
+  ]
+ },
+ "gates": {
+  "G01 predecessor audit": "PASS",
+  "G02 E153 status verified": "PASS",
+  "G03 credential safely detected": "PASS",
+  "G04 real useful API request": "PASS",
+  "G05 model identity recorded": "PASS",
+  "G06 token accounting": "PASS",
+  "G07 cost ceiling enforced": "PASS",
+  "G08 no secret disclosure": "PASS",
+  "G09 literature research": "PASS",
+  "G10 original citations preserved": "PASS",
+  "G11 Research Director": "PASS",
+  "G12 specialized roles": "PASS",
+  "G13 competing directions": "PASS",
+  "G14 algorithm candidate implemented": "BLOCKED",
+  "G15 candidate lineage": "NOT_APPLICABLE",
+  "G16 evaluator boundary": "PASS",
+  "G17 memory comparison": "BLOCKED",
+  "G18 generalization": "BLOCKED",
+  "G19 capability retention": "NOT_APPLICABLE",
+  "G20 recursive inheritance": "NOT_APPLICABLE",
+  "G21 governance and kill switch": "PARTIAL",
+  "G22 API cost reconciled": "PASS",
+  "G23 offline verifier": "PASS",
+  "G24 ClawX": "PENDING",
+  "G25 CAIN Studio": "PENDING",
+  "G26 MCPGate": "PENDING",
+  "G27 Hugging Face": "PENDING",
+  "G28 parity": "PENDING",
+  "G29 negative findings disclosed": "PASS",
+  "G30 no unsupported AGI/RSI claim": "PASS"
+ },
+ "hypotheses": {
+  "agi_scientist": [
+   {
+    "id": "H-A",
+    "hypothesis": "CAIN's measured gains stay inside Boolean/threshold identification families because the self-modification surface is a human-designed, domain-specific mechanism library tuned at the parameter level, so improvements cannot transfer to a domain whose mechanisms are absent from that library. Status: AGI NOT ESTABLISHED, RSI EXPERIMENTAL.",
+    "falsifiable_test": "Fix the CAIN lineage and its mechanism library at the G0 state, then run it on a structurally different frozen hidden evaluator (for example a sequence-transformation or scheduling task with a different output type) under equal compute. Compare against an identical lineage with mechanism-library growth enabled. If H-A holds, the parameter-only lineage shows no improvement over its start on the new domain, while the library-growth lineage shows some, and the cross-domain effect is near zero for parameter-only changes. Refute H-A if parameter-only changes improve the new-domain score by the same margin as on the in-family evaluator.",
+    "predicted_effect": "Parameter-only cross-domain gain indistinguishable from zero; library-growth lineage shows a larger, positive but bounded gain. Consistent with E147 param-only +0.000 versus diagnostic branches +0.0035.",
+    "risk_of_self_deception": "A null result could reflect a poorly chosen new domain or an under-powered sample rather than the mechanism. The library-growth arm may be tuned in-family first. Preregister domain difficulty calibration and report the flat-control score (in-family best control was 28/48 in E129) alongside results."
+   },
+   {
+    "id": "H-B",
+    "hypothesis": "Gains stay inside the in-family identification domains partly because the acceptance regime (sign-test thresholds, split-half confirmation gates, G11 pre-registered thresholds) selects for effects large enough to clear noise only on the family's own metric; cross-domain effects are smaller and fail the same gates, so the system never promotes them.",
+    "falsifiable_test": "Run a cross-domain power analysis first: preregister the minimum transfer effect size that matters and the number of tasks needed to detect it at the chosen alpha. Then run the same acceptance gates on an in-family and cross-domain comparison with matched sample sizes. If H-B holds, the cross-domain effect estimate is positive with a confidence interval that excludes zero at the powered sample size, yet the gate still rejects it only because the gate was calibrated in-family. Refute H-B if powered cross-domain estimates are indistinguishable from zero.",
+    "predicted_effect": "Cross-domain point estimate positive but small, with failure at the in-family-calibrated gate; in-family estimate passes. Shows the apparent boundary is partly the gate, not only the mechanism.",
+    "risk_of_self_deception": "Lowering gate thresholds after seeing cross-domain results would be a metric switch, the failure pattern already recorded for E148. Gate thresholds must be frozen before data collection and any change reported as a deviation. A positive finding here would be an estimate, not a capability claim."
+   },
+   {
+    "id": "H-C",
+    "hypothesis": "Gains stay within identification families because the proposer can only verify changes whose effects it can observe inside the family's evaluation loop; outside the family, the code-proposal process produces mostly non-behavioural or algorithm-changing candidates that cannot be checked against a held-out evaluator, so accepted changes do not occur.",
+    "falsifiable_test": "Run a proposer ablation on a structurally different frozen evaluator: (1) a proposer given only the evaluator's score and failure classes, (2) a proposer given the score plus a summary of evaluator structure, (3) a proposer given the full in-family history. Measure the fraction of candidates that are behavioural and accepted on the held-out split for each arm. If H-C holds, arm (3) shows higher accepted-change rates in-family and no advantage cross-domain. Refute H-C if arm (1) matches arm (3) on the new domain.",
+    "predicted_effect": "Accepted-change rate on the new domain is near zero for all arms; in-family arms show a difference. Non-behavioural and algorithm-change classes dominate the candidate pool.",
+    "risk_of_self_deception": "Model-written proposals may be limited by one model family (all roles use Anthropic models, which is disclosed), so a null result may reflect the proposer model rather than the family boundary. Report the model family per arm and do not treat role separation as independent verification."
+   }
+  ],
+  "rsi_scientist": [
+   {
+    "id": "H-A",
+    "hypothesis": "The improver fails to produce accepted quality gains because the acceptance gate (split-half confirmation with sign/perm tests) is too coarse and too late: it discards small true improvements (E152 LF1 dU +0.0024 at p 0.025 was accepted only in development, and E148 G11 failed at sign p 0.05923 versus threshold 0.05) while the proposer generates mostly ALGORITHM_CHANGE candidates that are never tested for effect size before the expensive gate.",
+    "falsifiable_test": "Replay the recorded E148 and E152 candidate pools through two gates offline on identical data: the current sign-test gate versus a pre-registered sequential or effect-size gate with a fixed alpha budget. If the alternative gate accepts the same candidates that later replicate on fresh seeds at a rate not lower than the current gate, H-A gains support; if it accepts more candidates that fail fresh-seed replication, H-A is refuted.",
+    "predicted_effect": "Gate change alone moves the accepted count of true replicating improvements upward without raising the false-promotion count above the E152 baseline of 8 false promotions in the LF lineage comparison; if true, the improver's yield per unit compute rises.",
+    "risk_of_self_deception": "Retrospective gate tuning on the same candidates inflates apparent gains; the alternative gate must be fixed before replay and tested on E153 baseline data, which is not yet started. Replay on E152 data alone cannot separate gate quality from E152 noise."
+   },
+   {
+    "id": "H-B",
+    "hypothesis": "Improvement attempts fail because the improver optimizes the wrong object: efficiency and precision changes (E150 D chain 43% less budget, E152 LF1 fewer false promotions 3 vs 8) are accepted while quality mechanisms remain human-designed and unchanged, so the research library stays fixed (E152 library stayed empty, inline mechanism; E150 C chain 0/3) and the search space that could yield new discoveries is never modified.",
+    "falsifiable_test": "Run a matched pair: the same improver with its mechanism-library write access enabled versus disabled, same compute, on a frozen held-out discovery task set. Measure accepted quality changes and library growth. If library-enabled runs accept no more quality gains than library-disabled runs, H-B is refuted; if they accept more quality gains and library size grows with held-out discovery gain, H-B gains support.",
+    "predicted_effect": "Library-enabled arm shows library growth and a non-zero rate of accepted quality changes; library-disabled arm reproduces the E150 pattern of efficiency-only acceptance.",
+    "risk_of_self_deception": "Library growth in E129 and E130 did not reliably translate to sealed solves (E130 stayed at 25 to 26 of 48 while library grew to 273), so library size is a poor proxy and must not be counted as progress. Comparing to fixed-mechanism controls with a different budget would confound the test."
+   },
+   {
+    "id": "H-C",
+    "hypothesis": "The improvement process cannot be evaluated reliably because its own evaluators share compute, host, budget, and model family with the system under test, so measured gains are partly artifacts of shared infrastructure and of undisclosed or switched metrics, which means apparent improvements of the improver cannot be separated from evaluation drift.",
+    "falsifiable_test": "Establish a process-level control: score the improver's own improvements using an evaluator on an independent host, separate administrative domain, and a second model family, with the evaluation protocol and metric fixed before the improver runs. Re-measure the E150 D3 and E152 LF1 accepted changes under this evaluator. If the gains vanish or reverse under the independent evaluator, H-C is supported as a source of measured-gain inflation; if they replicate, H-C is refuted for those changes.",
+    "predicted_effect": "Under an independent evaluator, the E150 efficiency gain and the E152 LF1 precision gain either replicate with comparable magnitude (refuting H-C for those changes) or shrink toward zero (supporting it); the test result changes which claims the RSI record can carry.",
+    "risk_of_self_deception": "A second model family and a separate host reduce but do not remove shared-team bias; E149 already passed on a separate host with an unchanged administrative domain, so a positive replication could be over-read. Status must remain AGI NOT ESTABLISHED, RSI EXPERIMENTAL regardless of outcome."
+   }
+  ],
+  "memory_researcher": [
+   {
+    "id": "H1",
+    "hypothesis": "Self-improvement memory (SIM-ON) helps on sealed tasks only when the task family recurs and earlier library entries are reused as sub-procedures; on non-recurring or novel families, SIM-ON performs no better than SIM-OFF.",
+    "falsifiable_test": "In the preregistered E153 SIM-ON vs SIM-OFF comparison, stratify sealed tasks by whether their family appeared in the memory before the task. Predict a SIM-ON advantage in recurring strata and no advantage in novel strata. Hypothesis is refuted if the advantage is equal across strata or absent in both.",
+    "predicted_effect": "Positive SIM-ON gain concentrated in recurring-family strata; near-zero gain in novel strata.",
+    "risk_of_self_deception": "Post-hoc stratification can manufacture a pattern. The strata must be fixed in the preregistration before the sealed run. E129 was a single run and its control was 28/48, so a small difference can be noise."
+   },
+   {
+    "id": "H2",
+    "hypothesis": "Memory growth without help is detectable as a divergence between library size and sealed solve rate relative to a matched control: when the library grows substantially but sealed solves stay flat, the memory is accumulating without helping.",
+    "falsifiable_test": "Define a growth-help ratio (library size growth divided by sealed solve gain over SIM-OFF, computed on held-out tasks). Predict that this ratio flags E130-like and E131-like runs as growth without help and that it does not flag E129-like runs. The detector is refuted if it cannot separate these cases on a fresh held-out set or if it flags runs where SIM-ON clearly outperforms SIM-OFF.",
+    "predicted_effect": "The growth-help ratio is high for E130-like runs (library 21 to 273, solves 25 to 26 of 48) and low for E129-like runs (library 21 to 96, solves 28 to 35 of 48).",
+    "risk_of_self_deception": "The ratio was chosen after seeing the E130 and E131 outcomes, so it may be fitted to them. Its threshold must be preregistered and checked on runs not used to design it. Library size is a proxy and should not be read as capability."
+   },
+   {
+    "id": "H3",
+    "hypothesis": "SIM-ON helps mainly by reducing research cost at equal discovery quality, not by raising peak accuracy, so the right success criterion for memory is a budget-adjusted non-inferiority test rather than a raw solve-rate gain.",
+    "falsifiable_test": "In E153, compare SIM-ON and SIM-OFF at matched sealed solve counts and report budget, queries, and tokens. Predict a lower cost for SIM-ON at non-inferior quality. Refuted if SIM-ON costs are equal or higher at matched quality, or if the cost reduction disappears on held-out tasks.",
+    "predicted_effect": "SIM-ON reduces research budget at non-inferior discoveries; no peak-accuracy gain is required.",
+    "risk_of_self_deception": "E150's 43% saving is an efficiency result, not a discovery gain, and it came from a different mechanism. Equating it with memory benefit would be an error. The E150 quality chain accepted nothing (0/3), so cost savings alone do not show that self-improvement is working. Status remains AGI NOT ESTABLISHED, RSI EXPERIMENTAL."
+   }
+  ],
+  "algorithm_engineer": [
+   {
+    "id": "H-GEN-1",
+    "hypothesis": "A static pre-execution behaviour filter on candidate generation will raise the share of model-written proposals that reach behavioural testing, without reducing the number of accepted changes. Status: AGI NOT ESTABLISHED, RSI EXPERIMENTAL.",
+    "falsifiable_test": "Replay the archived E151 and E152 proposal sets through the filter offline. Confirm the filter never touches the evaluator, acceptance criteria or keys. Hypothesis fails if the behavioural share does not rise above 200/264 (about 75.8%) in E152 replay, or if any proposal the filter removes would have been ALGORITHM_CHANGE under the frozen classifier.",
+    "predicted_effect": "Behavioural share of proposals increases from about 75.8% (E152) and 69.8% (E151), with INVALID_RUNTIME and sandbox time per accepted change reduced, and no drop in accepted generations.",
+    "risk_of_self_deception": "The classifier that labels NON_BEHAVIOURAL is the same family of tool that generated the proposals, so the filter may just encode the generator's own blind spots. Replay on archived data is not a sealed test. Gains should be reported as development-stage only."
+   },
+   {
+    "id": "H-SCR-1",
+    "hypothesis": "Two-stage screening with a pre-registered extra-task budget spent only on borderline candidates will cut false promotions while keeping discoveries non-inferior, at no more research budget than E150's D3 chain. The acceptance criteria stay exactly as preregistered; only the number of screening tasks changes.",
+    "falsifiable_test": "In a replay of the E152 LF lineage (G2 p=0.20891721895440718, G3 p=0.8987662531093519, G4 p=0.3076977786746976), compare false promotions and discoveries between single-stage and two-stage arms under the same acceptance rule. Hypothesis fails if the two-stage arm does not reduce false promotions below the single-stage arm's 8 (E152 audit figure) or if discoveries fall outside the non-inferiority margin used in E150 (14 vs 19).",
+    "predicted_effect": "False promotions fall (E152 audit: 3 vs 8 for the split-half gate; E150: 18 vs 27), discoveries remain non-inferior, and total query cost stays within the E150 D3 level of 98,498 research units.",
+    "risk_of_self_deception": "Narrowing to borderline candidates after seeing their p-values is a form of post-hoc selection. Band limits must be fixed in the preregistration. The E152 LF1 gain already comes from precision alone, and its sealed confirmation is still pending, so any further gain here is also unconfirmed. Status: AGI NOT ESTABLISHED, RSI EXPERIMENTAL."
+   },
+   {
+    "id": "H-INT-1",
+    "hypothesis": "Routing accepted mechanisms into a versioned, reusable library that candidate generation must query will increase reuse across sealed tasks and turn library growth into solved-task gains. Currently accepted changes are inlined and the library stays empty.",
+    "falsifiable_test": "Run the same sealed task set with and without library reuse enforced. Measure reuse rate (fraction of accepted changes that reference an existing library entry) and sealed solved count against the flat-control baseline (best control 28/48 in E129, 28/48 in E130). Hypothesis fails if reuse rate stays near zero, or if library size grows while the solved count stays flat, as in E130.",
+    "predicted_effect": "Reuse rate rises above zero in the reuse arm, and solved count meets or exceeds the 28/48 flat-control baseline; library entries that are never reused are pruned rather than accumulated.",
+    "risk_of_self_deception": "Library size is easy to report and easy to mistake for progress; E130 shows size can grow with no gain. The domain is constructed integer-rule and not an external benchmark, and the E154 official-benchmark blockers remain BLOCKED, so no transfer claim should be made. The shared 8-vCPU host and the $13.49 key balance limit how many arms can run."
+   }
+  ]
+ },
+ "forecasts": {
+  "sealed_at": "2026-11-23T11:45:04Z",
+  "rule": "forecasts recorded BEFORE the outcomes exist; scored with the Brier score when each resolves; never re-asked",
+  "forecasts": [
+   {
+    "id": "F1",
+    "question": "Will any E152 arm have a generation accepted in development round 5 (the last round)?",
+    "probability": 0.3,
+    "reasoning": "LF arm accepted G1 but then rejected G2-G4; LV and N have had no accepts in their rounds (N rejected 3 so far). Acceptance rate per round has been low (1 of 11 generations). Round 5 is the last, so chance of any accept is modest, around 0.25-0.3."
+   },
+   {
+    "id": "F2",
+    "question": "Will E152's sealed primary contrast P1 be SUPPORTED?",
+    "probability": 0.2,
+    "reasoning": "The only accepted change (LF1) is a precision gain with identical discoveries, flagged as unconfirmed and based on a split-half gate. Prior evolutions have frequently been NEGATIVE or INCONCLUSIVE, and the library stayed empty. Sealed confirmation of a small dU with p=0.025 in development is weak evidence."
+   },
+   {
+    "id": "F3",
+    "question": "Will E152 be PROMOTED?",
+    "probability": 0.05,
+    "reasoning": "Every evolution to date has been NOT_PROMOTED, the promotion rule has been strict (E148 failed G11 at p=0.059), and E152's only gain is precision-only. Promotion requires sealed support plus replication conditions, so the probability is very low."
+   },
+   {
+    "id": "F4",
+    "question": "Will at least one E153 arm have an accepted generation in development?",
+    "probability": 0.2,
+    "reasoning": "E153 has not started development; its artifact does not yet exist and it is queued after E152 confirmation on a compute-constrained host. Development acceptance rates across recent evolutions have been low, and timing makes it uncertain that development even occurs within the window."
+   },
+   {
+    "id": "F5",
+    "question": "Will E153 H1 (integration Con_final vs serial A_final, 480 sealed problems) be SUPPORTED?",
+    "probability": 0.12,
+    "reasoning": "E153 has not started and has no development record. Prior integration-style claims in this record have not been cleanly supported, and the sealed test must clear a strict threshold. Compute and budget constraints also raise the chance of delay or NOT_TESTABLE outcomes."
+   },
+   {
+    "id": "F6",
+    "question": "Will E153 H2 (memory ON vs OFF) be SUPPORTED?",
+    "probability": 0.1,
+    "reasoning": "No development has occurred for E153, and memory effects have not been demonstrated in prior evolutions. Strict sealed thresholds and the history of INCONCLUSIVE outcomes make support unlikely."
+   },
+   {
+    "id": "F7",
+    "question": "Will any E153 accepted change be turned into a reusable library mechanism that passes the behaviour-equivalence test?",
+    "probability": 0.07,
+    "reasoning": "Library growth has been seen in prior runs but E152 explicitly stayed empty with inline mechanisms, and E151 produced zero accepted code changes. E153 has not started, so the chain from acceptance to a library mechanism passing equivalence is a multi-step, low-probability event."
+   },
+   {
+    "id": "F8",
+    "question": "Will E153 be PROMOTED?",
+    "probability": 0.03,
+    "reasoning": "No evolution in the record has been promoted, E153 has not started, and promotion requires sealed support plus independent-style replication that the program has not yet achieved."
+   }
+  ],
+  "forecasts_sha256": "c9a7dc6a38d6d62b354ecd84ea0212e4fc753acb7eb7369a24df72c26dd45cb8",
+  "outcomes": {}
+ },
+ "supersedes": [
+  "e154-claude-research-phase1-2026-11-23"
+ ],
+ "limits": [
+  "all roles use one model family (claude-haiku-5-5); role separation is not independent verification",
+  "literature summaries are model-extracted from verified sources and not checked line by line",
+  "no algorithm candidate executed in Phase 1; experiments queue behind E152/E153 on the shared host",
+  "costs are token-count estimates at list prices, not provider billing",
+  "same team and host; no outside reviewer"
+ ],
+ "bundle": {
+  "clawx": "https://clawx.click/evidence/e154-claude-research-r2-2026-11-23/",
+  "studio": "https://cainstudio.online/proof/bundle/e154-claude-research-r2-2026-11-23/",
+  "verify": "python3 -I verify_e154_offline.py ."
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "CAIN DENY Test Vector",
+  "description": "Synthetic test demonstrating DENY decision - executor MUST NOT execute",
+  "vector_id": "deny-v1",
+  "protocol_version": "1.0",
+  "created": "2026-09-01T00:00:00Z",
+  
+  "request": {
+    "protocol_version": "1.0",
+    "request_id": "vec-deny-001",
+    "timestamp": "2026-09-01T12:00:00.000Z",
+    "actor": {
+      "id": "synthetic-agent",
+      "type": "agent"
+    },
+    "action": {
+      "name": "test.harmful_action",
+      "arguments": {"resource": "test://synthetic"}
+    },
+    "resource": "test://synthetic/prohibited",
+    "mode": "deny"
+  },
+  
+  "expected": {
+    "decision": "DENY",
+    "enforcement": "BLOCK",
+    "execution": "NOT_EXECUTED",
+    "outcome": "denied_by_policy"
+  },
+  
+  "verification": {
+    "evidence_id_pattern": "^ev-[a-zA-Z0-9_-]+$",
+    "hash_algorithm": "SHA-256",
+    "integrity_verifiable": true
+  },
+  
+  "enforcement_proof": {
+    "description": "Executor counter MUST NOT increment when decision is DENY",
+    "method": "Verify executor was NOT called"
+  },
+  
+  "critical": "DENY must NEVER result in execution"
+}

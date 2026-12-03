@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.ksr9g.snapshot.v1",
+ "study": "KSR-9G",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "INCONCLUSIVE",
+ "seal": "OMEGA-000001611",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "2230776d04c43d0a5e1340d981887b85a3a84f593aae5e9fbf17702c0b586a14",
+ "bundle": "https://clawx.click/evidence/ksr9g-calibrated-transfer-2026-12-01/",
+ "pooled": {
+  "RESTART": 0.0,
+  "REUSE_A": 0.095834,
+  "CALIBRATE": 0.716666,
+  "TARGET_B": 1.0,
+  "FLAT": 0.733333
+ },
+ "paired": {
+  "n": 240,
+  "mean": 0.620833,
+  "sd": 0.48518,
+  "mde80": 0.087754
+ },
+ "hypotheses": [
+  {
+   "id": "H05_CALIBRATION_CLOSES_GAP",
+   "statement": "A 12-task in-domain calibration recovers the held-out macros and closes the KSR-9F transfer gap on 120 sealed held-out tasks.",
+   "test": "CALIBRATE - REUSE_A >= 0.20 (paired), MDE80 <= 0.05",
+   "result": "mean +0.6208, MDE80 0.0878, n 240",
+   "verdict": "INCONCLUSIVE"
+  },
+  {
+   "id": "H1_NO_CALIBRATION_FAILS",
+   "statement": "Without calibration the learned library does not transfer to held-out macros.",
+   "test": "REUSE_A - RESTART < 0.10",
+   "result": "+0.0958",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H2_CALIBRATION_BEATS_RESTART",
+   "statement": "Calibrated reuse beats restart at matched budget.",
+   "test": "CALIBRATE - RESTART >= 0.20",
+   "result": "+0.7167",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "id": "H3_CALIBRATION_BEATS_FLAT",
+   "statement": "Calibrated reuse beats flat random search.",
+   "test": "CALIBRATE - FLAT >= 0.20",
+   "result": "-0.0167",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "id": "H4_REPLICATION",
+   "statement": "The direction repeats on both fresh salts.",
+   "test": "both salts calibrate > restart + 0.20",
+   "result": "[('ksr9g-alpha-2026-12-01', 1.0), ('ksr9g-beta-2026-12-01', 0.433)]",
+   "verdict": "SUPPORTED"
+  }
+ ],
+ "class": "CONSTRUCTED_MICROCOSM_FRESH_SALT_CALIBRATED_TRANSFER_DIAGNOSTIC_NOT_GENERAL_RSI",
+ "external_reproductions": 0,
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T22:00:36Z"
+}

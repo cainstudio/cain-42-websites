@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.nfc.pilot.v1",
+ "note": "Pilot on two non-sealed salts, used to set thresholds; not part of the sealed result.",
+ "salt_commitment": {
+  "salt1": "29b49c5ff2340f3121596cd9ec4d313aa769929fcde1062e1133fd106a8b396d",
+  "salt2": "1d702fe9a0d3145a3a0f6d3ae591cb8ee4e9635480cdaacf1857db054cf2dba4"
+ },
+ "arms": {
+  "salt1": {
+   "static": {
+    "regret_mean": 0.34874227684352327,
+    "brier_mean": 0.06407811743290563,
+    "detected_rate": 0.0
+   },
+   "window": {
+    "regret_mean": 0.3717018552988964,
+    "brier_mean": 0.04840831375475002,
+    "detected_rate": 0.0
+   },
+   "detector": {
+    "regret_mean": 0.082726280921007,
+    "brier_mean": 0.02666934683234071,
+    "detected_rate": 1.0
+   },
+   "screen": {
+    "regret_mean": 0.4015977124765065,
+    "brier_mean": 0.06589968002519381,
+    "detected_rate": 0.0
+   },
+   "oracle": {
+    "regret_mean": 0.0,
+    "brier_mean": 0.05045787207331023,
+    "detected_rate": 0.0
+   }
+  },
+  "salt2": {
+   "static": {
+    "regret_mean": 0.3949161433197913,
+    "brier_mean": 0.0690135783967074,
+    "detected_rate": 0.0
+   },
+   "window": {
+    "regret_mean": 0.3391968504713754,
+    "brier_mean": 0.04606551806194454,
+    "detected_rate": 0.0
+   },
+   "detector": {
+    "regret_mean": 0.08793969530508286,
+    "brier_mean": 0.02121724219474423,
+    "detected_rate": 1.0
+   },
+   "screen": {
+    "regret_mean": 0.4334262405802069,
+    "brier_mean": 0.06870111907451645,
+    "detected_rate": 0.0
+   },
+   "oracle": {
+    "regret_mean": 0.0,
+    "brier_mean": 0.051088379675634454,
+    "detected_rate": 0.0
+   }
+  }
+ }
+}

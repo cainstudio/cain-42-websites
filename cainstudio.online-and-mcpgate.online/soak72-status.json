@@ -1,0 +1,45 @@
+{
+ "start_ts": 1795908378.5834126,
+ "target_h": 72,
+ "writes": 864,
+ "write_ok": 818,
+ "checkpoints": 7125,
+ "failures": 571,
+ "verdict": "FAILED",
+ "last_heights": {
+  "cain-mr-01": 144110,
+  "cain-mr-03": 1366004
+ },
+ "elapsed_h": 118.779,
+ "last_checkpoint": {
+  "ts": "2026-12-03T22:13:02Z",
+  "elapsed_h": 118.779,
+  "cain-mr-01": {
+   "cluster_id": "cain-mr-01",
+   "verdict": "HEALTHY",
+   "reasons": [],
+   "replicas_reachable": 4,
+   "quorum": 3,
+   "height": 144110,
+   "measured_at": "2026-12-03T22:13:02Z",
+   "stale": false,
+   "stale_age_s": 0.0
+  },
+  "cain-mr-03": {
+   "cluster_id": "cain-mr-03",
+   "verdict": "HEALTHY",
+   "reasons": [],
+   "replicas_reachable": 4,
+   "quorum": 3,
+   "height": 1366004,
+   "measured_at": "2026-12-03T22:13:02Z",
+   "stale": false,
+   "stale_age_s": 0.0
+  },
+  "ok": true
+ },
+ "updated_at": "2026-12-03T22:13:02Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "note": "Consensus liveness + quorum-write soak, not a load test. RUNNING until 72 h elapse; pass requires every checkpoint 4/4 healthy, non-decreasing heights, >=4000 checkpoints and >=95% notarized writes.",
+ "finalized_at": "2026-12-01T23:27:02Z"
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.rhv.snapshot.v1",
+ "evolution": "RHV",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T23:19:34Z",
+ "verdict": "REVIEW_VALUE_SUPPORTED",
+ "finding": "A per-item human review is a classifier. A 95%-sensitive / 70%-specific reviewer finalizes 77 / 65 nulls (of 240) against the fresh gate's 20 / 17. Approving everything finalizes 240 / 240 for 480 reviews. The first symmetric accuracy matching the fresh gate is 0.93 / 0.91 against the closed form 0.917 / 0.929.",
+ "headline": {
+  "typical_null_s1": 77,
+  "typical_null_s2": 65,
+  "fresh_null_s1": 20,
+  "fresh_null_s2": 17,
+  "fresh_true_s1": 199,
+  "fresh_true_s2": 212,
+  "theatre_null_s1": 240,
+  "per_item_reviews_s1": 480,
+  "crossing_s1": 0.93,
+  "crossing_s2": 0.91,
+  "break_even_s1": 0.917,
+  "break_even_s2": 0.929,
+  "safe_only_true_s1": 171,
+  "safe_only_true_s2": 179,
+  "weak_null_s1": 194,
+  "weak_null_s2": 186,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_a_typical_reviewer_is_weak": "SUPPORTED",
+  "H2_approving_everything_is_theatre": "SUPPORTED",
+  "H3_the_crossing_is_about_90_percent": "SUPPORTED",
+  "H4_the_break_even_is_specificity": "SUPPORTED",
+  "H5_one_axis_is_not_enough": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000853",
+ "seal_number": 853,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4f9b3d4f7c403b52825a990884a9e166f3667caa9bf7d6636c739c3dcda50836",
+ "bundle": "https://clawx.click/evidence/rhv-review-value-2026-11-29/",
+ "verifier_checks": "521/521",
+ "tamper": "13/13 rejected",
+ "external_review": "NOT_OBTAINED"
+}

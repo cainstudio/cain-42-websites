@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.e332.snapshot.v1",
+ "evolution": "E332",
+ "parent_evolution": "E306",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T23:36:43Z",
+ "verdict": "SEQUENTIAL_CERTIFICATE_SOUNDNESS_SUPPORTED",
+ "headline": {
+  "runs": 120,
+  "honest_exact": "24/24",
+  "coherent_fooled": "48/48",
+  "cert_false_accepts": 0,
+  "coherent_cert_reject": "48/48",
+  "half_certificate_false": 24,
+  "spot_audit_false": 28,
+  "cost_matched_random_false": 10,
+  "incoherent_failed_closed": "24/24",
+  "mean_cert_rows": 26.656,
+  "mean_trace_rows": 306.083,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_honest_exact": "SUPPORTED",
+  "H2_coherent_fooled": "SUPPORTED",
+  "H3_certificate_sound": "SUPPORTED",
+  "H4_partial_certificate_unsound": "SUPPORTED",
+  "H5_spot_audit_unsound": "SUPPORTED",
+  "H6_certificate_cheaper": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "finding": {
+  "honest_exact": "12/12",
+  "coherent_fooled": "24/24",
+  "certificate": "0 false accepts; rejects 24/24 coherent lies",
+  "partial_certificate": "half the certificate accepted 12/24 wrong rules",
+  "spot_audit": "five random rows accepted 7/12 deep-coherent wrong rules",
+  "cost_matched_random": "4/24 cost-matched random audits missed",
+  "corruption": "mean 44.083 corrupted rows of 305.5 traced rows",
+  "interpretation": "A coherent 2-of-3 lie is information-theoretically invisible to the learner: it identifies the decoy exactly. The observation-table certificate, audited truthfully, rejects every such rule, while half a certificate and a five-row spot audit do not. Incoherent noise does not produce a confident wrong answer; the learner fails closed."
+ },
+ "seal": "OMEGA-000000300",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "5f643838e13d39d6bb7ba4a76d1f3dc2237e34eeb2fdc8954419024d7a884431",
+ "bundle": "https://clawx.click/evidence/e332-sequential-certificate-2026-11-25/",
+ "verifier_checks": "40/40",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed minimal DFAs over {0,1} with 4-5 states; two salts; one host",
+  "exact learning is over a fixed horizon of 12 and a seeded test pool, not over an unbounded language",
+  "the decoy is a designed one-transition edit, not an optimal adversary",
+  "the truthful anchor is honest by construction; it is a conditional soundness argument, not a deployment claim",
+  "the incoherent panel is a 5% hash-selected flip set shared by two oracles",
+  "certificates are observation-table rows, not a minimum-size certificate",
+  "external reviewer NOT OBTAINED; same team wrote worlds, learner, panels and verifier",
+  "0 model calls; no third-party audit; not general intelligence"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "best_ceiling": 0.07,
+ "best_sd": 0.55,
+ "ceilings": {
+  "pc0-alpha": {
+   "0.4": 0.0,
+   "0.55": 0.0,
+   "0.7": 0.0,
+   "0.85": 0.0,
+   "1.0": 0.00625
+  },
+  "pc0-beta": {
+   "0.4": 0.05,
+   "0.55": 0.07,
+   "0.7": 0.0175,
+   "0.85": 0.01875,
+   "1.0": 0.01375
+  }
+ },
+ "external_review": "NOT_OBTAINED",
+ "finding": "No setting of the substrate's only structural knob reaches the 0.10 SESOI. The ceiling peaks at +0.070 at sd=0.55 and falls to ~0 as the shock grows, because the task yield collapses faster than the mechanism recovers. The family is exhausted; the next experiment must use a different task family or a real surface.",
+ "generated_at": "2026-12-01T16:14:01Z",
+ "level_e": "NOT ESTABLISHED",
+ "limits": [
+  "one constructed family; one structural knob",
+  "measurement, not a selection experiment",
+  "deterministic agents, 0 model calls",
+  "two salts, one host, no external reviewer",
+  "NOT OMEGA-sealed"
+ ],
+ "model_calls": 0,
+ "schema": "cain42.pc0.snapshot.v1",
+ "sds": [
+  0.4,
+  0.55,
+  0.7,
+  0.85,
+  1.0
+ ],
+ "seal": "NOT_SEALED",
+ "sesoi": 0.1,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "PC-0",
+ "title": "Shock sweep: can this substrate family support a decision-grade regime effect?",
+ "verdict": "FAMILY_EXHAUSTED",
+ "verifier": "https://clawx.click/evidence/pc0-family-exhausted-2026-12-01/PC0_VERIFY.py",
+ "verifier_checks": "75/75",
+ "worlds": 400
+}

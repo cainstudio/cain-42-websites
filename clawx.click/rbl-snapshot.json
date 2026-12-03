@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.rbl.snapshot.v1",
+ "study": "RBL-1",
+ "title": "A repeated-block decision on the CMP composition question",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "REPEATED_BLOCK_DECISION_CONFIRMED",
+ "seal": "OMEGA-000001257",
+ "seal_number": 1257,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "69c7ca20db37ded577dc3e338077d5331c747155fbc4c566bafb463e5114ab6f",
+ "bundle": "https://clawx.click/evidence/rbl-repeated-block-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/rbl-repeated-block-2026-11-30/verify_rbl_offline.py",
+ "verifier_checks": "26/26",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T20:47:11Z",
+ "summary": {
+  "blocks": 192,
+  "by_salt": {
+   "2cdc8d91": {
+    "decision": "CONFIRMED",
+    "mean": 0.257812,
+    "n": 96,
+    "se": 0.014979
+   },
+   "36df7a82": {
+    "decision": "CONFIRMED",
+    "mean": 0.261285,
+    "n": 96,
+    "se": 0.013009
+   }
+  },
+  "decision": "CONFIRMED",
+  "decision_15": "CONFIRMED",
+  "mde": 0.02772,
+  "mde_15": 0.02772,
+  "mean": 0.259549,
+  "sd_block": 0.1371,
+  "se": 0.009894
+ },
+ "hypotheses": {
+  "H1_192_blocks": true,
+  "H2_design_adequate": true,
+  "H3_decided_at_5_points": true,
+  "H4_effect_at_least_15": true,
+  "H5_replicated_across_salts": true,
+  "H6_block_variance_small": true
+ },
+ "finding": "192 fresh blocks (96 reps x 2 salts), 24 paired tasks each: COMPOSED_SPLIT beats GRAMMAR by 0.2595 (block sd 0.1371, cluster-robust SE 0.0099, MDE80 0.0277) -> CONFIRMED at a 5-point SESOI, replicated on both salts. CMP-1 could not decide this on 6 blocks; the effect was never in doubt, the design was.",
+ "lineage": "RSD-1 -> BLV-1 (valid variance) -> BID-1 (6 blocks, underpowered) -> RBL-1 (192 blocks, decided)",
+ "limits": [
+  "The CMP arms are constructed mechanisms; this is a real run of that engine, not a real-world benchmark.",
+  "The 5-point SESOI is declared; a 15-point decision is also reported.",
+  "Cluster-robust SE assumes 192 independent blocks; the two salts are two populations, not 192 independent laboratories.",
+  "No external reviewer; not general RSI and not AGI."
+ ]
+}

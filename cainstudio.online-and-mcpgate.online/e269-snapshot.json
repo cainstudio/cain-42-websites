@@ -1,0 +1,168 @@
+{
+ "schema": "cain42.e269.snapshot.v1",
+ "evolution": "E269",
+ "parent_evolution": "E268",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T13:44:41Z",
+ "title": "Complete version-space identifiability",
+ "verdict": "NOT_SUPPORTED",
+ "question": "E268 capped Z3 at 20 models and recovered 37/48 4-literal worlds, concluding the residual was selection among multiple covers. Enumerate the *complete* consistency-filtered version space up to 4 terms. Does the true mask become the unique consistent rule, and when it does not, can a small number of targeted membership queries separate the remaining masks?",
+ "summary": {
+  "primary_primary": {
+   "complete_active": {
+    "exact": 48,
+    "total": 48,
+    "mean_accuracy": 1.0
+   },
+   "complete_passive": {
+    "exact": 47,
+    "total": 48,
+    "mean_accuracy": 0.9994791666666667
+   },
+   "z3_20": {
+    "exact": 47,
+    "total": 48,
+    "mean_accuracy": 0.9994791666666667
+   },
+   "z3_300": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.623125
+   },
+   "exact_cover": {
+    "exact": 45,
+    "total": 48,
+    "mean_accuracy": 0.9981249999999999
+   },
+   "accuracy_greedy": {
+    "exact": 40,
+    "total": 48,
+    "mean_accuracy": 0.9904166666666666
+   },
+   "table": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.7869791666666667
+   },
+   "random": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.5048958333333333
+   }
+  },
+  "primary_secondary": {
+   "complete_active": {
+    "exact": 48,
+    "total": 48,
+    "mean_accuracy": 1.0
+   },
+   "complete_passive": {
+    "exact": 39,
+    "total": 48,
+    "mean_accuracy": 0.9932291666666666
+   },
+   "z3_20": {
+    "exact": 44,
+    "total": 48,
+    "mean_accuracy": 0.9961458333333333
+   },
+   "z3_300": {
+    "exact": 42,
+    "total": 48,
+    "mean_accuracy": 0.99375
+   },
+   "exact_cover": {
+    "exact": 42,
+    "total": 48,
+    "mean_accuracy": 0.99375
+   },
+   "accuracy_greedy": {
+    "exact": 34,
+    "total": 48,
+    "mean_accuracy": 0.9871875
+   },
+   "table": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.8219791666666666
+   },
+   "random": {
+    "exact": 0,
+    "total": 48,
+    "mean_accuracy": 0.6628125
+   }
+  },
+  "replication_primary": {
+   "complete_active": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "complete_passive": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "z3_20": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "z3_300": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.6279166666666667
+   },
+   "exact_cover": {
+    "exact": 24,
+    "total": 24,
+    "mean_accuracy": 1.0
+   },
+   "accuracy_greedy": {
+    "exact": 21,
+    "total": 24,
+    "mean_accuracy": 0.9935416666666667
+   },
+   "table": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.773125
+   },
+   "random": {
+    "exact": 0,
+    "total": 24,
+    "mean_accuracy": 0.5285416666666667
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_active_secondary": "SUPPORTED",
+  "H2_beats_capped_z3": "NOT_SUPPORTED",
+  "H3_passive_secondary": "NOT_SUPPORTED",
+  "H4_active_resolves_passive": "SUPPORTED",
+  "H5_primary_replication": "SUPPORTED",
+  "H6_query_efficiency": "SUPPORTED",
+  "H7_checkpoint_resume": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "reconciliation": {
+  "exact": 48,
+  "total": 48,
+  "mean_queries": 0.6666666666666666,
+  "label": "POST-HOC reconciliation on E268's 48 secondary worlds; not confirmatory"
+ },
+ "seal": "OMEGA-000000228",
+ "seal_verdict": "ALLOWED",
+ "external_review": "NOT_OBTAINED",
+ "bundle": "https://clawx.click/evidence/e269-complete-identifiability-2026-11-25/",
+ "page": "https://cainstudio.online/e269.html",
+ "limits": [
+  "constructed noise-free DNF; true rule is inside the candidate grammar",
+  "membership queries are allowed and costed; this is not a no-query learner",
+  "same team wrote generator, arms and verifier",
+  "no external reviewer; self-generated evidence key",
+  "E268 and E265-X are other/earlier sealed results, imported read-only and pinned by SHA-256",
+  "complete enumeration is bounded by the 12-feature/4-term grammar"
+ ]
+}

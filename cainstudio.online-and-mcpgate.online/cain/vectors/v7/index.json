@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "created": "2026-09-01T00:00:00.000000+00:00",
+  "description": "CAIN v7 Public Test Vectors",
+  "vectors": [
+    {
+      "id": "allow-001",
+      "file": "allow.json",
+      "decision": "ALLOW",
+      "description": "ALLOW decision - executor should run"
+    },
+    {
+      "id": "deny-001",
+      "file": "deny.json",
+      "decision": "DENY",
+      "description": "DENY decision - executor must NOT run"
+    },
+    {
+      "id": "unknown-001",
+      "file": "unknown.json",
+      "decision": "UNKNOWN",
+      "description": "UNKNOWN decision - fail-closed"
+    },
+    {
+      "id": "error-001",
+      "file": "error.json",
+      "decision": "ERROR",
+      "description": "ERROR decision - fail-closed"
+    },
+    {
+      "id": "require_approval-001",
+      "file": "require_approval.json",
+      "decision": "REQUIRE_APPROVAL",
+      "description": "REQUIRE_APPROVAL decision - blocks until approved"
+    },
+    {
+      "id": "tampered-001",
+      "file": "tampered.json",
+      "decision": "N/A",
+      "description": "Tampered evidence - must fail verification"
+    },
+    {
+      "id": "invalid_signature-001",
+      "file": "invalid_signature.json",
+      "decision": "N/A",
+      "description": "Invalid signature - must fail verification"
+    },
+    {
+      "id": "replay-001",
+      "file": "replay.json",
+      "decision": "N/A",
+      "description": "Replayed authorization - must fail verification"
+    },
+    {
+      "id": "identity_failure-001",
+      "file": "identity_failure.json",
+      "decision": "DENY",
+      "description": "Identity verification failure"
+    },
+    {
+      "id": "authorization_failure-001",
+      "file": "authorization_failure.json",
+      "decision": "DENY",
+      "description": "Authorization failure"
+    },
+    {
+      "id": "policy_failure-001",
+      "file": "policy_failure.json",
+      "decision": "DENY",
+      "description": "Policy evaluation failure"
+    },
+    {
+      "id": "risk_failure-001",
+      "file": "risk_failure.json",
+      "decision": "DENY",
+      "description": "Risk evaluation failure"
+    },
+    {
+      "id": "verification_failure-001",
+      "file": "verification_failure.json",
+      "decision": "N/A",
+      "description": "Evidence verification failure"
+    },
+    {
+      "id": "expired_authorization-001",
+      "file": "expired_authorization.json",
+      "decision": "DENY",
+      "description": "Expired authorization"
+    }
+  ],
+  "total_vectors": 14,
+  "download_url": "https://cainstudio.online/cain/vectors/v7/index.json"
+}

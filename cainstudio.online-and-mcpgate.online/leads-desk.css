@@ -1,0 +1,40 @@
+/* leads-desk.css — the 50-scout lead queue inside the CAIN-42 Work Station. Scoped. */
+#leads-desk{background:radial-gradient(900px 380px at 15% 0,rgba(34,211,238,.10),transparent 65%),#05080f;border-top:1px solid #1a2342;border-bottom:1px solid #1a2342}
+#leads-desk .ld-app{margin-top:14px}
+#leads-desk .ld-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
+#leads-desk .ld-stats{display:flex;flex-wrap:wrap;gap:8px}
+#leads-desk .ld-stat{border:1px solid #1a2342;border-radius:9px;background:#070b13;padding:7px 10px;font:700 11px/1.3 ui-monospace,Menlo,monospace;color:#8b94ad}
+#leads-desk .ld-stat b{display:block;font-size:16px;color:#e6eefb;margin-top:2px}
+#leads-desk .ld-btn{background:#111a2e;color:#cfe0f5;border:1px solid #26324f;border-radius:7px;padding:8px 12px;font:700 12px/1 ui-monospace,Menlo,monospace;cursor:pointer}
+#leads-desk .ld-btn:hover{border-color:#22d3ee}
+#leads-desk .ld-btn.primary{background:linear-gradient(135deg,#0e7490,#22d3ee);color:#04121a;border-color:transparent}
+#leads-desk .ld-btn.ghost{background:transparent}
+#leads-desk .ld-btn:disabled{opacity:.5;cursor:default}
+#leads-desk .ld-key{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border:1px solid #1a2342;border-radius:10px;background:#070b13;padding:10px 12px;margin-bottom:12px}
+#leads-desk .ld-key input{flex:1 1 260px;min-width:0;background:#05080f;border:1px solid #1e293b;border-radius:7px;color:#e6eefb;font:12.5px/1.4 ui-monospace,Menlo,monospace;padding:8px 10px}
+#leads-desk .ld-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
+@media(max-width:900px){#leads-desk .ld-grid{grid-template-columns:1fr}}
+#leads-desk .ld-card{border:1px solid #1a2342;border-radius:12px;background:#070b13;padding:16px;min-width:0}
+#leads-desk .ld-card h3{margin:0 0 8px;font-size:18px;color:#fff}
+#leads-desk .ld-company{font:800 22px/1.2 ui-monospace,Menlo,monospace;color:#e6eefb;margin:4px 0}
+#leads-desk .ld-signal{color:#a3adc8;font-size:13.5px;line-height:1.55;margin:8px 0}
+#leads-desk .ld-meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#leads-desk .ld-tag{display:inline-block;border:1px solid #26324f;border-radius:6px;padding:3px 7px;font:700 10.5px/1 ui-monospace,Menlo,monospace;color:#8b94ad;letter-spacing:.04em}
+#leads-desk .ld-tag.hot{color:#04121a;background:#22d3ee;border-color:transparent}
+#leads-desk .ld-tag.warm{color:#e0b842;border-color:rgba(224,184,66,.5)}
+#leads-desk .ld-tag.good{color:#3fb68b;border-color:rgba(63,182,139,.5)}
+#leads-desk .ld-tag.bad{color:#ff7b8a;border-color:rgba(255,123,138,.5)}
+#leads-desk .ld-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+#leads-desk .ld-draft{white-space:pre-wrap;overflow-wrap:anywhere;background:#03060c;border:1px solid #1a2342;border-radius:8px;padding:11px;color:#d7e3f4;font:12.5px/1.55 ui-monospace,Menlo,monospace;max-height:260px;overflow:auto;margin-top:10px}
+#leads-desk .ld-note{width:100%;box-sizing:border-box;min-height:54px;background:#05080f;border:1px solid #1e293b;border-radius:7px;color:#e6eefb;font:12.5px/1.5 ui-monospace,Menlo,monospace;padding:8px;margin-top:8px;resize:vertical}
+#leads-desk .ld-queue{max-height:560px;overflow:auto;display:flex;flex-direction:column;gap:5px;margin-top:8px}
+#leads-desk .ld-row{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:8px;align-items:center;border:1px solid #1a2342;border-radius:8px;background:#0b1020;padding:8px 10px;cursor:pointer}
+#leads-desk .ld-row:hover{border-color:#2b3a63}
+#leads-desk .ld-row.on{border-color:#22d3ee;background:#0b1626}
+#leads-desk .ld-s{font:800 12px/1 ui-monospace,Menlo,monospace;color:#22d3ee}
+#leads-desk .ld-co{color:#e6eefb;font-weight:700;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#leads-desk .ld-sub{color:#7c86a6;font:11px/1.4 ui-monospace,Menlo,monospace;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#leads-desk .ld-stage{font:700 10px/1 ui-monospace,Menlo,monospace;color:#8b94ad;text-transform:uppercase}
+#leads-desk .ld-empty{color:#7c86a6;font:12.5px/1.6 ui-monospace,Menlo,monospace;padding:10px 0}
+#leads-desk .ld-msg{margin-top:8px;font:12px/1.5 ui-monospace,Menlo,monospace;color:#93a1bb}
+#leads-desk .ld-msg.ok{color:#3fb68b}.ld-msg.err{color:#ff7b8a}

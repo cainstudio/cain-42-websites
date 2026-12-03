@@ -1,0 +1,71 @@
+{
+ "conclusion": "Brand separation is real; security-boundary separation is NOT. A compromise of the host affects all three. This is stated, not hidden.",
+ "domains": [
+  {
+   "application": "platform-gateway/main.py (uvicorn 8088; green 8098)",
+   "auth_routes": [
+    "/api/v1/* authenticated",
+    "/console",
+    "/dashboard"
+   ],
+   "domain": "cainstudio.online",
+   "public_routes": [
+    "/",
+    "/evidence/",
+    "/review/",
+    "/proof/*"
+   ],
+   "reverse_proxy": "traefik",
+   "role": "CAIN Studio \u2014 hosted platform gateway (FastAPI, static frontend)",
+   "serves": [
+    "static frontend",
+    "/fabric/*",
+    "/proof/*",
+    "/evidence/*",
+    "/review/*",
+    "billing/accounts APIs"
+   ]
+  },
+  {
+   "application": "shares the same platform-gateway frontend + MCP proxy (cain/mcp_proxy.py)",
+   "domain": "mcpgate.online",
+   "note": "brand + enforcement story over the same backend",
+   "public_routes": [
+    "/"
+   ],
+   "reverse_proxy": "traefik",
+   "role": "MCPGate \u2014 customer-controlled enforcement brand",
+   "serves": [
+    "static frontend",
+    "MCP mediation routes"
+   ]
+  },
+  {
+   "application": "static assets on 8480; runtime APIs proxied to 8088",
+   "domain": "clawx.click",
+   "public_routes": [
+    "/",
+    "/health"
+   ],
+   "reverse_proxy": "traefik",
+   "role": "ClawX \u2014 local agent identity/approval/evidence brand",
+   "serves": [
+    "static site",
+    "/health",
+    "/.well-known/*",
+    "/fabric/*",
+    "/api/*"
+   ]
+  }
+ ],
+ "finding": "The three domains are three PRODUCT BRANDS on ONE shared host/frontend, NOT three independent security boundaries.",
+ "schema": "cain42.review.system_map.v1",
+ "shared": {
+  "database": "shared platform-gateway data dir",
+  "failure_domain": "single host (all three domains)",
+  "frontend_root": "platform-gateway/frontend",
+  "host": "one VPS",
+  "reverse_proxy": "traefik",
+  "trust_boundary": "one operator, one host, shared credentials/keys"
+ }
+}

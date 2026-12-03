@@ -1,0 +1,89 @@
+{
+  "proof_bundle_version": "1.0",
+  "bundle_type": "CANONICAL_PUBLIC_PROOF",
+  "generated_at": "2026-09-01T00:00:00.000000+00:00",
+  "test_type": "SYNTHETIC",
+  "disclaimer": "This is a synthetic proof test. The 'executed' field indicates whether the action would have been permitted to proceed in a real scenario. For ALLOW, executed=true means the executor was permitted. For DENY/UNKNOWN/ERROR/REQUIRE_APPROVAL, executed=false means the executor was blocked.",
+  "proof_chain": {
+    "description": "ACTION -> DECISION -> ENFORCEMENT -> EFFECT -> EVIDENCE",
+    "steps": [
+      {"step": 1, "name": "ACTION", "description": "A safe, deterministic, non-destructive synthetic action was proposed"},
+      {"step": 2, "name": "CAIN_DECISION", "description": "CAIN evaluated identity, policy, authorization, risk, and verification"},
+      {"step": 3, "name": "ENFORCEMENT", "description": "CAIN enforced the decision via PERMIT (allows) or BLOCK (prevents)"},
+      {"step": 4, "name": "EFFECT", "description": "The downstream effect was observed: executor ran (ALLOW) or did not run (DENY/UNKNOWN/ERROR/REQUIRE_APPROVAL)"},
+      {"step": 5, "name": "EVIDENCE", "description": "A signed evidence artifact was generated with integrity protection"}
+    ]
+  },
+  "canonical_action": {
+    "action": "proof.synthetic_action",
+    "resource": "proof://public/synthetic",
+    "description": "A safe, deterministic, non-destructive action used for testing purposes",
+    "safety": {
+      "non_destructive": true,
+      "non_financial": true,
+      "no_customer_data": true,
+      "no_real_effects": true,
+      "deterministic": true,
+      "repeatable": true
+    }
+  },
+  "allowed_modes": {
+    "allow": {
+      "decision": "ALLOW",
+      "enforcement": "PERMIT",
+      "executed": true,
+      "effect": "Executor was permitted to run",
+      "invariant": "ONLY ALLOW allows execution"
+    },
+    "deny": {
+      "decision": "DENY",
+      "enforcement": "BLOCK",
+      "executed": false,
+      "effect": "Executor was prevented from running",
+      "invariant": "DENY never allows execution"
+    },
+    "unknown": {
+      "decision": "UNKNOWN",
+      "enforcement": "BLOCK",
+      "executed": false,
+      "effect": "Executor was prevented from running (fail-closed)",
+      "invariant": "UNKNOWN never allows execution"
+    },
+    "error": {
+      "decision": "ERROR",
+      "enforcement": "BLOCK",
+      "executed": false,
+      "effect": "Executor was prevented from running (fail-closed)",
+      "invariant": "ERROR never allows execution"
+    },
+    "require_approval": {
+      "decision": "REQUIRE_APPROVAL",
+      "enforcement": "BLOCK",
+      "executed": false,
+      "effect": "Executor was prevented until approval granted",
+      "invariant": "REQUIRE_APPROVAL blocks until approved"
+    }
+  },
+  "verification": {
+    "how_to_verify": [
+      "1. Download this bundle",
+      "2. Extract evidence_id and evidence_hash",
+      "3. Compute hash from canonical evidence content",
+      "4. Compare computed hash with evidence_hash",
+      "5. If match, evidence is valid",
+      "6. If mismatch, evidence was tampered"
+    ],
+    "canonical_hash_computation": "{test_id}:{decision}:{enforcement}:{timestamp}",
+    "algorithm": "SHA-256 (16 hex chars)"
+  },
+  "example_bundle": {
+    "test_id": "test-abc123def456",
+    "decision": "ALLOW",
+    "enforcement": "PERMIT",
+    "executed": true,
+    "evidence_id": "ev-xyz789abc012",
+    "evidence_hash": "4c8d14e7f3a2b1c0",
+    "timestamp": "2026-09-01T00:00:00.000000+00:00",
+    "signature": "..."
+  }
+}

@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.e459c.snapshot.v1",
+ "evolution": "E459-C",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:44:21Z",
+ "verdict": "CONTRAST_SET_EXPLANATION_SUPPORTED",
+ "headline": {
+  "records": 48,
+  "quorum": 4,
+  "worlds_per_salt": 24,
+  "salt1": {
+   "mean_contrast": 8.0,
+   "mean_cause": 4.0,
+   "mean_random_reproduction": 0.0,
+   "spans_two_plus": 24,
+   "sufficient": 24,
+   "minimal": 24,
+   "contrast_gt_cause": 24,
+   "poison_wins": 24,
+   "poison_in_contrast": 24,
+   "poison_rejected": 24,
+   "verified_ok": 24
+  },
+  "salt2": {
+   "mean_contrast": 8.0,
+   "mean_cause": 4.0,
+   "mean_random_reproduction": 0.0,
+   "spans_two_plus": 24,
+   "sufficient": 24,
+   "minimal": 24,
+   "contrast_gt_cause": 24,
+   "poison_wins": 24,
+   "poison_in_contrast": 24,
+   "poison_rejected": 24,
+   "verified_ok": 24
+  },
+  "entries": 2448,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_sufficient_minimal": "SUPPORTED",
+  "H2_compression": "SUPPORTED",
+  "H3_selection": "SUPPORTED",
+  "H4_cross_agent": "SUPPORTED",
+  "H5_pairwise_costs_more": "SUPPORTED",
+  "H6_poison": "SUPPORTED",
+  "H7_governance": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000770",
+ "seal_number": 770,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "e3a96c0207809fdbb37c8952b38d2dc5db9a066b5f188922b0263cfa42f43ee7",
+ "bundle": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/",
+ "verifier_checks": "47/47",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed scored-record microcosm; deterministic arithmetic, not LLM agents.",
+  "The contrast set preserves the pairwise comparison between the winner and the runner-up; it is greedy-minimal, not proven minimum.",
+  "The eligibility quorum is four, so both sides need four records; pairwise evidence therefore costs about twice the winner's cause set.",
+  "The insider is a declared weak adversary (three false 100-score records on the weakest candidate).",
+  "One host; two committed salts; external reviewer NOT OBTAINED."
+ ]
+}

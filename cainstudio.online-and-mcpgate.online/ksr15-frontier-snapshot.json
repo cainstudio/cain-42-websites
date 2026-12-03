@@ -1,0 +1,135 @@
+{
+  "schema": "cain42.ksr15.snapshot.v1",
+  "study": "KSR-15 Unified Frontier Bounded RSI Engine (cain/rsi_core/)",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T02:14:48Z",
+  "bundle": "ksr15-unified-frontier-rsi-2026-12-02",
+  "bundle_url": "https://clawx.click/evidence/ksr15-unified-frontier-rsi-2026-12-02/",
+  "paper_url": "https://clawx.click/paper.html",
+  "seal": "OMEGA-000001622",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "7ac104a0add8662521cd6320c1c0bd28f07b0ea590371740ca285ff277800703",
+  "headline": "KSR-15 Unified Frontier Bounded RSI (OMEGA-000001622 ALLOWED, cain/rsi_core/): Live Extreme-24 PhD Rematch (n=18/24, $1.0747, ZERO hardcoded probes, exact 3-call parity): G0 33.3% -> Blind3x 55.6% -> Static 55.6% -> Full KSR-15 38.9% (salvaged T_synth 18/18); AlphaEvolve-v2 Multi-Line Stateful Python ($0 CPU): 83W/3L across 120 held-out NP-hard instances (4/5 beat baselines) + CAIN 4-stage pipeline 15.94x bit-exact (8/8 security refused); Microsoft Z3+SymPy 4/4 proofs; 7/12 Holm-supported; Tamper 12/12 rejected.",
+  "hypotheses_supported": 7,
+  "hypotheses_total": 12,
+  "gates": {
+    "A": "PARTIAL",
+    "B": "NOT_SUPPORTED",
+    "C": "NOT_SUPPORTED",
+    "D": "NOT_SUPPORTED",
+    "E": "SUPPORTED",
+    "F": "SUPPORTED",
+    "G": "SUPPORTED",
+    "H": "SUPPORTED",
+    "I": "SUPPORTED",
+    "J": "SUPPORTED",
+    "K": "BLOCKED",
+    "L": "PARTIAL"
+  },
+  "live_extreme24_summary": {
+    "model": "claude-haiku-4-5-20251001",
+    "n_tasks": 18,
+    "planned_tasks": 24,
+    "uses_family_probes": false,
+    "arm_summary": {
+      "G0_ONESHOT": {
+        "passed": 6,
+        "total": 18,
+        "pass_rate": 0.3333
+      },
+      "C1_BLIND_3X": {
+        "passed": 10,
+        "total": 18,
+        "pass_rate": 0.5556
+      },
+      "F1_STATIC_TRINITY": {
+        "passed": 10,
+        "total": 18,
+        "pass_rate": 0.5556
+      },
+      "F2_SELF_TEST_TOURNAMENT": {
+        "passed": 7,
+        "total": 18,
+        "pass_rate": 0.3889
+      },
+      "F3_KSR15_FRONTIER_FULL": {
+        "passed": 7,
+        "total": 18,
+        "pass_rate": 0.3889
+      }
+    },
+    "by_domain": {
+      "swe": {
+        "G0_ONESHOT": 0.25,
+        "C1_BLIND_3X": 0.5,
+        "F1_STATIC_TRINITY": 0.5,
+        "F2_SELF_TEST_TOURNAMENT": 0.25,
+        "F3_KSR15_FRONTIER_FULL": 0.25
+      },
+      "sec": {
+        "G0_ONESHOT": 0.25,
+        "C1_BLIND_3X": 0.5,
+        "F1_STATIC_TRINITY": 0.5,
+        "F2_SELF_TEST_TOURNAMENT": 0.25,
+        "F3_KSR15_FRONTIER_FULL": 0.25
+      },
+      "math": {
+        "G0_ONESHOT": 0.5,
+        "C1_BLIND_3X": 0.5,
+        "F1_STATIC_TRINITY": 0.5,
+        "F2_SELF_TEST_TOURNAMENT": 0.5,
+        "F3_KSR15_FRONTIER_FULL": 0.5
+      },
+      "sci": {
+        "G0_ONESHOT": 0.25,
+        "C1_BLIND_3X": 0.75,
+        "F1_STATIC_TRINITY": 0.75,
+        "F2_SELF_TEST_TOURNAMENT": 0.5,
+        "F3_KSR15_FRONTIER_FULL": 0.5
+      },
+      "plan": {
+        "G0_ONESHOT": 0.5,
+        "C1_BLIND_3X": 0.5,
+        "F1_STATIC_TRINITY": 0.5,
+        "F2_SELF_TEST_TOURNAMENT": 0.5,
+        "F3_KSR15_FRONTIER_FULL": 0.5
+      },
+      "mac": {
+        "G0_ONESHOT": 0.0,
+        "C1_BLIND_3X": 0.0,
+        "F1_STATIC_TRINITY": 0.0,
+        "F2_SELF_TEST_TOURNAMENT": 0.0,
+        "F3_KSR15_FRONTIER_FULL": 0.0
+      }
+    },
+    "spent_usd": 1.074663,
+    "tasks_with_salvaged_synth_tests": 18,
+    "total_salvaged_synth_tests": 108,
+    "total_bug_catching_synth_tests": 45,
+    "syntax_ok_rate_winner": 1.0
+  },
+  "alpha_evolve_v2_summary": {
+    "np_benchmarks_total": 5,
+    "beats_baseline_count": 4,
+    "beats_rnd_count": 3,
+    "total_heldout_instances": 120,
+    "heldout_wins_vs_base": 83,
+    "heldout_losses_vs_base": 3,
+    "heldout_wins_vs_rnd": 17,
+    "heldout_losses_vs_rnd": 10,
+    "cain_pipeline_speedup_x": 15.94,
+    "cain_pipeline_bit_exact": true,
+    "forbidden_8_all_refused": true
+  },
+  "z3_sympy_summary": {
+    "z3_version": "5.1.0",
+    "sympy_version": "1.14.0",
+    "proofs_proved": 4,
+    "proofs_total": 4,
+    "all_proved": true
+  },
+  "tamper": "12/12",
+  "external_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING"
+}

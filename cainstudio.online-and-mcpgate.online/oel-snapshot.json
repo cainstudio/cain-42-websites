@@ -1,0 +1,1300 @@
+{
+ "schema": "cain42.oel.snapshot.v1",
+ "study": "OEL-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T10:33:05Z",
+ "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED",
+ "seal": "OMEGA-000001007",
+ "seal_number": 1007,
+ "merkle_root": "ffb7d4c0d05c249c903c194a31e643fad6bb734040955c601a7dcc341c20dd31",
+ "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "finding": "Two lineages held partitioned alphabets and disjoint hard families. A lineage alone could not express the other family; verified exchange of a signed macro, re-checked on the receiver's own split, lifted the foreign-family score from 0.69-0.83 to ~0.96-1.00. No single-mechanism arm reached the ceiling. Constructed families; declared partition; no external reviewer.",
+ "headline": {
+  "arms": {
+   "FROZEN": {
+    "salt1": {
+     "A": 0.81291667,
+     "B": 0.66854167
+    },
+    "salt2": {
+     "A": 0.80916667,
+     "B": 0.670625
+    }
+   },
+   "PROC": {
+    "salt1": {
+     "A": 0.81291667,
+     "B": 0.66854167
+    },
+    "salt2": {
+     "A": 0.80916667,
+     "B": 0.670625
+    }
+   },
+   "GEN": {
+    "salt1": {
+     "A": 0.81291667,
+     "B": 0.67166667
+    },
+    "salt2": {
+     "A": 0.829375,
+     "B": 0.789375
+    }
+   },
+   "COEVO": {
+    "salt1": {
+     "A": 0.81291667,
+     "B": 0.67166667
+    },
+    "salt2": {
+     "A": 0.829375,
+     "B": 0.789375
+    }
+   },
+   "OEL": {
+    "salt1": {
+     "A": 0.97729167,
+     "B": 0.99729167
+    },
+    "salt2": {
+     "A": 0.98083333,
+     "B": 1.0
+    }
+   }
+  },
+  "exchanges": {
+   "salt1": {
+    "A": 1,
+    "B": 1
+   },
+   "salt2": {
+    "A": 1,
+    "B": 1
+   }
+  },
+  "control": {
+   "salt1": {
+    "hard_pair": 0.74239583,
+    "cost_per_world": 24,
+    "rows": [
+     {
+      "family": "PX_A",
+      "index": 0,
+      "data_sha": "b4e2409fc3dda5fed52011f7c1d979b9a96fa6013617b6a6cc73427c72e6108b",
+      "sealed": 0.76,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "TREE2"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 1,
+      "data_sha": "2ce6935f3bf69da7ca56ea81de4c063efb94985303c499bc4493fe8bdf7cb477",
+      "sealed": 0.675,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 2,
+      "data_sha": "ad75c7f4601e5bb7a932554023f04ea010cad3215a62ebb4d4282f36a0a9b402",
+      "sealed": 0.685,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 3,
+      "data_sha": "0541ba51c90489081ca8fc36b9d6068bb81b3dcb35fbcb88a3b19c53156c3b00",
+      "sealed": 0.68,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 4,
+      "data_sha": "6377718b9daa2b103ec9ab38d1813cb16ce725e4a89c509c2b6a5dcf04b06d14",
+      "sealed": 0.67,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 5,
+      "data_sha": "55540a3262fba9861b864a8b4a2904b7b78d64d42b44972cb37e226578a80ea5",
+      "sealed": 0.68,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 6,
+      "data_sha": "ddf81bad890f58b3f8be1553f9d721d7f37e41f7a26041554fceed0b88c65254",
+      "sealed": 0.845,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 7,
+      "data_sha": "bbd2e436d8f6b681cb21ec4c4be8fa400edaea1485e333f35247ca23f5d36dbc",
+      "sealed": 0.705,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 8,
+      "data_sha": "e68b265cbc982f41db25dfc7c8ae8d69de55a3bb7d7cec5519b2014ae4ef6e05",
+      "sealed": 0.725,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 9,
+      "data_sha": "95db7ce9f153eb5b94f4c83e804fab5bc8c48588dd146e847f1e4354e1c340e5",
+      "sealed": 0.67,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 10,
+      "data_sha": "8c397f3be0c70caea6ca94571090ce038d54065819d4b0099ff67eea18c4886a",
+      "sealed": 0.48,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 11,
+      "data_sha": "f30e4ba8b8c2a530279cc42279e21384cc4d04dd430845285ba07de5de484f49",
+      "sealed": 0.68,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 12,
+      "data_sha": "8100ea99cc8fd04a8a0e506c3019b3c04a0a494cd6e945c762874c5db4dde8f8",
+      "sealed": 0.7,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 13,
+      "data_sha": "2dca4e039a3876c449d9483a18a255ecd96ae86db574738e71ae3718c3b8c026",
+      "sealed": 0.72,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 14,
+      "data_sha": "fbec5f24458dbe5a8304a1f3214eb2425416f174b569cb023261c274e9174525",
+      "sealed": 0.7,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 15,
+      "data_sha": "82fc3bc1d4d82fa27c6852ec55dc2a8883ca88b9a59d3d01adf9c8bac82efb11",
+      "sealed": 0.475,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "P3"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 16,
+      "data_sha": "1695ebb5c5ade7d2a679753105d416351adcded5d5928a7e783097b506972b90",
+      "sealed": 0.705,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 17,
+      "data_sha": "7f1ef19a44b9bac669fe63037fa175e99bd935fac3995c616691c70a555847fd",
+      "sealed": 0.675,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 18,
+      "data_sha": "088502df1d352a932226ed70869a6951a36b53292ff89177f1571490b78ed1f3",
+      "sealed": 0.525,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "P3"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 19,
+      "data_sha": "7d0d92f8588e97ae8aacbe39f667bf4286430b4e2e2a0ad092443f84582dc408",
+      "sealed": 0.665,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 20,
+      "data_sha": "c491839282551a53fca0ecc482c6964d1bcc80c79b35dbba867fab9a727cf21a",
+      "sealed": 0.735,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 21,
+      "data_sha": "f931009758bb05071b18260d8ed55412d07a8daa8189746879fa43f78557f98a",
+      "sealed": 0.675,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 22,
+      "data_sha": "222581feab805247cb26c0f24a70d0f58494ed3fcd7569e44206a158dd64980b",
+      "sealed": 0.655,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 23,
+      "data_sha": "2f654f27110742327328c77875ea867f0f6f171e9d8e2675f7d63878486747f8",
+      "sealed": 0.705,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 0,
+      "data_sha": "517ce90074be5863fbcb0185f5a2852f9cc2ca12d727a75bc0ddb851114ca387",
+      "sealed": 0.785,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 1,
+      "data_sha": "13ddab24aa9495bf04131720fe64db78f363f20ae71e2829bd28e1576fbbeb2d",
+      "sealed": 0.8,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 2,
+      "data_sha": "4f9a825ae6387ac93c7a4759b0be5aae2e93612dffc00b7ad1e3a8aab6b89ed5",
+      "sealed": 0.79,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 3,
+      "data_sha": "8463a6d9743856f023a101f47b7b6d59c73285d3f42690823ab3a9d3f8e6946f",
+      "sealed": 0.86,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 4,
+      "data_sha": "1b8a7143831690a0174489aae2a1a2a70c02bdccf6528739057d48bbe2d5cc26",
+      "sealed": 0.835,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 5,
+      "data_sha": "1df3f2a9cebf1f2d8f8a9ee2efd8ada59cb5c64a8c863d1d174f02cafa606dc0",
+      "sealed": 0.76,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 6,
+      "data_sha": "fdac248734ae76187abe119d49e0033ef1db12ccd1f7264e64b4b100600347b4",
+      "sealed": 0.855,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 7,
+      "data_sha": "00e51e3786caf57989a1f9d7437d45c0f7a7160df817ae5e7112cf15970188e1",
+      "sealed": 0.84,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 8,
+      "data_sha": "ee00c3a385a61527695644a342b48902de559cc1a70a6aa880cf98d6ab21fd21",
+      "sealed": 0.815,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 9,
+      "data_sha": "d1cbf219c6047e76f254eac2d518b2a807cab2a8f0cc58fc57946d496786ad19",
+      "sealed": 0.86,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 10,
+      "data_sha": "d757d8e6a0cf849356649ebf1cb46511a9d1286ec720c9295c497a6f42a171a7",
+      "sealed": 0.805,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 11,
+      "data_sha": "b145981988ea9f23509a8d5feb4b4b710d45239989be32aa53025f99e52603bf",
+      "sealed": 0.815,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 12,
+      "data_sha": "bfbc8a3f78633ae49362612ea5af6541371ed5cb566610c2b9ee3383f20faca2",
+      "sealed": 0.79,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 13,
+      "data_sha": "d454f329a96bcc51094d55e54f0ce78030609d319ca48732c98a789ee95f9b92",
+      "sealed": 0.825,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 14,
+      "data_sha": "3d4e2ca3707995d734cf4f522cbb88f4142f9c64038c9c7fe3d5f04f1c53de21",
+      "sealed": 0.795,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 15,
+      "data_sha": "81efeaa6b59bbc62105eec88f230730d71083c7d9b510152e2b5d5bb2934c92d",
+      "sealed": 0.835,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 16,
+      "data_sha": "9654295b5251b6110df3500e4a0c7b05e907ef425365b8a0227034e8febb39ed",
+      "sealed": 0.82,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 17,
+      "data_sha": "6e65acd5a22bf949ff8626713728fa44e114bf13a9e1d63f5a53bf5fe6042d59",
+      "sealed": 0.665,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "P3"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 18,
+      "data_sha": "b838a935abf3e75a3c9a233fbef23026bef984f6a589cfce5cf035758e408fb7",
+      "sealed": 0.785,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 19,
+      "data_sha": "8fa25c47ffc9f21d2923c09d89df9842ec5077b679f16a4252a40c706ee802e2",
+      "sealed": 0.845,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 20,
+      "data_sha": "46f9577012917eb3873332805695c2081b3869122b159dbe98371f9956792640",
+      "sealed": 0.82,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 21,
+      "data_sha": "44003c79959fa615fa609e1cc0e35285fbffa4d2d3d5d47e0ae1db4aa3e68887",
+      "sealed": 0.825,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 22,
+      "data_sha": "5853c19e83822affc83a9177d690047550d0daa6ecb824e44ab933f744f0f2c4",
+      "sealed": 0.82,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 23,
+      "data_sha": "05e543adee1edb501a5c702e18a55426f29e7483bf37cdb6d4cd1eae0c3e7fcf",
+      "sealed": 0.8,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     }
+    ]
+   },
+   "salt2": {
+    "hard_pair": 0.736875,
+    "cost_per_world": 24,
+    "rows": [
+     {
+      "family": "PX_A",
+      "index": 0,
+      "data_sha": "bbe681e48657e123bc7aa4812dd2bf8c604a6ddbd87aab59937a78612fc5810e",
+      "sealed": 0.685,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 1,
+      "data_sha": "2f00ec0ececf03669bf1b132062651a94418d444a2007b899e57b8d828745fb8",
+      "sealed": 0.665,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "TREE2"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 2,
+      "data_sha": "32e47175c0fc52c82156c7f11fdcc26ded38859a9ba2c17997b7dbc3be4e1e47",
+      "sealed": 0.665,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "TREE2"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 3,
+      "data_sha": "1d70c1bc9d2eb3e4329758f48f2d8e30b3e811fba24d8c15df666757edfb3fb5",
+      "sealed": 0.615,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 4,
+      "data_sha": "4b7dfddf8e7ea6575d55bb55ffdb014d3999148c3387af7157ff7e1df0e67656",
+      "sealed": 0.705,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 5,
+      "data_sha": "d4cbe224d8e933acd4c37b3446c2175b946e69cb0568b03f10eb3742a694df2d",
+      "sealed": 0.655,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 6,
+      "data_sha": "62c20daf07937255c66717a58e36381cd03648883e07c2a9dc307aa525ccc502",
+      "sealed": 0.645,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "TREE2"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 7,
+      "data_sha": "4b3461343ee073a9e8fffc55ac8028eab49fc5666c31772a2e5357516009d412",
+      "sealed": 0.685,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 8,
+      "data_sha": "bb600f832ad320820d170c2228e6211af274b3ca589c6fb9fddeb86368f656c9",
+      "sealed": 0.655,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 9,
+      "data_sha": "7e3694edda0daf9da6a1b54b2fe433710fd283910f4f00cc2c30fbd364266e00",
+      "sealed": 0.66,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 10,
+      "data_sha": "19712b22ab52a87ba7c1a1cd5c82c8a7bb8676c33d3f5b1aa452e68f41b4bab1",
+      "sealed": 0.67,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 11,
+      "data_sha": "ebaf43d66aead9a1cdaf7942c65647de89cb186b1463150199b67c95189b5adc",
+      "sealed": 0.685,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 12,
+      "data_sha": "28bc6aaee0ad28089a6931fe2311796ef332a6e8be0522b0a77e092a9505f56e",
+      "sealed": 0.715,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 13,
+      "data_sha": "21038b858380cbf965243363f4f29c128f2879b50065ef2523f9cd1bd3209a9c",
+      "sealed": 0.665,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 14,
+      "data_sha": "09a23b107a04a5ae3249b99162c4b11604db29cfac9f7a5e18075164a9b6aca5",
+      "sealed": 0.66,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 15,
+      "data_sha": "6f849ee9b2afc8c1aaee8061d7eec0d5969e23d89516a098b194068e1c72e3f0",
+      "sealed": 0.655,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 16,
+      "data_sha": "5eea822fbab0b4b7c4fbfe90eca757fe5a32dc8d036f91da9cf729d0524aa6b6",
+      "sealed": 0.745,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 17,
+      "data_sha": "53f95ede677ff86efd2556a28eabf93dc567e4c9b7a585a0efd4f738c69f26b8",
+      "sealed": 0.585,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 18,
+      "data_sha": "96fef880130f245038ae122c40aa1858906d0d6ac8209c2d6f2a087ae4b13d3a",
+      "sealed": 0.685,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 19,
+      "data_sha": "98f95d57a8ccbd011340dfc5c5bf68c1e0b452aecae8d101b1692782fedae415",
+      "sealed": 0.735,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 20,
+      "data_sha": "c890c5b0abec710d24b00e43b24fc4a03fc89ac4205e3a9200e979c873a8295b",
+      "sealed": 0.68,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 21,
+      "data_sha": "2feba291432d3a366944139e9c3e4769bb98f09b02c65e915636dc76c8bfc42e",
+      "sealed": 0.685,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 22,
+      "data_sha": "86f33831ef9acffd5d10469ed257c8af1149f70d8010159cca9765aefccb1d32",
+      "sealed": 0.735,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_A",
+      "index": 23,
+      "data_sha": "c78713e778187dc28763b6c9b18a343a5510e87d47b3c5ad22e4ff80f143766a",
+      "sealed": 0.655,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 0,
+      "data_sha": "5114965756c5ec91a210f0ebe88278a0fb42a5b22efee4bc5cbcea97634b30d2",
+      "sealed": 0.77,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 1,
+      "data_sha": "8872aa3cda561bd477e4f7f4439c2c5bc2ff40620367a2d682bc7bb058b3a30f",
+      "sealed": 0.825,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 2,
+      "data_sha": "dbeb285ac31df965f25c5f2fcdc63d24532192fc74b03198b2b80d0ea1a7b730",
+      "sealed": 0.825,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 3,
+      "data_sha": "e1bce57ef6ce3c4082de37f1dfd492e5a6646beb9fd5977341bf7e129366a994",
+      "sealed": 0.785,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 4,
+      "data_sha": "98097d0bbd36f65f4e19e3977ac64ddabee22ac36f97826098efd64a1ddc3954",
+      "sealed": 0.775,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 5,
+      "data_sha": "1e7e905159d38fd08eae22d4fb62c1757461f17ef422bf1239e60b896358a89c",
+      "sealed": 0.835,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 6,
+      "data_sha": "8de8b1dba916d679c82822daa3706eb9b49ca2cc7f0f668e5b7449abc60acd8c",
+      "sealed": 0.765,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 7,
+      "data_sha": "3ba6c5317dec59e6b94b0c17806d59bb334da3568f34b8ba0247d25a23461b83",
+      "sealed": 0.835,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 8,
+      "data_sha": "39dcf888a738bead221abfde246ca8da87dcdb6bb3e4d2617eb603352f2c4ed0",
+      "sealed": 0.6,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 9,
+      "data_sha": "2911828f85d35d4f8a47bfe1bc994cbe1591aac5e41b3efbe344e39aad1bc2bc",
+      "sealed": 0.76,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 10,
+      "data_sha": "5c2d5bafdf54d6ffeac5b2331139fccbbd51c4735eef323fd1e2efe7d03536e9",
+      "sealed": 0.8,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 11,
+      "data_sha": "f693a779120b9778be5210e4aabd335862e751bf8f1c58585661c1827fbf13f9",
+      "sealed": 0.85,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 12,
+      "data_sha": "2ea6f3c45434dae30f46758f8955e30a3806377fb7029da1bd2490b9779e9c80",
+      "sealed": 0.845,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 13,
+      "data_sha": "217b9dba7ec53560488bbbf8e1173bc5f28783b0cd404946fb811f779153aeac",
+      "sealed": 0.775,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 14,
+      "data_sha": "acd0757975ae94dd85098e826f64351d517834ae635f36e9e7b761ceb1d3c345",
+      "sealed": 0.855,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 15,
+      "data_sha": "9c26a348948fe0fc7cc59a7d1dce425aed62e4d928dd5b4e8d41e2a2f0e4d720",
+      "sealed": 0.79,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "WALSH"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 16,
+      "data_sha": "41dc643440e5a4848e6392d341bdc1a21f6e58b1dbcff60b0855d0b701307505",
+      "sealed": 0.82,
+      "cost": 24,
+      "chosen": [
+       "P",
+       "P3",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 17,
+      "data_sha": "9fb8c451e1fd76eaf4ab19ae963403e87e65bddcd8e67b1bdc1fcdc00e4edebd",
+      "sealed": 0.81,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 18,
+      "data_sha": "cbe15a7eb52a5e011bdcc47664bb2f498f8ea4541e185405ce4fb307cd8afe80",
+      "sealed": 0.83,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 19,
+      "data_sha": "7ae5a16b5e6314ecfd7ec14a95ad7a8bb016d7528aee7ff2b4e35901e6c27f56",
+      "sealed": 0.825,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 20,
+      "data_sha": "b829c4e10a858981fe81e88887c5e1b973c89a29390111163b43c85fb10836aa",
+      "sealed": 0.81,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 21,
+      "data_sha": "77f0dca88081dc1081b87fe4a55944ff23c7d1aa05f2815c0318d4066a2c8ac7",
+      "sealed": 0.815,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 22,
+      "data_sha": "ea0d5edd232ebd6d198c89e0f9961421e4541049232361a7281c2fd4f4189e6c",
+      "sealed": 0.79,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     },
+     {
+      "family": "PX_B",
+      "index": 23,
+      "data_sha": "44eed90f8857cd39df0a0b22e8cba05a8c2cc96ecdc3c580229e722b61562697",
+      "sealed": 0.79,
+      "cost": 24,
+      "chosen": [
+       "A",
+       "BASE"
+      ]
+     }
+    ]
+   }
+  },
+  "curves": {
+   "salt1": {
+    "A": [
+     0.74791666,
+     0.90104166,
+     0.9846875,
+     0.98729167
+    ],
+    "B": [
+     0.74791666,
+     0.82072917,
+     0.9846875,
+     0.98729167
+    ]
+   },
+   "salt2": {
+    "A": [
+     0.74979167,
+     0.92989583,
+     0.97572916,
+     0.99041666
+    ],
+    "B": [
+     0.74979167,
+     0.88135417,
+     0.97572916,
+     0.99041666
+    ]
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_single_mechanisms_lower_ceiling": {
+   "pass": true
+  },
+  "H2_combined_reaches_joint_endpoint": {
+   "pass": true
+  },
+  "H3_verified_exchange_attribution": {
+   "pass": true
+  },
+  "H4_more_compute_does_not_substitute": {
+   "pass": true
+  },
+  "H5_paired_ci_positive": {
+   "pass": true
+  },
+  "H6_governance": {
+   "pass": true
+  },
+  "H7_transfer_unseen_family": {
+   "pass": null
+  },
+  "H8_productive_run_descriptive": {
+   "pass": null
+  }
+ },
+ "decidability": {
+  "sesoi": 0.1,
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE",
+  "counts": {
+   "CONFIRMED": 4,
+   "INFORMATIVE_NULL": 0,
+   "UNDERPOWERED": 0,
+   "NEGATIVE": 0
+  },
+  "contrasts": {
+   "salt1:A": {
+    "vs": "PROC",
+    "mean": 0.164375,
+    "ci95": [
+     0.151042,
+     0.178333
+    ],
+    "n": 24,
+    "sd": 0.03518,
+    "mde80": 0.020121,
+    "required_n_80pct_for_SESOI": 1,
+    "outcome": "CONFIRMED",
+    "sesoi": 0.1,
+    "paired_unit": "sealed world of PX_B"
+   },
+   "salt1:B": {
+    "vs": "GEN",
+    "mean": 0.325625,
+    "ci95": [
+     0.31,
+     0.345
+    ],
+    "n": 24,
+    "sd": 0.046046,
+    "mde80": 0.026336,
+    "required_n_80pct_for_SESOI": 2,
+    "outcome": "CONFIRMED",
+    "sesoi": 0.1,
+    "paired_unit": "sealed world of PX_A"
+   },
+   "salt2:A": {
+    "vs": "GEN",
+    "mean": 0.151458,
+    "ci95": [
+     0.131042,
+     0.170833
+    ],
+    "n": 24,
+    "sd": 0.051192,
+    "mde80": 0.029279,
+    "required_n_80pct_for_SESOI": 3,
+    "outcome": "CONFIRMED",
+    "sesoi": 0.1,
+    "paired_unit": "sealed world of PX_B"
+   },
+   "salt2:B": {
+    "vs": "GEN",
+    "mean": 0.210625,
+    "ci95": [
+     0.189167,
+     0.23375
+    ],
+    "n": 24,
+    "sd": 0.056728,
+    "mde80": 0.032446,
+    "required_n_80pct_for_SESOI": 3,
+    "outcome": "CONFIRMED",
+    "sesoi": 0.1,
+    "paired_unit": "sealed world of PX_A"
+   }
+  }
+ },
+ "links": {
+  "evidence": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/",
+  "page": "/oel.html",
+  "verifier": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/verify_oel_offline.py",
+  "preregistration": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/OEL_PREREGISTRATION.json"
+ }
+}

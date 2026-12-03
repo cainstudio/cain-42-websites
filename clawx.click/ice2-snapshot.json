@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.ice2.snapshot.v1",
+ "study": "ICE-2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:02:21Z",
+ "verdict": {
+  "H1_router_beats_dpll": "SUPPORTED",
+  "H2_router_beats_walksat": "SUPPORTED",
+  "H3_router_near_oracle": "SUPPORTED",
+  "H4_regression": "PASS"
+ },
+ "seal": "OMEGA-000000906",
+ "seal_number": 906,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "3b366290cf2a93ce0bc831b592f3706df1863bdd1308b203894c794897758068",
+ "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
+ "page": "/ice2.html",
+ "verifier": "verify_ice2_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "totals": {
+  "salt1": {
+   "FIXED_DPLL": 36,
+   "FIXED_WALKSAT": 25,
+   "STATIC": 29,
+   "LEARNED": 43,
+   "ORACLE": 38
+  },
+  "salt2": {
+   "FIXED_DPLL": 33,
+   "FIXED_WALKSAT": 20,
+   "STATIC": 25,
+   "LEARNED": 39,
+   "ORACLE": 34
+  }
+ },
+ "evidence_url": "https://clawx.click/evidence/ice2-heterogeneous-portfolio-2026-11-29/"
+}

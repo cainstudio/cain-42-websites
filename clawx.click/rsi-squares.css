@@ -1,0 +1,32 @@
+/* EVIDENCE GENESIS: the 15 RSI squares as expandable evidence panels. No JS, no inline styles (CSP). */
+details.cp-sq{display:block;padding:0;cursor:pointer}
+details.cp-sq>summary{list-style:none;display:flex;flex-direction:column;justify-content:center;padding:20px 22px;min-height:128px;border-radius:16px;outline:none}
+details.cp-sq>summary::-webkit-details-marker{display:none}
+details.cp-sq>summary:focus-visible{box-shadow:0 0 0 2px #f7c948}
+details.cp-sq[open]{grid-column:1/-1;border-color:#f7c948;cursor:auto}
+details.cp-sq[open]>summary{min-height:0;padding-bottom:8px}
+.cp-sq-chip{display:inline-block;margin-top:8px;font-style:normal;font-size:11px;letter-spacing:.02em;padding:2px 8px;border-radius:999px;border:1px solid #2a3a5c;color:#a9b4c9;align-self:flex-start}
+.cp-sq-chip.s-verified{border-color:#2f7d4f;color:#7ee2a2}
+.cp-sq-chip.s-verified_unsealed,.cp-sq-chip.s-stale_count{border-color:#8a6d1f;color:#f7c948}
+.cp-sq-chip.s-verifier_failed,.cp-sq-chip.s-missing{border-color:#8a2f2f;color:#ff8a8a}
+.cp-sq-body{padding:4px 22px 20px;color:#c9d3e6;font-size:14.5px;line-height:1.55;cursor:auto;animation:cpsq .22s ease-out}
+@keyframes cpsq{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.cp-sq-body{animation:none}}
+.cp-sq-body h3{margin:4px 0 10px;color:#e8eefc;font-size:17px}
+.cp-sq-body details{border-top:1px solid #1b2740;padding:8px 0}
+.cp-sq-body details>summary{cursor:pointer;color:#f7c948;font-weight:600;font-size:13.5px}
+.cp-sq-body dl{display:grid;grid-template-columns:minmax(110px,max-content) 1fr;gap:4px 14px;margin:8px 0}
+.cp-sq-body dt{color:#7f8ba3}
+.cp-sq-body dd{margin:0;overflow-wrap:anywhere}
+.cp-sq-body code{font-size:12.5px;background:#08101f;padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.cp-sq-warn{color:#f7c948;margin:6px 0}
+.cp-sq-links a{color:#f7c948}
+.cp-sq-fig{margin:10px 0 0;max-width:520px}
+.cp-sq-fig svg{width:100%;height:auto}
+.cp-sq-fig text{fill:#a9b4c9;font-size:11px}
+.cp-sq-fig rect{fill:#f7c948}
+.cp-sq-fig rect.neg{fill:#ff8a8a}
+.cp-sq-fig line{stroke:#2a3a5c}
+.cp-sq-fig figcaption{color:#7f8ba3;font-size:11.5px}
+@media (max-width:640px){details.cp-sq>summary{min-height:88px;padding:12px}.cp-sq-body{padding:4px 12px 16px;font-size:14px}.cp-sq-body dl{grid-template-columns:1fr}}
+html,body{overflow-x:clip} /* stops pre-existing ticker/orb overflow causing sideways scroll on phones; clip keeps sticky headers working */

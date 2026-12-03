@@ -1,0 +1,101 @@
+{
+ "bundle": "https://clawx.click/evidence/cladder-full-1-2026-11-30/",
+ "claim": "C-CLADDER-FULL",
+ "dataset": "official CLADDER v1, 10,560 questions",
+ "evidence_note": "Real benchmark, powered replication. The one regressing story is published.",
+ "external_review": "NOT_OBTAINED",
+ "finding": "On the full official CLADDER v1 release (10,560 questions, story-disjoint), the acquired surface normaliser raised accuracy on reworded questions by +0.2893 (combo_a) and +0.2986 (unseen synonyms) over the baseline, at an MDE of 0.031; replicated on the second held-out split (+0.2699 / +0.2693). Story-clustered sign tests: 8/9 and 9/9 on test A, 12/12 and 12/12 on test B. Original wording is a non-inferiority null, not a gain; one story regressed.",
+ "generated_at": "2026-11-30T08:52:41Z",
+ "limitations": [
+  "the surface change is constructed on real content",
+  "9 and 12 held-out stories; question-level p overstates independence",
+  "one deterministic solver, one host, same team, no external reviewer",
+  "a capability replication, not RSI and not AGI"
+ ],
+ "merkle_root": "22d717ed2acb1335bc469ff0c3d7e4313e559d291cd4d6b3530ee8684ddb4976",
+ "results": {
+  "test_a": {
+   "combo_a": {
+    "base": 0.585837,
+    "class": "CONFIRMED",
+    "delta": 0.289342,
+    "full": 0.875179,
+    "mde": 0.031061,
+    "n": 2796,
+    "p": 4.282199610993531e-132,
+    "stories_non_ties": 9,
+    "stories_positive": 8,
+    "story_sign_p": 0.019531
+   },
+   "original": {
+    "base": 0.898426,
+    "class": "INFORMATIVE_NULL",
+    "delta": -0.002146,
+    "full": 0.89628,
+    "mde": 0.007761,
+    "n": 2796,
+    "p": 0.5189580031896519,
+    "stories_non_ties": 3,
+    "stories_positive": 2,
+    "story_sign_p": 0.5
+   },
+   "unseen_b": {
+    "base": 0.577253,
+    "class": "CONFIRMED",
+    "delta": 0.298641,
+    "full": 0.875894,
+    "mde": 0.031265,
+    "n": 2796,
+    "p": 1.0958649589563307e-137,
+    "stories_non_ties": 9,
+    "stories_positive": 9,
+    "story_sign_p": 0.001953
+   }
+  },
+  "test_b": {
+   "combo_a": {
+    "base": 0.584577,
+    "class": "CONFIRMED",
+    "delta": 0.2699,
+    "full": 0.854478,
+    "mde": 0.041482,
+    "n": 1608,
+    "p": 2.3081370875714373e-66,
+    "stories_non_ties": 12,
+    "stories_positive": 12,
+    "story_sign_p": 0.000244
+   },
+   "original": {
+    "base": 0.883706,
+    "class": "INFORMATIVE_NULL",
+    "delta": -0.014925,
+    "full": 0.868781,
+    "mde": 0.01097,
+    "n": 1608,
+    "p": 0.0001821658297558315,
+    "stories_non_ties": 2,
+    "stories_positive": 0,
+    "story_sign_p": 1.0
+   },
+   "unseen_b": {
+    "base": 0.578358,
+    "class": "CONFIRMED",
+    "delta": 0.269279,
+    "full": 0.847637,
+    "mde": 0.042191,
+    "n": 1608,
+    "p": 5.2557046392652706e-64,
+    "stories_non_ties": 12,
+    "stories_positive": 12,
+    "story_sign_p": 0.000244
+   }
+  }
+ },
+ "schema": "cain42.cladder_full.snapshot.v1",
+ "seal": "OMEGA-000001000",
+ "seal_verdict": "ALLOWED",
+ "split": "story-disjoint 26 dev / 9 test_a / 12 test_b",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CLADDER-FULL-1",
+ "verdict": "SURFACE_INVARIANCE_CONFIRMED_FULL_RELEASE"
+}

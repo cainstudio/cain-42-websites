@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.rl2p.snapshot.v1",
+ "study": "RL-2D-POWERED",
+ "title": "Primitive scoring confirmed: joint-fit selection beats agreement and random controls",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CONFIRMED",
+ "seal": "OMEGA-000001493",
+ "seal_number": 1493,
+ "sealed": true,
+ "merkle_root": "4689d7ea0b776bba4a4be95b410f7b199158c85781d0ebaea38139a416033ab0",
+ "bundle": "https://clawx.click/evidence/rsi-rl2d-powered-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/rsi-rl2d-powered-2026-12-01/verify_rl2p_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "primary": {
+  "n": 256,
+  "mean": 0.375,
+  "sd": 0.48602517675625084,
+  "mde": 0.12037101233368529,
+  "ci95": [
+   0.29080043391362487,
+   0.45919956608637513
+  ],
+  "required_n": 83,
+  "solved": {
+   "none": 128,
+   "old_solved": 151,
+   "joint_solved": 224,
+   "rand_solved": 137,
+   "oracle": 256
+  },
+  "ident": {
+   "old_ok": 0.07421875,
+   "joint_ok": 0.2109375,
+   "rand_ok": 0.03125
+  }
+ },
+ "heldout": {
+  "n": 96,
+  "mean": 0.6354166666666667,
+  "sd": 0.486283580020072,
+  "mde": 0.196669547056872,
+  "ci95": [
+   0.49784624831139573,
+   0.7729870850219376
+  ],
+  "required_n": 84,
+  "solved": {
+   "none": 31,
+   "old_solved": 57,
+   "joint_solved": 92,
+   "rand_solved": 31,
+   "oracle": 96
+  },
+  "ident": {
+   "old_ok": 0.28125,
+   "joint_ok": 0.34375,
+   "rand_ok": 0.010416666666666666
+  }
+ },
+ "primary_verdict": "CONFIRMED",
+ "heldout_verdict": "UNDERPOWERED",
+ "hypotheses": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": false
+ },
+ "limits": [
+  "constructed 8-feature rule family; 32 sampled rows",
+  "held-out arm underpowered by design (MDE 0.197) though the effect is +0.635",
+  "no external reviewer; 0 model calls"
+ ]
+}

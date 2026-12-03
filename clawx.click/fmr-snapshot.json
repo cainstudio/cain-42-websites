@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.fmr.snapshot.v1",
+ "evolution": "FMR",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T23:04:04Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "owners": 8,
+  "per_shard": 32,
+  "candidates": 1792,
+  "entries": 32,
+  "solo_set_salt1": 23,
+  "solo_set_salt2": 16,
+  "federated_salt1": true,
+  "federated_salt2": true,
+  "poison_flips": true,
+  "poison_lie": 9,
+  "rows_for_95": 31,
+  "privacy_cost_r95": 0.9688,
+  "rows_for_95_strong": 9,
+  "raise_only_r8": 0.0,
+  "raise_only_r16": 0.0,
+  "raise_only_r32": 1.0,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_privacy_boundary": "SUPPORTED",
+  "H2_federation_exact": "SUPPORTED",
+  "H3_poison_hazard": "SUPPORTED",
+  "H4_audit_restores": "SUPPORTED",
+  "H5_detection_law": "SUPPORTED",
+  "H6_raise_only_limit": "NOT_CONFIRMED",
+  "H7_external_review": "BLOCKED"
+ },
+ "exploratory": {
+  "schema": "cain42.fmr.exploratory.v1",
+  "added_after_sealed_run": true,
+  "note": "Exploratory refinement computed from the same sealed rows after the preregistered H6 test returned NOT_CONFIRMED because it included r = 32, where the whole shard is revealed. The preregistered verdict is unchanged.",
+  "raise_only": {
+   "salt1": {
+    "r8": 0.0,
+    "r16": 0.0,
+    "r32": 1.0,
+    "partial_max": 0.0,
+    "law": "a pure over-report is invisible to any partial sample; it is detected only when the sample is the whole shard (r = 32). Under-reporting is the side a sample can catch."
+   },
+   "salt2": {
+    "r8": 0.0,
+    "r16": 0.0,
+    "r32": 1.0,
+    "partial_max": 0.0,
+    "law": "a pure over-report is invisible to any partial sample; it is detected only when the sample is the whole shard (r = 32). Under-reporting is the side a sample can catch."
+   }
+  },
+  "finding": "Over-reporting needs full revelation (or a proof of correct computation), not a sample; under-reporting is detectable by a sample at a cost set by the number of rows it touches."
+ },
+ "seal": "OMEGA-000000709",
+ "seal_number": 709,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "1f3738807f5bd8391c4fbab02465ce5afeff0a4ceb5d0259f2339a46a84fa6ab",
+ "bundle": "https://clawx.click/evidence/fmr-federated-memory-2026-11-27/",
+ "verifier_checks": "69/69",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed 3-literal DNF over 8 boolean features; 560 candidates; deterministic arithmetic, not LLM agents.",
+  "Privacy is enforced by the memory's admissible objects (counts and Merkle commitments), not by an OS sandbox; a data owner could break the protocol out of band.",
+  "The audit is sound against under-reporting and blind to a pure over-report; closing that hole needs a proof of correct computation, not a row sample.",
+  "Rows revealed are a privacy cost; r/64 of each shard is opened to the auditor in the audit arm.",
+  "Two salts on one host; the examiner is a program, not an independent human reviewer.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

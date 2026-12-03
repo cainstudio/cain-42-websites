@@ -1,0 +1,208 @@
+{
+ "schema": "cain42.ksr7x.snapshot.v1",
+ "study": "KSR-7X",
+ "title": "Credit assignment and the ceiling: the sealed follow-up to KSR-7",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001590",
+ "seal_number": 1590,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "77eea96bc430426edc7c28a5d5659bd8c2808b2a7752250851a688e7c1e23c37",
+ "bundle": "https://clawx.click/evidence/ksr7x-credit-assignment-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/ksr7x-credit-assignment-2026-12-01/verify_ksr7_offline.py",
+ "verifier_checks": "45/45",
+ "tamper": "5/5 rejected",
+ "external_review": "NOT_OBTAINED",
+ "external_reproductions": 0,
+ "model_calls": 2,
+ "api_usd": 0.002037,
+ "generated_at": "2026-12-01T20:29:57Z",
+ "headline": {
+  "proxy_rho": {
+   "INT": {
+    "R_BASE": 0.149759,
+    "R_RES": 0.695864
+   },
+   "BOOL": {
+    "R_BASE": -0.2111,
+    "R_RES": 0.272617
+   }
+  },
+  "admissions": {
+   "KSR7": 65,
+   "KSR7B": 22,
+   "KSR7C": {
+    "INT": {
+     "EXP256_RES": [
+      1,
+      1
+     ],
+     "BASE_RES": [
+      1,
+      1
+     ],
+     "NR_RESTART_EXP": [
+      1,
+      1
+     ],
+     "BASE32": [
+      1,
+      1
+     ]
+    },
+    "BOOL": {
+     "EXP256_RES": [
+      1,
+      1
+     ],
+     "BASE_RES": [
+      1,
+      1
+     ],
+     "NR_RESTART_EXP": [
+      1,
+      1
+     ],
+     "BASE32": [
+      1,
+      1
+     ]
+    }
+   }
+  },
+  "compute_matched_diff": {
+   "INT": 0.0,
+   "BOOL": 0.0275
+  },
+  "space_ratio": {
+   "INT": 1.0278,
+   "BOOL": 1.0099
+  },
+  "selection_loss_to_oracle": {
+   "INT": 0.08125,
+   "BOOL": 0.075
+  },
+  "oracle_gap_to_best_human": 0.0125,
+  "model_probe_gap": {
+   "INT": 0.008333,
+   "BOOL": 0.008333
+  }
+ },
+ "hypotheses": {
+  "B1_proxy_resolution_repairs_signal": false,
+  "B2_admissions": false,
+  "B3_compute_matched_capability": false,
+  "B4_recursion_value_at_resolution": false,
+  "B5_proxy_not_gate_is_the_lever": false,
+  "B6_beats_shipped_pipeline": false,
+  "B7_no_regression": true,
+  "B8_compute_parity": false,
+  "B9_governed_admission": true
+ },
+ "gates": {
+  "A": "PARTIAL",
+  "B": "NOT_SUPPORTED",
+  "C": "NOT_SUPPORTED",
+  "D": "NOT_SUPPORTED",
+  "E": "PARTIAL",
+  "F": "NOT_SUPPORTED",
+  "G": "SUPPORTED",
+  "H": "BLOCKED",
+  "I": "SUPPORTED",
+  "J": "NOT_SUPPORTED",
+  "K": "NOT_SUPPORTED"
+ },
+ "bottleneck": {
+  "primary": "credit assignment (selection noise)",
+  "secondary": "expressive ceiling of the priority grammar",
+  "evidence": {
+   "shipped_proxy_rho": {
+    "INT": 0.149759,
+    "BOOL": -0.2111
+   },
+   "repaired_proxy_rho": {
+    "INT": 0.695864,
+    "BOOL": 0.272617
+   },
+   "selection_loss_to_pool_oracle": {
+    "INT": 0.08125,
+    "BOOL": 0.075
+   },
+   "pool_oracle_gap_to_best_human": 0.0125,
+   "admissions_per_lineage": {
+    "KSR7": {
+     "INT": [
+      1,
+      1,
+      1
+     ],
+     "BOOL": [
+      1,
+      1,
+      2
+     ]
+    },
+    "KSR7B": {
+     "R_RES": [
+      1,
+      1
+     ],
+     "R_BASE_MORE": [
+      1,
+      1
+     ],
+     "R_BASE": [
+      1,
+      1
+     ],
+     "NR_RESTART_RES": [
+      1,
+      1
+     ],
+     "R_GATEONLY": [
+      1,
+      1
+     ]
+    },
+    "KSR7C": {
+     "EXP256_RES": [
+      1,
+      1
+     ],
+     "BASE_RES": [
+      1,
+      1
+     ],
+     "NR_RESTART_EXP": [
+      1,
+      1
+     ],
+     "BASE32": [
+      1,
+      1
+     ]
+    }
+   }
+  },
+  "interpretation": "Recursion depth was never the binding constraint. Better judging raises the proxy's rank correlation but not the number of admitted generations, because (a) top-1 selection still loses ~8 points to the pool oracle and (b) the pool itself has only ~1 point of headroom over the declared library. Compounding requires a new mechanism family AND a rho>=0.9 selector; neither exists yet."
+ },
+ "next_experiment": {
+  "id": "KSR-8",
+  "title": "New mechanism family under a high-fidelity selector",
+  "design": "(1) Expand the priority grammar with new primitive features and operators against a random-feature control; (2) size selection to rho>=0.90 on a held-out split (paired, MDE<=0.05); (3) admit only on a sealed-predictive split; (4) keep NR_LONG and NR_RESTART compute-matched; (5) preregister MDE and the four-outcome rule; (6) require the pool oracle to beat the best human by >=0.05 before a multi-generation run is worth its compute.",
+  "primary_hypothesis": "A new mechanism family plus a rho>=0.90 selector produces at least two admitted generations that beat the conventional control at equal evaluations.",
+  "why": "KSR-7D shows both walls are real; fixing only one cannot compound."
+ },
+ "relationship": {
+  "baseline": "KSR-7 (OMEGA-000001589, bundle ksr7-open-ended-rsi-ascent-2026-12-01)",
+  "note": "This study does not re-claim KSR-7. It adds three sealed repairs (proxy, representation, ceiling) and a descriptive live-model probe, and cites the already-published KSR-7 rows."
+ },
+ "limits": [
+  "Constructed DSL microcosms; not an external benchmark.",
+  "The grammar, features, probe vectors and task generators are operator-declared.",
+  "KSR-7D is a retrospective analysis of already-revealed salts, not a fresh-salt confirmatory test.",
+  "The live-model probe is one call per domain and descriptive only.",
+  "One host; no external reviewer; the evidence key is self-generated (integrity, not identity)."
+ ]
+}

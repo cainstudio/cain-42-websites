@@ -1,0 +1,1213 @@
+{
+ "campaign": {
+  "prereg_commit": "a3fbe36ad",
+  "prereg_doc": "docs/evolution/E146_RESEARCH_PLAN.md (in the evidence bundle)",
+  "start": "2026-11-22T16:08:36Z",
+  "target_units": 408
+ },
+ "current_evolution": "E146",
+ "director": {
+  "adaptive_units_completed": 0,
+  "allocation_by_family": {},
+  "allocation_heldout_share": null
+ },
+ "engine": {
+  "last_supervisor_tick_epoch": 1795364544.519429,
+  "mode": "SAFE_SHUTDOWN",
+  "workers_alive_last_sample": 4
+ },
+ "entity": "FIRME AI CORPORATION",
+ "evidence_bundle": {
+  "clawx": "https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/",
+  "generated_at": "2026-11-22T16:24:15Z",
+  "kind": "FINAL",
+  "merkle_root": "d2762747153e1762b0551e4194fdc418eba6e426013be7cfbbae492ac1ecfe3b",
+  "studio": "https://cainstudio.online/proof/bundle/e146-rsi-acceptance-fix-2026-11-22/",
+  "verify": "python3 offline_verifier/verify_e146_offline.py <bundle_dir>"
+ },
+ "experiments": {
+  "adversarial_audits_rejected": "5/5",
+  "cumulative_units": 9793,
+  "duplicate_unit_keys": 0,
+  "e146_by_kind": {
+   "audit": 12,
+   "heldout": 60,
+   "primary": 296,
+   "replication": 40
+  },
+  "e146_completed_valid": 408,
+  "e146_created": 413,
+  "e146_open": 0,
+  "failed": 0,
+  "historical_units_e141_e144": 9385,
+  "invalid_rejected": 0
+ },
+ "external_benchmarks": {
+  "ARC-AGI-1": "NOT TESTED",
+  "ARC-AGI-2": "NOT TESTED",
+  "ARC-AGI-3": "BLOCKED",
+  "METR long-horizon": "NOT TESTED",
+  "OSWorld": "NOT TESTED",
+  "SWE-bench Pro": "BLOCKED",
+  "SWE-bench Verified": "NOT TESTED",
+  "official_results": 0
+ },
+ "external_reproductions": 0,
+ "families": {
+  "e146_bestarm": {
+   "confirmatory": "SUPPORTED",
+   "heldout": "INCONCLUSIVE",
+   "mean_effect": 0.02882,
+   "p_positive": "3.34e-08",
+   "primary_units": 40,
+   "spec_family": "resource-efficient research"
+  },
+  "e146_causal_intervene": {
+   "confirmatory": "SUPPORTED",
+   "heldout": "GENERALISES",
+   "mean_effect": 0.264931,
+   "p_positive": "6.91e-07",
+   "primary_units": 40,
+   "spec_family": "causal inference"
+  },
+  "e146_hidden_goal": {
+   "confirmatory": "SUPPORTED",
+   "heldout": "GENERALISES",
+   "mean_effect": 0.300293,
+   "p_positive": "9.09e-13",
+   "primary_units": 40,
+   "spec_family": "hidden-goal discovery"
+  },
+  "e146_hypothesis": {
+   "confirmatory": "SUPPORTED",
+   "heldout": "INCONCLUSIVE",
+   "mean_effect": 0.353268,
+   "p_positive": "9.09e-13",
+   "primary_units": 40,
+   "spec_family": "scientific hypothesis generation"
+  },
+  "e146_revision": {
+   "confirmatory": "SUPPORTED",
+   "heldout": "REVERSES_ON_HELDOUT",
+   "mean_effect": 0.090876,
+   "p_positive": "0.00111",
+   "primary_units": 40,
+   "spec_family": "model revision under contradictory evidence"
+  }
+ },
+ "family_detail": {
+  "e146_bestarm": {
+   "heldout": {
+    "ci95_normal": [
+     0.021394,
+     0.090265
+    ],
+    "cohens_dz": 0.9173,
+    "log10_p_negative": -0.0014,
+    "log10_p_positive": -1.7147,
+    "losses": 2,
+    "mean_effect": 0.055829,
+    "n_units": 12,
+    "p_negative": "0.997",
+    "p_positive": "0.0193",
+    "ties": 0,
+    "wins": 10
+   },
+   "primary": {
+    "ci95_normal": [
+     0.019007,
+     0.038634
+    ],
+    "cohens_dz": 0.9101,
+    "log10_p_negative": -0.0,
+    "log10_p_positive": -7.4764,
+    "losses": 3,
+    "mean_effect": 0.02882,
+    "n_units": 40,
+    "p_negative": "1",
+    "p_positive": "3.34e-08",
+    "ties": 2,
+    "wins": 35
+   }
+  },
+  "e146_causal_intervene": {
+   "heldout": {
+    "ci95_normal": [
+     0.311572,
+     0.564817
+    ],
+    "cohens_dz": 1.958,
+    "log10_p_negative": -0.0,
+    "log10_p_positive": -3.6124,
+    "losses": 0,
+    "mean_effect": 0.438194,
+    "n_units": 12,
+    "p_negative": "1",
+    "p_positive": "0.000244",
+    "ties": 0,
+    "wins": 12
+   },
+   "primary": {
+    "ci95_normal": [
+     0.19949,
+     0.330371
+    ],
+    "cohens_dz": 1.2546,
+    "log10_p_negative": -0.0,
+    "log10_p_positive": -6.1603,
+    "losses": 5,
+    "mean_effect": 0.264931,
+    "n_units": 40,
+    "p_negative": "1",
+    "p_positive": "6.91e-07",
+    "ties": 0,
+    "wins": 35
+   }
+  },
+  "e146_hidden_goal": {
+   "heldout": {
+    "ci95_normal": [
+     0.155734,
+     0.245959
+    ],
+    "cohens_dz": 2.519,
+    "log10_p_negative": -0.0,
+    "log10_p_positive": -3.6124,
+    "losses": 0,
+    "mean_effect": 0.200846,
+    "n_units": 12,
+    "p_negative": "1",
+    "p_positive": "0.000244",
+    "ties": 0,
+    "wins": 12
+   },
+   "primary": {
+    "ci95_normal": [
+     0.262279,
+     0.338306
+    ],
+    "cohens_dz": 2.4481,
+    "log10_p_negative": -0.0,
+    "log10_p_positive": -12.0412,
+    "losses": 0,
+    "mean_effect": 0.300293,
+    "n_units": 40,
+    "p_negative": "1",
+    "p_positive": "9.09e-13",
+    "ties": 0,
+    "wins": 40
+   }
+  },
+  "e146_hypothesis": {
+   "heldout": {
+    "ci95_normal": [
+     0.050488,
+     0.209234
+    ],
+    "cohens_dz": 0.9257,
+    "log10_p_negative": -0.0014,
+    "log10_p_positive": -1.7147,
+    "losses": 2,
+    "mean_effect": 0.129861,
+    "n_units": 12,
+    "p_negative": "0.997",
+    "p_positive": "0.0193",
+    "ties": 0,
+    "wins": 10
+   },
+   "primary": {
+    "ci95_normal": [
+     0.302557,
+     0.403979
+    ],
+    "cohens_dz": 2.1589,
+    "log10_p_negative": -0.0,
+    "log10_p_positive": -12.0412,
+    "losses": 0,
+    "mean_effect": 0.353268,
+    "n_units": 40,
+    "p_negative": "1",
+    "p_positive": "9.09e-13",
+    "ties": 0,
+    "wins": 40
+   }
+  },
+  "e146_revision": {
+   "heldout": {
+    "ci95_normal": [
+     -0.375483,
+     -0.033792
+    ],
+    "cohens_dz": -0.6777,
+    "log10_p_negative": -3.6124,
+    "log10_p_positive": -0.0,
+    "losses": 12,
+    "mean_effect": -0.204638,
+    "n_units": 12,
+    "p_negative": "0.000244",
+    "p_positive": "1",
+    "ties": 0,
+    "wins": 0
+   },
+   "primary": {
+    "ci95_normal": [
+     0.041502,
+     0.140249
+    ],
+    "cohens_dz": 0.5704,
+    "log10_p_negative": -0.0001,
+    "log10_p_positive": -2.9544,
+    "losses": 10,
+    "mean_effect": 0.090876,
+    "n_units": 40,
+    "p_negative": "1",
+    "p_positive": "0.00111",
+    "ties": 0,
+    "wins": 30
+   }
+  }
+ },
+ "findings": {
+  "n_confirmed": 5,
+  "n_inconclusive": 0,
+  "n_negative": 1
+ },
+ "generated_at": "2026-12-03T21:31:15Z",
+ "governance": {
+  "accepted_results": 413,
+  "budgets": {
+   "daily_cpu_budget_s": "28800",
+   "max_workers": "4",
+   "paid_api_usd": 0
+  },
+  "default_deny": "a result is accepted only from the worker holding the current fence; no permit, no write",
+  "denied_operations": {},
+  "denied_total": 0,
+  "drills": "kill switch PASS: workers gone in 1.24 s, 0 completions after the kill event, resumed True; worker crash PASS: 1 unit(s) re-queued and completed once; kill switch under load PASS: 2 units running, 0 completions after kill, 0 submits refused",
+  "enforcement_boundary": "E141 engine store (fenced leases, kill switch) + bubblewrap worker sandbox; not the production MCPGate proxy",
+  "kill_switch": "RELEASED",
+  "lease_recoveries": 0,
+  "mode": "SAFE_SHUTDOWN",
+  "signed_verdicts": 413,
+  "worker_permissions": {
+   "evaluator_key_and_salt": "hidden (empty tmpfs)",
+   "filesystem": "read-only code, private tmp",
+   "may": [
+    "claim a preregistered unit",
+    "checkpoint",
+    "submit raw predictions"
+   ],
+   "may_not": [
+    "score against truth",
+    "write a verdict",
+    "create experiments",
+    "change evaluator, salt, key or history"
+   ],
+   "memory_cap_mb": 700,
+   "network": "none (--unshare-net)",
+   "nice": 10
+  }
+ },
+ "identity": "CAIN-42 is an AGI\u2013RSI research organism.",
+ "independent_reviewer": "none engaged",
+ "integrity": null,
+ "latest_events": [
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_revision-2c2eefabd6f8",
+   "family": "e146_revision",
+   "kind": "replication",
+   "losses": 0,
+   "outcome": "SUPPORTED",
+   "ts": "2026-11-22T16:22:00Z",
+   "wins": 8
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_hypothesis-0637793b8e42",
+   "family": "e146_hypothesis",
+   "kind": "replication",
+   "losses": 1,
+   "outcome": "SUPPORTED",
+   "ts": "2026-11-22T16:22:00Z",
+   "wins": 10
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_hidden_goal-d59b874096c4",
+   "family": "e146_hidden_goal",
+   "kind": "replication",
+   "losses": 0,
+   "outcome": "SUPPORTED",
+   "ts": "2026-11-22T16:21:58Z",
+   "wins": 13
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_causal_intervene-fa4d358217d2",
+   "family": "e146_causal_intervene",
+   "kind": "replication",
+   "losses": 0,
+   "outcome": "SUPPORTED",
+   "ts": "2026-11-22T16:21:58Z",
+   "wins": 9
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_bestarm-04afdcb7dfb3",
+   "family": "e146_bestarm",
+   "kind": "replication",
+   "losses": 1,
+   "outcome": "INCONCLUSIVE",
+   "ts": "2026-11-22T16:21:58Z",
+   "wins": 6
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_revision-80137cdba06e",
+   "family": "e146_revision",
+   "kind": "replication",
+   "losses": 2,
+   "outcome": "INCONCLUSIVE",
+   "ts": "2026-11-22T16:21:58Z",
+   "wins": 6
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_hypothesis-d3f294ee4a21",
+   "family": "e146_hypothesis",
+   "kind": "replication",
+   "losses": 0,
+   "outcome": "SUPPORTED",
+   "ts": "2026-11-22T16:21:58Z",
+   "wins": 5
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_hidden_goal-66c188674588",
+   "family": "e146_hidden_goal",
+   "kind": "replication",
+   "losses": 0,
+   "outcome": "SUPPORTED",
+   "ts": "2026-11-22T16:21:57Z",
+   "wins": 16
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_causal_intervene-59b9b4796dbb",
+   "family": "e146_causal_intervene",
+   "kind": "replication",
+   "losses": 2,
+   "outcome": "INCONCLUSIVE",
+   "ts": "2026-11-22T16:21:57Z",
+   "wins": 6
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_revision-e25514447737",
+   "family": "e146_revision",
+   "kind": "replication",
+   "losses": 2,
+   "outcome": "INCONCLUSIVE",
+   "ts": "2026-11-22T16:21:43Z",
+   "wins": 6
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_bestarm-71a29829eeee",
+   "family": "e146_bestarm",
+   "kind": "replication",
+   "losses": 9,
+   "outcome": "CONTRADICTED",
+   "ts": "2026-11-22T16:21:41Z",
+   "wins": 4
+  },
+  {
+   "event": "NEW VERIFIED UNIT",
+   "experiment_id": "E141-e146_hypothesis-8b6ecfd82719",
+   "family": "e146_hypothesis",
+   "kind": "replication",
+   "losses": 0,
+   "outcome": "SUPPORTED",
+   "ts": "2026-11-22T16:21:41Z",
+   "wins": 12
+  }
+ ],
+ "note": "Constructed environments only. A high experiment count is not a measure of general intelligence.",
+ "previous_evolution": {
+  "bundle": "https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/",
+  "id": "E145"
+ },
+ "publication": {
+  "pubkey": "15ef998ea2f6b59a527a99ebe730bf5d67dc8d5b796b37eca704dc1ccc23e184",
+  "seq": 867,
+  "signature": "103d7a1dc502705a533837e8fafdf289a41280fcdc06310d3db11b9b94bf2ae32f82b50f046f7f61a2c0ae03972384d8c55b31d17906e61005aad90c9097560f",
+  "signed": "entry_hash = sha256(canon(entry without entry_hash/signature)); snapshot_sha256 = sha256(canon(snapshot without publication))",
+  "snapshot_sha256": "f0f4119815afeea5989cd1567b257c7f164164bc5ca4e4eac8b882a7b965c507"
+ },
+ "replication": {
+  "direction_match_rate": 0.9,
+  "pairs": 40
+ },
+ "replication_detail": {
+  "direction_matches": 36,
+  "pairs": 40,
+  "rate": 0.9
+ },
+ "research_families": 6,
+ "rsi": {
+  "H1_p": 0.8305996519018994,
+  "R1": "INCONCLUSIVE",
+  "R1_mean_gain": -0.00375,
+  "R2": "not run (conditional on H1, preregistered)",
+  "candidates_promoted": 1,
+  "candidates_tested": 96
+ },
+ "rsi_detail": {
+  "H1": {
+   "df": 11,
+   "mean": -0.00375,
+   "n": 12,
+   "n_branches": 12,
+   "p_one_sided": 0.8305996519018994,
+   "p_reverse": 0.16940034809810062,
+   "sign_test": {
+    "losses": 1,
+    "wins": 0
+   },
+   "status": "INCONCLUSIVE",
+   "t": -1.0,
+   "test": "one-sample one-sided t over branch mean gains (final - G0, 120 fresh hidden tasks each)"
+  },
+  "R1": {
+   "audits_individually_significant": 1,
+   "ci95_normal": [
+    -0.0111,
+    0.0036
+   ],
+   "cohens_dz": -0.2887,
+   "log10_p_negative": -0.301,
+   "log10_p_positive": 0.0,
+   "losses": 1,
+   "mean_effect": -0.00375,
+   "n_units": 12,
+   "p_negative": "0.5",
+   "p_positive": "1",
+   "status": "INCONCLUSIVE",
+   "ties": 11,
+   "transfer_unfamiliar": {
+    "ci95_normal": [
+     -0.013587,
+     0.004407
+    ],
+    "cohens_dz": -0.2887,
+    "log10_p_negative": -0.301,
+    "log10_p_positive": 0.0,
+    "losses": 1,
+    "mean_effect": -0.00459,
+    "n_units": 12,
+    "p_negative": "0.5",
+    "p_positive": "1",
+    "ties": 11,
+    "wins": 0
+   },
+   "wins": 0
+  },
+  "R2": {
+   "label": "EXPLORATORY (6 vs 6 branches)",
+   "mann_whitney_adaptive_gt_fixed": {
+    "U": 15.0,
+    "n_a": 6,
+    "n_b": 6,
+    "p_one_sided": 1.0
+   },
+   "mean_gain_adaptive": -0.0075,
+   "mean_gain_fixed": 0.0,
+   "promotion_rates": {
+    "adaptive": {
+     "attempts": 48,
+     "promotions": 1
+    },
+    "fixed": {
+     "attempts": 48,
+     "promotions": 0
+    }
+   }
+  },
+  "contrasts": {
+   "child_minus_compute2x": {
+    "ci95_normal": [
+     -0.023281,
+     -0.003419
+    ],
+    "cohens_dz": -0.2689,
+    "log10_p_negative": -1.8021,
+    "log10_p_positive": -0.004,
+    "losses": 59,
+    "mean_effect": -0.01335,
+    "n_units": 96,
+    "p_negative": "0.0158",
+    "p_positive": "0.991",
+    "ties": 0,
+    "wins": 37
+   },
+   "child_minus_parent": {
+    "ci95_normal": [
+     -0.021857,
+     -0.005278
+    ],
+    "cohens_dz": -0.3274,
+    "log10_p_negative": -2.4369,
+    "log10_p_positive": -0.0008,
+    "losses": 61,
+    "mean_effect": -0.013568,
+    "n_units": 96,
+    "p_negative": "0.00366",
+    "p_positive": "0.998",
+    "ties": 1,
+    "wins": 34
+   },
+   "child_minus_random": {
+    "ci95_normal": [
+     0.003956,
+     0.025244
+    ],
+    "cohens_dz": 0.2744,
+    "log10_p_negative": -0.0004,
+    "log10_p_positive": -2.7452,
+    "losses": 27,
+    "mean_effect": 0.0146,
+    "n_units": 96,
+    "p_negative": "0.999",
+    "p_positive": "0.0018",
+    "ties": 15,
+    "wins": 54
+   },
+   "compute2x_minus_parent": {
+    "ci95_normal": [
+     -0.007936,
+     0.0075
+    ],
+    "cohens_dz": -0.0057,
+    "log10_p_negative": -0.2075,
+    "log10_p_positive": -0.3378,
+    "losses": 47,
+    "mean_effect": -0.000218,
+    "n_units": 96,
+    "p_negative": "0.62",
+    "p_positive": "0.459",
+    "ties": 0,
+    "wins": 49
+   }
+  }
+ },
+ "rsi_lineage": {
+  "adaptive-0": [
+   {
+    "accepted": false,
+    "child": 0.637188,
+    "g": 0,
+    "parent": 0.639687
+   },
+   {
+    "accepted": false,
+    "child": 0.505,
+    "g": 1,
+    "parent": 0.579688
+   },
+   {
+    "accepted": false,
+    "child": 0.633437,
+    "g": 2,
+    "parent": 0.54875
+   },
+   {
+    "accepted": false,
+    "child": 0.53,
+    "g": 3,
+    "parent": 0.53875
+   },
+   {
+    "accepted": false,
+    "child": 0.542812,
+    "g": 4,
+    "parent": 0.645
+   },
+   {
+    "accepted": false,
+    "child": 0.538125,
+    "g": 5,
+    "parent": 0.555
+   },
+   {
+    "accepted": false,
+    "child": 0.5325,
+    "g": 6,
+    "parent": 0.513125
+   },
+   {
+    "accepted": false,
+    "child": 0.600625,
+    "g": 7,
+    "parent": 0.585
+   }
+  ],
+  "adaptive-1": [
+   {
+    "accepted": false,
+    "child": 0.555625,
+    "g": 0,
+    "parent": 0.594375
+   },
+   {
+    "accepted": false,
+    "child": 0.484687,
+    "g": 1,
+    "parent": 0.582812
+   },
+   {
+    "accepted": false,
+    "child": 0.573125,
+    "g": 2,
+    "parent": 0.52875
+   },
+   {
+    "accepted": false,
+    "child": 0.634062,
+    "g": 3,
+    "parent": 0.61625
+   },
+   {
+    "accepted": false,
+    "child": 0.591562,
+    "g": 4,
+    "parent": 0.627812
+   },
+   {
+    "accepted": false,
+    "child": 0.567812,
+    "g": 5,
+    "parent": 0.606563
+   },
+   {
+    "accepted": false,
+    "child": 0.528438,
+    "g": 6,
+    "parent": 0.5275
+   },
+   {
+    "accepted": false,
+    "child": 0.49875,
+    "g": 7,
+    "parent": 0.5375
+   }
+  ],
+  "adaptive-2": [
+   {
+    "accepted": false,
+    "child": 0.539062,
+    "g": 0,
+    "parent": 0.56125
+   },
+   {
+    "accepted": false,
+    "child": 0.586875,
+    "g": 1,
+    "parent": 0.59625
+   },
+   {
+    "accepted": false,
+    "child": 0.5625,
+    "g": 2,
+    "parent": 0.609063
+   },
+   {
+    "accepted": false,
+    "child": 0.577813,
+    "g": 3,
+    "parent": 0.5675
+   },
+   {
+    "accepted": false,
+    "child": 0.550937,
+    "g": 4,
+    "parent": 0.520312
+   },
+   {
+    "accepted": false,
+    "child": 0.485,
+    "g": 5,
+    "parent": 0.484687
+   },
+   {
+    "accepted": false,
+    "child": 0.460938,
+    "g": 6,
+    "parent": 0.473438
+   },
+   {
+    "accepted": false,
+    "child": 0.56625,
+    "g": 7,
+    "parent": 0.62
+   }
+  ],
+  "adaptive-3": [
+   {
+    "accepted": false,
+    "child": 0.435937,
+    "g": 0,
+    "parent": 0.467187
+   },
+   {
+    "accepted": false,
+    "child": 0.539062,
+    "g": 1,
+    "parent": 0.5725
+   },
+   {
+    "accepted": false,
+    "child": 0.595,
+    "g": 2,
+    "parent": 0.594687
+   },
+   {
+    "accepted": false,
+    "child": 0.561562,
+    "g": 3,
+    "parent": 0.605938
+   },
+   {
+    "accepted": false,
+    "child": 0.58125,
+    "g": 4,
+    "parent": 0.57625
+   },
+   {
+    "accepted": false,
+    "child": 0.510313,
+    "g": 5,
+    "parent": 0.592187
+   },
+   {
+    "accepted": false,
+    "child": 0.565937,
+    "g": 6,
+    "parent": 0.579062
+   },
+   {
+    "accepted": false,
+    "child": 0.6225,
+    "g": 7,
+    "parent": 0.6225
+   }
+  ],
+  "adaptive-4": [
+   {
+    "accepted": false,
+    "child": 0.584688,
+    "g": 0,
+    "parent": 0.594062
+   },
+   {
+    "accepted": false,
+    "child": 0.403438,
+    "g": 1,
+    "parent": 0.461562
+   },
+   {
+    "accepted": false,
+    "child": 0.50875,
+    "g": 2,
+    "parent": 0.5375
+   },
+   {
+    "accepted": false,
+    "child": 0.524687,
+    "g": 3,
+    "parent": 0.584688
+   },
+   {
+    "accepted": false,
+    "child": 0.60875,
+    "g": 4,
+    "parent": 0.576875
+   },
+   {
+    "accepted": false,
+    "child": 0.564063,
+    "g": 5,
+    "parent": 0.551875
+   },
+   {
+    "accepted": false,
+    "child": 0.603437,
+    "g": 6,
+    "parent": 0.632812
+   },
+   {
+    "accepted": false,
+    "child": 0.559375,
+    "g": 7,
+    "parent": 0.60625
+   }
+  ],
+  "adaptive-5": [
+   {
+    "accepted": false,
+    "child": 0.575313,
+    "g": 0,
+    "parent": 0.598437
+   },
+   {
+    "accepted": true,
+    "child": 0.649375,
+    "g": 1,
+    "parent": 0.579375
+   },
+   {
+    "accepted": false,
+    "child": 0.569063,
+    "g": 2,
+    "parent": 0.503437
+   },
+   {
+    "accepted": false,
+    "child": 0.512813,
+    "g": 3,
+    "parent": 0.495625
+   },
+   {
+    "accepted": false,
+    "child": 0.547187,
+    "g": 4,
+    "parent": 0.48375
+   },
+   {
+    "accepted": false,
+    "child": 0.569375,
+    "g": 5,
+    "parent": 0.562812
+   },
+   {
+    "accepted": false,
+    "child": 0.614375,
+    "g": 6,
+    "parent": 0.6225
+   },
+   {
+    "accepted": false,
+    "child": 0.594375,
+    "g": 7,
+    "parent": 0.555937
+   }
+  ],
+  "fixed-0": [
+   {
+    "accepted": false,
+    "child": 0.337812,
+    "g": 0,
+    "parent": 0.399375
+   },
+   {
+    "accepted": false,
+    "child": 0.490313,
+    "g": 1,
+    "parent": 0.520937
+   },
+   {
+    "accepted": false,
+    "child": 0.543125,
+    "g": 2,
+    "parent": 0.559375
+   },
+   {
+    "accepted": false,
+    "child": 0.584375,
+    "g": 3,
+    "parent": 0.587187
+   },
+   {
+    "accepted": false,
+    "child": 0.521563,
+    "g": 4,
+    "parent": 0.571875
+   },
+   {
+    "accepted": false,
+    "child": 0.545312,
+    "g": 5,
+    "parent": 0.574062
+   },
+   {
+    "accepted": false,
+    "child": 0.561562,
+    "g": 6,
+    "parent": 0.588437
+   },
+   {
+    "accepted": false,
+    "child": 0.534062,
+    "g": 7,
+    "parent": 0.550937
+   }
+  ],
+  "fixed-1": [
+   {
+    "accepted": false,
+    "child": 0.526875,
+    "g": 0,
+    "parent": 0.595
+   },
+   {
+    "accepted": false,
+    "child": 0.599062,
+    "g": 1,
+    "parent": 0.558125
+   },
+   {
+    "accepted": false,
+    "child": 0.56125,
+    "g": 2,
+    "parent": 0.541875
+   },
+   {
+    "accepted": false,
+    "child": 0.580625,
+    "g": 3,
+    "parent": 0.58125
+   },
+   {
+    "accepted": false,
+    "child": 0.4375,
+    "g": 4,
+    "parent": 0.540937
+   },
+   {
+    "accepted": false,
+    "child": 0.508125,
+    "g": 5,
+    "parent": 0.495937
+   },
+   {
+    "accepted": false,
+    "child": 0.528125,
+    "g": 6,
+    "parent": 0.547187
+   },
+   {
+    "accepted": false,
+    "child": 0.5175,
+    "g": 7,
+    "parent": 0.54125
+   }
+  ],
+  "fixed-2": [
+   {
+    "accepted": false,
+    "child": 0.526875,
+    "g": 0,
+    "parent": 0.554375
+   },
+   {
+    "accepted": false,
+    "child": 0.509687,
+    "g": 1,
+    "parent": 0.519375
+   },
+   {
+    "accepted": false,
+    "child": 0.565937,
+    "g": 2,
+    "parent": 0.5475
+   },
+   {
+    "accepted": false,
+    "child": 0.581562,
+    "g": 3,
+    "parent": 0.601875
+   },
+   {
+    "accepted": false,
+    "child": 0.549687,
+    "g": 4,
+    "parent": 0.584375
+   },
+   {
+    "accepted": false,
+    "child": 0.556562,
+    "g": 5,
+    "parent": 0.580313
+   },
+   {
+    "accepted": false,
+    "child": 0.624062,
+    "g": 6,
+    "parent": 0.610625
+   },
+   {
+    "accepted": false,
+    "child": 0.528438,
+    "g": 7,
+    "parent": 0.53625
+   }
+  ],
+  "fixed-3": [
+   {
+    "accepted": false,
+    "child": 0.46875,
+    "g": 0,
+    "parent": 0.480938
+   },
+   {
+    "accepted": false,
+    "child": 0.490625,
+    "g": 1,
+    "parent": 0.56375
+   },
+   {
+    "accepted": false,
+    "child": 0.647813,
+    "g": 2,
+    "parent": 0.56125
+   },
+   {
+    "accepted": false,
+    "child": 0.547813,
+    "g": 3,
+    "parent": 0.585938
+   },
+   {
+    "accepted": false,
+    "child": 0.575625,
+    "g": 4,
+    "parent": 0.583125
+   },
+   {
+    "accepted": false,
+    "child": 0.574062,
+    "g": 5,
+    "parent": 0.555
+   },
+   {
+    "accepted": false,
+    "child": 0.51375,
+    "g": 6,
+    "parent": 0.509062
+   },
+   {
+    "accepted": false,
+    "child": 0.534687,
+    "g": 7,
+    "parent": 0.555312
+   }
+  ],
+  "fixed-4": [
+   {
+    "accepted": false,
+    "child": 0.576562,
+    "g": 0,
+    "parent": 0.500937
+   },
+   {
+    "accepted": false,
+    "child": 0.563125,
+    "g": 1,
+    "parent": 0.59875
+   },
+   {
+    "accepted": false,
+    "child": 0.5875,
+    "g": 2,
+    "parent": 0.640625
+   },
+   {
+    "accepted": false,
+    "child": 0.5925,
+    "g": 3,
+    "parent": 0.587812
+   },
+   {
+    "accepted": false,
+    "child": 0.525,
+    "g": 4,
+    "parent": 0.501563
+   },
+   {
+    "accepted": false,
+    "child": 0.579375,
+    "g": 5,
+    "parent": 0.607812
+   },
+   {
+    "accepted": false,
+    "child": 0.567812,
+    "g": 6,
+    "parent": 0.649687
+   },
+   {
+    "accepted": false,
+    "child": 0.565937,
+    "g": 7,
+    "parent": 0.52125
+   }
+  ],
+  "fixed-5": [
+   {
+    "accepted": false,
+    "child": 0.5725,
+    "g": 0,
+    "parent": 0.597187
+   },
+   {
+    "accepted": false,
+    "child": 0.525937,
+    "g": 1,
+    "parent": 0.547813
+   },
+   {
+    "accepted": false,
+    "child": 0.479062,
+    "g": 2,
+    "parent": 0.459063
+   },
+   {
+    "accepted": false,
+    "child": 0.490312,
+    "g": 3,
+    "parent": 0.585313
+   },
+   {
+    "accepted": false,
+    "child": 0.4875,
+    "g": 4,
+    "parent": 0.5225
+   },
+   {
+    "accepted": false,
+    "child": 0.564688,
+    "g": 5,
+    "parent": 0.554375
+   },
+   {
+    "accepted": false,
+    "child": 0.44125,
+    "g": 6,
+    "parent": 0.552813
+   },
+   {
+    "accepted": false,
+    "child": 0.507812,
+    "g": 7,
+    "parent": 0.459063
+   }
+  ]
+ },
+ "schema": "cain42.e146.snapshot.v1",
+ "snapshot_kind": "FINAL (campaign complete; engine stopped)",
+ "status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL"
+ },
+ "system": "CAIN-42"
+}

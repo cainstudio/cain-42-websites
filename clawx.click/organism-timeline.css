@@ -1,0 +1,39 @@
+/* CAIN-42 organism timeline + results chart (class-only; CSP-safe) */
+.otl{background:linear-gradient(180deg,#07101f,#0a1424);border-top:1px solid #1e293b;border-bottom:1px solid #1e293b;color:#e5e7eb;font:14px/1.55 system-ui,Segoe UI,Arial,sans-serif;padding:26px 16px}
+.otl-wrap{max-width:1100px;margin:0 auto}
+.otl-kicker{font:600 11px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:#fbbf24;margin:0 0 6px}
+.otl-title{font-size:clamp(20px,2.6vw,30px);margin:0 0 6px;color:#f8fafc}
+.otl-sub{color:#94a3b8;margin:4px 0 12px;max-width:80ch}
+.otl-h3{font-size:18px;margin:24px 0 4px;color:#f1f5f9}
+.otl-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.otl-chip{border:1px solid #334155;border-radius:999px;padding:3px 10px;font-size:12px;color:#cbd5e1;background:#0b1424}
+.otl-chip b{color:#fff}
+.otl-chip.otl-positive{border-color:#22c55e}.otl-chip.otl-negative{border-color:#ef4444}.otl-chip.otl-inconclusive{border-color:#f59e0b}.otl-chip.otl-progress{border-color:#60a5fa}
+.otl-track{display:flex;gap:4px;overflow-x:auto;padding:10px 2px 12px;scrollbar-width:thin}
+.otl-node{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:4px;background:#0b1424;border:1px solid #1e293b;border-radius:8px;padding:6px 7px;color:#cbd5e1;font:600 11px ui-monospace,Menlo,monospace;cursor:pointer}
+.otl-node:hover,.otl-node:focus-visible{border-color:#94a3b8;outline:none}
+.otl-node.on{border-color:#f8fafc;background:#13223a;color:#fff}
+.otl-ndot,.otl-dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#64748b}
+.otl-positive .otl-ndot,.otl-dot.otl-positive{background:#22c55e;box-shadow:0 0 8px #22c55e}
+.otl-negative .otl-ndot,.otl-dot.otl-negative{background:#ef4444;box-shadow:0 0 8px #ef4444}
+.otl-inconclusive .otl-ndot,.otl-dot.otl-inconclusive{background:#f59e0b}
+.otl-progress .otl-ndot,.otl-dot.otl-progress{background:#60a5fa}
+.otl-detail{background:#0b1424;border:1px solid #1e293b;border-radius:10px;padding:12px 14px;min-height:96px}
+.otl-dhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.otl-devo{font:700 16px ui-monospace,Menlo,monospace;color:#fff}
+.otl-dout{color:#94a3b8;font-size:12px}
+.otl-dkind{margin:6px 0 2px;color:#e2e8f0;font-weight:600}
+.otl-dtext{margin:4px 0;color:#cbd5e1}
+.otl-dtally,.otl-dlimit{margin:4px 0;color:#94a3b8;font-size:12.5px}
+.otl-dlinks{margin:8px 0 0;font-size:13px}
+.otl-dlinks a,.otl-foot a{color:#7dd3fc}
+.otl-filters{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.otl-filter{background:#0b1424;border:1px solid #334155;border-radius:6px;color:#cbd5e1;padding:3px 10px;font-size:12px;cursor:pointer}
+.otl-filter.on{border-color:#fbbf24;color:#fff}
+.otl-chart{overflow-x:auto;border:1px solid #1e293b;border-radius:10px;background:#0a1222}
+.otl-svg{display:block;width:100%;min-width:620px;height:auto}
+.otl-row{cursor:pointer;outline:none}
+.otl-row:focus rect,.otl-row:hover rect{fill:#16263f}
+.otl-rowinfo{color:#cbd5e1;font-size:12.5px;margin:8px 0;min-height:2.6em}
+.otl-foot{color:#64748b;font-size:12px;margin-top:10px}
+@media (max-width:640px){.otl{padding:20px 12px}.otl-node{padding:5px}}

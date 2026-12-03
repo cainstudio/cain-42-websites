@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.ledger.snapshot.v1",
+ "evolution": "E425-L",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T16:12:56Z",
+ "verdict": "EQUAL_EXPERIENCE_LEDGER_VERIFIED",
+ "headline": {
+  "parity": [
+   {
+    "study": "E419-S",
+    "single": [
+     40,
+     38
+    ],
+    "colony": [
+     40,
+     38
+    ],
+    "gap": [
+     0,
+     0
+    ],
+    "n": 40
+   },
+   {
+    "study": "SMF",
+    "single": [
+     72,
+     72
+    ],
+    "colony": [
+     72,
+     72
+    ],
+    "gap": [
+     0,
+     0
+    ],
+    "n": 72
+   },
+   {
+    "study": "E422-M",
+    "single": [
+     8
+    ],
+    "colony": [
+     8
+    ],
+    "gap": [
+     0
+    ],
+    "n": 8
+   }
+  ],
+  "content_gap": 0.25,
+  "content_colony": 0.375,
+  "content_solo": 0.125,
+  "portfolio_gain": [
+   0.0,
+   0.04166666666666663
+  ],
+  "portfolio_false_accepts": [
+   0.0416666667,
+   0.0
+  ],
+  "sealed_studies": 8,
+  "model_calls": 0
+ },
+ "doctrine": {
+  "statement": "At equal total experience, one governed memory does not raise what one agent can compute from the same content: the colony matches a single careful agent in 3/3 same-experience controls. What the memory does raise is what a team can hold and combine: parity when the content is identical, a +25-point gain when the task needs foreign content (E420-M generation 3), and a bounded +4.2-point ensemble gain (PRSI salt 2) that carries a measured false-accept cost. The memory is an evidence and combination fabric, not a free capability multiplier.",
+  "supports": [
+   "E419-S",
+   "SMF",
+   "E422-M",
+   "E420-M gen-3",
+   "PRSI",
+   "E422-N",
+   "E423-N"
+  ],
+  "exception": "E420-M generation 3: colony 0.375 vs solo 0.125 (+0.25), because the task needs foreign content.",
+  "falsifier": "A future study that shows a colony beating a single agent with identical total experience and identical available content on a held-out task would falsify the parity clause.",
+  "limits": [
+   "Constructed substrates; deterministic agents, not LLM agents; 0 model calls.",
+   "Parity is measured on solved tasks, not wall-clock or cost.",
+   "The ledger reads published snapshots and seals; it does not re-run the studies.",
+   "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+  ]
+ },
+ "hypotheses": {
+  "H1_equal_experience_parity": "SUPPORTED",
+  "H2_content_exception": "SUPPORTED",
+  "H3_bounded_combination_gain": "SUPPORTED",
+  "H4_axes_classified": "SUPPORTED",
+  "H5_evidence_integrity": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000589",
+ "seal_number": 589,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6970134b9fabcbe3c0236072d0a5fb0346fdf78048b45c7ed04d21990ed8ce61",
+ "bundle": "https://clawx.click/evidence/e425-ledger-2026-11-27/",
+ "verifier_checks": "18/18",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed substrates; deterministic agents, not LLM agents; 0 model calls.",
+  "Parity is measured on solved tasks, not wall-clock or cost.",
+  "The ledger reads published snapshots and seals; it does not re-run the studies.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

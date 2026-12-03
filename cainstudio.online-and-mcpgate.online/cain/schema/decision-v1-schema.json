@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cainstudio.online/cain/schema/decision/v1/schema.json",
+  "title": "CAIN Decision Protocol v1.0",
+  "description": "Canonical representation of a CAIN decision",
+  "version": "1.0",
+  "type": "object",
+  "required": ["protocol_version", "decision_id", "request_id", "timestamp", "decision", "stages", "enforcement", "evidence_id", "release_id"],
+  
+  "properties": {
+    "protocol_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "decision_id": {
+      "type": "string",
+      "pattern": "^dec-[a-zA-Z0-9_-]+$"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^req-[a-zA-Z0-9_-]+$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "decision": {
+      "type": "string",
+      "enum": ["ALLOW", "DENY", "REQUIRE_APPROVAL", "UNKNOWN", "ERROR"],
+      "description": "Only ALLOW authorizes execution"
+    },
+    "stages": {
+      "type": "object",
+      "properties": {
+        "identity": {
+          "type": "object",
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": ["verified", "failed", "skipped", "unknown"]
+            },
+            "stage_id": {"type": "string"},
+            "details": {"type": "string"}
+          }
+        },
+        "policy": {
+          "type": "object",
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": ["compliant", "violated", "skipped", "unknown"]
+            },
+            "stage_id": {"type": "string"},
+            "policy_id": {"type": "string"},
+            "policy_version": {"type": "string"},
+            "details": {"type": "string"}
+          }
+        },
+        "authorization": {
+          "type": "object",
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": ["permitted", "denied", "skipped", "unknown"]
+            },
+            "stage_id": {"type": "string"},
+            "details": {"type": "string"}
+          }
+        },
+        "risk": {
+          "type": "object",
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": ["low", "medium", "high", "critical", "skipped", "unknown"]
+            },
+            "stage_id": {"type": "string"},
+            "score": {"type": "number", "minimum": 0, "maximum": 1},
+            "details": {"type": "string"}
+          }
+        },
+        "verification": {
+          "type": "object",
+          "properties": {
+            "result": {
+              "type": "string",
+              "enum": ["passed", "failed", "skipped", "unknown"]
+            },
+            "stage_id": {"type": "string"},
+            "details": {"type": "string"}
+          }
+        }
+      }
+    },
+    "enforcement": {
+      "type": "string",
+      "enum": ["PERMIT", "BLOCK"],
+      "description": "PERMIT allows execution, BLOCK prevents it"
+    },
+    "execution": {
+      "type": "string",
+      "enum": ["EXECUTED", "NOT_EXECUTED", "UNKNOWN"],
+      "description": "Whether the action was actually executed"
+    },
+    "outcome": {
+      "type": "string",
+      "description": "Human-readable outcome description"
+    },
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^ev-[a-zA-Z0-9_-]+$"
+    },
+    "release_id": {
+      "type": "string",
+      "description": "CAIN release that produced this decision"
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    }
+  }
+}

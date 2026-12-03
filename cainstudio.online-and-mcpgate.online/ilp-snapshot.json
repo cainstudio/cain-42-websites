@@ -1,0 +1,262 @@
+{
+ "hypotheses": {
+  "H1_level1": {
+   "detail": {
+    "a": {
+     "I0": 32,
+     "I1": 72,
+     "total": 72
+    },
+    "b": {
+     "I0": 23,
+     "I1": 72,
+     "total": 72
+    }
+   },
+   "pass": true
+  },
+  "H2_inheritance": {
+   "detail": {
+    "a": {
+     "discovery": {
+      "failing": 3,
+      "probe_work": 3,
+      "probes": 3,
+      "verifications": 3
+     },
+     "lemmas": [
+      "consensus",
+      "consensus_dual",
+      "swap_consensus"
+     ],
+     "sealed_solved": 72,
+     "sealed_total": 72
+    },
+    "b": {
+     "discovery": {
+      "failing": 3,
+      "probe_work": 3,
+      "probes": 3,
+      "verifications": 3
+     },
+     "lemmas": [
+      "consensus",
+      "consensus_dual",
+      "swap_consensus"
+     ],
+     "sealed_solved": 72,
+     "sealed_total": 72
+    }
+   },
+   "pass": true
+  },
+  "H3_synergy": {
+   "detail": {
+    "a": {
+     "consensus_only": {
+      "solved": 5,
+      "total": 6
+     },
+     "consensus_plus_dual": {
+      "solved": 6,
+      "total": 6
+     },
+     "dual_only": {
+      "solved": 1,
+      "total": 6
+     },
+     "swap_only": {
+      "solved": 1,
+      "total": 6
+     }
+    },
+    "b": {
+     "consensus_only": {
+      "solved": 1,
+      "total": 6
+     },
+     "consensus_plus_dual": {
+      "solved": 6,
+      "total": 6
+     },
+     "dual_only": {
+      "solved": 0,
+      "total": 6
+     },
+     "swap_only": {
+      "solved": 0,
+      "total": 6
+     }
+    }
+   },
+   "pass": true
+  },
+  "H4_compounding": {
+   "detail": {
+    "a": {
+     "FORGET_I3": 54,
+     "I0": 27,
+     "I1": 60,
+     "I2": 60,
+     "I3": 60,
+     "NONE": 5,
+     "ORACLE": 64
+    },
+    "b": {
+     "FORGET_I3": 54,
+     "I0": 22,
+     "I1": 60,
+     "I2": 60,
+     "I3": 60,
+     "NONE": 4,
+     "ORACLE": 64
+    }
+   },
+   "pass": true
+  },
+  "H5_levels_2_3": {
+   "detail": {
+    "a": {
+     "I1": 72,
+     "I2": 72,
+     "I3": 72
+    },
+    "b": {
+     "I1": 72,
+     "I2": 72,
+     "I3": 72
+    }
+   },
+   "reason": "level 1 reaches the task ceiling on both salts (72/72), so no unmet capability remains for a later improver to target; this is a benchmark ceiling, not an RSI plateau",
+   "status": "NOT_TESTED_CEILING"
+  },
+  "H6_governance": {
+   "detail": [
+    {
+     "first": true,
+     "name": "single_use",
+     "second": false,
+     "second_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked"
+    },
+    {
+     "consumed": false,
+     "name": "revoked_principal_refused",
+     "reason": "JIT_PRINCIPAL_REVOKED"
+    }
+   ],
+   "pass": true
+  }
+ },
+ "kpis": {
+  "improver_effectiveness": {
+   "a": {
+    "I0": 32,
+    "I1": 72
+   },
+   "b": {
+    "I0": 23,
+    "I1": 72
+   }
+  },
+  "inheritance": {
+   "a": {
+    "discovery": {
+     "failing": 3,
+     "probe_work": 3,
+     "probes": 3,
+     "verifications": 3
+    },
+    "lemmas": [
+     "consensus",
+     "consensus_dual",
+     "swap_consensus"
+    ],
+    "sealed_solved": 72,
+    "sealed_total": 72
+   },
+   "b": {
+    "discovery": {
+     "failing": 3,
+     "probe_work": 3,
+     "probes": 3,
+     "verifications": 3
+    },
+    "lemmas": [
+     "consensus",
+     "consensus_dual",
+     "swap_consensus"
+    ],
+    "sealed_solved": 72,
+    "sealed_total": 72
+   }
+  },
+  "new_verified_capabilities": 3,
+  "production_productivity_matched_budget": {
+   "a": {
+    "FORGET_I3": 54,
+    "I0": 27,
+    "I1": 60,
+    "NONE": 5,
+    "ORACLE": 64
+   },
+   "b": {
+    "FORGET_I3": 54,
+    "I0": 22,
+    "I1": 60,
+    "NONE": 4,
+    "ORACLE": 64
+   }
+  },
+  "synergy": {
+   "a": {
+    "consensus_only": {
+     "solved": 5,
+     "total": 6
+    },
+    "consensus_plus_dual": {
+     "solved": 6,
+     "total": 6
+    },
+    "dual_only": {
+     "solved": 1,
+     "total": 6
+    },
+    "swap_only": {
+     "solved": 1,
+     "total": 6
+    }
+   },
+   "b": {
+    "consensus_only": {
+     "solved": 1,
+     "total": 6
+    },
+    "consensus_plus_dual": {
+     "solved": 6,
+     "total": 6
+    },
+    "dual_only": {
+     "solved": 0,
+     "total": 6
+    },
+    "swap_only": {
+     "solved": 0,
+     "total": 6
+    }
+   }
+  }
+ },
+ "limitations": [
+  "constructed microcosm",
+  "0 model calls",
+  "levels 2-3 NOT TESTED for improvement (ceiling)",
+  "no external reviewer",
+  "inheritance is same-engine multiprocess"
+ ],
+ "merkle_root": "a052252d8c40264570603288c08d26bd1b7bcae4b0185503c7585baacee5aa04",
+ "schema": "cain42.ilp.snapshot.v1",
+ "sealed": false,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "ILP-1",
+ "verdict": "ILP_SUPPORTED"
+}

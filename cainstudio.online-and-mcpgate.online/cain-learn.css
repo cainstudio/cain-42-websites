@@ -1,0 +1,15 @@
+/* Learn and selling-tools pages (scripts/site/build_product_tools.py). Colors come from top25.css tokens. */
+.cl-lv { display: inline-block; font-size: .62em; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: #d81f32;
+  border-radius: 6px; padding: 2px 8px; margin-right: 8px; vertical-align: middle; }
+.cl-list { list-style: none; padding: 10px 14px; margin: 12px 0 0; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.cl-list li { margin: 6px 0; }
+.cl-list input { margin-right: 6px; width: 16px; height: 16px; vertical-align: -2px; accent-color: #d81f32; }
+.cl-note { border-left: 3px solid var(--accent); padding: 8px 12px; background: var(--panel); border-radius: 0 8px 8px 0; }
+.cl-warn { border-left: 3px solid var(--bad); padding: 8px 12px; background: var(--panel); border-radius: 0 8px 8px 0; }
+.cl-q { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 8px 0; background: var(--panel); }
+.cl-q summary { cursor: pointer; font-weight: 600; }
+.cl-q p { margin: 8px 0 2px; }
+.cl-progress { display: flex; align-items: center; gap: 10px; margin: 12px 0; flex-wrap: wrap; }
+.cl-progress progress { width: min(320px, 70vw); height: 10px; accent-color: #d81f32; }
+.cl-count { color: var(--muted); font-size: .92em; }
+pre.t25-copy { white-space: pre-wrap; overflow-wrap: anywhere; }

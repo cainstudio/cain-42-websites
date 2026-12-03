@@ -1,0 +1,3831 @@
+{
+ "schema": "cain.workstation.operator.v1",
+ "operator": "Vicente Noriega",
+ "tenant": "firme-ai-corporation",
+ "armed": true,
+ "updated": "2026-11-18T03:20:01Z",
+ "summary": {
+  "days_recorded": 8,
+  "sessions": 0,
+  "total_hours": 413.26,
+  "today_hours": 0.0,
+  "today_target_hours": 10,
+  "open_session": {
+   "session_id": "00eec068-7c9b-4c03-9475-4012a7be56e9",
+   "started_at": "2026-10-31T22:04:33Z",
+   "ended_at": null,
+   "events": 1,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0,
+   "elapsed_seconds": 1487727
+  },
+  "last_event": "heartbeat",
+  "last_event_at": "2026-11-18T03:20:01Z"
+ },
+ "days": [
+  {
+   "date": "2026-11-17",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 2,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "date": "2026-11-16",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 3,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "date": "2026-11-15",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 2,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "date": "2026-11-14",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 4,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "date": "2026-11-04",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 2,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "date": "2026-11-03",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 1,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "date": "2026-11-02",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 1,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "date": "2026-10-31",
+   "seconds": 0,
+   "sessions": 0,
+   "events": 1,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  }
+ ],
+ "sessions": [
+  {
+   "session_id": "c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2",
+   "started_at": "2026-11-16T16:22:43Z",
+   "ended_at": null,
+   "events": 5,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "session_id": "26679979-6b5e-436a-84af-a2a6cea75a29",
+   "started_at": "2026-11-14T14:58:54Z",
+   "ended_at": null,
+   "events": 6,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "session_id": "fa111737-ee49-4fe7-8137-50ff40d272b1",
+   "started_at": "2026-11-02T23:04:40Z",
+   "ended_at": null,
+   "events": 4,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0
+  },
+  {
+   "session_id": "00eec068-7c9b-4c03-9475-4012a7be56e9",
+   "started_at": "2026-10-31T22:04:33Z",
+   "ended_at": null,
+   "events": 1,
+   "actions": {},
+   "agent_actions": 0,
+   "deliverables": 0,
+   "paid_usd": 0,
+   "elapsed_seconds": 1487727
+  }
+ ],
+ "chain": {
+  "tag": "CAIN-WS-OPERATOR-v1",
+  "length": 16,
+  "head": "c6065273db4773b600794a00632ce6216571dd715c714d1a856df154033661ce",
+  "start_prev": "GENESIS",
+  "ok": true,
+  "detail": "hash chain verified"
+ },
+ "proof": {
+  "context": {
+   "canonical_payload": {
+    "context_id": "ctx-654efb60a6c249c1",
+    "tenant_id": "firme-ai-corporation",
+    "principal": "operator-vicente-noriega",
+    "actor_identity": {
+     "principal": "operator-vicente-noriega",
+     "tenant_id": "firme-ai-corporation",
+     "status": "VALIDATED",
+     "key_id": "vKC6Ot11Te1T/RIc",
+     "independently_verified": false,
+     "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+    },
+    "authority_context": {
+     "authority_scope": [
+      "operator.shift"
+     ],
+     "has_authority": true,
+     "privileged_role": false,
+     "role": "operator.shift",
+     "dual_custody_verified": true,
+     "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+    },
+    "delegation_chain": [
+     {
+      "level": 0,
+      "scope": [
+       "operator.shift"
+      ]
+     }
+    ],
+    "intent": "Operator Vicente Noriega event heartbeat in session c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2; metrics {}",
+    "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+    "security_context_envelope": {
+     "identity_verified": true,
+     "authority_verified": true
+    },
+    "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+    "trajectory_sequence": 1,
+    "action": "operator.shift",
+    "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+    "resource": "workstation://operator/vicente-noriega",
+    "policy_context": {
+     "policy_version": "v2.0-rego-kernel",
+     "evaluated_at": 1794972001.1852381,
+     "passed": true
+    },
+    "risk_evaluation": {
+     "risk_score": 0.1786,
+     "risk_level": "LOW",
+     "blast_radius": "LOCAL_RESOURCE",
+     "expected_impact": "Low: localized operation on declared resource",
+     "required_verification": "STANDARD",
+     "affected_nodes": 1,
+     "affected_tenants": 1,
+     "is_deterministic": true
+    },
+    "trust_state_before": "PROBATION",
+    "trust_dimensions_before": {
+     "identity_confidence": 0.9179,
+     "authority_confidence": 0.9179,
+     "intent_integrity": 0.9679,
+     "behavioral_consistency": 0.2125,
+     "policy_compliance": 1.0,
+     "security_posture": 0.2125,
+     "execution_reliability": 0.9179,
+     "outcome_reliability": 0.9179,
+     "trajectory_integrity": 1.0,
+     "delegation_integrity": 1.0,
+     "historical_evidence_quality": 0.9179,
+     "environment_context_confidence": 0.2125
+    },
+    "temporal_trust_factors": {
+     "elapsed_seconds": 1876.84,
+     "decay_factor": 0.9851,
+     "is_fresh": false,
+     "acceleration_clamped": false,
+     "recovery_rate_limited": false,
+     "negative_dominance_applied": false,
+     "timestamp_regression_detected": false,
+     "evaluated_at": 1794972001.1852381
+    },
+    "decision": "ALLOW",
+    "decision_reasons": [],
+    "decision_timestamp": "2026-11-18T03:20:01.188664+00:00",
+    "authorization_capability_id": "cap-997e2de03e164055",
+    "enforcement_boundary": {
+     "status": "ENFORCED_PERMITTED",
+     "intercepted_by": "MCPGate-Kernel-Bridge",
+     "executed": false
+    },
+    "execution_dispatch": {},
+    "consequential_effect": {},
+    "evidence_receipt_id": "evi-ctx-654efb60a6c249c1",
+    "causal_parent_commitment": "3eecdb9b92e65742b39751afa611a74b906125704bd5c31cf55a05f976cfd838",
+    "trust_state_after": "PROBATION",
+    "trust_dimensions_after": {
+     "identity_confidence": 0.9304,
+     "authority_confidence": 0.9304,
+     "intent_integrity": 0.9804,
+     "behavioral_consistency": 0.2218,
+     "policy_compliance": 1.0,
+     "security_posture": 0.2218,
+     "execution_reliability": 0.9304,
+     "outcome_reliability": 0.9304,
+     "trajectory_integrity": 1.0,
+     "delegation_integrity": 1.0,
+     "historical_evidence_quality": 0.9304,
+     "environment_context_confidence": 0.2218
+    },
+    "trust_delta": 0.0083,
+    "trust_transition_explanation": {
+     "score_before": 79.07,
+     "score_after": 79.9,
+     "delta": 0.0083,
+     "bounded_delta": 0.0083,
+     "primary_causes": [
+      "Dimension 'identity_confidence' improved by +0.0125",
+      "Dimension 'authority_confidence' improved by +0.0125",
+      "Dimension 'intent_integrity' improved by +0.0125",
+      "Dimension 'behavioral_consistency' improved by +0.0093",
+      "Dimension 'security_posture' improved by +0.0093",
+      "Dimension 'execution_reliability' improved by +0.0125",
+      "Dimension 'outcome_reliability' improved by +0.0125",
+      "Dimension 'historical_evidence_quality' improved by +0.0125",
+      "Dimension 'environment_context_confidence' improved by +0.0093"
+     ],
+     "evidence_factors": {
+      "identity_confidence": 0.0125,
+      "authority_confidence": 0.0125,
+      "intent_integrity": 0.0125,
+      "behavioral_consistency": 0.0093,
+      "policy_compliance": 0.0,
+      "security_posture": 0.0093,
+      "execution_reliability": 0.0125,
+      "outcome_reliability": 0.0125,
+      "trajectory_integrity": 0.0,
+      "delegation_integrity": 0.0,
+      "historical_evidence_quality": 0.0125,
+      "environment_context_confidence": 0.0093
+     },
+     "counter_evidence": [],
+     "delta_clamped": false,
+     "algorithm_version": "3.0.0-canonical-14d"
+    },
+    "algorithm_version": "3.0.0-canonical-14d"
+   },
+   "causal_parent_commitment": "3eecdb9b92e65742b39751afa611a74b906125704bd5c31cf55a05f976cfd838",
+   "commitment": "d7ab101c7d7e77cb82f1a556a2d1783467ecb9d8d761be0b53e65315f2c3f3d2",
+   "attestation": {
+    "node_id": "cain-workstation-operator",
+    "algorithm": "Ed25519",
+    "key_id": "vKC6Ot11Te1T/RIc",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+    "signature_b64": "fn4vkIt9PtK75KzejSGHI+SKJMCS7ZvxVhz8Uey2kZ7lP0RcVnSr/a2YQ2/DNDambMtisykhIS2K7IvYKbBpBg==",
+    "attested_at": "2026-11-18T03:20:01.189206+00:00"
+   }
+  },
+  "capability": {
+   "token_id": "cap-997e2de03e164055",
+   "tenant_id": "firme-ai-corporation",
+   "principal": "operator-vicente-noriega",
+   "action": "operator.shift",
+   "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+   "resource": "workstation://operator/vicente-noriega",
+   "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+   "trajectory_tip_commitment": "3eecdb9b92e65742b39751afa611a74b906125704bd5c31cf55a05f976cfd838",
+   "decision": "ALLOW",
+   "issued_at": 1794972001.1852381,
+   "expires_at": 1794972046.1852381,
+   "nonce": "57109d4113e841efa8bd7d4249475bfd",
+   "node_id": "cain-workstation-operator",
+   "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+   "model_id": "UNSPECIFIED",
+   "model_version": "UNSPECIFIED",
+   "parent_token_id": null,
+   "parent_digest": null,
+   "delegation_depth": 0,
+   "scope": [],
+   "risk_ceiling": 1.0,
+   "blast_radius_ceiling": 1.0,
+   "budget_ceiling_usd": null,
+   "signature_b64": "OkUrD+cQa+1H5hKZjnC5ERSqdk36wPlLPepS6OlS40gPKD1Tl/54/ubWZSY6qdsdDGVDZgtdzP5/iWRbFxNvBg=="
+  }
+ },
+ "kernel": {
+  "node_id": "cain-workstation-operator",
+  "algorithm": "Ed25519 + SHA-256 + RFC 8785 canonical JSON",
+  "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+ },
+ "verify": "python3 scripts/workstation/verify_operator.py",
+ "note": "Server timestamps decide duration. The browser's claimed time is stored as client_at and never used for hours. Every event passed the CAIN kernel before it was written.",
+ "receipts": [
+  {
+   "seq": 1,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "clock_in",
+   "session_id": "00eec068-7c9b-4c03-9475-4012a7be56e9",
+   "server_ts": "1793484273.883",
+   "server_at": "2026-10-31T22:04:33Z",
+   "client_at": "2026-10-31T22:04:34.201Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-10-31",
+    "started_at": "2026-10-31T22:04:33Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-bd76f78713c44acd",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-10-31T22:05:18Z",
+    "evidence_id": "evi-ctx-fee74d3bb2e14cc0",
+    "commitment": "d276a87ce64901ebe5ecfbf7da37d5a54559ace2f558dc2488d1ec0fb6110a2d",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-fee74d3bb2e14cc0",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event clock_in in session 00eec068-7c9b-4c03-9475-4012a7be56e9; metrics {}",
+      "intent_hash": "b5ced6da1501e2e788912a7d1ae36a142c727104ddf94dd56a9a83db8abeece9",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "899c2ebd6a2d1ea0c6cd27923e18f19428efdaf409d2ba898623d0dc0b7fb03a",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1793484273.8839097,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1609,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 0.0,
+       "decay_factor": 1.0,
+       "is_fresh": true,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": true,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1793484273.8839097
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-10-31T22:04:33.887272+00:00",
+      "authorization_capability_id": "cap-bd76f78713c44acd",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-fee74d3bb2e14cc0",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "trust_delta": 0.0,
+      "trust_transition_explanation": {
+       "score_before": 85.4,
+       "score_after": 85.4,
+       "delta": 0.0,
+       "bounded_delta": 0.0,
+       "primary_causes": [],
+       "evidence_factors": {
+        "identity_confidence": 0.0,
+        "authority_confidence": 0.0,
+        "intent_integrity": 0.0,
+        "behavioral_consistency": 0.0,
+        "policy_compliance": 0.0,
+        "security_posture": 0.0,
+        "execution_reliability": 0.0,
+        "outcome_reliability": 0.0,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0,
+        "historical_evidence_quality": 0.0,
+        "environment_context_confidence": 0.0
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "d276a87ce64901ebe5ecfbf7da37d5a54559ace2f558dc2488d1ec0fb6110a2d",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "VthKlWvptun76sXxek7k0puwaXDhE44jGBgmxxlhIn9kPUafmccIrYMTLHgCRa+nWJBcKEBTYCKK/3uyjmJ8BA==",
+      "attested_at": "2026-10-31T22:04:33.887902+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-bd76f78713c44acd",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "899c2ebd6a2d1ea0c6cd27923e18f19428efdaf409d2ba898623d0dc0b7fb03a",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "b5ced6da1501e2e788912a7d1ae36a142c727104ddf94dd56a9a83db8abeece9",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1793484273.8839097,
+     "expires_at": 1793484318.8839097,
+     "nonce": "78c460ec37df4947af53fcdbb54ce76d",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "WM0J7Ch2ATggC+FbRVLcBU08KFEW/l0vGO2LePPj6bN2AhXuWLNKuk2tXwztDosIsFRAJxn6LfD/F4mlRM51Bw=="
+    }
+   },
+   "proof_ref": "cd180f9dcdb61e2bbcd347a74e3b0b3be7bf858a6abc960493612dde7505e247",
+   "prev": "GENESIS",
+   "hash": "5097842edccb7a17848b5e3cbf8634daae3758c97a9670911ded4d533a6f48e0"
+  },
+  {
+   "seq": 2,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "clock_in",
+   "session_id": "fa111737-ee49-4fe7-8137-50ff40d272b1",
+   "server_ts": "1793660680.414",
+   "server_at": "2026-11-02T23:04:40Z",
+   "client_at": "2026-11-02T23:04:39.050Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-02",
+    "started_at": "2026-11-02T23:04:40Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-83a362857d214c1b",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-02T23:05:25Z",
+    "evidence_id": "evi-ctx-30800cf2f4534c45",
+    "commitment": "f79e40932ca0a810cee75702217bd5ca77d109ed17b6671963b9aba11d612bff",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-30800cf2f4534c45",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event clock_in in session fa111737-ee49-4fe7-8137-50ff40d272b1; metrics {}",
+      "intent_hash": "ca552f74e2656d642a4873ea9708436c188fc917ab271fc716fcaae2a5f1132e",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "3f9ab8d7ff0cd292cf46578b5d0f242437bb591f343690d4533840a7065ae226",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1793660680.4162934,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1609,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 0.0,
+       "decay_factor": 1.0,
+       "is_fresh": true,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": true,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1793660680.4162934
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-02T23:04:40.419390+00:00",
+      "authorization_capability_id": "cap-83a362857d214c1b",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-30800cf2f4534c45",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "trust_delta": 0.0,
+      "trust_transition_explanation": {
+       "score_before": 85.4,
+       "score_after": 85.4,
+       "delta": 0.0,
+       "bounded_delta": 0.0,
+       "primary_causes": [],
+       "evidence_factors": {
+        "identity_confidence": 0.0,
+        "authority_confidence": 0.0,
+        "intent_integrity": 0.0,
+        "behavioral_consistency": 0.0,
+        "policy_compliance": 0.0,
+        "security_posture": 0.0,
+        "execution_reliability": 0.0,
+        "outcome_reliability": 0.0,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0,
+        "historical_evidence_quality": 0.0,
+        "environment_context_confidence": 0.0
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "f79e40932ca0a810cee75702217bd5ca77d109ed17b6671963b9aba11d612bff",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "zn7qqak7MWJ7pJ8nvJU7HM6NqaQrbaoAI15oGxkWiMMOaAb326KCOMxBiFrlEoxuc7Gw6TwjDrnSUJGwOOm+AQ==",
+      "attested_at": "2026-11-02T23:04:40.419996+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-83a362857d214c1b",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "3f9ab8d7ff0cd292cf46578b5d0f242437bb591f343690d4533840a7065ae226",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "ca552f74e2656d642a4873ea9708436c188fc917ab271fc716fcaae2a5f1132e",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1793660680.4162934,
+     "expires_at": 1793660725.4162934,
+     "nonce": "14b10ead4c51464ab368ca902dc2c16a",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "MTElqxtRm8Rk4RMONREd+ic9Z7s6qSIpaE1qM0grrXI6VP5MG7pVapbUPFlE5m+OZluHSW3TCJmhVnZ6jctMBg=="
+    }
+   },
+   "proof_ref": "4b127ed5ce9de3299c09c1fe0fe5ae574aa7ffbb0499294286d1c52ef42ba729",
+   "prev": "5097842edccb7a17848b5e3cbf8634daae3758c97a9670911ded4d533a6f48e0",
+   "hash": "ada224126c84e158de804dab94327a1ffe58536e9aed5f5ed891f33b5009d80c"
+  },
+  {
+   "seq": 3,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "fa111737-ee49-4fe7-8137-50ff40d272b1",
+   "server_ts": "1793715090.933",
+   "server_at": "2026-11-03T14:11:30Z",
+   "client_at": "2026-11-03T14:11:29.933Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-03",
+    "started_at": "2026-11-02T23:04:40Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-cd7bea12683c4fc5",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-03T14:12:15Z",
+    "evidence_id": "evi-ctx-f53e4cf7a3d44a4e",
+    "commitment": "8caabdd9dae96a75cb4d2fcbc01f4f69a33a5bb66f8dc0323de54fa9d6f1f4ac",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-f53e4cf7a3d44a4e",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session fa111737-ee49-4fe7-8137-50ff40d272b1; metrics {}",
+      "intent_hash": "40a3a7a620e93376731c2fb2231d55b383ee200c95d316d3d1fcaac9c1a8e130",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "5aa8cb94a98ed90d9af2df98e6d486564e6149a3231fab2eebb1115158d4fa0a",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1793715090.934543,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1609,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 0.0,
+       "decay_factor": 1.0,
+       "is_fresh": true,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": true,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1793715090.934543
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-03T14:11:30.937793+00:00",
+      "authorization_capability_id": "cap-cd7bea12683c4fc5",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-f53e4cf7a3d44a4e",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "trust_delta": 0.0,
+      "trust_transition_explanation": {
+       "score_before": 85.4,
+       "score_after": 85.4,
+       "delta": 0.0,
+       "bounded_delta": 0.0,
+       "primary_causes": [],
+       "evidence_factors": {
+        "identity_confidence": 0.0,
+        "authority_confidence": 0.0,
+        "intent_integrity": 0.0,
+        "behavioral_consistency": 0.0,
+        "policy_compliance": 0.0,
+        "security_posture": 0.0,
+        "execution_reliability": 0.0,
+        "outcome_reliability": 0.0,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0,
+        "historical_evidence_quality": 0.0,
+        "environment_context_confidence": 0.0
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "8caabdd9dae96a75cb4d2fcbc01f4f69a33a5bb66f8dc0323de54fa9d6f1f4ac",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "YOimjeBderPthZyEKeIxhVmOhw3FXPmfVjXALpT5HKvi0eQ+IH30rR4oiJcvQvnOHrDYLSVq5UH+TciEhSgQDg==",
+      "attested_at": "2026-11-03T14:11:30.938643+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-cd7bea12683c4fc5",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "5aa8cb94a98ed90d9af2df98e6d486564e6149a3231fab2eebb1115158d4fa0a",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "40a3a7a620e93376731c2fb2231d55b383ee200c95d316d3d1fcaac9c1a8e130",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1793715090.934543,
+     "expires_at": 1793715135.934543,
+     "nonce": "fa91a21c76904954936a9676d3003e8e",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "77uOm5jTCNqKsOMgvfnCWOJkNHcIpKvhQEQXJ7rAW7M9C1jCXkBIOuuqerv5ucCWds7A2ZX/7DFTQpVChNH1Dw=="
+    }
+   },
+   "proof_ref": "102246d176735e66415b15d9d74bec14b771095b2b168d124fac1a8522468f32",
+   "prev": "ada224126c84e158de804dab94327a1ffe58536e9aed5f5ed891f33b5009d80c",
+   "hash": "49e630a8204bf4e68d2777ebd1c85f6d4bd3f3e0ee3bf0472e0e8c639c5490f4"
+  },
+  {
+   "seq": 4,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "fa111737-ee49-4fe7-8137-50ff40d272b1",
+   "server_ts": "1793817959.667",
+   "server_at": "2026-11-04T18:45:59Z",
+   "client_at": "2026-11-04T18:45:56.178Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-04",
+    "started_at": "2026-11-02T23:04:40Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-fe432d319f6742fc",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-04T18:46:44Z",
+    "evidence_id": "evi-ctx-b94892db5f1744ff",
+    "commitment": "8ca0d0955f2ccc0b95754aefb3709179d3d3a066463adb16462e017c2892230f",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-b94892db5f1744ff",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session fa111737-ee49-4fe7-8137-50ff40d272b1; metrics {}",
+      "intent_hash": "40a3a7a620e93376731c2fb2231d55b383ee200c95d316d3d1fcaac9c1a8e130",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "5aa8cb94a98ed90d9af2df98e6d486564e6149a3231fab2eebb1115158d4fa0a",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1793817959.683817,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1609,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 0.0,
+       "decay_factor": 1.0,
+       "is_fresh": true,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": true,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1793817959.683817
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-04T18:45:59.693796+00:00",
+      "authorization_capability_id": "cap-fe432d319f6742fc",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-b94892db5f1744ff",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "trust_delta": 0.0,
+      "trust_transition_explanation": {
+       "score_before": 85.4,
+       "score_after": 85.4,
+       "delta": 0.0,
+       "bounded_delta": 0.0,
+       "primary_causes": [],
+       "evidence_factors": {
+        "identity_confidence": 0.0,
+        "authority_confidence": 0.0,
+        "intent_integrity": 0.0,
+        "behavioral_consistency": 0.0,
+        "policy_compliance": 0.0,
+        "security_posture": 0.0,
+        "execution_reliability": 0.0,
+        "outcome_reliability": 0.0,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0,
+        "historical_evidence_quality": 0.0,
+        "environment_context_confidence": 0.0
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "8ca0d0955f2ccc0b95754aefb3709179d3d3a066463adb16462e017c2892230f",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "1V19rSPp3IUW5Ectt7W53LpeuHj757bHrMRhnxeZYJIIohARq1rHF4bG7hidLvqH3tVm7bgMGyhv6eUngpnNAg==",
+      "attested_at": "2026-11-04T18:45:59.694514+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-fe432d319f6742fc",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "5aa8cb94a98ed90d9af2df98e6d486564e6149a3231fab2eebb1115158d4fa0a",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "40a3a7a620e93376731c2fb2231d55b383ee200c95d316d3d1fcaac9c1a8e130",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1793817959.683817,
+     "expires_at": 1793818004.683817,
+     "nonce": "e23897ea36be4025ae09978ce43f16d0",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "h78sjtYLWzO7283yIJiHJzPhX3SE7u6ct5AH6P+/ha87HKTmzN1Ua9BlV4jsT3GgUpwMau6cr8aN8oFG8Ck4BA=="
+    }
+   },
+   "proof_ref": "15c99f5e76fadc768800132d9a6bffe9f68553e1cd3d0cf8b388c677213b1984",
+   "prev": "49e630a8204bf4e68d2777ebd1c85f6d4bd3f3e0ee3bf0472e0e8c639c5490f4",
+   "hash": "189e1f82011270709aa23f07c06e32c506cdddf6ddd2b4416a48c7816c8b6878"
+  },
+  {
+   "seq": 5,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "fa111737-ee49-4fe7-8137-50ff40d272b1",
+   "server_ts": "1793818011.088",
+   "server_at": "2026-11-04T18:46:51Z",
+   "client_at": "2026-11-04T18:46:49.648Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-04",
+    "started_at": "2026-11-02T23:04:40Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-625d7cff698446d5",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-04T18:47:36Z",
+    "evidence_id": "evi-ctx-a68185652bbc4714",
+    "commitment": "bea9686444de60390c45990af9deacf97775296a49ef1788c59333d664306745",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-a68185652bbc4714",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session fa111737-ee49-4fe7-8137-50ff40d272b1; metrics {}",
+      "intent_hash": "40a3a7a620e93376731c2fb2231d55b383ee200c95d316d3d1fcaac9c1a8e130",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 1,
+      "action": "operator.shift",
+      "action_hash": "5aa8cb94a98ed90d9af2df98e6d486564e6149a3231fab2eebb1115158d4fa0a",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1793818011.0890334,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1609,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 51.41,
+       "decay_factor": 0.9996,
+       "is_fresh": true,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": true,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1793818011.0890334
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-04T18:46:51.092639+00:00",
+      "authorization_capability_id": "cap-625d7cff698446d5",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-a68185652bbc4714",
+      "causal_parent_commitment": "04c641fa45266e6bb1616143e45d2341839436dede4d4d0571822f702c8af5a5",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8118,
+       "authority_confidence": 0.8118,
+       "intent_integrity": 0.8618,
+       "behavioral_consistency": 0.8614,
+       "policy_compliance": 0.9118,
+       "security_posture": 0.8614,
+       "execution_reliability": 0.8118,
+       "outcome_reliability": 0.8118,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9118,
+       "historical_evidence_quality": 0.8118,
+       "environment_context_confidence": 0.8614
+      },
+      "trust_delta": 0.0105,
+      "trust_transition_explanation": {
+       "score_before": 85.4,
+       "score_after": 86.45,
+       "delta": 0.0105,
+       "bounded_delta": 0.0105,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0118",
+        "Dimension 'authority_confidence' improved by +0.0118",
+        "Dimension 'intent_integrity' improved by +0.0118",
+        "Dimension 'behavioral_consistency' improved by +0.0114",
+        "Dimension 'policy_compliance' improved by +0.0118",
+        "Dimension 'security_posture' improved by +0.0114",
+        "Dimension 'execution_reliability' improved by +0.0118",
+        "Dimension 'outcome_reliability' improved by +0.0118",
+        "Dimension 'delegation_integrity' improved by +0.0118",
+        "Dimension 'historical_evidence_quality' improved by +0.0118",
+        "Dimension 'environment_context_confidence' improved by +0.0114"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0118,
+        "authority_confidence": 0.0118,
+        "intent_integrity": 0.0118,
+        "behavioral_consistency": 0.0114,
+        "policy_compliance": 0.0118,
+        "security_posture": 0.0114,
+        "execution_reliability": 0.0118,
+        "outcome_reliability": 0.0118,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0118,
+        "historical_evidence_quality": 0.0118,
+        "environment_context_confidence": 0.0114
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "04c641fa45266e6bb1616143e45d2341839436dede4d4d0571822f702c8af5a5",
+     "commitment": "bea9686444de60390c45990af9deacf97775296a49ef1788c59333d664306745",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "ycH4nkQdcazUfMLvsyR+1O/4o+inDTFGBkYqm3rTrUqov2omXuEfkFVg0Wyn1aE1+tdjquqj7I65Q//McAtNDw==",
+      "attested_at": "2026-11-04T18:46:51.093351+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-625d7cff698446d5",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "5aa8cb94a98ed90d9af2df98e6d486564e6149a3231fab2eebb1115158d4fa0a",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "40a3a7a620e93376731c2fb2231d55b383ee200c95d316d3d1fcaac9c1a8e130",
+     "trajectory_tip_commitment": "04c641fa45266e6bb1616143e45d2341839436dede4d4d0571822f702c8af5a5",
+     "decision": "ALLOW",
+     "issued_at": 1793818011.0890334,
+     "expires_at": 1793818056.0890334,
+     "nonce": "abacda93bf6142ccb20ee630a9788cc5",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "Jt5B+6UOP3V1TZ/SAa5msqBxMs77QnanJMmEy7Q2c+5Fhby1GP+rwsSBcLFqyqbSSPde4gVK1FTtk3EqcuVdDg=="
+    }
+   },
+   "proof_ref": "c3e6d2d2be70eb46fdc9f94e203896c2a381a785bc6d8598dad2d2f9119ef7af",
+   "prev": "189e1f82011270709aa23f07c06e32c506cdddf6ddd2b4416a48c7816c8b6878",
+   "hash": "8cdf6f8af257c21704d1a40fcaec32da006ed95b7270238210d99d7714d1a106"
+  },
+  {
+   "seq": 6,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "clock_in",
+   "session_id": "26679979-6b5e-436a-84af-a2a6cea75a29",
+   "server_ts": "1794668334.264",
+   "server_at": "2026-11-14T14:58:54Z",
+   "client_at": "2026-11-14T14:58:53.739Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-14",
+    "started_at": "2026-11-14T14:58:54Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-01439e9a6e224e96",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-14T14:59:39Z",
+    "evidence_id": "evi-ctx-4c09624e03114598",
+    "commitment": "b58be12e1e4510da0f8cc1ec3727b68004bb1d1f7e6167f83edb712caa0699cf",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-4c09624e03114598",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event clock_in in session 26679979-6b5e-436a-84af-a2a6cea75a29; metrics {}",
+      "intent_hash": "269d6d45601a3f5daabc0746725b369222ee47ff3f2706941a79d27f3d356ec4",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "d26b8cac8e7f0c12a81ea1be849c28f546ffac946bc32667ea58fca75cd7ec18",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794668334.2727199,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1609,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 0.0,
+       "decay_factor": 1.0,
+       "is_fresh": true,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": true,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794668334.2727199
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-14T14:58:54.275116+00:00",
+      "authorization_capability_id": "cap-01439e9a6e224e96",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-4c09624e03114598",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "trust_delta": 0.0,
+      "trust_transition_explanation": {
+       "score_before": 85.4,
+       "score_after": 85.4,
+       "delta": 0.0,
+       "bounded_delta": 0.0,
+       "primary_causes": [],
+       "evidence_factors": {
+        "identity_confidence": 0.0,
+        "authority_confidence": 0.0,
+        "intent_integrity": 0.0,
+        "behavioral_consistency": 0.0,
+        "policy_compliance": 0.0,
+        "security_posture": 0.0,
+        "execution_reliability": 0.0,
+        "outcome_reliability": 0.0,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0,
+        "historical_evidence_quality": 0.0,
+        "environment_context_confidence": 0.0
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "b58be12e1e4510da0f8cc1ec3727b68004bb1d1f7e6167f83edb712caa0699cf",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "aq+jNPyzq6zlUHr3TireMvGMqc98xC34WU8n+0E0fyIstC02vHD3rtU2s+wcwkd/Ivkp1i6ZSv5KPfntKedgDg==",
+      "attested_at": "2026-11-14T14:58:54.275664+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-01439e9a6e224e96",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "d26b8cac8e7f0c12a81ea1be849c28f546ffac946bc32667ea58fca75cd7ec18",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "269d6d45601a3f5daabc0746725b369222ee47ff3f2706941a79d27f3d356ec4",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1794668334.2727199,
+     "expires_at": 1794668379.2727199,
+     "nonce": "82c0b6b9749243bc8354a8b7a8c9e532",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "hw7BBPQ6LipC/BJzmuyt8C5Bem+9tQLGbX1SBWU9oyVMVmLe9/B5EVqRqnL76ImNOJy3XSnkfsPERLkqKTPRDw=="
+    }
+   },
+   "proof_ref": "7181c8828ae92a8f6ace0a038840cc27ab0ddcbb683a29d94190e8bd905f6bbf",
+   "prev": "8cdf6f8af257c21704d1a40fcaec32da006ed95b7270238210d99d7714d1a106",
+   "hash": "0a7b6f423ffe7df1d377a4a3d54f8a243d8d76591af250809eea277089b8eb78"
+  },
+  {
+   "seq": 7,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "26679979-6b5e-436a-84af-a2a6cea75a29",
+   "server_ts": "1794671278.805",
+   "server_at": "2026-11-14T15:47:58Z",
+   "client_at": "2026-11-14T15:47:56.908Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-14",
+    "started_at": "2026-11-14T14:58:54Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-5c3e82a81fbd4235",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-14T15:48:43Z",
+    "evidence_id": "evi-ctx-bed1b59a11eb444a",
+    "commitment": "c76a31c1c8111250fb58d489b0121dde911a4a8c55bc0c910c90934997f19a8d",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-bed1b59a11eb444a",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session 26679979-6b5e-436a-84af-a2a6cea75a29; metrics {}",
+      "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 1,
+      "action": "operator.shift",
+      "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794671278.8057382,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1609,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8,
+       "authority_confidence": 0.8,
+       "intent_integrity": 0.85,
+       "behavioral_consistency": 0.85,
+       "policy_compliance": 0.9,
+       "security_posture": 0.85,
+       "execution_reliability": 0.8,
+       "outcome_reliability": 0.8,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9,
+       "historical_evidence_quality": 0.8,
+       "environment_context_confidence": 0.85
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 2944.53,
+       "decay_factor": 0.9767,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794671278.8057382
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-14T15:47:58.809412+00:00",
+      "authorization_capability_id": "cap-5c3e82a81fbd4235",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-bed1b59a11eb444a",
+      "causal_parent_commitment": "0a5a8654a0178fc09f1ef84752a84b5e04a41f3dd8b3c50b72f3df464de8f802",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8138,
+       "authority_confidence": 0.8138,
+       "intent_integrity": 0.8638,
+       "behavioral_consistency": 0.8439,
+       "policy_compliance": 0.9138,
+       "security_posture": 0.8439,
+       "execution_reliability": 0.8138,
+       "outcome_reliability": 0.8138,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9138,
+       "historical_evidence_quality": 0.8138,
+       "environment_context_confidence": 0.8439
+      },
+      "trust_delta": 0.008,
+      "trust_transition_explanation": {
+       "score_before": 85.4,
+       "score_after": 86.2,
+       "delta": 0.008,
+       "bounded_delta": 0.008,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0138",
+        "Dimension 'authority_confidence' improved by +0.0138",
+        "Dimension 'intent_integrity' improved by +0.0138",
+        "Dimension 'policy_compliance' improved by +0.0138",
+        "Dimension 'execution_reliability' improved by +0.0138",
+        "Dimension 'outcome_reliability' improved by +0.0138",
+        "Dimension 'delegation_integrity' improved by +0.0138",
+        "Dimension 'historical_evidence_quality' improved by +0.0138"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0138,
+        "authority_confidence": 0.0138,
+        "intent_integrity": 0.0138,
+        "behavioral_consistency": -0.0061,
+        "policy_compliance": 0.0138,
+        "security_posture": -0.0061,
+        "execution_reliability": 0.0138,
+        "outcome_reliability": 0.0138,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0138,
+        "historical_evidence_quality": 0.0138,
+        "environment_context_confidence": -0.0061
+       },
+       "counter_evidence": [
+        "Dimension 'behavioral_consistency' degraded by -0.0061",
+        "Dimension 'security_posture' degraded by -0.0061",
+        "Dimension 'environment_context_confidence' degraded by -0.0061"
+       ],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0a5a8654a0178fc09f1ef84752a84b5e04a41f3dd8b3c50b72f3df464de8f802",
+     "commitment": "c76a31c1c8111250fb58d489b0121dde911a4a8c55bc0c910c90934997f19a8d",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "iQdp9Mq8HHNtNBZXXOUWqLr27lOuwnpzjXDVAekZ5GPNWADiEHiR+1YitkyYvNMQN2dJLlR6p2loRPZQjAzoAw==",
+      "attested_at": "2026-11-14T15:47:58.810069+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-5c3e82a81fbd4235",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+     "trajectory_tip_commitment": "0a5a8654a0178fc09f1ef84752a84b5e04a41f3dd8b3c50b72f3df464de8f802",
+     "decision": "ALLOW",
+     "issued_at": 1794671278.8057382,
+     "expires_at": 1794671323.8057382,
+     "nonce": "2be419a9479a4b73b2a4709cccf96818",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "wyWD7HzE+QpA4bgBj6N4SWEKivk83BEO9Dzmi8hz+7oWPFaaQ7vUk5EeJ46fLBZXalSBjGLhuWaKblt52H50BQ=="
+    }
+   },
+   "proof_ref": "4bd9072b872be7e00fc38e903e41fe562c2508db6fa06b4c4db4dd79e571572b",
+   "prev": "0a7b6f423ffe7df1d377a4a3d54f8a243d8d76591af250809eea277089b8eb78",
+   "hash": "1387424be3788a0c08e060274d9aeb4c0bdf44ac847edbd99055591bf78a1f45"
+  },
+  {
+   "seq": 8,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "26679979-6b5e-436a-84af-a2a6cea75a29",
+   "server_ts": "1794685047.876",
+   "server_at": "2026-11-14T19:37:27Z",
+   "client_at": "2026-11-14T19:36:29.256Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-14",
+    "started_at": "2026-11-14T14:58:54Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-53045a4fd98c461c",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-14T19:38:12Z",
+    "evidence_id": "evi-ctx-bf45418055ed4d2b",
+    "commitment": "0ef850430fac24be117b92f93d694a5a3d5cd0cf76d22a21014ab6373540ba3b",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-bf45418055ed4d2b",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session 26679979-6b5e-436a-84af-a2a6cea75a29; metrics {}",
+      "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794685047.883521,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1586,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8138,
+       "authority_confidence": 0.8138,
+       "intent_integrity": 0.8638,
+       "behavioral_consistency": 0.8439,
+       "policy_compliance": 0.9138,
+       "security_posture": 0.8439,
+       "execution_reliability": 0.8138,
+       "outcome_reliability": 0.8138,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9138,
+       "historical_evidence_quality": 0.8138,
+       "environment_context_confidence": 0.8439
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 13769.08,
+       "decay_factor": 0.8954,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794685047.883521
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-14T19:37:27.885815+00:00",
+      "authorization_capability_id": "cap-53045a4fd98c461c",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-bf45418055ed4d2b",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8274,
+       "authority_confidence": 0.8274,
+       "intent_integrity": 0.8774,
+       "behavioral_consistency": 0.7692,
+       "policy_compliance": 0.9274,
+       "security_posture": 0.7692,
+       "execution_reliability": 0.8274,
+       "outcome_reliability": 0.8274,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9274,
+       "historical_evidence_quality": 0.8274,
+       "environment_context_confidence": 0.7692
+      },
+      "trust_delta": -0.0071,
+      "trust_transition_explanation": {
+       "score_before": 86.2,
+       "score_after": 85.49,
+       "delta": -0.0071,
+       "bounded_delta": -0.0071,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0136",
+        "Dimension 'authority_confidence' improved by +0.0136",
+        "Dimension 'intent_integrity' improved by +0.0136",
+        "Dimension 'policy_compliance' improved by +0.0136",
+        "Dimension 'execution_reliability' improved by +0.0136",
+        "Dimension 'outcome_reliability' improved by +0.0136",
+        "Dimension 'delegation_integrity' improved by +0.0136",
+        "Dimension 'historical_evidence_quality' improved by +0.0136"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0136,
+        "authority_confidence": 0.0136,
+        "intent_integrity": 0.0136,
+        "behavioral_consistency": -0.0747,
+        "policy_compliance": 0.0136,
+        "security_posture": -0.0747,
+        "execution_reliability": 0.0136,
+        "outcome_reliability": 0.0136,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0136,
+        "historical_evidence_quality": 0.0136,
+        "environment_context_confidence": -0.0747
+       },
+       "counter_evidence": [
+        "Dimension 'behavioral_consistency' degraded by -0.0747",
+        "Dimension 'security_posture' degraded by -0.0747",
+        "Dimension 'environment_context_confidence' degraded by -0.0747"
+       ],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "0ef850430fac24be117b92f93d694a5a3d5cd0cf76d22a21014ab6373540ba3b",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "namjxBN+KdULp6kEfTEQyeloBUfRl2tnw5Znw5qBCg63MctRRt3iBg3kAMeXbqkckW9Z+SFRDVapU6anfhJmDQ==",
+      "attested_at": "2026-11-14T19:37:27.886379+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-53045a4fd98c461c",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1794685047.883521,
+     "expires_at": 1794685092.883521,
+     "nonce": "68958f4579d74fcb9a10c3dad9c57573",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "3Kbjd1ZfDauLetWFViOMGPF8scqU6nasmDWmauCff3IRYq6CgQuVlQlp7xfBEKi1nKD2f63/VWJu/cRz9lH0DA=="
+    }
+   },
+   "proof_ref": "74583cbf2a88dac61f9dcb810da711799de962243227bd278b74d76b4ed1342f",
+   "prev": "1387424be3788a0c08e060274d9aeb4c0bdf44ac847edbd99055591bf78a1f45",
+   "hash": "9b0d6f7f9e17c216f615f6aa843db4997d7271064ddef52a208ccbd79c57a1ca"
+  },
+  {
+   "seq": 9,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "26679979-6b5e-436a-84af-a2a6cea75a29",
+   "server_ts": "1794705328.554",
+   "server_at": "2026-11-15T01:15:28Z",
+   "client_at": "2026-11-15T01:15:25.564Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-14",
+    "started_at": "2026-11-14T14:58:54Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-267eef00907d4398",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-15T01:16:13Z",
+    "evidence_id": "evi-ctx-b04d71fce8624811",
+    "commitment": "32f80ec1cfd5847934806730e255e390ec4d5c38c2e503b08f37c8946c6f69b5",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-b04d71fce8624811",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session 26679979-6b5e-436a-84af-a2a6cea75a29; metrics {}",
+      "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794705328.565896,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1606,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8274,
+       "authority_confidence": 0.8274,
+       "intent_integrity": 0.8774,
+       "behavioral_consistency": 0.7692,
+       "policy_compliance": 0.9274,
+       "security_posture": 0.7692,
+       "execution_reliability": 0.8274,
+       "outcome_reliability": 0.8274,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9274,
+       "historical_evidence_quality": 0.8274,
+       "environment_context_confidence": 0.7692
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 20280.68,
+       "decay_factor": 0.8498,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794705328.565896
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-15T01:15:28.570067+00:00",
+      "authorization_capability_id": "cap-267eef00907d4398",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-b04d71fce8624811",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8408,
+       "authority_confidence": 0.8408,
+       "intent_integrity": 0.8908,
+       "behavioral_consistency": 0.6671,
+       "policy_compliance": 0.9408,
+       "security_posture": 0.6671,
+       "execution_reliability": 0.8408,
+       "outcome_reliability": 0.8408,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9408,
+       "historical_evidence_quality": 0.8408,
+       "environment_context_confidence": 0.6671
+      },
+      "trust_delta": -0.0134,
+      "trust_transition_explanation": {
+       "score_before": 85.49,
+       "score_after": 84.15,
+       "delta": -0.0134,
+       "bounded_delta": -0.0134,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0134",
+        "Dimension 'authority_confidence' improved by +0.0134",
+        "Dimension 'intent_integrity' improved by +0.0134",
+        "Dimension 'policy_compliance' improved by +0.0134",
+        "Dimension 'execution_reliability' improved by +0.0134",
+        "Dimension 'outcome_reliability' improved by +0.0134",
+        "Dimension 'delegation_integrity' improved by +0.0134",
+        "Dimension 'historical_evidence_quality' improved by +0.0134"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0134,
+        "authority_confidence": 0.0134,
+        "intent_integrity": 0.0134,
+        "behavioral_consistency": -0.1021,
+        "policy_compliance": 0.0134,
+        "security_posture": -0.1021,
+        "execution_reliability": 0.0134,
+        "outcome_reliability": 0.0134,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0134,
+        "historical_evidence_quality": 0.0134,
+        "environment_context_confidence": -0.1021
+       },
+       "counter_evidence": [
+        "Dimension 'behavioral_consistency' degraded by -0.1021",
+        "Dimension 'security_posture' degraded by -0.1021",
+        "Dimension 'environment_context_confidence' degraded by -0.1021"
+       ],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "32f80ec1cfd5847934806730e255e390ec4d5c38c2e503b08f37c8946c6f69b5",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "UlUHMhzBmB9fRUSR3GPPUosBp9NKnv0rNy/+nqjYDgF+SuViNvGqfY88KmsUqRQVLWwSOvzAMhK0Lx7GRctgCw==",
+      "attested_at": "2026-11-15T01:15:28.570693+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-267eef00907d4398",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1794705328.565896,
+     "expires_at": 1794705373.565896,
+     "nonce": "9f64a1a5cada418f9ba0bc94b4498e53",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "dMQC4oDNWcrZWMRr3rYplIK1iTJ+3YxOkGpfh6/1WTvmzwOaXpWzS5W9ATid+GqBGaNgM+z7YBmvXPTjoS2LBg=="
+    }
+   },
+   "proof_ref": "1763050313ce3b6ef0ef2fb331bde58de228cb49f2841c55eb120cf538bc854e",
+   "prev": "9b0d6f7f9e17c216f615f6aa843db4997d7271064ddef52a208ccbd79c57a1ca",
+   "hash": "938989cf283b924275b03cbbf69d11c798849ad2d52172b93184cdbd35c2d51b"
+  },
+  {
+   "seq": 10,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "26679979-6b5e-436a-84af-a2a6cea75a29",
+   "server_ts": "1794743090.716",
+   "server_at": "2026-11-15T11:44:50Z",
+   "client_at": "2026-11-15T11:44:48.795Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-15",
+    "started_at": "2026-11-14T14:58:54Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-289c99121a6e4122",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-15T11:45:35Z",
+    "evidence_id": "evi-ctx-d88c46a0f8bf43bd",
+    "commitment": "672fcd0db252b91cd8323b1beda2f78bc0aea32e995750e02c3619a6f7d82d76",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-d88c46a0f8bf43bd",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session 26679979-6b5e-436a-84af-a2a6cea75a29; metrics {}",
+      "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 1,
+      "action": "operator.shift",
+      "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794743090.733333,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1644,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8408,
+       "authority_confidence": 0.8408,
+       "intent_integrity": 0.8908,
+       "behavioral_consistency": 0.6671,
+       "policy_compliance": 0.9408,
+       "security_posture": 0.6671,
+       "execution_reliability": 0.8408,
+       "outcome_reliability": 0.8408,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9408,
+       "historical_evidence_quality": 0.8408,
+       "environment_context_confidence": 0.6671
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 37762.17,
+       "decay_factor": 0.7386,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794743090.733333
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-15T11:44:50.736927+00:00",
+      "authorization_capability_id": "cap-289c99121a6e4122",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-d88c46a0f8bf43bd",
+      "causal_parent_commitment": "f5e1873770d71c88f8b0c334d118b2bc5d3088c7921c52b892c41f3338a1b57a",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.854,
+       "authority_confidence": 0.854,
+       "intent_integrity": 0.904,
+       "behavioral_consistency": 0.506,
+       "policy_compliance": 0.954,
+       "security_posture": 0.506,
+       "execution_reliability": 0.854,
+       "outcome_reliability": 0.854,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.954,
+       "historical_evidence_quality": 0.854,
+       "environment_context_confidence": 0.506
+      },
+      "trust_delta": -0.0265,
+      "trust_transition_explanation": {
+       "score_before": 84.15,
+       "score_after": 81.5,
+       "delta": -0.0265,
+       "bounded_delta": -0.0265,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0132",
+        "Dimension 'authority_confidence' improved by +0.0132",
+        "Dimension 'intent_integrity' improved by +0.0132",
+        "Dimension 'policy_compliance' improved by +0.0132",
+        "Dimension 'execution_reliability' improved by +0.0132",
+        "Dimension 'outcome_reliability' improved by +0.0132",
+        "Dimension 'delegation_integrity' improved by +0.0132",
+        "Dimension 'historical_evidence_quality' improved by +0.0132"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0132,
+        "authority_confidence": 0.0132,
+        "intent_integrity": 0.0132,
+        "behavioral_consistency": -0.1611,
+        "policy_compliance": 0.0132,
+        "security_posture": -0.1611,
+        "execution_reliability": 0.0132,
+        "outcome_reliability": 0.0132,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0132,
+        "historical_evidence_quality": 0.0132,
+        "environment_context_confidence": -0.1611
+       },
+       "counter_evidence": [
+        "Dimension 'behavioral_consistency' degraded by -0.1611",
+        "Dimension 'security_posture' degraded by -0.1611",
+        "Dimension 'environment_context_confidence' degraded by -0.1611"
+       ],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "f5e1873770d71c88f8b0c334d118b2bc5d3088c7921c52b892c41f3338a1b57a",
+     "commitment": "672fcd0db252b91cd8323b1beda2f78bc0aea32e995750e02c3619a6f7d82d76",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "6fMfrqO7zAD4JZLrwjrvZhCXDIvlE4rZg88W3+KROqQiZ38dJOlPUPX60e8o3l/FAA6wP6ItSr0Vori7wxVDAA==",
+      "attested_at": "2026-11-15T11:44:50.737625+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-289c99121a6e4122",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+     "trajectory_tip_commitment": "f5e1873770d71c88f8b0c334d118b2bc5d3088c7921c52b892c41f3338a1b57a",
+     "decision": "ALLOW",
+     "issued_at": 1794743090.733333,
+     "expires_at": 1794743135.733333,
+     "nonce": "32595a60f83648b8b82ea7d0f139209f",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "ujIUKEevp4CHohx5RTFcmPGxKL3P6mg3oQR5oAgjyWKupsitpsMvHaHCcvmj7l6Ophk8bUDVotpZ41UdxdFbAg=="
+    }
+   },
+   "proof_ref": "282eeeb4f15c068b644499c282089b901ee626cc6eb4dd6370b917de544d32dc",
+   "prev": "938989cf283b924275b03cbbf69d11c798849ad2d52172b93184cdbd35c2d51b",
+   "hash": "958aad8f72080e672a95333ae3b3ad45ebfb0cd6df4c70d27fc11c63dca540d7"
+  },
+  {
+   "seq": 11,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "26679979-6b5e-436a-84af-a2a6cea75a29",
+   "server_ts": "1794770658.879",
+   "server_at": "2026-11-15T19:24:18Z",
+   "client_at": "2026-11-15T19:24:16.258Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-15",
+    "started_at": "2026-11-14T14:58:54Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-116125362f2146a5",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-15T19:25:03Z",
+    "evidence_id": "evi-ctx-174aa80adecb4dcf",
+    "commitment": "901f39c3b7f79b84f8ec0abc22f598dce1cd829f5df18373b682a177f16931a0",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-174aa80adecb4dcf",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session 26679979-6b5e-436a-84af-a2a6cea75a29; metrics {}",
+      "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794770658.8928623,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1718,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.854,
+       "authority_confidence": 0.854,
+       "intent_integrity": 0.904,
+       "behavioral_consistency": 0.506,
+       "policy_compliance": 0.954,
+       "security_posture": 0.506,
+       "execution_reliability": 0.854,
+       "outcome_reliability": 0.854,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.954,
+       "historical_evidence_quality": 0.854,
+       "environment_context_confidence": 0.506
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 27568.16,
+       "decay_factor": 0.8016,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794770658.8928623
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-15T19:24:18.896553+00:00",
+      "authorization_capability_id": "cap-116125362f2146a5",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-174aa80adecb4dcf",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8671,
+       "authority_confidence": 0.8671,
+       "intent_integrity": 0.9171,
+       "behavioral_consistency": 0.4187,
+       "policy_compliance": 0.9671,
+       "security_posture": 0.4187,
+       "execution_reliability": 0.8671,
+       "outcome_reliability": 0.8671,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9671,
+       "historical_evidence_quality": 0.8671,
+       "environment_context_confidence": 0.4187
+      },
+      "trust_delta": -0.0103,
+      "trust_transition_explanation": {
+       "score_before": 81.5,
+       "score_after": 80.47,
+       "delta": -0.0103,
+       "bounded_delta": -0.0103,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0131",
+        "Dimension 'authority_confidence' improved by +0.0131",
+        "Dimension 'intent_integrity' improved by +0.0131",
+        "Dimension 'policy_compliance' improved by +0.0131",
+        "Dimension 'execution_reliability' improved by +0.0131",
+        "Dimension 'outcome_reliability' improved by +0.0131",
+        "Dimension 'delegation_integrity' improved by +0.0131",
+        "Dimension 'historical_evidence_quality' improved by +0.0131"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0131,
+        "authority_confidence": 0.0131,
+        "intent_integrity": 0.0131,
+        "behavioral_consistency": -0.0873,
+        "policy_compliance": 0.0131,
+        "security_posture": -0.0873,
+        "execution_reliability": 0.0131,
+        "outcome_reliability": 0.0131,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0131,
+        "historical_evidence_quality": 0.0131,
+        "environment_context_confidence": -0.0873
+       },
+       "counter_evidence": [
+        "Dimension 'behavioral_consistency' degraded by -0.0873",
+        "Dimension 'security_posture' degraded by -0.0873",
+        "Dimension 'environment_context_confidence' degraded by -0.0873"
+       ],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "901f39c3b7f79b84f8ec0abc22f598dce1cd829f5df18373b682a177f16931a0",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "kjYFp1DNJQugJsm2ruE541pJetxuJIaqFmnK4CwvbX5Xr/7SaGNyEd/8PigZGs1vI9wHtu0xubSAW+fw6gU8Cw==",
+      "attested_at": "2026-11-15T19:24:18.897270+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-116125362f2146a5",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "2d90c8e2ccba3dc7998419cc98bef99496247e170d5ea78cd094b3d05f8346fd",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "fe37a736317cea4e6c45f83ffdde7b070f48588f7f0caa856da9644cdd8449e1",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1794770658.8928623,
+     "expires_at": 1794770703.8928623,
+     "nonce": "fd5cbf7461e147b2b2438a393d8ecf62",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "2ZF8v3ltUY+QMNp7DyGMKCtNL6+7vFYCadp++yEZdOu1qGmaqP05Eeavyf9OwOKV4vY54F3/UtlCjJF36KtyBg=="
+    }
+   },
+   "proof_ref": "6cfa79fa508355496d830982ea9967b793a3bf81942e394a5685741a8e45956a",
+   "prev": "958aad8f72080e672a95333ae3b3ad45ebfb0cd6df4c70d27fc11c63dca540d7",
+   "hash": "f4f55075e0a5851067c749777b748a50816801fdd7a34f93323c58f54d100e82"
+  },
+  {
+   "seq": 12,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "clock_in",
+   "session_id": "c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2",
+   "server_ts": "1794846163.874",
+   "server_at": "2026-11-16T16:22:43Z",
+   "client_at": "2026-11-16T16:22:43.252Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-16",
+    "started_at": "2026-11-16T16:22:43Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-64f33e5493ee47f7",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-16T16:23:28Z",
+    "evidence_id": "evi-ctx-902720e2c9fd4873",
+    "commitment": "b3c4cc279240ae801d41190a1b3ac31d206592dd8683fd86c35374ed0ab897af",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-902720e2c9fd4873",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event clock_in in session c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2; metrics {}",
+      "intent_hash": "7a3492e137688105fbd81591bbdf31ffb8a114323ac56791f401d26b1b524df5",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "6f9296ae8c13526e0ffde7abbdf94bbc606d1bf3e3f75124365586b06ee4fda6",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794846163.929489,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1747,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8671,
+       "authority_confidence": 0.8671,
+       "intent_integrity": 0.9171,
+       "behavioral_consistency": 0.4187,
+       "policy_compliance": 0.9671,
+       "security_posture": 0.4187,
+       "execution_reliability": 0.8671,
+       "outcome_reliability": 0.8671,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9671,
+       "historical_evidence_quality": 0.8671,
+       "environment_context_confidence": 0.4187
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 75505.04,
+       "decay_factor": 0.5457,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794846163.929489
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-16T16:22:43.932210+00:00",
+      "authorization_capability_id": "cap-64f33e5493ee47f7",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-902720e2c9fd4873",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.88,
+       "authority_confidence": 0.88,
+       "intent_integrity": 0.93,
+       "behavioral_consistency": 0.2414,
+       "policy_compliance": 0.98,
+       "security_posture": 0.2414,
+       "execution_reliability": 0.88,
+       "outcome_reliability": 0.88,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.98,
+       "historical_evidence_quality": 0.88,
+       "environment_context_confidence": 0.2414
+      },
+      "trust_delta": -0.0302,
+      "trust_transition_explanation": {
+       "score_before": 80.47,
+       "score_after": 77.45,
+       "delta": -0.0302,
+       "bounded_delta": -0.0302,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0129",
+        "Dimension 'authority_confidence' improved by +0.0129",
+        "Dimension 'intent_integrity' improved by +0.0129",
+        "Dimension 'policy_compliance' improved by +0.0129",
+        "Dimension 'execution_reliability' improved by +0.0129",
+        "Dimension 'outcome_reliability' improved by +0.0129",
+        "Dimension 'delegation_integrity' improved by +0.0129",
+        "Dimension 'historical_evidence_quality' improved by +0.0129"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0129,
+        "authority_confidence": 0.0129,
+        "intent_integrity": 0.0129,
+        "behavioral_consistency": -0.1773,
+        "policy_compliance": 0.0129,
+        "security_posture": -0.1773,
+        "execution_reliability": 0.0129,
+        "outcome_reliability": 0.0129,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0129,
+        "historical_evidence_quality": 0.0129,
+        "environment_context_confidence": -0.1773
+       },
+       "counter_evidence": [
+        "Dimension 'behavioral_consistency' degraded by -0.1773",
+        "Dimension 'security_posture' degraded by -0.1773",
+        "Dimension 'environment_context_confidence' degraded by -0.1773"
+       ],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "b3c4cc279240ae801d41190a1b3ac31d206592dd8683fd86c35374ed0ab897af",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "4WzVVpzUhX205laix484qku1uTO/lH3VGMa13ra8ZTjpR/d2C2xcAzCyu3L3odnMPlUbQy17/RivBysGfKgeAw==",
+      "attested_at": "2026-11-16T16:22:43.932909+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-64f33e5493ee47f7",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "6f9296ae8c13526e0ffde7abbdf94bbc606d1bf3e3f75124365586b06ee4fda6",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "7a3492e137688105fbd81591bbdf31ffb8a114323ac56791f401d26b1b524df5",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1794846163.929489,
+     "expires_at": 1794846208.929489,
+     "nonce": "d1af582d77734d30a0878954f9e0813d",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "HgjrDq/pniksru2wbGAH9JdXvpHqOQ+4V6/VtTughBh4CtsmABtutVpPNqHkHDXJ6o43nLN9BzWJ0SdXZdOqBw=="
+    }
+   },
+   "proof_ref": "9d7bfe7a3666ff44264ffdf3c53320f0d5fee6aefa9dcc03e9a7edcaf30e6ce9",
+   "prev": "f4f55075e0a5851067c749777b748a50816801fdd7a34f93323c58f54d100e82",
+   "hash": "98779ce46a7853e14881a1ab324756fa432e199694523e6421862fa5e5416623"
+  },
+  {
+   "seq": 13,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2",
+   "server_ts": "1794847799.747",
+   "server_at": "2026-11-16T16:49:59Z",
+   "client_at": "2026-11-16T16:49:57.833Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-16",
+    "started_at": "2026-11-16T16:22:43Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-c42e0aaedb634863",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-16T16:50:44Z",
+    "evidence_id": "evi-ctx-97818dc36da4475f",
+    "commitment": "158681bb187f9e698c55b3842850f860609a9e5b3bb07e997ae15c60dbe90f07",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-97818dc36da4475f",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2; metrics {}",
+      "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 1,
+      "action": "operator.shift",
+      "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794847799.7494419,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1831,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.88,
+       "authority_confidence": 0.88,
+       "intent_integrity": 0.93,
+       "behavioral_consistency": 0.2414,
+       "policy_compliance": 0.98,
+       "security_posture": 0.2414,
+       "execution_reliability": 0.88,
+       "outcome_reliability": 0.88,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.98,
+       "historical_evidence_quality": 0.88,
+       "environment_context_confidence": 0.2414
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 1635.82,
+       "decay_factor": 0.987,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794847799.7494419
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-16T16:49:59.752929+00:00",
+      "authorization_capability_id": "cap-c42e0aaedb634863",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-97818dc36da4475f",
+      "causal_parent_commitment": "cfd6168eaf263a90c12f849298aeed7d55992557abfb777b6a069b225adfda69",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.8928,
+       "authority_confidence": 0.8928,
+       "intent_integrity": 0.9428,
+       "behavioral_consistency": 0.251,
+       "policy_compliance": 0.9928,
+       "security_posture": 0.251,
+       "execution_reliability": 0.8928,
+       "outcome_reliability": 0.8928,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9928,
+       "historical_evidence_quality": 0.8928,
+       "environment_context_confidence": 0.251
+      },
+      "trust_delta": 0.0108,
+      "trust_transition_explanation": {
+       "score_before": 77.45,
+       "score_after": 78.53,
+       "delta": 0.0108,
+       "bounded_delta": 0.0108,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0128",
+        "Dimension 'authority_confidence' improved by +0.0128",
+        "Dimension 'intent_integrity' improved by +0.0128",
+        "Dimension 'behavioral_consistency' improved by +0.0096",
+        "Dimension 'policy_compliance' improved by +0.0128",
+        "Dimension 'security_posture' improved by +0.0096",
+        "Dimension 'execution_reliability' improved by +0.0128",
+        "Dimension 'outcome_reliability' improved by +0.0128",
+        "Dimension 'delegation_integrity' improved by +0.0128",
+        "Dimension 'historical_evidence_quality' improved by +0.0128",
+        "Dimension 'environment_context_confidence' improved by +0.0096"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0128,
+        "authority_confidence": 0.0128,
+        "intent_integrity": 0.0128,
+        "behavioral_consistency": 0.0096,
+        "policy_compliance": 0.0128,
+        "security_posture": 0.0096,
+        "execution_reliability": 0.0128,
+        "outcome_reliability": 0.0128,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0128,
+        "historical_evidence_quality": 0.0128,
+        "environment_context_confidence": 0.0096
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "cfd6168eaf263a90c12f849298aeed7d55992557abfb777b6a069b225adfda69",
+     "commitment": "158681bb187f9e698c55b3842850f860609a9e5b3bb07e997ae15c60dbe90f07",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "/LeMSN5lSGj3Ia4YUkAxlFR2xjL+52lwxcvmRVtgzVXVBKzymE842lFkIun3X6EUQTrBwpE+croJJgHYdgx8DA==",
+      "attested_at": "2026-11-16T16:49:59.753538+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-c42e0aaedb634863",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+     "trajectory_tip_commitment": "cfd6168eaf263a90c12f849298aeed7d55992557abfb777b6a069b225adfda69",
+     "decision": "ALLOW",
+     "issued_at": 1794847799.7494419,
+     "expires_at": 1794847844.7494419,
+     "nonce": "998e2cf47ce240279a76e9048fd87a14",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "ecLtSyQ1s98N3ILN1ffZG+u12EnxAcyN/YP2BBhzBPXjYnfPWkvdPvewKCkTtw5J/gTGt8QFJVDnUiiHcmsKCg=="
+    }
+   },
+   "proof_ref": "a64fc583c42db5d99bd73df11fd9338c7724d40c614fd63f3a42fca7d31b808f",
+   "prev": "98779ce46a7853e14881a1ab324756fa432e199694523e6421862fa5e5416623",
+   "hash": "5740148175a6e6d3a7eab39f3fa00dd7d5cd04eaa257cbdd0f307de769f98b47"
+  },
+  {
+   "seq": 14,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2",
+   "server_ts": "1794886439.310",
+   "server_at": "2026-11-17T03:33:59Z",
+   "client_at": "2026-11-17T03:33:56.569Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-16",
+    "started_at": "2026-11-16T16:22:43Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-ddce222a4e004f60",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-17T03:34:44Z",
+    "evidence_id": "evi-ctx-3debac9a22764a0b",
+    "commitment": "1a01a5eb71dcf9e28e2290ba030e46b18c57fba7abe88b10385b13d20287d931",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-3debac9a22764a0b",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2; metrics {}",
+      "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794886439.3211532,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1801,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.8928,
+       "authority_confidence": 0.8928,
+       "intent_integrity": 0.9428,
+       "behavioral_consistency": 0.251,
+       "policy_compliance": 0.9928,
+       "security_posture": 0.251,
+       "execution_reliability": 0.8928,
+       "outcome_reliability": 0.8928,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 0.9928,
+       "historical_evidence_quality": 0.8928,
+       "environment_context_confidence": 0.251
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 38639.57,
+       "decay_factor": 0.7335,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794886439.3211532
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-17T03:33:59.325331+00:00",
+      "authorization_capability_id": "cap-ddce222a4e004f60",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-3debac9a22764a0b",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.9054,
+       "authority_confidence": 0.9054,
+       "intent_integrity": 0.9554,
+       "behavioral_consistency": 0.2126,
+       "policy_compliance": 1.0,
+       "security_posture": 0.2126,
+       "execution_reliability": 0.9054,
+       "outcome_reliability": 0.9054,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 1.0,
+       "historical_evidence_quality": 0.9054,
+       "environment_context_confidence": 0.2126
+      },
+      "trust_delta": -0.0008,
+      "trust_transition_explanation": {
+       "score_before": 78.53,
+       "score_after": 78.45,
+       "delta": -0.0008,
+       "bounded_delta": -0.0008,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0126",
+        "Dimension 'authority_confidence' improved by +0.0126",
+        "Dimension 'intent_integrity' improved by +0.0126",
+        "Dimension 'policy_compliance' improved by +0.0072",
+        "Dimension 'execution_reliability' improved by +0.0126",
+        "Dimension 'outcome_reliability' improved by +0.0126",
+        "Dimension 'delegation_integrity' improved by +0.0072",
+        "Dimension 'historical_evidence_quality' improved by +0.0126"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0126,
+        "authority_confidence": 0.0126,
+        "intent_integrity": 0.0126,
+        "behavioral_consistency": -0.0384,
+        "policy_compliance": 0.0072,
+        "security_posture": -0.0384,
+        "execution_reliability": 0.0126,
+        "outcome_reliability": 0.0126,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0072,
+        "historical_evidence_quality": 0.0126,
+        "environment_context_confidence": -0.0384
+       },
+       "counter_evidence": [
+        "Dimension 'behavioral_consistency' degraded by -0.0384",
+        "Dimension 'security_posture' degraded by -0.0384",
+        "Dimension 'environment_context_confidence' degraded by -0.0384"
+       ],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "1a01a5eb71dcf9e28e2290ba030e46b18c57fba7abe88b10385b13d20287d931",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "6U3wloVA89THbrqSYwW0eHUA+fEhBAEynitu9xqMS+310oaGhS2s5ObHXBbKKy3gzVoNWWpxMdYo0u9u9j21AA==",
+      "attested_at": "2026-11-17T03:33:59.326193+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-ddce222a4e004f60",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1794886439.3211532,
+     "expires_at": 1794886484.3211532,
+     "nonce": "d76e627e045d44ec9e47956c97e4b82f",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "oXPQWVBQda6qNLi1ISL8FC7DQ5co5Qhb7gK3UZnG4Fla3OlKlVjaIrqcP5yOuzmYVdreKfBkqAkOJHAscvCjAw=="
+    }
+   },
+   "proof_ref": "95ea879c03968d9c87903e565486978e82fa78b16304999a97ec43fa4ada8cb6",
+   "prev": "5740148175a6e6d3a7eab39f3fa00dd7d5cd04eaa257cbdd0f307de769f98b47",
+   "hash": "b8bafe6aea2c959ca46f5ca470dc4370431a6f9e87539a3d0d66b73ff5919d49"
+  },
+  {
+   "seq": 15,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2",
+   "server_ts": "1794970124.090",
+   "server_at": "2026-11-18T02:48:44Z",
+   "client_at": "2026-11-18T02:48:41.150Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-17",
+    "started_at": "2026-11-16T16:22:43Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-efd16cc2d3764d4a",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-18T02:49:29Z",
+    "evidence_id": "evi-ctx-b14f316e96ee483c",
+    "commitment": "da286b2f2b0ad0610a7efce33ad80b941c580490049bcfbc1dbac778f5f64194",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-b14f316e96ee483c",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2; metrics {}",
+      "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 0,
+      "action": "operator.shift",
+      "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794970124.3448026,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1803,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.9054,
+       "authority_confidence": 0.9054,
+       "intent_integrity": 0.9554,
+       "behavioral_consistency": 0.2126,
+       "policy_compliance": 1.0,
+       "security_posture": 0.2126,
+       "execution_reliability": 0.9054,
+       "outcome_reliability": 0.9054,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 1.0,
+       "historical_evidence_quality": 0.9054,
+       "environment_context_confidence": 0.2126
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 83685.02,
+       "decay_factor": 0.511,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794970124.3448026
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-18T02:48:44.348247+00:00",
+      "authorization_capability_id": "cap-efd16cc2d3764d4a",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-b14f316e96ee483c",
+      "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.9179,
+       "authority_confidence": 0.9179,
+       "intent_integrity": 0.9679,
+       "behavioral_consistency": 0.2125,
+       "policy_compliance": 1.0,
+       "security_posture": 0.2125,
+       "execution_reliability": 0.9179,
+       "outcome_reliability": 0.9179,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 1.0,
+       "historical_evidence_quality": 0.9179,
+       "environment_context_confidence": 0.2125
+      },
+      "trust_delta": 0.0062,
+      "trust_transition_explanation": {
+       "score_before": 78.45,
+       "score_after": 79.07,
+       "delta": 0.0062,
+       "bounded_delta": 0.0062,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0125",
+        "Dimension 'authority_confidence' improved by +0.0125",
+        "Dimension 'intent_integrity' improved by +0.0125",
+        "Dimension 'execution_reliability' improved by +0.0125",
+        "Dimension 'outcome_reliability' improved by +0.0125",
+        "Dimension 'historical_evidence_quality' improved by +0.0125"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0125,
+        "authority_confidence": 0.0125,
+        "intent_integrity": 0.0125,
+        "behavioral_consistency": -0.0001,
+        "policy_compliance": 0.0,
+        "security_posture": -0.0001,
+        "execution_reliability": 0.0125,
+        "outcome_reliability": 0.0125,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0,
+        "historical_evidence_quality": 0.0125,
+        "environment_context_confidence": -0.0001
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "commitment": "da286b2f2b0ad0610a7efce33ad80b941c580490049bcfbc1dbac778f5f64194",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "ADguuei4edUkxepnovf1HTxALnQV4uU0AcXjfqiWqtLD7W1m7GUzkLVPC0MMt9x8y3vFe2MlTgMTh4ECMqvNBw==",
+      "attested_at": "2026-11-18T02:48:44.348894+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-efd16cc2d3764d4a",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+     "trajectory_tip_commitment": "0000000000000000000000000000000000000000000000000000000000000000",
+     "decision": "ALLOW",
+     "issued_at": 1794970124.3448026,
+     "expires_at": 1794970169.3448026,
+     "nonce": "1e4f38233bd6454499766a98ce217dd9",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "wSgS+dcGgrzNSnoYLrofnv3aDnJRVqfZQHdpuO/5HQOWc1O5yAI0X1B7iyaJNI4Vd+rNdIWCUfG8JVQU+4/lDQ=="
+    }
+   },
+   "proof_ref": "8f9493fbc3828ad45aab69c3d39eff5b6411e88e8c6b9c402e035781144eb59a",
+   "prev": "b8bafe6aea2c959ca46f5ca470dc4370431a6f9e87539a3d0d66b73ff5919d49",
+   "hash": "679ebe8a52a6f4ec34e14ff22ab21ff87505e99109ef918c5ad43c558bc89c71"
+  },
+  {
+   "seq": 16,
+   "operator": "Vicente Noriega",
+   "tenant": "firme-ai-corporation",
+   "event": "heartbeat",
+   "session_id": "c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2",
+   "server_ts": "1794972001.183",
+   "server_at": "2026-11-18T03:20:01Z",
+   "client_at": "2026-11-18T03:19:59.004Z",
+   "metrics": {},
+   "note": "",
+   "shift": {
+    "day": "2026-11-17",
+    "started_at": "2026-11-16T16:22:43Z",
+    "duration_seconds": 0,
+    "duration_hours": "0.000"
+   },
+   "kernel": {
+    "decision": "ALLOW",
+    "capability_token": "cap-997e2de03e164055",
+    "capability_scope": [
+     "operator.shift"
+    ],
+    "capability_expires": "2026-11-18T03:20:46Z",
+    "evidence_id": "evi-ctx-654efb60a6c249c1",
+    "commitment": "d7ab101c7d7e77cb82f1a556a2d1783467ecb9d8d761be0b53e65315f2c3f3d2",
+    "attestation": "VALID",
+    "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY="
+   },
+   "proof": {
+    "context": {
+     "canonical_payload": {
+      "context_id": "ctx-654efb60a6c249c1",
+      "tenant_id": "firme-ai-corporation",
+      "principal": "operator-vicente-noriega",
+      "actor_identity": {
+       "principal": "operator-vicente-noriega",
+       "tenant_id": "firme-ai-corporation",
+       "status": "VALIDATED",
+       "key_id": "vKC6Ot11Te1T/RIc",
+       "independently_verified": false,
+       "verification_detail": "fallback_to_caller_claim:identity_not_registered_in_identity_engine"
+      },
+      "authority_context": {
+       "authority_scope": [
+        "operator.shift"
+       ],
+       "has_authority": true,
+       "privileged_role": false,
+       "role": "operator.shift",
+       "dual_custody_verified": true,
+       "dual_custody_detail": "not_applicable_action_not_dual_custody_gated"
+      },
+      "delegation_chain": [
+       {
+        "level": 0,
+        "scope": [
+         "operator.shift"
+        ]
+       }
+      ],
+      "intent": "Operator Vicente Noriega event heartbeat in session c0dd2a70-6bf4-4a92-9cdd-75efe07aacd2; metrics {}",
+      "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+      "security_context_envelope": {
+       "identity_verified": true,
+       "authority_verified": true
+      },
+      "trajectory_id": "traj-firme-ai-corporation-operator-vicente-noriega",
+      "trajectory_sequence": 1,
+      "action": "operator.shift",
+      "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+      "resource": "workstation://operator/vicente-noriega",
+      "policy_context": {
+       "policy_version": "v2.0-rego-kernel",
+       "evaluated_at": 1794972001.1852381,
+       "passed": true
+      },
+      "risk_evaluation": {
+       "risk_score": 0.1786,
+       "risk_level": "LOW",
+       "blast_radius": "LOCAL_RESOURCE",
+       "expected_impact": "Low: localized operation on declared resource",
+       "required_verification": "STANDARD",
+       "affected_nodes": 1,
+       "affected_tenants": 1,
+       "is_deterministic": true
+      },
+      "trust_state_before": "PROBATION",
+      "trust_dimensions_before": {
+       "identity_confidence": 0.9179,
+       "authority_confidence": 0.9179,
+       "intent_integrity": 0.9679,
+       "behavioral_consistency": 0.2125,
+       "policy_compliance": 1.0,
+       "security_posture": 0.2125,
+       "execution_reliability": 0.9179,
+       "outcome_reliability": 0.9179,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 1.0,
+       "historical_evidence_quality": 0.9179,
+       "environment_context_confidence": 0.2125
+      },
+      "temporal_trust_factors": {
+       "elapsed_seconds": 1876.84,
+       "decay_factor": 0.9851,
+       "is_fresh": false,
+       "acceleration_clamped": false,
+       "recovery_rate_limited": false,
+       "negative_dominance_applied": false,
+       "timestamp_regression_detected": false,
+       "evaluated_at": 1794972001.1852381
+      },
+      "decision": "ALLOW",
+      "decision_reasons": [],
+      "decision_timestamp": "2026-11-18T03:20:01.188664+00:00",
+      "authorization_capability_id": "cap-997e2de03e164055",
+      "enforcement_boundary": {
+       "status": "ENFORCED_PERMITTED",
+       "intercepted_by": "MCPGate-Kernel-Bridge",
+       "executed": false
+      },
+      "execution_dispatch": {},
+      "consequential_effect": {},
+      "evidence_receipt_id": "evi-ctx-654efb60a6c249c1",
+      "causal_parent_commitment": "3eecdb9b92e65742b39751afa611a74b906125704bd5c31cf55a05f976cfd838",
+      "trust_state_after": "PROBATION",
+      "trust_dimensions_after": {
+       "identity_confidence": 0.9304,
+       "authority_confidence": 0.9304,
+       "intent_integrity": 0.9804,
+       "behavioral_consistency": 0.2218,
+       "policy_compliance": 1.0,
+       "security_posture": 0.2218,
+       "execution_reliability": 0.9304,
+       "outcome_reliability": 0.9304,
+       "trajectory_integrity": 1.0,
+       "delegation_integrity": 1.0,
+       "historical_evidence_quality": 0.9304,
+       "environment_context_confidence": 0.2218
+      },
+      "trust_delta": 0.0083,
+      "trust_transition_explanation": {
+       "score_before": 79.07,
+       "score_after": 79.9,
+       "delta": 0.0083,
+       "bounded_delta": 0.0083,
+       "primary_causes": [
+        "Dimension 'identity_confidence' improved by +0.0125",
+        "Dimension 'authority_confidence' improved by +0.0125",
+        "Dimension 'intent_integrity' improved by +0.0125",
+        "Dimension 'behavioral_consistency' improved by +0.0093",
+        "Dimension 'security_posture' improved by +0.0093",
+        "Dimension 'execution_reliability' improved by +0.0125",
+        "Dimension 'outcome_reliability' improved by +0.0125",
+        "Dimension 'historical_evidence_quality' improved by +0.0125",
+        "Dimension 'environment_context_confidence' improved by +0.0093"
+       ],
+       "evidence_factors": {
+        "identity_confidence": 0.0125,
+        "authority_confidence": 0.0125,
+        "intent_integrity": 0.0125,
+        "behavioral_consistency": 0.0093,
+        "policy_compliance": 0.0,
+        "security_posture": 0.0093,
+        "execution_reliability": 0.0125,
+        "outcome_reliability": 0.0125,
+        "trajectory_integrity": 0.0,
+        "delegation_integrity": 0.0,
+        "historical_evidence_quality": 0.0125,
+        "environment_context_confidence": 0.0093
+       },
+       "counter_evidence": [],
+       "delta_clamped": false,
+       "algorithm_version": "3.0.0-canonical-14d"
+      },
+      "algorithm_version": "3.0.0-canonical-14d"
+     },
+     "causal_parent_commitment": "3eecdb9b92e65742b39751afa611a74b906125704bd5c31cf55a05f976cfd838",
+     "commitment": "d7ab101c7d7e77cb82f1a556a2d1783467ecb9d8d761be0b53e65315f2c3f3d2",
+     "attestation": {
+      "node_id": "cain-workstation-operator",
+      "algorithm": "Ed25519",
+      "key_id": "vKC6Ot11Te1T/RIc",
+      "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+      "signature_b64": "fn4vkIt9PtK75KzejSGHI+SKJMCS7ZvxVhz8Uey2kZ7lP0RcVnSr/a2YQ2/DNDambMtisykhIS2K7IvYKbBpBg==",
+      "attested_at": "2026-11-18T03:20:01.189206+00:00"
+     }
+    },
+    "capability": {
+     "token_id": "cap-997e2de03e164055",
+     "tenant_id": "firme-ai-corporation",
+     "principal": "operator-vicente-noriega",
+     "action": "operator.shift",
+     "action_hash": "e3bf0f80ebbeb00588ac4d2ce3424d3c039e63fb0f3a36c4d83af9dd4d886a9d",
+     "resource": "workstation://operator/vicente-noriega",
+     "intent_hash": "a1b7d24af6fe7081002db53f4ad453cd12ddd293e59aab1249b9fcf6500e9de1",
+     "trajectory_tip_commitment": "3eecdb9b92e65742b39751afa611a74b906125704bd5c31cf55a05f976cfd838",
+     "decision": "ALLOW",
+     "issued_at": 1794972001.1852381,
+     "expires_at": 1794972046.1852381,
+     "nonce": "57109d4113e841efa8bd7d4249475bfd",
+     "node_id": "cain-workstation-operator",
+     "public_key_b64": "vKC6Ot11Te1T/RIcX/DVxpr8fbt0K9cozTo2LfqEDSY=",
+     "model_id": "UNSPECIFIED",
+     "model_version": "UNSPECIFIED",
+     "parent_token_id": null,
+     "parent_digest": null,
+     "delegation_depth": 0,
+     "scope": [],
+     "risk_ceiling": 1.0,
+     "blast_radius_ceiling": 1.0,
+     "budget_ceiling_usd": null,
+     "signature_b64": "OkUrD+cQa+1H5hKZjnC5ERSqdk36wPlLPepS6OlS40gPKD1Tl/54/ubWZSY6qdsdDGVDZgtdzP5/iWRbFxNvBg=="
+    }
+   },
+   "proof_ref": "d0f8f2b759e415af848a37b16a780d4a5e57e1c5365e0b4bf499d485204436a3",
+   "prev": "679ebe8a52a6f4ec34e14ff22ab21ff87505e99109ef918c5ad43c558bc89c71",
+   "hash": "c6065273db4773b600794a00632ce6216571dd715c714d1a856df154033661ce"
+  }
+ ]
+}

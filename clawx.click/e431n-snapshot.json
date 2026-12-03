@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.e431n.snapshot.v1",
+ "evolution": "E431-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:11:11Z",
+ "verdict": "RETRIEVAL_PIPELINE_COMPOSITION_SUPPORTED",
+ "headline": {
+  "trust_split": 0.0,
+  "union_only_split": 0.0,
+  "hash_only_split": 0.0,
+  "union_hash_split": 1.0,
+  "union_hash_same": 1.0,
+  "union_hash_allindex": 0.0,
+  "full_scan_allindex": 1.0,
+  "examined_split": 28.6,
+  "honest_rates": {
+   "trust": 1.0,
+   "union_only": 1.0,
+   "hash_only": 1.0,
+   "union_hash": 1.0,
+   "full_scan": 1.0
+  },
+  "episodes": 1280,
+  "model_calls": 0,
+  "verdict": "RETRIEVAL_PIPELINE_COMPOSITION_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_trust_fails": "SUPPORTED",
+  "H2_union_alone_fails": "SUPPORTED",
+  "H3_hash_alone_fails": "SUPPORTED",
+  "H4_composition": "SUPPORTED",
+  "H5_clean_and_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000606",
+ "seal_number": 606,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "91a5cef7b9cdefae75091f8a50b945d4e598cb19b3f548d5a2c1f1a942cbabec",
+ "bundle": "https://clawx.click/evidence/e431n-retrieval-pipeline-2026-11-27/",
+ "verifier_checks": "26/26",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed retrieval microcosm: 256 records, 16-record buckets, one prefix match.",
+  "Deterministic replicas; not LLM agents. Liars omit (index) or forge (store) by construction.",
+  "The honest index and the honest store are different replicas in 'split'; that is the point.",
+  "If no replica serves the true payload (allindex), union+hash fails and only a full scan helps; no operator can recreate a payload nobody serves.",
+  "Integrity is not authority: the memory never authorizes.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.pwr.snapshot.v1",
+ "study": "PWR-1",
+ "title": "The block budget of the RSI record",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "BLOCK_BUDGET_MAPPED",
+ "seal": "OMEGA-000001069",
+ "seal_number": 1069,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "6b75a636d0403de15f54a31d702ed13d4f0d859dfd1a87c31de1fb0cb31b9ba6",
+ "bundle": "https://clawx.click/evidence/pwr-block-budget-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/pwr-block-budget-2026-11-30/verify_pwr_offline.py",
+ "verifier_checks": "24/24",
+ "tamper": "6/6 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T18:09:03Z",
+ "summary": {
+  "buckets": {
+   "at_most_12": 12,
+   "at_most_24": 15,
+   "at_most_48": 20,
+   "at_most_500": 33,
+   "at_most_96": 26
+  },
+  "by_source": {
+   "CMP-1": {
+    "max_J": 1496,
+    "median_J": 677,
+    "median_between_share": 1.0,
+    "min_J": 251,
+    "n": 12
+   },
+   "META-1": {
+    "max_J": 79,
+    "median_J": 27,
+    "median_between_share": 0.9719,
+    "min_J": 1,
+    "n": 16
+   },
+   "PRS-1": {
+    "max_J": 56,
+    "median_J": 13,
+    "median_between_share": 0.0,
+    "min_J": 1,
+    "n": 10
+   },
+   "XGR-1": {
+    "max_J": 1246,
+    "median_J": 708,
+    "median_between_share": 1.0,
+    "min_J": 349,
+    "n": 12
+   }
+  },
+  "contrasts": 50,
+  "max_J": 1496,
+  "median_J": 79
+ },
+ "context": {
+  "prs_cross_salt_pairs": 5,
+  "prs_cross_salt_rho": 0.9,
+  "spearman_between_share_logJ": 0.8703
+ },
+ "hypotheses": {
+  "H1_median_block_budget_at_least_48": true,
+  "H2_prs_and_meta_mostly_reachable": true,
+  "H3_cmp_and_xgr_not_reachable_at_96": true,
+  "H4_between_block_variance_dominates_cmp_xgr": true,
+  "H5_between_share_predicts_the_budget": true,
+  "H6_prs_budget_stable_across_salts": true
+ },
+ "finding": "Deciding the 50 RSD contrasts at 5 points with 80% power needs a median of 79 independent blocks (max 1496): PRS-1 median 13, META-1 27, CMP-1 677, XGR-1 708. Where the between-block share is near 1.0, more pairs per block do not help; only more independent blocks do.",
+ "lineage": "RSD-1 -> BLC-1 (fixed-block) -> BLV-1 (correct variance) -> PWR-1 (what it would cost to decide)",
+ "limits": [
+  "A deterministic variance decomposition of a sealed docket; no new experiment.",
+  "The one-way random-effects estimator can clamp a negative tau^2 to zero, which makes a contrast look cheaper than it may be.",
+  "J* assumes equal block sizes at the observed average and independent blocks; unequal or correlated blocks would cost more.",
+  "The docket's contrasts are constructed microcosms; the budget transfers only to the same design family.",
+  "No external reviewer; not general RSI and not AGI."
+ ],
+ "superseded_by": {
+  "study": "BID-1",
+  "seal": "OMEGA-000001071",
+  "note": "CORRECTED BY BID-1 (OMEGA-000001071): the median 79 mixed identifiable and singleton blocks. Only 26 contrasts have repeated blocks; their median budget is 14, not 79. CMP-1/XGR-1 have one pair per block, so their between-block share of 1.0 is an artifact and no block budget is defined; they need plain pairs (median 678).",
+  "corrected": {
+   "identifiable_median_J": 14,
+   "non_identifiable": 24
+  }
+ }
+}

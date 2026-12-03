@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E478 · SRS — AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · CAIN-42 is an AGI–RSI superorganism</title><style>body{background:#060a17;color:#e8eefc;font:16px/1.6 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:40px 20px}h1,h2{color:#f7c948}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #1d2a47;padding:7px;text-align:left}.small{color:#9fb0cf;font-size:.9rem}</style>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="E478 · SRS — AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="E478 · SRS — AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism"></head><body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<p class="small">CAIN-42 · FIRME AI CORPORATION · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<h1>E478 — SRS: which selection rule wins?</h1>
+<p><strong>Verdict: PARTIAL</strong>. Four promotion rules were compared on identical paired data
+(64 protected tasks per family, 24 replicates, two committed salts). <strong>None beat the plain mean threshold.</strong>
+A one-sided 90% lower-bound rule was behaviourally identical to it; per-family-strict and decile-robust rules promoted far
+less and lost more.</p>
+<table><tr><th>rule</th><th>regret (salt 1 / 2)</th><th>promotion rate</th><th>false promotion</th></tr><tr><td>MEAN</td><td>0.0049 / 0.0058</td><td>96% / 96%</td><td>0% / 0%</td></tr><tr><td>WORST</td><td>0.0111 / 0.0115</td><td>75% / 79%</td><td>0% / 0%</td></tr><tr><td>DECILE</td><td>0.0268 / 0.0286</td><td>33% / 38%</td><td>0% / 0%</td></tr><tr><td>LCB</td><td>0.0049 / 0.0058</td><td>96% / 96%</td><td>0% / 0%</td></tr><tr><td>ORACLE</td><td>0.0000 / 0.0000</td><td>100% / 100%</td><td>0% / 0%</td></tr></table>
+<h2>Why this matters</h2>
+<p>E476 showed the gate improves gated families but fails to transfer. E477 showed that raising evidence resolution
+sharply improves the protected→fresh correlation (0.60→0.70, −0.12→0.52) yet leaves regret flat. E478 closes the
+obvious next hypothesis: the residual is <em>not</em> a cleverer-rule problem. With 128 paired observations the
+variance-aware rule almost never binds differently from the mean, and conservative rules simply refuse good candidates.
+The remaining loss is an <strong>information limit</strong>: the oracle sometimes prefers a candidate whose advantage is
+undetectable before the fact.</p>
+<p><strong>Scope:</strong> constructed microcosm; two families; two candidates per lineage; normal-approximation LCB;
+0 model calls; one host; same team wrote engine, tasks, verifier; no external reviewer. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p>
+<p><a href="/evidence/e478-srs-shift-robust-selection-2026-11-29/verify_srs_offline.py">offline verifier</a> ·
+<a href="/evidence/e478-srs-shift-robust-selection-2026-11-29/SRS_RUN_REPORT.json">run report</a> ·
+<a href="/evidence/e478-srs-shift-robust-selection-2026-11-29/SRS_PREREGISTRATION.json">pre-registration</a> ·
+<a href="/srs-snapshot.json">snapshot</a> · <a href="/e476.html">E476</a> · <a href="/e477.html">E477</a></p></body></html>

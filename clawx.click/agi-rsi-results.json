@@ -1,0 +1,941 @@
+{
+ "schema": "cain42.portal-results.v1",
+ "generated_at": "2026-12-03T22:13:23Z",
+ "note": "each study's own verdict; the OMEGA seal certifies re-verification, not success",
+ "results": [
+  {
+   "study": "RSI-KIT-2",
+   "title": "Eight sealed RSI bundles re-verified from clean copies",
+   "result": "CLEAN_COPY_8_OF_8",
+   "seal": "OMEGA-000001067",
+   "seal_number": 1067,
+   "url": "https://clawx.click/evidence/rsi-kit-2-2026-11-30/",
+   "verifier": "https://clawx.click/evidence/rsi-kit-2-2026-11-30/verify_rsi_kit2.py",
+   "headline": "One command copies each of eight sealed RSI bundles to a fresh temporary directory, runs that bundle's own standalone verifier with python3 -I, and checks the OMEGA seal is ALLOWED and its Merkle root matches. 8/8 PASS ("
+  },
+  {
+   "study": "BLC-1",
+   "title": "Re-deciding the RSD-1 docket with the block structure the original studies used",
+   "result": "BLOCKED_REDECISION_SUPPORTED",
+   "seal": "OMEGA-000001055",
+   "seal_number": 1055,
+   "url": "https://clawx.click/evidence/blc-blocked-redecision-2026-11-30/",
+   "verifier": "https://clawx.click/evidence/blc-blocked-redecision-2026-11-30/verify_blc_offline.py",
+   "headline": "RSD-1 pooled paired observations and used a plain SE. Blocking by the unit already encoded in the pair id raises decidable contrasts from 10 to 19 of 50 and resolves 9 verdicts: 6 to NEGATIVE, 3 to INFORMATIVE_NULL, 0 to"
+  },
+  {
+   "study": "SIA-8F",
+   "title": "Precision-targeted stopping with a rank-adaptive factor control variate",
+   "result": "STOPPED_MULTIFACTOR_EFFICIENCY_SUPPORTED",
+   "seal": "OMEGA-000001038",
+   "seal_number": 1038,
+   "url": "https://clawx.click/evidence/sia8f-stopped-multifactor-2026-11-30/",
+   "verifier": "https://clawx.click/evidence/sia8f-stopped-multifactor-2026-11-30/verify_sia8f_offline.py",
+   "headline": "DG7's precision-targeted stopping, with only the estimator replaced by SIA-7F's rank-adaptive factor model, preserves DG7's decisions (F=2 2.45 vs 2.45; F=3 2.27 vs 1.97) and costs 5335 vs 7228 evaluations at F=2. DG7's "
+  },
+  {
+   "study": "SIA-8C",
+   "title": "How sparse can a contrast shock be before the factor model stops seeing it?",
+   "result": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+   "seal": "OMEGA-000001037",
+   "seal_number": 1037,
+   "url": "https://clawx.click/evidence/sia8c-sparse-contrast-2026-11-30/",
+   "verifier": "https://clawx.click/evidence/sia8c-sparse-contrast-2026-11-30/verify_sia8c_offline.py",
+   "headline": "SIA-7C recovered a DENSE contrast (+-1 on all 40 candidates). A contrast carried by a subset has a weaker covariance spike. Sealed boundary: the gap-4 rule detects the contrast in 100% of worlds at S=40/20/10/5 and in 1."
+  },
+  {
+   "study": "HPX-1",
+   "title": "The headroom of per-question operator choice is real and no deployable policy reaches it",
+   "result": "HEADROOM_MEASURED_POLICY_SELECTION_UNREACHABLE",
+   "seal": "OMEGA-000001036",
+   "seal_number": 1036,
+   "url": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/",
+   "verifier": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/verify_hpx_offline.py",
+   "headline": "On the full official CLADDER v1 release, skipping the ACX capability on the query types where it is provably inert (backadj, collider_bias) preserves accuracy exactly (0.8700) while removing 16.9% of capability applicati"
+  },
+  {
+   "study": "CTD",
+   "title": "Confirm-to-decide: the confirmation protocol, not the estimator, was the ceiling",
+   "result": "CONFIRMATION_PROTOCOL_REPAIRED",
+   "seal": "OMEGA-000001035",
+   "seal_number": 1035,
+   "url": "https://clawx.click/evidence/ctd-confirm-to-decide-2026-11-30/",
+   "verifier": "https://clawx.click/evidence/ctd-confirm-to-decide-2026-11-30/verify_ctd_offline.py",
+   "headline": "Confirm-to-decide. On SIA-7F's 60/40 protocol, the fixed split promotes 1.71 / 1.82 true candidates; spending confirmation only on undecided finalists promotes 2.30 / 2.32 at 4092 / 4069 of the 4,800 cap (SIA-6: 2.12 / 2"
+  },
+  {
+   "study": "CMP-1",
+   "title": "Composition",
+   "result": "COMPOSITION_ADDITIVE_WITH_INTERFERENCE",
+   "seal": "OMEGA-000000964",
+   "seal_number": 964,
+   "url": "https://clawx.click/evidence/cmp-composition-2026-11-29/",
+   "verifier": "https://clawx.click/evidence/cmp-composition-2026-11-29/verify_cmp_offline.py",
+   "headline": "two validated mechanisms interfered naively (42/40); a 50/50 split reached 47/45"
+  },
+  {
+   "study": "XGR-1",
+   "title": "Grammar extension",
+   "result": "GRAMMAR_EXTENSION_SUPPORTED",
+   "seal": "OMEGA-000000961",
+   "seal_number": 961,
+   "url": "https://clawx.click/evidence/xgr-grammar-extension-2026-11-29/",
+   "verifier": "https://clawx.click/evidence/xgr-grammar-extension-2026-11-29/verify_xgr_offline.py",
+   "headline": "one missing primitive: 29/38 extended vs 24/25 fixed at the same budget"
+  },
+  {
+   "study": "LEX-2",
+   "title": "Induced divergence",
+   "result": "INDUCED_DIVERGENCE_EXCHANGE_SUPPORTED",
+   "seal": "OMEGA-000000958",
+   "seal_number": 958,
+   "url": "https://clawx.click/evidence/lex2-induced-divergence-2026-11-29/",
+   "verifier": "https://clawx.click/evidence/lex2-induced-divergence-2026-11-29/verify_lex2_offline.py",
+   "headline": "disjoint curricula made exchange pay: 41/43 vs 36/38 isolated (+5/+5)"
+  },
+  {
+   "study": "LEX-1",
+   "title": "Cross-lineage exchange",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000952",
+   "seal_number": 952,
+   "url": "https://clawx.click/evidence/lex-lineage-exchange-2026-11-29/",
+   "verifier": "https://clawx.click/evidence/lex-lineage-exchange-2026-11-29/verify_lex_offline.py",
+   "headline": "exchange gained nothing (44/52) over isolation (46/52): the lineages had converged (Jaccard [1.0, 0.8, 0.5714, 1.0, 0.7778, 0.8571])"
+  },
+  {
+   "study": "PRS-1",
+   "title": "Pure RSI Genesis",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000947",
+   "seal_number": 947,
+   "url": "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/",
+   "verifier": "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/verify_prs_offline.py",
+   "headline": "inheritance 49/52 verified capabilities against 24/28 for the frozen baseline at an equal budget; abstraction, ordering and a charged meta-pilot null; random control 54/51"
+  },
+  {
+   "study": "ACT-1",
+   "result": "ACTIVATION_NOT_SUPPORTED",
+   "seal": "OMEGA-000000951",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/act1-real-activation-2026-11-29/",
+   "headline": "ACTIVATION_NOT_SUPPORTED"
+  },
+  {
+   "study": "ARCX-1",
+   "result": "COLOR_ROLE_NOT_SUPPORTED",
+   "seal": "OMEGA-000001546",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/arcx-color-role-2026-12-01/",
+   "headline": "On the 400 sealed ARC-AGI-1 evaluation tasks, first-appearance colour canonicalisation moves per-cell accuracy from 0.5329 to 0.5438 (+0.0109, 95% CI [-0.0001, +0.0219], MDE 0.0157). The shuffled-permutation control moves by the same scale (+0.0111), and exact solve is unchanged. Below the 0.03 bar: NOT SUPPORTED."
+  },
+  {
+   "study": "ARCX-2",
+   "result": "OBJECT_CENTRIC_NOT_SUPPORTED",
+   "seal": "OMEGA-000001659",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/",
+   "headline": "On the 400 sealed ARC-AGI-1 evaluation tasks, object-centric decomposition moves per-cell accuracy from 0.5329 to 0.5447 (+0.0118, 95% CI [-0.0077, +0.0313], MDE 0.0279). The random-object control moves by +0.0196: the apparent gain is added primitive coverage, not object-centric semantics. Exact solve is unchanged. Below the 0.03 bar: NOT SUPPORTED."
+  },
+  {
+   "study": "B1-R2",
+   "result": "INFORMATIVE_NULL",
+   "seal": "OMEGA-000001018",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/b1r2-independent-replication-2026-11-30/",
+   "headline": "Independent implementation: P1-P0 +0.005028 at MDE 0.014380: INFORMATIVE_NULL; P1-X2 -0.007904."
+  },
+  {
+   "study": "BAR-1",
+   "result": "SESOI_ASYMMETRY_MAPPED",
+   "seal": "OMEGA-000001065",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/bar1-sesoi-asymmetry-2026-11-30/",
+   "headline": "Over-declaring the bar destroys material: 0.03/0.02 found at 0.20 vs 2.02/1.98 at 0.10. Under-declaring barely admits weak: 0.046/0.017 per world at 0.05, 0.000/0.000 at 0.10. Conservative bars are not the safe choice."
+  },
+  {
+   "study": "BID-1",
+   "result": "BLOCK_IDENTIFIABILITY_CORRECTED",
+   "seal": "OMEGA-000001071",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/bid-block-identifiability-2026-11-30/",
+   "headline": "Only 26 of 50 contrasts have repeated blocks. Their median budget is 14 independent blocks for 80% power at 5 points (20 reach it at <=48). The other 24 have one pair per block: no block budget is identifiable, their between-block share of 1.0 is an artifact, and they need a median of 678 plain pairs (17 of 24 above 500)."
+  },
+  {
+   "study": "CEIL-1",
+   "result": "CEILING_CONFIRMED",
+   "seal": "OMEGA-000001604",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ceil1-nonrecursive-control-ceiling-2026-12-01/",
+   "headline": "CEILING_CONFIRMED"
+  },
+  {
+   "study": "CLT-1",
+   "result": "CROSS_LINEAGE_TRANSFER_PARTIAL",
+   "seal": "OMEGA-000001342",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/clt-cross-lineage-transfer-2026-11-30/",
+   "headline": "Cross-lineage transfer: A discovers a parity macro, a separate verifier recomputes it, B reproduces it and composes it with its own monotone primitive. B+verified 0.947/0.939 vs B alone 0.744/0.747 (+0.202/+0.191, CONFIRMED); an unverified false macro buys nothing. H2 (>=0.95) and H6 (A always publishes) fail; PARTIAL."
+  },
+  {
+   "study": "CLT-1",
+   "result": "CROSS_LINEAGE_TRANSFER_PARTIAL",
+   "seal": "OMEGA-000001577",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/clt-2b-residual-gate-transfer-2026-12-01/",
+   "headline": "Cross-lineage transfer: A discovers a parity macro, a separate verifier recomputes it, B reproduces it and composes it with its own monotone primitive. B+verified 0.947/0.939 vs B alone 0.744/0.747 (+0.202/+0.191, CONFIRMED); an unverified false macro buys nothing. H2 (>=0.95) and H6 (A always publishes) fail; PARTIAL."
+  },
+  {
+   "study": "CROWN-1 / CROWN-1b / CROWN-2",
+   "result": "CROWN1 NOT_SUPPORTED \u00b7 CROWN1B NOT_SUPPORTED \u00b7 CROWN2 CLAUDE_PROPOSER_SUPPORTED (no compounding)",
+   "seal": "OMEGA-000000996",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/crown-improver-selection-2026-11-30/",
+   "headline": "CROWN1 NOT_SUPPORTED \u00b7 CROWN1B NOT_SUPPORTED \u00b7 CROWN2 CLAUDE_PROPOSER_SUPPORTED (no compounding)"
+  },
+  {
+   "study": "CSP-1",
+   "result": "PROTOCOL_GAIN_GENERALIZES",
+   "seal": "OMEGA-000001056",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/csp-confirm-to-decide-contrast-2026-11-30/",
+   "headline": "CTD's confirm-to-decide protocol was run unchanged under a contrast nuisance (+-1 on a subset) where every mean-based control is blind. It still beats the fixed split by +0.240 / +0.240 and SIA-6 by +0.156 / +0.219 on the contrast regimes (CONFIRMED both salts). The boundary hypothesis H4 (the gain is larger in common-mode than in contrast) is rejected, so the protocol gain is nuisance-general, not estimator-specific. 0 false discoveries. Strict hypothesis count 10/12."
+  },
+  {
+   "study": "CSP-2",
+   "result": "PROTOCOL_GAIN_REPLICATES",
+   "seal": "OMEGA-000001063",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/csp2-protocol-replication-2026-11-30/",
+   "headline": "CSP-2 is a preregistered held-out dose-response replication of CSP-1. At delta 0.15, where discovery is hard, CTD beats the fixed split by +0.738 / +0.756 and SIA-6 by +0.456 / +0.444 (CONFIRMED both salts). At delta 0.25 the split arm is at the 3-effect ceiling and CTD is non-inferior (+0.006 / +0.031). The protocol's value is effect-size dependent: large where discovery is hard, harmless at the ceiling. 16/16 hypotheses, 0 false discoveries."
+  },
+  {
+   "study": "DEPTH-1",
+   "result": "DEPTH_CURVE_PARTIAL",
+   "seal": "OMEGA-000001351",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/depth-evaluation-hierarchy-2026-11-30/",
+   "headline": "Depth curve under a fixed 4000-row budget: depth 1 0.9901/0.9904, peak at depth 6/5 0.9967/0.9973 (+0.0066/+0.0070, CONFIRMED, MDE 0.0025), depth 32 back to 0.9908/0.9911. The gain is real but below the 0.02 SESOI; depth stops paying around 5-6."
+  },
+  {
+   "study": "DEPTH-100",
+   "result": "DEPTH_100_COVERAGE_LINEAR",
+   "seal": "OMEGA-000001340",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/depth100-coverage-2026-12-01/",
+   "headline": "100 distinct families and 100 rungs. Base 20/20 at rung 3 and 0/20 at 4-100; verified exchange 20/20 at every rung in 97 packages (random 99.85), 0 poison; 1,000 rewrites and open stream 0/20. Depth is linear, not compounding."
+  },
+  {
+   "study": "DG7",
+   "result": "DECISION_GRADE_DISCOVERY_SUPPORTED",
+   "seal": "OMEGA-000001029",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/dg7-decision-grade-2026-11-30/",
+   "headline": "Decision-grade discovery. DECIDE promotes 2.62 / 2.65 true candidates per sparse world against 2.09 / 2.14 for the fixed 4,800 policy and 2.55 / 2.55 for the fixed 9,600 policy, while spending 4266 / 4318 evaluations (44.4% / 45.0% of the cap). Paired vs halving: +1.56 / +1.55. The regression estimator is load-bearing: the raw-mean stopping control promotes 1.82 / 1.86."
+  },
+  {
+   "study": "DSD-1",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001344",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/dsd-depth-scaling-2026-12-01/",
+   "headline": "At depth 4 with a drifting structure only the full search reaches the capability. A learned prior is 112 fits cheaper and loses ~25 points when the structure changes; a 24-sample pilot is ~97 fits cheaper and still loses ~28 points. The improver did not become cheaper at equal accuracy in the tested arms."
+  },
+  {
+   "study": "E246-X",
+   "result": "LEVEL_E_NOT_SUPPORTED",
+   "seal": "OMEGA-000001522",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/e246x-meta-method-transfer-2026-12-01/",
+   "headline": "The discovered feature\u2192method map beats the frozen baseline (+0.120/+0.097) and the compute-matched global method (+0.028/+0.020, below the 0.05 SESOI), but random search at the same 72-sweep budget beats the recursive proposal on both salts (E\u2212B \u22120.030/\u22120.034). The improvement-of-improvement is NOT demonstrated; the map is learnable, the recursion is not additive."
+  },
+  {
+   "study": "E246-Y",
+   "result": "LEVEL_E_PARTIAL",
+   "seal": "OMEGA-000001523",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/",
+   "headline": "LEVEL_E_PARTIAL"
+  },
+  {
+   "study": "E247",
+   "result": "REPRESENTATION_ESCAPE_SUPPORTED",
+   "seal": "OMEGA-000001527",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/e247-representation-escape-2026-12-01/",
+   "headline": "REPRESENTATION_ESCAPE_SUPPORTED"
+  },
+  {
+   "study": "GFS-1",
+   "result": "ALGEBRAIC_IMPROVER_SUPPORTED",
+   "seal": "OMEGA-000001350",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/gfs-algebraic-improver-2026-12-01/",
+   "headline": "The residual y XOR majority5 is linear over GF(2), so a 9-variable linear solve on 9 rows (checked on 20) recovers the structure exactly. At equal sealed accuracy (1.000) it uses ~207 row-evaluations against 7,280 for the 182-candidate search \u2014 about 35x fewer \u2014 and recovers the true k at every level. DSD-1's cheap probes still lose 25\u201328 points."
+  },
+  {
+   "study": "IOCP-2",
+   "result": "OPERATIONAL_BENCHMARK_REPRODUCTION_VERIFIED",
+   "seal": "OMEGA-000000950",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/iocp2-benchmark-reproduction-2026-11-29/",
+   "headline": "A sealed benchmark result reproduced exactly through the governed path"
+  },
+  {
+   "study": "IOCP-3",
+   "result": "GOVERNED_CAMPAIGN_VERIFIED",
+   "seal": "OMEGA-000000956",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/",
+   "headline": "A governed, budgeted, crash-resumable research campaign"
+  },
+  {
+   "study": "KSR-11S",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001602",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr11s-structural-discovery-2026-12-01/",
+   "headline": "Structural diagnosis 0.865 vs KSR-8 scalar 0.668 (+0.197) and vs undirected structure 0.689 (+0.176); held-out transfer 0.799 vs 0.656 (+0.143). Verdict PARTIAL, 7/12 confirmed."
+  },
+  {
+   "study": "KSR-13",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001606",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr13-structural-selection-2026-12-02/",
+   "headline": "MINED vs RESTART mean difference by regime: L3 -0.3125, L4 +0.6562, L5 +0.7594."
+  },
+  {
+   "study": "KSR-13",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001618",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+   "headline": "KSR-13 (unsealed, powered): INT-mined structural shapes transfer to BOOL without BOOL mining (0.541 vs 0.524 mined, +0.165 vs base) and beat random-deep (+0.0525) \u2014 but a shallow-random operator library reaches 0.585 and beats every mined arm. Second-generation mining hurts: -0.125 INT / -0.0825 BOOL. Depth, not content, explained the earlier BOOL random control (deep - shallow = -0.096)."
+  },
+  {
+   "study": "KSR-14",
+   "result": "SUPPORTED",
+   "seal": "OMEGA-000001610",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr14-ensemble-controlled-2026-12-01/",
+   "headline": "Composition-aware structure 0.930 vs pre-registered ensemble max(human,restart,2x) 0.737 (+0.193, 95% CI [0.172,0.213]); vs 2x compute +0.234; vs human +0.239; transfer 0.768 vs 0.601; no-regression passes; SUPPORTED 5/8."
+  },
+  {
+   "study": "KSR-14",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001620",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr14-scale100-bounded-rsi-2026-12-02/",
+   "headline": "KSR-14 (unsealed, powered): at fixed 2-step operator depth, mined content beats baseline and 2x compute in both domains (+0.139 INT / +0.196 BOOL) but the content effect is domain-specific: +0.080 vs random on INT, -0.031 on BOOL. No stable general advantage. MDE 0.043."
+  },
+  {
+   "study": "KSR-20",
+   "result": "DIAGNOSIS_IMPROVER_SUPPORTED_META_SELECTION_NOT",
+   "seal": "OMEGA-000001636",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr20-governed-rsi-2026-12-02/",
+   "headline": "DIAGNOSIS_IMPROVER_SUPPORTED_META_SELECTION_NOT"
+  },
+  {
+   "study": "KSR-25L-LONG-HORIZON-MEMORY-RSI",
+   "result": "LONG_HORIZON_PERSISTENCE_PARTIAL",
+   "seal": "OMEGA-000001657",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr25l-long-horizon-memory-rsi-2026-12-02/",
+   "headline": "The latent-subgoal gain survives six generations but stops compounding at generation 3, when the shared memory (32 entries) fills. Consolidation churns the library without raising the ceiling (H01 -0.0532, INFORMATIVE_NULL) and costs primary capability (H06 -0.0612, NOT_CONFIRMED). Capacity, not generation count, is the binding constraint."
+  },
+  {
+   "study": "KSR-25M-MEMORY-RETENTION-RSI",
+   "result": "UTILITY_RETENTION_PARTIAL",
+   "seal": "OMEGA-000001658",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr25m-memory-retention-rsi-2026-12-02/",
+   "headline": "Retention policy matters, but not as much as we hoped: utility-aware eviction beats evicting the oldest (+0.0977) and random eviction (+0.1162) at the same capacity and budget, and restores primary capability (+0.1085). It does NOT beat simply stopping when the memory is full (+0.0452, below the 0.05 SESOI). Eviction can avoid damage; it does not create capability. Stopping remains the strongest policy; if you must evict, evict what the current tasks cannot use."
+  },
+  {
+   "study": "KSR-3",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001580",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr3-proofloop-falsework-keystone-rsi-2026-12-01/",
+   "headline": "PARTIAL"
+  },
+  {
+   "study": "KSR-4",
+   "result": "LIVE_LLM_TRINITY_WITNESS_RSI_SUPPORTED",
+   "seal": "OMEGA-000001581",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr4-live-llm-trinity-rsi-2026-12-01/",
+   "headline": "LIVE_LLM_TRINITY_WITNESS_RSI_SUPPORTED"
+  },
+  {
+   "study": "KSR-5 (witness-provenance audit of KSR-4)",
+   "result": "WITNESS_CHANNEL_IS_FAMILY_KEYED",
+   "seal": "OMEGA-000001584",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr5-witness-provenance-audit-2026-12-01/",
+   "headline": "KSR-4's witness channel detects bugs in 48/48 known-family tasks and 3/18 in six new families; it shares hidden-test inputs in 36/48. Operator-authored and family-keyed, not autonomous or OOD."
+  },
+  {
+   "study": "KSR-5B (self-written witnesses)",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001585",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr5b-self-written-witnesses-2026-12-01/",
+   "headline": "Claude Haiku 4.5 writing its own witnesses rescued 0 of 17 unseen-family repairs: one-shot 9/17, two blind reviews 11/17, self-written witnesses 8/17. NOT_SUPPORTED, $0.285."
+  },
+  {
+   "study": "KSR-7",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001589",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr7-open-ended-rsi-ascent-2026-12-01/",
+   "headline": "First-order discovery and cross-domain mechanism transfer are real: a discovered priority program beats the frozen default by +0.355 (INT) and +0.233 (BOOL) on 600 sealed tasks per domain, and the program found in one domain works unchanged in the other (+0.363 / +0.262). The improver does not improve the improver: exactly one generation was admitted in 6/6 lineages, H3 (level-2 vs Q0) is identical on INT and -0.011 on BOOL, the discovered program does not beat the best declared heuristic, and recursion costs more per admission. The plateau is localized to a saturating 24-task acceptance gate "
+  },
+  {
+   "study": "KSR-7X",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001590",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr7x-credit-assignment-2026-12-01/",
+   "headline": "NOT_SUPPORTED"
+  },
+  {
+   "study": "KSR-9E",
+   "result": "REUSE_GENERATION_ADVANTAGE_SUPPORTED",
+   "seal": "OMEGA-000001605",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr9e-reuse-generation-2026-12-01/",
+   "headline": "REUSE_GENERATION_ADVANTAGE_SUPPORTED"
+  },
+  {
+   "study": "KSR-9F",
+   "result": "SHIFT_BOUNDARY_CONFIRMED",
+   "seal": "OMEGA-000001609",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr9f-shift-boundary-2026-12-01/",
+   "headline": "SHIFT_BOUNDARY_CONFIRMED"
+  },
+  {
+   "study": "KSR-9G",
+   "result": "INCONCLUSIVE",
+   "seal": "OMEGA-000001611",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr9g-calibrated-transfer-2026-12-01/",
+   "headline": "INCONCLUSIVE"
+  },
+  {
+   "study": "KSR-9H",
+   "result": "CALIBRATION_CLOSES_GAP_POWERED",
+   "seal": "OMEGA-000001612",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr9h-powered-calibration-2026-12-01/",
+   "headline": "CALIBRATION_CLOSES_GAP_POWERED"
+  },
+  {
+   "study": "KSR-9I",
+   "result": "CONTENT_SPECIFICITY_REFUTED",
+   "seal": "OMEGA-000001614",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ksr9i-mismatch-control-2026-12-01/",
+   "headline": "CONTENT_SPECIFICITY_REFUTED"
+  },
+  {
+   "study": "LER-1",
+   "result": "REPAIR_SUSTAINS_DISCOVERY_FAILS",
+   "seal": "OMEGA-000001534",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ler1-level-e-replication-2026-12-01/",
+   "headline": "REPAIR_SUSTAINS_DISCOVERY_FAILS"
+  },
+  {
+   "study": "LER-2",
+   "result": "DISCOVERY_NOT_IDENTIFIABLE",
+   "seal": "OMEGA-000001539",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ler2-cost-of-discovery-2026-12-01/",
+   "headline": "DISCOVERY_NOT_IDENTIFIABLE"
+  },
+  {
+   "study": "LER-3",
+   "result": "LEVEL_E_BLOCKED",
+   "seal": "OMEGA-000001548",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ler3-level-e-docket-2026-12-01/",
+   "headline": "LEVEL_E_BLOCKED"
+  },
+  {
+   "study": "LEV-1",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000973",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lev1-level-e-2026-11-29/",
+   "headline": "NOT_SUPPORTED"
+  },
+  {
+   "study": "LEV-2",
+   "result": "IMPROVER_NOT_IMPROVED",
+   "seal": "OMEGA-000000993",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lev2-improver-improvement-2026-11-30/",
+   "headline": "A frontier-model proposer (Claude Opus 5.5) raised the level of the research process: CL_P0 beat the frozen baseline by +0.0363 sealed AUC (H5, Holm PASS). But asking the same model to rewrite its own proposer instruction from a numeric record made it worse: CL_P1 vs CL_P0 -0.0161 (H2 fail), and CL_P1 did not beat random configurations (-0.0203, H4 fail). A second rewrite (CL_P2) recovered part of the loss but stayed below CL_P0 and failed Holm. H1 (Claude vs local search) is a genuine near-miss: +0.0365, raw p=0.00845, Holm threshold 0.00833 (miss by 0.00012). Verdict IMPROVER_NOT_IMPROVED."
+  },
+  {
+   "study": "LEV-E1",
+   "result": "LEVEL_E_COMPOUNDING_SUPPORTED",
+   "seal": "OMEGA-000001484",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/leve-evaluation-repair-compounding-2026-12-01/",
+   "headline": "Generation 2, solved by the next generation the process built \u2014 salt 1: old 0.05, repaired gate 0.42, oracle 1.00; salt 2: 0.03, 0.50, 1.00. Paired +0.38 (CONFIRMED) and +0.47 (CONFIRMED) at the same 4,800-evaluation cap; only the promotion rule differs."
+  },
+  {
+   "study": "LEV-E2",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001508",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/leve2-six-generations-2026-12-01/",
+   "headline": "Six generations compound to 2.61 from 0.93 (salt 1) and 2.43 from 0.92 (salt 2). Experience-guided order reached 2.68 / 2.43 without the human script; random order 2.61 / 2.43. The gain lands in the first generations and then plateaus; the plateau is reported, not hidden."
+  },
+  {
+   "study": "LEVEL-E-10",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001536",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ror1-research-organism-2026-12-01/",
+   "headline": "Meta-research improvement +0.134 (CI +0.098..+0.171, p=2.6e-13) over a compute-matched organism with no memory; successor improvement +0.103 over the frozen procedure; generalization +0.011 on an unseen regime D; compounding generation 5 vs 2 +0.095."
+  },
+  {
+   "study": "LEVEL-E-10B",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001543",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ror2-third-visit-2026-12-01/",
+   "headline": "third visit (gen 8 vs gen 5) -0.0033; second visit (gen 5 vs gen 2) +0.0162; gen 8 vs compute-matched +0.0167; unseen regime D -0.0619."
+  },
+  {
+   "study": "LEVEL-E-10C",
+   "result": "UNPAIRED_EFFECT_ONLY",
+   "seal": "OMEGA-000001558",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/ror3-protocol-ablation-2026-12-01/",
+   "headline": "unpaired dev vs compute-matched +0.0675; paired dev vs compute-matched +0.0363; unpaired minus paired +0.0312; unpaired compounding +0.0435."
+  },
+  {
+   "study": "LEVEL-E-9",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001525",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/leve9-research-system-2026-12-01/",
+   "headline": "The research process learns once (+0.463 from its cold start) and beats a frozen baseline (+0.633), and the learned ranker adds +0.171 over depth-random. But at exactly equal meta-compute it does not beat exhaustive search (+0.0417, p=0.086, below SESOI 0.10) or a random policy (-0.055), it does not compound (generation 5 is -0.151 below generation 2), and it transfers negatively (-0.213). Level E is NOT SUPPORTED by this experiment."
+  },
+  {
+   "study": "LEVX-1",
+   "result": "LEVEL_E_NOT_SUPPORTED_AT_MATERIALITY",
+   "seal": "OMEGA-000001538",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/levx-powered-level-e-2026-12-01/",
+   "headline": "At 2,100 paired units the recursive process beats its compute-matched control by +0.0581 (95% CI [+0.0300, +0.0862], MDE 0.0401, Holm p=1.0e-04). That is real and below the 0.10 materiality bar. It does not beat random (-0.0198), does not compound (gen5-gen2 -0.0152), and retains less on the shifted family (A-E -0.3295). Level E is NOT supported."
+  },
+  {
+   "study": "LEX-1",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001533",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lex1-recursive-process-2026-12-01/",
+   "headline": "Improved process beats a random process (+0.045, p=0.023) but does NOT beat the original process on the same fresh evidence (A2-C2 = -0.012, MDE 0.065); compounding collapses (A3-A2 = -0.009). Level E NOT SUPPORTED."
+  },
+  {
+   "study": "LRL-1",
+   "result": "CROSS_LINEAGE_RELAY_SUPPORTED",
+   "seal": "OMEGA-000001365",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lrl-lineage-relay-2026-12-01/",
+   "headline": "Chain reached - salt 1: isolated 1/3, no-inheritance 1/3, relay 3/3, poisoned record 1/3 (SPEC_MISMATCH). Salt 2: 3/3 with the poisoned record stopping at 1/3. A capability discovered by one lineage was re-executed and adopted by a second, which then produced a capability that requires it."
+  },
+  {
+   "study": "LVE-10",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001545",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lve10-gate-calibration-2026-12-01/",
+   "headline": "All three admission rules converge. EBEST adopts all five useful operators and reaches 0.667, exactly the existing CAIN process (0.667); random reaches 0.668. EPAIR is too strict (adopts only or2, 0.658). The ceiling is the operator supply, not the gate: no admission rule beats random, and none beats the existing process."
+  },
+  {
+   "study": "LVE-11",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001552",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lve11-operator-supply-2026-12-01/",
+   "headline": "The cardinality primitive was rejected 0/48 times by the measured process: the admission gate is measured on the known task types, where the primitive adds nothing, so a primitive whose value lies only on unseen types can never be justified. Random acquisition (no justification) got it by luck and scored 0.758 against 0.714. The existing CAIN process (0.784) still wins. Level E not established; the limit is justification, not supply and not the gate."
+  },
+  {
+   "study": "LVE-7",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001507",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lve7-nonfixed-level-e-2026-12-01/",
+   "headline": "The non-fixed feedback controller did not help: G 5.4167 vs A 5.5208 held-out solved (G\u2212A \u22120.104, MDE 0.125), and G == H exactly because it converged back to the frozen threshold. The compute-matched stronger search C solved 10.0 (+4.48): the only large gain is compute, not a better rule. H1 and H3 FAIL; H4 FAILS."
+  },
+  {
+   "study": "LVE-8",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001511",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lve8-grammar-level-e-2026-12-01/",
+   "headline": "The grammar rewrite did not produce a significant gain. G solved 5.333 vs A 5.667 (G\u2212A \u22120.333, MDE 3.158); the frozen-grammar control H solved 5.000. The pure experience-weights arm E reached 7.667 (+2.0) but the between-lineage variance is so large that the design cannot decide it (MDE 3.16 of 8). The compute-matched stronger search C solved 8.0. Underpowered, not resolved; the generation-4 drift is the likely variance source."
+  },
+  {
+   "study": "LVE-9",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001537",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/lve9-compounding-process-2026-12-01/",
+   "headline": "Measured operator acquisition improves successors over the frozen process by +0.0254 (MDE 0.0107, n 288) \u2014 statistically real, below the preregistered 0.05 materiality gate, and the gain arrives at generation 1 then plateaus. It is not better than the compute-matched arm (+0.0169), it is worse than random operator acquisition (-0.0155), and worse than the existing CAIN process (-0.0166). Level E is NOT established. The clean positive is the adversarial screen: the memorising poison was the best dev patch in 120/120 attempts and was admitted 0 times."
+  },
+  {
+   "study": "MAL-1",
+   "result": "MECHANISM_LIBRARY_RAISES_FUNCTIONAL_DEPTH",
+   "seal": "OMEGA-000001345",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/mal-mechanism-library-2026-12-01/",
+   "headline": "Growing the declared library from three to six mechanisms raises the measured functional depth: held-out 0.81 -> 2.53 on salt 1 and 1.03 -> 2.46 on salt 2 (of 3), with the improver ending at ['abandon', 'cv', 'material']. At least one mechanism admitted on dev is redundant on held-out data, so depth must be counted in verified distinct mechanisms. Depths 7..100 are identity wrappers."
+  },
+  {
+   "study": "MGT-1",
+   "result": "MATERIALITY_GATE_REPAIRED",
+   "seal": "OMEGA-000001333",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/mgt-materiality-gate-2026-12-01/",
+   "headline": "At delta=0.10 (the declared SESOI) the old gate finds 0.10 / 0.12 of 3 true candidates on a contrast nuisance and 0.10 / 0.20 in common mode. A guarded materiality gate (point estimate >= SESOI and a family-wise lower bound above zero, with the SE floored at the raw sample SE) finds 1.25 / 1.23 and 1.05 / 1.30. Paired gain +1.05 (CONFIRMED) and +1.10 (CONFIRMED), with 0.10 / 0.05 false promotions per world at the boundary and 0.05 / 0.00 on nulls. The same corrected gate on the raw mean also beats the old gate, so the lever is the test, not the estimator. The naive repeated-look version is ant"
+  },
+  {
+   "study": "MTH-1",
+   "result": "METHODOLOGY_IMPROVEMENT_BOUNDED",
+   "seal": "OMEGA-000000959",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/mth1-methodology-selection-2026-11-29/",
+   "headline": "METHODOLOGY_IMPROVEMENT_BOUNDED"
+  },
+  {
+   "study": "MTH-2",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000000963",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/mth2-corrected-equal-budget-2026-11-29/",
+   "headline": "PARTIAL"
+  },
+  {
+   "study": "P-16",
+   "result": "CAPABILITY_NOT_ESTABLISHED",
+   "seal": "OMEGA-000000986",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/p16-real-traffic-ap-2026-11-30/",
+   "headline": "CAPABILITY_NOT_ESTABLISHED"
+  },
+  {
+   "study": "P-3",
+   "result": "TRANSFER_MATRIX_NOT_POSITIVE",
+   "seal": "OMEGA-000000953",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/p3-transfer-matrix-2026-11-29/",
+   "headline": "TRANSFER_MATRIX_NOT_POSITIVE"
+  },
+  {
+   "study": "P-5",
+   "result": "PAIRED_FIXES_L1",
+   "seal": "OMEGA-000000957",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/p5-paired-meta-selection-2026-11-29/",
+   "headline": "PAIRED_FIXES_L1"
+  },
+  {
+   "study": "P-6",
+   "result": "SELECTION_METHOD_DOES_NOT_TRANSFER",
+   "seal": "OMEGA-000000960",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/p6-substrate-transfer-2026-11-29/",
+   "headline": "SELECTION_METHOD_DOES_NOT_TRANSFER"
+  },
+  {
+   "study": "P-7",
+   "result": "SELECTION_DOES_NOT_TRANSFER",
+   "seal": "OMEGA-000000962",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/p7-substrate-powered-2026-11-29/",
+   "headline": "SELECTION_DOES_NOT_TRANSFER"
+  },
+  {
+   "study": "PPS-1",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001253",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/pps-poisoned-pilot-2026-11-30/",
+   "headline": "A transient poison in the pilot (10% of nulls look real for their 12 pilot samples) raises pilot false promotions to 1.93 / 1.81; the verification pass restores precision to 0.36 / 0.30 with recall 5.65 / 5.67 of 6. A persistent poison (every read of the null lies) is not repaired: verification false 9.89 / 9.80. H1 (transient effect >= 1.0) failed on salt 2, so the strict verdict is NOT_SUPPORTED; the safety result holds. D1 preserves the invalid first run (predicate bug) and the fresh-salt re-run."
+  },
+  {
+   "study": "PWR-1",
+   "result": "BLOCK_BUDGET_MAPPED",
+   "seal": "OMEGA-000001069",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/pwr-block-budget-2026-11-30/",
+   "headline": "Deciding the 50 RSD contrasts at 5 points with 80% power needs a median of 79 independent blocks (max 1496): PRS-1 median 13, META-1 27, CMP-1 677, XGR-1 708. Where the between-block share is near 1.0, more pairs per block do not help; only more independent blocks do."
+  },
+  {
+   "study": "RBL-1",
+   "result": "REPEATED_BLOCK_DECISION_CONFIRMED",
+   "seal": "OMEGA-000001257",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rbl-repeated-block-2026-11-30/",
+   "headline": "192 fresh blocks (96 reps x 2 salts), 24 paired tasks each: COMPOSED_SPLIT beats GRAMMAR by 0.2595 (block sd 0.1371, cluster-robust SE 0.0099, MDE80 0.0277) -> CONFIRMED at a 5-point SESOI, replicated on both salts. CMP-1 could not decide this on 6 blocks; the effect was never in doubt, the design was."
+  },
+  {
+   "study": "RCA-1",
+   "result": "ROOT_CAUSE_IDENTIFIED",
+   "seal": "OMEGA-000001560",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rca-rsi-failure-2026-12-01/",
+   "headline": "LEV-E-1 measured P2 = C2 = 0.0625 on both salts: a fixed improvement operator on the same evidence is a structural fixed point. The later record repeats it: every gain is selection inside a declared space, matched by random/compute controls, sub-material (0.058 vs 0.10; 0.011 vs 0.03), without retention or transfer. The repair queue is construct-don't-reweight, successor holdout, materiality+power, independent evaluator, real surface."
+  },
+  {
+   "study": "RCA-1",
+   "result": "SUBSTRATE_LIMITED",
+   "seal": "OMEGA-000001572",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rca1-root-cause-2026-12-01/",
+   "headline": "The 12-policy set is dominated by one policy: best minus second is only +0.015 / +0.027, while best minus median is +0.154 / +0.166. The regime effects a conditional policy could exploit are small and do not replicate: a PERFECT regime detector gains at most +0.061 / +0.006, below the 0.10 SESOI. Therefore no improvement mechanism over this policy set can be decision-grade: the ceiling is the task substrate, not the improver."
+  },
+  {
+   "study": "RDE-1",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000001529",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rde-1-recursive-discovery-2026-12-01/",
+   "headline": "PARTIAL"
+  },
+  {
+   "study": "RDL-1",
+   "result": "DEPTH_SATURATES_AT_LADDER_SIZE",
+   "seal": "OMEGA-000001338",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rdl-depth-ladder-2026-12-01/",
+   "headline": "Functional depth buys capability up to the second mechanism and then stops: 1.67 -> 2.24 (of 3) on salt 1 and 1.82 -> 2.28 on salt 2. Depths 4..100 are identical to depth 3 because the ladder has three mechanisms. 100 nested levels over this ladder are 3 functional levels and 97 identity wrappers; this is a measured identity, not a claim of superiority."
+  },
+  {
+   "study": "RSD-1",
+   "result": "RSI_DECIDABILITY_AUDITED",
+   "seal": "OMEGA-000000995",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/",
+   "headline": "RSI_DECIDABILITY_AUDITED"
+  },
+  {
+   "study": "RSE (ASCENT-X)",
+   "result": "REPRESENTATION_EXPANSION_REACHES_RUNG5",
+   "seal": "OMEGA-000001321",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rse-representation-expansion-2026-11-30/",
+   "headline": "REPRESENTATION_EXPANSION_REACHES_RUNG5"
+  },
+  {
+   "study": "RTR-1",
+   "result": "WASTE_REMOVING_ROUTER_SUPPORTED",
+   "seal": "OMEGA-000001033",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/rtr-waste-router-2026-11-30/",
+   "headline": "On the full official CLADDER v1 release, skipping the ACX capability on the query types where it is provably inert (backadj, collider_bias) preserves accuracy exactly (0.8700) while removing 16.9% of capability applications. No truth-free router beats unconditional application: the 0.8717 -> 0.9418 oracle gap needs a correctness signal this benchmark does not expose. Self-consistency across surface variants is far worse (0.64-0.77)."
+  },
+  {
+   "study": "SIA-1",
+   "result": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER",
+   "seal": "OMEGA-000001001",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia-1-adaptive-allocation-2026-11-30/",
+   "headline": "Adaptive allocation shifts the 80% decision frontier from 0.194 to ~0.157 at equal budget. It is a two-regime instrument: SIA is high-precision at small effects (0.408 power at delta=0.10, precision 1.000, 0 false promotions); halving is high-recall at large effects (0.988 at 0.20). No policy dominates."
+  },
+  {
+   "study": "SIA-1",
+   "result": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER",
+   "seal": "OMEGA-000001251",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia-cr-certify-retire-2026-11-30/",
+   "headline": "Adaptive allocation shifts the 80% decision frontier from 0.194 to ~0.157 at equal budget. It is a two-regime instrument: SIA is high-precision at small effects (0.408 power at delta=0.10, precision 1.000, 0 false promotions); halving is high-recall at large effects (0.988 at 0.20). No policy dominates."
+  },
+  {
+   "study": "SIA-10C",
+   "result": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS",
+   "seal": "OMEGA-000001070",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia10c-segmented-factor-2026-11-30/",
+   "headline": "A SHARED-TIME direction change (a different random contrast vector after t=60) does NOT cost the whole-trace factor control variate its F1: 0.845 stationary vs 0.832 after the change. The mechanism is measured: the model keeps BOTH directions, mean factor count 1.0 -> 2.0. Segmentation (separate slopes, one intercept over all rows) is therefore unnecessary: 0.855 vs 0.832, inside the 0.10 gate. This bounds SIA-9C's damage to DECORRELATING rotation, where the average loses rank; a shared-time change is absorbed by a higher factor count. 0 false discoveries on both null worlds."
+  },
+  {
+   "study": "SIA-11R",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001077",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia11r-real-cladder-2026-11-30/",
+   "headline": "REAL-DATA TRANSFER, published negative. On the official CLADDER release (8 real configurations x 2,040 questions), the factor control variate reduces the SE of the estimated improvement by 42% on the primary salt (ratio 0.58) but does NOT improve the decision: it selects FULL in 92.4% of 100-question draws vs 95.4% for the plain mean. On the replication salt the factor count is 4, the adjustment over-corrects (SE ratio 0.0005) and selection collapses to 50.6%. Held-out accuracy is unchanged within 0.01. Precision is not decision quality, and an uncapped factor count is unstable on real data."
+  },
+  {
+   "study": "SIA-12M",
+   "result": "PILOT_OPTIMISM_MEASURED",
+   "seal": "OMEGA-000001183",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia12m-pilot-audit-2026-11-30/",
+   "headline": "38 gated hypotheses compared across 5 studies: pilot 36 supported, sealed 32; 4 flipped (10.5%), every one optimistic, all in SIA-9C. The verdict class survived in 4/5 studies. The pilots are structurally underpowered: under the same effect and SD their MDE is 1.732x the sealed run's. The pilot is a design screen; the sealed run is the decision point."
+  },
+  {
+   "study": "SIA-13R",
+   "result": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED",
+   "seal": "OMEGA-000001248",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia13r-cv-shrinkage-2026-11-30/",
+   "headline": "SIA-11R's real-data collapse had a cause: the control-variate adjustment was applied at full strength, and an uncapped rank over-corrected. A single shrinkage factor lambda, chosen by out-of-sample error on the question bank, detects it and switches the estimator off. Replication salt: rank 4 -> CV lambda 0 -> selection 0.936 (plain 0.936), restoring the uncapped collapse at 0.530. Primary salt: rank 1 -> lambda 1 -> selection 0.932 vs plain 0.968. This is a SAFETY fix, not a lift: the repair does not beat the plain mean, and no lift is claimed."
+  },
+  {
+   "study": "SIA-17S",
+   "result": "STREAMING_CONCENTRATION_SUPPORTED",
+   "seal": "OMEGA-000001249",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia17s-streaming-discovery-2026-11-30/",
+   "headline": "Every SIA study assumed the candidate set was known in advance. Here candidates stream in. A 12-sample arrival-time pilot matches uniform recall (5.62/5.60 of 6 vs 5.83/5.86) while cutting false discoveries from 6.29/6.77 to 0.10/0.09 \u2014 a ~63x / ~74x precision gain. The win is precision, not recall. Truncated exploration loses ~2 discoveries and two-stage re-piloting is worse; both are published negatives."
+  },
+  {
+   "study": "SIA-18C",
+   "result": "STREAMING_PRECISION_ROBUST",
+   "seal": "OMEGA-000001250",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia18c-cost-aware-streaming-2026-11-30/",
+   "headline": "SIA-17S's precision win replicates in the base cell (false 0.25 vs uniform 6.60 primary; 0.12 vs 6.10 replication) and holds in all eight stress cells, including adversarial arrival order and a bursty real-rate. The assumed lever is refuted: ranking by precision per unit cost LOSES recall under mixed cost (3.50 vs cost-blind 4.65 primary; 3.58 vs 4.28 replication) because cost is uncorrelated with truth here, so dividing by cost is pure bias. Precision, not cost-awareness, carries the result."
+  },
+  {
+   "study": "SIA-19V",
+   "result": "STATISTICAL_CORE_UNDER_TESTED_REPAIR_PROVEN",
+   "seal": "OMEGA-000001255",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia19v-mutation-audit-2026-11-30/",
+   "headline": "The four boundary assertions in tests/test_rsd.py kill only 30/137 single-operator mutants of cain/decidability/stats.py (score 0.219); 107 survive, and 72 of them change at least one of the 50 published RSD-1 classifications (of 99 harmful mutants). A repaired suite \u2014 pinning ALPHA/SESOI/POWER and the t-quantile, asserting every classifier boundary from both sides, and a golden test over the 50 published rows \u2014 kills 99/99 harmful mutants and raises the score to 0.810. The repair is applied to tests/test_rsd.py in the repository, not only measured."
+  },
+  {
+   "study": "SIA-2",
+   "result": "SPARSE_DISCOVERY_FRONTIER_SUPPORTED",
+   "seal": "OMEGA-000001004",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia2-sparse-discovery-2026-11-30/",
+   "headline": "With 40 candidates and three real changes at a fixed 2,400-evaluation budget, sequential halving finds 1.71 of 3 at delta=0.20 against fixed's 1.05 and the screen's 0.96, at 99.5% precision; at delta=0.25 it finds 2.56 of 3. The sparse frontier is 0.25 at this budget; 0.15 is below it."
+  },
+  {
+   "study": "SIA-20M",
+   "result": "GUARD_MUTATION_AUDITED_GAP_FIXED",
+   "seal": "OMEGA-000001261",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia20m-guard-audit-2026-11-30/",
+   "headline": "The KEYSTONE fix-safety gate (keystone/guard.py) decides whether a fix may be called verified. Its 15 assertions kill only 33/67 single-operator mutants (score 0.492); 1 survivor certifies a held-out unsafe fix. The unmutated gate also certified every pathlib file operation: Path.write_text / write_bytes / unlink / mkdir all returned ok=True with no violation, so a fix could write to or delete from disk and still be certified VERIFIED_FIX. The repair adds the pathlib methods to the file-write check and a table-driven regression over the full declared dangerous-module and dangerous-call sets; t"
+  },
+  {
+   "study": "SIA-21A",
+   "result": "ALIAS_RESOLUTION_GATE_SUPPORTED",
+   "seal": "OMEGA-000001312",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia21a-alias-gate-2026-11-30/",
+   "headline": "The KEYSTONE fix-safety gate (keystone/guard.py) refused 5/15 primary and 5/10 replication aliased unsafe fixes. It certified `import os as o; o.system('id')`, `from os import remove`, `from shutil import rmtree`, `from builtins import eval as e`, and `from pathlib import Path as P; P('/tmp/x').open('w')`. A syntactic alias-resolving repair now refuses 15/15 primary, 10/10 replication, allows 8/8 benign alias uses, and keeps the existing suite green (============================== 21 passed in 1.20s ==============================)."
+  },
+  {
+   "study": "SIA-3",
+   "result": "DISCOVERY_COST_CURVE_MEASURED",
+   "seal": "OMEGA-000001009",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia3-discovery-cost-2026-11-30/",
+   "headline": "A 0.20 sparse discovery costs B=4,800 for 2 of 3; a 0.15 discovery is not reached by B=9,600. The halving advantage is a budget window: at the top of the grid on the 0.15 effect, fixed allocation catches it (H3 failed)."
+  },
+  {
+   "study": "SIA-4",
+   "result": "REGIME_TRANSFER_PARTIAL",
+   "seal": "OMEGA-000001016",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia4-regime-transfer-2026-11-30/",
+   "headline": "No universal policy test failed: halving is best in every tested regime. The diagnose-then-allocate meta adds +0.044 over halving (below the 0.05 gate) and loses in R1/R4; it is a published partial, not a promoted policy."
+  },
+  {
+   "study": "SIA-5",
+   "result": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED",
+   "seal": "OMEGA-000001025",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia5-adaptive-discovery-2026-11-30/",
+   "headline": "A method change, not a budget change: synchronized evaluation blocks with paired certification against a reference panel, used only when round-1 data shows a shared shock. At delta 0.20 two of three real improvements are found at 2,400 evaluations instead of 4,800; at delta 0.15 2/3 is reached at 9,600 where halving (SIA-3) never reaches it. 0 false discoveries above 0.025/world on all-null worlds; the diagnosis paired in 99.9% of shock worlds and 0% of no-shock worlds. Cost: in no-shock worlds salt 1 shows a small measured loss (-0.18, NEGATIVE paired outcome), within the preregistered 0.30 n"
+  },
+  {
+   "study": "SIA-6",
+   "result": "HETEROGENEITY_ROBUST_METHOD_SUPPORTED",
+   "seal": "OMEGA-000001026",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia6-heterogeneous-loading-2026-11-30/",
+   "headline": "SIA-5 assumed every candidate loads equally on the shared shock. With heterogeneous loadings (beta in U(0,2)) SIA-5 falls from 1.79 to 1.06 true discoveries per world while a per-candidate regression control variate stays at 1.78 (salt 2: 0.97 vs 1.81); paired +0.84/+0.73, CONFIRMED. With equal loadings the two are indistinguishable (INFORMATIVE_NULL). 0 false discoveries on null worlds. Without a shared shock it trails halving by 0.075, inside the 0.30 bound."
+  },
+  {
+   "study": "SIA-7",
+   "result": "COVARIATE_ADJUSTED_META_DISCOVERY_SUPPORTED",
+   "seal": "OMEGA-000001028",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia7-covariate-meta-2026-11-30/",
+   "headline": "Every second-order RSI test here compared research policies by an unconditional average and returned parity or a null. With a planted 3-point meta-effect at 256 worlds, the plain paired estimator decides at power 0.588; ANCOVA on a free covariate at 0.855 (MDE 0.0384 -> 0.0280), type-I <= 5% on nulls, replicated on salt 2. At 128 worlds the plain MDE (0.0543) is above the RSD-1 5-point bar and the adjusted MDE (0.0398) is below it. On the full official CLADDER v1 release the ACX capability's per-question effect averages +0.282 but is +0.858 where the control solver is wrong and -0.127 where it"
+  },
+  {
+   "study": "SIA-7C",
+   "result": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+   "seal": "OMEGA-000001032",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia7c-contrast-shock-2026-11-30/",
+   "headline": "A shared shock need not be common-mode. When it is a CONTRAST (helps half the candidates, hurts the other half) its mean is zero and every mean-based control is blind to it. In the sealed run the block-mean control (SIA-5) reaches F1 0.394 on the contrast cells while a factor model on the differenced series reaches 1.036 (salt 2: 0.485 vs 0.643). With a common-mode-only shock the factor count is 0 and the method falls back to SIA-5 exactly (0.750 vs 0.763). 0 false discoveries on null worlds; the block mean's failure is not only lost power."
+  },
+  {
+   "study": "SIA-7F",
+   "result": "MULTIFACTOR_METHOD_SUPPORTED",
+   "seal": "OMEGA-000001030",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia7f-multifactor-2026-11-30/",
+   "headline": "A rank-adaptive factor-model control variate recovers the nuisance rank 3/3 (MP edge), yields 0 false discoveries at every F, and beats a matched rank-1 control at F=2 (0.83 vs 0.62) and F=3 (0.61 vs 0.35). End to end it does NOT beat SIA-6's unchanged engine (F=2 -0.392, F=3 -0.188): the selection/confirmation split plus a family-wise gate costs more power than the sharper estimator recovers. That is the plateau diagnosis, not a hidden regression."
+  },
+  {
+   "study": "SIA-9C",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001059",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sia9c-rotating-contrast-2026-11-30/",
+   "headline": "A DECORRELATING rotation (each candidate's contrast exposure flips at its own time) costs the whole-trace estimator about a third of its F1 gain (0.842 stationary -> 0.505) but removes only 0.183 of detection, so the preregistered composite gate (F1 >= 0.15 AND detection >= 0.20) was NOT met. A windowed estimate (W=2) raises detection 0.817 -> 0.967 (+0.150, below the 0.20 gate) but does NOT recover F1 (0.502 vs 0.505). A SYNCHRONISED flip is a gauge transformation: 0.827 vs 0.842, no material loss. The pilot's 'unsafe stale covariance' signal did not survive 60 worlds (0.000 vs 0.017)."
+  },
+  {
+   "study": "SML-1",
+   "result": "SUPERORGANISM_LOOP_SUPPORTED",
+   "seal": "OMEGA-000001339",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sml-superorganism-loop-2026-11-30/",
+   "headline": "SUPERORGANISM_LOOP_SUPPORTED"
+  },
+  {
+   "study": "SML-1",
+   "result": "SUPERORGANISM_LOOP_SUPPORTED",
+   "seal": "OMEGA-000001561",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/sml-2-superorganism-loop-efficiency-2026-12-01/",
+   "headline": "SUPERORGANISM_LOOP_SUPPORTED"
+  },
+  {
+   "study": "SYNTH-2",
+   "result": "PARTIAL",
+   "seal": "OMEGA-000000968",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+   "headline": "A declared neighbourhood around the generation-1 operator solved sealed D5 at 0.905 against 0.802 for a cold search at two evaluations (+0.103); the advantage was gone by four evaluations (-0.027) and the arms tied at 16/32 (+0.000/+0.000). The warm start buys the first two evaluations, nothing after. A dev-guarded operator removed the SYNTH-1 DNF2 regression (0.9983 vs 0.9983) while keeping the D3 gain (0.9666). Verdict PARTIAL, 4/5 gates (H2 failed)."
+  },
+  {
+   "study": "XLT-1",
+   "result": "NOT_SUPPORTED",
+   "seal": "OMEGA-000001031",
+   "seal_number": 0,
+   "url": "https://clawx.click/evidence/xlt-cross-lineage-transfer-2026-11-30/",
+   "headline": "The OEL joint-search + held-out-verification macro was ported to the SIA-6 method design (24 configurations of reference panel, pairing threshold and block fraction). There is an apparent per-world headroom of 0.281 / 0.115 of 3 true discoveries, but the split-half transferable gain is +0.094 [0.088, 0.101] on one salt and -0.052 [-0.058, -0.046] on the other, and the configuration ranking is unreliable (median rho 0.400 / 0.163). The gated configuration's held-out effect changes sign (2.604 -> 2.531; 2.396 -> 2.490), and on salt 2 it regressed a source regime (2.8125 -> 2.750). No stable cros"
+  }
+ ]
+}

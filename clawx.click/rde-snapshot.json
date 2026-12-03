@@ -1,0 +1,224 @@
+{
+ "schema": "cain42.rde.snapshot.v1",
+ "study": "RDE-1",
+ "title": "Recursive discovery engine: a synthesised mechanism escapes the declared library; a lifted meta-search does not",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PARTIAL",
+ "level_e": "NOT ESTABLISHED",
+ "rsi": "EXPERIMENTAL",
+ "agi": "NOT ESTABLISHED",
+ "means": {
+  "G0_DECLARED": 0.763021,
+  "G1_SYNTH": 0.967708,
+  "G2_META": 0.977604,
+  "G3_SECOND": 0.984896,
+  "ABLATION": 0.746875,
+  "RANDOM": 1.016667,
+  "FROZEN": 0.102083
+ },
+ "shift_means": {
+  "G0_DECLARED": 0.858854,
+  "G1_SYNTH": 1.057292,
+  "G2_META": 1.044271,
+  "G3_SECOND": 1.044792,
+  "ABLATION": 0.846875,
+  "RANDOM": 1.027604,
+  "FROZEN": 0.527604
+ },
+ "oracle_mean": 1.35625,
+ "oracle_gap": 0.378646,
+ "hypotheses": {
+  "H1_G1_gt_G0": {
+   "n": 160,
+   "mean": 0.204687,
+   "sd": 0.351304,
+   "se": 0.027773,
+   "t": 7.370018,
+   "p_one_sided": 8.530220532356744e-14,
+   "ci95": [
+    0.150252,
+    0.259123
+   ],
+   "mde80": 0.07782,
+   "required_n": 97,
+   "wins": 87,
+   "losses": 25,
+   "p_holm": 3.412088212942698e-13,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H2_G2_gt_G1": {
+   "n": 160,
+   "mean": 0.009896,
+   "sd": 0.313811,
+   "se": 0.024809,
+   "t": 0.398881,
+   "p_one_sided": 0.3449903683681285,
+   "ci95": [
+    -0.03873,
+    0.058521
+   ],
+   "mde80": 0.069515,
+   "required_n": 78,
+   "wins": 50,
+   "losses": 45,
+   "p_holm": 0.689980736736257,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H3_G2_gt_RANDOM": {
+   "n": 160,
+   "mean": -0.039063,
+   "sd": 0.349068,
+   "se": 0.027596,
+   "t": -1.4155,
+   "p_one_sided": 0.9215390354655325,
+   "ci95": [
+    -0.093151,
+    0.015026
+   ],
+   "mde80": 0.077325,
+   "required_n": 96,
+   "wins": 63,
+   "losses": 70,
+   "p_holm": 0.9215390354655325,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H4_G1_gt_ABLATION": {
+   "n": 160,
+   "mean": 0.220833,
+   "sd": 0.347347,
+   "se": 0.02746,
+   "t": 8.041946,
+   "p_one_sided": 4.421148182633319e-16,
+   "ci95": [
+    0.167011,
+    0.274655
+   ],
+   "mde80": 0.076943,
+   "required_n": 95,
+   "wins": 92,
+   "losses": 20,
+   "p_holm": 2.6526889095799914e-15,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H5_G3_gt_G1": {
+   "n": 160,
+   "mean": 0.017188,
+   "sd": 0.23609,
+   "se": 0.018665,
+   "t": 0.920861,
+   "p_one_sided": 0.1785614327065935,
+   "ci95": [
+    -0.019395,
+    0.05377
+   ],
+   "mde80": 0.052298,
+   "required_n": 44,
+   "wins": 26,
+   "losses": 22,
+   "p_holm": 0.5356842981197805,
+   "supported": false,
+   "supported_holm": false
+  },
+  "H6_G2_gt_G0": {
+   "n": 160,
+   "mean": 0.214583,
+   "sd": 0.35052,
+   "se": 0.027711,
+   "t": 7.743605,
+   "p_one_sided": 4.8318389007898015e-15,
+   "ci95": [
+    0.16027,
+    0.268897
+   ],
+   "mde80": 0.077646,
+   "required_n": 97,
+   "wins": 101,
+   "losses": 31,
+   "p_holm": 2.4159194503949007e-14,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H8_G1_gt_FROZEN": {
+   "n": 160,
+   "mean": 0.865625,
+   "sd": 0.466373,
+   "se": 0.03687,
+   "t": 23.477725,
+   "p_one_sided": 3.4445801424928225e-122,
+   "ci95": [
+    0.79336,
+    0.93789
+   ],
+   "mde80": 0.10331,
+   "required_n": 171,
+   "wins": 154,
+   "losses": 5,
+   "p_holm": 2.4112060997449758e-121,
+   "supported": true,
+   "supported_holm": true
+  },
+  "H7_no_negative_transfer": {
+   "n": 160,
+   "mean": 0.185417,
+   "sd": 0.408457,
+   "wins": 90,
+   "losses": 37,
+   "supported": true
+  }
+ },
+ "demand_map": {
+  "D1_escape_saturation": {
+   "status": "PARTIAL",
+   "evidence": "G1 0.968 vs G0 0.763 (+0.205); the winning systems are UCB systems absent from the declared 64."
+  },
+  "D2_discover_mechanisms": {
+   "status": "PARTIAL",
+   "evidence": "the UCB allocation + confirmation + fallback family was authored by the research agent from a measured diagnosis (the declared library saturates) and was not in the 64-system library; the runtime selected it. This is synthesis plus selection, NOT autonomous invention from a mechanism grammar."
+  },
+  "D3_generations_improve_each_other": {
+   "status": "NOT_SUPPORTED",
+   "evidence": "G2_META \u2212 G1 = 0.0099 (MDE 0.070); G3_SECOND \u2212 G1 = 0.0172."
+  },
+  "D4_collective": {
+   "status": "NOT_TESTED",
+   "evidence": "single lineage; no cross-lineage exchange in RDE-1."
+  },
+  "D5_better_researcher": {
+   "status": "PARTIAL",
+   "evidence": "the organism's search did not beat a random draw from the same space; the measurement method was not improved."
+  },
+  "D6_prove_improvements": {
+   "status": "SUPPORTED_FOR_THE_TESTED_CLAIMS",
+   "evidence": "fresh committed salts, held-out sealed families, compute-matched arms, a mechanism ablation, a random control, two salts, a standalone verifier and a row-level replay."
+  }
+ },
+ "statistics": {
+  "pairs": 160,
+  "paired_unit": "world",
+  "multiplicity": "Holm across the six p-valued hypotheses"
+ },
+ "limits": [
+  "constructed 40-programme microcosm; not a customer or real-world workload",
+  "the 64 declared systems and the 14 synthesised systems are operator-declared; the winning mechanism is not supplied, but the vocabulary is",
+  "the UCB allocation is a known algorithm family; RDE-1 demonstrates synthesis and selection, not invention ex nihilo",
+  "the mechanism family was authored by the research agent in this session from a measured diagnosis; the CAIN runtime did not invent it autonomously from a mechanism grammar, so Demand 2 is only partially addressed",
+  "deterministic systems, not LLM agents; 0 model calls, $0 API",
+  "record-level verification; the engine source is withheld and not re-executed by the public verifier",
+  "two salts on one host; not an independent reviewer or organisation",
+  "a random draw from the same extended space matched or beat the search, so the gain is attributable to the mechanism space, not to a better search procedure",
+  "the shifted family is a designed distribution shift, not a new domain",
+  "the sealed pool is 6 families per world; the oracle gap of 0.379 shows substantial untested headroom"
+ ],
+ "next_decisive_experiment": "Test whether a search procedure that allocates development families with the same UCB/elimination mechanism it discovered at the object level can beat a random draw from the same space, on fresh salts and with the oracle gap as the endpoint.",
+ "bundle": "https://clawx.click/evidence/rde-1-recursive-discovery-2026-12-01/",
+ "page": "/rde.html",
+ "seal": 1529,
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T12:26:37Z"
+}

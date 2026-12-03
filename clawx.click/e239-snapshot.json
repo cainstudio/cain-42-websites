@@ -1,0 +1,107 @@
+{
+ "schema": "cain42.e239.snapshot.v2",
+ "evolution": "E239",
+ "parent_evolution": "E237",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T01:14:54Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "sealed": {
+   "model_top": 67,
+   "model_top_2": 67,
+   "model_top_3": 62,
+   "model_top_4": 67,
+   "random_best": 67,
+   "grid_best": 60,
+   "fixed": 67,
+   "compute2x": 67,
+   "compute_max": 67
+  },
+  "primary": "model_top",
+  "primary_families": {
+   "A": 19,
+   "B": 17,
+   "C": 31
+  },
+  "proposals": {
+   "requested": 64,
+   "accepted": 64,
+   "meta": {
+    "attempts": 8,
+    "invalid": []
+   },
+   "random": 64,
+   "grid": 64
+  },
+  "brier": 0.1836666666666667,
+  "brier_ci95": [
+   0.166,
+   0.2016666666666667
+  ],
+  "forecast_pairs": 15,
+  "critic_rho": 0.6390096504226938,
+  "critic_p": 0.04147926036981509,
+  "spend_usd": 0.008071,
+  "calls": 47,
+  "budget_usd": 5.6
+ },
+ "hypotheses": {
+  "H1_model_gt_random": "NOT_SUPPORTED",
+  "H2_model_gt_fixed": "NOT_SUPPORTED",
+  "H3_model_gt_compute_max": "NOT_SUPPORTED",
+  "H4_forecast_calibration": "SUPPORTED",
+  "H5_policy_validity": "SUPPORTED",
+  "H6_critic_ranking": "SUPPORTED"
+ },
+ "policy_space": {
+  "generations": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "budget": [
+   1000,
+   2000,
+   4000,
+   8000
+  ],
+  "accept": [
+   "improve",
+   "improve_retain",
+   "margin"
+  ],
+  "orders": [
+   "insertion",
+   "shortest",
+   "longest",
+   "lexicographic"
+  ]
+ },
+ "seal": "OMEGA-000000174",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "c2541bbed8a2628080ed5f8a963455bd7e6d0585d83fbf09b41ca5279c4ca947",
+ "bundle": "https://clawx.click/evidence/e239-model-policies-2026-11-25/",
+ "verifier_checks": "70/70",
+ "tamper": "8/8 rejected",
+ "limits": [
+  "constructed string domain; no natural-language or scientific benchmark",
+  "one model (claude-haiku-5-5), one temperature/effort setting, one run",
+  "policy space is human-designed; the model selects within it, it does not write the engine",
+  "sealed tasks are program-disjoint but from the same generators",
+  "the strongest control uses the same maximum budget; if the model only wins by spending more, it is not a policy improvement",
+  "same team wrote engine, controls and verifier; no external reviewer",
+  "API cost is an estimate from token counts at published list prices, not provider billing",
+  "engine source withheld from the public bundle; the verifier re-applies published witnesses, it does not re-run the search",
+  "API spend $0.008071 of a $5.60 cap; estimate, not billing"
+ ],
+ "next": "discriminating domain, code-level proposals, forecast effect sizes, external reviewer",
+ "portal": {
+  "layouts": 2500,
+  "added_by_e239": 700,
+  "base": 1800
+ }
+}

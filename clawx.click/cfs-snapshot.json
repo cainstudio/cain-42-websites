@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.cfs.snapshot.v1",
+ "evolution": "CFS",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T19:29:06Z",
+ "verdict": "CALIBRATED_FORECAST_SUPPORTED",
+ "headline": {
+  "brier": [
+   0.00887779874943017,
+   0.009042868253212046
+  ],
+  "ece": [
+   0.02975585236507136,
+   0.036312437137577334
+  ],
+  "regret": {
+   "forecast": [
+    0.0489864011220498,
+    0.05869167291670408
+   ],
+   "screen": [
+    0.03948713280129919,
+    0.04111303550865978
+   ],
+   "selective": [
+    0.04022511569647723,
+    0.04201047192409326
+   ],
+   "uniform": [
+    0.05369785379205155,
+    0.05080620424116451
+   ],
+   "ucb": [
+    0.05876393473444322,
+    0.06288033784707041
+   ],
+   "poison_trust": [
+    0.36125367771446654,
+    0.36355972594738845
+   ],
+   "poison_verified": [
+    0.041062015937863336,
+    0.052609192634274354
+   ],
+   "oracle": [
+    0.0,
+    0.0
+   ]
+  },
+  "abstain": [
+   0.015625,
+   0.03125
+  ],
+  "poison_promoted": [
+   0.984375,
+   0.96875
+  ],
+  "forgeries": [
+   6144,
+   6144
+  ],
+  "forgeries_rejected": [
+   6144,
+   6144
+  ],
+  "heldout": 12,
+  "candidates": 60,
+  "budget": 240,
+  "entries": [
+   241,
+   241
+  ],
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_heldout_calibration": "SUPPORTED",
+  "H2_no_decision_tax": "SUPPORTED",
+  "H3_selective_safe": "SUPPORTED",
+  "H4_poison_boundary": "SUPPORTED",
+  "H5_budget": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000803",
+ "seal_number": 803,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/",
+ "limits": [
+  "Constructed 60-candidate experiment microcosm; outcomes are deterministic Bernoulli draws from the committed salt, not LLM agents.",
+  "Cell effects are designed to be learnable; the held-out candidate of each cell is never run.",
+  "The forecast is a signed claim about an experiment, never an authorization.",
+  "The insider is a declared weak adversary: 12 forged successes each on the eight weakest candidates.",
+  "At this budget the forecast does NOT beat a careful empirical screen (regret within 0.02, not lower); its value is held-out calibration, the refusal bound and the poison boundary.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI, not AGI."
+ ]
+}

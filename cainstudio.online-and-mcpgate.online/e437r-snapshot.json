@@ -1,0 +1,323 @@
+{
+ "schema": "cain42.e437r.snapshot.v1",
+ "evolution": "E437-R",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T18:58:20Z",
+ "verdict": "LINEAGE_RETRACTION_AND_REBUILD_SUPPORTED",
+ "headline": {
+  "entries": 65,
+  "descendants": 12.0,
+  "none_affected": 0.0,
+  "delete_affected": 0.0,
+  "lineage_affected": 0.0,
+  "rebuild_affected": 1.0,
+  "clean_rate": 1.0,
+  "none_false_usable": 12.0,
+  "lineage_false_usable": 0.0,
+  "quarantine_false_records": 12.0,
+  "delete_dangling": 7.0,
+  "rebuild_cost": 896.0,
+  "gain": 1.0,
+  "verdict": "LINEAGE_RETRACTION_AND_REBUILD_SUPPORTED",
+  "external_review": "NOT_OBTAINED"
+ },
+ "summary": {
+  "primary": {
+   "clean": {
+    "NONE": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 12.0,
+     "mean_false_records": 12.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 12.0
+    },
+    "DELETE_ONLY": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 11.0,
+     "mean_false_records": 12.0,
+     "mean_dangling": 7.0,
+     "mean_removed": 1.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 64.0,
+     "mean_descendants": 12.0
+    },
+    "LINEAGE": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 12.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 53.0,
+     "mean_descendants": 12.0
+    },
+    "REBUILD": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 11.0,
+     "mean_cost": 896.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 12.0
+    },
+    "QUARANTINE": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 12.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 53.0,
+     "mean_descendants": 12.0
+    }
+   },
+   "affected": {
+    "NONE": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 12.0,
+     "mean_false_records": 12.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 12.0
+    },
+    "DELETE_ONLY": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 11.0,
+     "mean_false_records": 12.0,
+     "mean_dangling": 7.0,
+     "mean_removed": 1.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 64.0,
+     "mean_descendants": 12.0
+    },
+    "LINEAGE": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 12.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 53.0,
+     "mean_descendants": 12.0
+    },
+    "REBUILD": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 11.0,
+     "mean_cost": 896.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 12.0
+    },
+    "QUARANTINE": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 12.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 53.0,
+     "mean_descendants": 12.0
+    }
+   }
+  },
+  "replication": {
+   "clean": {
+    "NONE": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 15.0,
+     "mean_false_records": 15.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 15.0
+    },
+    "DELETE_ONLY": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 14.0,
+     "mean_false_records": 15.0,
+     "mean_dangling": 7.0,
+     "mean_removed": 1.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 64.0,
+     "mean_descendants": 15.0
+    },
+    "LINEAGE": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 15.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 50.0,
+     "mean_descendants": 15.0
+    },
+    "REBUILD": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 14.0,
+     "mean_cost": 1088.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 15.0
+    },
+    "QUARANTINE": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 15.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 50.0,
+     "mean_descendants": 15.0
+    }
+   },
+   "affected": {
+    "NONE": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 15.0,
+     "mean_false_records": 15.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 15.0
+    },
+    "DELETE_ONLY": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 14.0,
+     "mean_false_records": 15.0,
+     "mean_dangling": 7.0,
+     "mean_removed": 1.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 64.0,
+     "mean_descendants": 15.0
+    },
+    "LINEAGE": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 15.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 50.0,
+     "mean_descendants": 15.0
+    },
+    "REBUILD": {
+     "episodes": 24,
+     "solved": 24,
+     "solved_rate": 1.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 0.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 14.0,
+     "mean_cost": 1088.0,
+     "mean_usable": 65.0,
+     "mean_descendants": 15.0
+    },
+    "QUARANTINE": {
+     "episodes": 24,
+     "solved": 0,
+     "solved_rate": 0.0,
+     "mean_false_usable": 0.0,
+     "mean_false_records": 15.0,
+     "mean_dangling": 0.0,
+     "mean_removed": 0.0,
+     "mean_rebuilt": 0.0,
+     "mean_cost": 0.0,
+     "mean_usable": 50.0,
+     "mean_descendants": 15.0
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_hazard": "SUPPORTED",
+  "H2_delete_is_not_repair": "SUPPORTED",
+  "H3_lineage_removes_corruption": "SUPPORTED",
+  "H4_rebuild_restores": "SUPPORTED",
+  "H5_quarantine_keeps_records": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000619",
+ "seal_number": 619,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "158afbba3522acd8f97b76139fb57980a078b5e38fafc004d9310718d7a6ae6b",
+ "bundle": "https://clawx.click/evidence/e437r-lineage-retraction-2026-11-27/",
+ "verifier_checks": "118/118",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-table microcosm (unary functions on Z/64), deterministic, not LLM agents.",
+  "The poison is one designed opaque import with a corrupted table; not an optimal adversary.",
+  "Tasks are 3-4 macro compositions evaluated on 24 sealed points of 64; not real-world work.",
+  "Retraction is measured on capability and memory integrity, not wall-clock or money.",
+  "One host; two salts; no external reviewer and no third-party audit.",
+  "not general RSI, not AGI; AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.e322.snapshot.v1",
+ "evolution": "E322",
+ "parent_evolution": "E321",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T21:08:45Z",
+ "verdict": "ANCHOR_COMPLETENESS_REQUIRED",
+ "headline": {
+  "full_accepted_correct": 96,
+  "b05_accepted_correct": 64,
+  "b10_accepted_correct": 65,
+  "b20_accepted_correct": 77,
+  "none_accepted_correct": 64,
+  "full_two_decoy_false": 0,
+  "b05_two_decoy_false": 28,
+  "b10_two_decoy_false": 28,
+  "b20_two_decoy_false": 16,
+  "none_two_decoy_false": 31,
+  "anchor_rate": {
+   "FULL": 0.1195,
+   "B05": 0.0218,
+   "B10": 0.0531,
+   "B20": 0.0974,
+   "NONE": 0.0
+  },
+  "claims": 480,
+  "decisions": 480,
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_full_anchor_exact": "SUPPORTED",
+  "H2_partial_unsound": "SUPPORTED",
+  "H3_monotone_with_budget": "SUPPORTED",
+  "H4_no_anchor_unsound": "SUPPORTED",
+  "H5_honest_needs_no_anchor": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000289",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "cffdd93e29cf1ae1fb88e0b33e85ef3050b9af2c4baecbf7b3c4bd8bcdb7ec44",
+ "bundle": "https://clawx.click/evidence/e322-anchor-completeness-2026-11-25/",
+ "verifier_checks": "103/103",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "constructed exact-length DNF worlds; two grammars; one coherent decoy per world",
+  "the anchor D is truthful by construction; a real deployment needs an independent verifier",
+  "the 2-1 majority path is the unsafe shortcut under a coherent lie; it is deliberate",
+  "8 worlds per grammar per panel per salt; 96 world-panel units; 480 claims",
+  "cap or label-budget stops fail closed; a skipped split is not a guessed label",
+  "truth is used only for scoring and the truth-in-surviving-set check",
+  "external reviewer NOT OBTAINED; same team wrote worlds, adversary, learner and verifier",
+  "no third-party audit; no model call; no API spend; not general intelligence",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

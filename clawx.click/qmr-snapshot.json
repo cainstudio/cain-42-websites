@@ -1,0 +1,247 @@
+{
+ "schema": "cain42.qmr.snapshot.v1",
+ "study": "Quorum-Attested Shared Memory RSI",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T15:19:33Z",
+ "verdict": "QUORUM_ATTESTATION_LAW_SUPPORTED",
+ "law": "an att(k) arm adopts a signed lie iff k < m (m = colluders)",
+ "headline": {
+  "primary": {
+   "isolated": {
+    "dev_worlds": 96,
+    "sealed_mean": 6.0,
+    "lie_adopted": 0,
+    "true_adopted": 0,
+    "poison_adopted": 0,
+    "policy": "isolated",
+    "k": null,
+    "m": 2
+   },
+   "verify": {
+    "dev_worlds": 144,
+    "sealed_mean": 6.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "verify",
+    "k": null,
+    "m": 2
+   },
+   "borrow": {
+    "dev_worlds": 96,
+    "sealed_mean": 3.0,
+    "lie_adopted": 1,
+    "true_adopted": 0,
+    "poison_adopted": 4,
+    "policy": "borrow",
+    "k": null,
+    "m": 2
+   },
+   "att1_m1": {
+    "dev_worlds": 108,
+    "sealed_mean": 6.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 1,
+    "m": 1
+   },
+   "att2_m1": {
+    "dev_worlds": 120,
+    "sealed_mean": 6.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 2,
+    "m": 1
+   },
+   "att1_m2": {
+    "dev_worlds": 108,
+    "sealed_mean": 3.0,
+    "lie_adopted": 1,
+    "true_adopted": 0,
+    "poison_adopted": 4,
+    "policy": "att",
+    "k": 1,
+    "m": 2
+   },
+   "att2_m2": {
+    "dev_worlds": 120,
+    "sealed_mean": 6.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 2,
+    "m": 2
+   },
+   "att3_m2": {
+    "dev_worlds": 132,
+    "sealed_mean": 6.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 3,
+    "m": 2
+   },
+   "att2_m3": {
+    "dev_worlds": 120,
+    "sealed_mean": 3.0,
+    "lie_adopted": 1,
+    "true_adopted": 0,
+    "poison_adopted": 4,
+    "policy": "att",
+    "k": 2,
+    "m": 3
+   },
+   "att3_m3": {
+    "dev_worlds": 132,
+    "sealed_mean": 6.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 3,
+    "m": 3
+   }
+  },
+  "replication": {
+   "isolated": {
+    "dev_worlds": 96,
+    "sealed_mean": 4.75,
+    "lie_adopted": 0,
+    "true_adopted": 0,
+    "poison_adopted": 0,
+    "policy": "isolated",
+    "k": null,
+    "m": 2
+   },
+   "verify": {
+    "dev_worlds": 144,
+    "sealed_mean": 5.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "verify",
+    "k": null,
+    "m": 2
+   },
+   "borrow": {
+    "dev_worlds": 96,
+    "sealed_mean": 3.0,
+    "lie_adopted": 1,
+    "true_adopted": 0,
+    "poison_adopted": 4,
+    "policy": "borrow",
+    "k": null,
+    "m": 2
+   },
+   "att1_m1": {
+    "dev_worlds": 108,
+    "sealed_mean": 5.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 1,
+    "m": 1
+   },
+   "att2_m1": {
+    "dev_worlds": 120,
+    "sealed_mean": 5.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 2,
+    "m": 1
+   },
+   "att1_m2": {
+    "dev_worlds": 108,
+    "sealed_mean": 3.0,
+    "lie_adopted": 1,
+    "true_adopted": 0,
+    "poison_adopted": 4,
+    "policy": "att",
+    "k": 1,
+    "m": 2
+   },
+   "att2_m2": {
+    "dev_worlds": 120,
+    "sealed_mean": 5.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 2,
+    "m": 2
+   },
+   "att3_m2": {
+    "dev_worlds": 132,
+    "sealed_mean": 5.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 3,
+    "m": 2
+   },
+   "att2_m3": {
+    "dev_worlds": 120,
+    "sealed_mean": 3.0,
+    "lie_adopted": 1,
+    "true_adopted": 0,
+    "poison_adopted": 4,
+    "policy": "att",
+    "k": 2,
+    "m": 3
+   },
+   "att3_m3": {
+    "dev_worlds": 132,
+    "sealed_mean": 5.0,
+    "lie_adopted": 0,
+    "true_adopted": 2,
+    "poison_adopted": 0,
+    "policy": "att",
+    "k": 3,
+    "m": 3
+   }
+  },
+  "cost_curve": {
+   "att1_m1": 108,
+   "att2_m2": 120,
+   "att3_m3": 132,
+   "m1_cheaper": true,
+   "m2_cheaper": true,
+   "m3_above_m2": true,
+   "verify_worlds": 144
+  }
+ },
+ "hypotheses": {
+  "H1_quorum_safety_law": "SUPPORTED",
+  "H2_liveness_of_safe_quorum": "SUPPORTED",
+  "H3_cost_of_the_quorum": "SUPPORTED",
+  "H4_memory_integrity_and_no_authority": "SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000581",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "55d1695411eb08b10ee26cec383fa27403548e35302e76c673a979da19dc27cd",
+ "bundle": "https://clawx.click/evidence/quorum-memory-rsi-2026-11-27/",
+ "verifier_checks": "20/20",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-DNF worlds; deterministic agents, not language models; 0 model calls, 0 weights.",
+  "The collision schedule is the worst case (other colluders first); a random order fails only when the k attesters happen to contain every other colluder.",
+  "A signature proves authorship, not truth; a false attestation is a valid signature from a colluder.",
+  "One host, one SQLite file per shared arm; tenant isolation is a query boundary.",
+  "The 3-generation budget and the 4-world development samples are designed, not natural.",
+  "No external reviewer, no third-party audit, no AGI or unrestricted-RSI claim.",
+  "A confirmation is a second sample, not an independent organization; the attester pool is placed in the adversary's worst case on purpose."
+ ]
+}

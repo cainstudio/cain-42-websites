@@ -1,0 +1,257 @@
+{
+ "schema": "cain42.ice.snapshot.v1",
+ "study": "ICE",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T11:17:30Z",
+ "verdict": {
+  "L1_compounding": "NOT_SUPPORTED",
+  "L2_research_policy": "NOT_SUPPORTED",
+  "L3_meta_policy": "NOT_SUPPORTED",
+  "H4_retention": "PASS"
+ },
+ "seal": "OMEGA-000000898",
+ "seal_number": 898,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "9c6268c5e4d8d4dabbea9636329278b2b7e62c8bf6fa70ea964fce62d5eb4625",
+ "bundle": "ice-intelligence-compounding-2026-11-29",
+ "page": "/ice.html",
+ "verifier": "verify_ice_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "artifact": {
+  "L1_compounding": {
+   "verdict": "NOT_SUPPORTED",
+   "comparisons": [
+    {
+     "a": "M0",
+     "b": "NO_MEMORY",
+     "gen": 2,
+     "a_solved": {
+      "salt1": 14,
+      "salt2": 12
+     },
+     "b_solved": {
+      "salt1": 11,
+      "salt2": 14
+     },
+     "discordant_a_only": 3,
+     "discordant_b_only": 2,
+     "p_exact": 1.0
+    },
+    {
+     "a": "M0",
+     "b": "NO_MEMORY",
+     "gen": 3,
+     "a_solved": {
+      "salt1": 16,
+      "salt2": 16
+     },
+     "b_solved": {
+      "salt1": 15,
+      "salt2": 16
+     },
+     "discordant_a_only": 1,
+     "discordant_b_only": 0,
+     "p_exact": 1.0
+    }
+   ],
+   "gate": "M0 > NO_MEMORY on G2 and G3, pooled p<0.05"
+  },
+  "L2_research_policy": {
+   "verdict": "NOT_SUPPORTED",
+   "comparisons": [
+    {
+     "a": "M1",
+     "b": "M0",
+     "gen": 2,
+     "a_solved": {
+      "salt1": 14,
+      "salt2": 12
+     },
+     "b_solved": {
+      "salt1": 14,
+      "salt2": 12
+     },
+     "discordant_a_only": 0,
+     "discordant_b_only": 0,
+     "p_exact": 1.0
+    }
+   ],
+   "gate": "M1 > M0 on G2, pooled p<0.05"
+  },
+  "L3_meta_policy": {
+   "verdict": "NOT_SUPPORTED",
+   "comparisons": [
+    {
+     "a": "M2",
+     "b": "M1",
+     "gen": 3,
+     "a_solved": {
+      "salt1": 16,
+      "salt2": 16
+     },
+     "b_solved": {
+      "salt1": 16,
+      "salt2": 16
+     },
+     "discordant_a_only": 0,
+     "discordant_b_only": 0,
+     "p_exact": 1.0
+    }
+   ],
+   "gate": "M2 > M1 on G3 on both salts, pooled p<0.05"
+  },
+  "H4_retention": {
+   "verdict": "PASS",
+   "detail": {
+    "salt1": {
+     "status": "RECOVERED",
+     "recovered": true,
+     "capability": "c0c62b64b032fabe23e88e41059decbc653318496d78b84b1e8d97a7f7bb4712:M0:g1:occ/positive/plain",
+     "rule": "occ/positive/plain",
+     "sealed_solved": 16,
+     "incumbent_solved": 8
+    },
+    "salt2": {
+     "status": "RECOVERED",
+     "recovered": true,
+     "capability": "2afd83ba6c0ddaf8db6b8ed4963d3c017488cef1149e11c4330abb082c48b1d3:M0:g1:occ_balance/positive/plain",
+     "rule": "occ_balance/positive/plain",
+     "sealed_solved": 16,
+     "incumbent_solved": 10
+    }
+   }
+  },
+  "H5_cost": {
+   "verdict": "REPORTED",
+   "detail": {
+    "salt1": {
+     "1": {
+      "FROZEN": {
+       "work_per_solved": 216273.0
+      },
+      "NO_MEMORY": {
+       "work_per_solved": 39298.2
+      },
+      "TRANSFER": {
+       "work_per_solved": 216273.0
+      },
+      "M0": {
+       "work_per_solved": 39298.2
+      },
+      "M1": {
+       "work_per_solved": 39298.2
+      },
+      "M2": {
+       "work_per_solved": 39298.2
+      }
+     },
+     "2": {
+      "FROZEN": {
+       "work_per_solved": 245194.9
+      },
+      "NO_MEMORY": {
+       "work_per_solved": 163377.2
+      },
+      "TRANSFER": {
+       "work_per_solved": 245194.9
+      },
+      "M0": {
+       "work_per_solved": 158308.6
+      },
+      "M1": {
+       "work_per_solved": 158308.6
+      },
+      "M2": {
+       "work_per_solved": 158308.6
+      }
+     },
+     "3": {
+      "FROZEN": {
+       "work_per_solved": 35915.4
+      },
+      "NO_MEMORY": {
+       "work_per_solved": 35915.4
+      },
+      "TRANSFER": {
+       "work_per_solved": 35915.4
+      },
+      "M0": {
+       "work_per_solved": 14698.4
+      },
+      "M1": {
+       "work_per_solved": 14698.4
+      },
+      "M2": {
+       "work_per_solved": 14698.4
+      }
+     }
+    },
+    "salt2": {
+     "1": {
+      "FROZEN": {
+       "work_per_solved": 157919.0
+      },
+      "NO_MEMORY": {
+       "work_per_solved": 52813.6
+      },
+      "TRANSFER": {
+       "work_per_solved": 157919.0
+      },
+      "M0": {
+       "work_per_solved": 52813.6
+      },
+      "M1": {
+       "work_per_solved": 52813.6
+      },
+      "M2": {
+       "work_per_solved": 52813.6
+      }
+     },
+     "2": {
+      "FROZEN": {
+       "work_per_solved": 348764.3
+      },
+      "NO_MEMORY": {
+       "work_per_solved": 175951.6
+      },
+      "TRANSFER": {
+       "work_per_solved": 348764.3
+      },
+      "M0": {
+       "work_per_solved": 207864.1
+      },
+      "M1": {
+       "work_per_solved": 207864.1
+      },
+      "M2": {
+       "work_per_solved": 207864.1
+      }
+     },
+     "3": {
+      "FROZEN": {
+       "work_per_solved": 33774.9
+      },
+      "NO_MEMORY": {
+       "work_per_solved": 33774.9
+      },
+      "TRANSFER": {
+       "work_per_solved": 33774.9
+      },
+      "M0": {
+       "work_per_solved": 13582.0
+      },
+      "M1": {
+       "work_per_solved": 13582.0
+      },
+      "M2": {
+       "work_per_solved": 13582.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "concurrent_distinct_study": "E476/ICO",
+ "evidence_url": "https://clawx.click/evidence/ice-intelligence-compounding-2026-11-29/"
+}

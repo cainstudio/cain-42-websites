@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.ascendant.competitors.v1",
+ "retrieved": "2026-11-29",
+ "note": "Primary-source claims only; none independently reproduced by CAIN.",
+ "frontier_rsi": {
+  "source": "https://frontier-rsi.org/ ; https://github.com/abundant-ai/frontier-rsi",
+  "what_is_ranked": "model + agent-harness pairs (e.g. Gemini 4 Neon / Antigravity CLI), not research systems",
+  "tasks": "27 (8 public in repo), real GPU: 1-2x H100, 2-8 h each",
+  "scoring": "avg@4 per task, mean over tasks (repo README says avg@2; snapshots disagree)",
+  "leaderboard": [
+   [
+    "Gemini 4 Neon (Antigravity CLI, xhigh)",
+    35.2
+   ],
+   [
+    "Claude Fable 5.2 (Claude Code, max)",
+    33.6
+   ],
+   [
+    "Claude Opus 5.5 (Claude Code, max)",
+    32.6
+   ],
+   [
+    "GPT-6.2 Astra (Codex, max)",
+    30.8
+   ],
+   [
+    "Gemini 4 Carbon",
+    29.2
+   ],
+   [
+    "Gemini 4 Argon",
+    22.2
+   ]
+  ],
+  "cain_status": "NOT ENTERED. Blocked: host has no GPU (no nvidia-smi; 8 CPU, 30 GB). CAIN is not a model; an entry would be a model+CAIN-harness pair requiring H100 time and model API spend, both needing owner approval. Submission process not retrievable (site renders client-side)."
+ },
+ "aide2": {
+  "source": "arXiv 2609.26457",
+  "claim": "two-loop harness-level RSI from AIDE0; 7 successive improvements in an 8-day run on AI R&D tasks; real LLM",
+  "vs_cain": "public tasks + real model (CAIN: constructed tasks, 0 model calls); single incumbent lineage; no signed offline verifier found"
+ },
+ "rsi_env": {
+  "source": "arXiv 2611.01736; community impl github.com/kenhuangus/rsi-env",
+  "claim": "persistent environment, independent Host Controller, 3 settings; SimpleQA 82.0 -> 85.0 -> 88.0 across generations",
+  "vs_cain": "public benchmark, multi-generation gain on a real model; CAIN has no matched run"
+ },
+ "matched_comparison": "NOT RUN. A fair head-to-head needs the same model and tasks; that requires paid model API calls (owner approval) and, for FrontierRSI tasks, GPUs."
+}

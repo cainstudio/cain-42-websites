@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.e379m.snapshot.v1",
+ "evolution": "E379-M",
+ "parent_evolution": "E372-U",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T17:32:33Z",
+ "verdict": "NOT_SUPPORTED",
+ "headline": {
+  "episodes": 96,
+  "episodes_primary": 48,
+  "episodes_replication": 48,
+  "honest_correct": 10,
+  "honest_ece": 0.166667,
+  "one_liar_correct": 9,
+  "common_correct": 0,
+  "common_confidence": 1.0,
+  "common_brier": 1.0,
+  "common_minority_consistency": 1.0,
+  "incoherent_correct": 11,
+  "incoherent_minority_consistency": 0.695833,
+  "replication_honest_correct": 7,
+  "replication_common_correct": 0,
+  "replication_common_confidence": 1.0,
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "conditions": [
+  "honest",
+  "one_liar",
+  "common_alt",
+  "incoherent"
+ ],
+ "hypotheses": {
+  "H1_honest_is_correct_and_calibrated": "NOT_SUPPORTED",
+  "H2_common_mode_is_maximally_overconfident": "SUPPORTED",
+  "H3_one_liar_is_outvoted": "SUPPORTED",
+  "H4_structure_visible_truth_invisible": "NOT_SUPPORTED",
+  "H5_replication": "SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ },
+ "law": "uniqueness confidence is certainty without truth: a coherent alternative produces a unique cover, so the colony is most confident exactly when the corruption is coherent",
+ "finding": "Under the E372-U common alternative the colony is 0/12 correct at stated confidence 1.0 (Brier 1.0). Honest labels 10/12; one static liar outvoted 9/12. The minority structure reveals a coalition (1.0 under common-mode) but incoherent noise is also partly structured (0.70), and the preregistered H1/H4 gates missed; verdict NOT_SUPPORTED, mechanism unchanged.",
+ "seal": "OMEGA-000000428",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "8fafafa82037b1b8cd7ddf5d17a1d4a133d7d1e2b892a2c2a4b334639709ba67",
+ "bundle": "https://clawx.click/evidence/e379m-certainty-without-truth-2026-11-26/",
+ "verifier_checks": "22/22",
+ "tamper": "15/15 rejected",
+ "external_review": "NOT_OBTAINED"
+}

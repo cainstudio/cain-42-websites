@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.e345r.snapshot.v1",
+ "evolution": "E345-R",
+ "parent_evolution": "E344-P",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T04:06:08Z",
+ "verdict": "IMMEDIATE_CROSS_PROCESS_REVOCATION",
+ "headline": {
+  "epoch": {
+   "revoked": 8,
+   "cells": 8,
+   "post_fence_total": 0,
+   "claims": 0,
+   "executed_equals_fence": 8,
+   "typed_revocation": 8,
+   "executed_total": 136
+  },
+  "parity": {
+   "matched": 8,
+   "cells": 8,
+   "executed_total": 922,
+   "duplicate_permits": 0
+  },
+  "mint_denied": {
+   "zero_reads": 8,
+   "cells": 8,
+   "claims": 0,
+   "typed_revocation": 8
+  },
+  "token_dead": {
+   "refused": 8,
+   "cells": 8,
+   "accepted": 0,
+   "typed": 8
+  },
+  "contrast": {
+   "e344p_cached_post_fence_reads": 135,
+   "e345r_epoch_post_fence_reads": 0
+  }
+ },
+ "replication": {
+  "post_fence": 0,
+  "parity": 4,
+  "mint_denied": 4,
+  "token_dead": 4
+ },
+ "hypotheses": {
+  "H1_epoch_kill_zero_post_fence": "SUPPORTED",
+  "H2_parity": "SUPPORTED",
+  "H3_revoked_principal_cannot_mint": "SUPPORTED",
+  "H4_pre_revocation_token_dead": "SUPPORTED",
+  "H5_external_review": "BLOCKED"
+ },
+ "production_change": "opt-in per-call shared revocation epoch; default unchanged",
+ "seal": "OMEGA-000000338",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "6f490f00d6323441cf1fe350a6fcdfada7b71cf51c1e7ccb261c66d04144f70a",
+ "bundle": "https://clawx.click/evidence/e345r-immediate-revocation-2026-11-26/",
+ "verifier_checks": "34/34",
+ "tamper": "18/18 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256.",
+  "The boundary is the production interceptor and JIT issuer in two OS processes on one host sharing SQLite; not multi-host or a network boundary.",
+  "The revocation epoch is permanent and opt-in (CAIN_JIT_REVOCATION_ENFORCE=1); default interceptor behaviour is unchanged.",
+  "The shared HMAC key is a study secret (only its commitment is published); key management/KMS is not solved.",
+  "The supervisor is a separate OS process but the same host and administrator.",
+  "The E344-P cached-containment contrast (135 post-fence reads) is cited from that sealed bundle; it is not re-measured here.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "schema": "cain42.proven.v1",
+ "generated_at": "2026-11-28T23:25:33Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "sealed_records": 453,
+ "allowed_at_seal": 451,
+ "grades": {
+  "evidence": "A-",
+  "honesty": "A-",
+  "governance": "A-",
+  "consensus": "D+",
+  "methodology": "B",
+  "intelligence": "D+",
+  "security": "C+",
+  "operations": "C",
+  "product": "D",
+  "independence": "F",
+  "overall": "C+ (2.4/4.0)"
+ },
+ "claims": [
+  {
+   "claim": "Evidence bundles re-verify from clean copies",
+   "status": "SUPPORTED",
+   "detail": "453 sealed records; 451 ALLOWED at seal time. Each bundle's own verifier re-derives the result from the revealed salts.",
+   "evidence": "https://clawx.click/evidence/"
+  },
+  {
+   "claim": "Offline verifiers import no CAIN code",
+   "status": "SUPPORTED",
+   "detail": "Clean-room verifiers are published with the bundles and run under python3 -I.",
+   "evidence": "https://clawx.click/evidence/"
+  },
+  {
+   "claim": "Default-deny enforcement boundary",
+   "status": "SUPPORTED",
+   "detail": "Unlisted tool refused; replayed JIT capability refused; revocation fenced a live writer (600 requests, 0 writes).",
+   "evidence": "https://clawx.click/evidence/rwm-real-workload-2026-11-29/"
+  },
+  {
+   "claim": "Signed call scope (purpose, columns, row cap)",
+   "status": "SUPPORTED",
+   "detail": "4/4 in-scope executed, 4/4 attacks refused while the boundary allowed all eight.",
+   "evidence": "https://clawx.click/evidence/scope-signed-call-2026-11-29/"
+  },
+  {
+   "claim": "Real workload over real data",
+   "status": "SUPPORTED (operational data)",
+   "detail": "8 governed reads over 3,399,405 real production rows; 4/4 aggregates independently recomputed. Not customer data.",
+   "evidence": "https://clawx.click/evidence/real-governed-workload-2026-11-29/"
+  },
+  {
+   "claim": "Customer-run harness (no raw row leaves)",
+   "status": "SUPPORTED (harness only)",
+   "detail": "50 raw values sampled, 0 in the bundle; dry run on operational traffic. No customer has run it.",
+   "evidence": "https://clawx.click/evidence/cust-customer-harness-2026-11-29/"
+  },
+  {
+   "claim": "Byzantine consensus safety",
+   "status": "NOT ESTABLISHED",
+   "detail": "Two confirmed conflicting 3-of-4 commit certificates (mr-02 2026-11-15; mr-03 seq 386,367). The fix is not deployed; clusters quarantined for customer anchoring.",
+   "evidence": "/evidence/"
+  },
+  {
+   "claim": "AGI",
+   "status": "NOT ESTABLISHED",
+   "detail": "Early, narrow results on constructed tasks; no external benchmark, no independent reproduction.",
+   "evidence": "https://cainstudio.online/agi-evidence-index.html"
+  },
+  {
+   "claim": "Recursive self-improvement (RSI)",
+   "status": "EXPERIMENTAL",
+   "detail": "Bounded positives in constructed domains; several negative or inconclusive campaigns; no compounding, no external reviewer.",
+   "evidence": "https://cainstudio.online/rsi-research-lab.html"
+  },
+  {
+   "claim": "'AGI–RSI superorganism' as general superiority",
+   "status": "NOT SUPPORTED",
+   "detail": "E155 negative; E356 supports only governed collective correctness under Byzantine error at matched label cost.",
+   "evidence": "https://clawx.click/evidence/e357-superorganism-docket-2026-11-26/"
+  },
+  {
+   "claim": "Paying customers / revenue",
+   "status": "FOUNDER-ATTESTED, SMALL",
+   "detail": "2–3 customers, $97–$193 total; no ARR, no enterprise pilot, no audited accounts.",
+   "evidence": "https://cainstudio.online/investors.html"
+  },
+  {
+   "claim": "Third-party audit / SOC 2 / certification",
+   "status": "NONE",
+   "detail": "No external auditor, no pen test report, no certification.",
+   "evidence": "/evidence/"
+  },
+  {
+   "claim": "Independent witness",
+   "status": "NONE",
+   "detail": "All validators and keys are operated by the same team in one administrative domain.",
+   "evidence": "/evidence/"
+  },
+  {
+   "claim": "Production readiness at scale",
+   "status": "NOT ESTABLISHED",
+   "detail": "Single host, loopback boundary, no independent load test; hosted decision p50 ~2.3 s unless the snapshot data plane is enabled.",
+   "evidence": "/evidence/"
+  }
+ ],
+ "note": "Internal self-assessment. Not a certified audit, not an appraisal."
+}

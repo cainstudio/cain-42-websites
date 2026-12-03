@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.e384f.snapshot.v1",
+ "evolution": "E384-F",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T18:46:39Z",
+ "verdict": "DURABLE_FEDERATED_MEMORY_SUPPORTED",
+ "headline": {
+  "records": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "before": 10,
+  "after_restart": 10,
+  "after_revoke": 0
+ },
+ "hypotheses": {
+  "H1_records_survive_restart": "SUPPORTED",
+  "H2_grant_survives_restart": "SUPPORTED",
+  "H3_revocation_survives_restart": "SUPPORTED",
+  "H4_replay_refused_after_restart": "SUPPORTED",
+  "H5_cross_write_refused": "SUPPORTED",
+  "H6_grant_failures_and_tamper": "SUPPORTED",
+  "H7_no_authority": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000442",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "73e4909c80de541b9fac9b3f2f97cd5b870ede2b4d2f3d54d6a6a382ef8ca78a",
+ "bundle": "https://clawx.click/evidence/e384f-durable-federated-memory-2026-11-26/",
+ "verifier_checks": "29/29",
+ "tamper": "14/14 rejected",
+ "external_review": "NOT_OBTAINED",
+ "scope": "the federated boundary survives restart: records, grant, revocation and nonce protection are durable"
+}

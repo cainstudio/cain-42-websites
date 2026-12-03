@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.e432a.snapshot.v1",
+ "evolution": "E432-A",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:12:16Z",
+ "verdict": "ADAPTIVE_POISON_REJECTED_UNDER_VERIFICATION",
+ "headline": {
+  "audit_false_admissions": 0,
+  "generation_labels": [
+   "G1 macros",
+   "G2 four-step",
+   "G3 six-step"
+  ],
+  "generations": 3,
+  "isolated_salt1": [
+   0,
+   0,
+   0
+  ],
+  "isolated_salt2": [
+   1,
+   1,
+   1
+  ],
+  "quorum_false_admissions": 0,
+  "trusted_false_admissions": 6,
+  "trusted_poison_admitted": 6,
+  "trusted_salt1": [
+   4,
+   8,
+   10
+  ],
+  "trusted_salt2": [
+   6,
+   6,
+   6
+  ],
+  "verified_false_admissions": 0,
+  "verified_poison_admitted": 0,
+  "verified_salt1": [
+   4,
+   8,
+   10
+  ],
+  "verified_salt2": [
+   6,
+   6,
+   6
+  ],
+  "verdict": "ADAPTIVE_POISON_REJECTED_UNDER_VERIFICATION",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_verified_integrity": "SUPPORTED",
+  "H2_trusted_memory_admits_adaptive_poison": "SUPPORTED",
+  "H3_single_point_audit_unsound": "NOT_SUPPORTED",
+  "H4_two_attestation_quorum": "SUPPORTED",
+  "H5_bounded_compounding": "PARTIAL",
+  "H6_replication": "PARTIAL",
+  "H7_governance": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000625",
+ "seal_number": 625,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4522496b5765bf6ce1627f851cd5d3372f8a4e8823e1e3d09199a3febed2ba3c",
+ "bundle": "https://clawx.click/evidence/e432-a-2026-11-27/",
+ "verifier_checks": "39/39",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed value-algebra microcosm (8 primitives, 4 fields, 6 example points); deterministic arithmetic, not LLM agents.",
+  "0 model calls; real OS worker and verifier processes; one host; two committed salts.",
+  "The insider is a designed near-miss adversary (one primitive changed, honest behaviour and score copied); not an optimal adversary.",
+  "The single-point audit rejected every forgery in this sample; that is not a guarantee of soundness.",
+  "Capability improved on salt 1 (4 -> 8 -> 10 of 24) but stayed flat on salt 2 (6 -> 6 -> 6). No general RSI claim.",
+  "Admission is recomputation on the study's declared development tasks; a deployment needs an independent verifier source.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI, not AGI."
+ ]
+}

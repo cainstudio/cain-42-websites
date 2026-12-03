@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e291.snapshot.v1",
+ "evolution": "E291",
+ "parent_evolution": "E287",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-25T15:20:42Z",
+ "verdict": "PARTIAL",
+ "headline": {
+  "rho0": 22,
+  "rho50": 3,
+  "rho100": 0,
+  "rho0_fp": 0,
+  "rho50_fp": 0,
+  "rho100_fp": 0,
+  "rho0_rep": 23,
+  "rho100_rep": 1,
+  "single": 22,
+  "false_accepts": {
+   "protocol": 0,
+   "independent": 0
+  },
+  "anchor_per_label": 1.3560500695410291,
+  "episodes": 384,
+  "model_calls": 0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_single_honest": "SUPPORTED",
+  "H2_independent_quorum": "SUPPORTED",
+  "H3_half_correlation_leaks": "SUPPORTED",
+  "H4_full_correlation_collapses": "NOT_SUPPORTED",
+  "H5_independent_arms_are_safe": "SUPPORTED",
+  "H6_replication": "SUPPORTED"
+ },
+ "seal": "OMEGA-000000246",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "96a24abf1bb5456efa782754af4d9a018cdbfb95f3190f683684ce826fae63a8",
+ "bundle": "https://clawx.click/evidence/e291-correlated-anchors-2026-11-25/",
+ "verifier_checks": "16/16",
+ "tamper": "6/6 rejected",
+ "limits": [
+  "constructed DNF",
+  "same team wrote worlds, anchors, learner and verifier",
+  "correlation is modelled by shared hash-selected row sets, not a physical common cause",
+  "audit ties are resolved by the same anchors; a corrupted anchor can affect the audit",
+  "0 model calls; external reviewer NOT OBTAINED",
+  "external reviewer NOT OBTAINED; gate BLOCKED"
+ ]
+}

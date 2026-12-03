@@ -1,0 +1,118 @@
+{
+ "schema": "cain42.ico.snapshot.v1",
+ "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "verifier": "verify_ico_offline.py: exit 0, 0 failures (record level)",
+ "question": "Can a governed research loop turn a selected research policy into a verified, retained and transferable capability improvement, and does a protected per-family gate plus a candidate ladder dominate the frozen incumbent and a single-candidate gate?",
+ "hypotheses": {
+  "salt1": {
+   "H1": 0.039917,
+   "H2": 0.004634,
+   "H3": 0.031982,
+   "H4": 0.032288,
+   "H5": 0.007935,
+   "H6_median_cost": 1.0
+  },
+  "salt2": {
+   "H1": 0.034484,
+   "H2": -0.00263,
+   "H3": 0.02594,
+   "H4": 0.003357,
+   "H5": 0.008544,
+   "H6_median_cost": 1.5
+  }
+ },
+ "checks": {
+  "H1": true,
+  "H2": false,
+  "H3": true,
+  "H4": false,
+  "H5": false,
+  "H6": true,
+  "H7": false
+ },
+ "aggregate": {
+  "salt1": {
+   "FROZEN": {
+    "A": 0.92041,
+    "B": 0.731567,
+    "AB": 0.825989,
+    "C": 0.75177
+   },
+   "UNGATED": {
+    "A": 0.98291,
+    "B": 0.753174,
+    "AB": 0.868042,
+    "C": 0.78772
+   },
+   "GATED_TOP1": {
+    "A": 0.969727,
+    "B": 0.746216,
+    "AB": 0.857971,
+    "C": 0.78186
+   },
+   "GATED_LADDER": {
+    "A": 0.979004,
+    "B": 0.752808,
+    "AB": 0.865906,
+    "C": 0.784058
+   },
+   "ORACLE": {
+    "A": 0.981689,
+    "B": 0.749268,
+    "AB": 0.865478,
+    "C": 0.782227
+   }
+  },
+  "salt2": {
+   "FROZEN": {
+    "A": 0.912109,
+    "B": 0.655518,
+    "AB": 0.783814,
+    "C": 0.745422
+   },
+   "UNGATED": {
+    "A": 0.988281,
+    "B": 0.666199,
+    "AB": 0.82724,
+    "C": 0.761963
+   },
+   "GATED_TOP1": {
+    "A": 0.959473,
+    "B": 0.660034,
+    "AB": 0.809754,
+    "C": 0.748352
+   },
+   "GATED_LADDER": {
+    "A": 0.978027,
+    "B": 0.658569,
+    "AB": 0.818298,
+    "C": 0.748779
+   },
+   "ORACLE": {
+    "A": 0.988769,
+    "B": 0.667847,
+    "AB": 0.828308,
+    "C": 0.755493
+   }
+  }
+ },
+ "level": {
+  "level1_product": "see H1/H4",
+  "level2_gate_mechanism": "see H5",
+  "level3_longitudinal": "NOT TESTED (one generation only)"
+ },
+ "limits": [
+  "The ten research policies and four strategies are operator-authored; the loop selects, gates and transfers them, it does not invent inference rules.",
+  "Constructed boolean-rule microcosm, not a real-world or external benchmark.",
+  "One generation only: Level 3 (the improved gate producing a better gate) is NOT TESTED.",
+  "Two salts on one host; same team wrote engine, tasks and verifier; no external reviewer.",
+  "Gate and final sets are fresh but drawn from the same generator, so this is near transfer."
+ ],
+ "model_calls": 0,
+ "evidence": "/evidence/e476-ico-intelligence-compounding-2026-11-29/",
+ "verifier_path": "/evidence/e476-ico-intelligence-compounding-2026-11-29/verify_ico_offline.py",
+ "omega_seal": "OMEGA-000000902",
+ "seal_verdict": "ALLOWED"
+}

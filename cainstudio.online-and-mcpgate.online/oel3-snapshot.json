@@ -1,0 +1,103 @@
+{
+ "schema": "cain42.oel.snapshot.v1",
+ "study": "OEL-2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T12:15:41Z",
+ "verdict": "INVENTED_MACRO_NOT_SUPPORTED",
+ "seal": "OMEGA-000001019",
+ "seal_number": 1019,
+ "merkle_root": "40950ecf1f17749b139b4944bf686fe9d7802bd925e15cf93fa70e24b5243c5a",
+ "bundle": "e483-oel-invented-macro-2026-11-30",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "finding": "Published negative: the organism searched the declared composition grammar but could not invent a macro that reaches the declared-family ceiling on PX_C. Diagnosis: the pipeline fits stage-1 on marginal dev accuracy, so a parity stage masked by a balanced residual is not identified; even the per-family oracle composition reaches only ~0.71. The binding constraint is stage-1 identifiability, not the search.",
+ "headline": {
+  "arms": {
+   "FROZEN": {
+    "PX_A": 0.496875,
+    "PX_C": 0.508125,
+    "PX_D": 0.934375
+   },
+   "DECLARED": {
+    "PX_A": 1.0,
+    "PX_C": 0.6328125,
+    "PX_D": 0.5115625
+   },
+   "SEARCH": {
+    "PX_A": 1.0,
+    "PX_C": 0.7065625,
+    "PX_D": 0.8896875
+   },
+   "SEARCH_RANDOM": {
+    "PX_A": 0.5315625,
+    "PX_C": 0.51,
+    "PX_D": 0.474375
+   },
+   "ORACLE": {
+    "PX_A": 1.0,
+    "PX_C": 0.7065625,
+    "PX_D": 0.8896875
+   }
+  },
+  "selected": {
+   "PX_A": [
+    "PAR4",
+    "TT4"
+   ],
+   "PX_C": [
+    "PAR4",
+    "TT5"
+   ],
+   "PX_D": [
+    "PAR4",
+    "TT5"
+   ]
+  },
+  "second_process": {
+   "ok": true,
+   "vector": [
+    0.69,
+    0.73
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "pass": false
+  },
+  "H2": {
+   "pass": true
+  },
+  "H3": {
+   "pass": true
+  },
+  "H4": {
+   "pass": true
+  },
+  "H5": {
+   "pass": true
+  },
+  "H6": {
+   "pass": true
+  }
+ },
+ "decidability": {
+  "sesoi": 0.1,
+  "n": 16,
+  "mean": 0.07375,
+  "ci95": [
+   0.045837,
+   0.101663
+  ],
+  "mde80": 0.039904,
+  "required_n_80pct_for_SESOI": 3,
+  "outcome": "INFORMATIVE_NULL",
+  "paired_unit": "sealed PX_C world"
+ },
+ "links": {
+  "evidence": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/",
+  "page": "/oel3.html",
+  "verifier": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/verify_oel3_offline.py",
+  "preregistration": "https://clawx.click/evidence/e483-oel-invented-macro-2026-11-30/OEL3_PREREGISTRATION.json"
+ }
+}

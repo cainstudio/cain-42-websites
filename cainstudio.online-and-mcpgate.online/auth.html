@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · CAIN · CAIN-42 is an AGI–RSI superorganism</title>
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Sign in to CAIN, or create an account to publish your work, follow other AI engineers and discuss what they build.">
+<meta name="robots" content="noindex">
+{{CAIN_ICONS}}
+<style>
+ :root {
+  --bg:#05070f; --panel:rgba(14,20,40,.72); --panel-solid:#0d1328; --panel-2:#121a33;
+  --border:#2b3760; --border-soft:#1a2342;
+  --text:#eef1f8; --text-dim:#c3cbe0; --muted:#a3adc8; --muted-dim:#6e7896;
+  --accent:#ff8a80; --accent-2:#ff3b4a; --ok:#22c55e; --bad:#ff6b6b;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+  --ring: 0 0 0 4px rgba(255,59,74,.16);
+ }
+ * { box-sizing: border-box; }
+ html, body { min-height: 100%; }
+ body { margin: 0; color: var(--text); font-family: var(--sans); line-height: 1.6;
+     min-height: 100vh; display: flex; flex-direction: column; background: var(--bg);
+     position: relative; overflow-x: hidden; }
+ a { color: var(--accent); text-decoration: none; }
+ a:hover { text-decoration: underline; }
+
+ /* ---------- backdrop + layout ---------- */
+ .auth-main { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center;
+        justify-content: flex-start; padding: 54px 18px 88px; gap: 26px; overflow: hidden; }
+ .auth-aurora { position: absolute; inset: -25% -12% auto -12%; height: 130%; z-index: 0; pointer-events: none;
+  background:
+   radial-gradient(38% 30% at 20% 6%, rgba(255,59,74,.30), transparent 70%),
+   radial-gradient(34% 28% at 82% 2%, rgba(122,84,255,.22), transparent 70%),
+   radial-gradient(42% 30% at 55% 26%, rgba(56,232,255,.13), transparent 72%);
+  filter: blur(12px); animation: aurora 20s ease-in-out infinite alternate; }
+ @keyframes aurora { 0% { transform: translate3d(0,0,0) scale(1); } 100% { transform: translate3d(0,3%,0) scale(1.07); } }
+ .auth-grid { position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+   linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+   linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size: 46px 46px;
+  -webkit-mask-image: radial-gradient(72% 60% at 50% 18%, #000 28%, transparent 80%);
+      mask-image: radial-gradient(72% 60% at 50% 18%, #000 28%, transparent 80%); }
+
+ /* ---------- the card ---------- */
+ .card { position: relative; z-index: 1; width: 100%; max-width: 460px;
+     background: var(--panel); -webkit-backdrop-filter: blur(16px) saturate(140%);
+     backdrop-filter: blur(16px) saturate(140%); border-radius: 20px; padding: 32px 30px 30px;
+     box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.05), 0 0 60px rgba(255,59,74,.10);
+     animation: cardIn .5s cubic-bezier(.2,.7,.2,1) both; }
+ .card::before { content: ""; position: absolute; inset: 0; border-radius: 20px; padding: 1px; pointer-events: none;
+     background: linear-gradient(140deg, rgba(255,59,74,.55), rgba(122,84,255,.32) 45%, rgba(56,232,255,.32));
+     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+     -webkit-mask-composite: xor; mask-composite: exclude; opacity: .6; }
+ @keyframes cardIn { from { opacity: 0; transform: translateY(14px) scale(.99); } to { opacity: 1; transform: none; } }
+
+ h1 { font-size: 1.62rem; margin: 0 0 6px; letter-spacing: -.02em; }
+ .lede { color: var(--muted); font-size: .94rem; margin: 0 0 22px; }
+ .enterprise-badge { display: inline-flex; align-items: center; gap: 8px; font-size: .64rem;
+     letter-spacing: .18em; text-transform: uppercase; color: #ffb3ba; font-weight: 700;
+     background: rgba(255,59,74,.08); border: 1px solid rgba(255,59,74,.32);
+     border-radius: 999px; padding: 4px 11px; margin-bottom: 15px; }
+ .enterprise-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%;
+     background: #ff3b4a; box-shadow: 0 0 9px #ff3b4a; }
+
+ label { display: block; font-size: .8rem; color: var(--text-dim); margin: 14px 0 5px; font-weight: 600; }
+ input, select, textarea { width: 100%; padding: 12px 14px; background: rgba(4,7,17,.72); color: var(--text);
+     border: 1px solid var(--border-soft); border-radius: 10px; font-size: .96rem; font-family: inherit;
+     transition: border-color .15s, box-shadow .15s, background .15s; }
+ input:focus, textarea:focus, select:focus { outline: none; border-color: var(--accent-2);
+     box-shadow: var(--ring); background: rgba(4,7,17,.9); }
+ .hint { color: var(--muted-dim); font-size: .75rem; margin-top: 6px; }
+
+ button.primary { position: relative; overflow: hidden; width: 100%; margin-top: 20px; padding: 13px 16px;
+     border: 0; border-radius: 11px; background: linear-gradient(90deg, #ff3b4a, #ff6b76); color: #fff;
+     font-weight: 800; font-size: .96rem; cursor: pointer; font-family: inherit;
+     box-shadow: 0 10px 30px rgba(255,59,74,.28);
+     transition: transform .12s, box-shadow .2s, filter .2s; }
+ button.primary:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 14px 38px rgba(255,59,74,.4); filter: brightness(1.05); }
+ button.primary:active:not(:disabled) { transform: translateY(0); }
+ button.primary:disabled { opacity: .6; cursor: progress; }
+ button.primary::after { content: ""; position: absolute; top: 0; left: -120%; width: 60%; height: 100%;
+     background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-18deg); }
+ button.primary:hover:not(:disabled)::after { animation: shine .8s ease; }
+ @keyframes shine { to { left: 130%; } }
+
+ .alt { margin-top: 18px; font-size: .86rem; color: var(--muted); display: flex; justify-content: space-between;
+     gap: 12px; flex-wrap: wrap; }
+ .cap { margin-top: 14px; min-height: 0; }
+ .msg { margin-top: 16px; padding: 11px 13px; border-radius: 10px; font-size: .86rem; display: none; white-space: pre-wrap; }
+ .msg.err { display: block; background: rgba(255,107,107,.10); border: 1px solid rgba(255,107,107,.42); color: #ffc9c9; }
+ .msg.ok { display: block; background: rgba(34,197,94,.10); border: 1px solid rgba(34,197,94,.42); color: #b7f5cd; }
+ .msg.info{ display: block; background: rgba(148,163,184,.10); border: 1px solid var(--border-soft); color: var(--text-dim); }
+
+ .codes { margin-top: 18px; padding: 16px; border-radius: 12px;
+      background: rgba(255,59,74,.06); border: 1px solid rgba(255,59,74,.45); }
+ .codes h2 { font-size: .95rem; margin: 0 0 6px; }
+ .codes p { font-size: .8rem; color: var(--text-dim); margin: 0 0 12px; }
+ .codes ol { font-family: var(--mono); font-size: .84rem; columns: 2; gap: 14px; margin: 0 0 14px;
+       padding-left: 20px; color: var(--text); }
+ .codes .row { display: flex; gap: 9px; }
+ .codes button { flex: 1; padding: 9px; border-radius: 8px; cursor: pointer; background: transparent;
+         color: var(--text); font-family: inherit; border: 1px solid var(--border); font-size: .82rem; font-weight: 600; }
+ .codes button:hover { border-color: var(--accent); }
+
+ .strength { height: 4px; border-radius: 3px; background: var(--border-soft); margin-top: 8px; overflow: hidden; }
+ .strength i { display: block; height: 100%; width: 0; transition: width .2s, background .2s; }
+ .progress { margin-top: 10px; font-size: .78rem; color: var(--muted); min-height: 18px; }
+
+ /* ---------- bot-check puzzle ---------- */
+ .puzzle { margin-top: 16px; padding: 12px 13px; border-radius: 11px;
+      background: rgba(255,255,255,.03); border: 1px solid var(--border-soft); }
+ .puzzle.solved { border-color: rgba(34,197,94,.6); background: rgba(34,197,94,.06); }
+ .puzzle-q { font-size: .82rem; color: var(--text-dim); margin-bottom: 8px; }
+ .puzzle-q b { color: var(--text); font-family: var(--mono); letter-spacing: .06em; }
+ .puzzle-tiles { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 10px; }
+ .tile { cursor: grab; min-width: 52px; padding: 10px 13px; border-radius: 10px; font-family: var(--mono);
+     font-size: .98rem; font-weight: 800; color: #fff; -webkit-user-select: none; user-select: none;
+     background: linear-gradient(160deg, #17223f, #0d1426); border: 1px solid #2b3760;
+     transition: transform .12s, border-color .15s, box-shadow .15s; }
+ .tile:hover { border-color: var(--accent); }
+ .tile:active { cursor: grabbing; }
+ .tile.sel { border-color: #ff3b4a; box-shadow: 0 0 0 3px rgba(255,59,74,.25); transform: translateY(-2px); }
+ .tile.dragging { opacity: .45; }
+ .puzzle.solved .tile { border-color: rgba(34,197,94,.65); }
+ .puzzle-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: .74rem; }
+ .puzzle-hint { color: var(--muted-dim); }
+ .puzzle-foot a { font-size: .78rem; }
+
+ /* ---------- secure note + red brand lockup ---------- */
+ .secure-note { position: relative; z-index: 1; display: flex; align-items: center; gap: 8px;
+     justify-content: center; font-size: .74rem; color: var(--muted-dim); }
+ .secure-note svg { width: 14px; height: 14px; opacity: .8; }
+ .brand-lockup { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center;
+     text-align: center; gap: 11px; margin-top: 6px; width: 100%; max-width: 620px;
+     padding: 0 14px; animation: cardIn .6s .06s both; }
+ .brand-logo { width: clamp(150px, 24vw, 232px); height: auto;
+     filter: drop-shadow(0 0 34px rgba(255,59,74,.6)) drop-shadow(0 0 92px rgba(255,59,74,.24));
+     animation: brand-breathe 6.5s ease-in-out infinite; }
+ @keyframes brand-breathe { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+ .brand-name { font-weight: 900; letter-spacing: .34em; font-size: 1.12rem; color: #fff; padding-left: .34em; }
+ .brand-tag { color: var(--muted); font-size: .84rem; margin: 0; max-width: 100%; }
+ /* Two trust cards on the first row, the third centered beneath them. */
+ .brand-points { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch;
+     gap: 10px; margin: 6px auto 2px; padding: 0; width: 100%; max-width: 560px; }
+ .brand-points li { flex: 1 1 calc(50% - 5px); max-width: calc(50% - 5px); min-width: 188px;
+     background: rgba(255,255,255,.03); border: 1px solid var(--border-soft);
+     border-radius: 11px; padding: 10px 12px; text-align: left; }
+ .brand-points b { display: block; font-size: .78rem; color: #fff; }
+ .brand-points span { font-size: .71rem; color: var(--muted); line-height: 1.45; }
+ .brand-trust { color: var(--muted-dim); font-size: .66rem; letter-spacing: .02em; max-width: 100%; }
+ .forgot-row { text-align: right; font-size: .8rem; margin-top: 7px; }
+ /* WCAG 2.5.8: these sit next to other controls, so give them a 24px-tall hit area (audit 2026-10-13). */
+ .forgot-row a, .alt a { display: inline-block; min-height: 26px; line-height: 26px; }
+
+ @media (prefers-reduced-motion: reduce) { .brand-logo, .auth-aurora, .card, .brand-lockup { animation: none; } }
+ @media (max-width: 560px) { .card { padding: 26px 20px; } .auth-main { padding: 34px 14px 64px; } }
+.hf-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:12px 16px;border-radius:10px;border:1px solid #3a3f5c;background:#ffffff;color:#1f2133;font-size:15px;font-weight:600;line-height:1.2;font-family:inherit;cursor:pointer;transition:box-shadow .2s,transform .15s}
+.hf-btn:hover{box-shadow:0 0 0 3px rgba(255,210,30,.35);transform:translateY(-1px)}
+.hf-btn:disabled{opacity:.7;cursor:progress;transform:none}
+.hf-or{display:flex;align-items:center;gap:10px;margin:14px 0 4px;color:var(--muted-dim,#8b95b0);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+.hf-or::before,.hf-or::after{content:"";flex:1;height:1px;background:#2a3150}
+</style>
+
+<meta property="og:title" content="Sign in · CAIN · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Sign in to CAIN, or create an account to publish your work, follow other AI engineers and discuss what they build.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Sign in · CAIN · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL. Sign in to CAIN, or create an account to publish your work, follow other AI engineers and discuss what they build.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism">
+
+
+
+
+<style id="cain-agi-rsi-wordmark-css">
+.cain-wordmark{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;vertical-align:middle;line-height:1;text-align:center}
+.cain-wordmark .cain-agi-rsi-sub{display:block;font-style:italic;font-weight:900;font-size:.56em;line-height:1.05;letter-spacing:.16em;margin-top:.14em;text-align:center;color:#39ff14;opacity:.82;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66;animation:cainAgiRsiNeon 6s ease-in-out infinite;will-change:color,opacity,text-shadow}
+@keyframes cainAgiRsiNeon{0%,100%{color:#39ff14;opacity:.78;text-shadow:0 0 2px #39ff14,0 0 6px #39ff14,0 0 12px #00ff66,0 0 22px #00ff66}50%{color:#e4ffe0;opacity:1;text-shadow:0 0 3px #ffffff,0 0 9px #39ff14,0 0 20px #00ff66,0 0 38px #00ff66,0 0 60px rgba(0,255,102,.55)}}
+@media (prefers-reduced-motion:reduce){.cain-wordmark .cain-agi-rsi-sub{animation:none;color:#39ff14;opacity:1;text-shadow:0 0 3px #39ff14,0 0 9px #00ff66,0 0 18px #00ff66}}
+</style>
+</head>
+<body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+
+{{CAIN_HEADER}}
+
+<main class="auth-main">
+ <div class="auth-aurora" aria-hidden="true"></div>
+ <div class="auth-grid" aria-hidden="true"></div>
+ <div class="card" id="card"></div>
+ <div class="secure-note" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l7 3v5c0 4.2-2.9 6.9-7 8-4.1-1.1-7-3.8-7-8V6z"/><path d="M9 12l2 2 4-4"/></svg>
+  Fail-closed by default &middot; Ed25519 sessions &middot; signed evidence for every decision
+ </div>
+ <div class="brand-lockup" id="brand-lockup">
+  <img class="brand-logo" src="/icon/cain-v5.svg" alt="CAIN-42" width="232" height="232">
+  <div class="brand-name"><span class="cain-wordmark">CAIN-42<span class="cain-agi-rsi-sub">AGI–RSI</span></span></div>
+  <p class="brand-tag">The runtime trust layer for autonomous AI agents.</p>
+  <ul class="brand-points">
+   <li><b>Nothing runs unauthorized</b><span>Unsigned, unregistered and unknown actions fail closed.</span></li>
+   <li><b>Evidence you can verify</b><span>Ed25519 decisions and RFC 6962 Merkle proofs, offline-checkable.</span></li>
+   <li><b>Byzantine consensus</b><span>Hosted decisions ordered by a live 4-replica PBFT quorum.</span></li>
+  </ul>
+  <div class="brand-trust">Ed25519-signed decisions &middot; 4-replica Byzantine consensus &middot; tamper-evident evidence</div>
+ </div>
+</main>
+
+{{CAIN_FOOTER}}
+
+<script>
+const API = '/accounts';
+
+/* ---------------------------------------------------------------------------
+ * Proof-of-work for sign-up.
+ *
+ * Identical to the implementation on the homepage and for the same reason: the
+ * server wants 18 leading zero bits (~262,000 candidate hashes), and awaiting
+ * crypto.subtle.digest() once per candidate makes sign-up take long enough that
+ * users conclude the button is broken. crypto.subtle has no synchronous form, so
+ * SHA-256 is implemented here and self-tested against a known vector at load --
+ * a wrong hash would never satisfy the target and would hang sign-up silently
+ * rather than failing.
+ *
+ * Runs on the main thread in ~12ms slices instead of in a Worker, because the
+ * site's CSP (script-src 'self' 'nonce-...') blocks workers created from blob:
+ * URLs.
+ * ------------------------------------------------------------------------- */
+const K = new Uint32Array([
+ 0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+ 0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+ 0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+ 0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+ 0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+ 0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+ 0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+ 0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2]);
+const _W = new Uint32Array(64), _H = new Uint32Array(8);
+function sha256Words(bytes) {
+ _H.set([0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19]);
+ const len = bytes.length;
+ const p = new Uint8Array((((len + 9) >> 6) + 1) << 6);
+ p.set(bytes); p[len] = 0x80;
+ const dv = new DataView(p.buffer), bl = len * 8;
+ dv.setUint32(p.length - 4, bl >>> 0);
+ dv.setUint32(p.length - 8, Math.floor(bl / 4294967296));
+ for (let off = 0; off < p.length; off += 64) {
+  for (let i = 0; i < 16; i++) _W[i] = dv.getUint32(off + (i << 2));
+  for (let i = 16; i < 64; i++) {
+   const x = _W[i-15], y = _W[i-2];
+   const s0 = ((x>>>7)|(x<<25)) ^ ((x>>>18)|(x<<14)) ^ (x>>>3);
+   const s1 = ((y>>>17)|(y<<15)) ^ ((y>>>19)|(y<<13)) ^ (y>>>10);
+   _W[i] = (_W[i-16] + s0 + _W[i-7] + s1) >>> 0;
+  }
+  let a=_H[0],b=_H[1],c=_H[2],d=_H[3],e=_H[4],f=_H[5],g=_H[6],h=_H[7];
+  for (let i = 0; i < 64; i++) {
+   const S1 = ((e>>>6)|(e<<26)) ^ ((e>>>11)|(e<<21)) ^ ((e>>>25)|(e<<7));
+   const t1 = (h + S1 + ((e&f) ^ (~e&g)) + K[i] + _W[i]) >>> 0;
+   const S0 = ((a>>>2)|(a<<30)) ^ ((a>>>13)|(a<<19)) ^ ((a>>>22)|(a<<10));
+   const t2 = (S0 + ((a&b) ^ (a&c) ^ (b&c))) >>> 0;
+   h=g; g=f; f=e; e=(d+t1)>>>0; d=c; c=b; b=a; a=(t1+t2)>>>0;
+  }
+  _H[0]=(_H[0]+a)>>>0; _H[1]=(_H[1]+b)>>>0; _H[2]=(_H[2]+c)>>>0; _H[3]=(_H[3]+d)>>>0;
+  _H[4]=(_H[4]+e)>>>0; _H[5]=(_H[5]+f)>>>0; _H[6]=(_H[6]+g)>>>0; _H[7]=(_H[7]+h)>>>0;
+ }
+ return _H;
+}
+function lzb(H) {
+ let bits = 0;
+ for (let i = 0; i < 8; i++) { if (H[i] === 0) { bits += 32; continue; } return bits + Math.clz32(H[i]); }
+ return bits;
+}
+const SHA_OK = (function () {
+ const hex = Array.from(sha256Words(new TextEncoder().encode('abc')),
+             v => v.toString(16).padStart(8, '0')).join('');
+ return hex === 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad';
+})();
+
+async function solvePow(onProgress) {
+ const c = await (await fetch(API + '/bot-challenge')).json();
+ if (!SHA_OK) throw new Error('This browser could not run the sign-up bot check.');
+ const enc = new TextEncoder(), prefix = c.challenge + ':', target = c.difficulty_bits;
+ let n = 0;
+ const expected = Math.pow(2, target);
+ for (;;) {
+  const t0 = performance.now();
+  while (performance.now() - t0 < 12) {
+   for (let i = 0; i < 500; i++) {
+    if (lzb(sha256Words(enc.encode(prefix + n))) >= target) {
+     return { challenge_id: c.challenge_id, nonce: String(n) };
+    }
+    n++;
+   }
+  }
+  if (onProgress) onProgress(Math.min(99, Math.round(n / expected * 100)));
+  await new Promise(r => requestAnimationFrame(r));
+ }
+}
+
+/* ------------------------------------------------------------------------- */
+
+/* ------------------------------- Captcha ---------------------------------
+ * Cloudflare Turnstile, when the accounts service has it switched on
+ * (GET /accounts/captcha-config). The server verifies every token; this only
+ * renders the widget and hands its token over.
+ * ------------------------------------------------------------------------- */
+const captcha = (function () {
+ let cfg = null, widget = null, token = null, loading = null;
+ function load() {
+  if (!loading) {
+   loading = fetch(API + '/captcha-config').then(r => r.json()).catch(() => ({ provider: 'none' }))
+    .then(c => {
+     cfg = c;
+     if (c.provider !== 'turnstile') return;
+     return new Promise((ok, fail) => {
+      const sc = document.createElement('script');
+      sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      sc.async = true; sc.onload = ok;
+      sc.onerror = () => fail(new Error('The captcha could not load. Check your connection or disable blockers for this site.'));
+      document.head.appendChild(sc);
+     });
+    });
+  }
+  return loading;
+ }
+ return {
+  async mount(el) {
+   token = null; widget = null;
+   await load();
+   if (cfg.provider !== 'turnstile') { el.remove(); return; }
+   widget = window.turnstile.render(el, {
+    sitekey: cfg.site_key, theme: 'auto',
+    callback: t => { token = t; },
+    'expired-callback': () => { token = null; },
+    'error-callback': () => { token = null; },
+   });
+  },
+  required() { return !!cfg && cfg.provider === 'turnstile'; },
+  token() { return token; },
+  reset() { token = null; if (widget !== null && window.turnstile) window.turnstile.reset(widget); },
+ };
+})();
+function needCaptcha(m) {
+ if (captcha.required() && !captcha.token()) { show(m, 'err', 'Please complete the captcha.'); return true; }
+ return false;
+}
+
+/* Password policy: long, with an uppercase letter and a symbol. */
+const PW_MIN = 12;
+function pwPolicyProblem(pw) {
+ if (pw.length < PW_MIN) return 'Password must be at least ' + PW_MIN + ' characters.';
+ if (!/[A-Z]/.test(pw)) return 'Password must include at least one uppercase letter.';
+ if (!/[^A-Za-z0-9]/.test(pw)) return 'Password must include at least one symbol (e.g. ! @ # $ %).';
+ return '';
+}
+
+/* Human-check: drag five tiles into ascending order. The accounts service issues
+  them and holds the correct order (hashed, expiring, single-use); the client just
+  arranges and submits, and the SERVER verifies, so it cannot be bypassed here. */
+let _pId = null, _order = [], _sel = -1;
+function setSolved(on) { const w = document.getElementById('puzzle'); if (w) w.classList.toggle('solved', !!on); }
+function isAscending() { for (let i = 1; i < _order.length; i++) { if (_order[i-1] > _order[i]) return false; } return _order.length > 0; }
+function renderTiles() {
+ const host = document.getElementById('ptiles'); if (!host) return;
+ host.innerHTML = _order.map((v, i) =>
+  '<button type="button" class="tile' + (i === _sel ? ' sel' : '') + '" draggable="true" data-i="' + i + '">' + v + '</button>').join('');
+}
+function moveTile(from, to) {
+ if (from === to || from < 0 || to < 0 || from >= _order.length || to >= _order.length) return;
+ const t = _order.splice(from, 1)[0]; _order.splice(to, 0, t);
+ _sel = -1; renderTiles(); setSolved(isAscending());
+}
+function swapTiles(a, b) { if (a === b || a < 0 || b < 0) return; const t = _order[a]; _order[a] = _order[b]; _order[b] = t; _sel = -1; renderTiles(); setSolved(isAscending()); }
+function newPuzzle() {
+ _pId = null; _order = []; _sel = -1; setSolved(false);
+ const q = document.getElementById('pq'); if (q) q.textContent = 'loading…';
+ const host = document.getElementById('ptiles'); if (host) host.innerHTML = '';
+ fetch(API + '/puzzle', { cache: 'no-store' }).then(r => r.json()).then(d => {
+  if (!d || !d.puzzle_id) throw new Error('no puzzle');
+  _pId = d.puzzle_id; _order = (d.tiles || []).slice();
+  if (q) q.textContent = d.prompt || 'Drag the tiles into ascending order.';
+  renderTiles(); setSolved(isAscending());
+ }).catch(() => { if (q) q.textContent = 'unavailable — tap “New puzzle”'; });
+}
+function puzzleOk() { return !!_pId && isAscending(); }
+function puzzleFields() { return { puzzle_id: _pId, puzzle_answer: _order.join(',') }; }
+function initPuzzle() {
+ newPuzzle();
+ const r = document.getElementById('pr');
+ if (r) r.addEventListener('click', e => { e.preventDefault(); newPuzzle(); });
+ const host = document.getElementById('ptiles'); if (!host) return;
+ let dragFrom = -1;
+ host.addEventListener('dragstart', e => { const t = e.target.closest('.tile'); if (t) { dragFrom = +t.dataset.i; t.classList.add('dragging'); } });
+ host.addEventListener('dragend', e => { const t = e.target.closest('.tile'); if (t) t.classList.remove('dragging'); });
+ host.addEventListener('dragover', e => e.preventDefault());
+ host.addEventListener('drop', e => { e.preventDefault(); const t = e.target.closest('.tile'); if (!t || dragFrom < 0) return; moveTile(dragFrom, +t.dataset.i); dragFrom = -1; });
+ host.addEventListener('click', e => {
+  const t = e.target.closest('.tile'); if (!t) return; const i = +t.dataset.i;
+  if (_sel < 0) { _sel = i; renderTiles(); }
+  else if (_sel === i) { _sel = -1; renderTiles(); }
+  else { swapTiles(_sel, i); }
+ });
+}
+const PUZZLE_HTML = '<div class="puzzle" id="puzzle">'
+ + '<div class="puzzle-q" id="pq">loading…</div>'
+ + '<div class="puzzle-tiles" id="ptiles" aria-label="Reorder the tiles"></div>'
+ + '<div class="puzzle-foot"><span class="puzzle-hint">Drag the tiles, or tap two to swap.</span>'
+ + '<a href="#" id="pr">New puzzle</a></div></div>';
+
+const card = document.getElementById('card');
+const qs = new URLSearchParams(location.search);
+
+function esc(s) {
+ return String(s == null ? '' : s).replace(/[&<>"']/g,
+  ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function show(el, kind, text) { el.className = 'msg ' + kind; el.textContent = text; }
+function hide(el) { el.className = 'msg'; el.textContent = ''; }
+
+/* Surface the server's own message. These endpoints return specific, useful
+  detail ("username or email already registered"), and replacing that with a
+  generic "something went wrong" is what makes a form impossible to get past. */
+async function call(path, opts) {
+ const r = await fetch(API + path, opts);
+ let data = null;
+ try { data = await r.json(); } catch (e) { /* empty or non-JSON body */ }
+ if (!r.ok) {
+  const detail = data && data.detail;
+  throw new Error(typeof detail === 'string' ? detail
+          : (detail && detail.error) ? detail.error
+          : (detail ? JSON.stringify(detail) : 'Request failed (' + r.status + ')'));
+ }
+ return data || {};
+}
+
+function saveSession(d) {
+ localStorage.setItem('cain_token', d.token);
+ localStorage.setItem('cain_username', d.username);
+ if (d.api_key) {
+  localStorage.setItem('cain_api_key', d.api_key);
+  localStorage.setItem('cainstudio_api_key', d.api_key); // what /dashboard reads
+ }
+}
+let hfNext = null;  // the ?next= that started a Hugging Face sign-in, returned by the server
+function nextDestination() {
+ const n = hfNext || qs.get('next');
+ // Only same-origin relative paths: an open redirect on a login page hands
+ // attackers a credible phishing hop through our own domain.
+ return (n && /^\/[^\/]/.test(n)) ? n : '/dashboard';
+}
+
+/* ------------------------- Sign in with Hugging Face ----------------------- */
+/* Shown only when the accounts service has Hugging Face OAuth configured. The
+  code from Hugging Face is exchanged server-side; this page never sees a token
+  from Hugging Face, only the same CAIN session a password login returns. */
+const HF_LOGO = '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFD21E"/><circle cx="8.6" cy="10" r="1.4" fill="#3a3b45"/><circle cx="15.4" cy="10" r="1.4" fill="#3a3b45"/><path d="M7.5 14c1.2 2.2 2.7 3.2 4.5 3.2s3.3-1 4.5-3.2" stroke="#3a3b45" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>';
+function hfRedirectUri() {
+ return (location.host === 'mcpgate.online' ? 'https://mcpgate.online' : 'https://cainstudio.online') + '/login';
+}
+function mountHF(slot, m, verb) {
+ fetch(API + '/oauth/huggingface/config', { cache: 'no-store' }).then(r => r.json()).then(c => {
+  if (!c || !c.enabled) return;
+  slot.innerHTML = `<button type="button" class="hf-btn" id="hf">${HF_LOGO}<span>${verb} with Hugging Face</span></button>
+   <div class="hf-or"><span>or</span></div>`;
+  document.getElementById('hf').onclick = async (ev) => {
+   const b = ev.currentTarget;
+   b.disabled = true; b.querySelector('span').textContent = 'Opening Hugging Face…';
+   try {
+    const d = await call('/oauth/huggingface/start', {
+     method: 'POST', headers: { 'Content-Type': 'application/json' },
+     body: JSON.stringify({ redirect_uri: hfRedirectUri(), next: qs.get('next') }),
+    });
+    location.href = d.authorize_url;
+   } catch (e) {
+    show(m, 'err', e.message);
+    b.disabled = false; b.querySelector('span').textContent = verb + ' with Hugging Face';
+   }
+  };
+ }).catch(() => {});
+}
+function renderHFCallback() {
+ document.title = 'Signing in with Hugging Face · CAIN';
+ const code = qs.get('code'), state = qs.get('state'), err = qs.get('error');
+ history.replaceState(null, '', '/login');      // the code is single-use; keep it out of the address bar
+ card.innerHTML = `<h1>${HF_LOGO} Hugging Face</h1><p style='color:#fca5a5;font-weight:800'>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL</p><p class="lede" id="hfl">Signing you in…</p><div class="msg" id="m"></div>
+  <div class="alt"><a href="/login">Back to sign in</a></div>`;
+ const m = document.getElementById('m');
+ if (err || !code) {
+  document.getElementById('hfl').textContent = 'Sign-in was not completed.';
+  return show(m, 'err', err === 'access_denied' ? 'You cancelled the sign-in on Hugging Face.' : 'Hugging Face did not return a sign-in code. Please try again.');
+ }
+ call('/oauth/huggingface/callback', {
+  method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code, state }),
+ }).then(d => {
+  saveSession(d);
+  hfNext = d.next && /^\/[^\/]/.test(d.next) ? d.next : null;
+  if (d.created) {
+   renderRecoveryCodes(Object.assign({}, d, {
+    next: 'Your CAIN-42 account is ready and connected to Hugging Face' + (d.huggingface_username ? ' (@' + d.huggingface_username + ')' : '') + '.' }));
+   return;
+  }
+  document.getElementById('hfl').textContent = 'Signed in as ' + d.username + '. Taking you there…';
+  location.href = nextDestination();
+ }).catch(e => { document.getElementById('hfl').textContent = 'Sign-in was not completed.'; show(m, 'err', e.message); });
+}
+
+/* ---------------------------------- Login -------------------------------- */
+function renderLogin() {
+ document.title = 'Sign in · CAIN';
+ card.innerHTML = `
+  <div class="enterprise-badge">Enterprise-grade agent governance</div>
+  <h1>Sign in</h1>
+  <p class="lede">Welcome back.</p>
+  <div id="hf-slot"></div>
+  <form id="f" novalidate>
+   <label for="id">Username or email</label>
+   <input id="id" autocomplete="username" autofocus>
+   <label for="pw">Password</label>
+   <input id="pw" type="password" autocomplete="current-password">
+   <div class="forgot-row"><a href="/forgot-password">Forgot password?</a></div>
+   <div class="cap" id="cap"></div>
+   ${PUZZLE_HTML}
+   <button class="primary" type="submit">Sign in</button>
+  </form>
+  <div class="msg" id="m"></div>
+  <div class="alt">
+   <span>No account? <a href="/signup">Create one</a></span>
+   <a href="/forgot-password">Forgot password?</a>
+  </div>`;
+ const m = document.getElementById('m');
+ mountHF(document.getElementById('hf-slot'), m, 'Sign in');
+ captcha.mount(document.getElementById('cap')).catch(e => show(m, 'err', e.message));
+ initPuzzle();
+ document.getElementById('f').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector('button[type=submit]');
+  hide(m);
+  if (!puzzleOk()) return show(m, 'err', 'Solve the human check to continue.');
+  if (needCaptcha(m)) return;
+  btn.disabled = true; btn.textContent = 'Signing in…';
+  const who = document.getElementById('id').value.trim();
+  try {
+   const d = await call('/login', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({
+     username_or_email: who,
+     password: document.getElementById('pw').value,
+     captcha_token: captcha.token(),
+    }, puzzleFields())),
+   });
+   saveSession(d);
+   location.href = nextDestination();
+  } catch (e) {
+   captcha.reset();
+   if (/confirm your email/i.test(e.message)) {
+    renderCheckInbox(who.includes('@') ? who : '', e.message);
+    return;
+   }
+   show(m, 'err', e.message);
+   if (/human check/i.test(e.message)) newPuzzle();
+   btn.disabled = false; btn.textContent = 'Sign in';
+  }
+ };
+}
+
+/* --------------------------------- Sign up ------------------------------- */
+function renderSignup() {
+ document.title = 'Create your account · CAIN';
+ card.innerHTML = `
+  <div class="enterprise-badge">Enterprise-grade agent governance</div>
+  <h1>Create your account</h1>
+  <p class="lede">Start free. Govern what your AI agents are allowed to do, with evidence for every decision.</p>
+  <div id="hf-slot"></div>
+  <form id="f" novalidate>
+   <label for="u">Username</label>
+   <input id="u" autocomplete="username" autofocus>
+   <div class="hint">3–24 characters. Letters, numbers and underscores.</div>
+   <label for="e">Email</label>
+   <input id="e" type="email" autocomplete="email">
+   <label for="dn">Display name <span style="color:var(--muted-dim);font-weight:400">(optional)</span></label>
+   <input id="dn" autocomplete="name">
+   <label for="pw">Password</label>
+   <input id="pw" type="password" autocomplete="new-password">
+   <div class="strength"><i id="sb"></i></div>
+   <div class="hint">At least 12 characters, including an uppercase letter and a symbol (! @ # $ %).</div>
+   <div class="cap" id="cap"></div>
+   ${PUZZLE_HTML}
+   <button class="primary" type="submit">Create account</button>
+   <div class="progress" id="prog"></div>
+  </form>
+  <div class="msg" id="m"></div>
+  <div class="alt"><span>Already have an account? <a href="/login">Sign in</a></span></div>`;
+
+ const pw = document.getElementById('pw'), sb = document.getElementById('sb');
+ pw.oninput = () => {
+  const v = pw.value;
+  let score = 0;
+  if (v.length >= 12) score++;
+  if (v.length >= 16) score++;
+  if (/[A-Z]/.test(v) && /[a-z]/.test(v)) score++;
+  if (/[0-9]/.test(v)) score++;
+  if (/[^A-Za-z0-9]/.test(v)) score++;
+  const pct = [0, 20, 40, 60, 80, 100][score];
+  sb.style.width = pct + '%';
+  sb.style.background = score <= 2 ? '#ff6b6b' : (score === 3 ? '#f0b429' : '#22c55e');
+ };
+
+ const m = document.getElementById('m'), prog = document.getElementById('prog');
+ mountHF(document.getElementById('hf-slot'), m, 'Sign up');
+ captcha.mount(document.getElementById('cap')).catch(e => show(m, 'err', e.message));
+ initPuzzle();
+ document.getElementById('f').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector('button[type=submit]');
+  const username = document.getElementById('u').value.trim();
+  const email = document.getElementById('e').value.trim();
+  const password = pw.value;
+  hide(m);
+  if (!/^[a-zA-Z0-9_]{3,24}$/.test(username)) {
+   return show(m, 'err', 'Username must be 3–24 characters: letters, numbers or underscores.');
+  }
+  const pwProblem = pwPolicyProblem(password);
+  if (pwProblem) return show(m, 'err', pwProblem);
+  if (!puzzleOk()) return show(m, 'err', 'Solve the human check to continue.');
+  if (needCaptcha(m)) return;
+
+  btn.disabled = true; btn.textContent = 'Creating your account…';
+  prog.textContent = 'Running the bot check…';
+  try {
+   const pow = await solvePow(p => { prog.textContent = 'Running the bot check… ' + p + '%'; });
+   prog.textContent = '';
+   const d = await call('/signup', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({
+     username, email, password,
+     display_name: document.getElementById('dn').value.trim() || null,
+     challenge_id: pow.challenge_id, nonce: pow.nonce,
+     captcha_token: captcha.token(),
+    }, puzzleFields())),
+   });
+   if (d.token) saveSession(d);
+   d.email = email;
+   renderRecoveryCodes(d);
+  } catch (e) {
+   captcha.reset();
+   prog.textContent = '';
+   show(m, 'err', e.message);
+   if (/human check/i.test(e.message)) newPuzzle();
+   btn.disabled = false; btn.textContent = 'Create account';
+  }
+ };
+}
+
+/* Shown once, immediately after sign-up. The server stores only hashes, so this
+  is genuinely the only time these can be displayed -- hence the gate on
+  continuing before they have been saved. */
+function renderRecoveryCodes(d) {
+ const codes = d.recovery_codes || [];
+ document.title = 'Save your recovery codes · CAIN';
+ card.innerHTML = `
+  <h1>Almost there, ${esc(d.username)}</h1>
+  <p class="lede">${esc(d.next || 'Your account is ready.')}</p>
+  ${codes.length ? `
+  <div class="codes">
+   <h2>Save your recovery codes</h2>
+   <p>Each code works once to reset your password without email. They are shown
+     here and never again — only hashes are stored, so they cannot be shown to
+     you later.</p>
+   <ol>${codes.map(c => '<li>' + esc(c) + '</li>').join('')}</ol>
+   <div class="row">
+    <button type="button" id="copy">Copy codes</button>
+    <button type="button" id="dl">Download .txt</button>
+   </div>
+  </div>` : ''}
+  <button class="primary" id="go" ${codes.length ? 'disabled' : ''}>
+   ${codes.length ? 'Save them first' : 'Continue'}
+  </button>
+  <div class="msg" id="m"></div>`;
+
+ const m = document.getElementById('m'), go = document.getElementById('go');
+ function unlock(what) {
+  show(m, 'ok', what);
+  go.disabled = false;
+  go.textContent = 'Continue';
+ }
+ if (codes.length) {
+  document.getElementById('copy').onclick = async () => {
+   const text = codes.join('\n');
+   try {
+    await navigator.clipboard.writeText(text);
+    unlock('Codes copied to your clipboard.');
+   } catch (e) {
+    // Clipboard access is refused in some browsers/contexts; do not strand
+    // the user behind a disabled button because of it.
+    unlock('Could not reach the clipboard — please copy the codes above by hand.');
+   }
+  };
+  document.getElementById('dl').onclick = () => {
+   const blob = new Blob(
+    ['CAIN recovery codes for ' + d.username + '\n\n' + codes.join('\n') + '\n'],
+    { type: 'text/plain' });
+   const a = document.createElement('a');
+   a.href = URL.createObjectURL(blob);
+   a.download = 'cain-recovery-codes-' + d.username + '.txt';
+   a.click();
+   URL.revokeObjectURL(a.href);
+   unlock('Codes downloaded.');
+  };
+ }
+ go.onclick = () => {
+  if (d.token) { location.href = nextDestination(); return; }
+  renderCheckInbox(d.email || '', d.email_delivered === false
+   ? 'We could not send the confirmation email just now. Use the button below to try again.'
+   : 'We sent a confirmation link to ' + (d.email || 'your email address') + '.');
+ };
+}
+
+/* ---------------------- Confirm your email (after signup) ----------------- */
+function renderCheckInbox(email, note) {
+ document.title = 'Confirm your email · CAIN';
+ card.innerHTML = `
+  <h1>Check your inbox</h1>
+  <p class="lede">${esc(note || 'Confirm your email address to finish joining.')}</p>
+  <p class="lede">Click the link in that email and you'll land in your dashboard with your
+    API key ready. The link works for 24 hours. Nothing arrived? Check spam, or send it again.</p>
+  <form id="f" novalidate>
+   <label for="e">Email</label>
+   <input id="e" type="email" autocomplete="email" value="${esc(email)}">
+   <div class="cap" id="cap"></div>
+   <button class="primary" type="submit">Resend confirmation email</button>
+  </form>
+  <div class="msg" id="m"></div>
+  <div class="alt"><a href="/login">Back to sign in</a></div>`;
+ const m = document.getElementById('m');
+ captcha.mount(document.getElementById('cap')).catch(e => show(m, 'err', e.message));
+ document.getElementById('f').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector('button[type=submit]');
+  hide(m);
+  if (needCaptcha(m)) return;
+  btn.disabled = true;
+  try {
+   const r = await call('/verify-email/resend', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email: document.getElementById('e').value.trim(),
+                captcha_token: captcha.token() }),
+   });
+   show(m, r.email_delivered === false ? 'err' : 'ok', r.email_delivered === false
+    ? 'The email could not be sent right now. Please try again in a few minutes.'
+    : (r.message || 'Sent. Check your inbox.'));
+  } catch (e) {
+   show(m, 'err', e.message);
+  }
+  captcha.reset();
+  btn.disabled = false;
+ };
+}
+
+/* ----------------------------- Forgot password --------------------------- */
+function renderForgot() {
+ document.title = 'Reset your password · CAIN';
+ card.innerHTML = `
+  <h1>Reset your password</h1>
+  <p class="lede">We'll send a reset link to your email address.</p>
+  <form id="f" novalidate>
+   <label for="e">Email</label>
+   <input id="e" type="email" autocomplete="email" autofocus>
+   <div class="cap" id="cap"></div>
+   ${PUZZLE_HTML}
+   <button class="primary" type="submit">Send reset link</button>
+  </form>
+  <div class="msg" id="m"></div>
+  <div class="alt">
+   <a href="/reset-password?mode=recovery">Use a recovery code instead</a>
+   <a href="/login">Back to sign in</a>
+  </div>`;
+ const m = document.getElementById('m');
+ captcha.mount(document.getElementById('cap')).catch(e => show(m, 'err', e.message));
+ initPuzzle();
+ // Say up front when email cannot be delivered, instead of after the visitor has solved the human check
+ // (audit 2026-10-13). /email-status reports the real mail configuration; on any error the form stays as it is.
+ fetch(API + '/email-status', { cache: 'no-store' }).then(r => r.json()).then(s => {
+  if (!s || s.can_deliver !== false) return;
+  const lede = card.querySelector('.lede');
+  lede.textContent = 'Email delivery is not switched on yet, so a reset link cannot be emailed right now. ';
+  const a = document.createElement('a'); a.href = '/reset-password?mode=recovery'; a.textContent = 'Reset with a recovery code';
+  lede.appendChild(a);
+  lede.appendChild(document.createTextNode(' if you saved them at signup; otherwise write to '));
+  const mail = document.createElement('a'); mail.href = 'mailto:firmeai2026@gmail.com'; mail.textContent = 'firmeai2026@gmail.com';
+  lede.appendChild(mail);
+  lede.appendChild(document.createTextNode(' from the address on your account.'));
+ }).catch(() => {});
+ document.getElementById('f').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector('button[type=submit]');
+  hide(m);
+  if (!puzzleOk()) return show(m, 'err', 'Solve the human check to continue.');
+  if (needCaptcha(m)) return;
+  btn.disabled = true; btn.textContent = 'Sending…';
+  try {
+   const d = await call('/forgot-password', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ email: document.getElementById('e').value.trim(),
+                captcha_token: captcha.token() }, puzzleFields())),
+   });
+   // The endpoint answers the same way whether or not the address exists, so
+   // this page cannot be used to discover who has an account here. When email
+   // delivery is not configured we say so plainly instead of telling someone
+   // to watch an inbox that will never receive anything.
+   if (d.email_delivered === false) {
+    show(m, 'info', (d.message || 'Request received.') +
+     '\n\nEmail delivery is not configured on this deployment, so no message ' +
+     'was sent. Use one of your recovery codes instead.');
+   } else {
+    show(m, 'ok', d.message || 'If that address has an account, a reset link is on its way.');
+   }
+   btn.textContent = 'Sent';
+  } catch (e) {
+   captcha.reset();
+   show(m, 'err', e.message);
+   if (/human check/i.test(e.message)) newPuzzle();
+   btn.disabled = false; btn.textContent = 'Send reset link';
+  }
+ };
+}
+
+/* ----------------------------- Reset password ---------------------------- */
+function renderReset() {
+ const token = qs.get('token');
+ const recoveryMode = qs.get('mode') === 'recovery' || !token;
+ document.title = 'Choose a new password · CAIN';
+ card.innerHTML = `
+  <h1>Choose a new password</h1>
+  <p class="lede">${recoveryMode
+   ? 'Enter one of the recovery codes you saved when you signed up.'
+   : 'Set a new password for your account.'}</p>
+  <form id="f" novalidate>
+   ${recoveryMode ? `
+    <label for="id">Username or email</label>
+    <input id="id" autocomplete="username" autofocus>
+    <label for="rc">Recovery code</label>
+    <input id="rc" autocomplete="one-time-code" spellcheck="false">
+   ` : ''}
+   <label for="pw">New password</label>
+   <input id="pw" type="password" autocomplete="new-password" ${recoveryMode ? '' : 'autofocus'}>
+   <label for="pw2">Confirm new password</label>
+   <input id="pw2" type="password" autocomplete="new-password">
+   <div class="hint">At least 12 characters, including an uppercase letter and a symbol. Signing in again will be required everywhere.</div>
+   ${PUZZLE_HTML}
+   <button class="primary" type="submit">Update password</button>
+  </form>
+  <div class="msg" id="m"></div>
+  <div class="alt">
+   ${recoveryMode ? '<a href="/forgot-password">Email me a link instead</a>' : ''}
+   <a href="/login">Back to sign in</a>
+  </div>`;
+ const m = document.getElementById('m');
+ initPuzzle();
+ document.getElementById('f').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector('button[type=submit]');
+  const pw = document.getElementById('pw').value;
+  hide(m);
+  if (!puzzleOk()) return show(m, 'err', 'Solve the human check to continue.');
+  const _pp = pwPolicyProblem(pw);
+  if (_pp) return show(m, 'err', _pp);
+  if (pw !== document.getElementById('pw2').value) {
+   return show(m, 'err', 'The two passwords do not match.');
+  }
+  btn.disabled = true; btn.textContent = 'Updating…';
+  try {
+   if (recoveryMode) {
+    await call('/reset-password/recovery-code', {
+     method: 'POST', headers: { 'Content-Type': 'application/json' },
+     body: JSON.stringify(Object.assign({
+      username_or_email: document.getElementById('id').value.trim(),
+      recovery_code: document.getElementById('rc').value.trim(),
+      new_password: pw,
+     }, puzzleFields())),
+    });
+   } else {
+    await call('/reset-password', {
+     method: 'POST', headers: { 'Content-Type': 'application/json' },
+     body: JSON.stringify(Object.assign({ token, new_password: pw }, puzzleFields())),
+    });
+   }
+   // The old session is void server-side once the password changes, so any
+   // token left in this browser is dead weight -- clear it rather than let
+   // the next page fail an authenticated call with it.
+   localStorage.removeItem('cain_token');
+   localStorage.removeItem('cain_username');
+   show(m, 'ok', 'Password updated. Redirecting you to sign in…');
+   setTimeout(() => { location.href = '/login'; }, 1400);
+  } catch (e) {
+   show(m, 'err', e.message);
+   if (/human check/i.test(e.message)) newPuzzle();
+   btn.disabled = false; btn.textContent = 'Update password';
+  }
+ };
+}
+
+/* ------------------------------ Verify email ----------------------------- */
+function renderVerify() {
+ const token = qs.get('token');
+ document.title = 'Confirm your email · CAIN';
+ card.innerHTML = `<h1>Confirming your email</h1>
+  <p class="lede" id="s">Checking your link…</p>
+  <div class="msg" id="m"></div>
+  <div class="alt"><a href="/dashboard">Go to your dashboard</a><a href="/login">Sign in</a></div>`;
+ const m = document.getElementById('m'), s = document.getElementById('s');
+ if (!token) {
+  s.textContent = '';
+  return show(m, 'err', 'This link is missing its token. Please open the link from your email exactly as it was sent.');
+ }
+ call('/verify-email?token=' + encodeURIComponent(token), { method: 'POST' })
+  .then(d => {
+   s.textContent = '';
+   saveSession(d);
+   show(m, 'ok', 'Your email is confirmed. Taking you to your dashboard…');
+   setTimeout(() => { location.href = '/dashboard'; }, 1200);
+  })
+  .catch(e => { s.textContent = ''; show(m, 'err', e.message); });
+}
+
+const ROUTES = {
+ '/login': renderLogin,
+ '/signup': renderSignup,
+ '/forgot-password': renderForgot,
+ '/reset-password': renderReset,
+ '/verify-email': renderVerify,
+};
+if ((location.pathname.replace(/\/+$/, '') || '/login') === '/login' && qs.get('state') && (qs.get('code') || qs.get('error'))) renderHFCallback();
+else (ROUTES[location.pathname.replace(/\/+$/, '') || '/login'] || renderLogin)();
+</script>
+</body>
+</html>

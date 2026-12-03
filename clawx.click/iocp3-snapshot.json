@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.iocp.snapshot.v1",
+ "study": "IOCP-3",
+ "generated_at": "2026-11-29T17:50:04Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "GOVERNED_CAMPAIGN_VERIFIED",
+ "seal": "OMEGA-000000956",
+ "merkle_root": "dc85978a1c7f64dd021aa07c7f45157954cf02bb1f600e7fef1381db04f0410e",
+ "bundle": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/",
+ "page": "/iocp3.html",
+ "commit": "b4f8c47918f144425acd19cfa1dca8aa965f88fa",
+ "headline": "A governed, budgeted, crash-resumable research campaign",
+ "campaign": {
+  "candidates": [
+   "BASE",
+   "PERCENT",
+   "REORDER",
+   "SYNONYM",
+   "PCT+REORDER",
+   "SYN+PERCENT",
+   "FULL"
+  ],
+  "cap": 2080,
+  "evaluations": 2080,
+  "promoted": "FULL",
+  "control_promoted": "FULL",
+  "dev_accuracy": 0.814024
+ },
+ "budget_drill": {
+  "cap": 1200,
+  "spent": 1200,
+  "refusals": 880,
+  "overruns": 0
+ },
+ "crash_drill": {
+  "killed_after": 150,
+  "resumed_promoted": "FULL",
+  "duplicates": 0
+ },
+ "journal_entries": 4160,
+ "latency_us": {
+  "p50": 7848.1,
+  "p95": 13769.5,
+  "max": 1540211.9
+ },
+ "heldout": {
+  "BASE": {
+   "rows": 420,
+   "correct": 246,
+   "accuracy": 0.585714
+  },
+  "FULL": {
+   "rows": 420,
+   "correct": 342,
+   "accuracy": 0.814286
+  },
+  "SYNONYM": {
+   "rows": 420,
+   "correct": 272,
+   "accuracy": 0.647619
+  }
+ },
+ "hypotheses": {
+  "H1_outcome_parity": true,
+  "H2_budget_enforced": true,
+  "H3_crash_resume_identical": true,
+  "H4_overhead_measured": true,
+  "H5_journal_durable_no_authority": true
+ },
+ "kpis": {
+  "KPI1": 0.23055555,
+  "KPI2": 0.33333333,
+  "KPI3": 1.0,
+  "KPI4": 0.5125,
+  "KPI5": 1
+ },
+ "limits": [
+  "one constructed benchmark family (CLADDER combo_a dev rows) and one held-out family (unseen_b)",
+  "the campaign is operator-declared (7 operator sets, 3 rounds); it is a governed loop, not a new search algorithm",
+  "the overhead number includes solver time; the control plane's own share is not isolated",
+  "single host, loopback boundary, one salt; no external reviewer",
+  "the kill drill is one SIGKILL, not a soak"
+ ],
+ "model_calls": 0,
+ "external_review": "NOT_OBTAINED"
+}

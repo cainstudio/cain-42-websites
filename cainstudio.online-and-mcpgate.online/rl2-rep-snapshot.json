@@ -1,0 +1,127 @@
+{
+ "bundle": "https://clawx.click/evidence/rl2d-powered-rep2-2026-12-01/",
+ "design": {
+  "candidates": 28,
+  "families": [
+   "F1",
+   "F2",
+   "F3"
+  ],
+  "model_calls": 0,
+  "n_world_per_family_per_salt": 96,
+  "salts": [
+   "rl2-rep-alpha",
+   "rl2-rep-beta"
+  ],
+  "sample_rows": 32,
+  "sesoi": 0.15
+ },
+ "external_review": "NOT_OBTAINED",
+ "finding": "At power (n=192 per family) the RL-2D advantage replicates on the original world (0.7917 vs 0.1302, +0.6615) and on a held-out three-literal family (0.4479 vs 0.0677, +0.3802). Where the baseline is already exact (the XOR alone) both solve 1.0000: no harm, no gain. The method fixes a specific selection weakness \u2014 fitting the candidate on the sample instead of ranking by overlap \u2014 it is not a universal scorer.",
+ "generated_at": "2026-12-01T01:56:14Z",
+ "hypotheses": {
+  "H1_F1_powered_confirmed": true,
+  "H2_F1_beats_random": true,
+  "H3_heldout_F3": true,
+  "H4_heldout_F2_no_harm": true,
+  "H5_not_a_sample_budget_artifact": true,
+  "H6_replication": true
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "independent_reproductions": 0,
+ "limits": [
+  "constructed Boolean family (XOR(a,b) OR c OR d, the XOR alone, and XOR OR three literals); not a benchmark",
+  "the candidate alphabet is operator-declared (8 literals, 28 pair-XORs); no other atom is searched",
+  "one host; two fresh salts; 96 worlds per family per salt; no external reviewer",
+  "the exact 256-row check is deterministic; the 32-row sample is the only selection signal"
+ ],
+ "merkle_root": "01a6025f4c4bc6db83ba97d499f3088132816b54fea11653f51543eb29340be4",
+ "model_calls": 0,
+ "paired": {
+  "F1": {
+   "ci95": [
+    0.5883693898154668,
+    0.7345472768511999
+   ],
+   "mcnemar_p": 6.264563421369659e-34,
+   "mde80": 0.1044873570087051,
+   "mean": 0.6614583333333334,
+   "n": 192,
+   "only_joint": 131,
+   "only_old": 4,
+   "outcome": "CONFIRMED",
+   "sd": 0.5167092393652113,
+   "sesoi": 0.15
+  },
+  "F2": {
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mcnemar_p": 1.0,
+   "mde80": 0.0,
+   "mean": 0.0,
+   "n": 192,
+   "only_joint": 0,
+   "only_old": 0,
+   "outcome": "INFORMATIVE_NULL",
+   "sd": 0.0,
+   "sesoi": 0.15
+  },
+  "F3": {
+   "ci95": [
+    0.30142871694843587,
+    0.45898794971823076
+   ],
+   "mcnemar_p": 8.255809114227991e-17,
+   "mde80": 0.1126226964849401,
+   "mean": 0.3802083333333333,
+   "n": 192,
+   "only_joint": 80,
+   "only_old": 7,
+   "outcome": "CONFIRMED",
+   "sd": 0.5569399925690937,
+   "sesoi": 0.15
+  }
+ },
+ "prior_art": "RL2D-P (claim C-RL2DP, seal 1377) is a separate concurrent study with a different endpoint; seal 1405 was issued under a colliding bundle name and is superseded, not an approval.",
+ "schema": "cain42.rl2d.rep.snapshot.v1",
+ "seal": "OMEGA-000001483",
+ "seal_number": 1483,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "solved": {
+  "F1": {
+   "joint_solved": 0.7916666666666666,
+   "none": 0.0,
+   "old_solved": 0.13020833333333334,
+   "old_wide_solved": 0.40625,
+   "oracle": 1.0,
+   "random_solved": 0.046875
+  },
+  "F2": {
+   "joint_solved": 1.0,
+   "none": 0.0,
+   "old_solved": 1.0,
+   "old_wide_solved": 1.0,
+   "oracle": 1.0,
+   "random_solved": 0.046875
+  },
+  "F3": {
+   "joint_solved": 0.4479166666666667,
+   "none": 0.0,
+   "old_solved": 0.06770833333333333,
+   "old_wide_solved": 0.109375,
+   "oracle": 1.0,
+   "random_solved": 0.036458333333333336
+  }
+ },
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "RL-2D-REP",
+ "tamper": "8/8 rejected including re-signed semantic mutations",
+ "title": "Powered, fresh-salt, held-out-family replication of RL-2D primitive scoring",
+ "verdict": "RL2D_REPLICATED_POWERED",
+ "verifier": "https://clawx.click/evidence/rl2d-powered-rep2-2026-12-01/verify_rl2rep_offline.py",
+ "verifier_checks": "49/49"
+}

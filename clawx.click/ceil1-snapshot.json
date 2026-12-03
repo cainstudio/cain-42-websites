@@ -1,0 +1,113 @@
+{
+  "schema": "cain42.ceil1.snapshot.v1",
+  "study": "CEIL-1",
+  "bundle": "ceil1-nonrecursive-control-ceiling-2026-12-01",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-01T21:45:00Z",
+  "verdict": "CEILING_CONFIRMED",
+  "law": "Of 9 contrasts against non-recursive controls, 1 clear the 0.05 SESOI (K12I). Against the *strongest* controls (human library, restart, frozen parent, compute-matched blind refinement) 1/8 clear it (K12I); on sealed studies only, 0/4. 2 contrasts sit at the ceiling and 6 are underpowered. Every double-compute contrast that was run (1) is beaten, so the line does clear *more compute*; the ceiling is the better method, not the budget.",
+  "counts": {
+    "contrasts": 9,
+    "sealed_contrasts": 4,
+    "strong_controls": 8,
+    "strong_sealed": 4,
+    "beaten": 1,
+    "beaten_strong": 1,
+    "beaten_strong_sealed": 0,
+    "ceiling": 2,
+    "underpowered": 6
+  },
+  "bundle_url": "https://clawx.click/evidence/ceil1-nonrecursive-control-ceiling-2026-12-01/",
+  "seal": "OMEGA-000001604",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "2fd53bc4fdf46cee8de3d91aad57bac5bacad260355b4c70d68d1a99724df684",
+  "hypotheses": {
+    "H1_STRONG_CONTROL_CEILING": {
+      "supported": true,
+      "observed": "1/8"
+    },
+    "H2_COMPUTE_IS_NOT_A_METHOD": {
+      "supported": false,
+      "observed": "double 0/1 vs strong 1/8"
+    },
+    "H3_MOSTLY_CEILING": {
+      "supported": true,
+      "observed": "8/9"
+    }
+  },
+  "rows": [
+    {
+      "id": "K8L",
+      "study": "KSR-8 live",
+      "sealed": true,
+      "control_class": "COMPUTE_MATCHED",
+      "difference": 0.0,
+      "classification": "CEILING"
+    },
+    {
+      "id": "K8S",
+      "study": "KSR-8 symbolic",
+      "sealed": true,
+      "control_class": "RESTART",
+      "difference": -0.0118,
+      "classification": "UNDERPOWERED"
+    },
+    {
+      "id": "K8H",
+      "study": "KSR-8 symbolic",
+      "sealed": true,
+      "control_class": "HUMAN_LIBRARY",
+      "difference": 0.0021,
+      "classification": "UNDERPOWERED"
+    },
+    {
+      "id": "K11R",
+      "study": "KSR-11",
+      "sealed": false,
+      "control_class": "RESTART",
+      "difference": -0.01747,
+      "classification": "CEILING"
+    },
+    {
+      "id": "K11C",
+      "study": "KSR-11",
+      "sealed": false,
+      "control_class": "RESTART",
+      "difference": 0.009602,
+      "classification": "UNDERPOWERED"
+    },
+    {
+      "id": "K11D",
+      "study": "KSR-11",
+      "sealed": false,
+      "control_class": "DOUBLE_COMPUTE",
+      "difference": 0.001628,
+      "classification": "UNDERPOWERED"
+    },
+    {
+      "id": "K12I",
+      "study": "KSR-12",
+      "sealed": false,
+      "control_class": "HUMAN_LIBRARY",
+      "difference": 0.05875,
+      "classification": "BEATEN_AT_SESOI"
+    },
+    {
+      "id": "K12B",
+      "study": "KSR-12",
+      "sealed": false,
+      "control_class": "HUMAN_LIBRARY",
+      "difference": 0.03,
+      "classification": "UNDERPOWERED"
+    },
+    {
+      "id": "LEX",
+      "study": "LEX-1",
+      "sealed": true,
+      "control_class": "FROZEN_PARENT",
+      "difference": -0.012066,
+      "classification": "UNDERPOWERED"
+    }
+  ]
+}

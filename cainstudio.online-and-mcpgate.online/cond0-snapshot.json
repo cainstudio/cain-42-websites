@@ -1,0 +1,41 @@
+{
+ "external_review": "NOT_OBTAINED",
+ "finding": "The best regime-conditional variant gains at most +0.032 over the best fixed policy, below the 0.10 SESOI. Selection over this space can only choose among these policies, so no selection run can be decision-grade; COND-0 replaced a guaranteed null experiment.",
+ "generated_at": "2026-12-01T16:07:13Z",
+ "level_e": "NOT ESTABLISHED",
+ "limits": [
+  "measurement, not a selection experiment",
+  "constructed microcosm",
+  "deterministic agents, 0 model calls",
+  "two salts, one host, no external reviewer",
+  "NOT OMEGA-sealed"
+ ],
+ "max_gain": 0.032492,
+ "model_calls": 0,
+ "n_sealed": 1031,
+ "per_salt": {
+  "51d2bc6278c08955bf36a720d7d998e2": {
+   "best_conditional": "b05_wide16+cv_auto",
+   "best_fixed": "b05_wide16",
+   "conditional_mean": 1.224539,
+   "fixed_mean": 1.192047,
+   "gain": 0.032492
+  },
+  "fd1ec55c35250ab4f32cb7002547b0f1": {
+   "best_conditional": "b05_wide16+pair_auto",
+   "best_fixed": "b05_wide16",
+   "conditional_mean": 1.243453,
+   "fixed_mean": 1.241513,
+   "gain": 0.00194
+  }
+ },
+ "schema": "cain42.cond0.snapshot.v1",
+ "seal": "NOT_SEALED",
+ "sesoi": 0.1,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "COND-0",
+ "title": "Upper-bound measurement of the regime-conditional policy space",
+ "verdict": "BELOW_SESOI",
+ "verifier": "https://clawx.click/evidence/cond0-conditional-ceiling-2026-12-01/COND0_VERIFY.py",
+ "verifier_checks": "29/29"
+}

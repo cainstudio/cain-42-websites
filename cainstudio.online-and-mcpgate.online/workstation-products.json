@@ -1,0 +1,125 @@
+{
+ "schema": "cain.workstation.products.v1",
+ "tested": "2026-12-03T15:01:06Z",
+ "passed": 7,
+ "total": 7,
+ "products": [
+  {
+   "slug": "governance-receipts",
+   "name": "CAIN Governance Receipts",
+   "what": "Issues a signed ALLOW or DENY receipt for one agent action, checked against authority, scope, risk and spending limits. Verifies offline.",
+   "library": "cain.govproof",
+   "play": "Signed receipts for a client's agent actions; part of evidence packs ($2k–$10k)",
+   "ok": true,
+   "checks": [
+    "allow_within_limit",
+    "allow_verifies",
+    "deny_over_limit",
+    "deny_verifies",
+    "deny_out_of_scope",
+    "deny_risk",
+    "deny_revoked",
+    "tamper_fails",
+    "missing_fields_refused"
+   ],
+   "error": "",
+   "command": "python3 -m cain_products run governance-receipts --input input.json"
+  },
+  {
+   "slug": "verify",
+   "name": "CAIN Verify",
+   "what": "Checks any CAIN receipt against signer keys you pinned from a separate channel. Reports every failed check by name.",
+   "library": "cain.govproof.verify",
+   "play": "Re-check evidence for a buyer or auditor; included in every evidence pack",
+   "ok": true,
+   "checks": [
+    "valid_passes",
+    "wrong_keys_fail",
+    "wrong_tenant_fails",
+    "tamper_named"
+   ],
+   "error": "",
+   "command": "python3 -m cain_products run verify --input input.json"
+  },
+  {
+   "slug": "governance-proof",
+   "name": "CAIN Governance Proof",
+   "what": "Proves which policy and state a decision was made under: the receipt only passes if its policy hash matches the one you pinned.",
+   "library": "cain.govproof.verify",
+   "play": "Show a client's auditor that the approved policy (not a swapped one) governed each action",
+   "ok": true,
+   "checks": [
+    "pinned_policy_passes",
+    "swapped_policy_fails",
+    "wrong_state_root_fails",
+    "different_policy_different_hash"
+   ],
+   "error": "",
+   "command": "python3 -m cain_products run governance-proof --input input.json"
+  },
+  {
+   "slug": "evidence-cloud",
+   "name": "CAIN Governance Evidence Cloud",
+   "what": "Append-only evidence log per client: every item is covered by one Merkle root, and any single item can be proven in without the rest.",
+   "library": "cain.govproof (RFC 6962 Merkle)",
+   "play": "Keep each client's evidence; sells as the storage half of a retainer ($300–$500/mo)",
+   "ok": true,
+   "checks": [
+    "root_changes_per_item",
+    "inclusion_verifies",
+    "forged_item_fails",
+    "tenants_isolated",
+    "path_escape_refused"
+   ],
+   "error": "",
+   "command": "python3 -m cain_products run evidence-cloud --input input.json"
+  },
+  {
+   "slug": "proof-exchange",
+   "name": "CAIN Proof Exchange",
+   "what": "Selective disclosure between companies: share only the evidence items you choose, signed, and the other side proves they belong to your full record.",
+   "library": "cain.govproof (Merkle + Ed25519)",
+   "play": "Share evidence with a client's buyer without exposing everything",
+   "ok": true,
+   "checks": [
+    "only_chosen_items_shared",
+    "package_verifies",
+    "altered_item_fails",
+    "unpinned_key_fails"
+   ],
+   "error": "",
+   "command": "python3 -m cain_products run proof-exchange --input input.json"
+  },
+  {
+   "slug": "enterprise-verification",
+   "name": "CAIN Enterprise Verification",
+   "what": "Verifies a whole batch of receipts at once and reports how many passed, how many were denials, and exactly which checks failed where.",
+   "library": "cain.govproof.verify",
+   "play": "Quarterly verification of a client's agent estate ($1,500–$5,000)",
+   "ok": true,
+   "checks": [
+    "counts_right",
+    "problem_named"
+   ],
+   "error": "",
+   "command": "python3 -m cain_products run enterprise-verification --input input.json"
+  },
+  {
+   "slug": "governance-certificates",
+   "name": "CAIN Governance Certificates",
+   "what": "Signs a certificate that an agent passed every named check; refuses to certify if any check failed or has no evidence.",
+   "library": "cain.govproof (Ed25519 + domain-separated digests)",
+   "play": "Certificate attached to each agent you deliver or review",
+   "ok": true,
+   "checks": [
+    "issues_when_all_pass",
+    "verifies_with_pinned_key",
+    "altered_cert_fails",
+    "refuses_failed_check",
+    "refuses_missing_evidence"
+   ],
+   "error": "",
+   "command": "python3 -m cain_products run governance-certificates --input input.json"
+  }
+ ]
+}

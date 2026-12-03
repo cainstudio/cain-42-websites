@@ -1,0 +1,446 @@
+{
+ "schema": "cain42.e232.snapshot.v1",
+ "evolution": "E232",
+ "parent_evolution": "E231",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-24T21:01:19Z",
+ "head_at_freeze": "0b6a8a1f784c26018de105106a9b7ae0aabb24bb",
+ "verdict": "CONTENT_TRANSFER_SUPPORTED",
+ "headline": {
+  "main": {
+   "content": 13,
+   "random": 1,
+   "scratch": 0,
+   "compute": 9,
+   "upper": 9,
+   "total": 40,
+   "shared": {
+    "shared_tasks": 20,
+    "target_only_tasks": 20,
+    "content_shared": 13,
+    "random_shared": 0,
+    "content_only": 0,
+    "random_only": 1,
+    "scratch_shared": 0,
+    "scratch_only": 0
+   }
+  },
+  "replication": {
+   "content": 21,
+   "random": 3,
+   "total": 40
+  },
+  "third": {
+   "content": 13,
+   "random": 3,
+   "total": 30
+  },
+  "reverse": {
+   "content": 14,
+   "random": 3,
+   "total": 30
+  },
+  "drift": {
+   "full": 1,
+   "selective": 3,
+   "confidence_ordered": 1,
+   "reset": 0,
+   "fresh": 3
+  },
+  "retention": {
+   "full": 13,
+   "fresh": 7,
+   "reset": 0
+  },
+  "mechanism": {
+   "promoted": "M3_strict_validation",
+   "delta": -13,
+   "variants": {
+    "M0_freq1_cap24": 13,
+    "M1_freq2_cap24": 13,
+    "M2_freq1_cap12": 13,
+    "M3_strict_validation": 0,
+    "M4_short_first": 13
+   }
+  },
+  "chain": {
+   "promotions": 0,
+   "targets": [
+    13,
+    13,
+    13,
+    0,
+    13,
+    13
+   ]
+  }
+ },
+ "hypotheses": {
+  "H1_main_content_gt_random": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 13,
+    "parent_only": 1,
+    "n": 14,
+    "p_one_sided": 0.00091552734375
+   },
+   "holm": 0.00091552734375
+  },
+  "H2_main_content_gt_scratch": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 13,
+    "parent_only": 0,
+    "n": 13,
+    "p_one_sided": 0.0001220703125
+   },
+   "note": "scratch-unreachable target filter; manipulation check"
+  },
+  "H3_main_content_gt_compute": {
+   "verdict": "NOT_SUPPORTED",
+   "contrast": {
+    "child_only": 11,
+    "parent_only": 7,
+    "n": 18,
+    "p_one_sided": 0.2403411865234375
+   }
+  },
+  "H4_replication": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 18,
+    "parent_only": 0,
+    "n": 18,
+    "p_one_sided": 3.814697265625e-06
+   },
+   "holm": 7.62939453125e-06
+  },
+  "H5_depth_matched_fairness": {
+   "verdict": "PASS"
+  },
+  "H6_target_dev_upper_bound": {
+   "verdict": "PASS",
+   "content": 13,
+   "upper": 9
+  },
+  "H7_shared_subset": {
+   "verdict": "SUPPORTED",
+   "shared": {
+    "shared_tasks": 20,
+    "target_only_tasks": 20,
+    "content_shared": 13,
+    "random_shared": 0,
+    "content_only": 0,
+    "random_only": 1,
+    "scratch_shared": 0,
+    "scratch_only": 0
+   }
+  },
+  "H8_third_domain": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 10,
+    "parent_only": 0,
+    "n": 10,
+    "p_one_sided": 0.0009765625
+   }
+  },
+  "H9_reverse_transfer": {
+   "verdict": "SUPPORTED",
+   "contrast": {
+    "child_only": 11,
+    "parent_only": 0,
+    "n": 11,
+    "p_one_sided": 0.00048828125
+   }
+  },
+  "H10_drift": {
+   "verdict": "NOT_SUPPORTED",
+   "arms": {
+    "fresh_macros": 13,
+    "selective_macros": 1,
+    "arms": {
+     "full": {
+      "solved": [
+       1
+      ],
+      "programs": {
+       "1": [
+        3,
+        5,
+        5,
+        5,
+        5,
+        2
+       ]
+      },
+      "rate": 0.05,
+      "wall_s": 19.91
+     },
+     "selective": {
+      "solved": [
+       1,
+       2,
+       9
+      ],
+      "programs": {
+       "1": [
+        3,
+        5,
+        5,
+        5,
+        5,
+        2
+       ],
+       "2": [
+        5,
+        5,
+        10,
+        7,
+        8
+       ],
+       "9": [
+        8,
+        10,
+        7,
+        5,
+        5
+       ]
+      },
+      "rate": 0.15,
+      "wall_s": 16.64
+     },
+     "confidence_ordered": {
+      "solved": [
+       1
+      ],
+      "programs": {
+       "1": [
+        3,
+        5,
+        5,
+        5,
+        5,
+        2
+       ]
+      },
+      "rate": 0.05,
+      "wall_s": 19.52
+     },
+     "reset": {
+      "solved": [],
+      "programs": {},
+      "rate": 0.0,
+      "wall_s": 17.03
+     },
+     "fresh": {
+      "solved": [
+       10,
+       11,
+       17
+      ],
+      "programs": {
+       "10": [
+        2,
+        0,
+        8,
+        3,
+        2
+       ],
+       "11": [
+        3,
+        2,
+        1,
+        3,
+        0,
+        3
+       ],
+       "17": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+       ]
+      },
+      "rate": 0.15,
+      "wall_s": 11.11
+     }
+    },
+    "retention": {
+     "full": 13,
+     "fresh": 7,
+     "reset": 0
+    },
+    "negative_transfer_full_vs_reset": {
+     "child_only": 1,
+     "parent_only": 0,
+     "n": 1,
+     "p_one_sided": 0.5
+    },
+    "recovery_selective_vs_full": {
+     "child_only": 2,
+     "parent_only": 0,
+     "n": 2,
+     "p_one_sided": 0.25
+    },
+    "recovery_fresh_vs_full": {
+     "child_only": 3,
+     "parent_only": 1,
+     "n": 4,
+     "p_one_sided": 0.3125
+    }
+   }
+  },
+  "H11_learning_mechanism": {
+   "verdict": "NOT_SUPPORTED",
+   "promoted": "M3_strict_validation",
+   "delta": -13
+  },
+  "H12_recursive_chain": {
+   "verdict": "PLATEAU",
+   "promotions": 0,
+   "generations": [
+    {
+     "g": 0,
+     "genome": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     },
+     "macros": 9,
+     "val": 12,
+     "learn": 48,
+     "promoted": true,
+     "target": 13
+    },
+    {
+     "g": 1,
+     "genome": {
+      "min_freq": 2,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     },
+     "macros": 8,
+     "val": 12,
+     "learn": 48,
+     "promoted": false,
+     "target": 13,
+     "mutation": {
+      "min_freq": 2
+     }
+    },
+    {
+     "g": 2,
+     "genome": {
+      "min_freq": 1,
+      "cap": 12,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     },
+     "macros": 9,
+     "val": 12,
+     "learn": 48,
+     "promoted": false,
+     "target": 13,
+     "mutation": {
+      "cap": 12
+     }
+    },
+    {
+     "g": 3,
+     "genome": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "strict",
+      "tie": "freq_then_long"
+     },
+     "macros": 0,
+     "val": 12,
+     "learn": 48,
+     "promoted": false,
+     "target": 0,
+     "mutation": {
+      "validation": "strict"
+     }
+    },
+    {
+     "g": 4,
+     "genome": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "short_first"
+     },
+     "macros": 9,
+     "val": 12,
+     "learn": 48,
+     "promoted": false,
+     "target": 13,
+     "mutation": {
+      "tie": "short_first"
+     }
+    },
+    {
+     "g": 5,
+     "genome": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     },
+     "macros": 9,
+     "val": 12,
+     "learn": 48,
+     "promoted": false,
+     "target": 13,
+     "mutation": {
+      "min_freq": 1,
+      "cap": 24,
+      "validation": "non_decreasing",
+      "tie": "freq_then_long"
+     }
+    }
+   ]
+  }
+ },
+ "gates": {
+  "G1_baseline_reconciled": "PASS",
+  "G2_direct_frozen_transfer": "PASS",
+  "G3_depth_matched_controls": "PASS",
+  "G4_cross_domain_abstractions": "PARTIAL",
+  "G5_continual_knowledge": "PARTIAL",
+  "G6_negative_transfer": "PASS",
+  "G7_learning_mechanism": "FAIL",
+  "G8_recursive_improvement": "FAIL",
+  "G9_fresh_salt_replication": "PASS",
+  "G10_governance": "PARTIAL",
+  "G11_offline_verification": "PENDING",
+  "G12_public_claims_accurate": "PENDING"
+ },
+ "preregistration_sha256": "a30e5ce6be2bf58527ca16b00f2bfa849d12ef020a22db461699a7b3f6797a69",
+ "seal": "OMEGA-000000162",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "fe3f31deea03942318766a04da64c404015c32009fdb28aa28c14657b1219a16",
+ "bundle": "https://clawx.click/evidence/e232-content-transfer-2026-11-24/",
+ "verifier": "verify_e232_offline.py",
+ "verifier_checks": "563/563",
+ "tamper": "16/16 rejected",
+ "model_calls": 0,
+ "api_spend_usd": 0.0,
+ "limits": [
+  "designed vocabulary-transfer microcosm",
+  "shared-concept subset only",
+  "no graph/rule domain",
+  "no external reviewer",
+  "mechanism selection failed",
+  "chain plateaued",
+  "record-level verification",
+  "engine source withheld"
+ ],
+ "next": "non-identity structural transfer (renamed/permuted/reordered chunks) and a corrected mechanism-selection rule"
+}

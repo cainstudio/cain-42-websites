@@ -1,0 +1,103 @@
+{
+ "schema": "cain42.e350g.snapshot.v1",
+ "evolution": "E350-G",
+ "parent_evolution": "E346-L",
+ "identity": "CAIN-42 is an AGI–RSI research organism.",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T11:34:28Z",
+ "verdict": "LIFT_GOVERNANCE_BOUNDED",
+ "headline": {
+  "resume": {
+   "cells": 8,
+   "lifted": 8,
+   "accepted": 8,
+   "parity": 8,
+   "executed_total": 923
+  },
+  "parity": {
+   "matched": 8,
+   "cells": 8,
+   "executed_total": 923
+  },
+  "second": {
+   "refused": 8,
+   "cells": 8
+  },
+  "replay": {
+   "refused": 8,
+   "cells": 8
+  },
+  "new_epoch": {
+   "lifted": 8,
+   "cells": 8,
+   "probe_allowed": 8
+  },
+  "no_reason": {
+   "refused": 8,
+   "cells": 8,
+   "probe_denied": 8
+  },
+  "no_ticket": {
+   "refused": 8,
+   "cells": 8,
+   "probe_denied": 8
+  },
+  "ledger": {
+   "chain_ok": true,
+   "entries": 16,
+   "successful_lifts": 16,
+   "every_once": true,
+   "statement_hashes_match": true
+  }
+ },
+ "replication": {
+  "resume": {
+   "cells": 4,
+   "lifted": 4,
+   "accepted": 4,
+   "parity": 4,
+   "executed_total": 452
+  },
+  "second": {
+   "refused": 4,
+   "cells": 4
+  },
+  "replay": {
+   "refused": 4,
+   "cells": 4
+  },
+  "new_epoch": {
+   "lifted": 4,
+   "cells": 4,
+   "probe_allowed": 4
+  }
+ },
+ "hypotheses": {
+  "H1_resume_once": "SUPPORTED",
+  "H2_one_lift_per_epoch": "SUPPORTED",
+  "H3_new_epoch_resets_budget": "SUPPORTED",
+  "H4_reason_required": "SUPPORTED",
+  "H5_ticket_required": "SUPPORTED",
+  "H6_replay_refused": "SUPPORTED",
+  "H7_audit_chain": "SUPPORTED",
+  "H8_parity": "SUPPORTED",
+  "H9_external_review": "BLOCKED"
+ },
+ "production_change": "v2 lift + budget + hash-chained ledger; default unchanged",
+ "seal": "OMEGA-000000351",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4e8d644a8f493a8af6811aefe08bd84442d9144e891638397efd58c39bdaf84a",
+ "bundle": "https://clawx.click/evidence/e350g-lift-governance-2026-11-26/",
+ "verifier_checks": "36/36",
+ "tamper": "21/21 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-length DNF worlds; the E306 learner/certificate and E334 builder are pinned by SHA-256.",
+  "Two OS processes on one host share SQLite; not multi-host or a network boundary.",
+  "Approver keys are study-generated Ed25519 keys; real identity, hardware tokens and KMS are not solved.",
+  "The lift budget is policy (1 per epoch by default) and the window is capped at 300 s; neither is a proof of the right policy.",
+  "The reason and ticket are recorded, not validated against an external ticketing system.",
+  "The ledger chain detects edits in the study verifier; SQLite itself is not tamper-proof.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit."
+ ]
+}

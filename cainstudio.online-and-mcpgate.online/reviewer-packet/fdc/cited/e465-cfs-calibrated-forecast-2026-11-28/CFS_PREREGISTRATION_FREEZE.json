@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.cfs.preregistration_freeze.v1",
+ "evolution": "CFS",
+ "frozen_at": "2026-11-28T19:19:29Z",
+ "preregistration_sha256": "bb43817ff499186776b48ae37003c36a2826411b4838974207ce7691a13bc004",
+ "salt_commitments": {
+  "salt1": "ac98a69c752598dfda47d1acefdef7c665357d2d4af757575207239e81590ba4",
+  "salt2": "0bee689a69fd51804093a3261952f932999e3a127ff21ef06fb494708b98f814"
+ },
+ "engine_sha256": {
+  "cain/calibrated_forecast/run.py": "6127c8d040cc35a1ffc6a641911752778de7807649e275a4d88d3c08bb5cc1f3",
+  "cain/calibrated_forecast/domain.py": "3666e9eaae2b07bee0558c4735f7d6e12e0ed4d0b9a5c52d71e831c799361b5f",
+  "cain/calibrated_forecast/memory.py": "ec66289940557277aea75a59d5ec918f5d1cb44460d400508508cfeb18e5d237",
+  "cain/calibrated_forecast/verify_cfs_offline.py": "7ccc560edfb5b2810baea43092b6317f57f6cbf42e0f347f352c0f8c702b62ac"
+ },
+ "head_at_freeze": "a5b326208a1fb2b149b1955930d8f8199174a47a",
+ "note": "Sealed salts generated and committed here, before the reported run."
+}

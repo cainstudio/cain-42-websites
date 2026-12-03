@@ -1,0 +1,28 @@
+{
+ "customer_revenue": {
+  "detail": "2 customers, $97 first revenue (founder attestation); no processor record attached",
+  "status": "FOUNDER_ATTESTED_UNVERIFIED"
+ },
+ "excluded_from_technical_grade": true,
+ "rule": "an appraisal-methodology report produced by the operator is NOT an independent appraisal; valuation, patents, customer count and revenue are NOT evidence that security mechanisms work and are excluded from the technical rubric.",
+ "schema": "cain42.review.commercial_reconciliation.v1",
+ "what_exists": [
+  {
+   "artifact": "artifacts/valuation/CAIN42_APPRAISAL_REPORT.md",
+   "date_of_value": "2026-10-05",
+   "report_version": "2026-10-06-appraisal-1",
+   "self_declared_independence": "NOT INDEPENDENT \u2014 its own \u00a70 states it was prepared by an AI inside FIRME AI's repository under the operator, with no separate legal identity or professional liability",
+   "what_it_is": "an appraisal-methodology report (USPAP-style) covering 100% of FIRME AI equity"
+  },
+  {
+   "artifact": "artifacts/valuation/E42_FORENSIC_VALUATION_MASTER.md",
+   "self_declared": "Internal analytical estimate. Not an appraisal.",
+   "what_it_is": "internal analytical valuation audit (three valuations: technology/IP ~$200k, company ~$2M, strategic ~$3M)"
+  },
+  {
+   "artifact": "artifacts/valuation/E42_EVOLUTION6_SOVEREIGN_ISOLATION_APPRAISAL.md",
+   "contradiction": "the operator's own E42 forensic audit says both 72h soak claims FAILED; the 72h-soak basis of this appraisal is therefore CONTRADICTED and must not be relied on",
+   "what_it_is": "evidence-grounded analytical appraisal claiming a 72-hour soak pass"
+  }
+ ]
+}

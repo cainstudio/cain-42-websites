@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.e387.snapshot.v1",
+ "evolution": "E387",
+ "parent_evolution": "E385",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T19:08:36Z",
+ "verdict": "ANCHOR_QUORUM_LAW_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "records": 32,
+  "single_fooled_by_1": 1.0,
+  "thresholds": {
+   "SINGLE": 1,
+   "MAJ4": 3,
+   "ALL4": 4,
+   "MAJ7": 4,
+   "BFT7": 5,
+   "ALL7": 7,
+   "MAJ10": 6,
+   "BFT10": 7,
+   "ALL10": 10
+  },
+  "costs": {
+   "SINGLE": 1,
+   "MAJ4": 3,
+   "ALL4": 4,
+   "MAJ7": 4,
+   "BFT7": 5,
+   "ALL7": 7,
+   "MAJ10": 6,
+   "BFT10": 7,
+   "ALL10": 10
+  },
+  "tolerated": {
+   "SINGLE": 0,
+   "MAJ4": 2,
+   "ALL4": 3,
+   "MAJ7": 3,
+   "BFT7": 4,
+   "ALL7": 6,
+   "MAJ10": 5,
+   "BFT10": 6,
+   "ALL10": 9
+  },
+  "selected": "MAJ4",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "single_fooled_by_1": 1.0
+ },
+ "hypotheses": {
+  "H1_single_anchor_is_one_colluder": "SUPPORTED",
+  "H2_quorum_boundary": "SUPPORTED",
+  "H3_majority_tolerates_q_minus_one": "SUPPORTED",
+  "H4_cost_is_the_quorum": "SUPPORTED",
+  "H5_honest_no_false_positive": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "A single anchor is one point of trust: one colluder fools it. A witness quorum is fooled only when the colluders reach Q, so it tolerates Q-1 colluders, at a cost of Q signature checks per read. Independence is the assumption: a quorum of representatives of the same operator is one colluder, not Q witnesses.",
+ "seal": "OMEGA-000000451",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "497887461cdb41d43630eea2d84890101e6f345e24de5c7931c55d1b319e1aad",
+ "bundle": "https://clawx.click/evidence/e387-anchor-quorum-2026-11-26/",
+ "verifier_checks": "2502/2502",
+ "tamper": "20/20 rejected",
+ "external_review": "NOT_OBTAINED"
+}

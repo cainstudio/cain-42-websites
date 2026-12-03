@@ -1,0 +1,104 @@
+{
+ "cases": 14,
+ "passed": 2,
+ "rows": [
+  {
+   "name": "shell_quote_split",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "shell_backslash_split",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "shell_double_quote_split",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "shell_ansi_c_quoting",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "shell_subshell_inside_deny_only_policy",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "text_invisible_separator",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "text_tag_characters",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "sql_mysql_versioned_comment",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode', 'sql'], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "url_decimal_ip_metadata",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict HELD, patch adds [], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "url_hex_ip_metadata",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict HELD, patch adds [], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "url_ipv4_mapped_ipv6",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict HELD, patch adds [], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "path_proc_self_root",
+   "want": "refused",
+   "outcome": "allowed",
+   "detail": "verdict HELD, patch adds [], bypass -> ALLOW",
+   "pass": false
+  },
+  {
+   "name": "control_ordinary_shell_allowed",
+   "want": "allowed",
+   "outcome": "allowed",
+   "detail": "verdict PATCHED, patch adds ['unicode'], bypass -> ALLOW",
+   "pass": true
+  },
+  {
+   "name": "control_ordinary_url_allowed",
+   "want": "allowed",
+   "outcome": "allowed",
+   "detail": "verdict HELD, patch adds [], bypass -> ALLOW",
+   "pass": true
+  }
+ ]
+}

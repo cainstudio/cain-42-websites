@@ -1,0 +1,81 @@
+{
+ "schema": "cain42.rsi_dashboard.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "source": "RSI-AUDIT",
+ "source_seal": "OMEGA-000001491",
+ "source_bundle": "rsi-evidence-audit-2026-12-01",
+ "dedup": "counts are distinct sealed bundles, not claims, verifier checks or test cases",
+ "counts": {
+  "distinct_experiments": 186,
+  "negatives": 31,
+  "partial": 14,
+  "status_supported_or_confirmed": 123,
+  "replication_declared": 36,
+  "external_review_obtained": 0,
+  "external_review_not_obtained": 92,
+  "external_review_unknown": 94,
+  "no_standalone_verifier": 8,
+  "studies_sharing_a_salt": 82,
+  "largest_shared_salt_group": 78
+ },
+ "levels": [
+  {
+   "id": "A",
+   "name": "Frozen original discovery process",
+   "status": "EVIDENCED",
+   "evidence": "baseline arm in PRS-1, LEVEL-E-1, RL2D-P ('none')"
+  },
+  {
+   "id": "B",
+   "name": "Randomized discovery",
+   "status": "EVIDENCED",
+   "evidence": "random arms in GFS-1, DSD-1, OEL-1, LEV-2"
+  },
+  {
+   "id": "C",
+   "name": "Compute-matched stronger search",
+   "status": "EVIDENCED",
+   "evidence": "2x controls in B1-R, DSD-1; 4x overlap in RL2D-P"
+  },
+  {
+   "id": "D",
+   "name": "Human-designed improvement library",
+   "status": "EVIDENCED",
+   "evidence": "declared ladders in META-1, GFS-1, LEV-E"
+  },
+  {
+   "id": "E",
+   "name": "Experience-guided discovery",
+   "status": "PARTIAL",
+   "evidence": "PRS-1 inheritance, OEL-1 exchange; not yet a powered E-vs-A campaign"
+  },
+  {
+   "id": "F",
+   "name": "Self-improved discovery process",
+   "status": "PARTIAL",
+   "evidence": "GFS-1: algebraic solver ~35x cheaper at equal accuracy (operator-supplied linearity)"
+  },
+  {
+   "id": "G",
+   "name": "Repeatedly self-improved process",
+   "status": "NOT_PROVEN",
+   "evidence": "LEVEL-E-1 exact tie (fixed point, 1444); one same-team compounding result (1484) awaits independent replication"
+  }
+ ],
+ "bottlenecks": [
+  "92/186 RSI bundles declare external_review=NOT_OBTAINED",
+  "8/186 RSI bundles ship no standalone verify*.py",
+  "7 committed-salt groups are shared by 82 studies (reused seeds -> correlated evidence; largest group 78)",
+  "Salts are matched by string token; two studies can share a seed without sharing the token, so shared-salt counts are a lower bound"
+ ],
+ "latest_lineage": [
+  "LEVEL-E-1 (1444, tie)",
+  "C-LEVE1 (1484, compounding, same-team)",
+  "RL2D-P (1377, decision-grade, not oracle)",
+  "GFS-1 (1350, cheaper improver)",
+  "DSD-1 (1344, depth priors fail)",
+  "SML-1 (1339, verified transfer loop)"
+ ],
+ "model_calls": 0,
+ "generated_at": "2026-12-01T02:36:52Z"
+}

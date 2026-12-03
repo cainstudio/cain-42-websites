@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.e460m.snapshot.v1",
+ "evolution": "E460-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:59:04Z",
+ "verdict": "MEMORY_EVIDENCE_CONFORMANCE_SUPPORTED",
+ "headline": {
+  "bundles": 8,
+  "verified": 8,
+  "seals_ok": 8,
+  "engine_withheld": 5,
+  "source_files_total": 0,
+  "source_files": 0,
+  "authority_true_fields": 0,
+  "authority_fields": 12000,
+  "summary_true_fields": 1,
+  "summary_fields": 1,
+  "checks_passed": 344,
+  "checks_total": 344,
+  "model_calls_declared": 24,
+  "model_calls_max": 0
+ },
+ "findings": [
+  "FMR's run report carries governance.grants_authority = true, which in FMR means the check passed (no entry grants authority), the opposite polarity of the per-entry field. It is a summary boolean, not an entry; the sealed bundle is not rewritten, and the report recommends renaming it to `no_authority_granted`.",
+  "3 of 8 manifests omit the `engine_withheld` flag although no bundle contains engine source; the report recommends setting it for uniformity."
+ ],
+ "hypotheses": {
+  "H1_clean_copy_verification": "SUPPORTED",
+  "H2_seal_and_merkle": "SUPPORTED",
+  "H3_engine_withheld": "SUPPORTED",
+  "H4_no_authority": "SUPPORTED",
+  "H5_no_model_calls": "SUPPORTED",
+  "H6_certificate": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "certificate_sha256": "39f591a92d81be190236468a15dc87a3f802024e5ed6caa7ef05af3989b682a6",
+ "certificate_pubkey": "1495049e2d334776714622cfbc0dcd4196e1ecbe191a7329e08d3698a5d92a96",
+ "seal": "OMEGA-000000774",
+ "seal_number": 774,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "ce607a8107cd0b0af1715fcf281cc4dbcb2df8c42e98c7cd203c918f46f398fa",
+ "bundle": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/",
+ "verifier_checks": "26/26",
+ "tamper": "12/12 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Record-level conformance: each bundle's own auditor is run from a clean copy; the certificate verifier does not re-run the eight auditors.",
+  "The eight bundles are a declared scope, not all published CAIN-42 evidence.",
+  "The seal index is read at run time; a concurrent index overwrite would change the comparison and is disclosed if it occurs.",
+  "No third-party auditor; self-generated study key (integrity, not identity).",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL."
+ ]
+}

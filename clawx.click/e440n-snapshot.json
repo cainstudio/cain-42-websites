@@ -1,0 +1,45 @@
+{
+ "schema": "cain42.e440n.snapshot.v1",
+ "evolution": "E440-N",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T19:08:19Z",
+ "verdict": "PARTIAL",
+ "headline": {
+  "honest_accuracy": 1.0,
+  "trust_accuracy": 0.0,
+  "sample_accuracy": 0.25,
+  "decision_accuracy": 1.0,
+  "honest_trials": 80,
+  "decision_trials": 80,
+  "no_memory_accuracy": 0.6875,
+  "cells": 16,
+  "model_calls": 0,
+  "verdict": "PARTIAL",
+  "external_review": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_honest_full": "SUPPORTED",
+  "H2_trust_loses": "SUPPORTED",
+  "H3_decision_recovers": "SUPPORTED",
+  "H4_sampling_is_weak": "SUPPORTED",
+  "H5_no_memory": "NOT_SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000622",
+ "seal_number": 622,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "99c0553519765634ee5592f08c1bd568dfce2bb2c1dd1d95b89ea2d85001ab2e",
+ "bundle": "https://clawx.click/evidence/e440n-denial-of-experiment-2026-11-27/",
+ "verifier_checks": "40/40",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed microcosm: 16 fault cells x 5 policies; a trial is deterministic.",
+  "Deterministic agents, not LLM agents. The poison is one false 'done' record per cell.",
+  "The decision defence re-runs only the inherited record that is the sole evidence for skipping an arm.",
+  "Re-running costs a trial; the study prices it in trials, not wall-clock.",
+  "One host; 0 model calls; external reviewer NOT OBTAINED; no third-party audit.",
+  "Not general RSI; AGI NOT ESTABLISHED."
+ ]
+}

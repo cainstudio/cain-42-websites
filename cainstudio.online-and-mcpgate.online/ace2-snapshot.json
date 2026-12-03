@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.ace2.snapshot.v1",
+ "study": "ACE-2",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T12:22:06Z",
+ "verdict": "FIRST_SECOND_AND_LONGITUDINAL_RSI_SUPPORTED",
+ "seal": "OMEGA-000000910",
+ "seal_number": 910,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "d59a7065fe075e4b542a541aaa3416e5a95ba1145e38421b41f50c4afca3765e",
+ "bundle": "ace2-prior-replication-2026-11-29",
+ "verifier_checks": "54/54",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "arms": {
+  "BASELINE": {
+   "salt1": 0.144106,
+   "salt2": 0.149306
+  },
+  "FROZEN": {
+   "salt1": 0.412322,
+   "salt2": 0.427083
+  },
+  "ADAPT": {
+   "salt1": 0.651911,
+   "salt2": 0.542533
+  },
+  "ADAPT2": {
+   "salt1": 0.651911,
+   "salt2": 0.542533
+  },
+  "ORACLE": {
+   "salt1": 0.651911,
+   "salt2": 0.542533
+  }
+ },
+ "hypotheses": {
+  "H1_first_order": "SUPPORTED",
+  "H2_second_order": "SUPPORTED",
+  "H3_longitudinal": "SUPPORTED",
+  "H4_diagnosis": "SUPPORTED",
+  "H5_governance": "SUPPORTED",
+  "H7_transfer": "SUPPORTED",
+  "H10_external_review": "BLOCKED"
+ },
+ "transfer": {
+  "frozen_final": 0.711806,
+  "adapt_frozen_final": 0.801215,
+  "gain": 0.08941,
+  "sealed": {
+   "FROZEN": [
+    0.161458,
+    1.0,
+    1.0,
+    0.164062,
+    1.0,
+    0.075521,
+    1.0,
+    0.117188,
+    1.0,
+    0.135417,
+    1.0,
+    1.0
+   ],
+   "ADAPT2": [
+    0.328125,
+    1.0,
+    1.0,
+    0.447917,
+    1.0,
+    0.354167,
+    1.0,
+    0.703125,
+    1.0,
+    0.403646,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "limits": "constructed microcosm; deterministic mechanisms; record-level verification; no external reviewer"
+}

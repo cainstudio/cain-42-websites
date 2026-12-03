@@ -1,0 +1,82 @@
+{
+ "schema": "cain42.cdm.snapshot.v1",
+ "evolution": "CDM",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T15:25:45Z",
+ "verdict": "COVERAGE_DIVIDEND_SUPPORTED",
+ "headline": {
+  "shared_pairs": [
+   240,
+   240
+  ],
+  "independent_pairs": [
+   152.20833333333334,
+   152.77083333333334
+  ],
+  "shared_solved": [
+   24,
+   24
+  ],
+  "independent_solved": [
+   9.458333333333334,
+   9.541666666666666
+  ],
+  "partitioned_solved": [
+   24,
+   24
+  ],
+  "shared_churn": [
+   24,
+   24
+  ],
+  "independent_churn": [
+   9.458333333333334,
+   9.791666666666666
+  ],
+  "random_shared": [
+   9.979166666666666,
+   9.583333333333334
+  ],
+  "poison_trust": [
+   13.833333333333334,
+   12.8125
+  ],
+  "poison_verified": [
+   24,
+   24
+  ],
+  "budget": {
+   "agents": 4,
+   "experiments_per_agent": 60,
+   "total": 240,
+   "pairs": 240,
+   "tasks": 24
+  },
+  "entries": [
+   240,
+   240
+  ],
+  "distinct_pids": 4,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_coverage_dividend": "SUPPORTED",
+  "H2_matches_static_partition": "SUPPORTED",
+  "H3_churn": "SUPPORTED",
+  "H4_verify_the_record": "SUPPORTED",
+  "H5_memory_must_be_read": "SUPPORTED",
+  "H6_governance": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000785",
+ "seal_number": 785,
+ "seal_verdict": "ALLOWED",
+ "bundle": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/",
+ "limits": [
+  "Constructed permutation/pair microcosm; the experiments are exact compositions, not LLM agents.",
+  "The pair behaviours are deterministic from the committed salt; only the coverage policy differs.",
+  "The independent and random arms are uncoordinated by design; a perfect static partition is a reported oracle schedule.",
+  "The sealed tasks are 24 four-step compositions per world; tasks that need a missing half are unsolvable by construction.",
+  "Two salts on one host; external reviewer NOT OBTAINED; not general RSI."
+ ]
+}

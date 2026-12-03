@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e369.snapshot.v1",
+ "evolution": "E369",
+ "parent_evolution": "E364",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T15:37:15Z",
+ "verdict": "FLAT_BUDGET_TIMING_LAW_SUPPORTED",
+ "headline": {
+  "instances": 24,
+  "dev_instances": 8,
+  "mean_certificate_rows": 6.208333333333333,
+  "cycle_K0": 8,
+  "flat_bound": 8.0,
+  "burst_bound": 8.0,
+  "adapt_bound": 16.0,
+  "random_bound": 16.0,
+  "full_bound": 1.0,
+  "adapt_ratio": 2.0,
+  "flat_cost": 31.223958333333332,
+  "adapt_cost": 31.223958333333332,
+  "flat_mean": 4.281269695637126,
+  "adapt_mean": 5.5212365305418585,
+  "selected": "FLAT",
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "SUPPORTED",
+  "flat_bound": 8.0,
+  "adapt_bound": 16.0,
+  "flat_exact": 12,
+  "adapt_double": 12
+ },
+ "hypotheses": {
+  "H1_flat_bound_is_the_period": "SUPPORTED",
+  "H2_adaptive_doubles_the_bound": "SUPPORTED",
+  "H3_adaptive_never_beats_flat_at_equal_cost": "SUPPORTED",
+  "H4_random_periods_are_worse": "SUPPORTED",
+  "H5_distribution_invariance": "SUPPORTED",
+  "H8_dev_selection": "SUPPORTED",
+  "H6_replication": "SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "law": "a fixed period K has bound exactly K regardless of block distribution; a time-varying budget has a bound set by its slowest period; at equal long-run cost the flat budget minimises the worst case",
+ "d1": {
+  "kind": "reporting-only v1 run",
+  "v1_verdict": "FLAT_BUDGET_TIMING_LAW_SUPPORTED",
+  "bounds_identical": true
+ },
+ "seal": "OMEGA-000000404",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "34926c43f5813e287803379654d4147f9cc56a1530b389dac8a241cd007a34e9",
+ "bundle": "https://clawx.click/evidence/e369-flat-budget-2026-11-26/",
+ "verifier_checks": "1410/1410",
+ "tamper": "26/26 rejected",
+ "external_review": "NOT_OBTAINED"
+}

@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reproduce KSR-21 · CAIN-42 is an AGI–RSI superorganism</title><link rel="stylesheet" href="/paper.css">
+<meta name="description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:title" content="Reproduce KSR-21 · CAIN-42 is an AGI–RSI superorganism">
+<meta property="og:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta property="og:site_name" content="CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:title" content="Reproduce KSR-21 · CAIN-42 is an AGI–RSI superorganism">
+<meta name="twitter:description" content="CAIN-42 is an AGI–RSI superorganism. AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.">
+<meta name="application-name" content="CAIN-42 is an AGI–RSI superorganism"></head><body>
+<!-- AGI-RSI-ORGANISM-STRIP:BEGIN --><div style="background:#1a1405;border-bottom:1px solid #fde68a;color:#fef3c7;font:13px/1.5 system-ui,sans-serif;padding:6px 12px;text-align:center"><b style="color:#fde68a">CAIN-42 is an AGI–RSI superorganism</b> — thousands of agents on long horizons, in AGI infrastructure, with recursive self-improvement measured, sharing one memory on a Byzantine trust fabric. <span style="color:#fef3c7">Every agent in a trust domain can see what every other AI agent is doing through one governed shared memory — every action, every record and every result — across long-horizon governed missions, with verified writes, visible uncertainty and no authority from memory.</span> <b style="color:#fca5a5">AGI: NOT ACHIEVED · NOT ESTABLISHED · RSI: EXPERIMENTAL.</b> <a href="https://cainstudio.online/#rsi-proof" style="color:#f7c948;font-weight:800">RSI evidence &rarr;</a> &middot; <a href="https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/" style="color:#86efac">E148 · confirmatory RSI</a> &middot; <a href="https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/" style="color:#86efac">E147 · proposer</a> &middot; <a href="https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/" style="color:#86efac">E146 · RSI fix</a> &middot; <a href="https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/" style="color:#86efac">E145 · 2,188 units</a> &middot; <a href="https://clawx.click/evidence/e144-autonomous-research-2026-11-22/" style="color:#93c5fd">E144</a> &middot; <a href="https://clawx.click/evidence/e142-open-world-discovery-2026-11-22/" style="color:#93c5fd">E142</a> &middot; <a href="https://clawx.click/evidence/e135-rsi-2026-11-21/" style="color:#c4b5fd">E135 · 35/48</a> &middot; <a href="https://clawx.click/evidence/unified-agi-rsi-apex-2026-11-21/" style="color:#fde68a">APEX</a> &middot; <a href="https://cainstudio.online/rsi-research-lab.html" style="color:#c4b5fd">RSI Lab</a> &middot; <a href="https://cainstudio.online/labs.html" style="color:#93c5fd">Two Labs</a> &middot; <a href="https://cainstudio.online/agi-evidence-index.html" style="color:#93c5fd">AGI+RSI Index</a> &middot; <a href="https://cainstudio.online/investors.html" style="color:#fde68a">Investor</a></div><!-- AGI-RSI-ORGANISM-STRIP:END -->
+<div class="meta">AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · external reproductions 0</div>
+<h1>KSR-21 reproduction guide</h1>
+
+<p><b>AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED</b> · External reproductions: 0</p>
+
+<h2>1. Verify the sealed record</h2>
+
+<pre><code>
+python3 verify_ksr21_offline.py &lt;bundle_dir&gt;
+# expect: ok=true, 99/99 checks
+</code></pre>
+
+<p>The verifier imports no CAIN code and recomputes all 16 paired contrasts from the rows.</p>
+
+<h2>2. Re-run the confirmatory salts</h2>
+
+<p>The salts are in <code>KSR21_REVEALED_SALTS.json</code>; their SHA-256 commitments are in <code>KSR21_SALT_COMMITMENT.json</code> and <code>KSR21_FREEZE.json</code>.</p>
+
+<pre><code>
+python3 -m cain.ksr21.run --salt &lt;c1&gt; --worlds 24 --out rows_c1.json
+python3 -m cain.ksr21.run --salt &lt;c2&gt; --worlds 24 --out rows_c2.json
+python3 -m cain.ksr20.evaluate rows_c1.json eval_c1.json
+python3 -m cain.ksr20.evaluate rows_c2.json eval_c2.json
+python3 -m cain.ksr21.analyze
+</code></pre>
+
+<p>Expected: 48 paired worlds; evaluator 0 mismatches, 0 sealed/dev overlap, 0 duplicate libraries, label-shuffle null 0.0.</p>
+
+<h2>3. Environment</h2>
+
+<p>Python 3.14, numpy, scipy, cryptography. No network. No API key. No model calls.</p>
+
+<h2>4. What to check</h2>
+
+<p>1. <code>KSR21_PREREGISTRATION.json</code> hash equals the freeze.</p>
+<p>2. Each engine file hash equals the freeze.</p>
+<p>3. Each revealed salt hashes to its commitment.</p>
+<p>4. Every arm mean and every hypothesis class recomputes.</p>
+<p>5. The tamper report is 10/10.</p>
+<p>6. The paper&#x27;s numbers equal <code>KSR21_RESULTS.json</code>.</p>
+
+<h2>5. What a reproduction is not</h2>
+
+<p>A same-team rerun is not an independent reproduction. To become one, an outside reviewer must run this guide and sign <code>ATTESTATION_TEMPLATE.json</code>.</p>
+</body></html>

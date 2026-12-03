@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.cic4.snapshot.v1",
+ "study": "CIC-4",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T14:00:34Z",
+ "verdict": "PROCESS_DISCOVERY_AND_INHERITANCE_SUPPORTED",
+ "gates_passed": 5,
+ "gates_total": 5,
+ "third_order": "NOT_DEMONSTRATED",
+ "seal": "OMEGA-000000929",
+ "seal_number": 929,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "d038bb4449332de2874b139b90925dafcb02ff41d0338c40b4a8dc7b03da8517",
+ "bundle": "cic4-process-self-improvement-2026-11-29",
+ "verifier": "verify_cic4_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "M1_LEVEL2_DISCOVERED": true,
+  "M2_MATCHES_HAND_PROCESS": true,
+  "M3_NO_FALSE_PROMOTION": true,
+  "M4_PROCESS_INHERITED": true,
+  "M5_GOVERNANCE": true,
+  "M6_EXTERNAL_REVIEW": "BLOCKED",
+  "M7_THIRD_ORDER": false
+ },
+ "process": {
+  "P0": {
+   "acc": [
+    0.999815,
+    0.999074
+   ],
+   "fits": [
+    4.0,
+    4.0
+   ]
+  },
+  "P1": {
+   "acc": [
+    0.993148,
+    0.995833
+   ],
+   "fits": [
+    3.0,
+    2.833333
+   ]
+  },
+  "P2": {
+   "acc": [
+    0.996759,
+    0.999074
+   ],
+   "fits": [
+    3.0,
+    2.777778
+   ]
+  }
+ },
+ "genome": {
+  "order": "knn",
+  "stop": 0.03,
+  "id": "knn-003"
+ },
+ "finding": "The organism discovered and inherited a research process: 0.9968/0.9991 sealed accuracy at 3.00/2.78 fits versus exhaustive 0.9998/0.9991 at 4.00. Re-selecting the process from fresh outcomes did not improve it on the other salt, so third-order improvement is NOT demonstrated.",
+ "evidence_url": "https://clawx.click/evidence/cic4-process-self-improvement-2026-11-29/"
+}

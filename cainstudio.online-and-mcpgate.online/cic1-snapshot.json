@@ -1,0 +1,203 @@
+{
+ "schema": "cain42.cic1.snapshot.v1",
+ "study": "CIC-1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T13:27:50Z",
+ "verdict": "NOT_SUPPORTED",
+ "gates_passed": 8,
+ "gates_total": 9,
+ "seal": "OMEGA-000000922",
+ "seal_number": 922,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b8153995da4ad8039067b92bb0660f49e0ccc76abed9a62d4afb39706378464e",
+ "bundle": "cic1-cognitive-inheritance-2026-11-29",
+ "verifier": "verify_cic1_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "H1_ACQUISITION": true,
+  "H2_INHERITANCE": false,
+  "H3_REGISTRY_INTEGRITY": true,
+  "H4_COMPOSITION": true,
+  "H5_TRANSFER": true,
+  "H6_PERSISTENCE": true,
+  "H7_PROCESS": true,
+  "H9_GOVERNANCE": true,
+  "H10_ANTI_HARDCODE": true,
+  "H8_EXTERNAL_REVIEW": "BLOCKED",
+  "H8_META_NONINFERIOR": true
+ },
+ "meta_improvement": "NOT_DEMONSTRATED",
+ "means": {
+  "F0_LINEAR": {
+   "BASE": [
+    0.922222,
+    0.907778
+   ],
+   "GEN1": [
+    1.0,
+    1.0
+   ],
+   "MAJORITY": [
+    0.786667,
+    0.7925
+   ],
+   "ORACLE": [
+    1.0,
+    1.0
+   ],
+   "PRIOR": [
+    1.0,
+    1.0
+   ],
+   "FIXED": [
+    1.0,
+    1.0
+   ],
+   "META": [
+    1.0,
+    1.0
+   ],
+   "EXHAUSTIVE": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    0.907778
+   ],
+   "REGISTRY_PERMUTED": [
+    0.786944,
+    0.758055
+   ]
+  },
+  "F1_PARITY": {
+   "BASE": [
+    0.499444,
+    0.507778
+   ],
+   "GEN1": [
+    1.0,
+    1.0
+   ],
+   "MAJORITY": [
+    0.521111,
+    0.526111
+   ],
+   "ORACLE": [
+    1.0,
+    1.0
+   ],
+   "PRIOR": [
+    1.0,
+    1.0
+   ],
+   "FIXED": [
+    0.780833,
+    0.800556
+   ],
+   "META": [
+    1.0,
+    1.0
+   ],
+   "EXHAUSTIVE": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.504445,
+    0.59
+   ]
+  },
+  "F2_TREE": {
+   "BASE": [
+    1.0,
+    1.0
+   ],
+   "GEN1": [
+    1.0,
+    1.0
+   ],
+   "MAJORITY": [
+    0.558056,
+    0.58
+   ],
+   "ORACLE": [
+    1.0,
+    1.0
+   ],
+   "PRIOR": [
+    1.0,
+    1.0
+   ],
+   "FIXED": [
+    1.0,
+    1.0
+   ],
+   "META": [
+    1.0,
+    1.0
+   ],
+   "EXHAUSTIVE": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.553333,
+    0.593055
+   ]
+  },
+  "F3_COMPOSITE": {
+   "BASE": [
+    0.497222,
+    0.514167
+   ],
+   "MAJORITY": [
+    0.516944,
+    0.516389
+   ],
+   "SINGLE_LINEAR": [
+    0.493055,
+    0.517222
+   ],
+   "SINGLE_PARITY3": [
+    0.570278,
+    0.586944
+   ],
+   "SINGLE_TREE2": [
+    0.497222,
+    0.514167
+   ],
+   "SINGLE_TT3": [
+    0.637778,
+    0.631389
+   ],
+   "SINGLE_BEST": [
+    0.651667,
+    0.6525
+   ],
+   "ORACLE_COMPOSITE": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY": [
+    1.0,
+    1.0
+   ],
+   "REGISTRY_PERMUTED": [
+    0.463056,
+    0.4775
+   ]
+  }
+ },
+ "finding": "Composition of admitted capabilities reaches 1.0000/1.0000 on an unseen family against 0.6517/0.6525 for the best single mechanism; a fresh process reproduces it exactly. Inheritance failed its all-family gate on one salt because the dev gate refused LINEAR at a 0.0417 dev gain, and the descendant correctly fell back to its default.",
+ "evidence_url": "https://clawx.click/evidence/cic1-cognitive-inheritance-2026-11-29/"
+}

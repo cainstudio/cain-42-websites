@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.cic5.snapshot.v1",
+ "study": "CIC-5",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-29T14:27:47Z",
+ "verdict": "PROCESS_SELECTION_INHERITED",
+ "gates_passed": 5,
+ "gates_total": 5,
+ "third_order": "NOT_DEMONSTRATED",
+ "seal": "OMEGA-000000933",
+ "seal_number": 933,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "4977334c91f32f33145878aadecf6c79743cc2c07b9c54467ee4fa24f220d8de",
+ "bundle": "cic5-third-order-space-2026-11-29",
+ "verifier": "verify_cic5_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "hypotheses": {
+  "N1_DEV_PROCESS_CHEAPER": true,
+  "N2_MATCHES_HAND": true,
+  "N3_NO_FALSE_PROMOTION": true,
+  "N4_PROCESS_INHERITED": true,
+  "N5_GOVERNANCE": true,
+  "N6_THIRD_ORDER": false,
+  "N7_EXTERNAL_REVIEW": "BLOCKED"
+ },
+ "process": {
+  "P0": {
+   "acc": 1.0,
+   "fits": 4.0
+  },
+  "P1": {
+   "acc": 0.997593,
+   "fits": 2.722222
+  },
+  "P2": {
+   "acc": 0.997593,
+   "fits": 2.722222
+  },
+  "P3": {
+   "acc": 0.997593,
+   "fits": 2.722222
+  }
+ },
+ "genomes": {
+  "dev_selected": "gap_adaptive-02",
+  "fresh_selected": "gap_adaptive-02",
+  "oracle": "gap_adaptive-02"
+ },
+ "finding": "With 15 genomes the dev-selected process, the fresh-selected process and the oracle on an untouched salt are the same genome: 0.9976 at 2.72 fits vs exhaustive 1.0000 at 4.00. Third-order selection has no headroom inside a fixed grid.",
+ "evidence_url": "https://clawx.click/evidence/cic5-third-order-space-2026-11-29/"
+}

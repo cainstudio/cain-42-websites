@@ -1,0 +1,302 @@
+{
+ "schema": "cain42.cmj.snapshot.v1",
+ "evolution": "CMJ",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:05:29Z",
+ "verdict": "COLONY_MERGE_JOIN_SUPPORTED",
+ "finding": "Two colonies that shared one governed memory, partitioned and extended it independently, rejoin as a join over recomputed behaviour: no verified content lost, the merge order does not matter, a name conflict is surfaced instead of overwritten, and a signed lie is rejected by recomputation rather than by its signature.",
+ "law": "A merge is a join over behaviour, not a vote over names. Key on the recomputed behaviour, keep every verified record, surface a name collision, and recompute an incoming claim — a signature proves authorship, only recomputation proves truth.",
+ "headline": {
+  "verdict": "COLONY_MERGE_JOIN_SUPPORTED",
+  "join_records": [
+   32,
+   32
+  ],
+  "concat_records": [
+   43,
+   43
+  ],
+  "solved": {
+   "A_ONLY": [
+    16,
+    16
+   ],
+   "B_ONLY": [
+    16,
+    16
+   ],
+   "CONCAT": [
+    32,
+    32
+   ],
+   "NAME": [
+    32,
+    32
+   ],
+   "LATEST": [
+    32,
+    32
+   ],
+   "JOIN": [
+    32,
+    32
+   ],
+   "JOIN_TRUSTED": [
+    24,
+    24
+   ],
+   "JOIN_PRUNE": [
+    32,
+    32
+   ],
+   "JOIN_TRUSTED_FAIL": [
+    24,
+    24
+   ],
+   "ORACLE": [
+    32,
+    32
+   ]
+  },
+  "cross": {
+   "A_ONLY": [
+    0,
+    0
+   ],
+   "B_ONLY": [
+    0,
+    0
+   ],
+   "CONCAT": [
+    8,
+    8
+   ],
+   "NAME": [
+    8,
+    8
+   ],
+   "LATEST": [
+    8,
+    8
+   ],
+   "JOIN": [
+    8,
+    8
+   ],
+   "JOIN_TRUSTED": [
+    4,
+    4
+   ],
+   "JOIN_PRUNE": [
+    8,
+    8
+   ],
+   "JOIN_TRUSTED_FAIL": [
+    4,
+    4
+   ],
+   "ORACLE": [
+    8,
+    8
+   ]
+  },
+  "order_distinct": {
+   "JOIN": [
+    1,
+    1
+   ],
+   "NAME": [
+    2,
+    2
+   ]
+  },
+  "conflicts": {
+   "JOIN": [
+    1,
+    1
+   ],
+   "NAME": [
+    0,
+    0
+   ],
+   "LATEST": [
+    0,
+    0
+   ]
+  },
+  "pairs": {
+   "JOIN": [
+    1024,
+    1024
+   ],
+   "PRUNE": [
+    484,
+    484
+   ]
+  },
+  "governance": {
+   "chain": [
+    true,
+    true
+   ],
+   "rows": [
+    43,
+    43
+   ]
+  },
+  "external_review": "NOT_OBTAINED"
+ },
+ "arms": {
+  "A_ONLY": {
+   "records": 21,
+   "solved": 16,
+   "cross": 0,
+   "pairs": 441
+  },
+  "B_ONLY": {
+   "records": 21,
+   "solved": 16,
+   "cross": 0,
+   "pairs": 441
+  },
+  "CONCAT": {
+   "records": 43,
+   "solved": 32,
+   "cross": 8,
+   "pairs": 1024
+  },
+  "NAME": {
+   "records": 32,
+   "solved": 32,
+   "cross": 8,
+   "pairs": 961
+  },
+  "LATEST": {
+   "records": 32,
+   "solved": 32,
+   "cross": 8,
+   "pairs": 961
+  },
+  "JOIN": {
+   "records": 32,
+   "solved": 32,
+   "cross": 8,
+   "pairs": 1024
+  },
+  "JOIN_TRUSTED": {
+   "records": 32,
+   "solved": 24,
+   "cross": 4,
+   "pairs": 1024
+  },
+  "JOIN_PRUNE": {
+   "records": 32,
+   "solved": 32,
+   "cross": 8,
+   "pairs": 484
+  },
+  "JOIN_TRUSTED_FAIL": {
+   "records": 32,
+   "solved": 24,
+   "cross": 4,
+   "pairs": 441
+  },
+  "ORACLE": {
+   "records": 32,
+   "solved": 32,
+   "cross": 8,
+   "pairs": 1024
+  }
+ },
+ "orders": {
+  "JOIN": {
+   "hashes": {
+    "AB": "965e6327c59f4b10961d331a57db001fa42e333592463c6d1f8501f75f762da1",
+    "BA": "965e6327c59f4b10961d331a57db001fa42e333592463c6d1f8501f75f762da1",
+    "ABA": "965e6327c59f4b10961d331a57db001fa42e333592463c6d1f8501f75f762da1",
+    "BAB": "965e6327c59f4b10961d331a57db001fa42e333592463c6d1f8501f75f762da1",
+    "AAB": "965e6327c59f4b10961d331a57db001fa42e333592463c6d1f8501f75f762da1",
+    "BBA": "965e6327c59f4b10961d331a57db001fa42e333592463c6d1f8501f75f762da1"
+   },
+   "distinct": 1
+  },
+  "NAME": {
+   "hashes": {
+    "AB": "9ea4ceeb4245148a59a0b5d75b403240a47fd6bc7c10e01caab8f5cf155eed5e",
+    "BA": "114a5130c46357337ccd51e1848c2a3fc05620ad2e97d8d40e076f4f2b017294",
+    "ABA": "114a5130c46357337ccd51e1848c2a3fc05620ad2e97d8d40e076f4f2b017294",
+    "BAB": "9ea4ceeb4245148a59a0b5d75b403240a47fd6bc7c10e01caab8f5cf155eed5e",
+    "AAB": "9ea4ceeb4245148a59a0b5d75b403240a47fd6bc7c10e01caab8f5cf155eed5e",
+    "BBA": "114a5130c46357337ccd51e1848c2a3fc05620ad2e97d8d40e076f4f2b017294"
+   },
+   "distinct": 2
+  }
+ },
+ "conflict": {
+  "JOIN": 1,
+  "NAME": 0,
+  "LATEST": 0,
+  "poison_present_trusted": true,
+  "poison_present_joined": false
+ },
+ "governance": {
+  "chain_A": true,
+  "chain_B": true,
+  "signatures_A": 21,
+  "signatures_B": 22,
+  "rows_A": 21,
+  "rows_B": 22,
+  "cross_tenant_A": 0,
+  "authority": {
+   "allowed": false,
+   "reason": "MEMORY_HAS_NO_AUTHORITY",
+   "grants_authority": false,
+   "executable": false,
+   "effect": "none",
+   "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+  },
+  "tamper_detected": true
+ },
+ "drill": {
+  "pids": [
+   3718255,
+   3718256,
+   3718257,
+   3718258
+  ],
+  "distinct": 4,
+  "rows": 19,
+  "expected_rows": 20,
+  "chain": true
+ },
+ "hypotheses": {
+  "H1": "SUPPORTED",
+  "H2": "SUPPORTED",
+  "H3": "SUPPORTED",
+  "H4": "SUPPORTED",
+  "H5": "SUPPORTED",
+  "H6": "SUPPORTED",
+  "H7": "SUPPORTED",
+  "H9": "SUPPORTED",
+  "H8_replication": "SUPPORTED",
+  "H10_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000728",
+ "seal_number": 728,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "f5730a9115d779d0d929eb1f6679af5e3df37c6355e22827a788475ada03f574",
+ "bundle": "https://clawx.click/evidence/cmj-colony-merge-2026-11-28/",
+ "verifier_checks": "PASS",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed unary-map microcosm over Z/1009; deterministic arithmetic, not LLM agents.",
+  "The alpha/beta family split is disjoint by construction: the cross-family gap is a property of the design, so the capability ladder is not evidence of general intelligence.",
+  "A task is a known 8-step pipeline; composition is a four-step half lookup in the memory, not open-ended program synthesis.",
+  "The poison is one designed trusted import that claims a true behaviour and stores different operations; it is a declared weak adversary, not an optimal one.",
+  "The false failure is a declared claim that a true macro is useless; pruning is modelled, not timed.",
+  "Two salts on one host; the merge is verified against a locked canonical set, not an external CRDT proof.",
+  "External reviewer NOT OBTAINED; no third-party audit; not general RSI, not AGI.",
+  "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL"
+ ]
+}

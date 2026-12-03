@@ -1,0 +1,169 @@
+{
+ "schema": "cain42.e378s.snapshot.v1",
+ "evolution": "E378-S",
+ "parent_evolution": "E376-N",
+ "identity": "CAIN-42 is an AGI–RSI superorganism.",
+ "scope": "",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T17:18:28Z",
+ "verdict": "NOT_SUPPORTED_TIE_ESCALATION",
+ "headline": {
+  "episodes": 48,
+  "exact": {
+   "SINGLE_A": {
+    "0.0": 15,
+    "0.01": 15,
+    "0.05": 15
+   },
+   "B_ONLY": {
+    "0.0": 24,
+    "0.01": 23,
+    "0.05": 13
+   },
+   "DUAL_NOCHANGE": {
+    "0.0": 24,
+    "0.01": 24,
+    "0.05": 23
+   },
+   "DUAL_ESCALATE_CLEAN": {
+    "0.0": 24,
+    "0.01": 24,
+    "0.05": 23
+   },
+   "DUAL_ESCALATE_FALL": {
+    "0.0": 24,
+    "0.01": 24,
+    "0.05": 23
+   }
+  },
+  "cells": {
+   "SINGLE_A@0.0": {
+    "wrong_mean": 26.083333333333332,
+    "false_rev_mean": 9.958333333333334,
+    "labels_mean": 1986.9166666666667,
+    "ties_mean": 0.0,
+    "final_correct": 15
+   },
+   "B_ONLY@0.0": {
+    "wrong_mean": 1.8333333333333333,
+    "false_rev_mean": 0.0,
+    "labels_mean": 5934.5,
+    "ties_mean": 0.0,
+    "final_correct": 24
+   },
+   "DUAL_NOCHANGE@0.0": {
+    "wrong_mean": 1.8333333333333333,
+    "false_rev_mean": 0.0,
+    "labels_mean": 11869.0,
+    "ties_mean": 20.875,
+    "final_correct": 24
+   },
+   "DUAL_ESCALATE_CLEAN@0.0": {
+    "wrong_mean": 1.8333333333333333,
+    "false_rev_mean": 0.0,
+    "labels_mean": 11931.625,
+    "ties_mean": 20.875,
+    "final_correct": 24
+   },
+   "DUAL_ESCALATE_FALL@0.0": {
+    "wrong_mean": 1.8333333333333333,
+    "false_rev_mean": 0.0,
+    "labels_mean": 11931.625,
+    "ties_mean": 20.875,
+    "final_correct": 24
+   },
+   "SINGLE_A@0.01": {
+    "wrong_mean": 26.083333333333332,
+    "false_rev_mean": 9.958333333333334,
+    "labels_mean": 1986.9166666666667,
+    "ties_mean": 0.0,
+    "final_correct": 15
+   },
+   "B_ONLY@0.01": {
+    "wrong_mean": 2.7916666666666665,
+    "false_rev_mean": 0.5833333333333334,
+    "labels_mean": 5934.875,
+    "ties_mean": 0.0,
+    "final_correct": 23
+   },
+   "DUAL_NOCHANGE@0.01": {
+    "wrong_mean": 1.8333333333333333,
+    "false_rev_mean": 0.0,
+    "labels_mean": 11869.0,
+    "ties_mean": 21.5,
+    "final_correct": 24
+   },
+   "DUAL_ESCALATE_CLEAN@0.01": {
+    "wrong_mean": 1.8333333333333333,
+    "false_rev_mean": 0.0,
+    "labels_mean": 11933.5,
+    "ties_mean": 21.5,
+    "final_correct": 24
+   },
+   "DUAL_ESCALATE_FALL@0.01": {
+    "wrong_mean": 1.8333333333333333,
+    "false_rev_mean": 0.0,
+    "labels_mean": 11933.5,
+    "ties_mean": 21.5,
+    "final_correct": 24
+   },
+   "SINGLE_A@0.05": {
+    "wrong_mean": 26.083333333333332,
+    "false_rev_mean": 9.958333333333334,
+    "labels_mean": 1986.9166666666667,
+    "ties_mean": 0.0,
+    "final_correct": 15
+   },
+   "B_ONLY@0.05": {
+    "wrong_mean": 22.541666666666668,
+    "false_rev_mean": 8.416666666666666,
+    "labels_mean": 5945.125,
+    "ties_mean": 0.0,
+    "final_correct": 13
+   },
+   "DUAL_NOCHANGE@0.05": {
+    "wrong_mean": 2.7083333333333335,
+    "false_rev_mean": 0.08333333333333333,
+    "labels_mean": 11864.5,
+    "ties_mean": 35.5,
+    "final_correct": 23
+   },
+   "DUAL_ESCALATE_CLEAN@0.05": {
+    "wrong_mean": 2.7083333333333335,
+    "false_rev_mean": 0.08333333333333333,
+    "labels_mean": 11971.0,
+    "ties_mean": 35.5,
+    "final_correct": 23
+   },
+   "DUAL_ESCALATE_FALL@0.05": {
+    "wrong_mean": 2.7083333333333335,
+    "false_rev_mean": 0.08333333333333333,
+    "labels_mean": 11971.0,
+    "ties_mean": 35.5,
+    "final_correct": 23
+   }
+  },
+  "model_calls": 0,
+  "api_spend_usd": 0.0
+ },
+ "replication": {
+  "verdict": "NOT_SUPPORTED"
+ },
+ "hypotheses": {
+  "H1_clean_second_source": "SUPPORTED",
+  "H2_fallible_second_source": "SUPPORTED",
+  "H3_tie_escalation_clean": "NOT_SUPPORTED",
+  "H4_escalation_cost": "SUPPORTED",
+  "H5_fallible_escalation": "SUPPORTED",
+  "H6_replication": "NOT_SUPPORTED",
+  "H7_external_review": "BLOCKED"
+ },
+ "theorem": "A second source is not a clean reference by assumption. A source tie is information: escalate it to a third source. A clean third source repairs both a source-specific fault and a noisy second source; a fallible third source is a bounded improvement, not a guarantee.",
+ "seal": "OMEGA-000000423",
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b51f7b6d5e84a2351301d1e53bcec8c4a3048d1e98dbf5da5d50605a5a2df0c5",
+ "bundle": "https://clawx.click/evidence/e378s-fallible-second-source-2026-11-26/",
+ "verifier_checks": "E378-S",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED"
+}

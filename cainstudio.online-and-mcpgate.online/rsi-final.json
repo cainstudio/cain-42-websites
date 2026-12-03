@@ -1,0 +1,178 @@
+{
+ "schema": "cain42.rsi_final_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-12-01T02:43:17Z",
+ "model_calls": 0,
+ "inventory": {
+  "claims_total": 511,
+  "distinct_rsi_studies": 186,
+  "edges": 19,
+  "external_review_not_obtained": 92,
+  "external_review_unknown": 94,
+  "largest_shared_salt_group": 78,
+  "negative_studies": 31,
+  "no_standalone_verifier": 8,
+  "partial_studies": 14,
+  "replication_declared": 36,
+  "rsi_claims": 186,
+  "shared_family_groups": 12,
+  "shared_salt_examples": [
+   "1de58cd43e9c893cac3efc145ed1ae3e",
+   "4e12aafde627e93982626c4a3a693f82",
+   "7b7090a3382d8cc64e8bf0717924aad0",
+   "808535a3a4a870725ab3f52b77547cd7",
+   "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+   "salt1",
+   "salt2"
+  ],
+  "shared_salt_groups": 7,
+  "shared_seal_groups": 0,
+  "status_supported_or_confirmed": 123,
+  "studies_sharing_a_salt": 82,
+  "studies_with_model_calls": 0
+ },
+ "criteria": [
+  {
+   "id": "A",
+   "name": "Reconciled RSI evidence inventory",
+   "status": "PASS",
+   "evidence": "RSI-AUDIT OMEGA-000001491: 186 distinct bundles, 31 negatives, weaknesses quantified"
+  },
+  {
+   "id": "B",
+   "name": "Improved recursive discovery architecture",
+   "status": "PARTIAL",
+   "evidence": "SML-1 loop, GFS-1 improver, RL2D-P scorer; not one integrated twelve-subsystem engine"
+  },
+  {
+   "id": "C",
+   "name": "Working multi-generational framework",
+   "status": "PARTIAL",
+   "evidence": "2 generations measured (SML-1, Level-E); not 6"
+  },
+  {
+   "id": "D",
+   "name": "Preregistered Level E campaign",
+   "status": "PASS as evidence",
+   "evidence": "three sealed records (1444, 1484, 1487); combined status PARTIAL, design-dependent"
+  },
+  {
+   "id": "E",
+   "name": "Compute-matched comparative experiments",
+   "status": "PASS",
+   "evidence": "2x, 4x overlap and equal row-eval budgets in B1-R, DSD-1, GFS-1, RL2D-P"
+  },
+  {
+   "id": "F",
+   "name": "Fresh held-out evaluations",
+   "status": "PASS",
+   "evidence": "RL2D-P F2/F3, DSD/GFS drifted levels, SML fresh rows"
+  },
+  {
+   "id": "G",
+   "name": "Cross-lineage and cross-domain experiments",
+   "status": "PARTIAL",
+   "evidence": "SML-1 verified transfer/reproduction; OEL-1/1R; no open-world generator"
+  },
+  {
+   "id": "H",
+   "name": "Adversarial scientific verification",
+   "status": "PARTIAL",
+   "evidence": "planted false tool (SML-1), mutation audits SIA-19V/20M/21A; no unified suite"
+  },
+  {
+   "id": "I",
+   "name": "Standalone external reproduction packages",
+   "status": "PARTIAL",
+   "evidence": "standalone verifiers ship (12/12, 14/14, 10/10); 0 external executions"
+  },
+  {
+   "id": "J",
+   "name": "Synchronized expanded public evidence system",
+   "status": "PASS",
+   "evidence": "4 surfaces, 15 squares pinned, one claim ledger, dashboard + audit + Level-E status"
+  },
+  {
+   "id": "K",
+   "name": "Machine-readable final research report",
+   "status": "PASS",
+   "evidence": "this artifact"
+  },
+  {
+   "id": "L",
+   "name": "Prioritized next-generation roadmap",
+   "status": "PASS",
+   "evidence": "three experiments with falsifiers below"
+  }
+ ],
+ "bottlenecks": [
+  {
+   "id": "B1",
+   "name": "Product ceiling / evaluation signal",
+   "evidence": "LEVEL-E3 (1487): both processes select `joint`, \u0394=0.0000 on both held-out families; RSD-1 (995): 80.0% of contrasts underpowered, median MDE 16.4 points",
+   "impact": "an improved process cannot show when the product is already at its ceiling; most of the line's tests cannot decide a 5-point effect"
+  },
+  {
+   "id": "B2",
+   "name": "Fixed-point operators",
+   "evidence": "LEVEL-E-1 (1444): P2 == C2 exactly on both salts (gain 0.000, MDE 0.000)",
+   "impact": "a fixed acceptance rule applied to its own evidence cannot produce a better successor; Level-E designs must be non-fixed"
+  },
+  {
+   "id": "B3",
+   "name": "No independent reproduction",
+   "evidence": "RSI-AUDIT (1491): 92/186 bundles declare external_review NOT_OBTAINED; 0 external executions",
+   "impact": "every positive is same-team; no claim of independent confirmation is permitted"
+  },
+  {
+   "id": "B4",
+   "name": "Correlated evidence",
+   "evidence": "RSI-AUDIT (1491): 82 studies share a committed-salt token (largest group 78); 12 shared family groups",
+   "impact": "seed/family reuse means the effective number of independent tests is smaller than the count"
+  },
+  {
+   "id": "B5",
+   "name": "Constructed microcosms",
+   "evidence": "every RSI family is operator-declared (boolean, DNF, permutation, coverage); no open-world generator with separated evaluator",
+   "impact": "external validity is untested; gains may be properties of the construction"
+  }
+ ],
+ "roadmap": [
+  {
+   "priority": 1,
+   "id": "LVE-7",
+   "title": "Powered, non-ceilinged Level E with a non-fixed operator",
+   "why": "attacks the two binding constraints at once (B1 ceiling, B2 fixed point): a task with headroom and an acceptance rule that is rewritten from the record",
+   "design": "A frozen, B random, C compute-matched stronger, D human library, E experience-guided, F self-improved, G repeatedly self-improved; 6 generations; fresh committed salts; held-out families; n from the RSD-1 required-n; SESOI 0.05; McNemar/Bonferroni as appropriate",
+   "falsifier": "the F/G successor gain over A vanishes when the acceptance rule is held fixed at the A rule",
+   "status": "PROPOSED \u2014 not executed"
+  },
+  {
+   "priority": 2,
+   "id": "IRP-1",
+   "title": "External reproduction protocol",
+   "why": "B3 is the strongest honesty limitation; a kit cannot substitute for a reviewer but can make execution trivial",
+   "design": "one stdlib+numpy reproduction script per claim that recomputes the headline from revealed salts with no CAIN imports; signed attestation schema; public call",
+   "falsifier": "an external run disagrees with the sealed result",
+   "status": "PARTIAL \u2014 kits exist; 0 external executions"
+  },
+  {
+   "priority": 3,
+   "id": "XFR-2",
+   "title": "Open-world cross-lineage transfer",
+   "why": "B4/B5: separate task generation from evaluation and test an unseen generator",
+   "design": "independent generator process; evaluator holds hidden answers; two lineages; transfer, negative transfer and retention after restart",
+   "falsifier": "transfer gain disappears on the unseen generator",
+   "status": "PROPOSED \u2014 not executed"
+  }
+ ],
+ "strongest_capability": "RL-2D joint primitive scoring is decision-grade on fresh salts (F1 +0.810, MDE 0.056; held-out +0.992/+0.396; 844/1152 vs 381 score-one, 0 none), and the algebraic improver is ~35x cheaper at equal accuracy (~207 vs 7,280 row-evaluations).",
+ "level_e_status": "PARTIAL \u2014 DESIGN-DEPENDENT, NOT ROBUSTLY ESTABLISHED",
+ "external_reproductions": 0,
+ "honest_limits": [
+  "Reconciliation and dashboard views make no new empirical claim.",
+  "Counts are distinct sealed bundles, not claims, verifier checks or test cases.",
+  "Same-team evidence cannot be called independent confirmation.",
+  "No AGI claim; RSI remains experimental."
+ ]
+}

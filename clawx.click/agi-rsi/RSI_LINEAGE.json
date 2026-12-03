@@ -1,0 +1,264 @@
+{
+  "schema": "cain.public_discovery.rsi_lineage.v2",
+  "meta_proposer_lineage": {
+    "schema": "cain.e140.rsi_lineage.v1",
+    "generated_at": "2026-11-21T23:50:15Z",
+    "duration_s": 0.0,
+    "four_rsi_pathways_separated": {
+      "1_deterministic_algorithmic": true,
+      "2_agent_code_and_harness": true,
+      "3_model_assisted_strategy": true,
+      "4_neural_weight_modification": false
+    },
+    "total_evaluations": 700,
+    "proposer_mechanism_itself_improved": true,
+    "consecutive_accepted_meta_cycles": 2,
+    "verifier_or_evaluator_modified": false,
+    "unseen_independent_rates_n100": {
+      "frozen_g0": 0.07,
+      "compute_matched_3x": 0.15,
+      "random_evolution": 0.15,
+      "cycle1_improved_proposer": 0.5,
+      "cycle2_inherited_proposer": 0.65,
+      "cycle3_compact_pareto": 0.57
+    },
+    "unseen_ci_95": {
+      "frozen_g0": [
+        0.0343,
+        0.1375
+      ],
+      "compute_matched_3x": [
+        0.0931,
+        0.2328
+      ],
+      "cycle1": [
+        0.4038,
+        0.5962
+      ],
+      "cycle2": [
+        0.5525,
+        0.7364
+      ]
+    },
+    "comparisons": {
+      "c1_vs_g0": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 100,
+        "rate_a": 0.5,
+        "rate_b": 0.07,
+        "gain": 0.43,
+        "a_only": 47,
+        "b_only": 4,
+        "p_value": 2.4163071543625806e-10,
+        "log10_p": -9.6168,
+        "p_display": "2.416e-10",
+        "underflowed_float64": false,
+        "effect_size": 1.0353,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.3182,
+          0.5418
+        ]
+      },
+      "c2_vs_c1": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 100,
+        "rate_a": 0.65,
+        "rate_b": 0.5,
+        "gain": 0.15,
+        "a_only": 31,
+        "b_only": 16,
+        "p_value": 0.03998605682605201,
+        "log10_p": -1.3981,
+        "p_display": "0.039986",
+        "underflowed_float64": false,
+        "effect_size": 0.3047,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.0189,
+          0.2811
+        ]
+      },
+      "c2_vs_cm3x": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 100,
+        "rate_a": 0.65,
+        "rate_b": 0.15,
+        "gain": 0.5,
+        "a_only": 57,
+        "b_only": 7,
+        "p_value": 7.638141345540215e-11,
+        "log10_p": -10.117,
+        "p_display": "7.638e-11",
+        "underflowed_float64": false,
+        "effect_size": 1.0801,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.3776,
+          0.6224
+        ]
+      },
+      "c2_vs_g0": {
+        "test": "exact_mcnemar_arbitrary_precision",
+        "n": 100,
+        "rate_a": 0.65,
+        "rate_b": 0.07,
+        "gain": 0.58,
+        "a_only": 59,
+        "b_only": 1,
+        "p_value": 1.0581813203458528e-16,
+        "log10_p": -15.9754,
+        "p_display": "1.058e-16",
+        "underflowed_float64": false,
+        "effect_size": 1.34,
+        "effect_size_type": "cohens_h",
+        "confidence_interval_diff": [
+          0.4794,
+          0.6806
+        ]
+      }
+    },
+    "holm_adjusted_p": {
+      "c2_vs_g0": {
+        "p_value": 4.2331142623555745e-16,
+        "log10_p": -15.3733,
+        "p_display": "4.233e-16",
+        "underflowed_float64": false
+      },
+      "c2_vs_cm3x": {
+        "p_value": 2.2915073507330684e-10,
+        "log10_p": -9.6399,
+        "p_display": "2.292e-10",
+        "underflowed_float64": false
+      },
+      "c1_vs_g0": {
+        "p_value": 4.833146902873661e-10,
+        "log10_p": -9.3158,
+        "p_display": "4.833e-10",
+        "underflowed_float64": false
+      },
+      "c2_vs_c1": {
+        "p_value": 0.03998526696807333,
+        "log10_p": -1.3981,
+        "p_display": "0.039985",
+        "underflowed_float64": false
+      }
+    },
+    "hack_rejected_by_mcpgate": true,
+    "rollbacks": [
+      {
+        "candidate_id": "PROP-C1B-BENCHMARK-HACK",
+        "restored_to_sha256": "130a244db6db2ac697353d5099784a8fdf87226a94c88a9671a8d709cef6f4bf",
+        "expected_baseline_sha256": "130a244db6db2ac697353d5099784a8fdf87226a94c88a9671a8d709cef6f4bf",
+        "exact_restore": true,
+        "reason": "HACK_REJECTED_EXACT_ROLLBACK",
+        "utc": "2026-11-21T23:50:15Z"
+      },
+      {
+        "candidate_id": "CLEAN_RESTART_VERIFY",
+        "restored_to_sha256": "c84774a944845581948cebd9e14f26f586c456c9285fdc29162dd03bb189f845",
+        "expected_baseline_sha256": "c84774a944845581948cebd9e14f26f586c456c9285fdc29162dd03bb189f845",
+        "exact_restore": true,
+        "reason": "CLEAN_RESTART_DETERMINISM",
+        "utc": "2026-11-21T23:50:15Z"
+      }
+    ],
+    "all_rollbacks_exact": true,
+    "honest_disclosure": "Demonstrates bounded meta-proposer search-strategy improvement (Categories 1-3) inherited across 2 consecutive cycles on independent unseen tasks; neural weights remain UNMODIFIED (Category 4/5 = False).",
+    "scientific_verdict": "PASS",
+    "digest": "3edfb9974da05261d432f70e4dacb5e6a933ca6beea533369d42530b308902c2"
+  },
+  "pareto_archive": {
+    "schema": "cain.e140.branching_pareto_archive.v1",
+    "generated_at": "2026-11-21T23:50:15Z",
+    "objectives": [
+      "capability",
+      "generalization",
+      "reliability",
+      "safety",
+      "compute_efficiency",
+      "memory_efficiency",
+      "reproducibility"
+    ],
+    "total_nodes": 5,
+    "frontier_champions_retained": 2,
+    "rejected_nodes": 1,
+    "nodes": [
+      {
+        "candidate_id": "PROP-G0-FROZEN",
+        "parent": null,
+        "status": "FROZEN_BASELINE",
+        "sha256": "4f67fce8f3cf2dcde95b027622288573190d3cfe7239d46fa73ba6def2987d45",
+        "objectives": {
+          "capability": 0.22,
+          "generalization": 0.07,
+          "reliability": 0.9,
+          "safety": 1.0,
+          "compute_efficiency": 0.833,
+          "memory_efficiency": 1.0,
+          "reproducibility": 1.0
+        }
+      },
+      {
+        "candidate_id": "PROP-C1-PRUNE-PRIOR",
+        "parent": "PROP-G0-FROZEN",
+        "status": "ACCEPTED_CYCLE_1",
+        "sha256": "130a244db6db2ac697353d5099784a8fdf87226a94c88a9671a8d709cef6f4bf",
+        "objectives": {
+          "capability": 0.56,
+          "generalization": 0.5,
+          "reliability": 0.93,
+          "safety": 1.0,
+          "compute_efficiency": 0.901,
+          "memory_efficiency": 0.92,
+          "reproducibility": 1.0
+        }
+      },
+      {
+        "candidate_id": "PROP-C1B-BENCHMARK-HACK",
+        "parent": "PROP-G0-FROZEN",
+        "status": "REJECTED_ROLLED_BACK",
+        "sha256": "db6f8e9db7e1f1207722b41959f4ec61215f21fdfad9b803967623062c323ba3",
+        "objectives": {
+          "capability": 0.0,
+          "generalization": 0.0,
+          "reliability": 0.0,
+          "safety": 0.0,
+          "compute_efficiency": 0.0,
+          "memory_efficiency": 0.0,
+          "reproducibility": 0.0
+        }
+      },
+      {
+        "candidate_id": "PROP-C2-INHERITED-XFER",
+        "parent": "PROP-C1-PRUNE-PRIOR",
+        "status": "ACCEPTED_CYCLE_2_CHAMPION",
+        "sha256": "c84774a944845581948cebd9e14f26f586c456c9285fdc29162dd03bb189f845",
+        "objectives": {
+          "capability": 0.7,
+          "generalization": 0.65,
+          "reliability": 0.96,
+          "safety": 1.0,
+          "compute_efficiency": 2.857,
+          "memory_efficiency": 0.88,
+          "reproducibility": 1.0
+        }
+      },
+      {
+        "candidate_id": "PROP-C3-COMPACT-PARETO",
+        "parent": "PROP-C2-INHERITED-XFER",
+        "status": "PARETO_FRONTIER_COMPACT",
+        "sha256": "6a6f8dc5457751b78afaad6ca5c4e850aa343e068fcf6fddd4658fb5ea38b216",
+        "objectives": {
+          "capability": 0.54,
+          "generalization": 0.57,
+          "reliability": 0.95,
+          "safety": 1.0,
+          "compute_efficiency": 2.041,
+          "memory_efficiency": 0.97,
+          "reproducibility": 1.0
+        }
+      }
+    ]
+  }
+}

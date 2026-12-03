@@ -1,0 +1,124 @@
+{
+  "manifest_type": "CAIN_MACHINE_READABLE_MANIFEST",
+  "schema": "CAIN42/MANIFEST/v1",
+  "generated_at": "2026-09-29T17:37:05.581421+00:00",
+  "product": "CAIN Trust Fabric",
+  "role": "autonomous-action-enforcement-and-evidence-layer",
+  "release": "CAIN-42 pre-production (no release tag; identified by git commit)",
+  "status": {
+    "production_status": "PRE_PRODUCTION",
+    "independent_verification": "NONE",
+    "self_attested": true,
+    "note": "Three operators, one provider. No third party has reproduced or audited any claim. Verify everything yourself from the endpoints below."
+  },
+  "identity": {
+    "issuer": "CAIN-42 Trust Runtime",
+    "operator": "FIRME AI",
+    "system": "CAIN Trust Fabric"
+  },
+  "canonical_endpoints": {
+    "proof_manifest": "/api/v1/proof/manifest",
+    "well_known_manifest": "/.well-known/cain-manifest.json",
+    "cain42_identity": "/.well-known/cain-42.json",
+    "node_verification_keys": "/.well-known/cain-keys.json",
+    "claims_registry": "/proof/bundle/claims/CAIN42_FINAL_PUBLIC_CLAIMS.json",
+    "claims_python_verifier": "/proof/bundle/claims/verify_claims.py.txt",
+    "decision_signing_key": "/fabric/decision-signing-key",
+    "fabric_status": "/fabric/status",
+    "live_cluster_status": "/api/v1/live-cluster/status",
+    "live_cluster_health": "/api/v1/live-cluster/health",
+    "verify_center": "/proof/bundle/claims/index.html"
+  },
+  "evidence_root": {
+    "algorithm": "Ed25519 (RFC 8032)",
+    "public_key_b64": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8=",
+    "key_fingerprint_sha256_prefix": "15a3a1171b538bd5",
+    "note": "Signs the public claims registry. The private key never served."
+  },
+  "clusters": {
+    "cain-mr-01": {
+      "cluster_id": "cain-mr-01",
+      "commit": "81bdf8418178750be8def719d38c6739d291d0c5",
+      "deployed_at": "2026-09-26T18:21:54Z",
+      "n": 4,
+      "f": 1,
+      "quorum": 3,
+      "members": [
+        {
+          "node_id": "cain-mr-node-1",
+          "region": "atl",
+          "provider": "vultr",
+          "public_key_b64": "vxjpwp7HlNHusE21m1bcLDy8CwNbErxp9FtJCrctbdE="
+        },
+        {
+          "node_id": "cain-mr-node-2",
+          "region": "lax",
+          "provider": "vultr",
+          "public_key_b64": "riT7vpUegPEUR8orAqgcpEpdY8YI2mGYXHdkIpju3KE="
+        },
+        {
+          "node_id": "cain-mr-node-3",
+          "region": "lax",
+          "provider": "vultr",
+          "public_key_b64": "05ABjKsgxxCqhgfZJ9DtjnDENO8kSd82WqLfrRUq6Qw="
+        },
+        {
+          "node_id": "cain-mr-node-4",
+          "region": "mia",
+          "provider": "vultr",
+          "public_key_b64": "QO/JXphJ858ZBu0wpCXTHcskThjkid68PfsfBjHhaZ0="
+        }
+      ],
+      "placement_note": "region placement is operator-attested; single provider (Vultr)"
+    },
+    "cain-mr-02": {
+      "cluster_id": "cain-mr-02",
+      "commit": "948b1895bec0490279aff60b372d158c70722344",
+      "deployed_at": "2026-09-27T00:05:55Z",
+      "n": 4,
+      "f": 1,
+      "quorum": 3,
+      "members": [
+        {
+          "node_id": "cain-mr2-node-1",
+          "region": "atl",
+          "provider": "vultr",
+          "public_key_b64": "8P4PCtI04O2rvGpeOufwkU1RJnPdjMjth+L/UcerxI4="
+        },
+        {
+          "node_id": "cain-mr2-node-2",
+          "region": "lax",
+          "provider": "vultr",
+          "public_key_b64": "u3OhqYRLR2Rys0byPlSE1vHcjPWVSLt3j4XzMv2EwGs="
+        },
+        {
+          "node_id": "cain-mr2-node-3",
+          "region": "mia",
+          "provider": "vultr",
+          "public_key_b64": "+x/1i4xlleDAdLt6vNaNfFaGVn8yo/N35Ax0mYAv2F8="
+        },
+        {
+          "node_id": "cain-mr2-node-4",
+          "region": "sjc",
+          "provider": "vultr",
+          "public_key_b64": "SqIx0XEixGU8RzpKPmVxA9P6k4udhRFeMx4CPTedc+o="
+        }
+      ],
+      "placement_note": "region placement is operator-attested; single provider (Vultr)"
+    }
+  },
+  "capabilities": [
+    "cryptographic-decision-evidence",
+    "fail-closed-mcp-enforcement",
+    "pbft-quorum-authorization",
+    "gateway-verifies-quorum-certificate",
+    "agent-capability-leases",
+    "agent-confinement-seccomp"
+  ],
+  "honest_notes": [
+    "Only 5 of 12 decision stages are enforcing by default (identity, authorization, consensus, mcpgate, execution); the rest record.",
+    "MCPGate is not in the customer call path; the live enforcement run's downstream is a sandbox server.",
+    "Cluster region placement is operator-attested, not cryptographically proven; one provider (Vultr).",
+    "No third-party security review or certification exists."
+  ]
+}

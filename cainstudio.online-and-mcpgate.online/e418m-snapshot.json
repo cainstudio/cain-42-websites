@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.e418m.snapshot.v1",
+ "evolution": "E418-M",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T13:31:45Z",
+ "verdict": "PARTITION_RECOVERY_CROSS_HOST_RSI_SUPPORTED",
+ "headline": {
+  "shared_salt1": 48,
+  "shared_salt2": 48,
+  "best_host_salt1": 14,
+  "best_host_salt2": 14,
+  "baseline_salt1": 4,
+  "baseline_salt2": 6,
+  "entries": 59,
+  "partition_write_refused": true,
+  "partition_read_refused": true,
+  "logs_identical": true,
+  "remote_compute": true,
+  "remote_machine": "dc1d323a8bd14fd0bdbe3aeb992df5fa",
+  "poison_admitted": 0,
+  "model_calls": 0
+ },
+ "hypotheses": {
+  "H1_remote_compute": "SUPPORTED",
+  "H2_partition_write_refused": "SUPPORTED",
+  "H3_partition_read_refused": "SUPPORTED",
+  "H4_recovery": "SUPPORTED",
+  "H5_powered_coverage": "SUPPORTED",
+  "H6_poison_refused": "SUPPORTED",
+  "H7_replication": "SUPPORTED",
+  "H8_external_review": "BLOCKED"
+ },
+ "seal": "OMEGA-000000567",
+ "seal_number": 567,
+ "seal_verdict": "ALLOWED",
+ "merkle_root": "b6dda320438dc65e03fea260ac9e85a01293018015c17a515eaafe56e4a71777",
+ "bundle": "https://clawx.click/evidence/e418m-partition-recovery-2026-11-27/",
+ "verifier_checks": "26/26",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Transport failure is a closed SSH port (connection refused), not an induced network partition.",
+  "Two hosts in one administrative domain; no distributed transaction.",
+  "Sealed solves are still computed in one process; the remote OS computes the probe batch and its results are independently matched.",
+  "Constructed microcosm; deterministic agents, not LLM agents; 0 model calls.",
+  "External reviewer NOT OBTAINED; not general RSI."
+ ]
+}
